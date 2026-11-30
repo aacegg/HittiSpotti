@@ -3110,3 +3110,66 @@ body[data-mode="free"] .rajausrivi:hover { border-color: var(--text); }
 .haaste-pelattu-pisteet { font-family: var(--num); font-weight: 800; }
 #haaste-pelatut { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--line); }
 #haaste-pelatut[hidden] { display: none; }
+
+/* ---------- Joulukalenteri ----------
+   Joulun punainen on ainoa uusi väri, ja se on vain kalenterissa: tämän
+   päivän luukussa, kalenterin kortin laatassa ja tonttulakissa. */
+:root { --joulu: #d63b46; --joulu-tumma: #a3242e; --lumi: #f6f1ea; }
+.ik-lahja { --ikoni: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3.7 7.6H11v3.9H2.5V8.8a1.2 1.2 0 0 1 1.2-1.2zM13 7.6h7.3a1.2 1.2 0 0 1 1.2 1.2v2.7H13zM4 12.7h7v8.8H5.2A1.2 1.2 0 0 1 4 20.3zM13 12.7h7v7.6a1.2 1.2 0 0 1-1.2 1.2H13z'/%3E%3Cpath d='M12 7.3C10.5 3.9 6.4 2.4 6.4 5.1c0 1.5 2.4 2.2 5.6 2.2zM12 7.3c1.5-3.4 5.6-4.9 5.6-2.2 0 1.5-2.4 2.2-5.6 2.2z'/%3E%3C/svg%3E"); }
+.kortti-joulu .kortti-kuva { background: var(--joulu); color: #fff !important; }
+.navitem-joulu .ik { background: var(--joulu); color: #fff !important; }
+
+.joulu-otsikko {
+  margin: var(--s3) 0 0;
+  font-family: var(--display);
+  font-size: var(--f8);
+  font-weight: 800;
+  line-height: 1.1;
+}
+.joulu-tila { margin: var(--s2) 0 var(--s5); color: var(--muted); font-size: var(--f3); line-height: 1.45; }
+.luukut {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--s3);
+  margin: 0 0 var(--s7);
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 600px) { .luukut { grid-template-columns: repeat(6, 1fr); } }
+.luukku {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  justify-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: var(--s2) 2px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg-lift);
+  color: var(--text);
+  cursor: pointer;
+  transition: transform .1s ease;
+}
+.luukku:active { transform: scale(.96); }
+.luukku-nro { align-self: center; font-family: var(--num); font-size: 30px; font-weight: 700; line-height: 1; }
+.luukku-ala { min-height: 16px; font-size: 12px; font-weight: 700; color: var(--muted); white-space: nowrap; }
+.luukku-lukko { display: block; width: 13px; height: 13px; fill: currentColor; }
+.luukku.on-lukossa { border-style: dashed; background: transparent; color: var(--dim); cursor: default; }
+.luukku.on-lukossa .luukku-ala { color: var(--dim); }
+.luukku.on-pelattu { border-color: color-mix(in srgb, var(--t1) 45%, var(--line)); }
+.luukku.on-pelattu .luukku-ala { color: var(--t1); }
+.luukku.on-tanaan:not(.on-pelattu) { border-color: var(--joulu); background: var(--joulu); color: #fff; }
+.luukku.on-tanaan:not(.on-pelattu) .luukku-ala { color: #fff; }
+
+/* Tonttulakki soittimen päässä. Mitat suhteessa nappiin, koska napin koko
+   vaihtelee ruudun korkeuden mukaan. */
+.tonttulakki { display: none; position: absolute; z-index: 2; top: -27%; left: 20%; width: 66%; transform: rotate(12deg); pointer-events: none; overflow: visible; }
+body[data-mode="joulu"] .tonttulakki { display: block; }
+.lakki-pinta { fill: var(--joulu); }
+.lakki-varjo { fill: var(--joulu-tumma); }
+.lakki-reuna, .lakki-tupsu { fill: var(--lumi); }
+/* Lakki nousee vesileiman kohdalle, joten kalenterissa leima jää pois ja
+   lakki saa sen tilan. */
+body[data-mode="joulu"] .vesileima { visibility: hidden; }
+.uutta-ik:has(.ik-lahja) { background: var(--joulu); color: #fff; }

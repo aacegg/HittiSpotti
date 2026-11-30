@@ -84,6 +84,13 @@
       <!-- Pelimuodot kahdessa ryhmässä pelin mukaan. Valikko oli kasvanut
            seitsemään samanarvoiseen riviin, eikä mikään kertonut mitkä
            kuuluvat samaan peliin. Väri on otsikon tukena, ei ainoa erottaja. -->
+      <!-- Joulukalenteri ylimpänä joulukuusta loppiaiseen, muulloin piilossa. -->
+      <button type="button" class="navitem navitem-kortti navitem-joulu" data-go="joulu" id="nav-joulu" hidden>
+        <i class="ik ik-lahja" aria-hidden="true"></i>
+        <span class="navitem-name">Joulukalenteri</span>
+        <span class="navitem-note" id="nav-joulu-note">luukku auki</span>
+      </button>
+
       <button type="button" class="navitem navitem-kortti" data-go="daily">
         <i class="ik ik-levy" aria-hidden="true"></i>
         <span class="navitem-name">Päivän biisit</span>
@@ -278,6 +285,14 @@
     <section id="view-koti" class="view view-koti" hidden>
       <p class="koti-pvm" id="koti-pvm"></p>
       <div class="koti-kortit">
+        <button type="button" class="kortti kortti-joulu" data-go="joulu" id="koti-joulu" hidden>
+          <span class="kortti-kuva"><i class="ik ik-lahja" aria-hidden="true"></i></span>
+          <span class="kortti-teksti">
+            <span class="kortti-nimi">Joulukalenteri</span>
+            <span class="kortti-kuvaus" id="koti-joulu-kuvaus">Joka päivä uusi luukku ja viisi joulubiisiä.</span>
+            <span class="kortti-nappi">Avaa kalenteri</span>
+          </span>
+        </button>
         <button type="button" class="kortti" data-go="daily">
           <span class="kortti-kuva"><i class="ik ik-levy" aria-hidden="true"></i></span>
           <span class="kortti-teksti">
@@ -319,6 +334,13 @@
         <p class="mainos-otsikko">Mainos</p>
         <div class="mainos-tila" id="mainos-koti-tila"></div>
       </aside>
+    </section>
+
+    <!-- JOULUKALENTERI. Luukut 1.–24.12., tulevat lukossa. -->
+    <section id="view-joulu" class="view view-joulu" hidden>
+      <h2 class="joulu-otsikko">Joulukalenteri</h2>
+      <p class="joulu-tila" id="joulu-tila"></p>
+      <ol class="luukut" id="luukut" aria-label="Luukut"></ol>
     </section>
 
     <!-- PELI -->
@@ -373,6 +395,13 @@
               <circle class="ring-fg" id="ring-fg" cx="60" cy="60" r="54"></circle>
             </svg>
             <span class="play-icon is-play" id="play-icon" aria-hidden="true"></span>
+            <!-- Tonttulakki vain joulukalenterissa, ks. body[data-mode="joulu"]. -->
+            <svg class="tonttulakki" viewBox="0 0 120 92" aria-hidden="true">
+              <path class="lakki-pinta" d="M14 70C22 38 44 12 78 9c13-1 22 8 19 20-3 10-4 20 3 41z"/>
+              <path class="lakki-varjo" d="M78 9c13-1 22 8 19 20-3 10-4 20 3 41H84c-6-22-4-44-6-61z"/>
+              <rect class="lakki-reuna" x="6" y="62" width="104" height="22" rx="11"/>
+              <circle class="lakki-tupsu" cx="95" cy="22" r="11"/>
+            </svg>
           </button>
           <p class="clip-len" id="clip-len">0,1<span class="unit">s</span></p>
           <p class="stake" id="stake"></p>

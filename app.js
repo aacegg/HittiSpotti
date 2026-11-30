@@ -338,21 +338,17 @@
    * summana. */
   const UUTTA = {
     /* Uusi tunnus, joten kaikki saavat tämän kerran. */
-    id: "2026-11-versio-2.0",
-    /* Noin viikko julkaisusta. Tarkistetaan julkaisupäivänä. */
-    loppuu: "2026-11-18",
-    /* Tärkein ensin: ilme on se minkä jokainen huomaa heti, tila ja
-     * etusivu ovat uusia asioita, loput kertovat mihin tutut toiminnot
-     * siirtyivät, jottei kukaan jää etsimään niitä valikosta. */
-    /* Kohta on joko merkkijono (vanha muoto: lihavointi ja lause) tai
-     * olio, jolla on kuvake ja väri. Olio piirretään laattana. */
-    alaotsikko: "Uusi ilme ja paljon uutta",
+    id: "2026-12-joulukalenteri",
+    /* Ei ennen kuin ensimmäinen luukku aukeaa, eikä enää viikon päästä:
+     * silloin kalenteri on jo tuttu niille jotka pelaavat. */
+    alkaa: "2026-12-01",
+    loppuu: "2026-12-08",
+    alaotsikko: "Joulukalenteri on auki",
+    /* Nappi vie suoraan kalenteriin. Rastilla sulkeminen jättää pelaajan
+     * siihen mitä hän oli tekemässä. */
+    nappi: { teksti: "Avaa kalenteri", go: "joulu" },
     kohdat: [
-      { ik: "ik-palkit", vari: "#d99a10", otsikko: "Uusi ilme", teksti: "Selkeämpi ulkoasu, ja vaikeustaso näkyy nyt palkkeina." },
-      { ik: "ik-tila", vari: "#2f5fd0", otsikko: "Tumma ja vaalea tila", teksti: "Peli seuraa puhelimen asetusta. Tilan voi vaihtaa valikon alalaidasta." },
-      { ik: "ik-koti", vari: "#0b7b83", otsikko: "Etusivu", teksti: "Kun päivän biisit on pelattu, muut pelit ovat heti tarjolla." },
-      { ik: "ik-suodatin", vari: "#7a4fd6", otsikko: "Rajaukset pelin sisällä", teksti: "Vapaan pelin vuosikymmenet ja tyylit vaihtuvat suoraan pelinäkymästä." },
-      { ik: "ik-kaverit", vari: "#c23b8f", otsikko: "Kaverihaaste uudistui", teksti: "Näet kavereiden pisteet ja kaikkien kierrosten vastaukset, ja haasteen voi rajata tyylilajiin." },
+      { ik: "ik-lahja", vari: "#d63b46", otsikko: "Joulukalenteri", teksti: "Joka päivä 24.12. asti aukeaa uusi luukku ja viisi joulubiisiä, suomalaisia ja ulkomaisia. Avatut luukut voi pelata myöhemminkin." },
     ],
   };
 
@@ -460,6 +456,7 @@
     atTakaisin: $("#at-takaisin"),
     views: {
       koti: $("#view-koti"),
+      joulu: $("#view-joulu"),
       game: $("#view-game"),
       results: $("#view-results"),
       artisti: $("#view-artisti"),
@@ -557,6 +554,12 @@
     tasorivi: $("#tasorivi"),
     kotiPvm: $("#koti-pvm"),
     kotiDaily: $("#koti-daily"),
+    kotiJoulu: $("#koti-joulu"),
+    kotiJouluKuvaus: $("#koti-joulu-kuvaus"),
+    navJoulu: $("#nav-joulu"),
+    navJouluNote: $("#nav-joulu-note"),
+    luukut: $("#luukut"),
+    jouluTila: $("#joulu-tila"),
     kotiDailyNappi: $("#koti-daily-nappi"),
     kotiArtisti: $("#koti-artisti"),
     ladder: $("#ladder"),
@@ -751,6 +754,7 @@
       kesken: (pvm) => `daily:${pvm}:kesken`,
       vertailu: (pvm) => `paivavertailu:${pvm}`,
       haaste: (koodi) => `haaste:${koodi}`,
+      joulu: (vuosi, luukku) => `joulu:${vuosi}:${luukku}`,
       /* Viimeksi pelattu, kesken oleva haaste. Ei "haaste:"-etuliitettä,
        * koska siivoaHaasteet poistaa niillä alkavia vanhimmasta alkaen. */
       haasteKesken: "haaste-kesken",
@@ -892,6 +896,7 @@
     window.scrollTo({ top: 0 });
     if (name === "stats") renderStats();
     if (name === "koti") renderKoti();
+    if (name === "joulu") renderJoulu();
     updateBar();
   }
 
@@ -1033,6 +1038,7 @@
 
   function refreshDrawer() {
     paivitaUusiMerkit();
+    paivitaJouluNakyvyys();
     /* Tila voi muuttua kesken istunnon: Chrome tarjoaa asennuksen vasta
      * hetken päästä, ja asennuksen jälkeen rivi saa kadota ilman uudelleen
      * latausta. Valikon avaus on luonteva hetki tarkistaa se. */
@@ -1063,9 +1069,10 @@
        aina näkyvissä sivupalkkina, ja tyhjä korostus näkyi koko ajan. */
     const nyt = (state.view === "artisti" || state.view === "artistitulos")
       ? (artistiTila.pvm === RAJATON ? "artistirajaton" : "artisti")
+      : state.view === "joulu" ? "joulu"
       : state.view === "game" ? state.mode : "";
     document.querySelectorAll("[data-go]").forEach((b) => {
-      const isMode = ["daily", "free", "haaste", "artisti", "artistirajaton"].includes(b.dataset.go);
+      const isMode = ["daily", "free", "haaste", "joulu", "artisti", "artistirajaton"].includes(b.dataset.go);
       if (isMode) b.classList.toggle("is-active", nyt === b.dataset.go);
     });
     /* Napit näyttävät valinnan aina, eivät vain kesken vapaan sarjan: se on
@@ -1189,6 +1196,21 @@
   }
 
   // ---------- Katalogi ----------
+  /* Ehdotushaun avaimet biisille. Sama sekä katalogille että
+   * joulukalenterin biiseille, jotka eivät ole katalogissa. */
+  function hakuAvaimet(s) {
+    s.label = `${s.artist} – ${s.title}`;
+    s.key = normalize(s.artist + " " + s.title + hakuAliakset(s.artist));
+    s.keyTitle = normalize(s.title);
+    s.keyArtist = normalize(s.artist);
+    /* Sama teksti ilman normalisointia, pelkkä pieni kirjainkoko.
+     * normalize poistaa välimerkit, joten "+", "/" ja "-" katoavat
+     * hausta kokonaan: haku "40+" antoi biisin "40K" eikä biisiä "40+",
+     * ja pelkkä "+" ei antanut mitään. Raaka muoto säilyttää ne. */
+    s.keyRaaka = `${s.artist} ${s.title}`.toLowerCase();
+    return s;
+  }
+
   async function loadCatalog() {
     const res = await fetch(KATALOGI);
     if (!res.ok) throw new Error("katalogi.json ei latautunut (" + res.status + ")");
@@ -1207,15 +1229,7 @@
     tierLists.clear();
     deckCache.clear();
     state.songs.forEach((s) => {
-      s.label = `${s.artist} – ${s.title}`;
-      s.key = normalize(s.artist + " " + s.title + hakuAliakset(s.artist));
-      s.keyTitle = normalize(s.title);
-      s.keyArtist = normalize(s.artist);
-      /* Sama teksti ilman normalisointia, pelkkä pieni kirjainkoko.
-       * normalize poistaa välimerkit, joten "+", "/" ja "-" katoavat
-       * hausta kokonaan: haku "40+" antoi biisin "40K" eikä biisiä "40+",
-       * ja pelkkä "+" ei antanut mitään. Raaka muoto säilyttää ne. */
-      s.keyRaaka = `${s.artist} ${s.title}`.toLowerCase();
+      hakuAvaimet(s);
       state.byId.set(String(s.id), s);
     });
     if (state.pool.length < DAILY_COUNT) throw new Error("Katalogissa on liian vähän biisejä.");
@@ -3951,6 +3965,7 @@
     /* Sama kutsu molemmille tallentaville pelimuodoille: kutsupaikkoja on
      * kymmenkunta, eikä kumpikaan niistä tiedä kumpaa peliä pelataan. */
     if (state.mode === "haaste") { persistHaaste(); return; }
+    if (state.mode === "joulu") { persistJoulu(); return; }
     if (state.mode !== "daily" || !state.dayKey) return;
     store.set(progressKey(state.dayKey), {
       at: state.at,
@@ -3994,6 +4009,179 @@
     show("game");
     openRound();
     state.rounds.forEach((r) => prefetch(r.song));
+  }
+
+  // ---------- Joulukalenteri ----------
+  /* 24 luukkua 1.–24.12., jokaisessa viisi joulubiisiä, yksi jokaiselta
+   * tasolta kuten päivän biiseissä. Biisit ovat omassa tiedostossaan eivätkä
+   * katalogissa: ne eivät saa tulla vastaan muissa pelimuodoissa eivätkä
+   * muuttaa päivän biisien arvontaa. Kalenteri on auki loppiaiseen asti, ja
+   * jo avatut luukut voi pelata milloin vain sen aikana. Tulevat luukut ovat
+   * lukossa. */
+  const JOULU = "joulu.json?k=1";
+  const JOULU_VUOSI = 2026;
+  const JOULU_ALKU = `${JOULU_VUOSI}-12-01`;
+  const JOULU_LOPPU = `${JOULU_VUOSI + 1}-01-06`;
+  const JOULU_LUUKKUJA = 24;
+  const joulu = { luukut: null, haku: [], lataus: null, luukku: 0 };
+
+  /* Testisivulla ja koneella päivän voi asettaa osoitteesta
+   * (?joulupv=2026-12-05), jotta luukkuja pääsee kokeilemaan etukäteen.
+   * Oikealla sivulla päivä on aina kellon päivä. */
+  function jouluTanaan() {
+    if (location.hostname !== "hittispotti.fi") {
+      const p = new URLSearchParams(location.search).get("joulupv");
+      if (/^\d{4}-\d{2}-\d{2}$/.test(p || "")) return p;
+    }
+    return todayKey();
+  }
+  const jouluAuki = () => jouluTanaan() >= JOULU_ALKU && jouluTanaan() <= JOULU_LOPPU;
+  const luukkuPvm = (n) => `${JOULU_VUOSI}-12-${pad(n)}`;
+  const luukkuAuki = (n) => jouluAuki() && jouluTanaan() >= luukkuPvm(n);
+  const luukkuAvain = (n) => AVAIN.biisi.joulu(JOULU_VUOSI, n);
+
+  function lataaJoulu() {
+    if (!joulu.lataus) {
+      joulu.lataus = fetch(JOULU)
+        .then((r) => (r.ok ? r.json() : Promise.reject(new Error("joulu.json " + r.status))))
+        .then((d) => {
+          joulu.luukut = (d.luukut || []).map((l) => l.map((s) => hakuAvaimet({ ...s })));
+          joulu.haku = joulu.luukut.flat();
+        })
+        .catch((err) => { joulu.lataus = null; throw err; });
+    }
+    return joulu.lataus;
+  }
+
+  /* Kalenterissa ehdotuslista hakee joulubiiseistä eikä katalogista.
+   * Katalogin 2 000 suomalaista biisiä olisivat vain kohinaa, eikä
+   * yksikään niistä voi olla oikea vastaus. */
+  const hakuJoukko = () => (state.mode === "joulu" ? joulu.haku : state.songs);
+
+  async function avaaJoulu() {
+    try {
+      await lataaJoulu();
+    } catch (err) {
+      console.warn(err);
+      toast("Joulukalenteria ei saatu ladattua. Yritä hetken päästä uudelleen.");
+      return;
+    }
+    show("joulu");
+  }
+
+  const LUKKO = '<svg class="luukku-lukko" viewBox="0 0 16 16" aria-hidden="true">'
+    + '<path fill-rule="evenodd" d="M4.5 7V5.2a3.5 3.5 0 0 1 7 0V7h.3c.7 0 1.2.5 1.2 1.2v5.1c0 .7-.5 1.2-1.2 1.2H4.2c-.7 0-1.2-.5-1.2-1.2V8.2C3 7.5 3.5 7 4.2 7zm1.8 0h3.4V5.2a1.7 1.7 0 0 0-3.4 0z"/></svg>';
+
+  function renderJoulu() {
+    const tanaan = jouluTanaan();
+    let pelattu = 0, pisteet = 0;
+    el.luukut.innerHTML = Array.from({ length: JOULU_LUUKKUJA }, (_, i) => {
+      const n = i + 1;
+      const auki = luukkuAuki(n);
+      const t = store.get(luukkuAvain(n), null);
+      const valmis = !!(t && t.valmis);
+      const kesken = !!(t && !t.valmis);
+      if (valmis) { pelattu += 1; pisteet += t.score || 0; }
+      const nyt = luukkuPvm(n) === tanaan;
+      const tila = !auki ? "lukossa" : valmis ? "pelattu" : kesken ? "kesken" : "auki";
+      const ala = !auki ? LUKKO
+        : valmis ? `${fmt(t.score || 0)} p`
+        : kesken ? "kesken" : "";
+      const nimi = `Luukku ${n}` + (!auki ? `, aukeaa ${n}.12.`
+        : valmis ? `, pelattu, ${fmt(t.score || 0)} pistettä` : kesken ? ", kesken" : "");
+      return `<li><button type="button" class="luukku on-${tila}${nyt ? " on-tanaan" : ""}"
+        data-luukku="${n}" aria-label="${nimi}"><span class="luukku-nro">${n}</span>
+        <span class="luukku-ala">${ala}</span></button></li>`;
+    }).join("");
+    const avattu = Array.from({ length: JOULU_LUUKKUJA }, (_, i) => luukkuAuki(i + 1)).filter(Boolean).length;
+    el.jouluTila.textContent = pelattu
+      ? `Pelattu ${pelattu}/${avattu} avattua luukkua, yhteensä ${fmt(pisteet)} pistettä.`
+      : "Joka päivä aukeaa uusi luukku ja viisi joulubiisiä. Avatut luukut voi pelata myöhemminkin.";
+  }
+
+  async function startJoulu(n) {
+    try {
+      await lataaJoulu();
+    } catch (err) {
+      console.warn(err);
+      toast("Joulukalenteria ei saatu ladattua. Yritä hetken päästä uudelleen.");
+      return;
+    }
+    const biisit = joulu.luukut[n - 1];
+    if (!luukkuAuki(n)) { toast(`Luukku ${n} aukeaa ${n}.12.`); return; }
+    if (!biisit || biisit.length < DAILY_COUNT) { toast("Tämä luukku ei ole vielä valmis."); return; }
+    const t = store.get(luukkuAvain(n), null);
+    state.mode = "joulu";
+    asetaHaasteOsoite(null);
+    joulu.luukku = n;
+    state.results = [];
+    state.rounds = palautaHaasteRounds(t, biisit) || biisit.map(newRound);
+    state.at = t && Number.isInteger(t.at) && t.at < state.rounds.length ? t.at : 0;
+    state.score = state.rounds.reduce((a, r) => a + r.points, 0);
+    if (!t) track("joulu-aloitettu");
+    if (state.rounds.every((r) => r.finished)) {
+      collectResults();
+      saveJoulu();
+      renderResults();
+      show("results");
+      return;
+    }
+    show("game");
+    openRound();
+    state.rounds.forEach((r) => prefetch(r.song));
+  }
+
+  function persistJoulu(valmis = false) {
+    if (state.mode !== "joulu" || !joulu.luukku) return;
+    store.set(luukkuAvain(joulu.luukku), {
+      valmis,
+      aika: Date.now(),
+      at: state.at,
+      score: state.score,
+      rounds: state.rounds.map((r) => ({
+        id: r.song.id, step: r.step, guesses: r.guesses,
+        finished: r.finished, solved: r.solved, points: r.points,
+      })),
+    });
+  }
+
+  function saveJoulu() {
+    const ennen = store.get(luukkuAvain(joulu.luukku), null);
+    persistJoulu(true);
+    if (!(ennen && ennen.valmis)) track("joulu-valmis");
+  }
+
+  /* Seuraava pelaamaton avattu luukku tulossivun tekstiin, tai 0. */
+  function seuraavaLuukku() {
+    for (let n = 1; n <= JOULU_LUUKKUJA; n++) {
+      const t = store.get(luukkuAvain(n), null);
+      if (luukkuAuki(n) && !(t && t.valmis)) return n;
+    }
+    return 0;
+  }
+
+  function jouluJatko() {
+    const seuraava = seuraavaLuukku();
+    if (seuraava) return `Luukku ${seuraava} odottaa vielä.`;
+    if (jouluTanaan() < luukkuPvm(JOULU_LUUKKUJA)) return "Seuraava luukku aukeaa huomenna.";
+    return "Hyvää joulua!";
+  }
+
+  /* Kalenteri näkyy valikossa ja etusivulla vain joulukuusta loppiaiseen. */
+  function paivitaJouluNakyvyys() {
+    const auki = jouluAuki();
+    el.navJoulu.hidden = !auki;
+    el.kotiJoulu.hidden = !auki;
+    if (!auki) return;
+    const pv = jouluTanaan();
+    const n = pv.slice(5, 7) === "12" && Number(pv.slice(8)) <= JOULU_LUUKKUJA ? Number(pv.slice(8)) : 0;
+    const t = n ? store.get(luukkuAvain(n), null) : null;
+    el.navJouluNote.textContent = n ? `luukku ${n} auki` : "luukut auki loppiaiseen";
+    el.kotiJouluKuvaus.textContent = !n ? "Kaikki luukut ovat auki loppiaiseen asti."
+      : t && t.valmis
+        ? `Luukku ${n} pelattu, ${fmt(t.score || 0)} pistettä.`
+          + (n < JOULU_LUUKKUJA ? " Seuraava aukeaa huomenna." : " Hyvää joulua!")
+        : `Luukku ${n} on auki. Viisi joulubiisiä, suomalaisia ja ulkomaisia.`;
   }
 
   function pickFreeSong(tier) {
@@ -4077,11 +4265,13 @@
     el.rajaaAvaa.classList.toggle("is-on", !!rajausNimi());
     el.modeLabel.textContent = state.mode === "daily" ? "Päivän biisit"
       : state.mode === "haaste" ? "Kaverihaaste"
+      : state.mode === "joulu" ? "Joulukalenteri"
       : rajaus || "Vapaa peli";
     el.modeSub.textContent = state.mode === "daily"
       ? dateLine(keyToDate(state.dayKey || todayKey()))
       : state.mode === "haaste" && h
         ? `kierros ${h.kierros + 1}/${h.kierroksia}${haasteRajaus(h) ? ", " + haasteRajaus(h) : ""}`
+      : state.mode === "joulu" ? `luukku ${joulu.luukku}`
       : rajaus ? "vapaa peli" : "";
     el.scoreLabel.textContent = `${fmt(state.score)} p`;
     // Koko sivun elävä väri on soivan biisin vaikeustaso.
@@ -4147,6 +4337,7 @@
       ? `Pelattu tänään, ${fmt(done.score)} pistettä. Uusi sarja huomenna.`
       : "Viisi biisiä, sama sarja kaikille. Uusi joka aamu.";
     el.kotiDailyNappi.textContent = done ? "Katso tulos" : "Pelaa";
+    paivitaJouluNakyvyys();
   }
 
   /* Tason mittari: viisi nousevaa palkkia, tason verran päällä. Väri tulee
@@ -4324,7 +4515,8 @@
           }
         }
         paataHaasteKierros();
-      } else saveFree();
+      } else if (state.mode === "joulu") saveJoulu();
+      else saveFree();
     } else {
       persistDaily();
     }
@@ -4367,7 +4559,7 @@
   function exactMatch(text) {
     const key = normalize(text);
     if (!key) return null;
-    const hit = state.songs.find((s) => s.key === key || normalize(s.label) === key) || null;
+    const hit = hakuJoukko().find((s) => s.key === key || normalize(s.label) === key) || null;
     return alreadyGuessed(hit) ? null : hit;
   }
 
@@ -4397,7 +4589,7 @@
     if (!q && !raaka) return [];
     const tokens = q ? q.split(" ") : [];
     const scored = [];
-    for (const s of state.songs) {
+    for (const s of hakuJoukko()) {
       if (piilossaHaussa.has(String(s.id))) continue;
       const raakaOsuu = raaka.length > 0 && s.keyRaaka.includes(raaka);
       const sanatOsuvat = tokens.length > 0 && tokens.every((t) => s.key.includes(t));
@@ -4666,6 +4858,9 @@
       const rajaus = haasteRajaus(h);
       lines.push(`🎵 HittiSpotti · kaverihaaste${rajaus ? " · " + rajaus.toLowerCase() : ""}`);
       lines.push(`${fmt(state.score)} pistettä, kierros ${h.kierros + 1}/${h.kierroksia}`);
+    } else if (state.mode === "joulu") {
+      lines.push(`🎄 HittiSpotti joulukalenteri, luukku ${joulu.luukku}`);
+      lines.push(`${fmt(state.score)} / ${fmt(POINTS[0] * DAILY_COUNT)} pistettä`);
     } else {
       const rajaus = rajausNimi();
       lines.push(`🎵 HittiSpotti · ${rajaus ? rajaus.toLowerCase() : "vapaa sarja"}`);
@@ -4677,6 +4872,9 @@
       // Haasteessa linkki on kutsu samaan sarjaan, ei etusivu.
       lines.push("");
       lines.push(haasteOsoite(state.haaste.koodi));
+    } else if (state.mode === "joulu" && location.protocol.startsWith("http")) {
+      lines.push("");
+      lines.push(location.origin + location.pathname + "?joulu");
     } else if (location.protocol.startsWith("http")) {
       lines.push("");
       lines.push(location.origin + location.pathname);
@@ -4687,6 +4885,7 @@
   function renderResults() {
     const daily = state.mode === "daily";
     const haaste = state.mode === "haaste" ? state.haaste : null;
+    const jouluTila = state.mode === "joulu";
     /* Vertailu piiloon heti ja haku käyntiin. Vanha teksti kuuluu edelliseen
      * sarjaan, eikä se saa jäädä näkyviin vapaan pelin tuloksiin eikä
      * eilisen lukuihin sillä aikaa kun uudet haetaan. */
@@ -4697,6 +4896,7 @@
       ? `Päivän biisit, ${dateLine(keyToDate(state.dayKey || todayKey()))}`
       : haaste ? `Kaverihaaste, kierros ${haaste.kierros + 1}/${haaste.kierroksia}`
           + (haasteRajaus(haaste) ? `, ${haasteRajaus(haaste)}` : "")
+      : jouluTila ? `Joulukalenteri, luukku ${joulu.luukku}`
       : rajausNimi() || "Vapaa peli";
     el.resultsScore.textContent = fmt(state.score);
     const yhteenveto = resultSummary(solved, daily ? DAILY_COUNT : state.results.length);
@@ -4710,6 +4910,7 @@
           + (haasteViimeinen()
             ? ` Haaste on pelattu, yhteensä ${fmt(state.score)} pistettä.`
             : "")
+      : jouluTila ? `${yhteenveto} ${jouluJatko()}`
       : yhteenveto;
     haasteYhteenveto(haaste);
     haasteVertailu();
@@ -4721,6 +4922,7 @@
     piilotaJako();
     valmisteleKuva();
     el.againBtn.textContent = daily ? "Vapaa peli"
+      : jouluTila ? "Kalenteriin"
       : haaste ? (haasteViimeinen() ? "Uusi haaste" : "Seuraava kierros")
       : "Uusi sarja";
   }
@@ -4894,6 +5096,7 @@
     const h = state.haaste;
     const haaste = state.mode === "haaste" && h;
     let y = otsikko(g, reuna, haaste ? haasteKuvaOtsikko(g, h, KUVA - 2 * reuna)
+      : state.mode === "joulu" ? `Joulukalenteri, luukku ${joulu.luukku}`
       : `Päivän biisit, ${dateLine(keyToDate(state.dayKey || todayKey()))}`);
 
     y += 74;
@@ -5128,7 +5331,8 @@
 
   function naytaUutta(palaava) {
     if (!UUTTA || store.get("uutta:nahty", null) === UUTTA.id) return;
-    if (UUTTA.loppuu && todayKey() >= UUTTA.loppuu) return;
+    if (UUTTA.loppuu && jouluTanaan() >= UUTTA.loppuu) return;
+    if (UUTTA.alkaa && jouluTanaan() < UUTTA.alkaa) return;
     /* Tyhjä tallennustila: ei näytetä, mutta EI myöskään merkitä nähdyksi.
      *
      * Aiemmin tässä merkittiin, jottei uusi pelaaja näkisi muutoslokia
@@ -5159,6 +5363,7 @@
       ? `<span class="uutta-otsikko"><span class="uutta-palkit" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></span>`
         + `<span class="uutta-nimi">HittiSpotti ${TUOTEVERSIO}</span><span class="uutta-ala">${UUTTA.alaotsikko}</span></span>`
       : `Mitä uutta? <span class="uutta-versio">versio ${TUOTEVERSIO}</span>`;
+    el.uuttaOk.textContent = (UUTTA.nappi && UUTTA.nappi.teksti) || "Pelaamaan";
     el.uuttaScrim.hidden = false;
     el.uuttaSheet.hidden = false;
     el.body.classList.add("sheet-open");
@@ -5270,7 +5475,7 @@
       /* Selite kertoo mitä kuvassa on, ja se riippuu pelimuodosta eikä
        * laitteen ominaisuuksista. Nämä menivät aiemmin sekaisin: vapaan pelin
        * kuvan alla luki että kuva ei paljasta biisejä, vaikka se listaa ne. */
-      const osat = [state.mode === "daily"
+      const osat = [state.mode === "daily" || state.mode === "joulu"
         ? "Kuva ei paljasta biisejä, joten sen voi lähettää kenelle vain."
         : state.mode === "haaste"
         ? "Kuva ei paljasta biisejä. Kopioi linkki, niin kaverit pääsevät samaan haasteeseen."
@@ -5368,6 +5573,9 @@
   const LOG_MAX = 3000;
 
   function logRound(r) {
+    /* Joulubiisit eivät ole katalogissa, joten niiden kierrokset eivät
+     * kuulu biisien tilastoihin eivätkä palvelimen koosteeseen. */
+    if (state.mode === "joulu") return;
     const log = store.get("kierrokset", []);
     const kierros = {
       id: r.song.id,
@@ -6042,6 +6250,7 @@
     if (target === "haaste") { avaaHaasteRuutu(); return; }
     if (target === "daily") await startDaily();
     else if (target === "free") await startFree();
+    else if (target === "joulu") await avaaJoulu();
     else if (target === "artisti") await avaaArtisti();
     else if (target === "artistirajaton") await avaaRajaton();
     else if (target === "artistitulos") await avaaArtistiTulos();
@@ -6159,7 +6368,10 @@
     el.installScrim.addEventListener("click", suljeAsennusohje);
     el.uuttaClose.addEventListener("click", suljeUutta);
     el.uuttaScrim.addEventListener("click", suljeUutta);
-    el.uuttaOk.addEventListener("click", suljeUutta);
+    el.uuttaOk.addEventListener("click", () => {
+      suljeUutta();
+      if (UUTTA && UUTTA.nappi && UUTTA.nappi.go) go(UUTTA.nappi.go);
+    });
     // Rajaus elää tilassa, joten "uusi sarja" saa sen mukaansa itsestään.
     /* Sama nappi, eri merkitys pelimuodon mukaan: haasteessa se vie
      * seuraavaan kierrokseen, muualla vapaaseen peliin. */
@@ -6229,6 +6441,7 @@
       piirraHaasteValinnat();
     });
     el.againBtn.addEventListener("click", () => {
+      if (state.mode === "joulu") { go("joulu"); return; }
       if (state.mode === "haaste") {
         stopPlayback();
         /* Kesken haasteen nappi vie seuraavaan kierrokseen, lopussa se
@@ -6242,6 +6455,10 @@
       go("free");
     });
     el.resetBtn.addEventListener("click", resetStats);
+    el.luukut.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-luukku]");
+      if (b) startJoulu(Number(b.dataset.luukku));
+    });
 
     document.addEventListener("keydown", (e) => {
       if (state.view !== "game" || e.target === el.input || e.target.tagName === "BUTTON") return;
@@ -6320,6 +6537,8 @@
        * kulkee chatissa ja voi katketa matkalla. */
       const haaste = lueHaaste(new URLSearchParams(location.search).get("haaste"));
       if (haaste) await startHaaste(haaste);
+      /* Jaetun tuloksen linkki (?joulu) avaa kalenterin, kun se on auki. */
+      else if (new URLSearchParams(location.search).has("joulu") && jouluAuki()) await avaaJoulu();
       /* Jo pelattu päivä aukeaa etusivulle eikä eilisen kaltaiselle
        * tulossivulle: siellä muut pelimuodot ovat heti tarjolla. */
       else if (store.get(AVAIN.biisi.tulos(todayKey()), null)) { state.mode = "daily"; show("koti"); }

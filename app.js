@@ -4411,7 +4411,12 @@
     if (r.finished) return;
     const guess = state.selected || exactMatch(el.input.value);
     if (!guess) { toast("Valitse biisi listasta."); return; }
-    if (samaBiisi(guess.id, r.song.id)) finishRound(true);
+    /* Kalenterissa sama laulu toisen esittäjän versiona kelpaa: joululaulut
+     * tunnetaan nimeltä, ja samaa laulua voi olla kalenterissa kahtena
+     * levytyksenä (Sydämeeni joulun teen). */
+    const oikein = samaBiisi(guess.id, r.song.id)
+      || (state.mode === "joulu" && guess.keyTitle === r.song.keyTitle);
+    if (oikein) finishRound(true);
     else { addGuess("wrong", guess.label, guess.id); advanceStep(); }
   }
 

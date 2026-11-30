@@ -1,17 +1,24 @@
 #!/usr/bin/env python3
 """Kokoaa joulukalenterin joulu.json valintatyökalun viennistä.
 
-    python3 scripts/tee_joulu.py valinnat.json
+    python3 scripts/tee_joulu.py scripts/joulu-valinnat.json [--kiinnita N]
 
-valinnat.json on joulu-arviointi.html:n Vie valinnat -napin teksti:
-[{id, artisti, nimi, vuosi, taso}, ...]. Esikuuntelu ja kansikuva
-haetaan scripts/joulu-ehdokkaat.json:sta tunnisteella.
+Valinnat ovat joulu-arviointi.html:n Vie valinnat -napin teksti:
+[{id, artisti, nimi, vuosi, taso}, ...]. Uudet valinnat lisätään samaan
+tiedostoon. Esikuuntelu ja kansikuva haetaan scripts/joulu-ehdokkaat.json:sta
+tunnisteella.
 
-Jokaiseen luukkuun tulee yksi biisi jokaiselta tasolta helpoimmasta
-vaikeimpaan, kuten päivän biiseissä. Jos jollakin tasolla on enemmän kuin
-24 biisiä ja toisella vähemmän, ylimääräiset siirretään lähimmälle vajaalle
-tasolle, ja siitä kerrotaan. Järjestys tason sisällä on sekoitettu
-kiinteällä siemenellä, joten sama vienti antaa aina saman kalenterin.
+Jokaiseen luukkuun tulee yksi biisi jokaiselta tasolta, kuten päivän
+biiseissä. Tasoja ei siirrellä: luukkuja tulee niin monta kuin vajaimmalla
+tasolla on biisejä, ja ylijäävät odottavat seuraavaa ajoa.
+
+--kiinnita N pitää nykyisen joulu.json:n N ensimmäistä luukkua ennallaan ja
+kokoaa vain loput. Julkaistut luukut eivät saa muuttua, koska pelaajan
+kesken jäänyt luukku palautetaan biisien tunnisteilla.
+
+Luukkujen kokoonpano haetaan kiinteällä siemenellä niin, että suomalaiset ja
+ulkomaiset biisit jakautuvat tasaisesti eikä samaa artistia ole kahdesti
+samassa luukussa.
 """
 import json
 import random
@@ -25,77 +32,100 @@ OUT = ROOT / "joulu.json"
 LUUKKUJA = 24
 TASOJA = 5
 SIEMEN = 2026
+# Ehdokaslistassa ulkomaiset alkavat tästä hausta.
+ULKOMAISET_ALKAA = "Mariah Carey|All I Want for Christmas Is You"
 
 TURHA = re.compile(
     r"\s*[\(\[][^\)\]]*(remaster|version|edit|feat\.|featuring|live|from |mono|stereo|"
-    r"single|vain elämää|bonus|with |alternate|acoustic)[^\)\]]*[\)\]]",
+    r"single|vain elämää|bonus|with |alternate|acoustic|mix)[^\)\]]*[\)\]]",
     re.I,
 )
+# Nimet joita sääntö ei saa siistiksi.
+NIMET = {
+    203885282: "Varpunen jouluaamuna",
+    203877381: "Joulun kellot",
+    655297450: "Pikku rumpalipoika",
+}
 
 
-def siisti(nimi):
+def siisti(id_, nimi):
+    if id_ in NIMET:
+        return NIMET[id_]
     nimi = TURHA.sub("", nimi)
     nimi = re.sub(r"\s+-\s+.*(remaster|version|edit|live).*$", "", nimi, flags=re.I)
     return nimi.strip()
 
 
-def tasapainota(tasot):
-    """Siirtää ylimääräiset lähimmälle vajaalle tasolle."""
-    for _ in range(LUUKKUJA * TASOJA):
-        yli = [t for t in tasot if len(tasot[t]) > LUUKKUJA]
-        vaja = [t for t in tasot if len(tasot[t]) < LUUKKUJA]
-        if not yli or not vaja:
-            break
-        t = yli[0]
-        kohde = min(vaja, key=lambda v: abs(v - t))
-        # Siirretään se joka on lähimpänä kohdetasoa: helpompaan tasoon
-        # siirrettäessä ensimmäinen, vaikeampaan viimeinen.
-        biisi = tasot[t].pop(0 if kohde < t else -1)
-        print(f"  siirto: {biisi['artist']} – {biisi['title']} tasolta {t} tasolle {kohde}")
-        biisi["tier"] = kohde
-        tasot[kohde].append(biisi)
-
-
 def main():
-    if len(sys.argv) != 2:
+    args = sys.argv[1:]
+    kiinnita = 0
+    if "--kiinnita" in args:
+        i = args.index("--kiinnita")
+        kiinnita = int(args[i + 1])
+        del args[i:i + 2]
+    if len(args) != 1:
         sys.exit(__doc__)
-    valinnat = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
-    ehdokkaat = {}
+    valinnat = json.loads(Path(args[0]).read_text(encoding="utf-8"))
+
+    ehdokkaat, ulkomaiset = {}, set()
+    ulko = False
     for b in json.loads(EHDOKKAAT.read_text(encoding="utf-8")):
+        ulko = ulko or b["haku"] == ULKOMAISET_ALKAA
         for v in b["vaihtoehdot"]:
             ehdokkaat[v["id"]] = v
+            if ulko:
+                ulkomaiset.add(v["id"])
+
+    vanhat = json.loads(OUT.read_text(encoding="utf-8"))["luukut"] if OUT.exists() else []
+    if kiinnita > len(vanhat):
+        sys.exit(f"joulu.json:ssa on vain {len(vanhat)} luukkua")
+    kiinni = vanhat[:kiinnita]
+    kaytetyt = {b["id"] for l in kiinni for b in l}
+
     tasot = {t: [] for t in range(1, TASOJA + 1)}
+    nahty = set()
     for v in valinnat:
         e = ehdokkaat.get(v["id"])
-        if not e or not v.get("taso"):
-            print(f"  ohitettu (ei tasoa tai tietoja): {v}")
+        if not e or not v.get("taso") or v["id"] in kaytetyt or v["id"] in nahty:
             continue
+        nahty.add(v["id"])
         tasot[v["taso"]].append({
             "id": v["id"],
             "artist": e["artisti"],
-            "title": siisti(e["nimi"]),
+            "title": siisti(v["id"], e["nimi"]),
             "year": e["vuosi"],
             "tier": v["taso"],
             "preview": e["esikuuntelu"],
             "art": e["kansi"].replace("100x100bb", "300x300bb"),
         })
-    print("tasoittain ennen:", {t: len(b) for t, b in tasot.items()})
-    tasapainota(tasot)
-    rnd = random.Random(SIEMEN)
     for t in tasot:
         tasot[t].sort(key=lambda b: b["id"])
-        rnd.shuffle(tasot[t])
-    luukut = []
-    for i in range(LUUKKUJA):
-        if all(len(tasot[t]) > i for t in tasot):
-            luukut.append([tasot[t][i] for t in range(1, TASOJA + 1)])
-    nimet = [b["title"].lower() for l in luukut for b in l]
-    tuplat = {n for n in nimet if nimet.count(n) > 1}
-    if tuplat:
-        print("  HUOM: sama nimi kahdesti:", ", ".join(sorted(tuplat)))
+    print("käyttämättä tasoittain:", {t: len(b) for t, b in tasot.items()})
+
+    uusia = min(min(len(b) for b in tasot.values()), LUUKKUJA - len(kiinni))
+    rnd = random.Random(SIEMEN + len(kiinni))
+    paras, paras_hinta = None, None
+    for _ in range(4000):
+        jarj = {t: rnd.sample(b, len(b)) for t, b in tasot.items()}
+        luukut = [[jarj[t][i] for t in range(1, TASOJA + 1)] for i in range(uusia)]
+        ulkoa = [sum(b["id"] in ulkomaiset for b in l) for l in luukut]
+        tuplat = sum(len(l) - len({b["artist"] for b in l}) for l in luukut)
+        hinta = (tuplat, max(ulkoa, default=0) - min(ulkoa, default=0))
+        if paras_hinta is None or hinta < paras_hinta:
+            paras, paras_hinta = luukut, hinta
+    luukut = kiinni + (paras or [])
+
+    for i, l in enumerate(luukut, 1):
+        print(f"  luukku {i:2}: ulkomaisia {sum(b['id'] in ulkomaiset for b in l)}")
     OUT.write_text(json.dumps({"vuosi": 2026, "luukut": luukut}, ensure_ascii=False, indent=1) + "\n",
                    encoding="utf-8")
-    print(f"{OUT.name}: {len(luukut)} luukkua, {sum(len(l) for l in luukut)} biisiä")
+    jaljella = {t: len(b) - uusia for t, b in tasot.items()}
+    print(f"{OUT.name}: {len(luukut)} luukkua ({len(kiinni)} kiinnitetty), "
+          f"ylijäämä tasoittain {jaljella}")
+    puuttuu = LUUKKUJA - len(luukut)
+    if puuttuu:
+        print("täyteen kalenteriin tarvitaan vielä tasoittain:",
+              {t: max(0, puuttuu - n) for t, n in jaljella.items()})
 
 
 if __name__ == "__main__":

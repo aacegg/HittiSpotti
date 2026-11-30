@@ -611,6 +611,53 @@
     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f6/38/f7/f638f73e-f18b-f1df-d0a5-fabc350eb442/mzaf_10229489363841941156.plus.aac.p.m4a",
     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/a4/b5/94/a4b5940d-8776-ac2d-e17b-1fcb47887dc3/886444204491.jpg/300x300bb.jpg"
    }
+  ],
+  [
+   {
+    "id": 1652494617,
+    "artist": "Peter Auty",
+    "title": "Walking in the Air",
+    "year": 1982,
+    "tier": 1,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3b/be/c4/3bbec45d-a82e-1f03-6445-4c69b9dad1c6/mzaf_17575601297143298469.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/29/b5/ed/29b5ed7f-f649-43c3-7149-cc153dcd9ca7/5099707111626.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1434774881,
+    "artist": "Brenda Lee",
+    "title": "Rockin' Around the Christmas Tree",
+    "year": 1991,
+    "tier": 2,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/3e/28/b73e2868-fb6c-be58-f657-92aef0b386f4/mzaf_13641153060979070174.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4e/6f/7b/4e6f7b88-da9c-bdde-8e9d-5bd3bf3c4653/06UMGIM05568.rgb.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 260708619,
+    "artist": "Luciano Pavarotti",
+    "title": "Ave Maria",
+    "year": 2002,
+    "tier": 3,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/6a/07/486a07f7-b790-7a1d-4abd-291206cf3bd4/mzaf_13417170499337863358.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Features/ae/92/88/dj.cmxwernk.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1442609639,
+    "artist": "Lauri Tähkä",
+    "title": "Me käymme joulun viettohon",
+    "year": 2014,
+    "tier": 4,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/93/56/8593566d-6108-ac6a-c465-a67f3fff24b4/mzaf_507741511679092861.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/99/66/36/9966366e-4aba-7fb5-90e8-e68a37ebd415/00602547098191.rgb.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1500977791,
+    "artist": "Pyotr Ilyich Tchaikovsky",
+    "title": "Dance of the Sugar Plum Fairy",
+    "year": 1989,
+    "tier": 5,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/8b/95/748b957e-2464-2102-484a-9ddfdbaa96e1/mzaf_1680771204003781211.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2b/bd/e9/2bbde963-c831-3335-0739-c828a85fb7a0/018736315428_cover.jpg/300x300bb.jpg"
+   }
   ]
  ]
 }

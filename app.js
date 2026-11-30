@@ -897,6 +897,8 @@
     if (name === "stats") renderStats();
     if (name === "koti") renderKoti();
     if (name === "joulu") renderJoulu();
+    el.body.classList.toggle("joulu-tunnelma", name === "joulu"
+      || (state.mode === "joulu" && (name === "game" || name === "results")));
     updateBar();
   }
 
@@ -4072,6 +4074,11 @@
   const LUKKO = '<svg class="luukku-lukko" viewBox="0 0 16 16" aria-hidden="true">'
     + '<path fill-rule="evenodd" d="M4.5 7V5.2a3.5 3.5 0 0 1 7 0V7h.3c.7 0 1.2.5 1.2 1.2v5.1c0 .7-.5 1.2-1.2 1.2H4.2c-.7 0-1.2-.5-1.2-1.2V8.2C3 7.5 3.5 7 4.2 7zm1.8 0h3.4V5.2a1.7 1.7 0 0 0-3.4 0z"/></svg>';
 
+  /* Luukkujen värit: punainen, vihreä ja kulta niin, että samanväriset
+   * osuvat vierekkäin mahdollisimman harvoin sekä puhelimen neljän että
+   * leveän ruudun kuuden sarakkeen ruudukossa. */
+  const LUUKKU_VARIT = "grgkrkrgkrgrgkrkgkrgkgkr";
+
   function renderJoulu() {
     const tanaan = jouluTanaan();
     let pelattu = 0, pisteet = 0;
@@ -4090,7 +4097,7 @@
       const nimi = `Luukku ${n}` + (!auki ? `, aukeaa ${n}.12.`
         : valmis ? `, pelattu, ${fmt(t.score || 0)} pistettä` : kesken ? ", kesken" : "");
       return `<li><button type="button" class="luukku on-${tila}${nyt ? " on-tanaan" : ""}"
-        data-luukku="${n}" aria-label="${nimi}"><span class="luukku-nro">${n}</span>
+        data-vari="${LUUKKU_VARIT[i]}" data-luukku="${n}" aria-label="${nimi}"><span class="luukku-nro">${n}</span>
         <span class="luukku-ala">${ala}</span></button></li>`;
     }).join("");
     const avattu = Array.from({ length: JOULU_LUUKKUJA }, (_, i) => luukkuAuki(i + 1)).filter(Boolean).length;

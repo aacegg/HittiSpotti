@@ -5329,5 +5329,57 @@
     "kansi": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4a/d2/17/4ad21729-63c1-f7ab-dc2e-5f2f49a53105/8BIT0153.jpg/100x100bb.jpg"
    }
   ]
+ },
+ {
+  "haku": "|Walking in the Air",
+  "ulkomainen": true,
+  "vaihtoehdot": [
+   {
+    "id": 1652494617,
+    "nimi": "Walking in the Air",
+    "artisti": "Peter Auty",
+    "vuosi": 1982,
+    "esikuuntelu": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3b/be/c4/3bbec45d-a82e-1f03-6445-4c69b9dad1c6/mzaf_17575601297143298469.plus.aac.p.m4a",
+    "kansi": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/29/b5/ed/29b5ed7f-f649-43c3-7149-cc153dcd9ca7/5099707111626.jpg/100x100bb.jpg"
+   },
+   {
+    "id": 1669932412,
+    "nimi": "Walking In the Air",
+    "artisti": "Nightwish",
+    "vuosi": 1998,
+    "esikuuntelu": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/75/c3/a775c337-944b-4738-0ee9-935dff839d3c/mzaf_9623351694679612967.plus.aac.p.m4a",
+    "kansi": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/f0/37/83f037c1-310d-475d-0fa1-67fbf4918605/5400863125738_cover.jpg/100x100bb.jpg"
+   },
+   {
+    "id": 1669930667,
+    "nimi": "Walking In The Air",
+    "artisti": "Tarja Turunen",
+    "vuosi": 2010,
+    "esikuuntelu": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b5/9f/a5/b59fa59b-f818-83f2-485c-952b7642e7a2/mzaf_11810765666737725784.plus.aac.p.m4a",
+    "kansi": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3f/d4/a7/3fd4a769-bee7-00a5-2052-7810751eba35/5400863123956_cover.jpg/100x100bb.jpg"
+   }
+  ]
+ },
+ {
+  "haku": "|Joulupukin töissä",
+  "ulkomainen": false,
+  "vaihtoehdot": [
+   {
+    "id": 468213055,
+    "nimi": "Joulupukin Töissä",
+    "artisti": "Tuomari Nurmio",
+    "vuosi": 2009,
+    "esikuuntelu": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ed/95/fd/ed95fd38-c3ed-9f6f-cfe7-5c906168d40a/mzaf_16901430609155192229.plus.aac.p.m4a",
+    "kansi": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/4b/f2/ef4bf28b-43df-746f-e63c-aab3ec8a2a3e/mzi.dzfqnabf.jpg/100x100bb.jpg"
+   },
+   {
+    "id": 713055821,
+    "nimi": "Joulupukin Töissä",
+    "artisti": "J. Karjalainen",
+    "vuosi": 2011,
+    "esikuuntelu": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/62/08/65620808-18c8-508f-5076-75a23e548aa5/mzaf_16297511006481115914.plus.aac.p.m4a",
+    "kansi": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/5b/de/ff5bde65-bb5c-7942-aa11-419417975fcd/13UABIM50970.rgb.jpg/100x100bb.jpg"
+   }
+  ]
  }
 ]

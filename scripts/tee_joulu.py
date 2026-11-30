@@ -71,9 +71,10 @@ def main():
     ulko = False
     for b in json.loads(EHDOKKAAT.read_text(encoding="utf-8")):
         ulko = ulko or b["haku"] == ULKOMAISET_ALKAA
+        # Myöhemmin lisätyt ovat listan lopussa ja kertovat itse.
         for v in b["vaihtoehdot"]:
             ehdokkaat[v["id"]] = v
-            if ulko:
+            if b.get("ulkomainen", ulko):
                 ulkomaiset.add(v["id"])
 
     vanhat = json.loads(OUT.read_text(encoding="utf-8"))["luukut"] if OUT.exists() else []

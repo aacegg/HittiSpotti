@@ -752,14 +752,103 @@
     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/5a/0a/85/5a0a859d-6f61-0dd0-3a3d-feea204ea480/mzaf_6366312418626722264.plus.aac.p.m4a",
     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/f1/da/ca/f1daca99-3450-a16c-7d06-c76ceda636dc/825646704910.jpg/300x300bb.jpg"
    }
+  ],
+  [
+   {
+    "id": 1168605125,
+    "artist": "Kirka",
+    "title": "Joulupukki matkaan jo käy",
+    "year": 2014,
+    "tier": 1,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/38/ef/b938efe9-1c17-825a-085c-3d97d862476b/mzaf_5755577385617580650.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/b1/3b/2e/b13b2ec8-310a-ec82-0ddd-5a7f6d05d9f9/cover.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 713055821,
+    "artist": "J. Karjalainen",
+    "title": "Joulupukin Töissä",
+    "year": 2011,
+    "tier": 2,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/62/08/65620808-18c8-508f-5076-75a23e548aa5/mzaf_16297511006481115914.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/5b/de/ff5bde65-bb5c-7942-aa11-419417975fcd/13UABIM50970.rgb.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1485815456,
+    "artist": "Teflon Brothers, Spekti & Petri Nygård",
+    "title": "Tee Mulle Joulu",
+    "year": 2019,
+    "tier": 3,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/33/8b/ae/338bae55-b05b-a30a-6f8b-0e898c0060d8/mzaf_12676009398755093841.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/42/2b/73/422b73ad-47ac-c117-12af-4c2ddbd4846f/19UMGIM98251.rgb.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 655368326,
+    "artist": "Oliver",
+    "title": "Arvaas kuinka tonttu-ukko",
+    "year": 1984,
+    "tier": 4,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5c/17/05/5c1705a6-82ef-f4ba-3d23-65c122afe513/mzaf_16349123988840186376.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/2f/a6/d9/2fa6d9ce-0c6c-6f0b-e1b3-39378153c3a0/825646683734.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1490369895,
+    "artist": "Taylor Swift",
+    "title": "Christmas Tree Farm",
+    "year": 2019,
+    "tier": 5,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/8e/9a/b88e9a9f-f155-cfc7-619a-fc76d13bbb9d/mzaf_3447832727128002030.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ca/55/5a/ca555a0e-c360-26e6-437d-098b0089482a/19UM1IM09492.rgb.jpg/300x300bb.jpg"
+   }
+  ],
+  [
+   {
+    "id": 1052081720,
+    "artist": "maria, Leena, LEA, Jukka, Riitta & Lasse",
+    "title": "Joulu on taas",
+    "year": 1983,
+    "tier": 1,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/e9/4f/36e94fb4-37d5-1347-571a-7f0389f7b686/mzaf_7214341162833315987.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music42/v4/fb/03/d3/fb03d359-601c-a9fd-5055-9240d6836a3c/mzm.odjoiite.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1588136193,
+    "artist": "Suvi Teräsniska",
+    "title": "Sylvian joululaulu",
+    "year": 2020,
+    "tier": 2,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/4a/86/4a4a868f-12b3-01cc-f499-2c9a87f09bf6/mzaf_8106059277503433878.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/21/81/38/2181383e-b318-4ab2-75f3-33a66b172ad9/190296419768.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1444213351,
+    "artist": "Burl Ives",
+    "title": "A Holly Jolly Christmas",
+    "year": 1964,
+    "tier": 3,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/53/90/bf539045-3581-48eb-d97b-5376c2ec284d/mzaf_14324428194122059983.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 574672352,
+    "artist": "Samuli Edelmann",
+    "title": "Joulun Rauhaa",
+    "year": 2012,
+    "tier": 4,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/44/ec/7144ecf5-5cc6-98db-4dc4-b910cb3224d7/mzaf_14613858805887687781.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/fb/05/1b/fb051bc0-822e-79a9-8e9c-8254ba5520a3/825646555208.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1565592907,
+    "artist": "Johanna Kurkela",
+    "title": "Oi joulunajan ihmiset",
+    "year": 2013,
+    "tier": 5,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f7/1a/bb/f71abb6b-49d2-2729-6645-b7479727474f/mzaf_13990416879268823992.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6a/aa/a6/6aaaa67b-604e-c20a-a121-c049d7a59d0a/6430041340270.jpg/300x300bb.jpg"
+   }
   ]
  ],
  "harhautukset": [
-  {
-   "id": 1588136193,
-   "artist": "Suvi Teräsniska",
-   "title": "Sylvian joululaulu"
-  },
   {
    "id": 1565594988,
    "artist": "Juha Tapio",
@@ -771,21 +860,6 @@
    "title": "Tonttu"
   },
   {
-   "id": 574672352,
-   "artist": "Samuli Edelmann",
-   "title": "Joulun Rauhaa"
-  },
-  {
-   "id": 1485815456,
-   "artist": "Teflon Brothers, Spekti & Petri Nygård",
-   "title": "Tee Mulle Joulu"
-  },
-  {
-   "id": 1565592907,
-   "artist": "Johanna Kurkela",
-   "title": "Oi joulunajan ihmiset"
-  },
-  {
    "id": 647775635,
    "artist": "Kipparikvartetti",
    "title": "Tonttujen Jouluyö"
@@ -794,21 +868,6 @@
    "id": 203886030,
    "artist": "Erkki Pohjola & The Tapiola Choir",
    "title": "Hoosianna"
-  },
-  {
-   "id": 1168605125,
-   "artist": "Kirka",
-   "title": "Joulupukki matkaan jo käy"
-  },
-  {
-   "id": 1052081720,
-   "artist": "maria, Leena, LEA, Jukka, Riitta & Lasse",
-   "title": "Joulu on taas"
-  },
-  {
-   "id": 655368326,
-   "artist": "Oliver",
-   "title": "Arvaas kuinka tonttu-ukko"
   },
   {
    "id": 101293310,
@@ -829,11 +888,6 @@
    "id": 1443210201,
    "artist": "Nat \"King\" Cole",
    "title": "The Christmas Song"
-  },
-  {
-   "id": 1444213351,
-   "artist": "Burl Ives",
-   "title": "A Holly Jolly Christmas"
   },
   {
    "id": 200299248,
@@ -934,11 +988,6 @@
    "id": 1440922974,
    "artist": "Thurl Ravenscroft",
    "title": "You're a Mean One Mr. Grinch"
-  },
-  {
-   "id": 1490369895,
-   "artist": "Taylor Swift",
-   "title": "Christmas Tree Farm"
   },
   {
    "id": 1434883151,
@@ -1124,11 +1173,6 @@
    "id": 1440867683,
    "artist": "The Killers",
    "title": "Don't Shoot Me Santa"
-  },
-  {
-   "id": 713055821,
-   "artist": "J. Karjalainen",
-   "title": "Joulupukin Töissä"
   }
  ]
 }

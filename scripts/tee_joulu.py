@@ -57,6 +57,19 @@ def siisti(id_, nimi):
     return nimi.strip()
 
 
+# Ylläpitäjän pyynnöstä Mestari-tason ylimääräiset siirretty vajaille
+# tasoille (7.12.). Tässä eikä vain valintatiedostossa, koska valintatyökalu
+# muistaa vanhat tasot ja seuraava vienti toisi ne takaisin.
+TASOMUUTOKSET = {
+    1159442668: 5,  # Trans-Siberian Orchestra: Christmas Eve / Sarajevo 12/24
+    1565592907: 5,  # Johanna Kurkela: Oi joulunajan ihmiset
+    1490369895: 5,  # Taylor Swift: Christmas Tree Farm
+    1444213351: 3,  # Burl Ives: A Holly Jolly Christmas
+    1565594988: 3,  # Juha Tapio: Kun joulu on
+    1485815456: 3,  # Teflon Brothers: Tee mulle joulu
+}
+
+
 def avain(nimi):
     return re.sub(r"[^0-9a-zåäö]", "", nimi.lower())
 
@@ -96,6 +109,9 @@ def main():
     if len(args) != 1:
         sys.exit(__doc__)
     valinnat = json.loads(Path(args[0]).read_text(encoding="utf-8"))
+    for v in valinnat:
+        if v["id"] in TASOMUUTOKSET:
+            v["taso"] = TASOMUUTOKSET[v["id"]]
 
     ehdokkaat, ulkomaiset = {}, set()
     ulko = False

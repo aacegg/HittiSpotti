@@ -5403,5 +5403,27 @@
     "kansi": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/5f/91/9c/5f919c6d-be53-08f3-816d-952eb56bdba4/05099951786755.jpg/100x100bb.jpg"
    }
   ]
+ },
+ {
+  "haku": "|Jouluksi mummolaan",
+  "ulkomainen": false,
+  "vaihtoehdot": [
+   {
+    "id": 1443074292,
+    "nimi": "Jouluksi mummolaan",
+    "artisti": "Leevi and the Leavings",
+    "vuosi": 1990,
+    "esikuuntelu": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/e0/cf/8fe0cf6e-4c20-2a66-73e6-7cf0b44676ae/mzaf_5918071392348094156.plus.aac.p.m4a",
+    "kansi": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/73/29/00/7329008b-601e-6b0d-dd71-1c07c3d17aed/06417734230360.rgb.jpg/100x100bb.jpg"
+   },
+   {
+    "id": 1485580341,
+    "nimi": "Jouluksi mummolaan (Vain elämää joulu)",
+    "artisti": "Vesala",
+    "vuosi": 2019,
+    "esikuuntelu": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/99/3a/37993a01-c4a2-1292-2369-730ecdf7a7f0/mzaf_13225536014793904765.plus.aac.p.m4a",
+    "kansi": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ba/cd/5f/bacd5f31-401c-cf60-9dd7-1792b5105863/190295316150.jpg/100x100bb.jpg"
+   }
+  ]
  }
 ]

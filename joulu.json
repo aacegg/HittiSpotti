@@ -658,6 +658,100 @@
     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/8b/95/748b957e-2464-2102-484a-9ddfdbaa96e1/mzaf_1680771204003781211.plus.aac.p.m4a",
     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2b/bd/e9/2bbde963-c831-3335-0739-c828a85fb7a0/018736315428_cover.jpg/300x300bb.jpg"
    }
+  ],
+  [
+   {
+    "id": 716168392,
+    "artist": "Juice Leskinen",
+    "title": "Sika",
+    "year": 2006,
+    "tier": 1,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/50/1f/0e501f5c-680c-2c80-ae9b-4d7be238000d/mzaf_9297937253984910613.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/ac/5b/3d/ac5b3de0-fef9-33ca-e820-b0aced291387/05099951710453.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1049529730,
+    "artist": "John Williams",
+    "title": "Carol of the Bells",
+    "year": 1990,
+    "tier": 2,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/fd/62/d7fd62ef-0305-5392-94aa-61ae99c42a8f/mzaf_12756192223055445254.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/01/3b/9c013b6d-a316-3119-a94a-c2ef2fbfbefa/886445465518.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1443074292,
+    "artist": "Leevi and the Leavings",
+    "title": "Jouluksi mummolaan",
+    "year": 1990,
+    "tier": 3,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/e0/cf/8fe0cf6e-4c20-2a66-73e6-7cf0b44676ae/mzaf_5918071392348094156.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/73/29/00/7329008b-601e-6b0d-dd71-1c07c3d17aed/06417734230360.rgb.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1445727187,
+    "artist": "Mariah Carey",
+    "title": "Oh Santa!",
+    "year": 1994,
+    "tier": 4,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/c4/8c/3fc48cbc-a6a4-d6ba-2b3e-656be66c689e/mzaf_13435429238324106862.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/14/7f/27147f3a-2d17-1ff0-071a-9e085522d34b/10UMGIM27509.rgb.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 266128857,
+    "artist": "Petri Laaksonen",
+    "title": "Joulun Suuri Salaisuus",
+    "year": 1994,
+    "tier": 5,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c3/8f/f6/c38ff6f7-a447-8cec-5c4d-7ebdd45232cc/mzaf_16014939048067621887.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/e2/b2/85/mzi.wfttnctq.jpg/300x300bb.jpg"
+   }
+  ],
+  [
+   {
+    "id": 933859606,
+    "artist": "Joulupukki & Lapset",
+    "title": "Joulupukki, Joulupukki",
+    "year": 1983,
+    "tier": 1,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8d/33/73/8d3373b7-52c1-5585-6103-ea91f90a516e/mzaf_9674770801650663945.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/55/fa/8c/55fa8cce-8083-70db-11f9-56abbcaaa784/mzm.mnztyjno.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1443399276,
+    "artist": "Club for Five",
+    "title": "Rekiretki",
+    "year": 2007,
+    "tier": 2,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/3c/89/0d3c89e5-65da-3911-bd4d-5878ac233159/mzaf_9872778814575318733.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fb/b9/45/fbb94595-654a-6623-8e0f-36faf592671b/00602517466333.rgb.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 676288368,
+    "artist": "Elvis Presley",
+    "title": "Blue Christmas",
+    "year": 1957,
+    "tier": 3,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/54/19/10541911-f19c-7899-645c-31348dfd80d9/mzaf_2375400625891998116.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/04/02/e0040287-bd23-a030-693b-c48d146de930/886444095303.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1049043307,
+    "artist": "Pentatonix",
+    "title": "Mary, Did You Know?",
+    "year": 2014,
+    "tier": 4,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/50/88/bc5088e6-da47-4161-8088-86056eb30d24/mzaf_13561273978234918118.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/44/85/cc/4485cc53-2ad8-c1cd-c6bc-d3e302e964ca/886445528350.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 655094916,
+    "artist": "Jukka Kuoppamäki & Taika",
+    "title": "Jouluenkeli",
+    "year": 1997,
+    "tier": 5,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/5a/0a/85/5a0a859d-6f61-0dd0-3a3d-feea204ea480/mzaf_6366312418626722264.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/f1/da/ca/f1daca99-3450-a16c-7d06-c76ceda636dc/825646704910.jpg/300x300bb.jpg"
+   }
   ]
  ],
  "harhautukset": [
@@ -687,16 +781,6 @@
    "title": "Tee Mulle Joulu"
   },
   {
-   "id": 266128857,
-   "artist": "Petri Laaksonen",
-   "title": "Joulun Suuri Salaisuus"
-  },
-  {
-   "id": 730485984,
-   "artist": "Club for Five",
-   "title": "Jouluenkeli"
-  },
-  {
    "id": 1565592907,
    "artist": "Johanna Kurkela",
    "title": "Oi joulunajan ihmiset"
@@ -722,19 +806,9 @@
    "title": "Joulu on taas"
   },
   {
-   "id": 933859606,
-   "artist": "Joulupukki & Lapset",
-   "title": "Joulupukki, Joulupukki"
-  },
-  {
-   "id": 1176509384,
-   "artist": "Eino Grön",
-   "title": "Rekiretki"
-  },
-  {
-   "id": 683869109,
-   "artist": "Lauluryhmä Nekut",
-   "title": "Arvaas, kuinka tonttu-ukko"
+   "id": 655368326,
+   "artist": "Oliver",
+   "title": "Arvaas kuinka tonttu-ukko"
   },
   {
    "id": 101293310,
@@ -745,11 +819,6 @@
    "id": 1440953990,
    "artist": "Paul McCartney",
    "title": "Wonderful Christmastime"
-  },
-  {
-   "id": 676288368,
-   "artist": "Elvis Presley",
-   "title": "Blue Christmas"
   },
   {
    "id": 1440830243,
@@ -827,11 +896,6 @@
    "title": "Santa Claus Is Comin' to Town"
   },
   {
-   "id": 1049043307,
-   "artist": "Pentatonix",
-   "title": "Mary, Did You Know?"
-  },
-  {
    "id": 267122041,
    "artist": "Boney M.",
    "title": "Mary's Boy Child / Oh My Lord"
@@ -870,11 +934,6 @@
    "id": 1440922974,
    "artist": "Thurl Ravenscroft",
    "title": "You're a Mean One Mr. Grinch"
-  },
-  {
-   "id": 1445727187,
-   "artist": "Mariah Carey",
-   "title": "Oh Santa!"
   },
   {
    "id": 1490369895,
@@ -997,11 +1056,6 @@
    "title": "Happy Holiday / The Holiday Season"
   },
   {
-   "id": 1049529730,
-   "artist": "John Williams",
-   "title": "Carol of the Bells"
-  },
-  {
    "id": 1440949308,
    "artist": "Vince Guaraldi Trio",
    "title": "Christmas Time Is Here"
@@ -1075,16 +1129,6 @@
    "id": 713055821,
    "artist": "J. Karjalainen",
    "title": "Joulupukin Töissä"
-  },
-  {
-   "id": 716168392,
-   "artist": "Juice Leskinen",
-   "title": "Sika"
-  },
-  {
-   "id": 1443074292,
-   "artist": "Leevi and the Leavings",
-   "title": "Jouluksi mummolaan"
   }
  ]
 }

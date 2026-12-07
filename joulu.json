@@ -846,6 +846,100 @@
     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f7/1a/bb/f71abb6b-49d2-2729-6645-b7479727474f/mzaf_13990416879268823992.plus.aac.p.m4a",
     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6a/aa/a6/6aaaa67b-604e-c20a-a121-c049d7a59d0a/6430041340270.jpg/300x300bb.jpg"
    }
+  ],
+  [
+   {
+    "id": 337563647,
+    "artist": "Suvi Teräsniska",
+    "title": "Tonttu",
+    "year": 2009,
+    "tier": 1,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ec/d2/01/ecd2017b-ba21-ca2d-3c00-79d4a709be8e/mzaf_11338251888566592038.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/5a/80/bb/mzi.zfcoftgh.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1440830243,
+    "artist": "Dean Martin",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "year": 1959,
+    "tier": 2,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/71/7f/9b717f87-132f-4430-df30-ed110e362a60/mzaf_16398154185544131298.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1440098016,
+    "artist": "Sia",
+    "title": "Candy Cane Lane",
+    "year": 2017,
+    "tier": 3,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/58/71/8c587186-9ca1-9049-90f0-32833c80162c/mzaf_4893583204600383934.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1443073915,
+    "artist": "Leevi and the Leavings",
+    "title": "Joulukertomus",
+    "year": 1990,
+    "tier": 4,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/cb/39/8fcb3961-23e7-880c-7c14-9dce8404836c/mzaf_16208344298165347648.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/73/29/00/7329008b-601e-6b0d-dd71-1c07c3d17aed/06417734230360.rgb.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1159442668,
+    "artist": "Trans-Siberian Orchestra",
+    "title": "Christmas Eve / Sarajevo 12/24",
+    "year": 2016,
+    "tier": 5,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/08/6a/fd/086afd81-23a0-879c-06ea-cdc83199528b/mzaf_4888953047152572439.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/60/13/95/60139550-3e79-aee7-5eaa-7cbae49fd96e/603497872008.jpg/300x300bb.jpg"
+   }
+  ],
+  [
+   {
+    "id": 647775635,
+    "artist": "Kipparikvartetti",
+    "title": "Tonttujen Jouluyö",
+    "year": 2003,
+    "tier": 1,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/68/08/b7/6808b7ea-9d4f-dfba-5d92-e9a591915bf0/mzaf_16105673542329551699.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b8/b6/54/b8b654ce-3ab3-de82-b855-3b46105a5fbe/5050466902122.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 1831874369,
+    "artist": "Michael Bublé",
+    "title": "Winter Wonderland",
+    "year": 2011,
+    "tier": 2,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/7f/47/b67f47f4-2a8f-317c-d875-e8a3ce570031/mzaf_2861338496925949097.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 336037273,
+    "artist": "The Ronettes",
+    "title": "Frosty the Snowman",
+    "year": 1963,
+    "tier": 3,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/96/39/0e9639b5-4097-6b28-1757-4ba7b367fca9/mzaf_3906434496914908091.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 932452276,
+    "artist": "Suvi Teräsniska",
+    "title": "Joululaulu (Hiljaa leijaa maahan hiutaleet)",
+    "year": 2014,
+    "tier": 4,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/6a/7d/4d6a7d46-8d59-fa31-0c1d-e3a7f70fa509/mzaf_13001847591886150594.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/20/43/09/204309d9-af9a-fec6-8f68-e8c45ceb3fd9/825646184903.jpg/300x300bb.jpg"
+   },
+   {
+    "id": 574051555,
+    "artist": "AC/DC",
+    "title": "Mistress for Christmas",
+    "year": 1990,
+    "tier": 5,
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/1e/f1/c71ef1bc-6556-0827-97ba-1a43f52452dc/mzaf_657675924231662615.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/fc/c2/f8/fcc2f850-1d81-7440-c0a0-de7fcef1e911/dj.rrgizfic.jpg/300x300bb.jpg"
+   }
   ]
  ],
  "harhautukset": [
@@ -853,16 +947,6 @@
    "id": 1565594988,
    "artist": "Juha Tapio",
    "title": "Kun joulu on"
-  },
-  {
-   "id": 337563647,
-   "artist": "Suvi Teräsniska",
-   "title": "Tonttu"
-  },
-  {
-   "id": 647775635,
-   "artist": "Kipparikvartetti",
-   "title": "Tonttujen Jouluyö"
   },
   {
    "id": 203886030,
@@ -878,11 +962,6 @@
    "id": 1440953990,
    "artist": "Paul McCartney",
    "title": "Wonderful Christmastime"
-  },
-  {
-   "id": 1440830243,
-   "artist": "Dean Martin",
-   "title": "Let It Snow! Let It Snow! Let It Snow!"
   },
   {
    "id": 1443210201,
@@ -905,11 +984,6 @@
    "title": "Sleigh Ride"
   },
   {
-   "id": 336037273,
-   "artist": "The Ronettes",
-   "title": "Frosty the Snowman"
-  },
-  {
    "id": 1742830149,
    "artist": "Eartha Kitt",
    "title": "Santa Baby"
@@ -918,11 +992,6 @@
    "id": 1537216368,
    "artist": "Kelly Clarkson",
    "title": "Underneath the Tree"
-  },
-  {
-   "id": 1440098016,
-   "artist": "Sia",
-   "title": "Candy Cane Lane"
   },
   {
    "id": 1597450885,
@@ -1080,11 +1149,6 @@
    "title": "(There's No Place Like) Home for the Holidays"
   },
   {
-   "id": 336037298,
-   "artist": "Darlene Love",
-   "title": "Winter Wonderland"
-  },
-  {
    "id": 724323296,
    "artist": "Dean Martin",
    "title": "Baby, It's Cold Outside"
@@ -1115,11 +1179,6 @@
    "title": "Linus and Lucy"
   },
   {
-   "id": 1159442668,
-   "artist": "Trans-Siberian Orchestra",
-   "title": "Christmas Eve / Sarajevo 12/24"
-  },
-  {
    "id": 1587240124,
    "artist": "*NSYNC",
    "title": "Merry Christmas, Happy Holidays"
@@ -1133,11 +1192,6 @@
    "id": 1586765591,
    "artist": "Sabaton",
    "title": "Christmas Truce"
-  },
-  {
-   "id": 574051555,
-   "artist": "AC/DC",
-   "title": "Mistress for Christmas"
   },
   {
    "id": 1485796558,
@@ -1173,16 +1227,6 @@
    "id": 1440867683,
    "artist": "The Killers",
    "title": "Don't Shoot Me Santa"
-  },
-  {
-   "id": 932452276,
-   "artist": "Suvi Teräsniska",
-   "title": "Joululaulu (Hiljaa leijaa maahan hiutaleet)"
-  },
-  {
-   "id": 1443073915,
-   "artist": "Leevi and the Leavings",
-   "title": "Joulukertomus"
   },
   {
    "id": 1177057321,

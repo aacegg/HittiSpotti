@@ -6638,6 +6638,21 @@
       latausOdottaa = true;
       return;
     }
+    /* Silmukkavahti. Pelaaja iPhonen Chromella kertoi sivun latautuvan
+     * uudestaan ja uudestaan niin, ettei peliin päässyt käsiksi, mutta
+     * yksityisessä ikkunassa kaikki toimi. Se sopii tilanteeseen, jossa
+     * selain asentaa service workerin joka latauksella uudestaan: ohjaus
+     * vaihtuu, controllerchange lataa sivun, ja sama toistuu. Tämä on
+     * ainoa kohta, josta peli itse lataa sivun, joten tässä se myös
+     * katkaistaan: toista latausta ei tehdä minuutin sisällä edellisestä.
+     * Vanha versio jää silloin auki seuraavaan avaukseen asti, ja se on
+     * paljon parempi kuin peli johon ei pääse. */
+    try {
+      const nyt = Date.now();
+      const edellinen = Number(sessionStorage.getItem("hittispotti:lataus")) || 0;
+      if (nyt - edellinen < 60000) { latausOdottaa = false; return; }
+      sessionStorage.setItem("hittispotti:lataus", String(nyt));
+    } catch { /* ilman istuntomuistia ladataan kuten ennenkin */ }
     location.reload();
   }
 

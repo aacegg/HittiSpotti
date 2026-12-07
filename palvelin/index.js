@@ -21,7 +21,34 @@ const SALLITUT = ["https://hittispotti.fi", "https://www.hittispotti.fi"];
  * voi kokeilla ennen julkaisua. Testisivun haasteet ovat omia koodejaan,
  * joten ne eivät sekoitu kenenkään oikeaan haasteeseen. Tilastoihin
  * testisivu ei pääse. */
-const HAASTE_SALLITUT = [...SALLITUT, "https://hittispotti-testi.hittispotti.workers.dev"];
+const TESTISIVU = "https://hittispotti-testi.hittispotti.workers.dev";
+const HAASTE_SALLITUT = [...SALLITUT, TESTISIVU];
+
+/* Joulukalenterin sijoitus. Luukkuja 24, luukusta enintään 6000 pistettä.
+ * Testisivun tulokset tallentuvat omaksi vuodekseen, jotta kokeilut eivät
+ * sekoitu pelaajien sijoitukseen. */
+const JOULU_VUOSI = 2026;
+const JOULU_TESTI = 9026;
+const JOULU_KORI = 100;
+const JOULU_LOPPU = Date.UTC(2027, 0, 8);
+const JOULU_POISTO = Date.UTC(2027, 2, 7);
+
+function jouluTulokset(k) {
+  if (!k || typeof k.pelaaja !== "string" || !/^[0-9a-z]{16,32}$/.test(k.pelaaja)) return null;
+  if (!Array.isArray(k.tulokset) || !k.tulokset.length || k.tulokset.length > 24) return null;
+  const nyt = Date.now();
+  if (nyt > JOULU_LOPPU) return null;
+  const nahty = new Set();
+  for (const r of k.tulokset) {
+    if (!r || !Number.isInteger(r.l) || r.l < 1 || r.l > 24 || nahty.has(r.l)) return null;
+    if (!Number.isInteger(r.p) || r.p < 0 || r.p > MAKSIMI) return null;
+    /* Luukku kelpaa vasta kun se on auki. Suomessa luukku aukeaa jo 22 UTC
+     * edellisenä päivänä, ja kolmen tunnin vara kattaa sen. */
+    if (Date.UTC(JOULU_VUOSI, 11, r.l) - nyt > 3 * 3600 * 1000) return null;
+    nahty.add(r.l);
+  }
+  return k.tulokset;
+}
 
 /* Kaverihaasteen tulos. Koodi samassa muodossa kuin pelin haastelinkissä
  * (siemen-kierrokset-vuosikymmenet[-versio], base36). Pisteiden yläraja
@@ -123,7 +150,7 @@ function vastaus(body, status, origin, tyyppi = "application/json") {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
-    const sallitut = url.pathname === "/haaste" ? HAASTE_SALLITUT : SALLITUT;
+    const sallitut = url.pathname === "/haaste" || url.pathname === "/joulu" ? HAASTE_SALLITUT : SALLITUT;
     const origin = sallitut.includes(req.headers.get("origin")) ? req.headers.get("origin") : null;
 
     if (req.method === "OPTIONS") {
@@ -384,6 +411,77 @@ export default {
       return vastaus(JSON.stringify(await haasteTaulu(env, k.koodi, k.pelaaja)), 200, origin);
     }
 
+    /* ---- Joulukalenterin sijoitus ----
+     *
+     * Peli lähettää pelatut luukut ja niiden pisteet, ja palvelin pitää
+     * pelaajakohtaista summaa. Nimiä ei ole: pelaaja näkee vain oman
+     * sijoituksensa. Jo lähetetty luukku ei muutu, eli uusinta ei paranna
+     * tulosta. Vain pelin omasta osoitteesta, koska muualta tuleva pyyntö
+     * olisi vain sijoituksen sotkemista. */
+    if (req.method === "POST" && url.pathname === "/joulu") {
+      if (!origin) return vastaus('{"virhe":"ei sallittu"}', 403, origin);
+      const teksti = await req.text();
+      if (teksti.length > 2000) return vastaus('{"virhe":"liian iso"}', 413, origin);
+      let k;
+      try { k = JSON.parse(teksti); } catch { return vastaus('{"virhe":"ei JSONia"}', 400, origin); }
+      const tulokset = jouluTulokset(k);
+      if (!tulokset) return vastaus('{"virhe":"kelpaamaton tulos"}', 400, origin);
+      const vuosi = origin === TESTISIVU ? JOULU_TESTI : JOULU_VUOSI;
+
+      const vanha = await env.DB.prepare(
+        "SELECT summa, luukut FROM joulu_pelaaja WHERE vuosi = ?1 AND pelaaja = ?2")
+        .bind(vuosi, k.pelaaja).first();
+      let summa = vanha ? vanha.summa : 0;
+      let luukut = vanha ? vanha.luukut : 0;
+      for (const r of tulokset) {
+        const bitti = 1 << (r.l - 1);
+        if (luukut & bitti) continue;
+        luukut |= bitti;
+        summa += r.p;
+      }
+      if (vanha && luukut === vanha.luukut) return vastaus(JSON.stringify({ ok: true, summa }), 200, origin);
+
+      const lauseet = [env.DB.prepare(`
+        INSERT INTO joulu_pelaaja (vuosi, pelaaja, summa, luukut, aika) VALUES (?1, ?2, ?3, ?4, ?5)
+        ON CONFLICT(vuosi, pelaaja) DO UPDATE SET
+          summa = excluded.summa, luukut = excluded.luukut, aika = excluded.aika`)
+        .bind(vuosi, k.pelaaja, summa, luukut, Date.now())];
+      const uusiKori = Math.floor(summa / JOULU_KORI);
+      const vanhaKori = vanha ? Math.floor(vanha.summa / JOULU_KORI) : null;
+      if (vanhaKori !== uusiKori) {
+        if (vanhaKori !== null) {
+          lauseet.push(env.DB.prepare(
+            "UPDATE joulu_kori SET n = n - 1 WHERE vuosi = ?1 AND kori = ?2 AND n > 0").bind(vuosi, vanhaKori));
+        }
+        lauseet.push(env.DB.prepare(`
+          INSERT INTO joulu_kori (vuosi, kori, n) VALUES (?1, ?2, 1)
+          ON CONFLICT(vuosi, kori) DO UPDATE SET n = joulu_kori.n + 1`).bind(vuosi, uusiKori));
+      }
+      await env.DB.batch(lauseet);
+      return vastaus(JSON.stringify({ ok: true, summa }), 200, origin);
+    }
+
+    /* Pistejakauma: montako pelaajaa kullakin sadan pisteen välillä. Sama
+     * kaikille, joten se on reunavälimuistissa minuutin ja D1:tä luetaan
+     * kerran minuutissa eikä kerran pelaajaa kohti. Peli laskee oman
+     * sijoituksensa tästä ja omista pisteistään. */
+    if (req.method === "GET" && url.pathname === "/joulu") {
+      const vuosi = origin === TESTISIVU ? JOULU_TESTI : JOULU_VUOSI;
+      const avain = new Request(url.origin + "/joulu?v=" + vuosi + "&o=" + encodeURIComponent(origin || "-"));
+      const valimuisti = caches.default;
+      const osuma = await valimuisti.match(avain);
+      if (osuma) return osuma;
+      const { results } = await env.DB.prepare(
+        "SELECT kori, n FROM joulu_kori WHERE vuosi = ?1 AND n > 0").bind(vuosi).all();
+      const k = (results || []).map((r) => [r.kori, r.n]);
+      const vast = vastaus(JSON.stringify({
+        koko: JOULU_KORI, n: k.reduce((s, r) => s + r[1], 0), k,
+      }), 200, origin);
+      vast.headers.set("cache-control", "public, max-age=60");
+      ctx.waitUntil(valimuisti.put(avain, vast.clone()));
+      return vast;
+    }
+
     if (req.method === "GET" && url.pathname === "/haaste") {
       const koodi = url.searchParams.get("k") || "";
       const pelaaja = url.searchParams.get("p") || "";
@@ -513,5 +611,16 @@ export default {
     }
 
     return vastaus('{"virhe":"ei löydy"}', 404, origin);
+  },
+
+  /* Kerran vuorokaudessa (wrangler.toml, [triggers]). Joulukalenterin
+   * pelaajarivit poistetaan, kun kalenteri on ollut kiinni kaksi kuukautta,
+   * kuten tietosuojaselosteessa luvataan. */
+  async scheduled(event, env) {
+    if (Date.now() < JOULU_POISTO) return;
+    await env.DB.batch([
+      env.DB.prepare("DELETE FROM joulu_pelaaja WHERE vuosi IN (?1, ?2)").bind(JOULU_VUOSI, JOULU_TESTI),
+      env.DB.prepare("DELETE FROM joulu_kori WHERE vuosi IN (?1, ?2)").bind(JOULU_VUOSI, JOULU_TESTI),
+    ]);
   },
 };

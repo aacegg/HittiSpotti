@@ -57,6 +57,35 @@ def siisti(id_, nimi):
     return nimi.strip()
 
 
+def avain(nimi):
+    return re.sub(r"[^0-9a-zåäö]", "", nimi.lower())
+
+
+def tee_harhautukset(haut, valinnat, luukut):
+    """Hakulistan täytteeksi kaikki ehdokkaat, jotka eivät ole luukuissa.
+
+    Ilman näitä kalenterin hakulistassa olisi vain kalenterin omat biisit,
+    ja pelaaja voisi päätellä vastauksen siitä, että hakuun osuu vain yksi
+    biisi. Harhautuksia ei voi saada vastaukseksi. Valittu mutta vielä
+    luukuttomasta biisistä käytetään valittua versiota, muuten haun
+    ensimmäistä. Luukkujen kanssa samanniminen jää pois, koska kalenteri
+    hyväksyy saman laulun minkä tahansa levytyksen oikeaksi."""
+    valitut = {v["id"] for v in valinnat}
+    otsikot = {avain(b["title"]) for l in luukut for b in l}
+    ulos = []
+    for h in haut:
+        vaiht = h["vaihtoehdot"]
+        if not vaiht:
+            continue
+        v = next((x for x in vaiht if x["id"] in valitut), vaiht[0])
+        nimi = siisti(v["id"], v["nimi"])
+        if avain(nimi) in otsikot:
+            continue
+        otsikot.add(avain(nimi))
+        ulos.append({"id": v["id"], "artist": v["artisti"], "title": nimi})
+    return ulos
+
+
 def main():
     args = sys.argv[1:]
     kiinnita = 0
@@ -70,7 +99,8 @@ def main():
 
     ehdokkaat, ulkomaiset = {}, set()
     ulko = False
-    for b in json.loads(EHDOKKAAT.read_text(encoding="utf-8")):
+    haut = json.loads(EHDOKKAAT.read_text(encoding="utf-8"))
+    for b in haut:
         ulko = ulko or b["haku"] == ULKOMAISET_ALKAA
         # Myöhemmin lisätyt ovat listan lopussa ja kertovat itse.
         for v in b["vaihtoehdot"]:
@@ -119,7 +149,10 @@ def main():
 
     for i, l in enumerate(luukut, 1):
         print(f"  luukku {i:2}: ulkomaisia {sum(b['id'] in ulkomaiset for b in l)}")
-    OUT.write_text(json.dumps({"vuosi": 2026, "luukut": luukut}, ensure_ascii=False, indent=1) + "\n",
+    harhautukset = tee_harhautukset(haut, valinnat, luukut)
+    print(f"harhautuksia hakuun: {len(harhautukset)}")
+    OUT.write_text(json.dumps({"vuosi": 2026, "luukut": luukut, "harhautukset": harhautukset},
+                              ensure_ascii=False, indent=1) + "\n",
                    encoding="utf-8")
     jaljella = {t: len(b) - uusia for t, b in tasot.items()}
     print(f"{OUT.name}: {len(luukut)} luukkua ({len(kiinni)} kiinnitetty), "

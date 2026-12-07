@@ -3127,6 +3127,7 @@ body[data-mode="free"] .rajausrivi:hover { border-color: var(--text); }
   line-height: 1.1;
 }
 .joulu-tila { margin: var(--s2) 0 var(--s5); color: var(--muted); font-size: var(--f3); line-height: 1.45; }
+.joulu-sija { margin: calc(-1 * var(--s3)) 0 var(--s5); font-family: var(--display); font-size: var(--f5); font-weight: 700; }
 .luukut {
   display: grid;
   grid-template-columns: repeat(4, 1fr);

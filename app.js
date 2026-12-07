@@ -560,6 +560,7 @@
     navJouluNote: $("#nav-joulu-note"),
     luukut: $("#luukut"),
     jouluTila: $("#joulu-tila"),
+    jouluSija: $("#joulu-sija"),
     kotiDailyNappi: $("#koti-daily-nappi"),
     kotiArtisti: $("#koti-artisti"),
     ladder: $("#ladder"),
@@ -896,7 +897,7 @@
     window.scrollTo({ top: 0 });
     if (name === "stats") renderStats();
     if (name === "koti") renderKoti();
-    if (name === "joulu") renderJoulu();
+    if (name === "joulu") { renderJoulu(); paivitaJouluSija(); }
     el.body.classList.toggle("joulu-tunnelma", name === "joulu"
       || (state.mode === "joulu" && (name === "game" || name === "results")));
     updateBar();
@@ -4020,7 +4021,7 @@
    * muuttaa päivän biisien arvontaa. Kalenteri on auki loppiaiseen asti, ja
    * jo avatut luukut voi pelata milloin vain sen aikana. Tulevat luukut ovat
    * lukossa. */
-  const JOULU = "joulu.json?k=1";
+  const JOULU = "joulu.json?k=2";
   const JOULU_VUOSI = 2026;
   const JOULU_ALKU = `${JOULU_VUOSI}-12-01`;
   const JOULU_LOPPU = `${JOULU_VUOSI + 1}-01-06`;
@@ -4048,7 +4049,11 @@
         .then((r) => (r.ok ? r.json() : Promise.reject(new Error("joulu.json " + r.status))))
         .then((d) => {
           joulu.luukut = (d.luukut || []).map((l) => l.map((s) => hakuAvaimet({ ...s })));
-          joulu.haku = joulu.luukut.flat();
+          /* Harhautukset ovat vain hakulistassa: muita joulubiisejä, joita
+           * ei voi saada vastaukseksi. Ilman niitä hakuun osui usein vain
+           * yksi biisi, ja vastauksen saattoi päätellä siitä. */
+          const harhautukset = (d.harhautukset || []).map((s) => hakuAvaimet({ ...s, tier: 3 }));
+          joulu.haku = joulu.luukut.flat().concat(harhautukset);
         })
         .catch((err) => { joulu.lataus = null; throw err; });
     }
@@ -4156,6 +4161,84 @@
     const ennen = store.get(luukkuAvain(joulu.luukku), null);
     persistJoulu(true);
     if (!(ennen && ennen.valmis)) track("joulu-valmis");
+    lahetaJoulu();
+  }
+
+  /* ---------- Joulukalenterin sijoitus ----------
+   *
+   * Pelatut luukut lähtevät palvelimelle nimettöminä: laitteelle arvottu
+   * tunniste (sama kuin kaverihaasteessa) ja luukkujen pisteet. Palvelin
+   * palauttaa vain pistejakauman, josta peli laskee oman sijoituksensa.
+   * Muiden pelaajien tietoja ei näy kenellekään. Lähetetty luukku ei
+   * muutu palvelimella, joten uusinta ei paranna sijoitusta. Pelaajan
+   * kieltäessä tilastot (dataLupa) mitään ei lähetetä eikä sijoitusta
+   * näytetä. */
+  const jouluSijaKaytossa = () => !!HAASTE_PALVELIN && !PAIKALLINEN && dataLupa();
+  const jouluLahetetty = () => `joulu:${JOULU_VUOSI}:lahetetty`;
+
+  async function lahetaJoulu() {
+    if (!jouluSijaKaytossa()) return false;
+    const lahetetty = store.get(jouluLahetetty(), 0) || 0;
+    const tulokset = [];
+    for (let n = 1; n <= JOULU_LUUKKUJA; n++) {
+      const t = store.get(luukkuAvain(n), null);
+      if (t && t.valmis && luukkuAuki(n) && !(lahetetty & (1 << (n - 1)))) {
+        tulokset.push({ l: n, p: t.score || 0 });
+      }
+    }
+    if (!tulokset.length) return true;
+    try {
+      const v = await fetch(`${HAASTE_PALVELIN}/joulu`, {
+        method: "POST",
+        body: JSON.stringify({ pelaaja: haastePelaaja(), tulokset }),
+        headers: { "content-type": "text/plain" },
+      });
+      if (!v.ok) return false;
+      store.set(jouluLahetetty(), tulokset.reduce((b, r) => b | (1 << (r.l - 1)), lahetetty));
+      return true;
+    } catch { return false; }
+  }
+
+  /* Sijoitus jakaumasta: pelaajat ylemmissä koreissa ovat edellä, ja oman
+   * korin muiden oletetaan jakautuvan tasaisesti sen sisällä. Koko on sata
+   * pistettä, joten arvio on lähes aina tarkka. */
+  function jouluSija(d, oma) {
+    if (!d || !Array.isArray(d.k) || !d.n) return null;
+    const koko = d.koko || 100;
+    const omaKori = Math.floor(oma / koko);
+    let edella = 0;
+    for (const [kori, n] of d.k) {
+      if (kori > omaKori) edella += n;
+      else if (kori === omaKori) edella += Math.max(0, n - 1) * (1 - (oma - kori * koko + 0.5) / koko);
+    }
+    const sija = 1 + Math.round(edella);
+    return { sija, n: Math.max(d.n, sija) };
+  }
+
+  let jouluSijaVuoro = 0;
+  async function paivitaJouluSija() {
+    const vuoro = ++jouluSijaVuoro;
+    el.jouluSija.hidden = true;
+    if (!jouluSijaKaytossa()) return;
+    let oma = 0, pelattu = 0;
+    for (let n = 1; n <= JOULU_LUUKKUJA; n++) {
+      const t = store.get(luukkuAvain(n), null);
+      if (t && t.valmis) { oma += t.score || 0; pelattu += 1; }
+    }
+    if (!pelattu) return;
+    await lahetaJoulu();
+    let d = null;
+    try {
+      const v = await fetch(`${HAASTE_PALVELIN}/joulu`);
+      if (v.ok) d = await v.json();
+    } catch { /* ilman verkkoa sijoitus jää näyttämättä */ }
+    if (vuoro !== jouluSijaVuoro || state.view !== "joulu") return;
+    const s = jouluSija(d, oma);
+    if (!s) return;
+    el.jouluSija.textContent = s.n === 1
+      ? "Olet ensimmäinen kalenterin pelaaja."
+      : `Kokonaispisteilläsi olet sijalla ${fmt(s.sija)} / ${fmt(s.n)}.`;
+    el.jouluSija.hidden = false;
   }
 
   /* Seuraava pelaamaton avattu luukku tulossivun tekstiin, tai 0. */

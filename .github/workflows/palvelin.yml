@@ -126,6 +126,15 @@ jobs:
           wranglerVersion: "4"
           command: d1 execute hittispotti --remote --file=migraatio-haaste.sql --config wrangler.toml
 
+      - name: Joulukalenterin taulut
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: palvelin
+          wranglerVersion: "4"
+          command: d1 execute hittispotti --remote --file=migraatio-joulu.sql --config wrangler.toml
+
       - name: Poista turha indeksi
         uses: cloudflare/wrangler-action@v3
         with:

@@ -2538,6 +2538,14 @@
   "haku": "The Pogues|Fairytale of New York",
   "vaihtoehdot": [
    {
+    "id": 101293174,
+    "nimi": "Fairytale of New York (Featuring Kirsty MacColl)",
+    "artisti": "The Pogues",
+    "vuosi": 1987,
+    "esikuuntelu": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/03/f9/8d03f93e-d1e2-e5bf-1010-6360ae0e88b3/mzaf_16545163603166982107.plus.aac.p.m4a",
+    "kansi": "https://is1-ssl.mzstatic.com/image/thumb/Music/ba/e4/ee/mzi.zdvsxtju.jpg/100x100bb.jpg"
+   },
+   {
     "id": 101293310,
     "nimi": "Fairytale of New York (Live At the Brixton Academy 2001)",
     "artisti": "The Pogues",
@@ -3372,6 +3380,14 @@
  {
   "haku": "Bruce Springsteen|Santa Claus Is Comin' to Town",
   "vaihtoehdot": [
+   {
+    "id": 585973001,
+    "nimi": "Santa Claus Is Comin' to Town",
+    "artisti": "Mariah Carey",
+    "vuosi": 1994,
+    "esikuuntelu": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/17/a8/4017a8b6-503b-07da-d9c0-a48f54f5b286/mzaf_12154412105298790877.plus.aac.p.m4a",
+    "kansi": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg"
+   },
    {
     "id": 299701862,
     "nimi": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",

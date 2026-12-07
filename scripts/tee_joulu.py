@@ -29,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 EHDOKKAAT = ROOT / "scripts" / "joulu-ehdokkaat.json"
 OUT = ROOT / "joulu.json"
+LISAVALINNAT = ROOT / "scripts" / "joulu-lisavalinnat.json"
 LUUKKUJA = 24
 TASOJA = 5
 SIEMEN = 2026
@@ -46,6 +47,8 @@ NIMET = {
     203877381: "Joulun kellot",
     655297450: "Pikku rumpalipoika",
     1159442668: "Christmas Eve / Sarajevo 12/24",
+    1177057321: "Jouluksi kotiin",
+    267122041: "Mary's Boy Child",
 }
 
 
@@ -67,6 +70,9 @@ TASOMUUTOKSET = {
     1444213351: 3,  # Burl Ives: A Holly Jolly Christmas
     1565594988: 3,  # Juha Tapio: Kun joulu on
     1485815456: 3,  # Teflon Brothers: Tee mulle joulu
+    # Keskitasolta Helppoon, jotta kalenteri saatiin täyteen (7.12.).
+    1588136193: 1,  # Suvi Teräsniska: Sylvian joululaulu
+    1440830243: 1,  # Dean Martin: Let It Snow! Let It Snow! Let It Snow!
 }
 
 
@@ -109,6 +115,12 @@ def main():
     if len(args) != 1:
         sys.exit(__doc__)
     valinnat = json.loads(Path(args[0]).read_text(encoding="utf-8"))
+    # Ylläpitäjän pyynnöstä täydennetyt valinnat omassa tiedostossaan, jottei
+    # valintatyökalun seuraava vienti hävitä niitä.
+    if LISAVALINNAT.exists():
+        olemassa = {v["id"] for v in valinnat}
+        valinnat += [v for v in json.loads(LISAVALINNAT.read_text(encoding="utf-8"))
+                     if v["id"] not in olemassa]
     for v in valinnat:
         if v["id"] in TASOMUUTOKSET:
             v["taso"] = TASOMUUTOKSET[v["id"]]

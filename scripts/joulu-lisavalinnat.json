@@ -1,0 +1,128 @@
+[
+ {
+  "id": 1425235085,
+  "artisti": "Bing Crosby",
+  "nimi": "Jingle Bells (feat. The Andrews Sisters)",
+  "vuosi": 1945,
+  "taso": 1
+ },
+ {
+  "id": 585973001,
+  "artisti": "Mariah Carey",
+  "nimi": "Santa Claus Is Comin' to Town",
+  "vuosi": 1994,
+  "taso": 1
+ },
+ {
+  "id": 101293174,
+  "artisti": "The Pogues",
+  "nimi": "Fairytale of New York (Featuring Kirsty MacColl)",
+  "vuosi": 1987,
+  "taso": 2
+ },
+ {
+  "id": 1597450885,
+  "artisti": "Ed Sheeran & Elton John",
+  "nimi": "Merry Christmas",
+  "vuosi": 2021,
+  "taso": 2
+ },
+ {
+  "id": 1440824104,
+  "artisti": "ABBA",
+  "nimi": "Happy New Year",
+  "vuosi": 1980,
+  "taso": 2
+ },
+ {
+  "id": 267122041,
+  "artisti": "Boney M.",
+  "nimi": "Mary's Boy Child / Oh My Lord",
+  "vuosi": 1978,
+  "taso": 2
+ },
+ {
+  "id": 1440953990,
+  "artisti": "Paul McCartney",
+  "nimi": "Wonderful Christmastime (Full Length Version)",
+  "vuosi": 1980,
+  "taso": 2
+ },
+ {
+  "id": 1537216368,
+  "artisti": "Kelly Clarkson",
+  "nimi": "Underneath the Tree",
+  "vuosi": 2013,
+  "taso": 2
+ },
+ {
+  "id": 1742830149,
+  "artisti": "Eartha Kitt",
+  "nimi": "Santa Baby",
+  "vuosi": 1953,
+  "taso": 3
+ },
+ {
+  "id": 1313407184,
+  "artisti": "East 17",
+  "nimi": "Stay Another Day",
+  "vuosi": 1994,
+  "taso": 3
+ },
+ {
+  "id": 336037344,
+  "artisti": "Darlene Love",
+  "nimi": "Christmas (Baby Please Come Home)",
+  "vuosi": 1963,
+  "taso": 3
+ },
+ {
+  "id": 203886030,
+  "artisti": "Erkki Pohjola & The Tapiola Choir",
+  "nimi": "Hoosianna",
+  "vuosi": 1973,
+  "taso": 4
+ },
+ {
+  "id": 1177057321,
+  "artisti": "Pasi Kaunisto",
+  "nimi": "Jouluksi kotiin - Going Home For Christmas",
+  "vuosi": 1982,
+  "taso": 4
+ },
+ {
+  "id": 1443211708,
+  "artisti": "The Beach Boys",
+  "nimi": "Little Saint Nick",
+  "vuosi": 1964,
+  "taso": 4
+ },
+ {
+  "id": 1443786957,
+  "artisti": "Chuck Berry",
+  "nimi": "Run Rudolph Run",
+  "vuosi": 1958,
+  "taso": 4
+ },
+ {
+  "id": 1440949308,
+  "artisti": "Vince Guaraldi Trio",
+  "nimi": "Christmas Time Is Here (Vocal Version)",
+  "vuosi": 1965,
+  "taso": 5
+ },
+ {
+  "id": 1447438725,
+  "artisti": "Bing Crosby & The Andrews Sisters",
+  "nimi": "Mele Kalikimaka (Single Version)",
+  "vuosi": 1945,
+  "taso": 5
+ },
+ {
+  "id": 1365040125,
+  "artisti": "Jona Lewie",
+  "nimi": "Stop the Cavalry",
+  "vuosi": 1982,
+  "taso": 5
+ }
+]

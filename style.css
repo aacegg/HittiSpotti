@@ -3046,6 +3046,7 @@ body[data-mode="free"] .rajausrivi:hover { border-color: var(--text); }
   text-decoration: underline; text-underline-offset: 3px;
 }
 .ht-nimi { display: flex; gap: var(--s3); margin-bottom: var(--s3); }
+.ht-napit { display: flex; gap: var(--s4); }
 .ht-nimi[hidden] { display: none; }
 .ht-nimi input {
   flex: 1; min-width: 0; padding: var(--s3) var(--s4);

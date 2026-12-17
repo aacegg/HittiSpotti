@@ -30,7 +30,7 @@
        Ilman tätä päivitetty kuva (scripts/tee_jakokuva.js) ei näkyisi
        jaetuissa linkeissä, vaan vanha luku jäisi elämään välimuisteihin.
        Numero kulkee muiden ?v=-merkintöjen mukana julkaisussa. -->
-  <meta property="og:image" content="https://hittispotti.fi/jakokuva.jpg?v=282">
+  <meta property="og:image" content="https://hittispotti.fi/jakokuva.jpg?v=283">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -41,17 +41,17 @@
        kuvakkeesta kiinni omassa välimuistissaan sitkeämmin kuin mistään
        muusta, eikä pelkkä uusi tiedostosisältö samassa osoitteessa riitä
        vaihtamaan sitä. -->
-  <link rel="icon" href="favicon.svg?v=282" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=283" type="image/svg+xml">
   <!-- iOS ei tue SVG:tä kotinäytön kuvakkeena: SVG:llä se otti sivusta
        ruudunkaappauksen kuvakkeen sijaan. 180 px on iPhonen koko. -->
-  <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=282">
-  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=282">
-  <link rel="manifest" href="manifest.webmanifest?v=282">
+  <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=283">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=283">
+  <link rel="manifest" href="manifest.webmanifest?v=283">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="HittiSpotti">
   <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=282">
+  <link rel="stylesheet" href="style.css?v=283">
 
   <script type="application/ld+json">
   {
@@ -492,12 +492,15 @@
       <section class="haaste-taulu" id="haaste-taulu" hidden aria-labelledby="ht-otsikko">
         <div class="ht-yla">
           <h3 class="ht-otsikko" id="ht-otsikko">Kaverit</h3>
-          <button type="button" class="ht-paivita" id="ht-paivita" hidden>Päivitä</button>
+          <span class="ht-napit">
+            <button type="button" class="ht-paivita" id="ht-vaihda" hidden>Vaihda nimi</button>
+            <button type="button" class="ht-paivita" id="ht-paivita" hidden>Päivitä</button>
+          </span>
         </div>
         <form class="ht-nimi" id="ht-nimi-lomake" hidden>
           <input id="ht-nimi" type="text" maxlength="16" autocomplete="nickname" enterkeyhint="done"
                  placeholder="Nimimerkkisi" aria-label="Nimimerkki vertailuun">
-          <button type="submit" class="btn btn-accent">Näytä</button>
+          <button type="submit" class="btn btn-accent" id="ht-nimi-nappi">Näytä</button>
         </form>
         <ol class="ht-lista" id="ht-lista"></ol>
         <p class="ht-ohje" id="ht-ohje"></p>
@@ -1183,7 +1186,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=282"></script>
+  <script src="app.js?v=283"></script>
 
   <!-- Kävijälaskenta: ei evästeitä, ei henkilötietoja, ei seurantaa yli
        sivustorajojen – siksi tämä ei vaadi suostumusikkunaa. Ladataan

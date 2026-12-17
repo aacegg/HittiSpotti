@@ -509,6 +509,8 @@
     haasteYht: $("#haaste-yht"),
     haasteTaulu: $("#haaste-taulu"),
     htPaivita: $("#ht-paivita"),
+    htVaihda: $("#ht-vaihda"),
+    htNimiNappi: $("#ht-nimi-nappi"),
     htLomake: $("#ht-nimi-lomake"),
     htNimi: $("#ht-nimi"),
     htLista: $("#ht-lista"),
@@ -5799,6 +5801,8 @@
     const nimi = store.get("haaste-nimi", "");
     el.htLomake.hidden = !!nimi;
     el.htPaivita.hidden = !nimi;
+    el.htVaihda.hidden = !nimi;
+    el.htNimiNappi.textContent = "Näytä";
     if (!nimi) {
       el.htLista.innerHTML = "";
       el.htOhje.textContent = "Kirjoita nimimerkki, niin näet kavereiden pisteet ja he sinun.";
@@ -6502,6 +6506,18 @@
       haasteVertailu();
     });
     el.htPaivita.addEventListener("click", () => haasteVertailu(true));
+    /* Nimimerkin vaihto. Palvelin päivittää nimen samalle riville kun
+     * pisteet lähetetään seuraavan kerran: tässä haasteessa heti, aiemmissa
+     * kun niiden tulokset avataan. Pelaaja pyysi tätä, kun oli kirjoittanut
+     * nimeen vahingossa väärän nimen eikä sitä voinut korjata. */
+    el.htVaihda.addEventListener("click", () => {
+      el.htNimi.value = store.get("haaste-nimi", "");
+      el.htLomake.hidden = false;
+      el.htVaihda.hidden = true;
+      el.htNimiNappi.textContent = "Tallenna";
+      el.htNimi.focus();
+      el.htNimi.select();
+    });
     el.htOhje.addEventListener("click", (e) => { if (e.target.closest(".ht-kutsu")) avaaKutsu(false); });
     el.rajaaClose.addEventListener("click", suljeRajaus);
     el.rajaaOk.addEventListener("click", suljeRajaus);

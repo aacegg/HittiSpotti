@@ -3260,7 +3260,9 @@ body[data-mode="joulu"] .vesileima { visibility: hidden; }
 /* ---------- Vuosikooste ----------
    Yksi asia per kortti: iso luku tai nimi ja sen alla lause. Luvun väri
    kiertää tasovärejä, jotta pitkä lista ei ole yksitoikkoinen ja
-   kuvakaappaus näyttää HittiSpotilta. */
+   kuvakaappaus näyttää HittiSpotilta. Kortin reunassa ei ole väriraitaa:
+   raita ei kertoisi mitään, ja merkityksetön reunaraita on tunnetuimpia
+   tekoälyllä tehdyn sivun merkkejä. Väri on luvussa, jossa se on sisältöä. */
 .vuosi-alku { margin: 0 0 var(--s6); color: var(--muted); font-size: var(--f4); }
 .vuosi-kortit { list-style: none; margin: 0 0 var(--s7); padding: 0; display: grid; gap: var(--s3); }
 .vuosi-kortti {
@@ -3269,7 +3271,6 @@ body[data-mode="joulu"] .vesileima { visibility: hidden; }
   padding: var(--s6) var(--s5);
   background: var(--bg-lift);
   border-radius: var(--r);
-  border-left: 4px solid var(--vari);
 }
 .vuosi-iso {
   font-family: var(--num);

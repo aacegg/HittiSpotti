@@ -6421,6 +6421,38 @@
     return kortit;
   }
 
+  /* Testisivulla (?kooste&demo) koosteen voi täyttää keksityllä
+   * historialla, koska testisivun muisti on eri kuin oikean pelin eikä
+   * siellä ole pelattuja päiviä. Vain päiville, joita ei ole pelattu, ja
+   * vain ennen joulukuuta, jottei tämän päivän peli tai kalenteri muutu.
+   * Oikealla sivulla ei koskaan. */
+  function vuosiDemo() {
+    if (location.hostname === "hittispotti.fi") return;
+    if (!new URLSearchParams(location.search).has("demo")) return;
+    const rnd = mulberry32(hashString("vuosidemo"));
+    for (let i = 0; i < 88; i++) {
+      const pvm = dayKey(new Date(Date.UTC(2026, 8, 3) + i * DAY_MS));
+      if (rnd() < 0.2 || store.get(AVAIN.biisi.tulos(pvm), null)) continue;
+      let score = 0;
+      const results = TIER_CYCLE.map((tier) => {
+        const lista = state.pool.filter((x) => x.tier === tier);
+        const song = lista[Math.floor(rnd() * lista.length)];
+        const solved = rnd() < 0.95 - tier * 0.08;
+        const step = solved ? Math.floor(rnd() * (tier + 1)) % STEPS.length : STEPS.length - 1;
+        const points = solved ? POINTS[step] : 0;
+        score += points;
+        return { id: song.id, step, points, solved };
+      });
+      store.set(AVAIN.biisi.tulos(pvm), { score, results });
+      if (!store.get(AVAIN.artisti.tulos(pvm), null)) {
+        store.set(AVAIN.artisti.tulos(pvm), {
+          arvaukset: Array.from({ length: 1 + Math.floor(rnd() * 5) }, () => "demo"),
+          voitto: rnd() < 0.85,
+        });
+      }
+    }
+  }
+
   function vuosiNakyy() {
     const pv = vuosiTanaan();
     return pv >= VUOSI_ALKAA && pv <= VUOSI_LOPPUU;
@@ -6934,6 +6966,9 @@
       if (haaste) await startHaaste(haaste);
       /* Jaetun tuloksen linkki (?joulu) avaa kalenterin, kun se on auki. */
       else if (new URLSearchParams(location.search).has("joulu") && jouluAuki()) await avaaJoulu();
+      /* ?kooste avaa vuosikoosteen suoraan päivämäärästä riippumatta, jotta
+       * ylläpitäjä näkee oman koosteensa ennen kuin kortti tulee esiin. */
+      else if (new URLSearchParams(location.search).has("kooste")) { vuosiDemo(); state.mode = "daily"; show("vuosi"); }
       /* Jo pelattu päivä aukeaa etusivulle eikä eilisen kaltaiselle
        * tulossivulle: siellä muut pelimuodot ovat heti tarjolla. */
       else if (store.get(AVAIN.biisi.tulos(todayKey()), null)) { state.mode = "daily"; show("koti"); }

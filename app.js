@@ -6360,9 +6360,10 @@
   function vuosiKortit(d) {
     const kortit = [];
     const putki = d.putki >= 2 ? ` Pisin putkesi oli ${d.putki} päivää peräkkäin.` : "";
-    kortit.push([`${d.paivat.length} päivää`, `pelasit päivän biisit.${putki}`]);
+    kortit.push([`${d.paivat.length} päivää`,
+      `Pelasit päivän biisit ${d.paivat.length} päivänä.${putki}`]);
     kortit.push([`${fmt(d.tunnistettu)} / ${fmt(d.biiseja)}`,
-      `biisiä tunnistit, eli ${prosentti(d.tunnistettu, d.biiseja)} %. Pisteitä kertyi yhteensä ${fmt(d.pisteet)}.`]);
+      `Tunnistit ${fmt(d.tunnistettu)} biisiä ${fmt(d.biiseja)}:stä eli ${prosentti(d.tunnistettu, d.biiseja)} %. Pisteitä kertyi yhteensä ${fmt(d.pisteet)}.`]);
 
     if (d.salama.length) {
       /* Kovin salamatunnistus: vaikein taso, ja saman tason sisällä
@@ -6374,12 +6375,13 @@
         ? ` Kovin niistä: ${kovin.artist} – ${kovin.title}, taso ${TIER_NAMES[kovin.tier] || ""}.`
         : "";
       kortit.push([d.salama.length === 1 ? "Kerran" : `${d.salama.length} kertaa`,
-        `tunnistit biisin 0,1 sekunnista.${lisa}`]);
+        `Tunnistit biisin 0,1 sekunnista ${d.salama.length === 1 ? "kerran" : `${d.salama.length} kertaa`}.${lisa}`]);
     }
 
     if (d.paras && d.paras.score > 0) {
       const taydet = d.paras.score >= DAILY_COUNT * POINTS[0] ? " Täydet pisteet!" : "";
-      kortit.push([`${fmt(d.paras.score)} p`, `oli paras päiväsi, ${pvmLyhyt(d.paras.pvm)}${taydet}`]);
+      kortit.push([`${fmt(d.paras.score)} p`,
+        `Paras päiväsi oli ${pvmLyhyt(d.paras.pvm)}, jolloin sait ${fmt(d.paras.score)} pistettä.${taydet}`]);
     }
 
     /* Vuosikymmenet: vain ne joista on tarpeeksi biisejä, jottei kahden
@@ -6390,10 +6392,10 @@
       const jarj = [...kaudet].sort((a, b) => b.p - a.p || b.n - a.n);
       const paras = jarj[0], heikoin = jarj[jarj.length - 1];
       const lisa = heikoin.p < paras.p
-        ? ` Eniten haastetta tarjosi ${kausiNimiVuosi(heikoin.kausi)}, ${Math.round(heikoin.p * 100)} %.`
+        ? ` Eniten haastetta tarjosi ${kausiNimiVuosi(heikoin.kausi)}, josta tunnistit ${Math.round(heikoin.p * 100)} %.`
         : "";
       kortit.push([kausiNimiVuosi(paras.kausi),
-        `oli vahvin vuosikymmenesi. Tunnistit ${Math.round(paras.p * 100)} % ${kausiGen(paras.kausi)} biiseistä.${lisa}`]);
+        `Vahvin vuosikymmenesi: tunnistit ${Math.round(paras.p * 100)} % ${kausiGen(paras.kausi)} biiseistä.${lisa}`]);
     }
 
     /* Varmin artisti: eniten tunnistettuja biisejä, vähintään kolme, ja
@@ -6402,21 +6404,21 @@
       .sort(([, a], [, b]) => b.ok - a.ok || (a.askeleet / a.ok) - (b.askeleet / b.ok));
     if (artistit.length) {
       const [nimi, a] = artistit[0];
-      const kaikki = a.ok === a.n ? `kaikki ${a.n}` : `${a.ok}/${a.n}`;
-      kortit.push([nimi, `oli varmin artistisi. Tunnistit ${kaikki} biisiä.`]);
+      const kaikki = a.ok === a.n ? `kaikki ${a.n} biisiä` : `${a.ok} biisiä ${a.n}:stä`;
+      kortit.push([nimi, `Tunsit tämän artistin parhaiten: tunnistit ${kaikki}.`]);
     }
 
     const art = d.artisti;
     if (art.pelatut >= 3) {
       const ka = art.voitot ? (art.arvaukset / art.voitot).toLocaleString("fi-FI", { maximumFractionDigits: 1 }) : "";
-      const ekalla = art.ekalla ? ` Ensimmäisellä arvauksella ${art.ekalla === 1 ? "kerran" : `${art.ekalla} kertaa`}.` : "";
+      const ekalla = art.ekalla ? ` Ensimmäisellä arvauksella osuit ${art.ekalla === 1 ? "kerran" : `${art.ekalla} kertaa`}.` : "";
       kortit.push([`${art.voitot} / ${art.pelatut}`,
-        `päivän artistia ratkaisit ArtistiSpotissa${ka ? `, keskimäärin ${ka} arvauksella` : ""}.${ekalla}`]);
+        `Ratkaisit ArtistiSpotissa ${art.voitot} päivän artistia ${art.pelatut}:stä${ka ? `, keskimäärin ${ka} arvauksella` : ""}.${ekalla}`]);
     }
 
     if (d.joulu.luukut) {
       kortit.push([`${d.joulu.luukut} luukkua`,
-        `avasit joulukalenterista, ja niistä kertyi ${fmt(d.joulu.pisteet)} pistettä.`]);
+        `Avasit joulukalenterista ${d.joulu.luukut} luukkua, ja niistä kertyi ${fmt(d.joulu.pisteet)} pistettä.`]);
     }
     return kortit;
   }

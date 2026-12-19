@@ -23,3 +23,6 @@ puuttuvat-biisit.txt
 # scripts/tee_genrearviointi.py.
 .genret-apple.json
 .genrelahteet.json
+
+# Generoidut videot, ks. video/generoi.py.
+output/

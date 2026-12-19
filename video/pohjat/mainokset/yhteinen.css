@@ -1,0 +1,24 @@
+@font-face { font-family: "B"; font-weight: 400 800; src: url("../../../fonts/bricolage-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "B"; font-weight: 400 800; src: url("../../../fonts/bricolage-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0a0908; }
+body { position: relative; font-family: "B", sans-serif; color: #f2ebdf; }
+canvas { position: absolute; inset: 0; }
+.kerros { position: absolute; inset: 0; z-index: 5; }
+.teksti { position: absolute; z-index: 6; left: 100px; right: 110px; top: 285px; font-size: 78px; line-height: 1.04; font-weight: 800; letter-spacing: -1px; text-wrap: balance; }
+.teksti em { font-style: normal; color: #5ecf9a; }
+.teksti.keski { left: 70px; right: 70px; text-align: center; }
+.puhelin { position: absolute; left: 190px; top: 560px; width: 700px; height: 1482px; z-index: 4; transform-origin: 50% 25%; }
+.puhelin .runko { position: absolute; inset: 0; border-radius: 74px; background: #1e1a16; box-shadow: 0 40px 120px rgba(0,0,0,.65); }
+.puhelin .naytto { position: absolute; left: 14px; top: 14px; width: 672px; height: 1454px; border-radius: 62px; overflow: hidden; background: #0a0908; }
+.puhelin .naytto img { position: absolute; left: 0; top: 0; width: 672px; height: 1454px; }
+.napautus { position: absolute; width: 120px; height: 120px; margin: -60px 0 0 -60px; border-radius: 50%; border: 8px solid rgba(255,255,255,.95); background: rgba(255,255,255,.18); z-index: 7; opacity: 0; }
+.rengas { position: absolute; border-radius: 50%; border: 7px solid #5ecf9a; opacity: 0; }
+/* Loppukortti */
+.loppu { display: grid; place-content: center; justify-items: center; text-align: center; gap: 0; }
+.merkki { display: flex; align-items: flex-end; gap: 14px; height: 120px; }
+.merkki i { display: block; width: 32px; border-radius: 16px; }
+.sana { margin-top: 34px; font-size: 128px; font-weight: 800; letter-spacing: -3px; }
+.sana span { font-weight: 400; }
+.loppu-iso { margin-top: 40px; font-size: 64px; font-weight: 700; }
+.osoite { margin-top: 70px; padding: 26px 56px; border-radius: 26px; background: #5ecf9a; color: #0a0908; font-size: 84px; font-weight: 800; letter-spacing: -1px; }
+.loppu-ala { margin-top: 44px; font-size: 46px; font-weight: 500; color: #a99f91; line-height: 1.35; }

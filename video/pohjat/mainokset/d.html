@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fi"><head><meta charset="utf-8">
+<link rel="stylesheet" href="yhteinen.css">
+<style>
+.kys { position: absolute; z-index: 6; left: 80px; right: 120px; top: 300px; font-size: 118px; font-weight: 800; letter-spacing: -2px; line-height: 1; }
+.kys em { font-style: normal; color: #5ecf9a; }
+.rivi { position: absolute; z-index: 6; left: 80px; right: 120px; display: flex; align-items: center; gap: 34px; padding: 38px 44px; border-radius: 34px; background: #1e1a16; font-size: 58px; font-weight: 700; }
+.rivi i { flex: none; width: 26px; height: 80px; border-radius: 13px; }
+.kommentti { position: absolute; z-index: 6; left: 80px; right: 120px; top: 1290px; text-align: center; font-size: 76px; font-weight: 800; }
+.kommentti span { color: #f5b32e; }
+.ala { position: absolute; z-index: 6; left: 80px; right: 120px; top: 1400px; text-align: center; font-size: 46px; line-height: 1.4; font-weight: 600; color: #a99f91; }
+</style></head>
+<body>
+<canvas id="tausta" width="1080" height="1920"></canvas>
+<div class="kys" id="kys">Mitä Hitti<em>Spotista</em> puuttuu?</div>
+<div class="rivi" id="r1" style="top:700px"><i style="background:#5ecf9a"></i>Biisi tai artisti, jota ei löydy</div>
+<div class="rivi" id="r2" style="top:880px"><i style="background:#f5b32e"></i>Uusi pelimuoto</div>
+<div class="rivi" id="r3" style="top:1060px"><i style="background:#ff5f6d"></i>Jotain ihan muuta</div>
+<div class="kommentti" id="kom">Kerro <span>kommenteissa</span></div>
+<div class="ala" id="ala">Jokainen kommentti luetaan.<br>Pelaa: hittispotti.fi</div>
+<script src="yhteinen.js"></script>
+<script>
+const KESTO = 11, BPM = 120;
+function render(t) {
+  tausta(t, BPM, 1.2);
+  aseta("kys", sisaan(t, .1, .4), (1 - sisaan(t, .1, .5)) * 40, .92 + .08 * pomppu((t - .1) / .5));
+  ["r1", "r2", "r3"].forEach((id, i) => {
+    const a = 1.6 + i * .8;
+    aseta(id, clamp((t - a) / .15), 0, 1, (1 - pomppu((t - a) / .5)) * -200);
+  });
+  aseta("kom", sisaan(t, 4.6, .4), 0, (.8 + .2 * pomppu((t - 4.6) / .5)) * (t > 5.4 ? 1 + Math.max(0, Math.sin((t - 5.4) * Math.PI * 2)) * .04 : 1));
+  aseta("ala", sisaan(t, 5.4, .5));
+}
+window.render = render; window.KESTO = KESTO;
+render(0);
+</script>
+</body></html>

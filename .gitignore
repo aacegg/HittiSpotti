@@ -26,3 +26,9 @@ puuttuvat-biisit.txt
 
 # Generoidut videot, ks. video/generoi.py.
 output/
+# Videopohjien välitiedostot: Applen esikuuntelut ja kannet sekä
+# renderöinnit. Haettavissa ja tehtävissä uudelleen, ks. video/pohjat/README.md.
+video/pohjat/arvaus/aani/
+video/pohjat/arvaus/kannet/
+video/pohjat/**/*.wav
+video/pohjat/**/*.mp4

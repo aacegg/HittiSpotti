@@ -23,3 +23,12 @@ puuttuvat-biisit.txt
 # scripts/tee_genrearviointi.py.
 .genret-apple.json
 .genrelahteet.json
+
+# Generoidut videot, ks. video/generoi.py.
+output/
+# Videopohjien välitiedostot: Applen esikuuntelut ja kannet sekä
+# renderöinnit. Haettavissa ja tehtävissä uudelleen, ks. video/pohjat/README.md.
+video/pohjat/arvaus/aani/
+video/pohjat/arvaus/kannet/
+video/pohjat/**/*.wav
+video/pohjat/**/*.mp4

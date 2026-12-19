@@ -31,6 +31,8 @@ exclude:
   - palvelin/
   - ehdotukset.json
   - scripts/
+  # Videoautomaatio ja mainosvideoiden pohjat, ks. video/generoi.py.
+  - video/
   - katalogi.html
   - songs.json
   # Arkiston lähde. Siinä on kiinnityksen jälkeen myös kuluvan päivän

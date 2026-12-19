@@ -3256,3 +3256,29 @@ body[data-mode="joulu"] .tonttulakki { display: block; }
    lakki saa sen tilan. */
 body[data-mode="joulu"] .vesileima { visibility: hidden; }
 .uutta-ik:has(.ik-lahja) { background: var(--joulu); color: #fff; }
+
+/* ---------- Vuosikooste ----------
+   Yksi asia per kortti: iso luku tai nimi ja sen alla lause. Luvun väri
+   kiertää tasovärejä, jotta pitkä lista ei ole yksitoikkoinen ja
+   kuvakaappaus näyttää HittiSpotilta. */
+.vuosi-alku { margin: 0 0 var(--s6); color: var(--muted); font-size: var(--f4); }
+.vuosi-kortit { list-style: none; margin: 0 0 var(--s7); padding: 0; display: grid; gap: var(--s3); }
+.vuosi-kortti {
+  display: grid;
+  gap: var(--s2);
+  padding: var(--s6) var(--s5);
+  background: var(--bg-lift);
+  border-radius: var(--r);
+  border-left: 4px solid var(--vari);
+}
+.vuosi-iso {
+  font-family: var(--num);
+  font-size: var(--f8);
+  font-weight: 800;
+  letter-spacing: -.03em;
+  line-height: 1.05;
+  color: var(--vari);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.vuosi-teksti { font-size: var(--f4); line-height: 1.45; color: var(--text); }

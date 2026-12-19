@@ -462,6 +462,7 @@
       artisti: $("#view-artisti"),
       artistitulos: $("#view-artisti-tulos"),
       stats: $("#view-stats"),
+      vuosi: $("#view-vuosi"),
       help: $("#view-help"),
       loading: $("#view-loading"),
     },
@@ -560,6 +561,12 @@
     kotiJouluKuvaus: $("#koti-joulu-kuvaus"),
     navJoulu: $("#nav-joulu"),
     navJouluNote: $("#nav-joulu-note"),
+    kotiVuosi: $("#koti-vuosi"),
+    kotiVuosiKuvaus: $("#koti-vuosi-kuvaus"),
+    navVuosi: $("#nav-vuosi"),
+    vuosiAlku: $("#vuosi-alku"),
+    vuosiKortit: $("#vuosi-kortit"),
+    vuosiJaa: $("#vuosi-jaa"),
     luukut: $("#luukut"),
     jouluTila: $("#joulu-tila"),
     jouluSija: $("#joulu-sija"),
@@ -898,6 +905,7 @@
     if (name !== "game") { delete el.body.dataset.tier; delete el.body.dataset.kansi; }
     window.scrollTo({ top: 0 });
     if (name === "stats") renderStats();
+    if (name === "vuosi") renderVuosi();
     if (name === "koti") renderKoti();
     if (name === "joulu") { renderJoulu(); paivitaJouluSija(); }
     el.body.classList.toggle("joulu-tunnelma", name === "joulu"
@@ -1044,6 +1052,7 @@
   function refreshDrawer() {
     paivitaUusiMerkit();
     paivitaJouluNakyvyys();
+    paivitaVuosiNakyvyys();
     /* Tila voi muuttua kesken istunnon: Chrome tarjoaa asennuksen vasta
      * hetken päästä, ja asennuksen jälkeen rivi saa kadota ilman uudelleen
      * latausta. Valikon avaus on luonteva hetki tarkistaa se. */
@@ -4483,6 +4492,7 @@
       : "Viisi biisiä, sama sarja kaikille. Uusi joka aamu.";
     el.kotiDailyNappi.textContent = done ? "Katso tulos" : "Pelaa";
     paivitaJouluNakyvyys();
+    paivitaVuosiNakyvyys();
   }
 
   /* Tason mittari: viisi nousevaa palkkia, tason verran päällä. Väri tulee
@@ -6250,6 +6260,225 @@
     if (kuori) kuori.hidden = true;
   }
 
+  /* ---------- Vuosikooste ----------
+   *
+   * Pelaajan oma vuosi HittiSpotissa, koottuna selaimeen tallennetuista
+   * päivän tuloksista. Mitään ei haeta palvelimelta: peli ei tiedä
+   * pelaajista mitään, eikä koosteen takia ruveta tietämään. Hinta on se,
+   * että kooste näkee vain tämän selaimen historian. Siksi se kertoo
+   * aina mistä päivästä alkaen tiedot ovat, jolloin vajaa historia ei
+   * näytä virheeltä vaan siltä mitä se on.
+   *
+   * Näkyy vuodenvaihteen ympärillä ja vain jos päiviä on tarpeeksi:
+   * kolmen päivän kooste olisi lähinnä nolo. */
+  const VUOSI = 2026;
+  const VUOSI_ALKAA = "2026-12-27";
+  const VUOSI_LOPPUU = "2027-01-31";
+  const VUOSI_MINIMI = 10;   // pelattua päivää, ennen kuin kooste näytetään
+
+  /* Testisivulla päivän voi asettaa osoitteesta (?vuosipv=2026-12-28),
+   * samoin kuin joulukalenterissa. */
+  function vuosiTanaan() {
+    if (location.hostname !== "hittispotti.fi") {
+      const p = new URLSearchParams(location.search).get("vuosipv");
+      if (/^\d{4}-\d{2}-\d{2}$/.test(p || "")) return p;
+    }
+    return todayKey();
+  }
+
+  const pvmLyhyt = (key) => { const d = keyToDate(key); return `${d.getDate()}.${d.getMonth() + 1}.`; };
+
+  function vuosiData() {
+    const avaimet = store.keys();
+    const paivat = avaimet
+      .map((k) => /^daily:(\d{4})-\d{2}-\d{2}$/.exec(k))
+      .filter((m) => m && Number(m[1]) === VUOSI)
+      .map((m) => m[0].slice(6))
+      .sort();
+    const d = {
+      paivat: [], alku: paivat[0] || "", pisteet: 0, biiseja: 0, tunnistettu: 0,
+      salama: [], paras: null, kaudet: new Map(), artistit: new Map(),
+    };
+    for (const pvm of paivat) {
+      const t = store.get(AVAIN.biisi.tulos(pvm), null);
+      if (!t || !Array.isArray(t.results)) continue;
+      d.paivat.push(pvm);
+      d.pisteet += t.score || 0;
+      if (!d.paras || (t.score || 0) > d.paras.score) d.paras = { pvm, score: t.score || 0 };
+      for (const r of t.results) {
+        d.biiseja += 1;
+        if (r.solved) d.tunnistettu += 1;
+        /* Biisi voi puuttua katalogista, jos se on myöhemmin poistettu.
+         * Se lasketaan silti mukaan määriin, mutta vuosikymmen ja artisti
+         * jäävät siltä kertomatta. */
+        const song = state.byId.get(String(r.id));
+        if (r.solved && r.step === 0) d.salama.push(song || null);
+        if (!song) continue;
+        const kausi = Math.floor(song.year / 10) * 10;
+        const k = d.kaudet.get(kausi) || { n: 0, ok: 0 };
+        k.n += 1; if (r.solved) k.ok += 1;
+        d.kaudet.set(kausi, k);
+        const a = d.artistit.get(song.artist) || { n: 0, ok: 0, askeleet: 0 };
+        a.n += 1;
+        if (r.solved) { a.ok += 1; a.askeleet += r.step; }
+        d.artistit.set(song.artist, a);
+      }
+    }
+
+    // ArtistiSpotti: vain päivän artisti, ei rajatonta.
+    const art = { pelatut: 0, voitot: 0, arvaukset: 0, ekalla: 0 };
+    for (const k of avaimet) {
+      const m = /^artisti:daily:(\d{4})-\d{2}-\d{2}$/.exec(k);
+      if (!m || Number(m[1]) !== VUOSI) continue;
+      const t = store.get(k, null);
+      if (!t || !Array.isArray(t.arvaukset)) continue;
+      art.pelatut += 1;
+      if (t.voitto) {
+        art.voitot += 1;
+        art.arvaukset += t.arvaukset.length;
+        if (t.arvaukset.length === 1) art.ekalla += 1;
+      }
+    }
+    d.artisti = art;
+
+    let luukut = 0, luukkuPisteet = 0;
+    if (JOULU_VUOSI === VUOSI) {
+      for (let n = 1; n <= JOULU_LUUKKUJA; n++) {
+        const t = store.get(luukkuAvain(n), null);
+        if (t && t.valmis) { luukut += 1; luukkuPisteet += t.score || 0; }
+      }
+    }
+    d.joulu = { luukut, pisteet: luukkuPisteet };
+    d.putki = ({ ...defaultStats(), ...store.get(AVAIN.biisi.stats, {}) }).bestStreak;
+    return d;
+  }
+
+  const kausiNimiVuosi = (k) => `${k}-luku`;
+  const kausiGen = (k) => `${k}-luvun`;
+  const prosentti = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+
+  function vuosiKortit(d) {
+    const kortit = [];
+    const putki = d.putki >= 2 ? ` Pisin putkesi oli ${d.putki} päivää peräkkäin.` : "";
+    kortit.push([`${d.paivat.length} päivää`, `pelasit päivän biisit.${putki}`]);
+    kortit.push([`${fmt(d.tunnistettu)} / ${fmt(d.biiseja)}`,
+      `biisiä tunnistit, eli ${prosentti(d.tunnistettu, d.biiseja)} %. Pisteitä kertyi yhteensä ${fmt(d.pisteet)}.`]);
+
+    if (d.salama.length) {
+      /* Kovin salamatunnistus: vaikein taso, ja saman tason sisällä
+       * vanhin biisi. Vanhaa biisiä on vaikeampi tunnistaa sekunnin
+       * kymmenyksestä kuin tämän vuoden hittiä. */
+      const kovin = d.salama.filter(Boolean)
+        .sort((a, b) => b.tier - a.tier || a.year - b.year)[0];
+      const lisa = kovin
+        ? ` Kovin niistä: ${kovin.artist} – ${kovin.title}, taso ${TIER_NAMES[kovin.tier] || ""}.`
+        : "";
+      kortit.push([d.salama.length === 1 ? "Kerran" : `${d.salama.length} kertaa`,
+        `tunnistit biisin 0,1 sekunnista.${lisa}`]);
+    }
+
+    if (d.paras && d.paras.score > 0) {
+      const taydet = d.paras.score >= DAILY_COUNT * POINTS[0] ? " Täydet pisteet!" : "";
+      kortit.push([`${fmt(d.paras.score)} p`, `oli paras päiväsi, ${pvmLyhyt(d.paras.pvm)}${taydet}`]);
+    }
+
+    /* Vuosikymmenet: vain ne joista on tarpeeksi biisejä, jottei kahden
+     * biisin kausi voita sadan prosentin tuloksella. */
+    const kaudet = [...d.kaudet.entries()].filter(([, k]) => k.n >= 8)
+      .map(([kausi, k]) => ({ kausi, p: k.ok / k.n, n: k.n }));
+    if (kaudet.length >= 2) {
+      const jarj = [...kaudet].sort((a, b) => b.p - a.p || b.n - a.n);
+      const paras = jarj[0], heikoin = jarj[jarj.length - 1];
+      const lisa = heikoin.p < paras.p
+        ? ` Eniten haastetta tarjosi ${kausiNimiVuosi(heikoin.kausi)}, ${Math.round(heikoin.p * 100)} %.`
+        : "";
+      kortit.push([kausiNimiVuosi(paras.kausi),
+        `oli vahvin vuosikymmenesi. Tunnistit ${Math.round(paras.p * 100)} % ${kausiGen(paras.kausi)} biiseistä.${lisa}`]);
+    }
+
+    /* Varmin artisti: eniten tunnistettuja biisejä, vähintään kolme, ja
+     * tasatilanteessa nopeimmin tunnistettu. */
+    const artistit = [...d.artistit.entries()].filter(([, a]) => a.ok >= 3)
+      .sort(([, a], [, b]) => b.ok - a.ok || (a.askeleet / a.ok) - (b.askeleet / b.ok));
+    if (artistit.length) {
+      const [nimi, a] = artistit[0];
+      const kaikki = a.ok === a.n ? `kaikki ${a.n}` : `${a.ok}/${a.n}`;
+      kortit.push([nimi, `oli varmin artistisi. Tunnistit ${kaikki} biisiä.`]);
+    }
+
+    const art = d.artisti;
+    if (art.pelatut >= 3) {
+      const ka = art.voitot ? (art.arvaukset / art.voitot).toLocaleString("fi-FI", { maximumFractionDigits: 1 }) : "";
+      const ekalla = art.ekalla ? ` Ensimmäisellä arvauksella ${art.ekalla === 1 ? "kerran" : `${art.ekalla} kertaa`}.` : "";
+      kortit.push([`${art.voitot} / ${art.pelatut}`,
+        `päivän artistia ratkaisit ArtistiSpotissa${ka ? `, keskimäärin ${ka} arvauksella` : ""}.${ekalla}`]);
+    }
+
+    if (d.joulu.luukut) {
+      kortit.push([`${d.joulu.luukut} luukkua`,
+        `avasit joulukalenterista, ja niistä kertyi ${fmt(d.joulu.pisteet)} pistettä.`]);
+    }
+    return kortit;
+  }
+
+  function vuosiNakyy() {
+    const pv = vuosiTanaan();
+    return pv >= VUOSI_ALKAA && pv <= VUOSI_LOPPUU;
+  }
+
+  function paivitaVuosiNakyvyys() {
+    let n = 0;
+    if (vuosiNakyy()) {
+      n = store.keys().filter((k) => k.startsWith(`daily:${VUOSI}-`) && /^daily:\d{4}-\d{2}-\d{2}$/.test(k)).length;
+    }
+    const auki = n >= VUOSI_MINIMI;
+    el.kotiVuosi.hidden = !auki;
+    el.navVuosi.hidden = !auki;
+    if (auki) el.kotiVuosiKuvaus.textContent = `${n} pelattua päivää koottuna yhteen.`;
+  }
+
+  function renderVuosi() {
+    const d = vuosiData();
+    el.vuosiAlku.textContent = d.alku
+      ? `Tällä laitteella ${pvmLyhyt(d.alku)} alkaen.`
+      : "Tällä laitteella ei ole vielä pelattuja päiviä.";
+    const kortit = d.paivat.length ? vuosiKortit(d) : [];
+    el.vuosiKortit.innerHTML = kortit.map(([iso, teksti], i) =>
+      `<li class="vuosi-kortti" style="--vari: var(--t${(i % 5) + 1})">`
+      + `<span class="vuosi-iso">${escapeHtml(iso)}</span>`
+      + `<span class="vuosi-teksti">${escapeHtml(teksti)}</span></li>`).join("");
+    el.vuosiJaa.hidden = !kortit.length;
+  }
+
+  function vuosiJakoteksti() {
+    const d = vuosiData();
+    const rivit = [`🎵 Minun HittiSpotti ${VUOSI}`,
+      `${d.paivat.length} päivää pelattu`,
+      `${fmt(d.tunnistettu)}/${fmt(d.biiseja)} biisiä tunnistettu`];
+    if (d.salama.length) rivit.push(`${d.salama.length} kertaa 0,1 sekunnista`);
+    if (d.paras && d.paras.score > 0) rivit.push(`Paras päivä ${fmt(d.paras.score)} p`);
+    rivit.push("https://hittispotti.fi");
+    return rivit.join("\n");
+  }
+
+  async function jaaVuosi() {
+    const teksti = vuosiJakoteksti();
+    if (navigator.share) {
+      try {
+        await navigator.share({ text: teksti });
+        return;
+      } catch (e) {
+        if (e && e.name === "AbortError") return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(teksti);
+      toast("Kooste kopioitu leikepöydälle.");
+    } catch {
+      toast("Kopiointi ei onnistunut.");
+    }
+  }
+
   // ---------- Tallennus & tilastot ----------
   function defaultStats() {
     return {
@@ -6407,6 +6636,7 @@
     else if (target === "artistirajaton") await avaaRajaton();
     else if (target === "artistitulos") await avaaArtistiTulos();
     else if (target === "stats") show("stats");
+    else if (target === "vuosi") show("vuosi");
     else if (target === "koti") show("koti");
     else if (target === "help") show("help");
     else if (target === "back") show(state.rounds.length ? "game" : "results");
@@ -6509,6 +6739,7 @@
     el.input.addEventListener("focus", () => { if (el.input.value.trim() && !state.selected) onInput(); });
     el.input.addEventListener("blur", () => setTimeout(closeSuggestions, 120));
     el.shareBtn.addEventListener("click", avaaJako);
+    el.vuosiJaa.addEventListener("click", jaaVuosi);
     el.shareClose.addEventListener("click", suljeJako);
     el.shareScrim.addEventListener("click", suljeJako);
     el.shareNative.addEventListener("click", jaaKuva);

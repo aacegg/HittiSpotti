@@ -1497,8 +1497,11 @@
    * ARTISTI_JAADYTYKSET[k - 1] jälkeen, ja sitä edeltävät päivät pysyvät
    * sellaisina kuin ne laskettiin ilman niitä. Toinen erä (naisartistit)
    * lisättiin 20.10.2026: päivät siihen asti, myös jälkikäteen
-   * pelattavat, eivät muutu. */
-  const ARTISTI_JAADYTYKSET = ["2026-10-09", "2026-10-20"];
+   * pelattavat, eivät muutu. Kolmas erä (Jope Ruonansuu, pelaajan
+   * toiveesta) lisättiin joulukuussa 2026. Sen jäädytys on viikon
+   * julkaisun yli, jotta julkaisun viivästyminen ei vaihda jo nähtyä
+   * päivää. */
+  const ARTISTI_JAADYTYKSET = ["2026-10-09", "2026-10-20", "2026-12-27"];
   const kiertoArtistit = () => state.artistit.filter((a) => !a.x);
 
   const artistiPakat = new Map();

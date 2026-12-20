@@ -266,7 +266,15 @@ def sanat(teksti):
     return [(puheeksi(teksti), None)]
 
 
-def kasikirjoitus(rnd, biisit, luku):
+class Lyhin:
+    """Arvonnan tilalle: valitsee aina lyhimmän repliikin (varapolku, kun
+    yksikään arvonta ei mahdu KESTO_MAX:iin)."""
+    @staticmethod
+    def choice(vaihtoehdot):
+        return min(vaihtoehdot, key=lambda x: len(x) if x else 0)
+
+
+def kasikirjoitus(rnd, biisit, luku, tiivis=False):
     """Repliikit osina (puhe, näyttö) ja koukun näyttöteksti.
 
     Koukun luku näkyy ruudulla isona: sen ääneen lukeminen veisi kolme
@@ -313,7 +321,7 @@ def kasikirjoitus(rnd, biisit, luku):
         intro.append(sanat(valinta) if valinta else None)
         arvaus.append(sanat(rnd.choice(["Kuka laulaa?", "Tiedätkö jo?", "Arvaa nyt!", "Mikä biisi?", "Tunnistitko?",
                                         "Kuka se on?"])))
-        paljastus.append([("Se oli", None), (puheeksi(f"{siisti(b['a'])},"), None), (puheeksi(f"{siisti(b['t'])}!"), None)])
+        paljastus.append(([] if tiivis else [("Se oli", None)]) + [(puheeksi(f"{siisti(b['a'])},"), None), (puheeksi(f"{siisti(b['t'])}!"), None)])
     loppu = sanat(rnd.choice(["Montako tunnistit? Kommentoi!", "Montako meni oikein? Kommentoi!",
                               "Montako sait? Kerro kommenteissa!"]))
     return puhe, koukku, intro, arvaus, paljastus, loppu
@@ -492,13 +500,18 @@ def tee(args):
     def kelpaa(tulos):
         return tulos[1]["kesto"] <= KESTO_MAX and tulos[3][0][1] <= ENSIMMAINEN_MAX
 
+    # Arvonnat ensin; jos mikään ei mahdu, lyhimmät repliikit ja lopuksi
+    # paljastus ilman "Se oli" -alkua (pitkät nimet venyttävät videota).
+    yritykset = [(random.Random(f"{pvm}-{args.siemen}-{y}" if y else f"{pvm}-{args.siemen}"), False)
+                 for y in range(16)] + [(Lyhin, False), (Lyhin, True)]
     paras = None
-    for yritys in range(16):
-        rnd = random.Random(f"{pvm}-{args.siemen}-{yritys}" if yritys else f"{pvm}-{args.siemen}")
-        puhe_k, koukku, intro, arvaus, paljastus, loppu = kasikirjoitus(rnd, biisit, luku)
+    for rnd, tiivis in yritykset:
+        puhe_k, koukku, intro, arvaus, paljastus, loppu = kasikirjoitus(rnd, biisit, luku, tiivis)
         tulos = (koukku, *aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu))
         if kelpaa(tulos):
             paras = tulos
+            if rnd is Lyhin:
+                print("Arvotut repliikit eivät mahtuneet; käytetään lyhimpiä" + (" ja tiivistä paljastusta." if tiivis else "."))
             break
         if paras is None or tulos[1]["kesto"] < paras[1]["kesto"]:
             paras = tulos

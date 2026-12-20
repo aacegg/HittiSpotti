@@ -1953,6 +1953,2568 @@
    "a": {
     "n": "Peer Günt"
    }
+  },
+  "2026-10-21": {
+   "b": [
+    {
+     "id": 1117486677,
+     "a": "Kari Tapio",
+     "t": "Juna kulkee - Il Treno Va",
+     "v": 2003,
+     "taso": 1
+    },
+    {
+     "id": 1423077866,
+     "a": "Gasellit & JVG",
+     "t": "Mitä Mä Malagas?",
+     "v": 2018,
+     "taso": 2
+    },
+    {
+     "id": 1327377191,
+     "a": "Juice Leskinen",
+     "t": "Viidestoista yö",
+     "v": 1980,
+     "taso": 3
+    },
+    {
+     "id": 322678018,
+     "a": "Aikakone",
+     "t": "Keltainen",
+     "v": 1996,
+     "taso": 4
+    },
+    {
+     "id": 1442947921,
+     "a": "Topi Sorsakoski",
+     "t": "Olet Kaikki",
+     "v": 1991,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Yö"
+   }
+  },
+  "2026-10-22": {
+   "b": [
+    {
+     "id": 1126661762,
+     "a": "Lakko & Herba",
+     "t": "Aamuyö",
+     "v": 2016,
+     "taso": 1
+    },
+    {
+     "id": 723446654,
+     "a": "J. Karjalainen",
+     "t": "Telepatiaa",
+     "v": 1992,
+     "taso": 2
+    },
+    {
+     "id": 1723859718,
+     "a": "Sara Siipola",
+     "t": "Paskana",
+     "v": 2024,
+     "taso": 3
+    },
+    {
+     "id": 1117486723,
+     "a": "Kari Tapio",
+     "t": "Kuin taivaisiin",
+     "v": 2007,
+     "taso": 4
+    },
+    {
+     "id": 1494496295,
+     "a": "Rekami & Joniveli",
+     "t": "Diilaan nauhoja (feat. Gettomasa)",
+     "v": 2017,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Movetron"
+   }
+  },
+  "2026-10-23": {
+   "b": [
+    {
+     "id": 1442641370,
+     "a": "Juice Leskinen & Grand Slam",
+     "t": "Rakkauden Ammattilainen",
+     "v": 1986,
+     "taso": 1
+    },
+    {
+     "id": 219382650,
+     "a": "Virve Rosti",
+     "t": "Tuolta Saapuu Charlie Brown (Charlie Brown)",
+     "v": 1976,
+     "taso": 2
+    },
+    {
+     "id": 1443109871,
+     "a": "Leevi and the Leavings",
+     "t": "Mitä kuuluu, Marja-Leena?",
+     "v": 1992,
+     "taso": 3
+    },
+    {
+     "id": 1785258403,
+     "a": "Cyan Kicks",
+     "t": "Rockabye",
+     "v": 2018,
+     "taso": 4
+    },
+    {
+     "id": 1248420559,
+     "a": "Gettomasa",
+     "t": "Nenukki (feat. Rekami, Van Hegen, Axel Kala, Riimi)",
+     "v": 2017,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "ANI"
+   }
+  },
+  "2026-10-24": {
+   "b": [
+    {
+     "id": 1465233222,
+     "a": "Teflon Brothers",
+     "t": "Juhannussimaa (feat. Kalevauva.fi)",
+     "v": 2019,
+     "taso": 1
+    },
+    {
+     "id": 1444422973,
+     "a": "Nikke Ankara",
+     "t": "Ettei Nyt Vaan Sattuis Mitään",
+     "v": 2016,
+     "taso": 2
+    },
+    {
+     "id": 1850977484,
+     "a": "Aliisa Syrjä",
+     "t": "Sydän on rikki",
+     "v": 2025,
+     "taso": 3
+    },
+    {
+     "id": 656247887,
+     "a": "Katri Helena",
+     "t": "Syysunelma",
+     "v": 1976,
+     "taso": 4
+    },
+    {
+     "id": 1491980023,
+     "a": "Kube",
+     "t": "Duuni (feat. Adi L Hasla & Mäkki)",
+     "v": 2014,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Elokuu"
+   }
+  },
+  "2026-10-25": {
+   "b": [
+    {
+     "id": 313392654,
+     "a": "Aste",
+     "t": "Poikkeus Sääntöön",
+     "v": 2009,
+     "taso": 1
+    },
+    {
+     "id": 464701004,
+     "a": "Samuli Edelmann",
+     "t": "Tähtipölyä",
+     "v": 2011,
+     "taso": 2
+    },
+    {
+     "id": 1492516087,
+     "a": "Karri Koira",
+     "t": "Ne kutsuu mua koiraks",
+     "v": 2012,
+     "taso": 3
+    },
+    {
+     "id": 6773323109,
+     "a": "Axel Kala",
+     "t": "Koodit pääl (feat. Gettomasa)",
+     "v": 2026,
+     "taso": 4
+    },
+    {
+     "id": 579320204,
+     "a": "Anneli Saaristo",
+     "t": "La dolce vita",
+     "v": 1989,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Danny"
+   }
+  },
+  "2026-10-26": {
+   "b": [
+    {
+     "id": 1443357438,
+     "a": "Movetron",
+     "t": "Ei Kenenkään Maa",
+     "v": 2007,
+     "taso": 1
+    },
+    {
+     "id": 1768847786,
+     "a": "Ahti",
+     "t": "Sun luokse (feat. Isac Elliot)",
+     "v": 2024,
+     "taso": 2
+    },
+    {
+     "id": 1724176544,
+     "a": "Mikael Gabriel & nublu",
+     "t": "Vox Populi",
+     "v": 2024,
+     "taso": 3
+    },
+    {
+     "id": 1391120061,
+     "a": "Sanni",
+     "t": "Sit ku mä oon vapaa",
+     "v": 2018,
+     "taso": 4
+    },
+    {
+     "id": 255751849,
+     "a": "Gimmel",
+     "t": "Etsit Muijaa Seuraavaa",
+     "v": 2002,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Tommi Läntinen"
+   }
+  },
+  "2026-10-27": {
+   "b": [
+    {
+     "id": 713821375,
+     "a": "Yö",
+     "t": "Rakkaus on lumivalkoinen",
+     "v": 2003,
+     "taso": 1
+    },
+    {
+     "id": 816324017,
+     "a": "Popeda",
+     "t": "Tahdotko mut tosiaan",
+     "v": 1994,
+     "taso": 2
+    },
+    {
+     "id": 1767450344,
+     "a": "Erika Vikman",
+     "t": "Myynnissä",
+     "v": 2024,
+     "taso": 3
+    },
+    {
+     "id": 610837752,
+     "a": "Juno",
+     "t": "Levyttävä Artisti",
+     "v": 2012,
+     "taso": 4
+    },
+    {
+     "id": 1494401130,
+     "a": "Ursus Factory",
+     "t": "Pinkki pilvi",
+     "v": 2019,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Neljänsuora"
+   }
+  },
+  "2026-10-28": {
+   "b": [
+    {
+     "id": 1125216947,
+     "a": "Petri Nygård",
+     "t": "Pannaan Suomi kuntoon",
+     "v": 2016,
+     "taso": 1
+    },
+    {
+     "id": 1028815639,
+     "a": "Cheek",
+     "t": "Sä huudat",
+     "v": 2015,
+     "taso": 2
+    },
+    {
+     "id": 1643505903,
+     "a": "Käärijä",
+     "t": "Välikuolema",
+     "v": 2022,
+     "taso": 3
+    },
+    {
+     "id": 655479722,
+     "a": "Laura Voutilainen",
+     "t": "Kerran",
+     "v": 1994,
+     "taso": 4
+    },
+    {
+     "id": 1442509843,
+     "a": "Uniikki",
+     "t": "Kiitorata",
+     "v": 2012,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Vilma Alina"
+   }
+  },
+  "2026-10-29": {
+   "b": [
+    {
+     "id": 1442553718,
+     "a": "Tuure Kilpeläinen ja Kaihon Karavaani",
+     "t": "Autiosaari",
+     "v": 2016,
+     "taso": 1
+    },
+    {
+     "id": 1862469321,
+     "a": "Gettomasa",
+     "t": "Aitous ei oo myynnissä",
+     "v": 2026,
+     "taso": 2
+    },
+    {
+     "id": 1802751746,
+     "a": "Lauri Haav",
+     "t": "Mua Ei Voi Pelastaa",
+     "v": 2022,
+     "taso": 3
+    },
+    {
+     "id": 293884784,
+     "a": "Vesa-Matti Loiri",
+     "t": "Rakkauden Ammattilainen",
+     "v": 2008,
+     "taso": 4
+    },
+    {
+     "id": 1085713479,
+     "a": "Jukka Ruusumaa",
+     "t": "Huittinen - Utsjoki",
+     "v": 2003,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Tippa-T"
+   }
+  },
+  "2026-10-30": {
+   "b": [
+    {
+     "id": 1442701884,
+     "a": "Teflon Brothers",
+     "t": "Hubba Bubba (feat. Ressu Redford & Heavyweight)",
+     "v": 2017,
+     "taso": 1
+    },
+    {
+     "id": 312335492,
+     "a": "Frederik",
+     "t": "Titanic",
+     "v": 1981,
+     "taso": 2
+    },
+    {
+     "id": 1444324785,
+     "a": "Mikael Gabriel",
+     "t": "Pauhaava Sydän [Vain elämää kausi 5]",
+     "v": 2016,
+     "taso": 3
+    },
+    {
+     "id": 1669913119,
+     "a": "Nightwish",
+     "t": "The Phantom of the Opera",
+     "v": 2002,
+     "taso": 4
+    },
+    {
+     "id": 1491983937,
+     "a": "Eevil Stöö",
+     "t": "Tyyppaa viel",
+     "v": 2015,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Egotrippi"
+   }
+  },
+  "2026-10-31": {
+   "b": [
+    {
+     "id": 959303950,
+     "a": "Fröbelin Palikat",
+     "t": "Jumppalaulu",
+     "v": 1992,
+     "taso": 1
+    },
+    {
+     "id": 1800022139,
+     "a": "Jenni Vartiainen",
+     "t": "Leima (feat. Turisti)",
+     "v": 2025,
+     "taso": 2
+    },
+    {
+     "id": 1443335736,
+     "a": "Jonna Tervomaa",
+     "t": "Rakkauden haudalla",
+     "v": 1998,
+     "taso": 3
+    },
+    {
+     "id": 921519179,
+     "a": "Jonne Aaron",
+     "t": "Yksin",
+     "v": 2014,
+     "taso": 4
+    },
+    {
+     "id": 270776786,
+     "a": "Poets of the Fall",
+     "t": "Late Goodbye",
+     "v": 2004,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Jean Sibelius"
+   }
+  },
+  "2026-11-01": {
+   "b": [
+    {
+     "id": 534975532,
+     "a": "Lord Est",
+     "t": "Reggaerekka",
+     "v": 2011,
+     "taso": 1
+    },
+    {
+     "id": 255077381,
+     "a": "HIM",
+     "t": "Join Me in Death",
+     "v": 1999,
+     "taso": 2
+    },
+    {
+     "id": 314319492,
+     "a": "The Rasmus",
+     "t": "In the Shadows",
+     "v": 2003,
+     "taso": 3
+    },
+    {
+     "id": 1494412118,
+     "a": "Ruudolf",
+     "t": "Leijonakuningas-laulu",
+     "v": 2010,
+     "taso": 4
+    },
+    {
+     "id": 1055424524,
+     "a": "J. Karjalainen",
+     "t": "Stindebinde",
+     "v": 2015,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Mikael Gabriel"
+   }
+  },
+  "2026-11-02": {
+   "b": [
+    {
+     "id": 1819359606,
+     "a": "Averagekidluke",
+     "t": "MEININKI (feat. Ares, Jore & Zpoppa, Turisti & WILLEM)",
+     "v": 2025,
+     "taso": 1
+    },
+    {
+     "id": 1442679320,
+     "a": "JANNA",
+     "t": "Sä Et Ole Hullu",
+     "v": 2013,
+     "taso": 2
+    },
+    {
+     "id": 1444287634,
+     "a": "Mikael Gabriel & Isac Elliot",
+     "t": "Liikaa Sussa Kii",
+     "v": 2017,
+     "taso": 3
+    },
+    {
+     "id": 209278468,
+     "a": "Taiska",
+     "t": "Haltin Häät",
+     "v": 1977,
+     "taso": 4
+    },
+    {
+     "id": 1525773078,
+     "a": "Jukio Kallio & Daniel Hagström",
+     "t": "Everybody Falls (Fall Guys Theme)",
+     "v": 2020,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Happoradio"
+   }
+  },
+  "2026-11-03": {
+   "b": [
+    {
+     "id": 1532452598,
+     "a": "Lissut",
+     "t": "Pissikset",
+     "v": 2008,
+     "taso": 1
+    },
+    {
+     "id": 1730567013,
+     "a": "Tupe. & Vepu",
+     "t": "Elli",
+     "v": 2024,
+     "taso": 2
+    },
+    {
+     "id": 1765148540,
+     "a": "Tauski",
+     "t": "Sinä vain",
+     "v": 1994,
+     "taso": 3
+    },
+    {
+     "id": 260164967,
+     "a": "Hurriganes",
+     "t": "I Will Stay",
+     "v": 1974,
+     "taso": 4
+    },
+    {
+     "id": 1443360858,
+     "a": "Ripsipiirakka",
+     "t": "Sanni",
+     "v": 2003,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Tarja"
+   }
+  },
+  "2026-11-04": {
+   "b": [
+    {
+     "id": 1844944679,
+     "a": "Blacflaco & Korelon",
+     "t": "Julkinen persoona",
+     "v": 2023,
+     "taso": 1
+    },
+    {
+     "id": 925285574,
+     "a": "Apulanta",
+     "t": "Pahempi toistaan",
+     "v": 2005,
+     "taso": 2
+    },
+    {
+     "id": 273928131,
+     "a": "DISCO",
+     "t": "Ilkeitä asioita",
+     "v": 2000,
+     "taso": 3
+    },
+    {
+     "id": 384603528,
+     "a": "Aste",
+     "t": "Normipäivä (feat. Hank Solo)",
+     "v": 2010,
+     "taso": 4
+    },
+    {
+     "id": 901270694,
+     "a": "Olavi Virta",
+     "t": "Vihreät niityt - Green Fields",
+     "v": 1961,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Irwin Goodman"
+   }
+  },
+  "2026-11-05": {
+   "b": [
+    {
+     "id": 1502235423,
+     "a": "Arttu Wiskari",
+     "t": "Tässäkö tää oli? (feat. Leavings-Orkesteri)",
+     "v": 2020,
+     "taso": 1
+    },
+    {
+     "id": 1448035627,
+     "a": "MKDMSK",
+     "t": "Edelleen Edellä",
+     "v": 2019,
+     "taso": 2
+    },
+    {
+     "id": 257853901,
+     "a": "Mikko Alatalo",
+     "t": "Maalaispoika oon",
+     "v": 1985,
+     "taso": 3
+    },
+    {
+     "id": 390118589,
+     "a": "Raappana",
+     "t": "Karu Totuus",
+     "v": 2010,
+     "taso": 4
+    },
+    {
+     "id": 1869019583,
+     "a": "Melo & Versace Henrik",
+     "t": "SLÄTTERIN",
+     "v": 2018,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Melo"
+   }
+  },
+  "2026-11-06": {
+   "b": [
+    {
+     "id": 1066533547,
+     "a": "JVG",
+     "t": "Paluu tulevaisuuteen",
+     "v": 2016,
+     "taso": 1
+    },
+    {
+     "id": 1158017687,
+     "a": "Lauri Tähkä",
+     "t": "Kipua [Vain elämää kausi 5]",
+     "v": 2016,
+     "taso": 2
+    },
+    {
+     "id": 1443478313,
+     "a": "Rauli Badding Somerjoki",
+     "t": "Jykevää On Rakkaus",
+     "v": 1975,
+     "taso": 3
+    },
+    {
+     "id": 655576697,
+     "a": "Vera Telenius",
+     "t": "Miljoona ruusua",
+     "v": 1984,
+     "taso": 4
+    },
+    {
+     "id": 979582252,
+     "a": "VeePee Lehto",
+     "t": "Kuule sie amigoski",
+     "v": 1979,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Laura Voutilainen"
+   }
+  },
+  "2026-11-07": {
+   "b": [
+    {
+     "id": 1442586059,
+     "a": "Vilma Alina",
+     "t": "Juha88 (feat. Teflon Brothers)",
+     "v": 2016,
+     "taso": 1
+    },
+    {
+     "id": 1211371884,
+     "a": "JVG",
+     "t": "Urheiluhullu",
+     "v": 2017,
+     "taso": 2
+    },
+    {
+     "id": 473550603,
+     "a": "Siiri Nordin",
+     "t": "Sydämeni osuman sai (Somethings Gotten Hold of My Heart)",
+     "v": 2003,
+     "taso": 3
+    },
+    {
+     "id": 1574131089,
+     "a": "william",
+     "t": "Ympyrää (feat. Bizi)",
+     "v": 2021,
+     "taso": 4
+    },
+    {
+     "id": 1031372971,
+     "a": "Tiisu",
+     "t": "Elämältä turpiin sain",
+     "v": 2015,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Tiktak"
+   }
+  },
+  "2026-11-08": {
+   "b": [
+    {
+     "id": 1443514055,
+     "a": "Robin",
+     "t": "Luupilla Mun Korvissa",
+     "v": 2012,
+     "taso": 1
+    },
+    {
+     "id": 1868944683,
+     "a": "ibe & baka®",
+     "t": "shoppaa",
+     "v": 2023,
+     "taso": 2
+    },
+    {
+     "id": 1443478809,
+     "a": "Hector",
+     "t": "Tuulisina Öinä",
+     "v": 1978,
+     "taso": 3
+    },
+    {
+     "id": 1868984459,
+     "a": "Melo",
+     "t": "Crunch Time",
+     "v": 2021,
+     "taso": 4
+    },
+    {
+     "id": 1437313476,
+     "a": "YOUNGHEARTED",
+     "t": "Hetkeksi",
+     "v": 2015,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Pihlaja"
+   }
+  },
+  "2026-11-09": {
+   "b": [
+    {
+     "id": 274566076,
+     "a": "Irwin Goodman",
+     "t": "Ei tippa tapa",
+     "v": 1966,
+     "taso": 1
+    },
+    {
+     "id": 1586167945,
+     "a": "Portion Boys",
+     "t": "Kyläbaari",
+     "v": 2021,
+     "taso": 2
+    },
+    {
+     "id": 368568582,
+     "a": "Tuure Kilpeläinen",
+     "t": "Valon Pisaroita",
+     "v": 2010,
+     "taso": 3
+    },
+    {
+     "id": 713756323,
+     "a": "Neljä Ruusua",
+     "t": "Valuva Taivas",
+     "v": 2001,
+     "taso": 4
+    },
+    {
+     "id": 472764571,
+     "a": "Stam1na",
+     "t": "Likainen parketti",
+     "v": 2006,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Sunrise Avenue"
+   }
+  },
+  "2026-11-10": {
+   "b": [
+    {
+     "id": 6805542749,
+     "a": "Cledos",
+     "t": "Ei riidellä enää*",
+     "v": 2026,
+     "taso": 1
+    },
+    {
+     "id": 656151423,
+     "a": "Katri Helena",
+     "t": "Puhelinlangat laulaa",
+     "v": 1964,
+     "taso": 2
+    },
+    {
+     "id": 1391634000,
+     "a": "Ilmari Hakkola",
+     "t": "Bad Piggies Theme",
+     "v": 2012,
+     "taso": 3
+    },
+    {
+     "id": 1714469852,
+     "a": "Tippa",
+     "t": "Lattiast kattoon (feat. Kube)",
+     "v": 2023,
+     "taso": 4
+    },
+    {
+     "id": 286782862,
+     "a": "Happoradio",
+     "t": "Olette kauniita",
+     "v": 2008,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Johanna Kurkela"
+   }
+  },
+  "2026-11-11": {
+   "b": [
+    {
+     "id": 1630980586,
+     "a": "Ramses II",
+     "t": "Villieläin",
+     "v": 2021,
+     "taso": 1
+    },
+    {
+     "id": 1529188205,
+     "a": "Pihlaja",
+     "t": "Pojat (feat. Yeboyah)",
+     "v": 2020,
+     "taso": 2
+    },
+    {
+     "id": 930868707,
+     "a": "Elastinen",
+     "t": "Peggy [Vain elämää kausi 3]",
+     "v": 2014,
+     "taso": 3
+    },
+    {
+     "id": 76166074,
+     "a": "Yölintu",
+     "t": "Sitä Saa Mitä Tilaa",
+     "v": 2001,
+     "taso": 4
+    },
+    {
+     "id": 196453841,
+     "a": "Katri Ylander",
+     "t": "Mansikkamäki",
+     "v": 2006,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Katri Ylander"
+   }
+  },
+  "2026-11-12": {
+   "b": [
+    {
+     "id": 1445291100,
+     "a": "Robin",
+     "t": "Frontside Ollie",
+     "v": 2012,
+     "taso": 1
+    },
+    {
+     "id": 807627094,
+     "a": "JVG",
+     "t": "Fäijönii (feat. MG)",
+     "v": 2014,
+     "taso": 2
+    },
+    {
+     "id": 202270293,
+     "a": "Katri Helena",
+     "t": "Jossain On Kai Vielä Joulu",
+     "v": 2006,
+     "taso": 3
+    },
+    {
+     "id": 724264670,
+     "a": "Irina",
+     "t": "Vastaukset",
+     "v": 2004,
+     "taso": 4
+    },
+    {
+     "id": 656081360,
+     "a": "Tuomari Nurmio",
+     "t": "Valo yössä",
+     "v": 1979,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "DJ FKU"
+   }
+  },
+  "2026-11-13": {
+   "b": [
+    {
+     "id": 1442557791,
+     "a": "Mascara",
+     "t": "Erittäin Hyvä (Ellei Täydellinen)",
+     "v": 1997,
+     "taso": 1
+    },
+    {
+     "id": 216663955,
+     "a": "Kirka",
+     "t": "Varrella virran",
+     "v": 1972,
+     "taso": 2
+    },
+    {
+     "id": 1443316720,
+     "a": "Tiktak",
+     "t": "Sankaritar",
+     "v": 2005,
+     "taso": 3
+    },
+    {
+     "id": 1442608429,
+     "a": "Hanoi Rocks",
+     "t": "Don't You Ever Leave Me",
+     "v": 1984,
+     "taso": 4
+    },
+    {
+     "id": 339543848,
+     "a": "Kapasiteettiyksikkö",
+     "t": "Tää On Mun Stadi (feat. Hector)",
+     "v": 2002,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Popeda"
+   }
+  },
+  "2026-11-14": {
+   "b": [
+    {
+     "id": 829442366,
+     "a": "Nopsajalka",
+     "t": "Lupaan Olla",
+     "v": 2014,
+     "taso": 1
+    },
+    {
+     "id": 1802748216,
+     "a": "Lauri Haav",
+     "t": "Sydämii",
+     "v": 2023,
+     "taso": 2
+    },
+    {
+     "id": 1443352017,
+     "a": "Aarne Tenkanen",
+     "t": "Hemaisevan Seksikäs Pörröpää",
+     "v": 1996,
+     "taso": 3
+    },
+    {
+     "id": 260164918,
+     "a": "Hurriganes",
+     "t": "Tallahassee Lassie",
+     "v": 1996,
+     "taso": 4
+    },
+    {
+     "id": 1440297274,
+     "a": "Vilma Alina",
+     "t": "Palasina",
+     "v": 2018,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "JVG"
+   }
+  },
+  "2026-11-15": {
+   "b": [
+    {
+     "id": 1484661141,
+     "a": "Abreu",
+     "t": "Teipillä tai rakkaudella",
+     "v": 2019,
+     "taso": 1
+    },
+    {
+     "id": 1442273936,
+     "a": "Teflon Brothers",
+     "t": "Kendo anthem",
+     "v": 2014,
+     "taso": 2
+    },
+    {
+     "id": 806124317,
+     "a": "Eläkeläiset",
+     "t": "Hirsipuuhumppa",
+     "v": 2012,
+     "taso": 3
+    },
+    {
+     "id": 307824048,
+     "a": "Dingo",
+     "t": "Pistoolisankari",
+     "v": 1984,
+     "taso": 4
+    },
+    {
+     "id": 655314001,
+     "a": "Studio Killers",
+     "t": "Ode To the Bouncer",
+     "v": 2011,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Evelina"
+   }
+  },
+  "2026-11-16": {
+   "b": [
+    {
+     "id": 1788476080,
+     "a": "Erika Vikman",
+     "t": "Ich komme",
+     "v": 2025,
+     "taso": 1
+    },
+    {
+     "id": 1442599639,
+     "a": "Robin",
+     "t": "Faija skitsoo",
+     "v": 2012,
+     "taso": 2
+    },
+    {
+     "id": 787650912,
+     "a": "Anssi Kela",
+     "t": "Levoton Tyttö",
+     "v": 2013,
+     "taso": 3
+    },
+    {
+     "id": 1442787739,
+     "a": "Krista Siegfrids",
+     "t": "Marry Me",
+     "v": 2013,
+     "taso": 4
+    },
+    {
+     "id": 713595415,
+     "a": "Sammy Babitzin",
+     "t": "Dangan Daga Dai",
+     "v": 1973,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Kauko Röyhkä & Narttu"
+   }
+  },
+  "2026-11-17": {
+   "b": [
+    {
+     "id": 517580257,
+     "a": "Cheek",
+     "t": "Syypää sun hymyyn",
+     "v": 2012,
+     "taso": 1
+    },
+    {
+     "id": 1802761869,
+     "a": "OLGA & Isac Elliot",
+     "t": "Stadi (Alicia)",
+     "v": 2024,
+     "taso": 2
+    },
+    {
+     "id": 1651183829,
+     "a": "Sliki",
+     "t": "Europe",
+     "v": 2022,
+     "taso": 3
+    },
+    {
+     "id": 723829755,
+     "a": "Hassisen Kone",
+     "t": "Hassisen Kone",
+     "v": 1980,
+     "taso": 4
+    },
+    {
+     "id": 1565696108,
+     "a": "Reckless Love",
+     "t": "Monster",
+     "v": 2016,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Fintelligens"
+   }
+  },
+  "2026-11-18": {
+   "b": [
+    {
+     "id": 408328618,
+     "a": "Petri Nygård",
+     "t": "Selvä päivä",
+     "v": 2010,
+     "taso": 1
+    },
+    {
+     "id": 724259920,
+     "a": "Suurlähettiläät",
+     "t": "Kun Tänään Lähden",
+     "v": 1993,
+     "taso": 2
+    },
+    {
+     "id": 525166149,
+     "a": "Vesa-Matti Loiri & Samuli Edelmann",
+     "t": "Tuomittuna Kulkemaan",
+     "v": 2012,
+     "taso": 3
+    },
+    {
+     "id": 1198692337,
+     "a": "Mouhous",
+     "t": "Hellafly",
+     "v": 2016,
+     "taso": 4
+    },
+    {
+     "id": 1442664864,
+     "a": "Jonna Geagea",
+     "t": "Katso Mua",
+     "v": 2010,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Raappana"
+   }
+  },
+  "2026-11-19": {
+   "b": [
+    {
+     "id": 466358991,
+     "a": "Chisu",
+     "t": "Sabotage",
+     "v": 2011,
+     "taso": 1
+    },
+    {
+     "id": 1536565559,
+     "a": "nublu & Mikael Gabriel",
+     "t": "Universum",
+     "v": 2020,
+     "taso": 2
+    },
+    {
+     "id": 1677640815,
+     "a": "Kuumaa",
+     "t": "Anna mulle mitä vaan",
+     "v": 2023,
+     "taso": 3
+    },
+    {
+     "id": 1067070098,
+     "a": "Gracias & Reino Nordin",
+     "t": "Catch the Game",
+     "v": 2015,
+     "taso": 4
+    },
+    {
+     "id": 396406980,
+     "a": "Apulanta",
+     "t": "Hallaa",
+     "v": 1998,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Bomfunk MC's"
+   }
+  },
+  "2026-11-20": {
+   "b": [
+    {
+     "id": 1530256626,
+     "a": "Ari Pulkkinen",
+     "t": "Angry Birds Theme",
+     "v": 2020,
+     "taso": 1
+    },
+    {
+     "id": 1483462958,
+     "a": "Pyhimys",
+     "t": "v!@%#Mikko",
+     "v": 2019,
+     "taso": 2
+    },
+    {
+     "id": 255078223,
+     "a": "HIM",
+     "t": "Gone With the Sin",
+     "v": 1999,
+     "taso": 3
+    },
+    {
+     "id": 1537637674,
+     "a": "Pyrythekid",
+     "t": "Epäkohtelias (feat. Axel Kala & Gettomasa)",
+     "v": 2020,
+     "taso": 4
+    },
+    {
+     "id": 1443157200,
+     "a": "Kotiteollisuus",
+     "t": "Tuonelan koivut",
+     "v": 2006,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Sexmane"
+   }
+  },
+  "2026-11-21": {
+   "b": [
+    {
+     "id": 1445121535,
+     "a": "Cheek",
+     "t": "Jippikayjei",
+     "v": 2010,
+     "taso": 1
+    },
+    {
+     "id": 689149630,
+     "a": "Danny & Armi",
+     "t": "Tahdon Olla Sulle Hellä (with Armi)",
+     "v": 1977,
+     "taso": 2
+    },
+    {
+     "id": 404008439,
+     "a": "Kaija Koo",
+     "t": "Vapaa",
+     "v": 2010,
+     "taso": 3
+    },
+    {
+     "id": 76157838,
+     "a": "Mariska",
+     "t": "Murha",
+     "v": 2004,
+     "taso": 4
+    },
+    {
+     "id": 929027978,
+     "a": "Jonne Aaron",
+     "t": "Kirosanoja",
+     "v": 2014,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Jonna Tervomaa"
+   }
+  },
+  "2026-11-22": {
+   "b": [
+    {
+     "id": 1451945854,
+     "a": "Evelina",
+     "t": "Kylmii Väreitä",
+     "v": 2017,
+     "taso": 1
+    },
+    {
+     "id": 1446894760,
+     "a": "Happoradio",
+     "t": "Tehdään jotain kaunista",
+     "v": 2019,
+     "taso": 2
+    },
+    {
+     "id": 312164197,
+     "a": "Anna Puu",
+     "t": "C'est la vie",
+     "v": 2009,
+     "taso": 3
+    },
+    {
+     "id": 1842057287,
+     "a": "helmi marleena",
+     "t": "sydän sydän sydän",
+     "v": 2025,
+     "taso": 4
+    },
+    {
+     "id": 1674049214,
+     "a": "Arppa",
+     "t": "Kartta väärinpäin",
+     "v": 2022,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Kari Tapio"
+   }
+  },
+  "2026-11-23": {
+   "b": [
+    {
+     "id": 1443928394,
+     "a": "Robin",
+     "t": "Onnellinen",
+     "v": 2013,
+     "taso": 1
+    },
+    {
+     "id": 191861831,
+     "a": "Irwin Goodman",
+     "t": "Suruton Nuoruusaika",
+     "v": 1978,
+     "taso": 2
+    },
+    {
+     "id": 1554866567,
+     "a": "Lauri Tähkä",
+     "t": "Aavikko",
+     "v": 2021,
+     "taso": 3
+    },
+    {
+     "id": 1838669417,
+     "a": "emma & matilda",
+     "t": "Ei kulu päivääkään",
+     "v": 2025,
+     "taso": 4
+    },
+    {
+     "id": 713940300,
+     "a": "Ismo Alanko",
+     "t": "Extaasiin",
+     "v": 1993,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Uniikki"
+   }
+  },
+  "2026-11-24": {
+   "b": [
+    {
+     "id": 1816487747,
+     "a": "JVG & emma & matilda",
+     "t": "Kävi Miten Kävi (feat. Emma & Matilda)",
+     "v": 2025,
+     "taso": 1
+    },
+    {
+     "id": 1484506998,
+     "a": "Jenni Vartiainen",
+     "t": "Missä muruseni on",
+     "v": 2010,
+     "taso": 2
+    },
+    {
+     "id": 656004938,
+     "a": "Ressu Redford",
+     "t": "Kuka on se oikea",
+     "v": 1990,
+     "taso": 3
+    },
+    {
+     "id": 1445177790,
+     "a": "Keko Salata",
+     "t": "Tavallinen",
+     "v": 2018,
+     "taso": 4
+    },
+    {
+     "id": 274566077,
+     "a": "Irwin Goodman",
+     "t": "Ryysyranta",
+     "v": 1967,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Pikku G"
+   }
+  },
+  "2026-11-25": {
+   "b": [
+    {
+     "id": 273976027,
+     "a": "Paula Koivuniemi",
+     "t": "Kun Kuuntelen Tomppaa",
+     "v": 1999,
+     "taso": 1
+    },
+    {
+     "id": 1638672582,
+     "a": "Nyrkkitappelu",
+     "t": "Tästä se lähtee!",
+     "v": 2022,
+     "taso": 2
+    },
+    {
+     "id": 182263456,
+     "a": "Zen Café",
+     "t": "Mies Jonka Ympäriltä Tuolit Viedään",
+     "v": 1997,
+     "taso": 3
+    },
+    {
+     "id": 273860877,
+     "a": "Waldo's People",
+     "t": "U Drive Me Crazy",
+     "v": 1998,
+     "taso": 4
+    },
+    {
+     "id": 270982342,
+     "a": "Bomfunk MC's",
+     "t": "Stir Up the Bass",
+     "v": 1999,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Rauli Badding Somerjoki"
+   }
+  },
+  "2026-11-26": {
+   "b": [
+    {
+     "id": 285618334,
+     "a": "Hector",
+     "t": "Juodaan Viinaa",
+     "v": 1990,
+     "taso": 1
+    },
+    {
+     "id": 1872345095,
+     "a": "AB",
+     "t": "Barcan paita",
+     "v": 2025,
+     "taso": 2
+    },
+    {
+     "id": 1162071468,
+     "a": "Klamydia",
+     "t": "Pyyntö",
+     "v": 2016,
+     "taso": 3
+    },
+    {
+     "id": 1455980700,
+     "a": "DJ Oku Luukkainen & HesaÄijä",
+     "t": "7300 päivää (feat. Erika Vikman & Danny)",
+     "v": 2019,
+     "taso": 4
+    },
+    {
+     "id": 1443352056,
+     "a": "Tuomari Nurmio",
+     "t": "Kurja matkamies maan",
+     "v": 1980,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Paula Koivuniemi"
+   }
+  },
+  "2026-11-27": {
+   "b": [
+    {
+     "id": 250393079,
+     "a": "Marion Rung",
+     "t": "Tipi-Tii",
+     "v": 1962,
+     "taso": 1
+    },
+    {
+     "id": 1442556368,
+     "a": "Juice Leskinen & Coitus Int",
+     "t": "Juankoski Here I Come",
+     "v": 1977,
+     "taso": 2
+    },
+    {
+     "id": 1802831697,
+     "a": "Kuumaa",
+     "t": "Pieni ystävä",
+     "v": 2025,
+     "taso": 3
+    },
+    {
+     "id": 1872045545,
+     "a": "Stratovarius",
+     "t": "Black Diamond",
+     "v": 1997,
+     "taso": 4
+    },
+    {
+     "id": 1442607789,
+     "a": "Eppu Normaali",
+     "t": "Sydän Tyhjää Lyö",
+     "v": 1990,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Pekka Ruuska"
+   }
+  },
+  "2026-11-28": {
+   "b": [
+    {
+     "id": 271020523,
+     "a": "Esa Pakarinen",
+     "t": "Lentävä Kalakukko",
+     "v": 1951,
+     "taso": 1
+    },
+    {
+     "id": 1492384280,
+     "a": "JVG",
+     "t": "Teemu ja Jari",
+     "v": 2012,
+     "taso": 2
+    },
+    {
+     "id": 1802765172,
+     "a": "Ege Zulu",
+     "t": "Nostetaan Malja",
+     "v": 2025,
+     "taso": 3
+    },
+    {
+     "id": 1782584628,
+     "a": "VIIVI",
+     "t": "Lauseet on vaan lauseita (feat. Ahti)",
+     "v": 2020,
+     "taso": 4
+    },
+    {
+     "id": 1403846449,
+     "a": "Don Johnson Big Band",
+     "t": "One MC, One Delay",
+     "v": 2003,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Waldo's People"
+   }
+  },
+  "2026-11-29": {
+   "b": [
+    {
+     "id": 918069323,
+     "a": "Polyteknikkojen Kuoro",
+     "t": "Finlandia-Hymni",
+     "v": 2008,
+     "taso": 1
+    },
+    {
+     "id": 1520194910,
+     "a": "Behm",
+     "t": "Frida",
+     "v": 2020,
+     "taso": 2
+    },
+    {
+     "id": 1586168941,
+     "a": "Portion Boys",
+     "t": "Karjala takas",
+     "v": 2017,
+     "taso": 3
+    },
+    {
+     "id": 1185651577,
+     "a": "JVG",
+     "t": "Mist sä tuut, Pt. 2",
+     "v": 2016,
+     "taso": 4
+    },
+    {
+     "id": 1308584765,
+     "a": "HIM",
+     "t": "Right Here in My Arms",
+     "v": 1999,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Gimmel"
+   }
+  },
+  "2026-11-30": {
+   "b": [
+    {
+     "id": 1719637377,
+     "a": "Averagekidluke",
+     "t": "Rich Man (feat. Turisti)",
+     "v": 2023,
+     "taso": 1
+    },
+    {
+     "id": 331498257,
+     "a": "Katri Ylander",
+     "t": "Valehdellaan",
+     "v": 2007,
+     "taso": 2
+    },
+    {
+     "id": 1680038064,
+     "a": "BESS",
+     "t": "Sammumaton",
+     "v": 2022,
+     "taso": 3
+    },
+    {
+     "id": 1565583726,
+     "a": "Samuli Putro",
+     "t": "Älkää unohtako toisianne",
+     "v": 2014,
+     "taso": 4
+    },
+    {
+     "id": 73639497,
+     "a": "Pikku G",
+     "t": "Kylki Kyljessä",
+     "v": 2004,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "PMMP"
+   }
+  },
+  "2026-12-01": {
+   "b": [
+    {
+     "id": 270775652,
+     "a": "Tehosekoitin",
+     "t": "Maailma on sun",
+     "v": 2000,
+     "taso": 1
+    },
+    {
+     "id": 610722444,
+     "a": "J. Karjalainen",
+     "t": "Villejä lupiineja",
+     "v": 1995,
+     "taso": 2
+    },
+    {
+     "id": 1869020666,
+     "a": "Melo",
+     "t": "Emperor Longsleeve",
+     "v": 2023,
+     "taso": 3
+    },
+    {
+     "id": 1154146366,
+     "a": "Chisu",
+     "t": "Polte [Vain elämää kausi 5]",
+     "v": 2016,
+     "taso": 4
+    },
+    {
+     "id": 1246309726,
+     "a": "Bang For The Buck",
+     "t": "Rakasta mut palasiks (feat. Reino Nordin)",
+     "v": 2017,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Nopsajalka"
+   }
+  },
+  "2026-12-02": {
+   "b": [
+    {
+     "id": 466355386,
+     "a": "Kaija Koo",
+     "t": "Kaunis Rietas Onnellinen",
+     "v": 2011,
+     "taso": 1
+    },
+    {
+     "id": 505884360,
+     "a": "Jukka Poika",
+     "t": "Älä tyri nyt",
+     "v": 2012,
+     "taso": 2
+    },
+    {
+     "id": 1511929289,
+     "a": "Erin",
+     "t": "Yhtenä sunnuntaina",
+     "v": 2020,
+     "taso": 3
+    },
+    {
+     "id": 1317862320,
+     "a": "Aste",
+     "t": "Monaco",
+     "v": 2017,
+     "taso": 4
+    },
+    {
+     "id": 714072888,
+     "a": "Popeda",
+     "t": "Punaista Ja Makeaa",
+     "v": 1991,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Don Huonot"
+   }
+  },
+  "2026-12-03": {
+   "b": [
+    {
+     "id": 1861801973,
+     "a": "Linda Lampenius & Pete Parkkonen",
+     "t": "Liekinheitin",
+     "v": 2026,
+     "taso": 1
+    },
+    {
+     "id": 294249138,
+     "a": "Apulanta",
+     "t": "Ravistettava Ennen Käyttöä",
+     "v": 2008,
+     "taso": 2
+    },
+    {
+     "id": 713646639,
+     "a": "Yö",
+     "t": "Tia-Maria",
+     "v": 1988,
+     "taso": 3
+    },
+    {
+     "id": 271969670,
+     "a": "Darude",
+     "t": "Feel the Beat",
+     "v": 2000,
+     "taso": 4
+    },
+    {
+     "id": 1456968883,
+     "a": "Korpiklaani",
+     "t": "Juodaan Viinaa",
+     "v": 2009,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Topi Sorsakoski"
+   }
+  },
+  "2026-12-04": {
+   "b": [
+    {
+     "id": 495151523,
+     "a": "Pariisin Kevät",
+     "t": "Kesäyö",
+     "v": 2012,
+     "taso": 1
+    },
+    {
+     "id": 1816673935,
+     "a": "Arttu Wiskari",
+     "t": "AAAA",
+     "v": 2025,
+     "taso": 2
+    },
+    {
+     "id": 1443387892,
+     "a": "Hurriganes",
+     "t": "My Only One",
+     "v": 1975,
+     "taso": 3
+    },
+    {
+     "id": 1290313403,
+     "a": "OG Ulla-Maija",
+     "t": "Makia",
+     "v": 2017,
+     "taso": 4
+    },
+    {
+     "id": 1631325087,
+     "a": "Axel Kala",
+     "t": "Kosketan pilvii",
+     "v": 2022,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Virve Rosti"
+   }
+  },
+  "2026-12-05": {
+   "b": [
+    {
+     "id": 714072857,
+     "a": "Popeda",
+     "t": "Mää Ja Tapparan Mies",
+     "v": 1992,
+     "taso": 1
+    },
+    {
+     "id": 1443331497,
+     "a": "Tiktak",
+     "t": "Lopeta",
+     "v": 2000,
+     "taso": 2
+    },
+    {
+     "id": 368880656,
+     "a": "Pariisin Kevät",
+     "t": "Tämän Kylän Poikii",
+     "v": 2010,
+     "taso": 3
+    },
+    {
+     "id": 1743526253,
+     "a": "Anssi Kela",
+     "t": "Ilves",
+     "v": 2018,
+     "taso": 4
+    },
+    {
+     "id": 1265202802,
+     "a": "Lokku",
+     "t": "Menneet Taakse Jää (feat. Ilari Hämäläinen & MC Kajo)",
+     "v": 2017,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Ahti"
+   }
+  },
+  "2026-12-06": {
+   "b": [
+    {
+     "id": 1746662892,
+     "a": "Robin",
+     "t": "Häitä pidelly (feat. Tupe.)",
+     "v": 2024,
+     "taso": 1
+    },
+    {
+     "id": 656165322,
+     "a": "Danny",
+     "t": "Kesäkatu",
+     "v": 1967,
+     "taso": 2
+    },
+    {
+     "id": 1213949284,
+     "a": "ALMA",
+     "t": "Chasing Highs",
+     "v": 2017,
+     "taso": 3
+    },
+    {
+     "id": 655426771,
+     "a": "PistePiste",
+     "t": "Hetken maailma on tässä",
+     "v": 2013,
+     "taso": 4
+    },
+    {
+     "id": 495151669,
+     "a": "Pariisin Kevät",
+     "t": "Kevät",
+     "v": 2012,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Maija Vilkkumaa"
+   }
+  },
+  "2026-12-07": {
+   "b": [
+    {
+     "id": 1423082970,
+     "a": "Cheek",
+     "t": "Avaimet mun kiesiin",
+     "v": 2004,
+     "taso": 1
+    },
+    {
+     "id": 1863618105,
+     "a": "Komiat",
+     "t": "Lululai",
+     "v": 2026,
+     "taso": 2
+    },
+    {
+     "id": 1560924305,
+     "a": "Vesterinen Yhtyeineen",
+     "t": "Älä lopu yö",
+     "v": 2021,
+     "taso": 3
+    },
+    {
+     "id": 261211788,
+     "a": "Abreu",
+     "t": "Ivory Tower",
+     "v": 2007,
+     "taso": 4
+    },
+    {
+     "id": 1564995652,
+     "a": "Costee",
+     "t": "Ne voi liittyy",
+     "v": 2021,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Ares"
+   }
+  },
+  "2026-12-08": {
+   "b": [
+    {
+     "id": 1646268330,
+     "a": "JVG",
+     "t": "Verkkareis (feat. Ege Zulu, Costi)",
+     "v": 2022,
+     "taso": 1
+    },
+    {
+     "id": 1782579895,
+     "a": "VIIVI",
+     "t": "USA",
+     "v": 2021,
+     "taso": 2
+    },
+    {
+     "id": 1437310280,
+     "a": "Vesala",
+     "t": "Monta nimee",
+     "v": 2018,
+     "taso": 3
+    },
+    {
+     "id": 1444629821,
+     "a": "Skandaali",
+     "t": "Panomies",
+     "v": 2016,
+     "taso": 4
+    },
+    {
+     "id": 1705302183,
+     "a": "Ursus Factory",
+     "t": "Sadetakin pintaan",
+     "v": 2023,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Viikate"
+   }
+  },
+  "2026-12-09": {
+   "b": [
+    {
+     "id": 505884363,
+     "a": "Jukka Poika",
+     "t": "Siideripissis",
+     "v": 2012,
+     "taso": 1
+    },
+    {
+     "id": 1711847891,
+     "a": "Etta",
+     "t": "Demoneista ystävii",
+     "v": 2023,
+     "taso": 2
+    },
+    {
+     "id": 894503888,
+     "a": "Tippa-T",
+     "t": "Mehu",
+     "v": 2014,
+     "taso": 3
+    },
+    {
+     "id": 1445209397,
+     "a": "Beast in Black",
+     "t": "Sweet True Lies",
+     "v": 2018,
+     "taso": 4
+    },
+    {
+     "id": 1443454447,
+     "a": "Michael Monroe",
+     "t": "Dead, Jail or Rock 'n' Roll",
+     "v": 1989,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Tapani Kansa"
+   }
+  },
+  "2026-12-10": {
+   "b": [
+    {
+     "id": 1384528069,
+     "a": "Haloo Helsinki!",
+     "t": "Ei suomalaiset tanssi",
+     "v": 2018,
+     "taso": 1
+    },
+    {
+     "id": 527774247,
+     "a": "Chisu",
+     "t": "Kolmas Pyörä",
+     "v": 2012,
+     "taso": 2
+    },
+    {
+     "id": 6805456232,
+     "a": "Nito.",
+     "t": "LISÄÄ VOLAA",
+     "v": 2026,
+     "taso": 3
+    },
+    {
+     "id": 942061213,
+     "a": "Anna Eriksson",
+     "t": "Ilta yöhön kuljettaa",
+     "v": 1999,
+     "taso": 4
+    },
+    {
+     "id": 285618466,
+     "a": "Hector",
+     "t": "Asfalttiprinssi",
+     "v": 1973,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Jannika B"
+   }
+  },
+  "2026-12-11": {
+   "b": [
+    {
+     "id": 655983308,
+     "a": "Freeman",
+     "t": "Ajetaan tandemilla",
+     "v": 1976,
+     "taso": 1
+    },
+    {
+     "id": 656246004,
+     "a": "Kake Randelin",
+     "t": "Tilipäivä koittaa",
+     "v": 1989,
+     "taso": 2
+    },
+    {
+     "id": 1443380231,
+     "a": "Lauri Tähkä & Elonkerjuu",
+     "t": "Pauhaava sydän",
+     "v": 2008,
+     "taso": 3
+    },
+    {
+     "id": 724125152,
+     "a": "Pave Maijanen",
+     "t": "Ikävä",
+     "v": 1990,
+     "taso": 4
+    },
+    {
+     "id": 1743759988,
+     "a": "Karri Koira",
+     "t": "Aurinko viel lämmittää",
+     "v": 2024,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Vesterinen Yhtyeineen"
+   }
+  },
+  "2026-12-12": {
+   "b": [
+    {
+     "id": 1688993450,
+     "a": "Isac Elliot",
+     "t": "Vielki Hereillä (feat. JVG)",
+     "v": 2023,
+     "taso": 1
+    },
+    {
+     "id": 1273782965,
+     "a": "JVG",
+     "t": "Hombre (feat. Vesala)",
+     "v": 2017,
+     "taso": 2
+    },
+    {
+     "id": 209381696,
+     "a": "Eero Raittinen",
+     "t": "Vanha Holvikirkko (Mälärokyrka)",
+     "v": 1968,
+     "taso": 3
+    },
+    {
+     "id": 1442948308,
+     "a": "Topi Sorsakoski & Agents",
+     "t": "Kauan",
+     "v": 1987,
+     "taso": 4
+    },
+    {
+     "id": 1735703357,
+     "a": "M//O",
+     "t": "KUULUISAT TYTÖT",
+     "v": 2024,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Anna Hanski"
+   }
+  },
+  "2026-12-13": {
+   "b": [
+    {
+     "id": 1498594153,
+     "a": "william",
+     "t": "Penelope (feat. Clever)",
+     "v": 2020,
+     "taso": 1
+    },
+    {
+     "id": 655227194,
+     "a": "Janne Hurme",
+     "t": "Tinasormus",
+     "v": 1995,
+     "taso": 2
+    },
+    {
+     "id": 79358959,
+     "a": "Paula Koivuniemi",
+     "t": "Aikuinen nainen",
+     "v": 1982,
+     "taso": 3
+    },
+    {
+     "id": 1443325244,
+     "a": "Puhuva Kone",
+     "t": "Lintu",
+     "v": 2010,
+     "taso": 4
+    },
+    {
+     "id": 1308955118,
+     "a": "Smack",
+     "t": "Paint It Black",
+     "v": 1986,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "HUGO"
+   }
+  },
+  "2026-12-14": {
+   "b": [
+    {
+     "id": 1159848434,
+     "a": "Kaija Koo",
+     "t": "Nää yöt ei anna armoo (feat. Cheek)",
+     "v": 2016,
+     "taso": 1
+    },
+    {
+     "id": 1770632423,
+     "a": "Jore & Zpoppa",
+     "t": "Dead Presidents (feat. Turisti)",
+     "v": 2024,
+     "taso": 2
+    },
+    {
+     "id": 815607019,
+     "a": "Redrama",
+     "t": "Clouds (feat. A.J. McLean)",
+     "v": 2013,
+     "taso": 3
+    },
+    {
+     "id": 1442669456,
+     "a": "Gasellit",
+     "t": "Muistanks Mä Väärin? (feat. Karri Koira)",
+     "v": 2017,
+     "taso": 4
+    },
+    {
+     "id": 1579713733,
+     "a": "Erika Vikman",
+     "t": "Häpeä",
+     "v": 2021,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Frederik"
+   }
+  },
+  "2026-12-15": {
+   "b": [
+    {
+     "id": 1755387249,
+     "a": "Davy",
+     "t": "PRADA SHEIDIT",
+     "v": 2024,
+     "taso": 1
+    },
+    {
+     "id": 567059717,
+     "a": "Teräsbetoni",
+     "t": "Missä Miehet Ratsastaa",
+     "v": 2008,
+     "taso": 2
+    },
+    {
+     "id": 1586373108,
+     "a": "The Verkkars",
+     "t": "Flashbang dance (feat. n0thing)",
+     "v": 2019,
+     "taso": 3
+    },
+    {
+     "id": 209396412,
+     "a": "Markku Aro",
+     "t": "Jestas Sentään",
+     "v": 1973,
+     "taso": 4
+    },
+    {
+     "id": 1442542999,
+     "a": "Rauli Badding Somerjoki",
+     "t": "Valot",
+     "v": 1971,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Michael Monroe"
+   }
+  },
+  "2026-12-16": {
+   "b": [
+    {
+     "id": 1443514051,
+     "a": "Robin",
+     "t": "Puuttuva palanen",
+     "v": 2012,
+     "taso": 1
+    },
+    {
+     "id": 907742643,
+     "a": "Nylon Beat",
+     "t": "Syytön",
+     "v": 2000,
+     "taso": 2
+    },
+    {
+     "id": 1443138191,
+     "a": "Juice Leskinen",
+     "t": "Syksyn sävel",
+     "v": 1976,
+     "taso": 3
+    },
+    {
+     "id": 1159459338,
+     "a": "Sanni",
+     "t": "Trampoliini",
+     "v": 2016,
+     "taso": 4
+    },
+    {
+     "id": 1444590997,
+     "a": "Antti Railio",
+     "t": "Halla Ja Etelätuuli",
+     "v": 2013,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "KAJ"
+   }
+  },
+  "2026-12-17": {
+   "b": [
+    {
+     "id": 1565583447,
+     "a": "Tuure Boelius",
+     "t": "Lätkäjätkä‐Ville",
+     "v": 2018,
+     "taso": 1
+    },
+    {
+     "id": 1802733327,
+     "a": "Costi",
+     "t": "Hole in One",
+     "v": 2022,
+     "taso": 2
+    },
+    {
+     "id": 285618364,
+     "a": "Hector",
+     "t": "Olen Hautausmaa",
+     "v": 1973,
+     "taso": 3
+    },
+    {
+     "id": 1868940357,
+     "a": "ibe",
+     "t": "KIRPPARINARKKARI",
+     "v": 2017,
+     "taso": 4
+    },
+    {
+     "id": 394359584,
+     "a": "Happoradio",
+     "t": "Ahmat Tulevat",
+     "v": 2010,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Sentenced"
+   }
+  },
+  "2026-12-18": {
+   "b": [
+    {
+     "id": 932004636,
+     "a": "Stig",
+     "t": "Roy Orbison",
+     "v": 2014,
+     "taso": 1
+    },
+    {
+     "id": 1743523522,
+     "a": "Anna Puu",
+     "t": "Ota minut tällaisena kuin oon",
+     "v": 2015,
+     "taso": 2
+    },
+    {
+     "id": 274566087,
+     "a": "Irwin Goodman",
+     "t": "Poing poing poing",
+     "v": 1971,
+     "taso": 3
+    },
+    {
+     "id": 1565598471,
+     "a": "Juha Tapio",
+     "t": "Rakastettu",
+     "v": 2015,
+     "taso": 4
+    },
+    {
+     "id": 1443412881,
+     "a": "Ultra Bra",
+     "t": "Ilmiöitä",
+     "v": 1999,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "The Rasmus"
+   }
+  },
+  "2026-12-19": {
+   "b": [
+    {
+     "id": 1746314081,
+     "a": "Turisti",
+     "t": "Lightskinboy (feat. Sexmane)",
+     "v": 2024,
+     "taso": 1
+    },
+    {
+     "id": 1083969970,
+     "a": "Antti Tuisku",
+     "t": "Pyydä multa anteeks kunnolla",
+     "v": 2015,
+     "taso": 2
+    },
+    {
+     "id": 1852757956,
+     "a": "Robin",
+     "t": "Tuut Tuut Tuut",
+     "v": 2025,
+     "taso": 3
+    },
+    {
+     "id": 1491979775,
+     "a": "Kube",
+     "t": "Hima",
+     "v": 2015,
+     "taso": 4
+    },
+    {
+     "id": 1474945755,
+     "a": "Rekami",
+     "t": "Teen niinku mä (feat. Hussa)",
+     "v": 2019,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Vesala"
+   }
+  },
+  "2026-12-20": {
+   "b": [
+    {
+     "id": 716185901,
+     "a": "Haloo Helsinki!",
+     "t": "Jos Mun Pokka Pettää",
+     "v": 2011,
+     "taso": 1
+    },
+    {
+     "id": 1037900750,
+     "a": "Hausmylly",
+     "t": "Ikävä lokakuu",
+     "v": 1995,
+     "taso": 2
+    },
+    {
+     "id": 1802758328,
+     "a": "Elias Gould",
+     "t": "Raitis Mies",
+     "v": 2024,
+     "taso": 3
+    },
+    {
+     "id": 1453370022,
+     "a": "Mikael Gabriel & Vesa-Matti Loiri",
+     "t": "Lennokki",
+     "v": 2019,
+     "taso": 4
+    },
+    {
+     "id": 6791537531,
+     "a": "Blind Channel",
+     "t": "Diana",
+     "v": 2026,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Stratovarius"
+   }
   }
  }
 }

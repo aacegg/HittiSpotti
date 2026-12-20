@@ -89,23 +89,51 @@ def hae(url, timeout=30):
 
 
 def tilastot(idt):
-    """{id: (kierroksia, tunnistettu 0,1 s:sta)} tilastopalvelimen julkisesta koosteesta."""
+    """{id: (kierroksia, tunnistettu 0,1 s:sta, tunnistettu kaikkiaan)} tilastopalvelimen
+    julkisesta koosteesta."""
     try:
         rivit = json.loads(hae(f"{TILASTOT}/koonti?id={','.join(map(str, idt))}", 20))
     except Exception as e:
         print(f"Tilastoja ei saatu ({e}); koukku on geneerinen.")
         return {}
-    return {r["id"]: (int(r["n"] or 0), int((r["a"] or [0])[0] or 0)) for r in rivit}
+    tulos = {}
+    for r in rivit:
+        a = [int(x or 0) for x in (r.get("a") or [])] or [0]
+        tulos[r["id"]] = (int(r.get("n") or 0), a[0], sum(a))
+    return tulos
+
+
+TASOT_VIDEOON = (1, 2, 3)   # TYYLI.md: Helppo, Keskitaso ja Vaikea
 
 
 def valitse(biisit, tilasto):
-    """Kolme biisiä ja koukun luku. Tilastobiisi soi viimeisenä."""
-    kelpaa = [(b, *tilasto[b["id"]]) for b in biisit if tilasto.get(b["id"], (0, 0))[0] >= TILASTO_MIN]
-    if kelpaa:
-        b, n, a0 = min(kelpaa, key=lambda x: (x[2] / x[1], -x[1]))
-        muut = sorted([x for x in biisit if x is not b], key=lambda x: x["taso"])[:2]
-        return muut + [b], {"n": n, "a0": a0}
-    return sorted(biisit, key=lambda x: x["taso"])[:3], None
+    """Kolme laajasti tunnettua biisiä ja koukun luku (TYYLI.md, Biisivalinta).
+
+    Biisit tulevat tasoilta Helppo, Keskitaso ja Vaikea, kultakin tasolta
+    parhaiten tunnistettu. Pelissä on yksi biisi tasoa kohti, joten
+    vuosikymmenten sekoitus on päivän oma. Koukun luku on näistä kolmesta
+    pienin 0,1 s:n tunnistusosuus, ja sen biisi soi viimeisenä."""
+    def tunnistus(b):
+        n, _, kaikki = tilasto.get(b["id"], (0, 0, 0))
+        return kaikki / n if n >= TILASTO_MIN else -1
+
+    valitut = []
+    for taso in TASOT_VIDEOON:
+        ehdokkaat = [b for b in biisit if b["taso"] == taso]
+        if ehdokkaat:
+            valitut.append(max(ehdokkaat, key=tunnistus))
+    for b in sorted(biisit, key=lambda x: x["taso"]):   # varalla, jos taso puuttuu
+        if len(valitut) >= 3:
+            break
+        if b not in valitut:
+            valitut.append(b)
+    valitut.sort(key=lambda x: x["taso"])
+    kelpaa = [(b, *tilasto[b["id"]][:2]) for b in valitut
+              if tilasto.get(b["id"], (0,))[0] >= TILASTO_MIN]
+    if not kelpaa:
+        return valitut, None
+    b, n, a0 = min(kelpaa, key=lambda x: (x[2] / x[1], -x[1]))
+    return [x for x in valitut if x is not b] + [b], {"n": n, "a0": a0}
 
 
 def esikuuntelu(biisi_id, songs):

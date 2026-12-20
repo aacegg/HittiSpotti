@@ -274,7 +274,7 @@
    * välimuistissa tyylimuutosten yli, mutta uusi katalogi on eri osoite ja
    * tulee varmasti perille – vanha versio antaisi pelaajalle eri päivän
    * biisit kuin muille. */
-  const KATALOGI_K = 68;
+  const KATALOGI_K = 69;
 
   /* Katalogi on kahdessa osassa, ks. scripts/tee_aanet.py.
    *
@@ -462,6 +462,7 @@
       artisti: $("#view-artisti"),
       artistitulos: $("#view-artisti-tulos"),
       stats: $("#view-stats"),
+      vuosi: $("#view-vuosi"),
       help: $("#view-help"),
       loading: $("#view-loading"),
     },
@@ -560,6 +561,12 @@
     kotiJouluKuvaus: $("#koti-joulu-kuvaus"),
     navJoulu: $("#nav-joulu"),
     navJouluNote: $("#nav-joulu-note"),
+    kotiVuosi: $("#koti-vuosi"),
+    kotiVuosiKuvaus: $("#koti-vuosi-kuvaus"),
+    navVuosi: $("#nav-vuosi"),
+    vuosiAlku: $("#vuosi-alku"),
+    vuosiKortit: $("#vuosi-kortit"),
+    vuosiJaa: $("#vuosi-jaa"),
     luukut: $("#luukut"),
     jouluTila: $("#joulu-tila"),
     jouluSija: $("#joulu-sija"),
@@ -898,6 +905,7 @@
     if (name !== "game") { delete el.body.dataset.tier; delete el.body.dataset.kansi; }
     window.scrollTo({ top: 0 });
     if (name === "stats") renderStats();
+    if (name === "vuosi") renderVuosi();
     if (name === "koti") renderKoti();
     if (name === "joulu") { renderJoulu(); paivitaJouluSija(); }
     el.body.classList.toggle("joulu-tunnelma", name === "joulu"
@@ -1044,6 +1052,7 @@
   function refreshDrawer() {
     paivitaUusiMerkit();
     paivitaJouluNakyvyys();
+    paivitaVuosiNakyvyys();
     /* Tila voi muuttua kesken istunnon: Chrome tarjoaa asennuksen vasta
      * hetken päästä, ja asennuksen jälkeen rivi saa kadota ilman uudelleen
      * latausta. Valikon avaus on luonteva hetki tarkistaa se. */
@@ -1497,8 +1506,11 @@
    * ARTISTI_JAADYTYKSET[k - 1] jälkeen, ja sitä edeltävät päivät pysyvät
    * sellaisina kuin ne laskettiin ilman niitä. Toinen erä (naisartistit)
    * lisättiin 20.10.2026: päivät siihen asti, myös jälkikäteen
-   * pelattavat, eivät muutu. */
-  const ARTISTI_JAADYTYKSET = ["2026-10-09", "2026-10-20"];
+   * pelattavat, eivät muutu. Kolmas erä (Jope Ruonansuu, pelaajan
+   * toiveesta) lisättiin joulukuussa 2026. Sen jäädytys on viikon
+   * julkaisun yli, jotta julkaisun viivästyminen ei vaihda jo nähtyä
+   * päivää. */
+  const ARTISTI_JAADYTYKSET = ["2026-10-09", "2026-10-20", "2026-12-27"];
   const kiertoArtistit = () => state.artistit.filter((a) => !a.x);
 
   const artistiPakat = new Map();
@@ -2974,47 +2986,98 @@
    * ja ne jäävät ennalleen. testit/arkisto.mjs kertoo jos niin käy. */
   const PELATUT_PV = 180;
   // PELATUT ALKU
-  const PELATUT_ALKU = dayIndex("2026-10-21");
+  const PELATUT_ALKU = dayIndex("2026-12-21");
   const PELATUT_IDT = new Set([
-    73633714, 79390746, 195401765, 202119691, 202122147, 203884919,
-    209285022, 209286090, 209392475, 209397958, 211107275, 213000944,
-    216691182, 219383158, 219383233, 250411615, 251513984, 252127380,
-    254899412, 255668672, 258514236, 267022867, 268555705, 269274063,
-    270802005, 270985006, 270987112, 271020720, 273860887, 273944385,
-    274562776, 274566073, 274566101, 274960550, 276482322, 291055225,
-    299218907, 304325625, 307823569, 307823627, 309025993, 311221652,
-    329146131, 330861135, 330861699, 361256228, 363624402, 371151366,
-    394359590, 395386054, 397725222, 527774238, 527832297, 552902659,
-    568901900, 612493469, 654974316, 655579545, 656111296, 656144533,
-    679627872, 713509735, 713547026, 713595405, 713786502, 713803285,
-    713807861, 713940227, 716186675, 719411142, 722435356, 723786873,
-    723786874, 723799102, 723799111, 723817582, 723817618, 723817717,
-    724124925, 824699970, 847881102, 862326275, 900375128, 912327488,
-    917181634, 948313792, 959303959, 975470635, 985659260, 985662341,
-    985662808, 1031373186, 1033653367, 1037900754, 1041903663, 1047252453,
-    1047252702, 1051276476, 1053197141, 1069842754, 1078170454, 1084340225,
-    1091328396, 1117486721, 1121257536, 1166823835, 1166838604, 1168574818,
-    1174865548, 1178935690, 1201684781, 1232750831, 1277782170, 1277783580,
-    1281546971, 1320059848, 1327411849, 1338823751, 1347195461, 1350076949,
-    1355621140, 1358652765, 1385016690, 1389778897, 1392974769, 1407728579,
-    1423082712, 1438448127, 1440611746, 1442343386, 1442432723, 1442432728,
-    1442465673, 1442552476, 1442570182, 1442581052, 1442626023, 1442640791,
-    1442644273, 1442669441, 1442701720, 1442769495, 1442787020, 1442814257,
-    1442948058, 1443091488, 1443109086, 1443109289, 1443109515, 1443320225,
-    1443332973, 1443348519, 1443360518, 1443367792, 1443369974, 1443385118,
-    1444288744, 1444293811, 1444294893, 1444325772, 1444328029, 1444592157,
-    1444599106, 1445150322, 1445304280, 1452572521, 1453568595, 1456955177,
-    1462612365, 1465913314, 1470209796, 1478135331, 1478908814, 1492026518,
-    1492369093, 1492369106, 1492372335, 1492516101, 1494240316, 1494397177,
-    1503600362, 1516626959, 1522651576, 1526472165, 1527081914, 1527779898,
-    1547833846, 1565583956, 1565587938, 1565598460, 1568520882, 1569748376,
-    1580370681, 1584365720, 1586169657, 1607934917, 1639869368, 1644413701,
-    1648318611, 1660945502, 1669932214, 1679633043, 1689251146, 1690657357,
-    1691286972, 1728453174, 1735511476, 1743523741, 1751958867, 1751983968,
-    1775187008, 1777420649, 1782578176, 1788680284, 1798232918, 1802263146,
-    1802713659, 1802733073, 1802743230, 1802753093, 1803154584, 1807549695,
-    1815393163, 1818675838, 1840451761, 1844813282, 1875333913,
-  ]);   // 227 biisiä, pelattu 2026-09-03 … 2026-10-20
+    73633714, 73639497, 76157838, 76166074, 79358959, 79390746,
+    182263456, 191861831, 195401765, 196453841, 202119691, 202122147,
+    202270293, 203884919, 209278468, 209285022, 209286090, 209381696,
+    209392475, 209396412, 209397958, 211107275, 213000944, 216663955,
+    216691182, 219382650, 219383158, 219383233, 250393079, 250411615,
+    251513984, 252127380, 254899412, 255077381, 255078223, 255668672,
+    255751849, 257853901, 258514236, 260164918, 260164967, 261211788,
+    267022867, 268555705, 269274063, 270775652, 270776786, 270802005,
+    270982342, 270985006, 270987112, 271020523, 271020720, 271969670,
+    273860877, 273860887, 273928131, 273944385, 273976027, 274562776,
+    274566073, 274566076, 274566077, 274566087, 274566101, 274960550,
+    276482322, 285618334, 285618364, 285618466, 286782862, 291055225,
+    293884784, 294249138, 299218907, 304325625, 307823569, 307823627,
+    307824048, 309025993, 311221652, 312164197, 312335492, 313392654,
+    314319492, 322678018, 329146131, 330861135, 330861699, 331498257,
+    339543848, 361256228, 363624402, 368568582, 368880656, 371151366,
+    384603528, 390118589, 394359584, 394359590, 395386054, 396406980,
+    397725222, 404008439, 408328618, 464701004, 466355386, 466358991,
+    472764571, 473550603, 495151523, 495151669, 505884360, 505884363,
+    517580257, 525166149, 527774238, 527774247, 527832297, 534975532,
+    552902659, 567059717, 568901900, 579320204, 610722444, 610837752,
+    612493469, 654974316, 655227194, 655314001, 655426771, 655479722,
+    655576697, 655579545, 655983308, 656004938, 656081360, 656111296,
+    656144533, 656151423, 656165322, 656246004, 656247887, 679627872,
+    689149630, 713509735, 713547026, 713595405, 713595415, 713646639,
+    713756323, 713786502, 713803285, 713807861, 713821375, 713940227,
+    713940300, 714072857, 714072888, 716185901, 716186675, 719411142,
+    722435356, 723446654, 723786873, 723786874, 723799102, 723799111,
+    723817582, 723817618, 723817717, 723829755, 724124925, 724125152,
+    724259920, 724264670, 787650912, 806124317, 807627094, 815607019,
+    816324017, 824699970, 829442366, 847881102, 862326275, 894503888,
+    900375128, 901270694, 907742643, 912327488, 917181634, 918069323,
+    921519179, 925285574, 929027978, 930868707, 932004636, 942061213,
+    948313792, 959303950, 959303959, 975470635, 979582252, 985659260,
+    985662341, 985662808, 1028815639, 1031372971, 1031373186, 1033653367,
+    1037900750, 1037900754, 1041903663, 1047252453, 1047252702, 1051276476,
+    1053197141, 1055424524, 1066533547, 1067070098, 1069842754, 1078170454,
+    1083969970, 1084340225, 1085713479, 1091328396, 1117486677, 1117486721,
+    1117486723, 1121257536, 1125216947, 1126661762, 1154146366, 1158017687,
+    1159459338, 1159848434, 1162071468, 1166823835, 1166838604, 1168574818,
+    1174865548, 1178935690, 1185651577, 1198692337, 1201684781, 1211371884,
+    1213949284, 1232750831, 1246309726, 1248420559, 1265202802, 1273782965,
+    1277782170, 1277783580, 1281546971, 1290313403, 1308584765, 1308955118,
+    1317862320, 1320059848, 1327377191, 1327411849, 1338823751, 1347195461,
+    1350076949, 1355621140, 1358652765, 1384528069, 1385016690, 1389778897,
+    1391120061, 1391634000, 1392974769, 1403846449, 1407728579, 1423077866,
+    1423082712, 1423082970, 1437310280, 1437313476, 1438448127, 1440297274,
+    1440611746, 1442273936, 1442343386, 1442432723, 1442432728, 1442465673,
+    1442509843, 1442542999, 1442552476, 1442553718, 1442556368, 1442557791,
+    1442570182, 1442581052, 1442586059, 1442599639, 1442607789, 1442608429,
+    1442626023, 1442640791, 1442641370, 1442644273, 1442664864, 1442669441,
+    1442669456, 1442679320, 1442701720, 1442701884, 1442769495, 1442787020,
+    1442787739, 1442814257, 1442947921, 1442948058, 1442948308, 1443091488,
+    1443109086, 1443109289, 1443109515, 1443109871, 1443138191, 1443157200,
+    1443316720, 1443320225, 1443325244, 1443331497, 1443332973, 1443335736,
+    1443348519, 1443352017, 1443352056, 1443357438, 1443360518, 1443360858,
+    1443367792, 1443369974, 1443380231, 1443385118, 1443387892, 1443412881,
+    1443454447, 1443478313, 1443478809, 1443514051, 1443514055, 1443928394,
+    1444287634, 1444288744, 1444293811, 1444294893, 1444324785, 1444325772,
+    1444328029, 1444422973, 1444590997, 1444592157, 1444599106, 1444629821,
+    1445121535, 1445150322, 1445177790, 1445209397, 1445291100, 1445304280,
+    1446894760, 1448035627, 1451945854, 1452572521, 1453370022, 1453568595,
+    1455980700, 1456955177, 1456968883, 1462612365, 1465233222, 1465913314,
+    1470209796, 1474945755, 1478135331, 1478908814, 1483462958, 1484506998,
+    1484661141, 1491979775, 1491980023, 1491983937, 1492026518, 1492369093,
+    1492369106, 1492372335, 1492384280, 1492516087, 1492516101, 1494240316,
+    1494397177, 1494401130, 1494412118, 1494496295, 1498594153, 1502235423,
+    1503600362, 1511929289, 1516626959, 1520194910, 1522651576, 1525773078,
+    1526472165, 1527081914, 1527779898, 1529188205, 1530256626, 1532452598,
+    1536565559, 1537637674, 1547833846, 1554866567, 1560924305, 1564995652,
+    1565583447, 1565583726, 1565583956, 1565587938, 1565598460, 1565598471,
+    1565696108, 1568520882, 1569748376, 1574131089, 1579713733, 1580370681,
+    1584365720, 1586167945, 1586168941, 1586169657, 1586373108, 1607934917,
+    1630980586, 1631325087, 1638672582, 1639869368, 1643505903, 1644413701,
+    1646268330, 1648318611, 1651183829, 1660945502, 1669913119, 1669932214,
+    1674049214, 1677640815, 1679633043, 1680038064, 1688993450, 1689251146,
+    1690657357, 1691286972, 1705302183, 1711847891, 1714469852, 1719637377,
+    1723859718, 1724176544, 1728453174, 1730567013, 1735511476, 1735703357,
+    1743523522, 1743523741, 1743526253, 1743759988, 1746314081, 1746662892,
+    1751958867, 1751983968, 1755387249, 1765148540, 1767450344, 1768847786,
+    1770632423, 1775187008, 1777420649, 1782578176, 1782579895, 1782584628,
+    1785258403, 1788476080, 1788680284, 1798232918, 1800022139, 1802263146,
+    1802713659, 1802733073, 1802733327, 1802743230, 1802748216, 1802751746,
+    1802753093, 1802758328, 1802761869, 1802765172, 1802831697, 1803154584,
+    1807549695, 1815393163, 1816487747, 1816673935, 1818675838, 1819359606,
+    1838669417, 1840451761, 1842057287, 1844813282, 1844944679, 1850977484,
+    1852757956, 1861801973, 1862469321, 1863618105, 1868940357, 1868944683,
+    1868984459, 1869019583, 1869020666, 1872045545, 1872345095, 1875333913,
+    6773323109, 6791537531, 6805456232, 6805542749,
+  ]);   // 532 biisiä, pelattu 2026-09-03 … 2026-12-20
   // PELATUT LOPPU
   const PELATUT_LOPPU = PELATUT_ALKU + PELATUT_PV;
 
@@ -3484,7 +3547,7 @@
   function avaaKutsu(uusi) {
     if (!state.haaste) return;
     const h = state.haaste;
-    el.kutsuTitle.innerHTML = uusi ? "Haaste on <em>valmis!</em>" : "Kutsu <em>kaverit</em>";
+    el.kutsuTitle.textContent = uusi ? "Haaste on valmis!" : "Kutsu kaverit";
     el.kutsuTiedot.textContent = [
       `${h.kierroksia} ${h.kierroksia === 1 ? "kierros" : "kierrosta"}`,
       `${h.kierroksia * DAILY_COUNT} biisiä`,
@@ -4430,6 +4493,7 @@
       : "Viisi biisiä, sama sarja kaikille. Uusi joka aamu.";
     el.kotiDailyNappi.textContent = done ? "Katso tulos" : "Pelaa";
     paivitaJouluNakyvyys();
+    paivitaVuosiNakyvyys();
   }
 
   /* Tason mittari: viisi nousevaa palkkia, tason verran päällä. Väri tulee
@@ -6197,6 +6261,259 @@
     if (kuori) kuori.hidden = true;
   }
 
+  /* ---------- Vuosikooste ----------
+   *
+   * Pelaajan oma vuosi HittiSpotissa, koottuna selaimeen tallennetuista
+   * päivän tuloksista. Mitään ei haeta palvelimelta: peli ei tiedä
+   * pelaajista mitään, eikä koosteen takia ruveta tietämään. Hinta on se,
+   * että kooste näkee vain tämän selaimen historian. Siksi se kertoo
+   * aina mistä päivästä alkaen tiedot ovat, jolloin vajaa historia ei
+   * näytä virheeltä vaan siltä mitä se on.
+   *
+   * Näkyy vuodenvaihteen ympärillä ja vain jos päiviä on tarpeeksi:
+   * kolmen päivän kooste olisi lähinnä nolo. */
+  const VUOSI = 2026;
+  const VUOSI_ALKAA = "2026-12-27";
+  const VUOSI_LOPPUU = "2027-01-31";
+  const VUOSI_MINIMI = 10;   // pelattua päivää, ennen kuin kooste näytetään
+
+  /* Testisivulla päivän voi asettaa osoitteesta (?vuosipv=2026-12-28),
+   * samoin kuin joulukalenterissa. */
+  function vuosiTanaan() {
+    if (location.hostname !== "hittispotti.fi") {
+      const p = new URLSearchParams(location.search).get("vuosipv");
+      if (/^\d{4}-\d{2}-\d{2}$/.test(p || "")) return p;
+    }
+    return todayKey();
+  }
+
+  const pvmLyhyt = (key) => { const d = keyToDate(key); return `${d.getDate()}.${d.getMonth() + 1}.`; };
+
+  function vuosiData() {
+    const avaimet = store.keys();
+    const paivat = avaimet
+      .map((k) => /^daily:(\d{4})-\d{2}-\d{2}$/.exec(k))
+      .filter((m) => m && Number(m[1]) === VUOSI)
+      .map((m) => m[0].slice(6))
+      .sort();
+    const d = {
+      paivat: [], alku: paivat[0] || "", pisteet: 0, biiseja: 0, tunnistettu: 0,
+      salama: [], paras: null, kaudet: new Map(), artistit: new Map(),
+    };
+    for (const pvm of paivat) {
+      const t = store.get(AVAIN.biisi.tulos(pvm), null);
+      if (!t || !Array.isArray(t.results)) continue;
+      d.paivat.push(pvm);
+      d.pisteet += t.score || 0;
+      if (!d.paras || (t.score || 0) > d.paras.score) d.paras = { pvm, score: t.score || 0 };
+      for (const r of t.results) {
+        d.biiseja += 1;
+        if (r.solved) d.tunnistettu += 1;
+        /* Biisi voi puuttua katalogista, jos se on myöhemmin poistettu.
+         * Se lasketaan silti mukaan määriin, mutta vuosikymmen ja artisti
+         * jäävät siltä kertomatta. */
+        const song = state.byId.get(String(r.id));
+        if (r.solved && r.step === 0) d.salama.push(song || null);
+        if (!song) continue;
+        const kausi = Math.floor(song.year / 10) * 10;
+        const k = d.kaudet.get(kausi) || { n: 0, ok: 0 };
+        k.n += 1; if (r.solved) k.ok += 1;
+        d.kaudet.set(kausi, k);
+        const a = d.artistit.get(song.artist) || { n: 0, ok: 0, askeleet: 0 };
+        a.n += 1;
+        if (r.solved) { a.ok += 1; a.askeleet += r.step; }
+        d.artistit.set(song.artist, a);
+      }
+    }
+
+    // ArtistiSpotti: vain päivän artisti, ei rajatonta.
+    const art = { pelatut: 0, voitot: 0, arvaukset: 0, ekalla: 0 };
+    for (const k of avaimet) {
+      const m = /^artisti:daily:(\d{4})-\d{2}-\d{2}$/.exec(k);
+      if (!m || Number(m[1]) !== VUOSI) continue;
+      const t = store.get(k, null);
+      if (!t || !Array.isArray(t.arvaukset)) continue;
+      art.pelatut += 1;
+      if (t.voitto) {
+        art.voitot += 1;
+        art.arvaukset += t.arvaukset.length;
+        if (t.arvaukset.length === 1) art.ekalla += 1;
+      }
+    }
+    d.artisti = art;
+
+    let luukut = 0, luukkuPisteet = 0;
+    if (JOULU_VUOSI === VUOSI) {
+      for (let n = 1; n <= JOULU_LUUKKUJA; n++) {
+        const t = store.get(luukkuAvain(n), null);
+        if (t && t.valmis) { luukut += 1; luukkuPisteet += t.score || 0; }
+      }
+    }
+    d.joulu = { luukut, pisteet: luukkuPisteet };
+    d.putki = ({ ...defaultStats(), ...store.get(AVAIN.biisi.stats, {}) }).bestStreak;
+    return d;
+  }
+
+  const kausiNimiVuosi = (k) => `${k}-luku`;
+  const kausiGen = (k) => `${k}-luvun`;
+  const prosentti = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+
+  function vuosiKortit(d) {
+    const kortit = [];
+    const putki = d.putki >= 2 ? ` Pisin putkesi oli ${d.putki} päivää peräkkäin.` : "";
+    kortit.push([`${d.paivat.length} päivää`,
+      `Pelasit päivän biisit ${d.paivat.length} päivänä.${putki}`]);
+    kortit.push([`${fmt(d.tunnistettu)} / ${fmt(d.biiseja)}`,
+      `Tunnistit ${fmt(d.tunnistettu)} biisiä ${fmt(d.biiseja)}:stä eli ${prosentti(d.tunnistettu, d.biiseja)} %. Pisteitä kertyi yhteensä ${fmt(d.pisteet)}.`]);
+
+    if (d.salama.length) {
+      /* Kovin salamatunnistus: vaikein taso, ja saman tason sisällä
+       * vanhin biisi. Vanhaa biisiä on vaikeampi tunnistaa sekunnin
+       * kymmenyksestä kuin tämän vuoden hittiä. */
+      const kovin = d.salama.filter(Boolean)
+        .sort((a, b) => b.tier - a.tier || a.year - b.year)[0];
+      const lisa = kovin
+        ? ` Kovin niistä: ${kovin.artist} – ${kovin.title}, taso ${TIER_NAMES[kovin.tier] || ""}.`
+        : "";
+      kortit.push([d.salama.length === 1 ? "Kerran" : `${d.salama.length} kertaa`,
+        `Tunnistit biisin 0,1 sekunnista ${d.salama.length === 1 ? "kerran" : `${d.salama.length} kertaa`}.${lisa}`]);
+    }
+
+    if (d.paras && d.paras.score > 0) {
+      const taydet = d.paras.score >= DAILY_COUNT * POINTS[0] ? " Täydet pisteet!" : "";
+      kortit.push([`${fmt(d.paras.score)} p`,
+        `Paras päiväsi oli ${pvmLyhyt(d.paras.pvm)}, jolloin sait ${fmt(d.paras.score)} pistettä.${taydet}`]);
+    }
+
+    /* Vuosikymmenet: vain ne joista on tarpeeksi biisejä, jottei kahden
+     * biisin kausi voita sadan prosentin tuloksella. */
+    const kaudet = [...d.kaudet.entries()].filter(([, k]) => k.n >= 8)
+      .map(([kausi, k]) => ({ kausi, p: k.ok / k.n, n: k.n }));
+    if (kaudet.length >= 2) {
+      const jarj = [...kaudet].sort((a, b) => b.p - a.p || b.n - a.n);
+      const paras = jarj[0], heikoin = jarj[jarj.length - 1];
+      const lisa = heikoin.p < paras.p
+        ? ` Eniten haastetta tarjosi ${kausiNimiVuosi(heikoin.kausi)}, josta tunnistit ${Math.round(heikoin.p * 100)} %.`
+        : "";
+      kortit.push([kausiNimiVuosi(paras.kausi),
+        `Vahvin vuosikymmenesi: tunnistit ${Math.round(paras.p * 100)} % ${kausiGen(paras.kausi)} biiseistä.${lisa}`]);
+    }
+
+    /* Varmin artisti: eniten tunnistettuja biisejä, vähintään kolme, ja
+     * tasatilanteessa nopeimmin tunnistettu. */
+    const artistit = [...d.artistit.entries()].filter(([, a]) => a.ok >= 3)
+      .sort(([, a], [, b]) => b.ok - a.ok || (a.askeleet / a.ok) - (b.askeleet / b.ok));
+    if (artistit.length) {
+      const [nimi, a] = artistit[0];
+      const kaikki = a.ok === a.n ? `kaikki ${a.n} biisiä` : `${a.ok} biisiä ${a.n}:stä`;
+      kortit.push([nimi, `Tunsit tämän artistin parhaiten: tunnistit ${kaikki}.`]);
+    }
+
+    const art = d.artisti;
+    if (art.pelatut >= 3) {
+      const ka = art.voitot ? (art.arvaukset / art.voitot).toLocaleString("fi-FI", { maximumFractionDigits: 1 }) : "";
+      const ekalla = art.ekalla ? ` Ensimmäisellä arvauksella osuit ${art.ekalla === 1 ? "kerran" : `${art.ekalla} kertaa`}.` : "";
+      kortit.push([`${art.voitot} / ${art.pelatut}`,
+        `Ratkaisit ArtistiSpotissa ${art.voitot} päivän artistia ${art.pelatut}:stä${ka ? `, keskimäärin ${ka} arvauksella` : ""}.${ekalla}`]);
+    }
+
+    if (d.joulu.luukut) {
+      kortit.push([`${d.joulu.luukut} luukkua`,
+        `Avasit joulukalenterista ${d.joulu.luukut} luukkua, ja niistä kertyi ${fmt(d.joulu.pisteet)} pistettä.`]);
+    }
+    return kortit;
+  }
+
+  /* Testisivulla (?kooste&demo) koosteen voi täyttää keksityllä
+   * historialla, koska testisivun muisti on eri kuin oikean pelin eikä
+   * siellä ole pelattuja päiviä. Vain päiville, joita ei ole pelattu, ja
+   * vain ennen joulukuuta, jottei tämän päivän peli tai kalenteri muutu.
+   * Oikealla sivulla ei koskaan. */
+  function vuosiDemo() {
+    if (location.hostname === "hittispotti.fi") return;
+    if (!new URLSearchParams(location.search).has("demo")) return;
+    const rnd = mulberry32(hashString("vuosidemo"));
+    for (let i = 0; i < 88; i++) {
+      const pvm = dayKey(new Date(Date.UTC(2026, 8, 3) + i * DAY_MS));
+      if (rnd() < 0.2 || store.get(AVAIN.biisi.tulos(pvm), null)) continue;
+      let score = 0;
+      const results = TIER_CYCLE.map((tier) => {
+        const lista = state.pool.filter((x) => x.tier === tier);
+        const song = lista[Math.floor(rnd() * lista.length)];
+        const solved = rnd() < 0.95 - tier * 0.08;
+        const step = solved ? Math.floor(rnd() * (tier + 1)) % STEPS.length : STEPS.length - 1;
+        const points = solved ? POINTS[step] : 0;
+        score += points;
+        return { id: song.id, step, points, solved };
+      });
+      store.set(AVAIN.biisi.tulos(pvm), { score, results });
+      if (!store.get(AVAIN.artisti.tulos(pvm), null)) {
+        store.set(AVAIN.artisti.tulos(pvm), {
+          arvaukset: Array.from({ length: 1 + Math.floor(rnd() * 5) }, () => "demo"),
+          voitto: rnd() < 0.85,
+        });
+      }
+    }
+  }
+
+  function vuosiNakyy() {
+    const pv = vuosiTanaan();
+    return pv >= VUOSI_ALKAA && pv <= VUOSI_LOPPUU;
+  }
+
+  function paivitaVuosiNakyvyys() {
+    let n = 0;
+    if (vuosiNakyy()) {
+      n = store.keys().filter((k) => k.startsWith(`daily:${VUOSI}-`) && /^daily:\d{4}-\d{2}-\d{2}$/.test(k)).length;
+    }
+    const auki = n >= VUOSI_MINIMI;
+    el.kotiVuosi.hidden = !auki;
+    el.navVuosi.hidden = !auki;
+    if (auki) el.kotiVuosiKuvaus.textContent = `${n} pelattua päivää koottuna yhteen.`;
+  }
+
+  function renderVuosi() {
+    const d = vuosiData();
+    el.vuosiAlku.textContent = d.alku
+      ? `Tällä laitteella ${pvmLyhyt(d.alku)} alkaen.`
+      : "Tällä laitteella ei ole vielä pelattuja päiviä.";
+    const kortit = d.paivat.length ? vuosiKortit(d) : [];
+    el.vuosiKortit.innerHTML = kortit.map(([iso, teksti], i) =>
+      `<li class="vuosi-kortti" style="--vari: var(--t${(i % 5) + 1})">`
+      + `<span class="vuosi-iso">${escapeHtml(iso)}</span>`
+      + `<span class="vuosi-teksti">${escapeHtml(teksti)}</span></li>`).join("");
+    el.vuosiJaa.hidden = !kortit.length;
+  }
+
+  function vuosiJakoteksti() {
+    const d = vuosiData();
+    const rivit = [`🎵 Minun HittiSpotti ${VUOSI}`,
+      `${d.paivat.length} päivää pelattu`,
+      `${fmt(d.tunnistettu)}/${fmt(d.biiseja)} biisiä tunnistettu`];
+    if (d.salama.length) rivit.push(`${d.salama.length} kertaa 0,1 sekunnista`);
+    if (d.paras && d.paras.score > 0) rivit.push(`Paras päivä ${fmt(d.paras.score)} p`);
+    rivit.push("https://hittispotti.fi");
+    return rivit.join("\n");
+  }
+
+  async function jaaVuosi() {
+    const teksti = vuosiJakoteksti();
+    if (navigator.share) {
+      try {
+        await navigator.share({ text: teksti });
+        return;
+      } catch (e) {
+        if (e && e.name === "AbortError") return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(teksti);
+      toast("Kooste kopioitu leikepöydälle.");
+    } catch {
+      toast("Kopiointi ei onnistunut.");
+    }
+  }
+
   // ---------- Tallennus & tilastot ----------
   function defaultStats() {
     return {
@@ -6354,6 +6671,7 @@
     else if (target === "artistirajaton") await avaaRajaton();
     else if (target === "artistitulos") await avaaArtistiTulos();
     else if (target === "stats") show("stats");
+    else if (target === "vuosi") show("vuosi");
     else if (target === "koti") show("koti");
     else if (target === "help") show("help");
     else if (target === "back") show(state.rounds.length ? "game" : "results");
@@ -6456,6 +6774,7 @@
     el.input.addEventListener("focus", () => { if (el.input.value.trim() && !state.selected) onInput(); });
     el.input.addEventListener("blur", () => setTimeout(closeSuggestions, 120));
     el.shareBtn.addEventListener("click", avaaJako);
+    el.vuosiJaa.addEventListener("click", jaaVuosi);
     el.shareClose.addEventListener("click", suljeJako);
     el.shareScrim.addEventListener("click", suljeJako);
     el.shareNative.addEventListener("click", jaaKuva);
@@ -6650,6 +6969,9 @@
       if (haaste) await startHaaste(haaste);
       /* Jaetun tuloksen linkki (?joulu) avaa kalenterin, kun se on auki. */
       else if (new URLSearchParams(location.search).has("joulu") && jouluAuki()) await avaaJoulu();
+      /* ?kooste avaa vuosikoosteen suoraan päivämäärästä riippumatta, jotta
+       * ylläpitäjä näkee oman koosteensa ennen kuin kortti tulee esiin. */
+      else if (new URLSearchParams(location.search).has("kooste")) { vuosiDemo(); state.mode = "daily"; show("vuosi"); }
       /* Jo pelattu päivä aukeaa etusivulle eikä eilisen kaltaiselle
        * tulossivulle: siellä muut pelimuodot ovat heti tarjolla. */
       else if (store.get(AVAIN.biisi.tulos(todayKey()), null)) { state.mode = "daily"; show("koti"); }

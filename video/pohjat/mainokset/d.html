@@ -2,20 +2,18 @@
 <html lang="fi"><head><meta charset="utf-8">
 <link rel="stylesheet" href="yhteinen.css">
 <style>
-.kys { position: absolute; z-index: 6; left: 80px; right: 120px; top: 300px; font-size: 118px; font-weight: 800; letter-spacing: -2px; line-height: 1; }
-.rivi { position: absolute; z-index: 6; left: 80px; right: 120px; display: flex; align-items: center; gap: 34px; padding: 38px 44px; border-radius: 34px; background: #1e1a16; font-size: 58px; font-weight: 700; }
-.rivi i { flex: none; width: 26px; height: 80px; border-radius: 13px; }
-.kommentti { position: absolute; z-index: 6; left: 80px; right: 120px; top: 1290px; text-align: center; font-size: 76px; font-weight: 800; }
-.kommentti span { color: #f5b32e; }
-.ala { position: absolute; z-index: 6; left: 80px; right: 120px; top: 1400px; text-align: center; font-size: 46px; line-height: 1.4; font-weight: 600; color: #a99f91; }
+.kys { position: absolute; z-index: 6; left: 100px; right: 120px; top: 300px; font-size: 118px; font-weight: 800; letter-spacing: -2px; line-height: 1; }
+.rivi { position: absolute; z-index: 6; left: 100px; right: 120px; display: flex; align-items: center; gap: 34px; padding: 38px 44px; border-radius: 34px; background: #1e1a16; font-size: 58px; font-weight: 700; }
+.kommentti { position: absolute; z-index: 6; left: 100px; right: 120px; top: 1290px; text-align: center; font-size: 76px; font-weight: 800; }
+.ala { position: absolute; z-index: 6; left: 100px; right: 120px; top: 1400px; text-align: center; font-size: 46px; line-height: 1.4; font-weight: 600; color: #a99f91; }
 </style></head>
 <body>
 <canvas id="tausta" width="1080" height="1920"></canvas>
 <div class="kys" id="kys">Mitä HittiSpotista puuttuu?</div>
-<div class="rivi" id="r1" style="top:700px"><i style="background:#5ecf9a"></i>Biisi tai artisti, jota ei löydy</div>
-<div class="rivi" id="r2" style="top:880px"><i style="background:#f5b32e"></i>Uusi pelimuoto</div>
-<div class="rivi" id="r3" style="top:1060px"><i style="background:#ff5f6d"></i>Jotain ihan muuta</div>
-<div class="kommentti" id="kom">Kerro <span>kommenteissa</span></div>
+<div class="rivi" id="r1" style="top:700px">Biisi tai artisti, jota ei löydy</div>
+<div class="rivi" id="r2" style="top:880px">Uusi pelimuoto</div>
+<div class="rivi" id="r3" style="top:1060px">Jotain ihan muuta</div>
+<div class="kommentti" id="kom">Kerro kommenteissa</div>
 <div class="ala" id="ala">Jokainen kommentti luetaan.<br>Pelaa: hittispotti.fi</div>
 <script src="yhteinen.js"></script>
 <script>

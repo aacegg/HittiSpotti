@@ -11,7 +11,6 @@
 .koukku, .lopetus { display: grid; place-content: center; justify-items: center; text-align: center; }
 .koukku { padding: 560px 180px 260px 60px; }
 .h1 { font-size: 100px; font-weight: 800; letter-spacing: -2px; line-height: 1.02; max-width: 820px; text-wrap: balance; }
-.h1 em { font-style: normal; color: #5ecf9a; }
 .h2 { margin-top: 36px; font-size: 54px; font-weight: 600; color: #a99f91; }
 .vaihe { position: absolute; inset: 0; z-index: 5; }
 .ylarivi { position: absolute; left: 110px; right: 230px; top: 310px; display: flex; align-items: center; justify-content: space-between; }
@@ -27,7 +26,7 @@
 .pituus small { font-size: 90px; color: #a99f91; margin-left: 8px; letter-spacing: 0; }
 .pisteet { position: absolute; left: 0; right: 80px; top: 1305px; text-align: center; font-size: 54px; font-weight: 700; color: #a99f91; }
 .pisteet b { color: #f2ebdf; }
-.tikkaat { position: absolute; left: 120px; right: 240px; top: 1395px; display: flex; gap: 14px; }
+.tikkaat { position: absolute; left: 110px; right: 270px; top: 1395px; display: flex; gap: 14px; }
 .tikkaat div { flex: 1; text-align: center; font-size: 36px; font-weight: 800; color: #6b6155; }
 .tikkaat div i { display: block; height: 14px; border-radius: 7px; background: #2a2521; margin-bottom: 14px; }
 .vastaus { position: absolute; inset: 0; z-index: 6; display: grid; justify-items: center; align-content: start; padding: 610px 120px 0 40px; text-align: center; }
@@ -39,13 +38,13 @@
 /* Tulostaulu */
 .lopetus { padding: 590px 170px 300px 60px; align-content: start; }
 .lopetus .h1 { font-size: 92px; }
-.taulu { margin-top: 44px; display: grid; gap: 22px; width: 800px; }
+.taulu { margin-top: 44px; display: grid; gap: 24px; width: 740px; }
 .rivi { display: flex; align-items: center; gap: 28px; text-align: left; }
 .rivi img { width: 132px; height: 132px; border-radius: 16px; flex: none; }
-.rivi .m { width: 18px; align-self: stretch; border-radius: 9px; flex: none; }
 .rivi .t { min-width: 0; }
 .rivi .n { font-size: 50px; font-weight: 800; line-height: 1.05; letter-spacing: -1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.rivi .a { font-size: 38px; font-weight: 600; color: #a99f91; margin-top: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rivi .a { font-size: 36px; font-weight: 600; color: #a99f91; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rivi .tt { font-size: 34px; font-weight: 800; margin-top: 4px; }
 .kommentoi { margin-top: 48px; font-size: 64px; font-weight: 800; }
 .lopetus .osoite { margin-top: 34px; }
 /* Tekstitys: puhe sana kerrallaan, aina samalla kaistalla. */
@@ -70,7 +69,7 @@
 </div>
 <div class="vastaus" id="vastaus"><img id="kansi"><div class="nimi" id="vnimi"></div><div class="artisti" id="vartisti"></div></div>
 <div class="kerros lopetus" id="lopetus">
-  <div class="h1">Montako <em>tunnistit?</em></div>
+  <div class="h1">Montako tunnistit?</div>
   <div class="taulu" id="taulu"></div>
   <div class="kommentoi" id="kommentoi">Kommentoi 👇</div>
   <div class="osoite" id="osoite">hittispotti.fi</div>
@@ -83,7 +82,7 @@ const DATA = window.DATA || (() => {
   const b = (tier, artist, title, year) => ({ tier, artist, title, year, kansi: "" });
   const lohko = (a) => ({ alku: a, askeleet: [{ alku: a, soitot: [a + 1.6, a + 2.2], kesto: .1 }, { alku: a + 2.6, soitot: [a + 2.85], kesto: .5 },
     { alku: a + 3.4, soitot: [a + 3.65], kesto: 2 }], laskenta: a + 6, vastaus: a + 7.5, loppu: a + 10.5 });
-  return { bpm: 116, koukku: { otsikko: "Tunnistatko eilisen <em>hitit?</em>", ala: "Kolme biisiä, pätkä pitenee" },
+  return { bpm: 116, koukku: { otsikko: "Tunnistatko eilisen hitit?", ala: "Kolme biisiä, pätkä pitenee" },
     biisit: [b(1, "Artisti", "Biisi yksi", 2001), b(2, "Artisti", "Biisi kaksi", 1985), b(3, "Artisti", "Biisi kolme", 1976)],
     ajat: { koukku: 2.5, lohkot: [lohko(2.5), lohko(13), lohko(23.5)], loppu: 34, kesto: 38 }, sanat: [] };
 })();
@@ -94,8 +93,9 @@ const KESTO = A.kesto;
 $("kotsikko").innerHTML = DATA.koukku.otsikko;
 $("kala").textContent = DATA.koukku.ala;
 $("tikkaat").innerHTML = ["0,1", "0,5", "2", "8", "15"].map((s) => `<div><i></i>${s}</div>`).join("");
-$("taulu").innerHTML = BIISIT.map((b) => `<div class="rivi"><i class="m" style="background:${VARIT[b.tier - 1]}"></i>`
-  + `<img src="${b.kansi}"><div class="t"><div class="n"></div><div class="a"></div></div></div>`).join("");
+// Tason nimi tason värillä: väri kertoo vaikeuden kuten pelissä.
+$("taulu").innerHTML = BIISIT.map((b) => `<div class="rivi"><img src="${b.kansi}"><div class="t">`
+  + `<div class="n"></div><div class="a"></div><div class="tt" style="color:${VARIT[b.tier - 1]}">${TASOT[b.tier]}</div></div></div>`).join("");
 [...$("taulu").children].forEach((r, i) => {
   r.querySelector(".n").textContent = BIISIT[i].title;
   r.querySelector(".a").textContent = `${BIISIT[i].artist}, ${BIISIT[i].year}`;
@@ -113,11 +113,10 @@ function tekstitys(t) {
   if (el.textContent !== S[k].w) {
     el.textContent = S[k].w;
     el.style.transform = "none";
-    const lev = el.scrollWidth, tila = 860;
+    const lev = el.scrollWidth, tila = 820;
     el.dataset.sk = lev > tila ? tila / lev : 1;
   }
   const sk = +el.dataset.sk;
-  el.style.color = S[k].k ? "#5ecf9a" : "#f2ebdf";
   el.style.opacity = 1;
   el.style.transform = `scale(${sk * (.82 + .18 * pomppu((t - S[k].a) / .22))})`;
 }

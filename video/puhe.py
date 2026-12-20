@@ -1,8 +1,8 @@
 """Kertojan puhe: ElevenLabsin with-timestamps-rajapinta.
 
-Jokainen repliikki on lista osia (puhe, näyttö, korostus):
+Jokainen repliikki on lista osia (puhe, näyttö):
 
-    [("Vain", None, False), ("kaksitoista prosenttia", "12 %", True), ...]
+    [("Vain", None), ("kaksitoista prosenttia", "12 %"), ...]
 
 `puhe` menee puhesyntetisaattorille sellaisenaan. Tekstitys näyttää sanan
 kerrallaan; jos osalla on `näyttö`, koko osa näkyy yhtenä sanana sen
@@ -43,34 +43,34 @@ class Repliikki:
     teksti: str                       # syntetisaattorille mennyt teksti
     aani: np.ndarray                  # mono, SR
     kesto: float
-    sanat: list = field(default_factory=list)   # [{"w", "a", "b", "k"}], ajat repliikin alusta
+    sanat: list = field(default_factory=list)   # [{"w", "a", "b"}], ajat repliikin alusta
 
 
 def _tokenit(osat):
     """Koko teksti ja tekstityksen sanat merkkiväleineen."""
     teksti, tokenit = "", []
-    for puhe, naytto, korostus in osat:
+    for puhe, naytto in osat:
         if teksti:
             teksti += " "
         alku = len(teksti)
         teksti += puhe
         if naytto is not None:
-            tokenit.append((naytto, alku, len(teksti), korostus))
+            tokenit.append((naytto, alku, len(teksti)))
             continue
         i = alku
         for sana in puhe.split(" "):
             if sana:
-                tokenit.append((sana, i, i + len(sana), korostus))
+                tokenit.append((sana, i, i + len(sana)))
             i += len(sana) + 1
     return teksti, tokenit
 
 
 def _sanat(tokenit, alut, loput):
     out = []
-    for w, a, b, k in tokenit:
+    for w, a, b in tokenit:
         if a >= len(alut):
             break
-        out.append({"w": w, "a": float(alut[a]), "b": float(loput[min(b, len(loput)) - 1]), "k": bool(k)})
+        out.append({"w": w, "a": float(alut[a]), "b": float(loput[min(b, len(loput)) - 1])})
     return out
 
 
@@ -101,7 +101,7 @@ class Kertoja:
         alut = kohdistus["character_start_times_seconds"]
         loput = kohdistus["character_end_times_seconds"]
         if len(kohdistus["characters"]) != len(teksti):
-            raise SystemExit(f"ElevenLabsin aikaleimat eivät vastaa tekstiä: {teksti!r}")
+            raise SystemExit("ElevenLabsin aikaleimat eivät vastaa tekstiä.")
         # Puheen loppuun ei jätetä ylimääräistä hiljaisuutta: ajoitus
         # perustuu siihen, milloin viimeinen äänne loppuu.
         kesto = min(len(aani) / SR, float(loput[-1]) + 0.12)

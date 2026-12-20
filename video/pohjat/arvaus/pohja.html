@@ -4,7 +4,6 @@
 <style>
 .koukku, .lopetus { padding: 0 180px 220px 60px; display: grid; place-content: center; justify-items: center; text-align: center; }
 .h1 { font-size: 100px; font-weight: 800; letter-spacing: -2px; line-height: 1.02; max-width: 800px; text-wrap: balance; }
-.h1 em { font-style: normal; color: #5ecf9a; }
 .h2 { margin-top: 36px; font-size: 54px; font-weight: 600; color: #a99f91; }
 .vaihe { position: absolute; inset: 0; z-index: 5; }
 .ylarivi { position: absolute; left: 110px; right: 230px; top: 310px; display: flex; align-items: center; justify-content: space-between; }
@@ -33,7 +32,7 @@
 <body>
 <canvas id="tausta" width="1080" height="1920"></canvas>
 <div class="kerros koukku" id="koukku">
-  <div class="h1">Tunnistatko nämä <em>suomihitit?</em></div>
+  <div class="h1">Tunnistatko nämä suomihitit?</div>
   <div class="h2">Kolme biisiä, pätkä pitenee</div>
 </div>
 <div class="vaihe" id="vaihe">
@@ -47,7 +46,7 @@
 </div>
 <div class="vastaus" id="vastaus"><img id="kansi"><div class="nimi" id="vnimi"></div><div class="artisti" id="vartisti"></div></div>
 <div class="kerros lopetus" id="lopetus">
-  <div class="h1">Montako <em>tunnistit?</em></div>
+  <div class="h1">Montako tunnistit?</div>
   <div class="h2">Kerro kommenteissa</div>
   <div class="osoite" id="osoite" style="margin-top:110px">hittispotti.fi</div>
   <div class="loppu-ala">Viisi uutta biisiä joka päivä</div>

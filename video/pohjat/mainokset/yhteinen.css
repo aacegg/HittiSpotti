@@ -5,7 +5,6 @@ body { position: relative; font-family: "B", sans-serif; color: #f2ebdf; }
 canvas { position: absolute; inset: 0; }
 .kerros { position: absolute; inset: 0; z-index: 5; }
 .teksti { position: absolute; z-index: 6; left: 100px; right: 110px; top: 285px; font-size: 78px; line-height: 1.04; font-weight: 800; letter-spacing: -1px; text-wrap: balance; }
-.teksti em { font-style: normal; color: #5ecf9a; }
 .teksti.keski { left: 70px; right: 70px; text-align: center; }
 .puhelin { position: absolute; left: 190px; top: 560px; width: 700px; height: 1482px; z-index: 4; transform-origin: 50% 25%; }
 .puhelin .runko { position: absolute; inset: 0; border-radius: 74px; background: #1e1a16; box-shadow: 0 40px 120px rgba(0,0,0,.65); }

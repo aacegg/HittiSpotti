@@ -227,79 +227,80 @@ def siisti(nimi):
     return nimi.strip()
 
 
-def sanat(teksti, korostus=False):
-    return [(teksti, None, korostus)]
+def sanat(teksti):
+    return [(teksti, None)]
 
 
 def kasikirjoitus(rnd, biisit, luku):
-    """Repliikit osina (puhe, näyttö, korostus) ja koukun näyttöteksti."""
+    """Repliikit osina (puhe, näyttö) ja koukun näyttöteksti.
+
+    Koukun luku on vain otsikossa: sen ääneen lukeminen veisi kolme
+    sekuntia, ja ensimmäisen pätkän pitää soida viimeistään 2 s kohdalla.
+    Kertoja sanoo koukussa vain lyhyen kysymyksen, ja sen tekstitys jätetään
+    pois, koska otsikko näkyy samaan aikaan."""
     if luku:
         n, a0 = luku["n"], luku["a0"]
         pros = round(100 * a0 / n)
         if a0 == 0:
-            puhe = [("Kukaan", None, True), ("ei tunnistanut viimeistä biisiä sekunnin kymmenyksestä!", None, False)]
-            otsikko = "<em>Kukaan</em> ei tunnistanut viimeistä biisiä <em>0,1 sekunnista</em>"
+            otsikko = "Kukaan ei tunnistanut viimeistä biisiä 0,1 sekunnista"
+        elif pros == 0:
+            otsikko = "Alle 1 % tunnisti viimeisen biisin 0,1 sekunnista"
+        elif pros < 50:
+            otsikko = f"Vain {pros} % tunnisti viimeisen biisin 0,1 sekunnista"
         else:
-            if pros == 0:
-                pros_puhe, pros_naytto = "alle prosentti", "alle 1 %"
-            else:
-                pros_puhe, pros_naytto = f"{sanoin(pros)} prosenttia", f"{pros} %"
-            alku = "Vain " if 0 < pros < 50 else ""
-            if not alku:
-                pros_puhe, pros_naytto = pros_puhe[0].upper() + pros_puhe[1:], pros_naytto[0].upper() + pros_naytto[1:]
-            puhe = ([("Vain", None, False)] if alku else []) + [
-                (pros_puhe, pros_naytto, True), ("tunnisti viimeisen biisin", None, False),
-                ("sekunnin kymmenyksestä!", "0,1 sekunnista!", True)]
-            otsikko = f"{alku}<em>{pros_naytto}</em> tunnisti viimeisen biisin <em>0,1 sekunnista</em>"
-        koukku = {"otsikko": otsikko, "ala": rnd.choice(["Pystytkö parempaan?", "Entä sinä?"])}
+            otsikko = f"{pros} % tunnisti viimeisen biisin 0,1 sekunnista"
+        kysymys = rnd.choice(["Pystytkö parempaan?", "Entä sinä?"])
+        koukku = {"otsikko": otsikko, "ala": kysymys}
     else:
-        vaihtoehdot = [
-            ([("Tunnistatko eilisen biisit", None, False), ("sekunnin kymmenyksestä?", "0,1 sekunnista?", True)],
-             "Tunnistatko eilisen biisit <em>0,1 sekunnista?</em>"),
-            ([("Kolme eilistä hittiä.", None, False), ("Montako tunnistat?", None, True)],
-             "Kolme eilistä hittiä. <em>Montako tunnistat?</em>"),
-        ]
-        puhe, otsikko = rnd.choice(vaihtoehdot)
-        koukku = {"otsikko": otsikko, "ala": "Pätkä pitenee joka kierroksella"}
+        kysymys = rnd.choice(["Montako tunnistat?", "Tunnistatko nämä?"])
+        koukku = {"otsikko": "Tunnistatko eilisen biisit 0,1 sekunnista?", "ala": "Pätkä pitenee joka kierroksella"}
+    puhe = sanat(kysymys)
 
     intro, arvaus, paljastus = [], [], []
     for i, b in enumerate(biisit):
         taso = TASOT[b["taso"]]
-        if i == len(biisit) - 1 and luku:
+        if i == 0:
+            vaihto = [None]   # ensimmäinen pätkä soi heti koukun perään
+        elif i == len(biisit) - 1 and luku:
             vaihto = ["Ja se viimeinen!", "Viimeinen biisi!", "Sitten se vaikea!" if b["taso"] >= 4 else "Viimeinen!"]
         else:
             vaihto = [f"Biisi {sanoin(i + 1)}!", f"{JARJ[i + 1]}, {taso}!", f"{JARJ[i + 1]} biisi!",
                       f"Biisi {sanoin(i + 1)}, {taso}."]
-        intro.append(sanat(rnd.choice(vaihto)))
+        valinta = rnd.choice(vaihto)
+        intro.append(sanat(valinta) if valinta else None)
         arvaus.append(sanat(rnd.choice(["Kuka laulaa?", "Tiedätkö jo?", "Arvaa nyt!", "Mikä biisi?", "Tunnistitko?",
                                         "Kuka se on?"])))
-        paljastus.append([("Se oli", None, False), (f"{siisti(b['a'])},", None, True), (f"{siisti(b['t'])}!", None, True)])
-    loppu = [(rnd.choice(["Montako tunnistit?", "No, montako meni oikein?", "Montako sait?"]), None, False),
-             ("Kommentoi!", None, True), ("Pelaa lisää:", None, False), ("hittispotti piste fi.", "hittispotti.fi", True)]
+        paljastus.append([("Se oli", None), (f"{siisti(b['a'])},", None), (f"{siisti(b['t'])}!", None)])
+    loppu = sanat(rnd.choice(["Montako tunnistit? Kommentoi!", "Montako meni oikein? Kommentoi!",
+                              "Montako sait? Kerro kommenteissa!"]))
     return puhe, koukku, intro, arvaus, paljastus, loppu
 
 
 # ---------------------------------------------------------------- aikajana
 
 VALI = 0.3       # hiljainen väli puheen ja pätkän välissä
-PATKAT = [(0.1, 2), (0.5, 1), (2.0, 1)]   # (pituus, soittokerrat)
+PATKAT = [(0.1, 1), (0.5, 1), (2.0, 1)]   # (pituus, soittokerrat)
+ENSIMMAINEN_MAX = 2.0   # ensimmäinen pätkä soi viimeistään tässä
+LOPPU = 3.0             # tulostaulun kesto
+KESTO_MAX = 35.0
 
 
 def aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu):
-    """Laskee ajat puheesta. Palauttaa (ajat, puheet [(t, Repliikki)], klipit [(i, t, kesto)], paljastukset)."""
+    """Laskee ajat puheesta. Palauttaa (ajat, puheet [(t, Repliikki, tekstitys)], klipit [(i, t, kesto)],
+    paljastukset)."""
     puheet, klipit, lohkot, paljastukset = [], [], [], []
 
-    def sano(osat, t):
+    def sano(osat, t, tekstitys=True):
         r = kertoja.sano(osat)
-        puheet.append((t, r))
+        puheet.append((t, r, tekstitys))
         return t + r.kesto
 
-    e = sano(puhe_k, 0.15)
-    koukku = max(2.2, e + 0.2)
+    e = sano(puhe_k, 0.1, tekstitys=False)
+    koukku = max(1.3, e + 0.05)
     t = koukku
     for i in range(len(intro)):
         alku = t
-        e = sano(intro[i], alku + 0.1)
+        e = sano(intro[i], alku + 0.1) if intro[i] else alku + 0.05
         askeleet, s = [], e + VALI
         for k, (kesto, kerrat) in enumerate(PATKAT):
             soitot = []
@@ -312,23 +313,23 @@ def aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu):
         laskenta = soitot[-1] + kesto + 0.3
         e = sano(arvaus[i], laskenta + 0.05)
         vastaus = max(laskenta + 1.5, e + 0.1)
-        e = sano(paljastus[i], vastaus + 0.35)
-        loppu_l = e + 0.35
+        e = sano(paljastus[i], vastaus + 0.3)
+        loppu_l = e + 0.3
         paljastukset.append((i, vastaus, loppu_l))
         lohkot.append({"alku": alku, "askeleet": askeleet, "laskenta": laskenta, "vastaus": vastaus, "loppu": loppu_l})
         t = loppu_l
     loppu_a = t
-    e = sano(loppu, loppu_a + 0.4)
-    kesto = max(e + 1.2, loppu_a + 3.6)
+    e = sano(loppu, loppu_a + 0.3)
+    kesto = max(e + 0.5, loppu_a + LOPPU)
     ajat = {"koukku": koukku, "lohkot": lohkot, "loppu": loppu_a, "kesto": kesto}
     return ajat, puheet, klipit, paljastukset
 
 
 def tarkista_ei_paallekkain(puheet, klipit):
     for _, tk, kk in klipit:
-        for tp, r in puheet:
+        for n, (tp, r, _) in enumerate(puheet):
             if tp < tk + kk + 0.1 and tk - 0.1 < tp + r.kesto:
-                raise SystemExit(f"Puhe {r.teksti!r} osuu pätkän päälle ({tk:.2f} s).")
+                raise SystemExit(f"Repliikki {n + 1} osuu pätkän päälle ({tk:.2f} s).")
 
 
 # ---------------------------------------------------------------- miksaus
@@ -340,7 +341,7 @@ def miksaa(kesto, puheet, klipit, paljastukset, aanet_):
     aanet.kappale(m, BPM, [57, 53, 48, 55], 60 / BPM * 4, kesto, kesto + 1, 12)
     musa = np.stack([m.v[:n], m.o[:n]], axis=1)
     musa /= np.max(np.abs(musa)) + 1e-9
-    alueet = [(t - 0.05, t + r.kesto + 0.1, 0.22) for t, r in puheet]
+    alueet = [(t - 0.05, t + r.kesto + 0.1, 0.22) for t, r, _ in puheet]
     alueet += [(t - 0.3, t + k + 0.2, 0.0) for _, t, k in klipit]
     alueet += [(a, b, 0.12) for _, a, b in paljastukset]
     musa *= kayra(n, alueet, 0.55)[:, None]
@@ -357,21 +358,17 @@ def miksaa(kesto, puheet, klipit, paljastukset, aanet_):
     for i, a, b in paljastukset:
         x, alku = aanet_[i]
         lisaa(biisi, pala(x, alku, b - a, hiv=0.35), a, 1.0)
-    biisi *= kayra(n, [(t - 0.05, t + r.kesto + 0.05, 0.35) for t, r in puheet], 0.85)
+    biisi *= kayra(n, [(t - 0.05, t + r.kesto + 0.05, 0.35) for t, r, _ in puheet], 0.85)
     edessa += biisi
-    for t, r in puheet:
+    for t, r, _ in puheet:
         lisaa(edessa, r.aani, t, 1.0)
     return np.stack([edessa, edessa], axis=1) + musa
 
 
 def tehosteet(raita, ajat):
-    """Samat kuin testi-2:ssa: humahdus lohkon alkuun, tikitys 3-2-1:een, kello vastaukseen."""
-    for k, l in enumerate(ajat["lohkot"]):
+    """Humahdus lohkon alkuun kuten testi-2:ssa. Ei klikkaus- eikä kilahdusääniä (video/TYYLI.md)."""
+    for l in ajat["lohkot"]:
         lisaa(raita, np.stack([aanet.humahdus()] * 2, axis=1), l["alku"] - 0.25, 0.25)
-        for j in range(3):
-            lisaa(raita, np.stack([aanet.nappaus(64 + j * 2, 0.25)] * 2, axis=1), l["laskenta"] + j * 0.5, 0.18)
-        lisaa(raita, np.stack([aanet.onnistui(76 + 2 * k)[:int(1.2 * SR)]] * 2, axis=1), l["vastaus"], 0.12)
-    lisaa(raita, np.stack([aanet.onnistui(81)] * 2, axis=1), ajat["loppu"] + 0.1, 0.15)
 
 
 def kirjoita_wav(st, polku):
@@ -387,11 +384,12 @@ def kirjoita_wav(st, polku):
 
 def tee(args):
     pvm, kaikki = eilinen(args.pvm)
-    print(f"Päivä {pvm}: {', '.join(b['a'] + ' - ' + b['t'] for b in kaikki)}")
+    # Nimiä ei tulosteta lokiin (video/TYYLI.md): ajon loki voi olla julkinen.
+    print(f"Päivä {pvm}: {len(kaikki)} biisiä, tasot {[b['taso'] for b in kaikki]}.")
     luvut = tilastot([b["id"] for b in kaikki])
     biisit, luku = valitse(kaikki, luvut)
     if luku:
-        print(f"Koukku: {luku['a0']}/{luku['n']} tunnisti 0,1 s:sta ({biisit[-1]['a']} - {biisit[-1]['t']}).")
+        print(f"Koukku: {luku['a0']}/{luku['n']} tunnisti 0,1 s:sta (taso {biisit[-1]['taso']}).")
     else:
         print("Koukku: geneerinen (ei tarpeeksi tilastoja).")
 
@@ -402,21 +400,35 @@ def tee(args):
         alku = aanen_alku(x)
         aanet_.append((normalisoi(x, alku), alku))
 
-    rnd = random.Random(f"{pvm}-{args.siemen}")
-    puhe_k, koukku, intro, arvaus, paljastus, loppu = kasikirjoitus(rnd, biisit, luku)
     kertoja = Kertoja(VALIMUISTI / "puhe", hiljainen=args.ei_puhetta)
     if kertoja.hiljainen:
         print("Puhe: hiljainen arvio (ei ääntä, tekstitykset arvioiduissa kohdissa).")
-    ajat, puheet, klipit, paljastukset = aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu)
+    # Repliikit arvotaan päivän siemenellä, joten saman päivän uusinta on
+    # sama video. Jos tulos venyy yli KESTO_MAX:n, arvotaan lyhyemmät.
+    paras = None
+    for yritys in range(6):
+        rnd = random.Random(f"{pvm}-{args.siemen}-{yritys}" if yritys else f"{pvm}-{args.siemen}")
+        puhe_k, koukku, intro, arvaus, paljastus, loppu = kasikirjoitus(rnd, biisit, luku)
+        tulos = (koukku, *aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu))
+        if paras is None or tulos[1]["kesto"] < paras[1]["kesto"]:
+            paras = tulos
+        if paras[1]["kesto"] <= KESTO_MAX:
+            break
+    koukku, ajat, puheet, klipit, paljastukset = paras
     tarkista_ei_paallekkain(puheet, klipit)
-    print(f"Kesto {ajat['kesto']:.1f} s, {len(puheet)} repliikkiä, {len(klipit)} pätkää.")
+    eka = klipit[0][1]
+    if eka > ENSIMMAINEN_MAX:
+        raise SystemExit(f"Ensimmäinen pätkä soi vasta {eka:.2f} s kohdalla (raja {ENSIMMAINEN_MAX} s).")
+    print(f"Kesto {ajat['kesto']:.1f} s, ensimmäinen pätkä {eka:.2f} s, {len(puheet)} repliikkiä, {len(klipit)} pätkää.")
+    if ajat["kesto"] > KESTO_MAX:
+        print(f"Varoitus: kesto ylittää {KESTO_MAX:.0f} s.")
 
     d = datetime.strptime(pvm, "%Y-%m-%d")
     data = {
         "pvm": f"{d.day}.{d.month}.", "bpm": BPM, "koukku": koukku, "ajat": ajat,
         "biisit": [{"tier": b["taso"], "artist": b["a"], "title": siisti(b["t"]), "year": b["v"],
                     "kansi": kansi(b["id"], songs)} for b in biisit],
-        "sanat": [{**s, "a": round(t + s["a"], 3), "b": round(t + s["b"], 3)} for t, r in puheet for s in r.sanat],
+        "sanat": [{**s, "a": round(t + s["a"], 3), "b": round(t + s["b"], 3)} for t, r, nakyy in puheet if nakyy for s in r.sanat],
     }
 
     ULOS.mkdir(exist_ok=True)

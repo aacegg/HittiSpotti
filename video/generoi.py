@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """HittiSpotin automaattiset videot.
 
+    python3 video/generoi.py paiva             TikTok-arvausvideo eilisestä päivästä
+    python3 video/generoi.py paiva --pvm 2026-12-18 --ei-puhetta
     python3 video/generoi.py teaser            tämän päivän viisi biisiä
     python3 video/generoi.py teaser --sivu http://127.0.0.1:8765/
 
-Tulos: output/hittispotti-teaser-<pvm>.mp4, 1080 x 1920, 30 fps.
+Tulos: output/hittispotti-<tila>-<pvm>.mp4, 1080 x 1920, 30 fps.
 
-Riippuvuudet: playwright (Chromium), numpy ja ffmpeg.
+Riippuvuudet: numpy, ffmpeg ja Node + playwright (paiva) tai Pythonin
+playwright (teaser). Päivittäisen videon kuvaus: video/paivittainen.py.
 
 TEASER
 
@@ -46,7 +49,6 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import numpy as np
-from playwright.sync_api import sync_playwright
 
 JUURI = Path(__file__).resolve().parent.parent
 POHJAT = Path(__file__).resolve().parent / "pohjat"
@@ -78,6 +80,7 @@ KOUKUN_PAIKKA = "  async function init() {"
 
 def paivan_biisit(sivu):
     """Tämän päivän biisit pelin omalla logiikalla: (pvm, [{id, tier}])."""
+    from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         selain = p.chromium.launch()
         konteksti = selain.new_context(timezone_id=AIKAVYOHYKE, locale="fi-FI", service_workers="block")
@@ -173,6 +176,7 @@ def kirjoita_wav(x, polku):
 
 def renderoi(pohja, data, kuva_ulos):
     """Pohjan render(t) kuva kerrallaan ffmpegille. Palauttaa (KESTO, KLIPIT)."""
+    from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         selain = p.chromium.launch()
         sivu = selain.new_page(viewport={"width": 1080, "height": 1920})
@@ -236,11 +240,25 @@ def teaser(args):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("tila", choices=["teaser"])
-    ap.add_argument("--sivu", default=SIVU, help="pelin osoite (oletus hittispotti.fi)")
+    ap.add_argument("tila", choices=["paiva", "teaser"])
+    ap.add_argument("--sivu", default=SIVU, help="teaser: pelin osoite (oletus hittispotti.fi)")
+    ap.add_argument("--pvm", help="paiva: mennyt päivä VVVV-KK-PP (oletus eilinen)")
+    ap.add_argument("--ei-puhetta", action="store_true", help="paiva: ei ElevenLabsia, puheen ajat arvioidaan")
+    ap.add_argument("--siemen", default="", help="paiva: vaihtaa repliikkien arvontaa")
+    ap.add_argument("--tehosteet", choices=["kylla", "ei", "molemmat"], default="kylla",
+                    help="paiva: äänitehosteet video/aanet/:sta (molemmat = kaksi versiota vertailuun)")
+    ap.add_argument("--musiikki", choices=["normaali", "hiljaa", "ei", "molemmat"], default="hiljaa",
+                    help="paiva: taustamusiikki (hiljaa = -10 dB; molemmat = ilman ja hiljaa vertailuun)")
+    ap.add_argument("--vaadi-puhe", action="store_true",
+                    help="paiva: kaadu, jos ELEVENLABS_API_KEY puuttuu (automaattiajo)")
+    ap.add_argument("--ulos", help="paiva: tulostiedosto (oletus output/hittispotti-paiva-<pvm>.mp4)")
     args = ap.parse_args()
     if args.tila == "teaser":
         teaser(args)
+    else:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import paivittainen
+        paivittainen.tee(args)
 
 
 if __name__ == "__main__":

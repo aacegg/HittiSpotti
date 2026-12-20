@@ -8,7 +8,11 @@ melodia lasketaan tässä, joten tekijänoikeuksia ei ole kenelläkään muulla.
 import sys
 import wave
 import numpy as np
-from scipy.signal import butter, lfilter
+
+try:
+    from scipy.signal import butter, lfilter
+except ImportError:  # pragma: no cover - ympäristö ilman scipyä
+    butter = lfilter = None
 
 SR = 44100
 rng = np.random.default_rng(7)
@@ -18,7 +22,34 @@ def hz(n):
     return 440 * 2 ** ((n - 69) / 12)
 
 
+def _suodin_fft(x, f, tyyppi, aste):
+    """Butterworthin vahvistuskäyrä taajuustasossa, kun scipyä ei ole.
+    Vaihe on nolla eikä Butterworthin oma, mutta korvin ero on olematon."""
+    n = len(x)
+    if n == 0:
+        return x
+    X = np.fft.rfft(x)
+    fr = np.fft.rfftfreq(n, 1 / SR)
+    fr[0] = 1e-9
+
+    def ala(fc):
+        return 1 / np.sqrt(1 + (fr / fc) ** (2 * aste))
+
+    def yla(fc):
+        return 1 / np.sqrt(1 + (fc / fr) ** (2 * aste))
+
+    if tyyppi == "low":
+        g = ala(f)
+    elif tyyppi == "high":
+        g = yla(f)
+    else:
+        g = yla(f[0]) * ala(f[1])
+    return np.fft.irfft(X * g, n)
+
+
 def suodin(x, f, tyyppi="low", aste=2):
+    if butter is None:
+        return _suodin_fft(x, f, tyyppi, aste)
     b, a = butter(aste, np.asarray(f, dtype=float) / (SR / 2), btype=tyyppi)
     return lfilter(b, a, x)
 
@@ -226,16 +257,8 @@ def video_a(K=1.3):
     kesto = 18.0 * K
     m = Hidas(kesto, K)
     kappale(m.raaka, 118 / K, [57, 53, 48, 55], 2.4 * K, 15.5 * K, kesto, 12)
-    for t in (1.1, 3.2):
-        m.lisaa(napsautus(), t, 0.5)
     for t in (2.35, 7.25, 10.45, 13.9):
         m.lisaa(humahdus(), t - 0.25, 0.45)
-    for i in range(4):
-        m.lisaa(napsautus(), 4.9 + i * 0.55, 0.3)
-    for i in range(5):
-        m.lisaa(napsautus(), 7.6 + i * 0.09, 0.18)
-    m.lisaa(onnistui(81), 10.55, 0.55)
-    m.lisaa(onnistui(76), 14.25, 0.4)
     kirjoita(m.raaka, "a.wav")
 
 
@@ -243,18 +266,9 @@ def video_b(K=1.3):
     kesto = 17.5 * K
     m = Hidas(kesto, K)
     kappale(m.raaka, 124 / K, [52, 48, 55, 50], 2.9 * K, 15.0 * K, kesto, 12)
-    m.lisaa(poks(), 0.2, 0.6)
-    m.lisaa(poks(), 1.25, 0.6, pan=0.2)
-    m.lisaa(onnistui(79), 1.95, 0.3)
     for t in (2.85, 6.45, 9.95, 13.9):
         m.lisaa(humahdus(), t - 0.25, 0.45)
-    for t in (4.2, 5.3, 7.6):
-        m.lisaa(napsautus(), t, 0.5)
     m.lisaa(humahdus(0.8, True), 8.0, 0.5)
-    for i in range(4):
-        m.lisaa(poks(), 10.6 + i * 0.45, 0.4)
-    m.lisaa(onnistui(84), 12.4, 0.5)
-    m.lisaa(onnistui(76), 14.35, 0.4)
     kirjoita(m.raaka, "b.wav")
 
 
@@ -262,15 +276,8 @@ def video_c(K=1.3):
     kesto = 16.5 * K
     m = Hidas(kesto, K)
     kappale(m.raaka, 112 / K, [50, 46, 53, 48], 2.8 * K, 14.0 * K, kesto, 12)
-    m.lisaa(kello(74, 1.6), 0.15, 0.4)
-    m.lisaa(kello(81, 1.6), 0.5, 0.25)
     for t in (2.75, 12.3):
         m.lisaa(humahdus(), t - 0.25, 0.45)
-    for t in (4.35, 5.75, 7.15, 8.55):
-        m.lisaa(napsautus(), t, 0.5)
-        m.lisaa(nappaus(86, .2), t + .25, 0.15)
-    m.lisaa(onnistui(81), 6.5, 0.35)
-    m.lisaa(onnistui(76), 12.45, 0.4)
     kirjoita(m.raaka, "c.wav")
 
 

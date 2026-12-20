@@ -34,6 +34,8 @@ SR = 44100
 OLETUSAANI = "TX3LPaxmHKxFdv7VOQHJ"
 OLETUSMALLI = "eleven_multilingual_v2"
 ASETUKSET = {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True}
+# eleven_v3 hyväksyy vakaudeksi vain 0.0 (luova), 0.5 (luonteva) tai 1.0 (vakaa).
+ASETUKSET_V3 = {"stability": 0.5, "similarity_boost": 0.8}
 # Arvio ilman puhetta: suomenkielinen kertoja puhuu noin 15 merkkiä sekunnissa.
 MERKKIA_SEKUNNISSA = 15.0
 
@@ -108,12 +110,13 @@ class Kertoja:
         return Repliikki(teksti, aani[:int(kesto * SR)], kesto, _sanat(tokenit, alut, loput))
 
     def _hae(self, teksti):
-        avain = hashlib.sha1(json.dumps([self.aani, self.malli, ASETUKSET, teksti]).encode()).hexdigest()[:20]
+        asetukset = ASETUKSET_V3 if self.malli.startswith("eleven_v3") else ASETUKSET
+        avain = hashlib.sha1(json.dumps([self.aani, self.malli, asetukset, teksti]).encode()).hexdigest()[:20]
         self.valimuisti.mkdir(parents=True, exist_ok=True)
         mp3, js = self.valimuisti / f"{avain}.mp3", self.valimuisti / f"{avain}.json"
         if not (mp3.exists() and js.exists()):
-            runko = {"text": teksti, "model_id": self.malli, "voice_settings": ASETUKSET}
-            if "v2_5" in self.malli:
+            runko = {"text": teksti, "model_id": self.malli, "voice_settings": asetukset}
+            if "v2_5" in self.malli or self.malli.startswith("eleven_v3"):
                 runko["language_code"] = "fi"
             req = urllib.request.Request(
                 f"https://api.elevenlabs.io/v1/text-to-speech/{self.aani}/with-timestamps?output_format=mp3_44100_128",

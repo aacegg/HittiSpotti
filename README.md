@@ -243,6 +243,11 @@ tuotannon koodilla ja tarkistetaan:
     node scripts/arkisto.mjs karanteeni
     node testit/arkisto.mjs
 
+Julkaisuputki (`.github/workflows/julkaise.yml`) ajaa saman testin ennen
+julkaisua, ja hylkäys pysäyttää julkaisun. Testi hylkää myös, jos
+kiinnitys ja karanteeni on jäänyt tekemättä, joten ne kuuluvat jokaiseen
+mainiin vietävään muutokseen.
+
 `karanteeni` kirjoittaa app.js:ään viimeisen puolen vuoden aikana pelatut
 biisit (PELATUT_IDT). Ilman sitä katalogin muutos arpoo pakat uudelleen ja
 jo pelattu biisi voi palata viikkojen päästä: ennen tätä niin kävi 12

@@ -48,6 +48,16 @@ jobs:
           # julkaisun koodin (github.event.before).
           fetch-depth: 0
 
+      - name: Arkiston ja karanteenin testi
+        # Sama testi kuin README:n julkaisuohjeessa. Hylkäys pysäyttää
+        # julkaisun ennen kuin mitään menee ulos: esimerkiksi jos
+        # karanteeni ei saa jotakin pelattua biisiä pois ikkunasta, se
+        # palaisi päivän peliin liian aikaisin, tai jos kiinnitys ja
+        # karanteeni on jäänyt tekemättä. Ajastetussa yöajossa koodi ei ole
+        # muuttunut, joten siinä testi jää pois.
+        if: github.event_name != 'schedule'
+        run: node testit/arkisto.mjs
+
       - name: Kokoa julkaistava hakemisto
         # dist/ kootaan git archivella, eli siinä on TASAN ne tiedostot
         # jotka git tuntee. Tämä on tahallaan allowlist eikä poissulkulista:

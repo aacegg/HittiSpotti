@@ -2981,9 +2981,18 @@
    *   node scripts/arkisto.mjs karanteeni
    * Kaikki julkaisun vaiheet README:ssä (Arkisto ja tekstisivut).
    *
-   * Rajoitus: vaihtokohteet haetaan saman kierroksen loppupäästä. Jos
-   * ikkuna ulottuu tason kierroksen loppuun asti, osalle ei löydy paikkaa
-   * ja ne jäävät ennalleen. testit/arkisto.mjs kertoo jos niin käy. */
+   * Vaihtokohde haetaan ensin saman kierroksen loppupäästä ikkunan
+   * jälkeen. Jos ikkuna ulottuu lähelle tason kierroksen loppua, siellä ei
+   * ole tarpeeksi paikkoja: 20.12.2026 julkaisussa neljä Helppo-biisiä jäi
+   * ikkunaan, koska Helppoja on 363 ja niistä 109 oli jo pelattu. Silloin
+   * kohteeksi käy kierroksen jo mennyt päivä (ennen ikkunan alkua). Peli ei
+   * laske menneitä päiviä koskaan uudelleen: ne on kiinnitetty arkistoon,
+   * ja pelissä soi vain kuluva päivä. Mennyt paikka on siksi vapaa, ja
+   * siinä oleva biisi on uudessa järjestyksessä jäänyt soimatta, joten se
+   * pääsee vaihdossa vuoroon. Varapaikkaa käytetään vain kun loppupäässä
+   * ei ole tilaa, jotta muiden biisien päivät eivät muutu.
+   * testit/arkisto.mjs kertoo, jos jokin silti jää ikkunaan, ja julkaisu
+   * kaatuu siihen. */
   const PELATUT_PV = 180;
   // PELATUT ALKU
   const PELATUT_ALKU = dayIndex("2026-12-21");
@@ -3089,13 +3098,19 @@
       if (day > loppu) break;   // paikat ovat päiväjärjestyksessä
       if (day < alku) continue; // menneet päivät jätetään rauhaan
       if (!idt.has(order[pos].id)) continue;
+      let kohde = -1;
       for (let askel = 1; askel < n; askel++) {
         const j = (pos + askel) % n;
         if (cycle * n + j <= loppu) continue;
         if (idt.has(order[j].id)) continue;
-        [order[pos], order[j]] = [order[j], order[pos]];
+        kohde = j;
         break;
       }
+      // Varapaikka: kierroksen mennyt päivä, ks. yllä.
+      for (let j = 0; kohde < 0 && j < n && cycle * n + j < alku; j++) {
+        if (!idt.has(order[j].id)) kohde = j;
+      }
+      if (kohde >= 0) [order[pos], order[kohde]] = [order[kohde], order[pos]];
     }
   }
 

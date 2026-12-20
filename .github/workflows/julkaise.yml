@@ -55,8 +55,18 @@ jobs:
         # palaisi päivän peliin liian aikaisin, tai jos kiinnitys ja
         # karanteeni on jäänyt tekemättä. Ajastetussa yöajossa koodi ei ole
         # muuttunut, joten siinä testi jää pois.
+        # Menneitä päiviä verrataan edelliseen julkaisuun (github.event.before):
+        # yksikään jo pelattu päivä ei saa vaihtua, koska arkistosivu ja
+        # videogeneraattori lukevat ne. Käsiajossa vertailukohta on main.
         if: github.event_name != 'schedule'
-        run: node testit/arkisto.mjs
+        env:
+          EDELLINEN: ${{ github.event.before }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && [ -n "$EDELLINEN" ] \
+             && git cat-file -e "$EDELLINEN^{commit}" 2>/dev/null; then
+            export ARKISTO_VERTAA="$EDELLINEN"
+          fi
+          node testit/arkisto.mjs
 
       - name: Kokoa julkaistava hakemisto
         # dist/ kootaan git archivella, eli siinä on TASAN ne tiedostot

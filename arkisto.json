@@ -4473,6 +4473,48 @@
    "a": {
     "n": "Vesala"
    }
+  },
+  "2026-12-20": {
+   "b": [
+    {
+     "id": 716185901,
+     "a": "Haloo Helsinki!",
+     "t": "Jos Mun Pokka Pettää",
+     "v": 2011,
+     "taso": 1
+    },
+    {
+     "id": 1037900750,
+     "a": "Hausmylly",
+     "t": "Ikävä lokakuu",
+     "v": 1995,
+     "taso": 2
+    },
+    {
+     "id": 1802758328,
+     "a": "Elias Gould",
+     "t": "Raitis Mies",
+     "v": 2024,
+     "taso": 3
+    },
+    {
+     "id": 1453370022,
+     "a": "Mikael Gabriel & Vesa-Matti Loiri",
+     "t": "Lennokki",
+     "v": 2019,
+     "taso": 4
+    },
+    {
+     "id": 6791537531,
+     "a": "Blind Channel",
+     "t": "Diana",
+     "v": 2026,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Stratovarius"
+   }
   }
  }
 }

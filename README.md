@@ -278,6 +278,26 @@ scripts/tee_aanet.py      katalogin jako julkaistaviin osiin
 - Vapaan pelin `state.used` talteen selaimeen (nyt se nollautuu joka
   sivunlatauksella, jolloin toisto alkaa noin 20. sarjassa)
 
+### Joulubiisit joulukalenterin jälkeen
+
+Kirjattu 20.12.2026. Joulukalenteri 2026 kokosi joulubiisivaraston
+(`joulu.json`, `scripts/joulu-ehdokkaat.json`, `scripts/joulu-valinnat.json`),
+jossa on myös ulkomaisia klassikoita, joita pääkatalogissa ei ole. Varastoa
+voisi käyttää vielä kolmella tavalla. Kaikki ajoittuvat syksyyn, koska
+tammikuussa joulubiisejä ei pelaa kukaan.
+
+1. **Pikkujouluhaaste (marras-joulukuu).** Kaverihaaste pelkillä
+   joulubiiseillä. Pikkujouluissa porukka on koolla ja puhelimet esillä,
+   joten tämä voisi levitä parhaiten kaikista. Haastelinkkiin tarvitaan
+   merkintä joulusarjasta, ja sarja arvotaan joulubiiseistä samaan tapaan
+   kuin luukut.
+2. **Joulun vapaa peli (joulukuu).** Vapaan pelin valintoihin "Joulu",
+   jolla joulubiisejä voi pelata rajattomasti kalenterin päivittäisen luukun
+   lisäksi. Nyt luukun pelattuaan pelaajalla ei ole muuta joulupelattavaa.
+3. **Joulukalenteri 2027.** Kalenteri samasta varastosta ja uusista
+   ehdotuksista. Ei samoja luukkuja kuin 2026, mutta klassikot voivat palata.
+   Muista `scripts/tee_joulu.py`:n `--kiinnita 24` ja uusi `JOULU_VUOSI`.
+
 ### Ankkurimainos ylälaitaan
 
 Jätetty hautumaan 22.9.2026. Idea tuli Spotle.io:sta, jossa on alapalkki

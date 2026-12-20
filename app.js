@@ -3546,7 +3546,7 @@
   function avaaKutsu(uusi) {
     if (!state.haaste) return;
     const h = state.haaste;
-    el.kutsuTitle.innerHTML = uusi ? "Haaste on <em>valmis!</em>" : "Kutsu <em>kaverit</em>";
+    el.kutsuTitle.textContent = uusi ? "Haaste on valmis!" : "Kutsu kaverit";
     el.kutsuTiedot.textContent = [
       `${h.kierroksia} ${h.kierroksia === 1 ? "kierros" : "kierrosta"}`,
       `${h.kierroksia * DAILY_COUNT} biisiä`,

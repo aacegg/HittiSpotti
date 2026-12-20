@@ -245,6 +245,8 @@ def main():
     ap.add_argument("--pvm", help="paiva: mennyt päivä VVVV-KK-PP (oletus eilinen)")
     ap.add_argument("--ei-puhetta", action="store_true", help="paiva: ei ElevenLabsia, puheen ajat arvioidaan")
     ap.add_argument("--siemen", default="", help="paiva: vaihtaa repliikkien arvontaa")
+    ap.add_argument("--tehosteet", choices=["kylla", "ei", "molemmat"], default="kylla",
+                    help="paiva: äänitehosteet video/aanet/:sta (molemmat = kaksi versiota vertailuun)")
     ap.add_argument("--ulos", help="paiva: tulostiedosto (oletus output/hittispotti-paiva-<pvm>.mp4)")
     args = ap.parse_args()
     if args.tila == "teaser":

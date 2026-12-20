@@ -16,7 +16,7 @@ tekstitykset näkyvät arvioiduissa kohdissa.
 Ympäristömuuttujat:
     ELEVENLABS_API_KEY    pakollinen oikealle puheelle
     ELEVENLABS_VOICE_ID   ääni (oletus OLETUSAANI)
-    ELEVENLABS_MODEL      malli (oletus eleven_multilingual_v2)
+    ELEVENLABS_MODEL      malli (oletus eleven_v3)
 """
 import base64
 import hashlib
@@ -31,8 +31,8 @@ from pathlib import Path
 import numpy as np
 
 SR = 44100
-OLETUSAANI = "TX3LPaxmHKxFdv7VOQHJ"
-OLETUSMALLI = "eleven_multilingual_v2"
+OLETUSAANI = "3OArekHEkHv5XvmZirVD"   # Christoffer Weiss, natiivi suomi (Voice Library)
+OLETUSMALLI = "eleven_v3"
 ASETUKSET = {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True}
 # eleven_v3 hyväksyy vakaudeksi vain 0.0 (luova), 0.5 (luonteva) tai 1.0 (vakaa).
 ASETUKSET_V3 = {"stability": 0.5, "similarity_boost": 0.8}

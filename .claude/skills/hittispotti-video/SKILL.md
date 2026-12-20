@@ -1,6 +1,6 @@
 ---
 name: hittispotti-video
-description: HittiSpotin päivittäinen TikTok-arvausvideo (video/generoi.py paiva) ja muut videopohjat. Käytä kun käyttäjä haluaa tehdä, muokata, korjata tai tarkistaa HittiSpotin videoita, vaihtaa kertojan ääntä, repliikkejä, musiikkia, tehosteita, asettelua tai aamuajoa (.github/workflows/video.yml).
+description: HittiSpotin päivittäinen TikTok-arvausvideo (video/generoi.py paiva) ja muut videopohjat. Käytä kun käyttäjä haluaa tehdä, muokata, korjata tai tarkistaa HittiSpotin videoita, vaihtaa kertojan ääntä, repliikkejä, musiikkia, tehosteita, asettelua tai yöajoa (.github/workflows/video.yml).
 ---
 
 # HittiSpotin videot
@@ -18,7 +18,7 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 | `video/pohjat/automaatti/paivittainen.html` | Päivittäisen videon pohja (ulkoasu ja animaatiot) |
 | `video/tee_tehosteet.py`, `video/aanet/` | ElevenLabs-tehosteet (jännite, paljastus, suhahdus), repossa valmiina |
 | `video/pohjat/mainokset/aanet.py` | Syntetisoitu taustamusiikki (`kappale`) |
-| `.github/workflows/video.yml` | Aamuajo klo 7 Suomen aikaa, mp4 artefaktiksi |
+| `.github/workflows/video.yml` | Yöajo klo 1 Suomen aikaa, mp4 artefaktiksi |
 
 ## Video lyhyesti
 
@@ -74,10 +74,10 @@ hittispotti-tilastot.hittispotti.workers.dev, api.elevenlabs.io.
 3. Kesto ≤ 35 s ja ensimmäinen pätkä ≤ 2,5 s (tulostuu ajossa).
 4. Lokiin ei tulostu biisien eikä artistien nimiä.
 
-## Aamuajo
+## Yöajo
 
-`.github/workflows/video.yml` ajaa klo 7 Suomen aikaa (cron 04:03 ja 05:03 UTC, väärän tunnin ajo
-ohitetaan) ja tallentaa mp4:n ja kaappaukset artefaktiksi 30 päiväksi. Käsiajo (Run workflow)
+`.github/workflows/video.yml` ajaa klo 1 Suomen aikaa myös kesäaikana (cron 22:03 ja 23:03 UTC; väärä
+ajo tunnistetaan Suomen UTC-erosta ja ohitetaan) ja tallentaa mp4:n ja kaappaukset artefaktiksi 30 päiväksi. Käsiajo (Run workflow)
 ottaa valinnaisen päivän ja siemenen. Salaisuus `ELEVENLABS_API_KEY` repon asetuksissa;
 ilman sitä ajo kaatuu (`--vaadi-puhe`) eikä tee hiljaista videota.
 

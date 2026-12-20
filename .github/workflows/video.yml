@@ -1,6 +1,6 @@
 # Päivittäinen TikTok-video: kolme eilisen päivän biisiä (video/paivittainen.py).
 #
-# Ajetaan joka aamu klo 7 Suomen aikaa. Valmis mp4 tallentuu ajon
+# Ajetaan joka yö klo 1 Suomen aikaa, kun eilinen päivä on mennyt. Valmis mp4 tallentuu ajon
 # artefaktiksi (Actions -> ajo -> Artifacts), josta sen voi ladata.
 # Mitään ei julkaista eikä pushata.
 #
@@ -13,12 +13,12 @@
 name: Päivän video
 
 on:
-  # GitHubin ajastus on UTC:ssä. Klo 7 Suomessa on talvella 05 UTC ja
-  # kesällä 04 UTC, joten ajastetaan molemmat ja ensimmäinen askel jättää
-  # väärän tunnin ajon väliin. Minuutti 3, koska tasatunnin ajot ruuhkautuvat.
+  # GitHubin ajastus on UTC:ssä. Klo 1 Suomessa on talvella 23 UTC ja
+  # kesällä 22 UTC, joten ajastetaan molemmat ja ensimmäinen askel jättää
+  # väärän ajon väliin. Minuutti 3, koska tasatunnin ajot ruuhkautuvat.
   schedule:
-    - cron: "3 4 * * *"
-    - cron: "3 5 * * *"
+    - cron: "3 22 * * *"   # kesäaika (UTC+3)
+    - cron: "3 23 * * *"   # talviaika (UTC+2)
   # Käsiajo: valinnainen päivä ja siemen, esim. uusintaa varten.
   workflow_dispatch:
     inputs:
@@ -43,12 +43,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Onko Suomessa klo 7
+      - name: Onko Suomessa klo 1
         id: aika
+        # Oikea ajastus valitaan Suomen UTC-erosta eikä kellonajasta, koska
+        # GitHub voi myöhästyttää ajastettua ajoa jopa tunnin.
+        env:
+          AJASTUS: ${{ github.event.schedule }}
         run: |
-          tunti=$(TZ=Europe/Helsinki date +%H)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$tunti" != "07" ]; then
-            echo "Suomessa on klo $tunti, ei aja tällä kertaa."
+          if [ "$(TZ=Europe/Helsinki date +%z)" = "+0300" ]; then oikea="3 22 * * *"; else oikea="3 23 * * *"; fi
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$AJASTUS" != "$oikea" ]; then
+            echo "Tämä ajastus ($AJASTUS) ei ole nyt klo 1 Suomessa, ei aja tällä kertaa."
             echo "aja=ei" >> "$GITHUB_OUTPUT"
           else
             echo "aja=kylla" >> "$GITHUB_OUTPUT"

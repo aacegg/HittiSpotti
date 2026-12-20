@@ -51,7 +51,7 @@ kahdesti, sitten lähtölaskenta ja vastaus kansikuvan kanssa.
 
 `paivittainen.html` on päivittäisen TikTok-arvausvideon pohja
 (`python3 video/generoi.py paiva`, kuvaus `video/paivittainen.py`:ssä ja
-taidossa `.claude/skills/hittispotti-video/SKILL.md`). Se ajetaan joka aamu
-klo 7 (`.github/workflows/video.yml`).
+taidossa `.claude/skills/hittispotti-video/SKILL.md`). Se ajetaan joka yö
+klo 1 Suomen aikaa (`.github/workflows/video.yml`).
 
 `teaser.html` on päivän teaserin pohja (`python3 video/generoi.py teaser`).

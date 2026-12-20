@@ -456,6 +456,8 @@ def tee(args):
 
     kertoja = Kertoja(VALIMUISTI / "puhe", hiljainen=args.ei_puhetta)
     if kertoja.hiljainen:
+        if args.vaadi_puhe:
+            raise SystemExit("ELEVENLABS_API_KEY puuttuu, eikä videota tehdä ilman puhetta (--vaadi-puhe).")
         print("Puhe: hiljainen arvio (ei ääntä, tekstitykset arvioiduissa kohdissa).")
     # Repliikit arvotaan päivän siemenellä, joten saman päivän uusinta on
     # sama video. Jos tulos venyy yli KESTO_MAX:n, arvotaan lyhyemmät.

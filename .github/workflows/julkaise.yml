@@ -98,6 +98,19 @@ jobs:
               sys.exit(1)
           PY
 
+      - name: Tarkista ettei videotyökaluja julkaista
+        # video/ (TikTok-generaattori ja pohjat), output/ (generoidut videot)
+        # ja .claude/ (Claude Code -taidot) eivät kuulu pelaajille. Ne
+        # pudotetaan yllä _config.yml:n ja pisteen perusteella; tämä vahti
+        # kaataa julkaisun, jos jokin niistä joskus livahtaa mukaan.
+        run: |
+          for kansio in video output .claude; do
+            if [ -e "dist/$kansio" ]; then
+              echo "dist/$kansio päätyi julkaisuun. Lisää se _config.yml:n exclude-listaan." >&2
+              exit 1
+            fi
+          done
+
       - name: Kokoa arkisto
         # Ennen arkistosivua tarkistetaan, ettei julkaisu vaihda menneitä
         # päiviä: kiinnittämättömät menneet päivät lasketaan nykyisellä

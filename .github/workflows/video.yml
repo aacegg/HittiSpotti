@@ -1,0 +1,108 @@
+# Päivittäinen TikTok-video: kolme eilisen päivän biisiä (video/paivittainen.py).
+#
+# Ajetaan joka aamu klo 7 Suomen aikaa. Valmis mp4 tallentuu ajon
+# artefaktiksi (Actions -> ajo -> Artifacts), josta sen voi ladata.
+# Mitään ei julkaista eikä pushata.
+#
+# Vaatii salaisuuden repon asetuksissa (Settings -> Secrets and variables ->
+# Actions -> New repository secret):
+#   ELEVENLABS_API_KEY   ElevenLabsin API-avain (kertojan puhe)
+#
+# Ajon loki voi olla julkinen, joten generaattori ei tulosta biisien eikä
+# artistien nimiä (video/TYYLI.md).
+name: Päivän video
+
+on:
+  # GitHubin ajastus on UTC:ssä. Klo 7 Suomessa on talvella 05 UTC ja
+  # kesällä 04 UTC, joten ajastetaan molemmat ja ensimmäinen askel jättää
+  # väärän tunnin ajon väliin. Minuutti 3, koska tasatunnin ajot ruuhkautuvat.
+  schedule:
+    - cron: "3 4 * * *"
+    - cron: "3 5 * * *"
+  # Käsiajo: valinnainen päivä ja siemen, esim. uusintaa varten.
+  workflow_dispatch:
+    inputs:
+      pvm:
+        description: "Mennyt päivä VVVV-KK-PP (tyhjä = eilinen)"
+        required: false
+        default: ""
+      siemen:
+        description: "Vaihtaa repliikkien arvontaa (tyhjä = päivän oletus)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paivan-video
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Onko Suomessa klo 7
+        id: aika
+        run: |
+          tunti=$(TZ=Europe/Helsinki date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$tunti" != "07" ]; then
+            echo "Suomessa on klo $tunti, ei aja tällä kertaa."
+            echo "aja=ei" >> "$GITHUB_OUTPUT"
+          else
+            echo "aja=kylla" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.aika.outputs.aja == 'kylla'
+
+      - uses: actions/setup-python@v5
+        if: steps.aika.outputs.aja == 'kylla'
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        if: steps.aika.outputs.aja == 'kylla'
+        with:
+          node-version: "22"
+
+      - name: Riippuvuudet
+        if: steps.aika.outputs.aja == 'kylla'
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-noto-color-emoji
+          pip install -q numpy scipy
+          # Playwright vain tähän ajoon; repossa ei ole package.jsonia.
+          npm install --no-save --no-package-lock --silent playwright
+          npx playwright install --with-deps chromium
+
+      # Puheet, esikuuntelut ja kannet talteen ajosta toiseen, ettei samoja
+      # lauseita tilata ElevenLabsilta uudestaan.
+      - uses: actions/cache@v4
+        if: steps.aika.outputs.aja == 'kylla'
+        with:
+          path: output/.valimuisti
+          key: video-valimuisti-${{ github.run_id }}
+          restore-keys: video-valimuisti-
+
+      - name: Tee video
+        if: steps.aika.outputs.aja == 'kylla'
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          PVM: ${{ github.event.inputs.pvm }}
+          SIEMEN: ${{ github.event.inputs.siemen }}
+        run: |
+          python3 video/generoi.py paiva --vaadi-puhe ${PVM:+--pvm "$PVM"} --siemen "${SIEMEN}"
+          tiedosto=$(ls output/hittispotti-paiva-*.mp4 | head -1)
+          echo "NIMI=$(basename "$tiedosto" .mp4)" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v4
+        if: steps.aika.outputs.aja == 'kylla'
+        with:
+          name: ${{ env.NIMI }}
+          path: |
+            output/hittispotti-paiva-*.mp4
+            output/kaappaukset/
+          retention-days: 30
+          if-no-files-found: error

@@ -249,6 +249,8 @@ def main():
                     help="paiva: äänitehosteet video/aanet/:sta (molemmat = kaksi versiota vertailuun)")
     ap.add_argument("--musiikki", choices=["normaali", "hiljaa", "ei", "molemmat"], default="hiljaa",
                     help="paiva: taustamusiikki (hiljaa = -10 dB; molemmat = ilman ja hiljaa vertailuun)")
+    ap.add_argument("--vaadi-puhe", action="store_true",
+                    help="paiva: kaadu, jos ELEVENLABS_API_KEY puuttuu (automaattiajo)")
     ap.add_argument("--ulos", help="paiva: tulostiedosto (oletus output/hittispotti-paiva-<pvm>.mp4)")
     args = ap.parse_args()
     if args.tila == "teaser":

@@ -1,0 +1,85 @@
+---
+name: hittispotti-video
+description: HittiSpotin päivittäinen TikTok-arvausvideo (video/generoi.py paiva) ja muut videopohjat. Käytä kun käyttäjä haluaa tehdä, muokata, korjata tai tarkistaa HittiSpotin videoita, vaihtaa kertojan ääntä, repliikkejä, musiikkia, tehosteita, asettelua tai aamuajoa (.github/workflows/video.yml).
+---
+
+# HittiSpotin videot
+
+Lue ja noudata video/TYYLI.md ennen videotyötä.
+
+## Mitä on olemassa
+
+| Tiedosto | Tehtävä |
+|---|---|
+| `video/generoi.py` | Komentorivi: `paiva` (päivittäinen video) ja `teaser` |
+| `video/paivittainen.py` | Päivittäisen videon logiikka: biisit, tilastokoukku, käsikirjoitus, aikajana, miksaus |
+| `video/puhe.py` | Kertoja: ElevenLabs with-timestamps, välimuisti, hiljainen arvio ilman avainta |
+| `video/renderoi.js` | Playwright piirtää pohjan kuva kerrallaan; tarkistaa turva-alueen ja keskityksen |
+| `video/pohjat/automaatti/paivittainen.html` | Päivittäisen videon pohja (ulkoasu ja animaatiot) |
+| `video/tee_tehosteet.py`, `video/aanet/` | ElevenLabs-tehosteet (jännite, paljastus, suhahdus), repossa valmiina |
+| `video/pohjat/mainokset/aanet.py` | Syntetisoitu taustamusiikki (`kappale`) |
+| `.github/workflows/video.yml` | Aamuajo klo 7 Suomen aikaa, mp4 artefaktiksi |
+
+## Video lyhyesti
+
+- 1080 x 1920, 30 fps, enintään 35 s (`KESTO_MAX`, ajo kaatuu jos ylittyy).
+- Kolme biisiä **eiliseltä** päivältä `scripts/arkisto.mjs`:n `menneet()`-funktiosta. Kuluvaa päivää ei koskaan käytetä.
+- Koukku: oikea luku tilastopalvelimen julkisesta `/koonti`-koosteesta (osuus, joka tunnisti biisin 0,1 sekunnista; vähintään `TILASTO_MIN` = 30 kierrosta). Tilastobiisi soi viimeisenä. Ilman dataa koukku on geneerinen. **Lukuja ei koskaan keksitä.**
+- Rakenne: koukku → 3 × [0,1 s, 0,5 s, 2 s, 3-2-1, paljastus kansikuvalla] → tulostaulu (n. 3 s).
+- Ensimmäinen pätkä soi viimeistään 2,5 s kohdalla (`ENSIMMAINEN_MAX`).
+- Kertoja Christoffer Weiss (`3OArekHEkHv5XvmZirVD`), malli `eleven_v3`. Puhuu koko videon, **ei koskaan pätkien päällä**: pätkät soivat aina yksin (tarkistus kaataa ajon).
+- Vastaus luetaan: "Se oli <artisti>, <biisi>!". Repliikit arvotaan päivän siemenellä (sama päivä = sama video; `--siemen` vaihtaa).
+- Puheessa numerot sanoina (`puheeksi()`), "sekunnin kymmenyksestä"; ruudulla "0,1 sekunnista".
+- Tekstitys sana kerrallaan kaistalla y 1385–1525, ei koukussa, paljastuksessa eikä tulostaulussa.
+- Taustamusiikki −10 dB (`--musiikki hiljaa`, oletus), vaimenee puheen alle ja vaikenee pätkien ajaksi. Tehosteet 6 dB puhetta hiljempänä (`TEHOSTE_DB`), eivät koskaan pätkien aikana.
+
+## Asettelu (pohja)
+
+Yksi sarake x 200–880, keskikohta tasan x = 540. Sama pystyrytmi joka ruudussa:
+ylätunniste y 355–425, pääelementti y 455–1355, kaista y 1385–1525. Animaatiot vain pystysuunnassa.
+`renderoi.js` mittaa joka 1,5 s keskityksen (540 ± 5 px) ja tallentaa kaappaukset kansioon
+`output/kaappaukset/<pvm>/`; rike kaataa ajon. Turva-alue tarkistetaan 1/3 s välein.
+
+## Komennot
+
+    # oikea video (vaatii ELEVENLABS_API_KEY:n)
+    python3 video/generoi.py paiva
+    python3 video/generoi.py paiva --pvm 2026-12-18 --siemen 2
+    # vertailuversiot
+    python3 video/generoi.py paiva --musiikki molemmat     # ilman musiikkia + -10 dB
+    python3 video/generoi.py paiva --tehosteet molemmat    # tehosteilla + ilman
+    # nopea kokeilu ilman ElevenLabsia (puheen ajat arvioidaan, ei ääntä)
+    python3 video/generoi.py paiva --ei-puhetta
+
+Tulos `output/hittispotti-paiva-<pvm>.mp4` (output/ on gitignoroitu). Välimuisti
+`output/.valimuisti/` (puheet, esikuuntelut, kannet): samaa lausetta ei tilata kahdesti.
+
+Pilviympäristössä: avain annetaan proxylle (verkkosalaisuus hostille api.elevenlabs.io,
+otsake `xi-api-key`), ja komento ajetaan muodossa `ELEVENLABS_API_KEY=proxy-injected python3 ...`.
+Tarvittavat hostit: audio-ssl.itunes.apple.com, itunes.apple.com, is1-ssl.mzstatic.com,
+hittispotti-tilastot.hittispotti.workers.dev, api.elevenlabs.io.
+
+## Muokkaaminen
+
+- **Repliikit**: `kasikirjoitus()` paivittainen.py:ssä. Avauslauseen pitää toimia yksinään ja kestää n. 1,5 s.
+- **Ajoitus ja välit**: `aikajana()`, vakiot `VALI`, `PATKAT`, `LOPPU`, `KESTO_MAX`, `ENSIMMAINEN_MAX`.
+- **Ääni**: `ELEVENLABS_VOICE_ID` / `ELEVENLABS_MODEL` tai `OLETUSAANI` / `OLETUSMALLI` puhe.py:ssä. Kirjaston ääniin tarvitaan maksullinen ElevenLabs-taso (ammattikloonit Creator).
+- **Tehosteet**: kehotteet `video/tee_tehosteet.py`; `--uudet` tekee kaikki uudestaan. Ei klikkaus- eikä kilahdusääniä.
+- **Ulkoasu**: `paivittainen.html`. Pidä sarake, pystyrytmi ja turva-alue; aja video ja katso kaappaukset (`output/kaappaukset/<pvm>/`) ennen kuin näytät käyttäjälle.
+
+## Tarkista aina ennen kuin näytät videon
+
+1. Ajo meni läpi ilman `KESKITYS ... RIKE`- tai `TURVA-ALUE`-rivejä.
+2. Katso kaappaukset itse (esim. ruudukoksi: `ffmpeg -pattern_type glob -i 'k-*.png' -vf "scale=270:-1,tile=8x3" ruudukko.png`).
+3. Kesto ≤ 35 s ja ensimmäinen pätkä ≤ 2,5 s (tulostuu ajossa).
+4. Lokiin ei tulostu biisien eikä artistien nimiä.
+
+## Aamuajo
+
+`.github/workflows/video.yml` ajaa klo 7 Suomen aikaa (cron 04:03 ja 05:03 UTC, väärän tunnin ajo
+ohitetaan) ja tallentaa mp4:n ja kaappaukset artefaktiksi 30 päiväksi. Käsiajo (Run workflow)
+ottaa valinnaisen päivän ja siemenen. Salaisuus `ELEVENLABS_API_KEY` repon asetuksissa;
+ilman sitä ajo kaatuu (`--vaadi-puhe`) eikä tee hiljaista videota.
+
+`video/`, `output/` ja `.claude/` eivät kuulu sivuston julkaisuun: `_config.yml` ja pisteellä
+alkavien poisto pudottavat ne, ja `julkaise.yml`:n vahti kaataa julkaisun, jos ne livahtavat mukaan.

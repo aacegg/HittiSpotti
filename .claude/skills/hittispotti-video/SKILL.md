@@ -11,7 +11,9 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 
 | Tiedosto | Tehtävä |
 |---|---|
-| `video/generoi.py` | Komentorivi: `paiva` (päivittäinen video) ja `teaser` |
+| `video/generoi.py` | Komentorivi: `paiva` (aamuvideo), `ilta` (iltavideo) ja `teaser` |
+| `video/ilta.py` | Iltavideo: tyyppikierto, katalogipooli ilman pelin tulevia biisejä, pikakierros ja kumpi on vanhempi |
+| `video/pohjat/automaatti/ilta.html` | Iltavideon pohja (sama ulkoasu kuin aamussa) |
 | `video/paivittainen.py` | Päivittäisen videon logiikka: biisit, tilastokoukku, käsikirjoitus, aikajana, miksaus |
 | `video/puhe.py` | Kertoja: ElevenLabs with-timestamps, välimuisti, hiljainen arvio ilman avainta |
 | `video/renderoi.js` | Playwright piirtää pohjan kuva kerrallaan; tarkistaa turva-alueen ja keskityksen |
@@ -33,12 +35,28 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 - Tekstitys sana kerrallaan kaistalla y 1385–1525, ei koukussa, paljastuksessa eikä tulostaulussa.
 - Taustamusiikki −10 dB (`--musiikki hiljaa`, oletus), vaimenee puheen alle ja vaikenee pätkien ajaksi. Tehosteet 6 dB puhetta hiljempänä (`TEHOSTE_DB`), eivät koskaan pätkien aikana.
 
+## Iltavideo
+
+`python3 video/generoi.py ilta [--pvm VVVV-KK-PP] [--tyyppi kumpi]`, tulos
+`output/hittispotti-ilta-<pvm>-<tyyppi>.mp4`. Tyyppi viikkorytmin mukaan (`tyyppi_paivalle`):
+ma pikakierros, ti kumpi, ke artisti, to unohdettu, pe vaikein; la ja su vuorotellen jokin
+muista niin, ettei sama tyyppi ole koskaan kahtena päivänä peräkkäin (`tarkista_kierto`
+ajetaan joka kerta). Tehty: **pikakierros** (10 biisiä Helppo/Keskitaso, 2 s pätkä, vastaus
+heti, kymmenes jää auki) ja **kumpi** (3 paria, vuosiero 3-12, katalogin vuosi). Muut tyypit
+ohitetaan ilmoituksella, kunnes ne tehdään.
+
+Biisit katalogista (`katalogi.json`, ei täytebiisejä), pois pelin päivät tänään + 90 päivää
+pelin omalla arvonnalla (`laskin`) ja eilinen päivä (aamuvideo). Vain 30 s esikuuntelujen
+pätkiä. Kertoja, miksaus, tehosteet, 35 s raja ja tarkistukset samat kuin aamussa.
+
 ## Asettelu (pohja)
 
 Yksi sarake x 200–880, keskikohta tasan x = 540. Sama pystyrytmi joka ruudussa:
 ylätunniste y 355–425, pääelementti y 455–1355, kaista y 1385–1525. Animaatiot vain pystysuunnassa.
 `renderoi.js` mittaa joka 1,5 s keskityksen (540 ± 5 px) ja tallentaa kaappaukset kansioon
-`output/kaappaukset/<pvm>/`; rike kaataa ajon. Turva-alue tarkistetaan 1/3 s välein.
+`output/kaappaukset/<pvm>/` (iltavideo `output/kaappaukset/ilta-<pvm>-<tyyppi>/`); rike kaataa ajon.
+Vierekkäiset kokonaisuudet (iltavideon parit, ruudukko) merkitään `.ryhma`-luokalla, jolloin
+niiden keskitys mitataan laatikkona. Turva-alue tarkistetaan 1/3 s välein.
 
 ## Komennot
 

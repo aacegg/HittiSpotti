@@ -1,0 +1,397 @@
+"""Iltavideo: aamun "eilisen biisit" -videon rinnalle joka päivä eri tyyppi.
+
+    python3 video/generoi.py ilta [--pvm 2026-12-21] [--tyyppi kumpi] [--ei-puhetta]
+
+Tulos: output/hittispotti-ilta-<pvm>-<tyyppi>.mp4, 1080 x 1920, enintään 35 s.
+
+TYYPIT JA VIIKKORYTMI (tyyppi_paivalle)
+
+    ma  pikakierros   10 biisiä, 2 s pätkä kukin, vastaus heti perään;
+                      kymmenes jää auki: "Kommentoi vastauksesi!"
+    ti  kumpi         kaksi pätkää, kumpi julkaistiin ensin (katalogin vuosi)
+    ke  artisti       3 saman artistin biisiä (ei vielä tehty)
+    to  unohdettu     "Unohdettu hitti #N" (ei vielä tehty)
+    pe  vaikein       viikon huonoiten tunnistettu biisi (ei vielä tehty)
+    la, su            vuorotellen jokin edellisistä niin, ettei sama tyyppi
+                      ole koskaan kahtena päivänä peräkkäin
+
+MISTÄ BIISIT
+
+Katalogista (katalogi.json) vain arvattavat biisit (ei täytebiisejä), ja
+niistä pois kaikki, jotka pelin oma arvonta (scripts/arkisto.mjs, laskin)
+tuo päivän peliin tänään tai seuraavan 90 päivän aikana, sekä aamuvideon
+eilinen päivä. Näin iltavideo ei paljasta tulevia vastauksia. Pätkät ovat
+Applen 30 s esikuunteluista kuten pelissä, ja nimiä ei tulosteta lokiin.
+
+Kertoja, ulkoasu, miksaus ja tarkistukset ovat samat kuin aamuvideossa
+(video/paivittainen.py, video/TYYLI.md).
+"""
+import json
+import random
+import shutil
+import subprocess
+import tempfile
+from datetime import date, datetime, timedelta
+from pathlib import Path
+
+import numpy as np
+
+import paivittainen as P
+from paivittainen import SR, sanat, sanoin, siisti, Lyhin, Kertoja
+
+POHJA = P.TAALLA / "pohjat" / "automaatti" / "ilta.html"
+TULEVAT_PV = 90
+
+TYYPIT = ["pikakierros", "kumpi", "artisti", "unohdettu", "vaikein"]
+TEHDYT = {"pikakierros", "kumpi"}
+NIMET = {"pikakierros": "Pikakierros", "kumpi": "Kumpi on vanhempi?", "artisti": "Tunnistatko artistin?",
+         "unohdettu": "Unohdettu hitti", "vaikein": "Viikon vaikein"}
+VIIKKO0 = date(2026, 1, 5)   # maanantai, viikkolaskurin alku
+
+
+# ---------------------------------------------------------------- tyyppikierto
+
+def tyyppi_paivalle(pvm):
+    """Arkipäivinä kiinteä tyyppi, viikonloppuna vuorotellen jokin muista.
+
+    Lauantai ei ole perjantain "vaikein", sunnuntai ei ole lauantain tyyppi
+    eikä maanantain "pikakierros", joten sama tyyppi ei koskaan osu kahdelle
+    peräkkäiselle päivälle."""
+    d = date.fromisoformat(pvm)
+    vp = d.weekday()
+    if vp < 5:
+        return TYYPIT[vp]
+    vk = (d - VIIKKO0).days // 7
+    la = [t for t in TYYPIT if t != "vaikein"][vk % 4]
+    if vp == 5:
+        return la
+    return [t for t in TYYPIT if t not in (la, "pikakierros")][vk % 3]
+
+
+def tarkista_kierto(alku="2026-01-01", paivia=800):
+    edellinen = None
+    d = date.fromisoformat(alku)
+    for _ in range(paivia):
+        t = tyyppi_paivalle(d.isoformat())
+        if t == edellinen:
+            raise SystemExit(f"Tyyppikierto: {t} kahtena päivänä peräkkäin ({d}).")
+        edellinen, d = t, d + timedelta(days=1)
+
+
+# ---------------------------------------------------------------- biisit
+
+def suljetut(pvm):
+    """Tunnisteet, jotka eivät saa näkyä illan vastauksina: pelin päivät
+    pvm ... pvm + TULEVAT_PV (pelin omalla arvonnalla tai kiinnitettyinä)
+    ja eilinen päivä (aamuvideo)."""
+    koodi = """
+import("./scripts/arkisto.mjs").then((m) => {
+  const [pvm, n] = [process.argv[1], Number(process.argv[2])];
+  const lisaa = (k, d) => { const [y, kk, p] = k.split("-").map(Number);
+    return new Date(Date.UTC(y, kk - 1, p + d)).toISOString().slice(0, 10); };
+  const l = m.laskin(null), ark = m.lueArkisto().paivat, ids = new Set();
+  for (let i = 0; i <= n; i++) {
+    const k = lisaa(pvm, i);
+    for (const s of (ark[k] ? ark[k].b : l.biisit(k))) ids.add(s.id);
+  }
+  const p = m.menneet(pvm), eil = Object.keys(p).sort().at(-1);
+  if (eil) for (const s of p[eil].b) ids.add(s.id);
+  console.log(JSON.stringify([...ids]));
+});"""
+    tulos = subprocess.run(["node", "-e", koodi, pvm, str(TULEVAT_PV)], cwd=P.JUURI, capture_output=True, text=True)
+    if tulos.returncode:
+        raise SystemExit(tulos.stderr.strip() or "arkisto.mjs kaatui")
+    return set(json.loads(tulos.stdout))
+
+
+def pooli(pvm, tasot, songs):
+    pois = suljetut(pvm)
+    kaikki = json.loads((P.JUURI / "katalogi.json").read_text(encoding="utf-8"))
+    p = [{"id": s["id"], "a": s["artist"], "t": s["title"], "v": s["year"], "taso": s["tier"]}
+         for s in kaikki if s.get("peli") is not False and s["tier"] in tasot and s["id"] not in pois
+         and (songs.get(s["id"]) or {}).get("preview") and s.get("year")]
+    print(f"Pooli: {len(p)} biisiä tasoilta {sorted(tasot)} ({len(pois)} pelin tulevaa tai eilistä pois).")
+    return p
+
+
+def valitse_pikakierros(rnd, p):
+    """10 tunnettua biisiä (Helppo ja Keskitaso), eri artistit, enintään
+    kolme samalta vuosikymmeneltä. Helpot ensin."""
+    rnd.shuffle(p)
+    out, artistit, vk = [], set(), {}
+    for taso, maara in ((1, 6), (2, 4)):
+        for b in p:
+            if len([x for x in out if x["taso"] == taso]) >= maara:
+                break
+            d = b["v"] // 10
+            if b["taso"] != taso or b["a"].lower() in artistit or vk.get(d, 0) >= 3:
+                continue
+            out.append(b)
+            artistit.add(b["a"].lower())
+            vk[d] = vk.get(d, 0) + 1
+    if len(out) < 10:
+        raise SystemExit("Pikakierrokselle ei löytynyt kymmentä sopivaa biisiä.")
+    return out
+
+
+def valitse_kumpi(rnd, p, pareja=3):
+    """Parit tunnetuista biiseistä (Helppo, Keskitaso, Vaikea): eri artistit,
+    vuosien ero 3-12 (ei liian helppo eikä arpa), jokaisen parin vanhempi eri
+    vuosikymmeneltä. Kumpi soi ensin arvotaan."""
+    rnd.shuffle(p)
+    parit, artistit, vk = [], set(), set()
+    for i, a in enumerate(p):
+        if len(parit) == pareja:
+            break
+        if a["a"].lower() in artistit:
+            continue
+        for b in p[i + 1:]:
+            ero = abs(a["v"] - b["v"])
+            if b["a"].lower() in artistit or b["a"].lower() == a["a"].lower() or not 3 <= ero <= 12:
+                continue
+            if min(a["v"], b["v"]) // 10 in vk:
+                continue
+            pari = [a, b] if rnd.random() < 0.5 else [b, a]
+            parit.append(pari)
+            artistit |= {a["a"].lower(), b["a"].lower()}
+            vk.add(min(a["v"], b["v"]) // 10)
+            break
+    if len(parit) < pareja:
+        raise SystemExit("Kumpi on vanhempi -videolle ei löytynyt tarpeeksi pareja.")
+    return parit
+
+
+# ---------------------------------------------------------------- käsikirjoitus ja aikajana
+
+PATKA = 2.0
+VASTAUS_MAX, VASTAUS_MIN = 1.2, 0.8
+
+
+def pikakierros(kertoja, rnd, biisit, vastaus=VASTAUS_MAX):
+    puheet, klipit, paljastukset, kierrokset = [], [], [], []
+
+    def sano(osat, t, tekstitys=True):
+        r = kertoja.sano(osat)
+        puheet.append((t, r, tekstitys))
+        return t + r.kesto
+
+    n = len(biisit)
+    e = sano(sanat(rnd.choice(["Pikakierros! Valmiina?", "Kymmenen biisiä. Valmiina?", "Montako tunnistat?"])),
+             0.1, tekstitys=False)
+    koukku = max(1.2, e + 0.05)
+    t = koukku
+    for i in range(n):
+        soitto = t + (0.25 if i == 0 else 0.15)
+        klipit.append((i, soitto, PATKA))
+        auki = i == n - 1
+        v = None if auki else soitto + PATKA + 0.05
+        loppu = soitto + PATKA + 0.3 if auki else v + vastaus
+        if v is not None:
+            paljastukset.append((n + i, v, loppu))   # sama biisi jatkuu pätkän perästä
+        kierrokset.append({"alku": t, "soitto": soitto, "kesto": PATKA, "vastaus": v, "loppu": loppu})
+        t = loppu
+    loppu_a = t
+    e = sano(sanat(rnd.choice(["Kommentoi vastauksesi!", "Mikä se oli? Kommentoi vastauksesi!"])),
+             loppu_a + 0.2, tekstitys=False)
+    kesto = max(e + 0.6, loppu_a + 2.8)
+    ajat = {"koukku": koukku, "kierrokset": kierrokset, "loppu": loppu_a, "kesto": kesto}
+    tapahtumat = [("isku", "paljastus", k["vastaus"] - 0.08, -10) for k in kierrokset if k["vastaus"]]
+    viim = kierrokset[-1]
+    tapahtumat.append(("nousu", "jannite", kierrokset[-2]["vastaus"], viim["soitto"] - 0.1, -6))
+    return ajat, puheet, klipit, paljastukset, tapahtumat
+
+
+def kumpi(kertoja, rnd, parit):
+    puheet, klipit, paljastukset, lohkot = [], [], [], []
+
+    def sano(osat, t, tekstitys=True):
+        r = kertoja.sano(osat)
+        puheet.append((t, r, tekstitys))
+        return t + r.kesto
+
+    e = sano(sanat(rnd.choice(["Kumpi on vanhempi?", "Kumpi julkaistiin ensin?"])), 0.1, tekstitys=False)
+    koukku = max(1.2, e + 0.05)
+    t = koukku
+    np_ = len(parit)
+    for p, pari in enumerate(parit):
+        alku = t
+        if p == 0:
+            e = alku
+        else:
+            vaihto = ["Viimeinen pari!"] if p == np_ - 1 else ["Seuraava pari!", f"Pari {sanoin(p + 1)}!", "Sitten nämä!"]
+            e = sano(sanat(rnd.choice(vaihto)), alku + 0.1)
+        a = e + 0.3
+        b = a + PATKA + 0.35
+        i, j = 2 * p, 2 * p + 1
+        klipit += [(i, a, PATKA), (j, b, PATKA)]
+        kysymys = b + PATKA + 0.25
+        e = sano(sanat(rnd.choice(["Kumpi on vanhempi?", "Kumpi ensin?", "Ykkönen vai kakkonen?"])),
+                 kysymys + 0.05, tekstitys=False)   # kysymys on ruudulla koko parin ajan
+        vastaus = e + 0.4
+        o = 0 if pari[0]["v"] < pari[1]["v"] else 1
+        ero = abs(pari[0]["v"] - pari[1]["v"])
+        nimi = ["Ykkönen", "Kakkonen"][o]
+        e = sano(sanat(rnd.choice([f"{nimi}!", f"{nimi} on vanhempi!", f"{nimi}, {sanoin(ero)} vuotta vanhempi!"])),
+                 vastaus + 0.3, tekstitys=False)    # vuodet ovat ruudulla
+        loppu = max(e + 0.4, vastaus + 2.0)
+        paljastukset.append((2 * np_ + 2 * p + o, vastaus, loppu))   # vanhempi jatkuu pätkästään
+        lohkot.append({"alku": alku, "soitot": [a, b], "kesto": PATKA, "kysymys": kysymys,
+                       "vastaus": vastaus, "loppu": loppu, "vanhempi": o, "biisit": [i, j]})
+        t = loppu
+    loppu_a = t
+    e = sano(sanat(rnd.choice(["Montako sait oikein? Kommentoi!", "Montako arvasit oikein? Kommentoi!"])),
+             loppu_a + 0.3, tekstitys=False)
+    kesto = max(e + 0.5, loppu_a + 3.0)
+    ajat = {"koukku": koukku, "parit": lohkot, "loppu": loppu_a, "kesto": kesto}
+    tapahtumat = []
+    for p, l in enumerate(lohkot):
+        if p:
+            tapahtumat.append(("isku", "suhahdus", l["alku"] - 0.35, -6))
+        tapahtumat.append(("nousu", "jannite", l["kysymys"], l["vastaus"], -6))
+        tapahtumat.append(("isku", "paljastus", l["vastaus"] - 0.1, -6))
+    return ajat, puheet, klipit, paljastukset, tapahtumat
+
+
+# ---------------------------------------------------------------- tehosteet
+
+def tehosteet(n, tapahtumat, klipit, puheet):
+    """Samat ElevenLabs-tehosteet kuin aamussa (video/aanet/), voimakkuus
+    kertojan tehollisarvosta. Isku soi kohdassaan, nousu päättyy annettuun
+    kohtaan. Puheen alla vaimeammin, pätkien aikana ei mitään."""
+    def rms(x):
+        x = x[np.abs(x) > 0.01]
+        return float(np.sqrt(np.mean(x ** 2))) if len(x) else 0.0
+
+    puhe_rms = rms(np.concatenate([r.aani for _, r, _ in puheet])) or 0.1
+    lataukset = {}
+    raita = np.zeros(n)
+    for tap in tapahtumat:
+        nimi, db = tap[1], tap[-1]
+        if nimi not in lataukset:
+            x = P.lue_aani(P.TEHOSTEET / f"{nimi}.mp3")
+            lataukset[nimi] = x / (rms(x) + 1e-9) * puhe_rms
+        x = lataukset[nimi] * 10 ** (db / 20)
+        if tap[0] == "isku":
+            P.lisaa(raita, x, tap[2])
+        else:
+            a, b = tap[2], tap[3]
+            pit = min(len(x), int(max(0.0, b - a) * SR))
+            if pit <= 0:
+                continue
+            j = x[len(x) - pit:].copy()
+            h = min(len(j), int(0.08 * SR))
+            j[:h] *= np.linspace(0, 1, h)
+            P.lisaa(raita, j, b - pit / SR)
+    alueet = [(t - 0.05, t + r.kesto + 0.05, 0.3) for t, r, _ in puheet]
+    alueet += [(t - 0.15, t + k + 0.15, 0.0) for _, t, k in klipit]
+    raita *= P.kayra(n, alueet, 1.0, ramppi=0.04)
+    return np.stack([raita, raita], axis=1)
+
+
+# ---------------------------------------------------------------- pääohjelma
+
+def suomen_paiva():
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("Europe/Helsinki")).date().isoformat()
+
+
+def tee(args):
+    tarkista_kierto()
+    pvm = args.pvm or suomen_paiva()
+    tyyppi = args.tyyppi or tyyppi_paivalle(pvm)
+    print(f"Ilta {pvm}: {tyyppi}.")
+    if tyyppi not in TEHDYT:
+        print(f"Tyyppiä {tyyppi} ei ole vielä tehty, iltavideo jää tältä päivältä väliin.")
+        return []
+
+    songs = {s["id"]: s for s in json.loads((P.JUURI / "songs.json").read_text(encoding="utf-8"))}
+    kertoja = Kertoja(P.VALIMUISTI / "puhe", hiljainen=args.ei_puhetta)
+    if kertoja.hiljainen:
+        if args.vaadi_puhe:
+            raise SystemExit("ELEVENLABS_API_KEY puuttuu, eikä videota tehdä ilman puhetta (--vaadi-puhe).")
+        print("Puhe: hiljainen arvio (ei ääntä, tekstitykset arvioiduissa kohdissa).")
+
+    rnd_b = random.Random(f"ilta-{pvm}-{tyyppi}-{args.siemen}")
+    if tyyppi == "pikakierros":
+        biisit = valitse_pikakierros(rnd_b, pooli(pvm, {1, 2}, songs))
+        jatko = PATKA                 # paljastus jatkaa pätkän perästä
+    else:
+        try:   # tunnetuimmat ensin, Vaikea mukaan vain jos pareja ei muuten löydy
+            parit = valitse_kumpi(rnd_b, pooli(pvm, {1, 2}, songs))
+        except SystemExit:
+            parit = valitse_kumpi(rnd_b, pooli(pvm, {1, 2, 3}, songs))
+        biisit = [b for pari in parit for b in pari]
+        jatko = PATKA
+    print(f"Valittu {len(biisit)} biisiä, tasot {[b['taso'] for b in biisit]}, "
+          f"vuosikymmenet {sorted({b['v'] // 10 * 10 for b in biisit})}.")
+
+    aanet_ = []
+    for b in biisit:
+        x = P.lue_aani(P.esikuuntelu(b["id"], songs))
+        alku = P.aanen_alku(x)
+        aanet_.append((P.normalisoi(x, alku), alku))
+    aanet_ += [(x, alku + int(jatko * SR)) for x, alku in aanet_]
+
+    def tee_aikajana(rnd):
+        if tyyppi == "pikakierros":
+            tulos = pikakierros(kertoja, rnd, biisit)
+            ylitys = tulos[0]["kesto"] - P.KESTO_MAX
+            if ylitys > 0:   # vastausruutu lyhenee ennen kuin repliikit
+                v = max(VASTAUS_MIN, VASTAUS_MAX - ylitys / (len(biisit) - 1) - 0.01)
+                tulos = pikakierros(kertoja, rnd, biisit, v)
+            return tulos
+        return kumpi(kertoja, rnd, parit)
+
+    yritykset = [random.Random(f"ilta-{pvm}-{args.siemen}-{y}") for y in range(8)] + [Lyhin]
+    paras = None
+    for rnd in yritykset:
+        tulos = tee_aikajana(rnd)
+        if tulos[0]["kesto"] <= P.KESTO_MAX and tulos[2][0][1] <= P.ENSIMMAINEN_MAX:
+            paras = tulos
+            break
+        if paras is None or tulos[0]["kesto"] < paras[0]["kesto"]:
+            paras = tulos
+    ajat, puheet, klipit, paljastukset, tapahtumat = paras
+    P.tarkista_ei_paallekkain(puheet, klipit)
+    eka = klipit[0][1]
+    print(f"Kesto {ajat['kesto']:.1f} s, ensimmäinen pätkä {eka:.2f} s, {len(puheet)} repliikkiä, {len(klipit)} pätkää.")
+    if eka > P.ENSIMMAINEN_MAX:
+        raise SystemExit(f"Ensimmäinen pätkä soi vasta {eka:.2f} s kohdalla (raja {P.ENSIMMAINEN_MAX} s).")
+    if ajat["kesto"] > P.KESTO_MAX:
+        raise SystemExit(f"Kesto {ajat['kesto']:.1f} s ylittää {P.KESTO_MAX:.0f} s (video/TYYLI.md). Kokeile --siemen.")
+
+    d = date.fromisoformat(pvm)
+    data = {
+        "tyyppi": tyyppi, "nimi": NIMET[tyyppi], "pvm": f"{d.day}.{d.month}.", "bpm": P.BPM, "ajat": ajat,
+        "biisit": [{"tier": b["taso"], "artist": b["a"], "title": siisti(b["t"]), "year": b["v"],
+                    "kansi": P.kansi(b["id"], songs)} for b in biisit],
+        "sanat": [{**s, "a": round(t + s["a"], 3), "b": round(t + s["b"], 3)}
+                  for t, r, nakyy in puheet if nakyy for s in r.sanat],
+    }
+
+    P.ULOS.mkdir(exist_ok=True)
+    nimi = f"hittispotti-ilta-{pvm}-{tyyppi}" + ("-ei-puhetta" if kertoja.hiljainen else "")
+    ulos = Path(args.ulos) if args.ulos else P.ULOS / f"{nimi}.mp4"
+    mg = {"normaali": 1.0, "hiljaa": P.MUSIIKKI_HILJAA, "ei": 0.0}.get(args.musiikki, P.MUSIIKKI_HILJAA)
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        (tmp / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        edessa, musa = P.miksaa(ajat["kesto"], puheet, klipit, paljastukset, aanet_)
+        print("Renderöidään kuvat...")
+        kaappaukset = P.ULOS / "kaappaukset" / f"ilta-{pvm}-{tyyppi}"
+        shutil.rmtree(kaappaukset, ignore_errors=True)
+        tulos = subprocess.run(["node", str(P.TAALLA / "renderoi.js"), str(POHJA), str(tmp / "data.json"),
+                                str(tmp / "kuva.mp4"), str(kaappaukset)])
+        if tulos.returncode:
+            raise SystemExit("Renderöinti tai asettelun tarkistus epäonnistui (ks. KESKITYS- ja TURVA-ALUE-rivit).")
+        r = edessa + mg * musa
+        if args.tehosteet != "ei":
+            r = r + tehosteet(len(r), tapahtumat, klipit, puheet)
+        P.kirjoita_wav(r / (np.max(np.abs(r)) + 1e-9) * 0.9, tmp / "aani.wav")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp / "kuva.mp4"), "-i", str(tmp / "aani.wav"),
+                        "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac",
+                        "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(ulos)], check=True)
+    print(f"Valmis: {ulos} ({ajat['kesto']:.1f} s)")
+    if kertoja.merkkeja:
+        print(f"ElevenLabs: {kertoja.merkkeja} merkkiä tilattu (loput välimuistista).")
+    return [ulos]

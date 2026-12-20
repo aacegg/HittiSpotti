@@ -109,7 +109,9 @@ function turvaAlue() {
 
 // Sisällön keskikohta: kaiken näkyvän musteen yhteinen vaakakeskikohta, sekä
 // jokainen keskitetty teksti ja kuva erikseen. Vasemmalle tasatut rivit
-// (ylätunniste, tulostaulun rivit) mitataan laatikkonsa mukaan.
+// (ylätunniste, tulostaulun rivit) ja .ryhma-luokalla merkityt
+// vierekkäiset kokonaisuudet (iltavideon parit, ruudukot) mitataan
+// laatikkonsa mukaan.
 function keskitys() {
   const alueet = mustealueet();
   const virheet = [];
@@ -119,7 +121,7 @@ function keskitys() {
     x0 = Math.min(x0, r.left); x1 = Math.max(x1, r.right); y0 = Math.min(y0, r.top); y1 = Math.max(y1, r.bottom);
     // Rivissä olevat osat mitataan kokonaisuutena, ja tekstin sisäiset
     // korostukset (b, small) kuuluvat isäntäänsä, joka mitataan jo.
-    const ryhma = el.closest(".ylarivi, .rivi, .tikkaat");
+    const ryhma = el.closest(".ylarivi, .rivi, .tikkaat, .ryhma");
     if (ryhma) { ryhmat.add(ryhma); continue; }
     if (el.tagName !== "IMG" && getComputedStyle(el).display === "inline") continue;
     const kx = (r.left + r.right) / 2;

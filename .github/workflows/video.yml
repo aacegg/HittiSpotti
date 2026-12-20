@@ -1,4 +1,6 @@
-# Päivittäinen TikTok-video: kolme eilisen päivän biisiä (video/paivittainen.py).
+# Päivittäiset TikTok-videot: aamuvideo kolmesta eilisen päivän biisistä
+# (video/paivittainen.py) ja iltavideo, jonka tyyppi vaihtuu päivittäin
+# (video/ilta.py). Iltavideon tiedostonimessä on tyyppi.
 #
 # Ajetaan joka yö klo 1 Suomen aikaa, kun eilinen päivä on mennyt. Valmis mp4 tallentuu ajon
 # artefaktiksi (Actions -> ajo -> Artifacts), josta sen voi ladata.
@@ -26,6 +28,16 @@ on:
         description: "Mennyt päivä VVVV-KK-PP (tyhjä = eilinen)"
         required: false
         default: ""
+      ilta_pvm:
+        description: "Iltavideon päivä VVVV-KK-PP (tyhjä = tänään)"
+        required: false
+        default: ""
+      tyyppi:
+        description: "Iltavideon tyyppi (tyhjä = viikkorytmin mukaan)"
+        required: false
+        default: ""
+        type: choice
+        options: ["", "pikakierros", "kumpi", "artisti", "unohdettu", "vaikein"]
       siemen:
         description: "Vaihtaa repliikkien arvontaa (tyhjä = päivän oletus)"
         required: false
@@ -107,6 +119,31 @@ jobs:
           name: ${{ env.NIMI }}
           path: |
             output/hittispotti-paiva-*.mp4
-            output/kaappaukset/
+            output/kaappaukset/2*/
+          retention-days: 30
+          if-no-files-found: error
+
+      # Iltavideo (video/ilta.py): tyyppi vaihtuu päivittäin viikkorytmin
+      # mukaan. Ajetaan aamuvideon jälkeen, vaikka se olisi kaatunut.
+      - name: Tee iltavideo
+        id: ilta
+        if: steps.aika.outputs.aja == 'kylla' && !cancelled()
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          PVM: ${{ github.event.inputs.ilta_pvm }}
+          TYYPPI: ${{ github.event.inputs.tyyppi }}
+          SIEMEN: ${{ github.event.inputs.siemen }}
+        run: |
+          python3 video/generoi.py ilta --vaadi-puhe ${PVM:+--pvm "$PVM"} ${TYYPPI:+--tyyppi "$TYYPPI"} --siemen "${SIEMEN}"
+          tiedosto=$(ls output/hittispotti-ilta-*.mp4 2>/dev/null | head -1)
+          if [ -n "$tiedosto" ]; then echo "ILTA=$(basename "$tiedosto" .mp4)" >> "$GITHUB_ENV"; fi
+
+      - uses: actions/upload-artifact@v4
+        if: steps.aika.outputs.aja == 'kylla' && !cancelled() && env.ILTA != ''
+        with:
+          name: ${{ env.ILTA }}
+          path: |
+            output/hittispotti-ilta-*.mp4
+            output/kaappaukset/ilta-*/
           retention-days: 30
           if-no-files-found: error

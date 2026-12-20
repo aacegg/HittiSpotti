@@ -34,6 +34,7 @@ import base64
 import json
 import random
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -240,34 +241,34 @@ def sanat(teksti):
 def kasikirjoitus(rnd, biisit, luku):
     """Repliikit osina (puhe, näyttö) ja koukun näyttöteksti.
 
-    Koukun luku on vain otsikossa: sen ääneen lukeminen veisi kolme
-    sekuntia, ja ensimmäisen pätkän pitää soida viimeistään 2 s kohdalla.
-    Kertoja sanoo koukussa vain lyhyen kysymyksen, ja sen tekstitys jätetään
-    pois, koska otsikko näkyy samaan aikaan."""
+    Koukun luku näkyy ruudulla isona: sen ääneen lukeminen veisi kolme
+    sekuntia, ja ensimmäisen pätkän pitää soida viimeistään ENSIMMAINEN_MAX
+    kohdalla. Kertoja sanoo koukussa yksinään toimivan avauslauseen, ja luku
+    voi kuulua ääneen viimeisen biisin alussa."""
+    avaukset = ["Tunnistatko nämä biisit?", "Kolme biisiä. Montako tunnistat?"]
+    luku_puhe = None
     if luku:
         n, a0 = luku["n"], luku["a0"]
         pros = round(100 * a0 / n)
+        selitys = "tunnisti viimeisen biisin 0,1 sekunnista"
         if a0 == 0:
-            otsikko = "Kukaan ei tunnistanut viimeistä biisiä 0,1 sekunnista"
-        elif pros == 0:
-            otsikko = "Alle 1 % tunnisti viimeisen biisin 0,1 sekunnista"
-        elif pros < 50:
-            otsikko = f"Vain {pros} % tunnisti viimeisen biisin 0,1 sekunnista"
-        else:
-            otsikko = f"{pros} % tunnisti viimeisen biisin 0,1 sekunnista"
-        kysymys = rnd.choice(["Pystytkö parempaan?", "Entä sinä?"])
-        koukku = {"otsikko": otsikko, "ala": kysymys}
-        # Sama luku ääneen viimeisen biisin alussa, sanoina.
-        if a0 == 0:
+            iso, selitys = "Kukaan", "ei tunnistanut viimeistä biisiä 0,1 sekunnista"
+            avaukset.append("Viimeistä ei tunnistanut kukaan.")
             luku_puhe = "Tätä ei tunnistanut kukaan sekunnin kymmenyksestä!"
         elif pros == 0:
+            iso = "Alle 1 %"
+            avaukset.append("Viimeistä ei tunnistanut melkein kukaan.")
             luku_puhe = "Tämän tunnisti alle prosentti sekunnin kymmenyksestä!"
         else:
+            iso = f"Vain {pros} %" if pros < 50 else f"{pros} %"
+            if pros < 5:
+                avaukset.append("Viimeistä ei tunnistanut melkein kukaan.")
             luku_puhe = f"Tämän tunnisti {'vain ' if pros < 50 else ''}{sanoin(pros)} prosenttia sekunnin kymmenyksestä!"
+        koukku = {"iso": iso, "selitys": selitys}
     else:
-        kysymys = rnd.choice(["Montako tunnistat?", "Tunnistatko nämä?"])
-        koukku = {"otsikko": "Tunnistatko eilisen biisit 0,1 sekunnista?", "ala": "Pätkä pitenee joka kierroksella"}
-    puhe = sanat(kysymys)
+        koukku = {"iso": "0,1 s", "selitys": "Tunnistatko eilisen biisit näin lyhyestä pätkästä?"}
+    # Avauslause toimii yksinään ja kestää noin 1,5 s.
+    puhe = sanat(rnd.choice(avaukset))
 
     intro, arvaus, paljastus = [], [], []
     for i, b in enumerate(biisit):
@@ -294,9 +295,10 @@ def kasikirjoitus(rnd, biisit, luku):
 
 VALI = 0.3       # hiljainen väli puheen ja pätkän välissä
 PATKAT = [(0.1, 1), (0.5, 1), (2.0, 1)]   # (pituus, soittokerrat)
-ENSIMMAINEN_MAX = 2.0   # ensimmäinen pätkä soi viimeistään tässä
+ENSIMMAINEN_MAX = 2.5   # ensimmäinen pätkä soi viimeistään tässä
 LOPPU = 3.0             # tulostaulun kesto
 KESTO_MAX = 35.0
+MUSIIKKI_HILJAA = 10 ** (-10 / 20)   # -10 dB
 
 
 def aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu):
@@ -310,7 +312,7 @@ def aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu):
         return t + r.kesto
 
     e = sano(puhe_k, 0.1, tekstitys=False)
-    koukku = max(1.3, e + 0.05)
+    koukku = max(1.2, e + 0.05)
     t = koukku
     for i in range(len(intro)):
         alku = t
@@ -327,13 +329,13 @@ def aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu):
         laskenta = soitot[-1] + kesto + 0.25
         e = sano(arvaus[i], laskenta + 0.05)
         vastaus = max(laskenta + 1.5, e + 0.1)
-        e = sano(paljastus[i], vastaus + 0.25)
+        e = sano(paljastus[i], vastaus + 0.25, tekstitys=False)   # nimi näkyy ruudulla
         loppu_l = e + 0.3
         paljastukset.append((i, vastaus, loppu_l))
         lohkot.append({"alku": alku, "askeleet": askeleet, "laskenta": laskenta, "vastaus": vastaus, "loppu": loppu_l})
         t = loppu_l
     loppu_a = t
-    e = sano(loppu, loppu_a + 0.3)
+    e = sano(loppu, loppu_a + 0.3, tekstitys=False)   # sama teksti tulostaulussa
     kesto = max(e + 0.5, loppu_a + LOPPU)
     ajat = {"koukku": koukku, "lohkot": lohkot, "loppu": loppu_a, "kesto": kesto}
     return ajat, puheet, klipit, paljastukset
@@ -349,6 +351,7 @@ def tarkista_ei_paallekkain(puheet, klipit):
 # ---------------------------------------------------------------- miksaus
 
 def miksaa(kesto, puheet, klipit, paljastukset, aanet_):
+    """(etuala, taustamusiikki) stereona. Musiikki on jo vaimennettu puheen ja pätkien kohdalta."""
     n = int(kesto * SR)
     # Taustamusiikki koko videon ajan.
     m = aanet.Miksaus(kesto + 1)
@@ -376,34 +379,49 @@ def miksaa(kesto, puheet, klipit, paljastukset, aanet_):
     edessa += biisi
     for t, r, _ in puheet:
         lisaa(edessa, r.aani, t, 1.0)
-    return np.stack([edessa, edessa], axis=1) + musa
+    return np.stack([edessa, edessa], axis=1), musa
 
 
 TEHOSTEET = TAALLA / "aanet"
 
 
-def tehosteet(n, ajat, klipit):
+TEHOSTE_DB = -6.0     # tehosteiden tehollisarvo suhteessa puheeseen
+
+
+def tehosteet(n, ajat, klipit, puheet):
     """ElevenLabsilla tehdyt pehmeät tehosteet (video/tee_tehosteet.py): suhahdus biisien välissä,
-    jännite 3-2-1:n aikana ja matala whoosh paljastuksessa. Ei klikkaus- eikä kilahdusääniä, ei
-    mitään pätkien aikana, ja selvästi puhetta hiljempänä (video/TYYLI.md)."""
+    jännite 3-2-1:n aikana ja matala whoosh paljastuksessa.
+
+    Voimakkuus mitoitetaan kertojan omasta tehollisarvosta (TEHOSTE_DB), jotta
+    tehosteet kuuluvat puhelimen kaiuttimesta mutta jäävät puheen alle. Puheen
+    ajaksi ne painuvat alas ja pätkien ajaksi hiljaisiksi. Ei klikkaus- eikä
+    kilahdusääniä (video/TYYLI.md)."""
+    def rms(x):
+        x = x[np.abs(x) > 0.01]
+        return float(np.sqrt(np.mean(x ** 2))) if len(x) else 0.0
+
+    puhe_rms = rms(np.concatenate([r.aani for _, r, _ in puheet])) or 0.1
+    tavoite = puhe_rms * 10 ** (TEHOSTE_DB / 20)
+
     def lataa(nimi):
         x = lue_aani(TEHOSTEET / f"{nimi}.mp3")
-        return x / (np.max(np.abs(x)) + 1e-9)
+        return x * (tavoite / (rms(x) + 1e-9))
 
     jannite, paljastus, suhahdus = lataa("jannite"), lataa("paljastus"), lataa("suhahdus")
     raita = np.zeros(n)
     for k, l in enumerate(ajat["lohkot"]):
         if k:
-            lisaa(raita, suhahdus, l["alku"] - 0.35, 0.10)
-        # Jännite mahtuu laskennan ja vastauksen väliin ja häipyy vastaukseen.
-        pit = int((l["vastaus"] - l["laskenta"]) * SR)
-        j = jannite[:pit].copy()
-        h = min(len(j), int(0.12 * SR))
-        j[-h:] *= np.linspace(1, 0, h)
-        lisaa(raita, j, l["laskenta"], 0.10)
-        lisaa(raita, paljastus, l["vastaus"] - 0.1, 0.13)
-    # Pätkät soivat aina yksin.
-    raita *= kayra(n, [(t - 0.15, t + k + 0.15, 0.0) for _, t, k in klipit], 1.0, ramppi=0.03)
+            lisaa(raita, suhahdus, l["alku"] - 0.35)
+        # Jännite päättyy vastaukseen: sen nouseva loppu osuu arvausrepliikin jälkeen.
+        pit = min(len(jannite), int((l["vastaus"] - l["laskenta"]) * SR))
+        j = jannite[len(jannite) - pit:].copy()
+        h = min(len(j), int(0.08 * SR))
+        j[:h] *= np.linspace(0, 1, h)
+        lisaa(raita, j, l["vastaus"] - pit / SR)
+        lisaa(raita, paljastus, l["vastaus"] - 0.1)
+    alueet = [(t - 0.05, t + r.kesto + 0.05, 0.3) for t, r, _ in puheet]
+    alueet += [(t - 0.15, t + k + 0.15, 0.0) for _, t, k in klipit]
+    raita *= kayra(n, alueet, 1.0, ramppi=0.04)
     return np.stack([raita, raita], axis=1)
 
 
@@ -441,15 +459,19 @@ def tee(args):
         print("Puhe: hiljainen arvio (ei ääntä, tekstitykset arvioiduissa kohdissa).")
     # Repliikit arvotaan päivän siemenellä, joten saman päivän uusinta on
     # sama video. Jos tulos venyy yli KESTO_MAX:n, arvotaan lyhyemmät.
+    def kelpaa(tulos):
+        return tulos[1]["kesto"] <= KESTO_MAX and tulos[3][0][1] <= ENSIMMAINEN_MAX
+
     paras = None
-    for yritys in range(12):
+    for yritys in range(16):
         rnd = random.Random(f"{pvm}-{args.siemen}-{yritys}" if yritys else f"{pvm}-{args.siemen}")
         puhe_k, koukku, intro, arvaus, paljastus, loppu = kasikirjoitus(rnd, biisit, luku)
         tulos = (koukku, *aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu))
+        if kelpaa(tulos):
+            paras = tulos
+            break
         if paras is None or tulos[1]["kesto"] < paras[1]["kesto"]:
             paras = tulos
-        if paras[1]["kesto"] <= KESTO_MAX:
-            break
     koukku, ajat, puheet, klipit, paljastukset = paras
     tarkista_ei_paallekkain(puheet, klipit)
     eka = klipit[0][1]
@@ -470,22 +492,32 @@ def tee(args):
     ULOS.mkdir(exist_ok=True)
     nimi = f"hittispotti-paiva-{pvm}" + ("-ei-puhetta" if kertoja.hiljainen else "")
     perus = Path(args.ulos) if args.ulos else ULOS / f"{nimi}.mp4"
-    versiot = {"kylla": [(perus, True)], "ei": [(perus, False)],
-               "molemmat": [(perus, True), (perus.with_name(perus.stem + "-ilman-tehosteita.mp4"), False)]}[args.tehosteet]
+    musiikit = {"normaali": [("", 1.0)], "hiljaa": [("", MUSIIKKI_HILJAA)], "ei": [("", 0.0)],
+                "molemmat": [("-ilman-musiikkia", 0.0), ("-musiikki-hiljaa", MUSIIKKI_HILJAA)]}[args.musiikki]
+    tehos = {"kylla": [("", True)], "ei": [("", False)],
+             "molemmat": [("", True), ("-ilman-tehosteita", False)]}[args.tehosteet]
+    versiot = [(perus.with_name(perus.stem + m + e + ".mp4"), mg, mukaan) for m, mg in musiikit for e, mukaan in tehos]
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         (tmp / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-        raita = miksaa(ajat["kesto"], puheet, klipit, paljastukset, aanet_)
+        edessa, musa = miksaa(ajat["kesto"], puheet, klipit, paljastukset, aanet_)
         print("Renderöidään kuvat...")
-        subprocess.run(["node", str(TAALLA / "renderoi.js"), str(POHJA), str(tmp / "data.json"), str(tmp / "kuva.mp4")],
-                       check=True)
-        for ulos, mukaan in versiot:
-            r = raita + tehosteet(len(raita), ajat, klipit) if mukaan else raita
+        kaappaukset = ULOS / "kaappaukset" / pvm
+        shutil.rmtree(kaappaukset, ignore_errors=True)
+        tulos = subprocess.run(["node", str(TAALLA / "renderoi.js"), str(POHJA), str(tmp / "data.json"),
+                                str(tmp / "kuva.mp4"), str(kaappaukset)])
+        if tulos.returncode:
+            raise SystemExit("Renderöinti tai asettelun tarkistus epäonnistui (ks. KESKITYS- ja TURVA-ALUE-rivit).")
+        for ulos, mg, mukaan in versiot:
+            r = edessa + mg * musa
+            if mukaan:
+                r = r + tehosteet(len(r), ajat, klipit, puheet)
             kirjoita_wav(r / (np.max(np.abs(r)) + 1e-9) * 0.9, tmp / "aani.wav")
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp / "kuva.mp4"), "-i", str(tmp / "aani.wav"),
                             "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac",
                             "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(ulos)], check=True)
-            print(f"Valmis: {ulos} ({ajat['kesto']:.1f} s, {'tehosteilla' if mukaan else 'ilman tehosteita'})")
+            print(f"Valmis: {ulos} ({ajat['kesto']:.1f} s, musiikki {mg:.2f}, "
+                  f"{'tehosteilla' if mukaan else 'ilman tehosteita'})")
     if kertoja.merkkeja:
         print(f"ElevenLabs: {kertoja.merkkeja} merkkiä tilattu (loput välimuistista).")
-    return [u for u, _ in versiot]
+    return [v[0] for v in versiot]

@@ -4,94 +4,105 @@
      Ulkoasu ja animaatiot ovat testi-2:n (video/pohjat/arvaus), mutta
      ajoitus tulee window.DATA:sta: video/paivittainen.py laskee sen puheen
      pituuksista, joten kuva, pätkät ja puhe ovat samoissa ajoissa.
-     Turva-alue: TikTokin painikkeet ja tekstit peittävät yläreunan
-     (y < 280), alareunan (y > 1600) ja oikean reunan (x > 880, y 900-1680). -->
+
+     Yksi sisältösarake x 200-880, keskikohta tasan x = 540, ja sama
+     pystyrytmi joka ruudussa, jotta mikään ei hypi:
+       ylätunniste   y 355-425    (koukku ja loppu: "Eilisen biisit", biisi: "Biisi x/3" + taso)
+       pääelementti  y 455-1355   (koukun luku, toistonappi, kansikuva, tulostaulu)
+       kaista        y 1385-1525  (tekstitys tai ohje "Kuuntele"/"Arvaa!")
+     Kokonaisuuden keskikohta on y 940, turva-alueen (y 280-1600) keskellä.
+     Oikean reunan turva-alue (x > 880, y 900-1680) täyttyy ilman siirtoa.
+     Animaatiot liikkuvat vain pystysuunnassa, joten vaakakeskitys pysyy. -->
 <link rel="stylesheet" href="../mainokset/yhteinen.css">
 <style>
-.koukku, .lopetus { display: grid; place-content: center; justify-items: center; text-align: center; }
-.koukku { padding: 560px 180px 260px 60px; }
-.h1 { font-size: 100px; font-weight: 800; letter-spacing: -2px; line-height: 1.02; max-width: 820px; text-wrap: balance; }
-.h2 { margin-top: 36px; font-size: 54px; font-weight: 600; color: #a99f91; }
-.vaihe { position: absolute; inset: 0; z-index: 5; }
-.ylarivi { position: absolute; left: 110px; right: 230px; top: 310px; display: flex; align-items: center; justify-content: space-between; }
-.nro { font-size: 64px; font-weight: 800; }
-.taso { display: flex; align-items: center; gap: 18px; font-size: 52px; font-weight: 800; }
+.ylarivi { position: absolute; z-index: 8; left: 200px; right: 200px; top: 355px; height: 70px; display: flex; align-items: center; justify-content: space-between; }
+.nro { font-size: 58px; font-weight: 800; }
+.taso { display: flex; align-items: center; gap: 16px; font-size: 48px; font-weight: 800; }
+.taso.harmaa { color: #a99f91; font-weight: 700; }
 .mittari { display: flex; align-items: flex-end; gap: 6px; height: 46px; }
 .mittari i { display: block; width: 12px; border-radius: 4px; background: #2a2521; }
-.nappi { position: absolute; left: 500px; top: 850px; width: 420px; height: 420px; margin: -210px 0 0 -210px; border-radius: 50%; display: grid; place-items: center; }
+/* Pääalue: y 455-1355, x 200-880. */
+.alue { position: absolute; left: 200px; right: 200px; top: 455px; height: 900px; z-index: 5; }
+.koukku { display: grid; align-content: center; justify-items: center; text-align: center; }
+.iso { font-weight: 800; line-height: .92; letter-spacing: -6px; max-width: 680px; text-wrap: balance; }
+.selitys { margin-top: 44px; font-size: 72px; font-weight: 800; letter-spacing: -1px; line-height: 1.06; max-width: 680px; text-wrap: balance; }
+.nappi { position: absolute; left: 130px; top: 40px; width: 420px; height: 420px; border-radius: 50%; display: grid; place-items: center; }
 .nappi::after { content: ""; margin-left: 30px; border-style: solid; border-width: 78px 0 78px 132px; border-color: transparent transparent transparent #17120a; }
 .nappi svg { position: absolute; inset: -26px; width: calc(100% + 52px); height: calc(100% + 52px); transform: rotate(-90deg); }
 .nappi circle { fill: none; stroke-width: 9; stroke-linecap: round; }
-.pituus { position: absolute; left: 0; right: 80px; top: 1110px; text-align: center; font-size: 190px; font-weight: 800; letter-spacing: -5px; line-height: 1; }
+.pituus { position: absolute; left: 0; right: 0; top: 520px; text-align: center; font-size: 190px; font-weight: 800; letter-spacing: -5px; line-height: 1; }
 .pituus small { font-size: 90px; color: #a99f91; margin-left: 8px; letter-spacing: 0; }
-.pisteet { position: absolute; left: 0; right: 80px; top: 1305px; text-align: center; font-size: 54px; font-weight: 700; color: #a99f91; }
+.tiesitko { position: absolute; left: 0; right: 0; top: 500px; text-align: center; font-size: 230px; font-weight: 800; line-height: 1; }
+.pisteet { position: absolute; left: 0; right: 0; top: 728px; text-align: center; font-size: 54px; font-weight: 700; color: #a99f91; }
 .pisteet b { color: #f2ebdf; }
-.tikkaat { position: absolute; left: 110px; right: 270px; top: 1395px; display: flex; gap: 14px; }
+.tikkaat { position: absolute; left: 0; right: 0; top: 822px; display: flex; gap: 14px; }
 .tikkaat div { flex: 1; text-align: center; font-size: 36px; font-weight: 800; color: #6b6155; }
 .tikkaat div i { display: block; height: 14px; border-radius: 7px; background: #2a2521; margin-bottom: 14px; }
-.vastaus { position: absolute; inset: 0; z-index: 6; display: grid; justify-items: center; align-content: start; padding: 610px 120px 0 40px; text-align: center; }
-.vastaus img { width: 480px; height: 480px; border-radius: 28px; box-shadow: 0 30px 90px rgba(0,0,0,.6); }
-.vastaus .nimi { margin-top: 48px; font-size: 84px; font-weight: 800; letter-spacing: -2px; line-height: 1.02; max-width: 760px; text-wrap: balance; }
-.vastaus .artisti { margin-top: 18px; max-width: 760px; text-wrap: balance; font-size: 54px; font-weight: 600; color: #a99f91; }
-.tiesitko { position: absolute; left: 0; right: 80px; top: 1090px; text-align: center; font-size: 230px; font-weight: 800; line-height: 1; color: #f2ebdf; }
-.ohje { position: absolute; left: 0; right: 80px; top: 1490px; text-align: center; font-size: 66px; font-weight: 800; }
+.vastaus { display: grid; justify-items: center; align-content: start; text-align: center; }
+.vastaus img { width: 660px; height: 660px; border-radius: 32px; box-shadow: 0 30px 90px rgba(0,0,0,.6); }
+.vastaus .nimi { margin-top: 28px; font-size: 72px; font-weight: 800; letter-spacing: -2px; line-height: 1.02; max-width: 680px; text-wrap: balance; }
+.vastaus .artisti { margin-top: 10px; max-width: 680px; text-wrap: balance; font-size: 46px; font-weight: 600; color: #a99f91; }
 /* Tulostaulu */
-.lopetus { padding: 590px 170px 300px 60px; align-content: start; }
-.lopetus .h1 { font-size: 92px; }
-.taulu { margin-top: 44px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; width: 740px; }
-.rivi { display: flex; align-items: center; gap: 28px; text-align: left; }
+.lopetus { display: grid; justify-items: center; align-content: center; text-align: center; }
+.lopetus .otsikko { font-size: 84px; font-weight: 800; letter-spacing: -2px; line-height: 1.02; }
+.taulu { margin-top: 40px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; width: 680px; }
+.rivi { display: flex; align-items: center; gap: 28px; text-align: left; min-width: 0; }
 .rivi img { width: 132px; height: 132px; border-radius: 16px; flex: none; }
 .rivi .t { min-width: 0; flex: 1; }
 .rivi .n { font-size: 50px; font-weight: 800; line-height: 1.05; letter-spacing: -1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .rivi .a { font-size: 36px; font-weight: 600; color: #a99f91; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .rivi .tt { font-size: 34px; font-weight: 800; margin-top: 4px; }
-.kommentoi { margin-top: 48px; font-size: 64px; font-weight: 800; }
-.lopetus .osoite { margin-top: 34px; }
-/* Tekstitys: puhe sana kerrallaan, aina samalla kaistalla. */
-.puhe { position: absolute; z-index: 9; left: 40px; right: 140px; top: 418px; height: 150px; display: grid; place-items: center; pointer-events: none; }
-.puhe span { display: inline-block; font-size: 112px; font-weight: 800; letter-spacing: -2px; line-height: 1; white-space: nowrap; color: #f2ebdf;
-  text-shadow: 0 6px 0 #0a0908, 0 0 40px rgba(10,9,8,.9), 0 0 12px rgba(10,9,8,.9); }
+.kommentoi { margin-top: 44px; font-size: 64px; font-weight: 800; }
+.lopetus .osoite { margin-top: 30px; }
+/* Kaista: tekstitys sana kerrallaan tai vaiheen ohje, aina samassa kohdassa. */
+.kaista { position: absolute; z-index: 9; left: 200px; right: 200px; top: 1385px; height: 140px; display: grid; place-items: center; }
+.kaista > * { grid-area: 1 / 1; }
+.sana { display: inline-block; font-size: 112px; font-weight: 800; letter-spacing: -2px; line-height: 1; white-space: nowrap; color: #f2ebdf; }
+.ohje { font-size: 66px; font-weight: 800; }
 </style></head>
 <body>
 <canvas id="tausta" width="1080" height="1920"></canvas>
-<div class="kerros koukku" id="koukku">
-  <div class="h1" id="kotsikko"></div>
-  <div class="h2" id="kala"></div>
-</div>
-<div class="vaihe" id="vaihe">
-  <div class="ylarivi"><div class="nro" id="nro"></div><div class="taso" id="taso"><span class="mittari" id="mittari"></span><span id="tasonimi"></span></div></div>
+<div class="ylarivi" id="ylarivi"><div class="nro" id="nro"></div><div class="taso" id="taso"><span class="mittari" id="mittari"></span><span id="tasonimi"></span></div></div>
+<div class="alue koukku" id="koukku"><div class="iso" id="kiso"></div><div class="selitys" id="kselitys"></div></div>
+<div class="alue" id="vaihe">
   <div class="nappi" id="nappi"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" stroke="#2a2521"/><circle id="kaari" cx="50" cy="50" r="46" stroke-dasharray="289" stroke-dashoffset="289"/></svg></div>
   <div class="pituus" id="pituus"></div>
+  <div class="tiesitko" id="tiesitko"></div>
   <div class="pisteet" id="pisteet"></div>
   <div class="tikkaat" id="tikkaat"></div>
-  <div class="tiesitko" id="tiesitko"></div>
-  <div class="ohje" id="ohje"></div>
 </div>
-<div class="vastaus" id="vastaus"><img id="kansi"><div class="nimi" id="vnimi"></div><div class="artisti" id="vartisti"></div></div>
-<div class="kerros lopetus" id="lopetus">
-  <div class="h1">Montako tunnistit?</div>
+<div class="alue vastaus" id="vastaus"><img id="kansi"><div class="nimi" id="vnimi"></div><div class="artisti" id="vartisti"></div></div>
+<div class="alue lopetus" id="lopetus">
+  <div class="otsikko">Montako tunnistit?</div>
   <div class="taulu" id="taulu"></div>
   <div class="kommentoi" id="kommentoi">Kommentoi 👇</div>
   <div class="osoite" id="osoite">hittispotti.fi</div>
 </div>
-<div class="puhe" id="puhe"><span id="sana"></span></div>
+<div class="kaista"><span class="sana" id="sana"></span><span class="ohje" id="ohje"></span></div>
 <script src="../mainokset/yhteinen.js"></script>
 <script>
 // Esikatseludata, jos sivu avataan sellaisenaan selaimessa.
 const DATA = window.DATA || (() => {
   const b = (tier, artist, title, year) => ({ tier, artist, title, year, kansi: "" });
-  const lohko = (a) => ({ alku: a, askeleet: [{ alku: a, soitot: [a + 1.6, a + 2.2], kesto: .1 }, { alku: a + 2.6, soitot: [a + 2.85], kesto: .5 },
-    { alku: a + 3.4, soitot: [a + 3.65], kesto: 2 }], laskenta: a + 6, vastaus: a + 7.5, loppu: a + 10.5 });
-  return { bpm: 116, koukku: { otsikko: "Tunnistatko eilisen hitit?", ala: "Kolme biisiä, pätkä pitenee" },
+  const lohko = (a) => ({ alku: a, askeleet: [{ alku: a, soitot: [a + .4], kesto: .1 }, { alku: a + .7, soitot: [a + 1], kesto: .5 },
+    { alku: a + 1.7, soitot: [a + 2], kesto: 2 }], laskenta: a + 4.3, vastaus: a + 5.8, loppu: a + 9 });
+  return { bpm: 116, pvm: "19.12.", koukku: { iso: "Alle 1 %", selitys: "tunnisti viimeisen biisin 0,1 sekunnista" },
     biisit: [b(1, "Artisti", "Biisi yksi", 2001), b(2, "Artisti", "Biisi kaksi", 1985), b(3, "Artisti", "Biisi kolme", 1976)],
-    ajat: { koukku: 2.5, lohkot: [lohko(2.5), lohko(13), lohko(23.5)], loppu: 34, kesto: 38 }, sanat: [] };
+    ajat: { koukku: 1.8, lohkot: [lohko(1.8), lohko(10.8), lohko(19.8)], loppu: 28.8, kesto: 31.8 }, sanat: [] };
 })();
 const BIISIT = DATA.biisit, A = DATA.ajat, BPM = DATA.bpm || 116;
 const TASOT = ["", "Helppo", "Keskitaso", "Vaikea", "Mestari", "Mahdoton"];
 const PISTEET = { "0.1": "1 200", "0.5": "850", "2": "600" };
 const KESTO = A.kesto;
-$("kotsikko").innerHTML = DATA.koukku.otsikko;
-$("kala").textContent = DATA.koukku.ala;
+const luku = (x) => String(x).replace(".", ",");
+
+// Koukun luku niin isona kuin mahtuu: enintään sarakkeen levyinen (680 px) ja 560 px korkea.
+$("kiso").textContent = DATA.koukku.iso;
+$("kselitys").textContent = DATA.koukku.selitys;
+for (let k = 340; k >= 120; k -= 10) {
+  $("kiso").style.fontSize = k + "px";
+  if ($("kiso").scrollWidth <= 680 && $("kiso").offsetHeight <= 560) break;
+}
 $("tikkaat").innerHTML = ["0,1", "0,5", "2", "8", "15"].map((s) => `<div><i></i>${s}</div>`).join("");
 // Tason nimi tason värillä: väri kertoo vaikeuden kuten pelissä.
 $("taulu").innerHTML = BIISIT.map((b) => `<div class="rivi"><img src="${b.kansi}"><div class="t">`
@@ -100,88 +111,116 @@ $("taulu").innerHTML = BIISIT.map((b) => `<div class="rivi"><img src="${b.kansi}
   r.querySelector(".n").textContent = BIISIT[i].title;
   r.querySelector(".a").textContent = `${BIISIT[i].artist}, ${BIISIT[i].year}`;
 });
-const luku = (x) => String(x).replace(".", ",");
+
+function ylarivi(i) {
+  // Sama paikka ja koko kaikissa ruuduissa; vain sisältö vaihtuu.
+  const avain = i < 0 ? "paiva" : "b" + i;
+  if ($("ylarivi").dataset.k === avain) return;
+  $("ylarivi").dataset.k = avain;
+  if (i < 0) {
+    $("nro").textContent = "Eilisen biisit";
+    $("taso").className = "taso harmaa";
+    $("mittari").innerHTML = "";
+    $("tasonimi").textContent = DATA.pvm;
+    $("tasonimi").style.color = "";
+    return;
+  }
+  const b = BIISIT[i], vari = VARIT[b.tier - 1];
+  $("nro").textContent = `Biisi ${i + 1}/${BIISIT.length}`;
+  $("taso").className = "taso";
+  $("tasonimi").textContent = TASOT[b.tier];
+  $("tasonimi").style.color = vari;
+  $("mittari").innerHTML = [1, 2, 3, 4, 5].map((k) => `<i style="height:${30 + k * 14}%;${k <= b.tier ? "background:" + vari : ""}"></i>`).join("");
+}
 
 function tekstitys(t) {
   // Sana näkyy alustaan seuraavan sanan alkuun asti, mutta enintään
-  // 0,6 s lopun jälkeen, jottei se jää roikkumaan tauon yli.
+  // 0,6 s lopun jälkeen, jottei se jää roikkumaan tauon yli. Koukussa,
+  // paljastuksessa ja tulostaulussa ei tekstitystä: sama teksti on ruudulla.
   const S = DATA.sanat || [];
+  const L = A.lohkot.find((l) => t >= l.alku && t < l.loppu);
+  if (t < A.koukku || t >= A.loppu || (L && t >= L.vastaus - .05)) { $("sana").style.opacity = 0; return false; }
   let k = -1;
   for (let i = 0; i < S.length; i++) if (S[i].a <= t) k = i;
   const el = $("sana");
-  if (k < 0 || t > Math.min(S[k].b + .6, k + 1 < S.length ? S[k + 1].a : Infinity)) { el.style.opacity = 0; return; }
+  if (k < 0 || t > Math.min(S[k].b + .6, k + 1 < S.length ? S[k + 1].a : Infinity)) { el.style.opacity = 0; return false; }
   if (el.textContent !== S[k].w) {
     el.textContent = S[k].w;
     el.style.transform = "none";
-    const lev = el.scrollWidth, tila = 820;
+    const lev = el.scrollWidth, tila = 680;
     el.dataset.sk = lev > tila ? tila / lev : 1;
   }
-  const sk = +el.dataset.sk;
   el.style.opacity = 1;
-  el.style.transform = `scale(${sk * (.82 + .18 * pomppu((t - S[k].a) / .22))})`;
+  el.style.transform = `scale(${+el.dataset.sk * (.82 + .18 * pomppu((t - S[k].a) / .22))})`;
+  return true;
 }
 
 function render(t) {
   const loppu = A.loppu;
   tausta(t, BPM, t < A.koukku || t > loppu ? 1.4 : .35);
-  // Koukku näkyy heti ensimmäisessä kuvassa: luku on se mikä pysäyttää selaamisen.
-  aseta("koukku", nakyy(t, -.1, A.koukku - .25, .25), (1 - sisaan(t, -.1, .4)) * 30);
   let i = -1;
   A.lohkot.forEach((l, k) => { if (t >= l.alku) i = k; });
-  const vaihe = $("vaihe"), vastaus = $("vastaus");
   const L = A.lohkot[i], b = BIISIT[i];
-  if (!L || t >= L.loppu) { vaihe.style.opacity = 0; vastaus.style.opacity = 0; }
+  const biisissa = L && t < L.loppu;
+  ylarivi(biisissa ? i : -1);
+  // Ylätunniste pysyy koko ajan; sisällön vaihtuessa se välähtää lyhyesti.
+  const vaihto = Math.min(1, ...[...A.lohkot.flatMap((l) => [l.alku, l.loppu])].map((x) => Math.abs(t - x) / .18));
+  $("ylarivi").style.opacity = Math.min(sisaan(t, -.1, .25), .35 + .65 * vaihto);
+  aseta("koukku", nakyy(t, -.1, A.koukku - .2, .2), 0, .96 + .04 * sisaan(t, -.1, .4));
+  const vaihe = $("vaihe"), vastaus = $("vastaus");
+  let ohje = "", ohjeVari = "#a99f91";
+  if (!biisissa) { vaihe.style.opacity = 0; vastaus.style.opacity = 0; }
   else {
     const vari = VARIT[b.tier - 1];
-    $("nro").textContent = `Biisi ${i + 1}/${BIISIT.length}`;
-    $("tasonimi").textContent = TASOT[b.tier];
-    $("tasonimi").style.color = vari;
-    $("mittari").innerHTML = [1, 2, 3, 4, 5].map((k) => `<i style="height:${30 + k * 14}%;${k <= b.tier ? "background:" + vari : ""}"></i>`).join("");
     $("nappi").style.background = vari;
     $("nappi").style.boxShadow = `0 18px 0 color-mix(in srgb, ${vari} 62%, #000)`;
     $("kaari").style.stroke = vari;
     let askel = 0;
     L.askeleet.forEach((s, k) => { if (t >= s.alku) askel = k; });
-    const S = L.askeleet[askel], kesto = S.kesto, [a1, a2] = S.soitot;
-    let kerta = a1;
+    const S = L.askeleet[askel], kesto = S.kesto, a2 = S.soitot[1];
+    let kerta = S.soitot[0];
     S.soitot.forEach((s) => { if (t >= s - .05) kerta = s; });
     const soi = t >= kerta && t < kerta + kesto;
     $("kaari").style.strokeDashoffset = 289 * (1 - (t >= kerta ? clamp((t - kerta) / kesto) : 0));
     const viim = S.soitot[S.soitot.length - 1];
     const arvaa = t >= viim + kesto + .05;
-    $("ohje").textContent = arvaa ? "Arvaa!" : a2 !== undefined && t >= a2 - .05 ? "Vielä kerran" : "Kuuntele";
-    $("ohje").style.color = arvaa ? vari : "#a99f91";
-    $("ohje").style.opacity = t < L.laskenta - .1 ? 1 : 0;
+    if (t < L.laskenta - .1) {
+      ohje = arvaa ? "Arvaa!" : a2 !== undefined && t >= a2 - .05 ? "Vielä kerran" : "Kuuntele";
+      if (arvaa) ohjeVari = vari;
+    }
     $("nappi").style.transform = `scale(${soi ? 1.04 : 1})`;
     $("pituus").innerHTML = `${luku(kesto)}<small>s</small>`;
     $("pituus").style.opacity = t >= L.laskenta ? 0 : 1;
-    $("pisteet").style.opacity = t >= L.laskenta ? 0 : 1;
     $("pisteet").innerHTML = `<b>${PISTEET[String(kesto)]}</b> pistettä pelissä`;
     [...$("tikkaat").children].forEach((d, k) => {
       d.firstChild.style.background = k < askel ? "#3a332d" : k === askel ? vari : "#2a2521";
       d.style.color = k === askel ? "#f2ebdf" : "#6b6155";
     });
-    // 3-2-1 ennen vastausta
+    // 3-2-1 samassa kohdassa kuin pätkän pituus
     const lt = t - L.laskenta;
     $("tiesitko").textContent = String(Math.max(1, 3 - Math.floor(lt / .5)));
     $("tiesitko").style.opacity = lt >= 0 && t < L.vastaus - .05 ? 1 : 0;
     $("tiesitko").style.transform = `scale(${1 + .25 * (1 - (Math.max(0, lt) % .5) / .5)})`;
     const sisaanV = sisaan(t, L.alku, .35), ulosV = ulos(t, L.vastaus - .2, .2);
     vaihe.style.opacity = Math.min(sisaanV, ulosV);
-    vaihe.style.transform = `translateX(${(1 - sisaanV) * 120}px)`;
-    // Vastaus kansikuvan kanssa
+    vaihe.style.transform = `translateY(${(1 - sisaanV) * 40}px)`;
+    // Vastaus kansikuvan kanssa samaan pääalueeseen
     if ($("kansi").getAttribute("src") !== b.kansi) $("kansi").setAttribute("src", b.kansi);
     $("vnimi").textContent = b.title;
     $("vartisti").textContent = `${b.artist}, ${b.year}`;
     vastaus.style.opacity = nakyy(t, L.vastaus, L.loppu - .25, .3);
-    vastaus.style.transform = `scale(${.9 + .1 * pomppu((t - L.vastaus) / .45)})`;
+    vastaus.style.transform = `scale(${.94 + .06 * pomppu((t - L.vastaus) / .45)})`;
   }
   // Tulostaulu: rivit tulevat yksi kerrallaan.
-  aseta("lopetus", sisaan(t, loppu, .5), (1 - sisaan(t, loppu, .7)) * 60);
-  [...$("taulu").children].forEach((r, k) => aseta(r, sisaan(t, loppu + .25 + k * .18, .35), 0, 1, (1 - sisaan(t, loppu + .25 + k * .18, .45)) * -80));
-  aseta("kommentoi", sisaan(t, loppu + .9, .4), (1 - sisaan(t, loppu + .9, .5)) * 30);
-  $("osoite").style.transform = `scale(${t > loppu + 1.2 ? 1 + Math.max(0, Math.sin((t - loppu - 1.2) * Math.PI * 2)) * .035 : 1})`;
-  tekstitys(t);
+  aseta("lopetus", sisaan(t, loppu, .45), 0, .96 + .04 * sisaan(t, loppu, .5));
+  [...$("taulu").children].forEach((r, k) => aseta(r, sisaan(t, loppu + .2 + k * .15, .35), (1 - sisaan(t, loppu + .2 + k * .15, .45)) * 30));
+  aseta("kommentoi", sisaan(t, loppu + .7, .4));
+  $("osoite").style.transform = `scale(${t > loppu + 1 ? 1 + Math.max(0, Math.sin((t - loppu - 1) * Math.PI * 2)) * .035 : 1})`;
+  // Kaista: tekstitys ensisijaisesti, muuten vaiheen ohje.
+  const puhuu = tekstitys(t);
+  $("ohje").textContent = ohje;
+  $("ohje").style.color = ohjeVari;
+  $("ohje").style.opacity = !puhuu && ohje ? Math.min($("vaihe").style.opacity, 1) : 0;
 }
 window.render = render; window.KESTO = KESTO;
 render(0);

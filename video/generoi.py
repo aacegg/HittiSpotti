@@ -247,6 +247,8 @@ def main():
     ap.add_argument("--siemen", default="", help="paiva: vaihtaa repliikkien arvontaa")
     ap.add_argument("--tehosteet", choices=["kylla", "ei", "molemmat"], default="kylla",
                     help="paiva: äänitehosteet video/aanet/:sta (molemmat = kaksi versiota vertailuun)")
+    ap.add_argument("--musiikki", choices=["normaali", "hiljaa", "ei", "molemmat"], default="hiljaa",
+                    help="paiva: taustamusiikki (hiljaa = -10 dB; molemmat = ilman ja hiljaa vertailuun)")
     ap.add_argument("--ulos", help="paiva: tulostiedosto (oletus output/hittispotti-paiva-<pvm>.mp4)")
     args = ap.parse_args()
     if args.tila == "teaser":

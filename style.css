@@ -3282,3 +3282,12 @@ body[data-mode="joulu"] .vesileima { visibility: hidden; }
   overflow-wrap: anywhere;
 }
 .vuosi-teksti { font-size: var(--f4); line-height: 1.45; color: var(--text); }
+/* Vaaleassa tilassa tasovärit on valittu tummaa tekstiä varten väripinnan
+   päällä, ei tekstiväriksi vaalealle pohjalle: sellaisenaan luku jäi
+   2,5-3,3:1:een kortin pohjaa vasten (Impeccablen tunnistin 21.12.2026).
+   Kolmanneksen tummennus nostaa kaikki yli 4,5:1:n ja pitää sävyn
+   tunnistettavana. */
+:root[data-teema="vaalea"] .vuosi-iso { color: color-mix(in srgb, var(--vari) 70%, #000); }
+@media (prefers-color-scheme: light) {
+  :root:not([data-teema="tumma"]) .vuosi-iso { color: color-mix(in srgb, var(--vari) 70%, #000); }
+}

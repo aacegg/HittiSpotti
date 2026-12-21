@@ -154,7 +154,7 @@ if (PIKA) {
 // Koukku: unohdetussa jakson numero, vaikeimmassa oikea tunnistusosuus.
 if (YKSI) {
   $("kiso").textContent = TYYPPI === "unohdettu" ? `#${EK.numero}` : EK.iso;
-  $("kselitys").textContent = TYYPPI === "unohdettu" ? "Unohdettu hitti" : "tunnisti viikon vaikeimman biisin";
+  $("kselitys").textContent = TYYPPI === "unohdettu" ? "Unohdettu hitti" : "tunnisti tämän kahdesta sekunnista";
   for (let k = 300; k >= 100; k -= 10) {
     $("kiso").style.fontSize = k + "px";
     if ($("kiso").scrollWidth <= 680 && $("kiso").offsetHeight <= 520) break;
@@ -184,7 +184,7 @@ if (ARTISTI) {
 } else if (YKSI) {
   $("lotsikko").textContent = TYYPPI === "unohdettu" ? "Muistitko tämän?" : "Tunnistitko sinä?";
   $("lsisalto").className = "yksi";
-  $("lsisalto").innerHTML = `<img src="${BIISIT[0].kansi}"><div>${TYYPPI === "unohdettu" ? `Unohdettu hitti #${EK.numero}` : `${EK.iso} tunnisti`}</div>`;
+  $("lsisalto").innerHTML = `<img src="${BIISIT[0].kansi}"><div>${TYYPPI === "unohdettu" ? `Unohdettu hitti #${EK.numero}` : `${EK.iso} tunnisti kahdesta sekunnista`}</div>`;
   $("kommentoi").textContent = "Kommentoi 👇";
   $("tikkaat").innerHTML = A.lohkot[0].soitot.map(() => "<i></i>").join("");
 } else if (PIKA) {

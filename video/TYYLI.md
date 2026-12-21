@@ -69,7 +69,9 @@ kuvaa sivuilta hieman.
 - Videoissa, joissa vastaus näytetään, käytetään vain **menneitä päiviä**
   (`arkisto.json`). Tänään pelattavat ja tulevat päivät eivät näy
   vastauksina missään.
-- ArtistiSpotin tulevia artisteja ei näytetä eikä tulosteta koskaan.
+- ArtistiSpotin artisteja ei näytetä videoissa eilisestä 90 päivän
+  päähän (pelin oma arvonta, `video/artistispotti.mjs`), eikä niitä
+  tulosteta koskaan lokiin tai tiedostonimiin.
 
 ## Biisivalinta arvausvideoihin
 

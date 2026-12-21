@@ -192,7 +192,9 @@ def valitse_kumpi(rnd, p, pareja=2, vuosi=None):
 
 # ---------------------------------------------------------------- artisti, unohdettu, vaikein: valinta
 
-ILTA_ALKU = date(2026, 12, 22)   # ensimmäinen iltavideoyö; "Unohdettu hitti #N" lasketaan tästä
+# Iltavideoiden julkaisun ensimmäinen päivä: "Unohdettu hitti #N" lasketaan
+# tästä. Ylläpitäjä kertoo päivän; siihen asti numero on aina 1.
+ILTA_ALKU = None
 ARTISTI_IKKUNA = 6               # artistilistan paikkoja päivää kohti (ks. valitse_artisti)
 UNOHDETTU_IKKUNA = 4
 UNOHDETTU_VUOSI_MAX = 2012       # "vanhempi biisi": julkaistu viimeistään tänä vuonna
@@ -287,6 +289,8 @@ def tarkista_artistikierto(lista_pituus, alku="2026-01-01", paivia=800):
 
 
 def unohdettu_numero(pvm):
+    if ILTA_ALKU is None:
+        return 1
     return max(1, len(tyyppipaivat("unohdettu", ILTA_ALKU, date.fromisoformat(pvm))))
 
 
@@ -296,10 +300,12 @@ def valitse_unohdettu(pvm, songs):
     ennen kuin lista on kierretty. Vuosi näkyy ja siitä lasketaan
     merkkivuosi, joten epävarman vuoden biisit (kokoelmat.py) jäävät pois."""
     n = unohdettu_numero(pvm)
+    # Biisi vaihtuu unohdettu-päivien mukaan riippumatta näytettävästä numerosta.
+    jakso = len(tyyppipaivat("unohdettu", VIIKKO0, date.fromisoformat(pvm)))
     lista = sorted((b for b in katalogi_arvattavat(songs) if b["taso"] in (2, 3) and b["v"] <= UNOHDETTU_VUOSI_MAX),
                    key=lambda b: hajautus("unohdettu", b["id"]))
     pois = suljetut(pvm)
-    alku = (n - 1) * UNOHDETTU_IKKUNA
+    alku = (jakso - 1) * UNOHDETTU_IKKUNA
     ehdokkaat = [lista[(alku + j) % len(lista)] for j in range(min(len(lista), 40))]
     tiedot = kokoelmat.levytiedot([b["id"] for b in ehdokkaat])
     for j, b in enumerate(ehdokkaat):
@@ -317,9 +323,11 @@ def merkkivuosi(vuosi, pvm):
 
 
 def valitse_vaikein(pvm, songs):
-    """Viikon (pvm-7 ... pvm-1) pelipäivien huonoiten tunnistettu biisi
-    tasoilta 1-3 (TYYLI.md: laajasti tunnetut). Osuus on tilastopalvelimen
-    oikea luku: tunnistaneet / kierrokset, vähintään TILASTO_MIN kierrosta.
+    """Viikon (pvm-7 ... pvm-1) pelipäivien huonoiten nopeasti tunnistettu
+    biisi tasoilta 1-3 (TYYLI.md: laajasti tunnetut). Mittari on
+    tilastopalvelimen oikea luku: 2 sekunnissa tai nopeammin tunnistaneet
+    (a0 + a1 + a2, pätkät 0,1 / 0,5 / 2 s) / kierrokset, vähintään
+    TILASTO_MIN kierrosta.
     Pois biisit, jotka tulevat peliin uudelleen 90 päivän sisällä."""
     koodi = """
 import("./scripts/arkisto.mjs").then((m) => {
@@ -339,15 +347,21 @@ import("./scripts/arkisto.mjs").then((m) => {
                 biisit.append({**b, "v": vuodet.get(b["id"], b["v"]), "pelattu": x["pvm"]})
     idt, tilasto = [b["id"] for b in biisit], {}
     for k in range(0, len(idt), 10):   # tilastopalvelin ottaa enintään 10 tunnistetta kerralla
-        tilasto.update(P.tilastot(idt[k:k + 10]))
+        try:
+            rivit = json.loads(P.hae(f"{P.TILASTOT}/koonti?id={','.join(map(str, idt[k:k + 10]))}", 20))
+        except Exception as e:
+            raise SystemExit(f"Tilastoja ei saatu ({e}).")
+        for rv in rivit:
+            a = [int(x or 0) for x in (rv.get("a") or [])] + [0, 0, 0]
+            tilasto[rv["id"]] = (int(rv.get("n") or 0), sum(a[:3]))
     pois = suljetut(pvm)
     kelpaa = [(b, *tilasto[b["id"]]) for b in biisit
               if tilasto.get(b["id"], (0,))[0] >= P.TILASTO_MIN and b["id"] not in pois]
     print(f"Vaikein: {len(viikko)} pelipäivää, {len(biisit)} biisiä tasoilta 1-3, {len(kelpaa)} tilastollista.")
     if not kelpaa:
         raise SystemExit("Viikon vaikeimmalle ei ole tarpeeksi tilastoja.")
-    b, n, _, kaikki = min(kelpaa, key=lambda x: (x[3] / x[1], -x[1]))
-    return b, {"n": n, "tunnisti": kaikki}
+    b, n, nopea = min(kelpaa, key=lambda x: (x[2] / x[1], -x[1]))
+    return b, {"n": n, "tunnisti": nopea}
 
 
 def prosenttilause(osuus_n, n):
@@ -623,7 +637,11 @@ def tee(args):
         iso, luku_puhe = prosenttilause(luku["tunnisti"], luku["n"])
         pd = date.fromisoformat(b["pelattu"])
         ekstra = {"iso": iso, "pelattu": f"{pd.day}.{pd.month}."}
-        print(f"Vaikein: {luku['tunnisti']}/{luku['n']} tunnisti ({iso}).")
+        print(f"Vaikein: {luku['tunnisti']}/{luku['n']} tunnisti 2 sekunnissa ({iso}).")
+        alku = luku_puhe[0].upper() + luku_puhe[1:]
+        # Koukku kokonaan ääneen; jos ei mahdu joustavaankaan rajaan, ehto
+        # "kahdesta sekunnista" jää ruudulle (sama periaate kuin aamussa).
+        avaukset = [[f"{alku} tunnisti tämän kahdesta sekunnista!"], [f"{alku} tunnisti tämän!"], [f"{alku} tunnisti!"]]
     elif tyyppi == "pikakierros":
         biisit = valitse_pikakierros(rnd_b, pooli(pvm, set(PIKA_TASOT), songs))
         jatko = PIKA_PATKA            # paljastus jatkaa pätkän perästä
@@ -653,8 +671,7 @@ def tee(args):
                         ["Mikä biisi?", "Kenen biisi?", "Tunnistatko nyt?"], nimi,
                         f"Se täyttää tänä vuonna {sanoin(mv)} vuotta!" if mv else None,
                         ["Muistitko tämän? Kommentoi!", "Muistatko tämän? Kerro kommenteissa!"])
-        alku = luku_puhe[0].upper() + luku_puhe[1:]
-        return yksi(kertoja, rnd, tyyppi, b, rnd.choice([f"{alku} tunnisti tämän!", f"{alku} tunnisti!"]),
+        return yksi(kertoja, rnd, tyyppi, b, rnd.choice(avaukset[0]),
                     ["Mikä biisi?", "Kenen biisi?", "Tunnistatko nyt?"], nimi, None,
                     ["Tunnistitko sinä? Kommentoi!", "Tunnistitko? Kerro kommenteissa!"])
 
@@ -676,6 +693,10 @@ def tee(args):
         raja = P.ENSIMMAINEN_LUKU
         print(f"Koukun lukulause ei mahdu {P.ENSIMMAINEN_MAX} s:iin; ensimmäinen pätkä saa alkaa {raja} s kohdalla.")
         paras = arvo(raja)
+        while paras[2][0][1] > raja and len(avaukset) > 1:
+            print("Koko lukulause ei mahdu; \"kahdesta sekunnista\" vain ruudulla.")
+            avaukset.pop(0)
+            paras = arvo(raja)
     if tyyppi == "kumpi" and paras[0]["kesto"] > P.KESTO_MAX:
         # Kolme paria ei mahdu ilman pätkien lyhentämistä: kaksi paria.
         print(f"Kolme paria ei mahdu ({paras[0]['kesto']:.1f} s); tehdään kaksi.")

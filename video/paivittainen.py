@@ -40,7 +40,8 @@ import sys
 import tempfile
 import urllib.request
 import wave
-from datetime import datetime
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import numpy as np
@@ -67,15 +68,24 @@ JARJ = ["", "Ensimmäinen", "Toinen", "Kolmas"]
 # ---------------------------------------------------------------- data
 
 def eilinen(pvm=None):
-    """(pvm, [biisit]) viimeisimmältä menneeltä päivältä tai annetulta päivältä."""
+    """(pvm, [biisit]) viimeisimmältä menneeltä päivältä tai annetulta päivältä.
+
+    Annettu päivä voi olla myös kuluva pelipäivä: yöajo tekee klo 21.30
+    seuraavan aamun videon tämän päivän biiseistä (.github/workflows/video.yml).
+    Tulevia päiviä ei hyväksytä."""
     koodi = """
 import("./scripts/arkisto.mjs").then((m) => {
-  const p = m.menneet();
-  const k = process.argv[1] || Object.keys(p).sort().at(-1);
+  const k0 = process.argv[1], raja = process.argv[2];
+  const p = raja ? m.menneet(raja) : m.menneet();
+  const k = k0 || Object.keys(p).sort().at(-1);
   if (!p[k]) { console.error("Päivää " + k + " ei ole menneissä päivissä."); process.exit(3); }
   console.log(JSON.stringify({ pvm: k, b: p[k].b }));
 });"""
-    tulos = subprocess.run(["node", "-e", koodi, pvm or ""], cwd=JUURI, capture_output=True, text=True)
+    if pvm and pvm > datetime.now(ZoneInfo("Europe/Helsinki")).date().isoformat():
+        raise SystemExit(f"Päivä {pvm} on tulevaisuudessa; aamuvideo tehdään vain alkaneesta pelipäivästä.")
+    # menneet(raja) antaa päivät ennen rajaa, joten raja = annettu päivä + 1.
+    raja = (date.fromisoformat(pvm) + timedelta(days=1)).isoformat() if pvm else ""
+    tulos = subprocess.run(["node", "-e", koodi, pvm or "", raja], cwd=JUURI, capture_output=True, text=True)
     if tulos.returncode:
         raise SystemExit(tulos.stderr.strip() or "arkisto.mjs kaatui")
     d = json.loads(tulos.stdout)

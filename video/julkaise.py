@@ -27,7 +27,6 @@ Loki voi olla julkinen, joten videoiden eikä JSONin osoitteita tulosteta.
 Biisien tai artistien nimiä ei käsitellä lainkaan (video/TYYLI.md).
 """
 import argparse
-import hashlib
 import json
 import os
 import re
@@ -35,6 +34,9 @@ import secrets
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kuvateksti  # noqa: E402
 
 JUURI = Path(__file__).resolve().parent.parent
 ULOS = JUURI / "output"
@@ -45,29 +47,6 @@ SAILYTYS_PAIVIA = 14
 
 AAMU = re.compile(r"^hittispotti-paiva-(\d{4}-\d{2}-\d{2})\.mp4$")
 ILTA = re.compile(r"^hittispotti-ilta-(\d{4}-\d{2}-\d{2})-(pikakierros|kumpi|artisti|unohdettu|vaikein)\.mp4$")
-
-# Lyhyt kysymys tyypin mukaan; ei lukuja eikä vastauksia (video/TYYLI.md).
-KYSYMYKSET = {
-    "aamu": ["Tunnistatko eilisen biisit?", "Montako eilisen biiseistä tunnistat?"],
-    "pikakierros": ["Montako tunnistat kuudesta?", "Ehditkö tunnistaa kaikki kuusi?"],
-    "kumpi": ["Kumpi biisi on vanhempi?", "Tiedätkö, kumpi julkaistiin ensin?"],
-    "artisti": ["Tunnistatko artistin?", "Kenen biisejä nämä ovat?"],
-    "unohdettu": ["Muistatko tämän hitin?", "Muistatko vielä tämän?"],
-    "vaikein": ["Tunnistatko viikon vaikeimman?", "Pystytkö parempaan kuin muut?"],
-}
-PERUSTAGIT = ["#hittispotti", "#suomimusiikki", "#musavisa", "#tunnistabiisi"]
-TYYPPITAGI = {
-    "aamu": "#päivänbiisit", "pikakierros": "#pikakierros", "kumpi": "#kumpionvanhempi",
-    "artisti": "#arvaaartisti", "unohdettu": "#unohdettuhitti", "vaikein": "#viikonvaikein",
-}
-
-
-def kuvateksti(tyyppi, pvm):
-    """Kysymys + "Pelaa: hittispotti.fi" + 5 hashtagia. Variantti päivän mukaan, ei satunnainen."""
-    vaihtoehdot = KYSYMYKSET[tyyppi]
-    i = int(hashlib.sha1(f"{pvm}-{tyyppi}".encode()).hexdigest(), 16) % len(vaihtoehdot)
-    return f"{vaihtoehdot[i]} Pelaa: hittispotti.fi\n\n" + " ".join(PERUSTAGIT + [TYYPPITAGI[tyyppi]])
-
 
 def loyda_videot(kansio):
     """[(aika, tyyppi, sisällön päivä, polku)] aamu ensin. Vain tämän ajon perusnimet."""
@@ -138,7 +117,7 @@ def main():
             s3.upload_file(str(polku), bucket, avain, ExtraArgs={
                 "ContentType": "video/mp4", "CacheControl": "public, max-age=86400"})
         tiedot.append({"aika": aika, "tyyppi": tyyppi, "pvm": pvm, "url": f"{perus}/{avain}",
-                       "kuvateksti": kuvateksti(tyyppi, pvm), "koko_mt": round(polku.stat().st_size / 1e6, 1)})
+                       "kuvateksti": kuvateksti.kuvateksti(tyyppi, julk, kuvateksti.lue(polku)), "koko_mt": round(polku.stat().st_size / 1e6, 1)})
         if s3:
             print(f"Ladattu {aika}video ({tyyppi}, {tiedot[-1]['koko_mt']} Mt).")
 

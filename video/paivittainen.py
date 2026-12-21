@@ -79,6 +79,11 @@ import("./scripts/arkisto.mjs").then((m) => {
     if tulos.returncode:
         raise SystemExit(tulos.stderr.strip() or "arkisto.mjs kaatui")
     d = json.loads(tulos.stdout)
+    # Vuosi aina katalogista, kuten pelissä: arkisto.json:n kiinnitetyissä
+    # päivissä voi olla vuosi ennen katalogin korjauksia.
+    vuodet = {s["id"]: s["year"] for s in json.loads((JUURI / "katalogi.json").read_text(encoding="utf-8"))}
+    for b in d["b"]:
+        b["v"] = vuodet.get(b["id"], b["v"])
     return d["pvm"], d["b"]
 
 

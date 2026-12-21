@@ -7,6 +7,7 @@
 //
 // Tarkistukset (video/TYYLI.md):
 //  - turva-alue 1/3 s välein: näkyvä teksti tai kuva TikTokin painikkeiden alla
+//  - tekstikoko 1/3 s välein: näkyvä teksti alle 40 px (ei luettava puhelimella)
 //  - keskitys joka 1,5 s: sisällön keskikohta x = 540 ± 5 px. Kaappauskansio
 //    annettuna samat hetket tallennetaan sinne kuvina (k-<t>.png).
 // Rikkeet tulostetaan, ja keskitysrike kaataa ajon (paluuarvo 2).
@@ -26,7 +27,7 @@ const path = require("path");
   sivu.on("pageerror", (e) => { virhe = e; console.error("VIRHE", e.message); });
   await sivu.addInitScript(`window.DATA = ${data};`);
   // Tarkistusfunktiot sivun omiksi, jotta ne näkevät toisensa.
-  await sivu.addInitScript([mustealueet, turvaAlue, keskitys].map((f) => `window.${f.name} = ${f};`).join("\n"));
+  await sivu.addInitScript([mustealueet, turvaAlue, keskitys, pienetTekstit].map((f) => `window.${f.name} = ${f};`).join("\n"));
   await sivu.goto("file://" + path.resolve(html));
   await sivu.evaluate(() => document.fonts.ready);
   await sivu.evaluate(() => Promise.all([...document.images].map((i) => i.decode().catch(() => {}))));
@@ -37,12 +38,13 @@ const path = require("path");
     "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-preset", "medium", ulos]);
   ff.stderr.pipe(process.stderr);
   const n = Math.round(kesto * FPS);
-  const rikkeet = new Map();
+  const rikkeet = new Map(), pienet = new Map();
   let keskitysVirheita = 0;
   for (let i = 0; i < n; i++) {
     await sivu.evaluate((t) => render(t), i / FPS);
     if (i % 10 === 0) {
       for (const r of await sivu.evaluate("turvaAlue()")) if (!rikkeet.has(r)) rikkeet.set(r, i / FPS);
+      for (const r of await sivu.evaluate("pienetTekstit()")) if (!pienet.has(r)) pienet.set(r, i / FPS);
     }
     if (i % 45 === 0) {
       const m = await sivu.evaluate("keskitys()");
@@ -59,6 +61,7 @@ const path = require("path");
   ff.stdin.end();
   const koodi = await new Promise((r) => ff.on("close", r));
   for (const [r, t] of rikkeet) console.error(`TURVA-ALUE ${t.toFixed(1)} s: ${r}`);
+  for (const [r, t] of pienet) console.error(`PIENI TEKSTI ${t.toFixed(1)} s: ${r}`);
   await selain.close();
   if (virhe || koodi) process.exit(1);
   if (keskitysVirheita) { console.error(`Keskitys pettää ${keskitysVirheita} kaappauksessa.`); process.exit(2); }
@@ -103,6 +106,19 @@ function turvaAlue() {
       out.push(`${el.id || el.className || el.tagName} `
         + `(${Math.round(r.left)},${Math.round(r.top)})-(${Math.round(r.right)},${Math.round(r.bottom)})`);
     }
+  }
+  return out;
+}
+
+// Näkyvät tekstit, joiden piirretty fonttikoko (skaalaus mukaan lukien) on
+// alle 40 px. Ei tekstiä viestiin, vain elementin tunniste ja koko.
+function pienetTekstit() {
+  const out = [];
+  for (const { el } of mustealueet()) {
+    if (el.tagName === "IMG") continue;
+    const koko = parseFloat(getComputedStyle(el).fontSize);
+    const sk = el.offsetWidth ? el.getBoundingClientRect().width / el.offsetWidth : 1;
+    if (koko * sk < 39.5) out.push(`${el.id || el.className || el.tagName} ${Math.round(koko * sk)} px`);
   }
   return out;
 }

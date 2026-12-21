@@ -41,8 +41,12 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 `output/hittispotti-ilta-<pvm>-<tyyppi>.mp4`. Tyyppi viikkorytmin mukaan (`tyyppi_paivalle`):
 ma pikakierros, ti kumpi, ke artisti, to unohdettu, pe vaikein; la ja su vuorotellen jokin
 muista niin, ettei sama tyyppi ole koskaan kahtena päivänä peräkkäin (`tarkista_kierto`
-ajetaan joka kerta). Tehty: **pikakierros** (10 biisiä Helppo/Keskitaso, 2 s pätkä, vastaus
-heti, kymmenes jää auki) ja **kumpi** (3 paria, vuosiero 3-12, katalogin vuosi). Muut tyypit
+ajetaan joka kerta). Tehty: **pikakierros** (6 biisiä, tasot 1,1,2,2,3,3, 2,2 s pätkä,
+paljastus 2 s, kuudes jätetään katsojalle "Mikä biisi? Kerro kommenteissa!") ja **kumpi**
+(2 paria, pätkät 3,5 s, vuosiero 3-12, isot neutraalit kortit, vain vanhemman vuosi värillä).
+Vuosi on aina katalogin `year` kuten pelissä, ei iTunesin päivämäärä. `video/kokoelmat.py`
+jättää kumpi-videosta pois biisit, joiden levy on kokoelma ja levyn vuosi sama kuin katalogin
+vuosi (epäilyttävä vuosi); `python3 video/kokoelmat.py --lista` listaa ne ylläpitäjälle. Muut tyypit
 ohitetaan ilmoituksella, kunnes ne tehdään.
 
 Biisit katalogista (`katalogi.json`, ei täytebiisejä), pois pelin päivät tänään + 90 päivää

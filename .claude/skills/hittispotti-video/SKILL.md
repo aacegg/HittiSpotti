@@ -24,7 +24,7 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 
 ## Video lyhyesti
 
-- 1080 x 1920, 30 fps, enintään 35 s (`KESTO_MAX`, ajo kaatuu jos ylittyy).
+- 1080 x 1920, 30 fps, enintään 45 s kaikissa videotyypeissä (`KESTO_MAX`, ajo kaatuu jos ylittyy). Tavoite tiivis, mutta laatu menee pituuden edelle: ei lyhennettyjä varapolkuja, eikä puhetta koskaan pätkien aikana.
 - Kolme biisiä **eiliseltä** päivältä `scripts/arkisto.mjs`:n `menneet()`-funktiosta. Kuluvaa päivää ei koskaan käytetä.
 - Koukku: oikea luku tilastopalvelimen julkisesta `/koonti`-koosteesta (osuus, joka tunnisti biisin 0,1 sekunnista; vähintään `TILASTO_MIN` = 30 kierrosta). Tilastobiisi soi viimeisenä. Ilman dataa koukku on geneerinen. **Lukuja ei koskaan keksitä.**
 - Rakenne: koukku → 3 × [0,1 s, 0,5 s, 2 s, 3-2-1, paljastus kansikuvalla] → tulostaulu (n. 3 s).
@@ -41,9 +41,12 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 `output/hittispotti-ilta-<pvm>-<tyyppi>.mp4`. Tyyppi viikkorytmin mukaan (`tyyppi_paivalle`):
 ma pikakierros, ti kumpi, ke artisti, to unohdettu, pe vaikein; la ja su vuorotellen jokin
 muista niin, ettei sama tyyppi ole koskaan kahtena päivänä peräkkäin (`tarkista_kierto`
-ajetaan joka kerta). Tehty: **pikakierros** (6 biisiä, tasot 1,1,2,2,3,3, 2,2 s pätkä,
-paljastus 2 s, kuudes jätetään katsojalle "Mikä biisi? Kerro kommenteissa!") ja **kumpi**
-(2 paria, pätkät 3,5 s, vuosiero 3-12, isot neutraalit kortit, vain vanhemman vuosi värillä).
+ajetaan joka kerta). Tehty: **pikakierros** (6 biisiä, tasot 1,1,2,2,3,3, 2,2 s pätkä, 1,5 s
+arvausaika, kertoja sanoo biisin nimen, kuudes jätetään katsojalle ja pätkän jälkeen "Mikä biisi?
+Kerro kommenteissa!") ja **kumpi** (3 paria, jos mahtuvat 45 s:iin täysimittaisin 3,5 s
+pätkin, muuten 2; vuosiero aikakauden mukaan: viimeiset 10 vuotta 1-4, 2000-luku 2-7, vanhemmat
+3-12; kortit allekkain, vasemmalla kansi, oikealla iso vuosi, nimi ja artisti; vain vanhemman
+vuosi värillä).
 Vuosi on aina katalogin `year` kuten pelissä, ei iTunesin päivämäärä. `video/kokoelmat.py`
 jättää kumpi-videosta pois biisit, joiden levy on kokoelma ja levyn vuosi sama kuin katalogin
 vuosi (epäilyttävä vuosi); `python3 video/kokoelmat.py --lista` listaa ne ylläpitäjälle. Muut tyypit
@@ -51,7 +54,7 @@ ohitetaan ilmoituksella, kunnes ne tehdään.
 
 Biisit katalogista (`katalogi.json`, ei täytebiisejä), pois pelin päivät tänään + 90 päivää
 pelin omalla arvonnalla (`laskin`) ja eilinen päivä (aamuvideo). Vain 30 s esikuuntelujen
-pätkiä. Kertoja, miksaus, tehosteet, 35 s raja ja tarkistukset samat kuin aamussa.
+pätkiä. Kertoja, miksaus, tehosteet, 45 s raja ja tarkistukset samat kuin aamussa.
 
 ## Asettelu (pohja)
 
@@ -93,7 +96,7 @@ hittispotti-tilastot.hittispotti.workers.dev, api.elevenlabs.io.
 
 1. Ajo meni läpi ilman `KESKITYS ... RIKE`- tai `TURVA-ALUE`-rivejä.
 2. Katso kaappaukset itse (esim. ruudukoksi: `ffmpeg -pattern_type glob -i 'k-*.png' -vf "scale=270:-1,tile=8x3" ruudukko.png`).
-3. Kesto ≤ 35 s ja ensimmäinen pätkä ≤ 2,5 s (tulostuu ajossa).
+3. Kesto ≤ 45 s ja ensimmäinen pätkä ≤ 2,5 s, tai ≤ 3,0 s jos koukun lukulause ei muuten mahdu (tulostuu ajossa).
 4. Lokiin ei tulostu biisien eikä artistien nimiä.
 
 ## Yöajo

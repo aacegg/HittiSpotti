@@ -3,12 +3,20 @@
 # (video/ilta.py). Iltavideon tiedostonimessä on tyyppi.
 #
 # Ajetaan joka yö klo 1 Suomen aikaa, kun eilinen päivä on mennyt. Valmis mp4 tallentuu ajon
-# artefaktiksi (Actions -> ajo -> Artifacts), josta sen voi ladata.
-# Mitään ei julkaista eikä pushata.
+# artefaktiksi (Actions -> ajo -> Artifacts), josta sen voi ladata. Lopuksi
+# videot ladataan Cloudflare R2:een julkiseen osoitteeseen, josta vidIQ ne
+# hakee (video/julkaise.py): satunnaiset tiedostonimet, pysyvä tanaan.json,
+# yli 14 päivää vanhat poistetaan. Repoon ei pushata mitään.
 #
-# Vaatii salaisuuden repon asetuksissa (Settings -> Secrets and variables ->
+# Vaatii salaisuudet repon asetuksissa (Settings -> Secrets and variables ->
 # Actions -> New repository secret):
-#   ELEVENLABS_API_KEY   ElevenLabsin API-avain (kertojan puhe)
+#   ELEVENLABS_API_KEY     ElevenLabsin API-avain (kertojan puhe)
+#   R2_ACCOUNT_ID          Cloudflare-tilin tunnus
+#   R2_ACCESS_KEY_ID       R2-API-tokenin Access Key ID
+#   R2_SECRET_ACCESS_KEY   R2-API-tokenin Secret Access Key
+#   R2_BUCKET              bucketin nimi
+#   R2_JULKINEN_URL        bucketin julkinen osoite, esim. https://video.hittispotti.fi
+# Ilman R2-salaisuuksia videot tehdään, mutta julkaisu ohitetaan varoituksella.
 #
 # Ajon loki voi olla julkinen, joten generaattori ei tulosta biisien eikä
 # artistien nimiä (video/TYYLI.md).
@@ -42,6 +50,11 @@ on:
         description: "Vaihtaa repliikkien arvontaa (tyhjä = päivän oletus)"
         required: false
         default: ""
+      julkaise:
+        description: "Lataa videot R2:een ja päivitä tanaan.json (vidIQ julkaisee ne)"
+        required: false
+        default: true
+        type: boolean
 
 permissions:
   contents: read
@@ -147,3 +160,20 @@ jobs:
             output/kaappaukset/ilta-*/
           retention-days: 30
           if-no-files-found: error
+
+      # Julkaisu vidIQ:lle: molemmat videot R2:een ja tanaan.json päivitetään.
+      # Ajetaan, vaikka toinen videoista olisi kaatunut: tanaan.json:ssa on
+      # silloin vain onnistunut. Käsiajossa vain, jos julkaise on valittu.
+      - name: Julkaise R2:een
+        if: >-
+          steps.aika.outputs.aja == 'kylla' && !cancelled() &&
+          (github.event_name == 'schedule' || github.event.inputs.julkaise == 'true')
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_JULKINEN_URL: ${{ secrets.R2_JULKINEN_URL }}
+        run: |
+          pip install -q boto3
+          python3 video/julkaise.py

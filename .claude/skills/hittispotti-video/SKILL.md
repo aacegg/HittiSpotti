@@ -20,7 +20,8 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 | `video/pohjat/automaatti/paivittainen.html` | Päivittäisen videon pohja (ulkoasu ja animaatiot) |
 | `video/tee_tehosteet.py`, `video/aanet/` | ElevenLabs-tehosteet (jännite, paljastus, suhahdus), repossa valmiina |
 | `video/pohjat/mainokset/aanet.py` | Syntetisoitu taustamusiikki (`kappale`) |
-| `.github/workflows/video.yml` | Yöajo klo 1 Suomen aikaa, mp4 artefaktiksi |
+| `.github/workflows/video.yml` | Yöajo klo 1 Suomen aikaa, mp4 artefaktiksi ja R2:een |
+| `video/julkaise.py` | Videot Cloudflare R2:een (vidIQ hakee), pysyvä `tanaan.json`, yli 14 pv vanhat pois |
 
 ## Video lyhyesti
 
@@ -112,7 +113,7 @@ hittispotti-tilastot.hittispotti.workers.dev, api.elevenlabs.io.
 ## Yöajo
 
 `.github/workflows/video.yml` ajaa klo 1 Suomen aikaa myös kesäaikana (cron 22:03 ja 23:03 UTC; väärä
-ajo tunnistetaan Suomen UTC-erosta ja ohitetaan) ja tallentaa mp4:n ja kaappaukset artefaktiksi 30 päiväksi. Käsiajo (Run workflow)
+ajo tunnistetaan Suomen UTC-erosta ja ohitetaan) ja tallentaa mp4:n ja kaappaukset artefaktiksi 30 päiväksi. Lopuksi `video/julkaise.py` lataa videot R2:een satunnaisilla nimillä ja kirjoittaa bucketin juureen `tanaan.json`:n (osoitteet, tyyppi, kuvateksti); videoiden osoitteita ei tulosteta lokiin. Salaisuudet R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET ja R2_JULKINEN_URL; ilman niitä julkaisu ohitetaan. Käsiajo (Run workflow)
 ottaa valinnaisen päivän ja siemenen. Salaisuus `ELEVENLABS_API_KEY` repon asetuksissa;
 ilman sitä ajo kaatuu (`--vaadi-puhe`) eikä tee hiljaista videota.
 

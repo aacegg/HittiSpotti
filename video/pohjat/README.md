@@ -54,4 +54,7 @@ kahdesti, sitten lähtölaskenta ja vastaus kansikuvan kanssa.
 taidossa `.claude/skills/hittispotti-video/SKILL.md`). Se ajetaan joka yö
 klo 1 Suomen aikaa (`.github/workflows/video.yml`).
 
+`ilta.html` on iltavideon pohja (`python3 video/generoi.py ilta`, kuvaus
+`video/ilta.py`:ssä). Tyyppi vaihtuu päivittäin; se ajetaan samassa yöajossa.
+
 `teaser.html` on päivän teaserin pohja (`python3 video/generoi.py teaser`).

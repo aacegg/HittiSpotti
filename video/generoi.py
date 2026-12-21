@@ -3,6 +3,8 @@
 
     python3 video/generoi.py paiva             TikTok-arvausvideo eilisestä päivästä
     python3 video/generoi.py paiva --pvm 2026-12-18 --ei-puhetta
+    python3 video/generoi.py ilta              iltavideo, tyyppi viikonpäivän mukaan (video/ilta.py)
+    python3 video/generoi.py ilta --tyyppi kumpi --pvm 2026-12-22
     python3 video/generoi.py teaser            tämän päivän viisi biisiä
     python3 video/generoi.py teaser --sivu http://127.0.0.1:8765/
 
@@ -240,9 +242,11 @@ def teaser(args):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("tila", choices=["paiva", "teaser"])
+    ap.add_argument("tila", choices=["paiva", "ilta", "teaser"])
     ap.add_argument("--sivu", default=SIVU, help="teaser: pelin osoite (oletus hittispotti.fi)")
-    ap.add_argument("--pvm", help="paiva: mennyt päivä VVVV-KK-PP (oletus eilinen)")
+    ap.add_argument("--pvm", help="paiva: mennyt päivä VVVV-KK-PP (oletus eilinen); ilta: päivä (oletus tänään)")
+    ap.add_argument("--tyyppi", choices=["pikakierros", "kumpi", "artisti", "unohdettu", "vaikein"],
+                    help="ilta: pakota tyyppi (oletus viikkorytmin mukaan)")
     ap.add_argument("--ei-puhetta", action="store_true", help="paiva: ei ElevenLabsia, puheen ajat arvioidaan")
     ap.add_argument("--siemen", default="", help="paiva: vaihtaa repliikkien arvontaa")
     ap.add_argument("--tehosteet", choices=["kylla", "ei", "molemmat"], default="kylla",
@@ -257,8 +261,12 @@ def main():
         teaser(args)
     else:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
-        import paivittainen
-        paivittainen.tee(args)
+        if args.tila == "ilta":
+            import ilta
+            ilta.tee(args)
+        else:
+            import paivittainen
+            paivittainen.tee(args)
 
 
 if __name__ == "__main__":

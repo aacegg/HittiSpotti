@@ -750,6 +750,10 @@ def tee(args):
                         "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac",
                         "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(ulos)], check=True)
     print(f"Valmis: {ulos} ({ajat['kesto']:.1f} s)")
+    # Kuvatekstin data julkaisua varten (video/kuvateksti.py): ei nimiä.
+    import kuvateksti
+    kuvateksti.tallenna(ulos, kuvateksti.tiedot_ilta(
+        tyyppi, biisit, ekstra, parit if tyyppi == "kumpi" else None, luku if tyyppi == "vaikein" else None))
     if kertoja.merkkeja:
         print(f"ElevenLabs: {kertoja.merkkeja} merkkiä tilattu (loput välimuistista).")
     return [ulos]

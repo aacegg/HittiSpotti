@@ -588,4 +588,8 @@ def tee(args):
                   f"{'tehosteilla' if mukaan else 'ilman tehosteita'})")
     if kertoja.merkkeja:
         print(f"ElevenLabs: {kertoja.merkkeja} merkkiä tilattu (loput välimuistista).")
+    # Kuvatekstin data julkaisua varten (video/kuvateksti.py): ei nimiä.
+    import kuvateksti
+    for v in versiot:
+        kuvateksti.tallenna(v[0], kuvateksti.tiedot_aamu(biisit, luku))
     return [v[0] for v in versiot]

@@ -21,6 +21,7 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 | `video/tee_tehosteet.py`, `video/aanet/` | ElevenLabs-tehosteet (jännite, paljastus, suhahdus), repossa valmiina |
 | `video/pohjat/mainokset/aanet.py` | Syntetisoitu taustamusiikki (`kappale`) |
 | `.github/workflows/video.yml` | Ajo klo 21.30 Suomen aikaa seuraavan päivän videoille, mp4 artefaktiksi ja R2:een |
+| `video/kuvateksti.py` | Kuvatekstit: 9 avausta + 8 kommenttipyyntöä per tyyppi, kierto julkaisupäivän mukaan (ei toistoa viikossa), päivän data ilman nimiä (`<video>.kuvateksti.json`) |
 | `video/julkaise.py` | Videot Cloudflare R2:een (vidIQ hakee), salainen `j/<R2_JSON_AVAIN>/julkaisut.json`, yli 14 pv vanhat pois |
 
 ## Video lyhyesti

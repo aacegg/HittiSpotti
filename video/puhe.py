@@ -4,7 +4,9 @@ Jokainen repliikki on lista osia (puhe, näyttö):
 
     [("Vain", None), ("kaksitoista prosenttia", "12 %"), ...]
 
-`puhe` menee puhesyntetisaattorille sellaisenaan. Tekstitys näyttää sanan
+`puhe` menee puhesyntetisaattorille sellaisenaan, paitsi että
+ääntämissanakirjan (video/aantaminen.json) nimet vaihdetaan foneettiseen
+asuun. Tekstityksessä nimi näkyy aina alkuperäisenä. Tekstitys näyttää sanan
 kerrallaan; jos osalla on `näyttö`, koko osa näkyy yhtenä sanana sen
 muodossa (luvut numeroina, "hittispotti piste fi" osoitteena).
 
@@ -40,6 +42,57 @@ ASETUKSET_V3 = {"stability": 0.5, "similarity_boost": 0.8}
 MERKKIA_SEKUNNISSA = 15.0
 
 
+SANAKIRJA_POLKU = Path(__file__).with_name("aantaminen.json")
+VALIMERKIT = ",.!?:;\"'()"
+
+
+def lue_sanakirja():
+    d = json.loads(SANAKIRJA_POLKU.read_text(encoding="utf-8")) if SANAKIRJA_POLKU.exists() else {}
+    return {k: v for k, v in d.items() if not k.startswith("_")}
+
+
+SANAKIRJA = lue_sanakirja()
+PISIN = max((len(k.split(" ")) for k in SANAKIRJA), default=1)
+
+
+def aanna(puhe):
+    """[(puhuttu, näytetty)] sanoittain; sanakirjan nimet (myös monisanaiset)
+    puhutaan foneettisesti ja näytetään alkuperäisinä."""
+    sanat, out, i = puhe.split(" "), [], 0
+    while i < len(sanat):
+        for k in range(min(PISIN, len(sanat) - i), 0, -1):
+            pala = " ".join(sanat[i:i + k])
+            ydin = pala.strip(VALIMERKIT)
+            if ydin and ydin in SANAKIRJA:
+                out.append((pala.replace(ydin, SANAKIRJA[ydin], 1), pala))
+                i += k
+                break
+        else:
+            out.append((sanat[i], sanat[i]))
+            i += 1
+    return out
+
+
+def siivoa_valimuisti(valimuisti):
+    """Poistaa puheet, joissa sanakirjan nimi on vielä alkuperäisessä asussa:
+    ne on tehty ennen kuin nimi lisättiin, ja uusi puhe tehdään foneettisena."""
+    import re
+    if not SANAKIRJA or not Path(valimuisti).exists():
+        return 0
+    malli = re.compile(r"(?<!\w)(" + "|".join(re.escape(k) for k in SANAKIRJA) + r")(?!\w)")
+    n = 0
+    for js in Path(valimuisti).glob("*.json"):
+        try:
+            teksti = "".join(json.loads(js.read_text(encoding="utf-8"))["characters"])
+        except (ValueError, KeyError):
+            continue
+        if malli.search(teksti):
+            js.unlink()
+            js.with_suffix(".mp3").unlink(missing_ok=True)
+            n += 1
+    return n
+
+
 @dataclass
 class Repliikki:
     teksti: str                       # syntetisaattorille mennyt teksti
@@ -55,15 +108,16 @@ def _tokenit(osat):
         if teksti:
             teksti += " "
         alku = len(teksti)
-        teksti += puhe
+        parit = aanna(puhe)
+        teksti += " ".join(p for p, _ in parit)
         if naytto is not None:
             tokenit.append((naytto, alku, len(teksti)))
             continue
         i = alku
-        for sana in puhe.split(" "):
-            if sana:
-                tokenit.append((sana, i, i + len(sana)))
-            i += len(sana) + 1
+        for puhuttu, naytetty in parit:
+            if puhuttu:
+                tokenit.append((naytetty, i, i + len(puhuttu)))
+            i += len(puhuttu) + 1
     return teksti, tokenit
 
 
@@ -90,6 +144,9 @@ class Kertoja:
         self.hiljainen = hiljainen or not self.avain
         self.valimuisti = Path(valimuisti)
         self.merkkeja = 0   # ElevenLabsilta tilatut merkit tässä ajossa
+        poistettu = siivoa_valimuisti(self.valimuisti)
+        if poistettu:
+            print(f"Ääntämissanakirja: {poistettu} vanhaa puhetta poistettu välimuistista.")
 
     def sano(self, osat):
         teksti, tokenit = _tokenit(osat)

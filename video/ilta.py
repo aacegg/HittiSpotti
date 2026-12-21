@@ -194,7 +194,7 @@ def valitse_kumpi(rnd, p, pareja=2, vuosi=None):
 
 # Iltavideoiden julkaisun ensimmäinen päivä: "Unohdettu hitti #N" lasketaan
 # tästä. Ylläpitäjä kertoo päivän; siihen asti numero on aina 1.
-ILTA_ALKU = None
+ILTA_ALKU = date(2026, 12, 21)    # iltavideoiden julkaisu alkoi; unohdetun hitin numerointi tästä
 ARTISTI_IKKUNA = 6               # artistilistan paikkoja päivää kohti (ks. valitse_artisti)
 UNOHDETTU_IKKUNA = 4
 UNOHDETTU_VUOSI_MAX = 2012       # "vanhempi biisi": julkaistu viimeistään tänä vuonna

@@ -12,9 +12,13 @@ TYYPIT JA VIIKKORYTMI (tyyppi_paivalle)
     ti  kumpi         3 paria (2, jos 3 ei mahdu), pätkät 3,5 s, kumpi
                       julkaistiin ensin (katalogin vuosi, kuten pelissä;
                       epävarmat vuodet pois; vuosiero aikakauden mukaan)
-    ke  artisti       3 saman artistin biisiä (ei vielä tehty)
-    to  unohdettu     "Unohdettu hitti #N" (ei vielä tehty)
-    pe  vaikein       viikon huonoiten tunnistettu biisi (ei vielä tehty)
+    ke  artisti       3 saman artistin biisiä (tasot 1-3, vaikein ensin), 4 s
+                      pätkät; sama artisti ei 60 päivään; ei ArtistiSpotin
+                      artisteja eilisestä +90 päivään (video/artistispotti.mjs)
+    to  unohdettu     "Unohdettu hitti #N": taso 2-3, viimeistään 2012, ei
+                      toistu; merkkivuosi (10, 15, 20 ... v) jos osuu
+    pe  vaikein       viikon pelipäivien huonoiten tunnistettu biisi tasoilta
+                      1-3, oikea osuus tilastopalvelimelta koukussa ääneen
     la, su            vuorotellen jokin edellisistä niin, ettei sama tyyppi
                       ole koskaan kahtena päivänä peräkkäin
 
@@ -29,8 +33,10 @@ Applen 30 s esikuunteluista kuten pelissä, ja nimiä ei tulosteta lokiin.
 Kertoja, ulkoasu, miksaus ja tarkistukset ovat samat kuin aamuvideossa
 (video/paivittainen.py, video/TYYLI.md).
 """
+import hashlib
 import json
 import random
+import re
 import shutil
 import subprocess
 import tempfile
@@ -47,7 +53,7 @@ POHJA = P.TAALLA / "pohjat" / "automaatti" / "ilta.html"
 TULEVAT_PV = 90
 
 TYYPIT = ["pikakierros", "kumpi", "artisti", "unohdettu", "vaikein"]
-TEHDYT = {"pikakierros", "kumpi"}
+TEHDYT = set(TYYPIT)
 NIMET = {"pikakierros": "Pikakierros", "kumpi": "Kumpi on vanhempi?", "artisti": "Tunnistatko artistin?",
          "unohdettu": "Unohdettu hitti", "vaikein": "Viikon vaikein"}
 VIIKKO0 = date(2026, 1, 5)   # maanantai, viikkolaskurin alku
@@ -184,6 +190,177 @@ def valitse_kumpi(rnd, p, pareja=2, vuosi=None):
     return parit
 
 
+# ---------------------------------------------------------------- artisti, unohdettu, vaikein: valinta
+
+ILTA_ALKU = date(2026, 12, 22)   # ensimmäinen iltavideoyö; "Unohdettu hitti #N" lasketaan tästä
+ARTISTI_IKKUNA = 6               # artistilistan paikkoja päivää kohti (ks. valitse_artisti)
+UNOHDETTU_IKKUNA = 4
+UNOHDETTU_VUOSI_MAX = 2012       # "vanhempi biisi": julkaistu viimeistään tänä vuonna
+
+
+def hajautus(siemen, avain):
+    """Pysyvä järjestys: listaan lisätty uusi artisti tai biisi ei sekoita muiden paikkoja."""
+    return hashlib.sha1(f"{siemen}:{avain}".encode()).hexdigest()
+
+
+def tyyppipaivat(tyyppi, alku, loppu):
+    """Päivät alku ... loppu (mukaan lukien), joina iltavideo on annettua tyyppiä."""
+    d, out = alku, []
+    while d <= loppu:
+        if tyyppi_paivalle(d.isoformat()) == tyyppi:
+            out.append(d)
+        d += timedelta(days=1)
+    return out
+
+
+def katalogi_arvattavat(songs):
+    return [{"id": s["id"], "a": s["artist"], "t": s["title"], "v": s["year"], "taso": s["tier"]}
+            for s in json.loads((P.JUURI / "katalogi.json").read_text(encoding="utf-8"))
+            if s.get("peli") is not False and s.get("year") and (songs.get(s["id"]) or {}).get("preview")]
+
+
+def artistispotin_tulevat(pvm):
+    """ArtistiSpotin artistit eilisestä pvm + TULEVAT_PV:hen pelin omalla arvonnalla.
+    Nimiä ei tulosteta (TYYLI.md)."""
+    t = subprocess.run(["node", str(P.TAALLA / "artistispotti.mjs"), pvm, str(TULEVAT_PV)],
+                       cwd=P.JUURI, capture_output=True, text=True)
+    if t.returncode:
+        raise SystemExit(t.stderr.strip() or "artistispotti.mjs kaatui")
+    return set(json.loads(t.stdout))
+
+
+def artisti_osuu(nimi, kielletyt):
+    """Katalogin artistikenttä (voi olla "X & Y" tai "X feat. Y") osuu kiellettyyn nimeen."""
+    n = nimi.lower()
+    osat = {o.strip() for o in re.split(r"\s*(?:&|,| feat\.? | ft\.? | ja | and | x )\s*", n) if o.strip()}
+    return n in kielletyt or bool(osat & kielletyt)
+
+
+def artistiehdokkaat(kaikki):
+    """Artistit, joilla on vähintään kolme arvattavaa biisiä tasoilta 1-3
+    (TYYLI.md: laajasti tunnetut) ja ainakin yksi tunnettu (taso 1-2),
+    pysyvässä hajautusjärjestyksessä."""
+    ryhmat = {}
+    for b in kaikki:
+        if b["taso"] <= 3:
+            ryhmat.setdefault(b["a"], []).append(b)
+    ok = [a for a, l in ryhmat.items() if len(l) >= 3 and min(b["taso"] for b in l) <= 2]
+    return sorted(ok, key=lambda a: hajautus("artisti", a.lower())), ryhmat
+
+
+def valitse_artisti(pvm, songs):
+    """Saman artistin kolme biisiä, vaikein ensin ja tunnetuin viimeisenä.
+
+    Sama artisti ei toistu 60 päivään: artistipäivät käyvät pysyvää listaa
+    läpi ARTISTI_IKKUNA paikan ikkunoina, jotka eivät mene päällekkäin, ja
+    lista kiertää vasta kun kaikki ikkunat on käytetty (tarkistettu
+    tarkista_artistikierto). Ikkunasta otetaan ensimmäinen artisti, joka ei
+    ole ArtistiSpotin tuleva artisti eikä jonka biisit tule peliin."""
+    kaikki = katalogi_arvattavat(songs)
+    jarj, ryhmat = artistiehdokkaat(kaikki)
+    tarkista_artistikierto(len(jarj))
+    k = len(tyyppipaivat("artisti", VIIKKO0, date.fromisoformat(pvm))) - 1
+    pois, kielletyt = suljetut(pvm), artistispotin_tulevat(pvm)
+    for j in range(len(jarj)):
+        a = jarj[(k * ARTISTI_IKKUNA + j) % len(jarj)]
+        if j == ARTISTI_IKKUNA:
+            print("Artistin ikkunassa ei ollut sopivaa; jatketaan listaa.")
+        if artisti_osuu(a, kielletyt):
+            continue
+        l = [b for b in ryhmat[a] if b["id"] not in pois]
+        if len(l) < 3 or min(b["taso"] for b in l) > 2:
+            continue
+        rnd = random.Random(f"artisti-{pvm}")
+        l.sort(key=lambda b: (b["taso"], rnd.random()))
+        valitut = [l[0]] + rnd.sample(l[1:], 2)
+        return sorted(valitut, key=lambda b: -b["taso"])   # vaikein ensin
+    raise SystemExit("Artistivideolle ei löytynyt sopivaa artistia.")
+
+
+def tarkista_artistikierto(lista_pituus, alku="2026-01-01", paivia=800):
+    """Sama artisti ei 60 päivään: 60 päivän ikkunan artistipäivät x ikkuna < listan pituus."""
+    d0 = date.fromisoformat(alku)
+    paivat = tyyppipaivat("artisti", d0, d0 + timedelta(days=paivia))
+    enint = max(sum(1 for x in paivat if p <= x < p + timedelta(days=60)) for p in paivat)
+    if enint * ARTISTI_IKKUNA >= lista_pituus:
+        raise SystemExit(f"Artistilista liian lyhyt 60 päivän sääntöön ({lista_pituus} artistia).")
+
+
+def unohdettu_numero(pvm):
+    return max(1, len(tyyppipaivat("unohdettu", ILTA_ALKU, date.fromisoformat(pvm))))
+
+
+def valitse_unohdettu(pvm, songs):
+    """Yksi vanhempi biisi (taso 2-3, viimeistään UNOHDETTU_VUOSI_MAX).
+    Jakso N käyttää pysyvän listan ikkunaa N, joten sama biisi ei toistu
+    ennen kuin lista on kierretty. Vuosi näkyy ja siitä lasketaan
+    merkkivuosi, joten epävarman vuoden biisit (kokoelmat.py) jäävät pois."""
+    n = unohdettu_numero(pvm)
+    lista = sorted((b for b in katalogi_arvattavat(songs) if b["taso"] in (2, 3) and b["v"] <= UNOHDETTU_VUOSI_MAX),
+                   key=lambda b: hajautus("unohdettu", b["id"]))
+    pois = suljetut(pvm)
+    alku = (n - 1) * UNOHDETTU_IKKUNA
+    ehdokkaat = [lista[(alku + j) % len(lista)] for j in range(min(len(lista), 40))]
+    tiedot = kokoelmat.levytiedot([b["id"] for b in ehdokkaat])
+    for j, b in enumerate(ehdokkaat):
+        if b["id"] in pois or kokoelmat.epailyttava({"id": b["id"], "year": b["v"]}, tiedot):
+            continue
+        if j >= UNOHDETTU_IKKUNA:
+            print("Unohdetun ikkunassa ei ollut sopivaa; jatketaan listaa.")
+        return n, b
+    raise SystemExit("Unohdetulle hitille ei löytynyt biisiä.")
+
+
+def merkkivuosi(vuosi, pvm):
+    ika = int(pvm[:4]) - vuosi
+    return ika if ika >= 10 and ika % 5 == 0 else None
+
+
+def valitse_vaikein(pvm, songs):
+    """Viikon (pvm-7 ... pvm-1) pelipäivien huonoiten tunnistettu biisi
+    tasoilta 1-3 (TYYLI.md: laajasti tunnetut). Osuus on tilastopalvelimen
+    oikea luku: tunnistaneet / kierrokset, vähintään TILASTO_MIN kierrosta.
+    Pois biisit, jotka tulevat peliin uudelleen 90 päivän sisällä."""
+    koodi = """
+import("./scripts/arkisto.mjs").then((m) => {
+  const p = m.menneet(process.argv[1]);
+  console.log(JSON.stringify(Object.entries(p).map(([k, v]) => ({ pvm: k, b: v.b }))));
+});"""
+    t = subprocess.run(["node", "-e", koodi, pvm], cwd=P.JUURI, capture_output=True, text=True)
+    if t.returncode:
+        raise SystemExit(t.stderr.strip() or "arkisto.mjs kaatui")
+    d = date.fromisoformat(pvm)
+    viikko = [x for x in json.loads(t.stdout) if d - timedelta(days=7) <= date.fromisoformat(x["pvm"]) < d]
+    vuodet = {s["id"]: s["year"] for s in json.loads((P.JUURI / "katalogi.json").read_text(encoding="utf-8"))}
+    biisit = []
+    for x in viikko:
+        for b in x["b"]:
+            if b["taso"] in (1, 2, 3) and (songs.get(b["id"]) or {}).get("preview"):
+                biisit.append({**b, "v": vuodet.get(b["id"], b["v"]), "pelattu": x["pvm"]})
+    idt, tilasto = [b["id"] for b in biisit], {}
+    for k in range(0, len(idt), 10):   # tilastopalvelin ottaa enintään 10 tunnistetta kerralla
+        tilasto.update(P.tilastot(idt[k:k + 10]))
+    pois = suljetut(pvm)
+    kelpaa = [(b, *tilasto[b["id"]]) for b in biisit
+              if tilasto.get(b["id"], (0,))[0] >= P.TILASTO_MIN and b["id"] not in pois]
+    print(f"Vaikein: {len(viikko)} pelipäivää, {len(biisit)} biisiä tasoilta 1-3, {len(kelpaa)} tilastollista.")
+    if not kelpaa:
+        raise SystemExit("Viikon vaikeimmalle ei ole tarpeeksi tilastoja.")
+    b, n, _, kaikki = min(kelpaa, key=lambda x: (x[3] / x[1], -x[1]))
+    return b, {"n": n, "tunnisti": kaikki}
+
+
+def prosenttilause(osuus_n, n):
+    """("Vain 23 %", "vain kaksikymmentäkolme prosenttia") oikeasta luvusta."""
+    pros = round(100 * osuus_n / n)
+    if osuus_n == 0:
+        return "0 %", "ei kukaan"
+    if pros == 0:
+        return "Alle 1 %", "alle prosentti"
+    vain = "vain " if pros < 50 else ""
+    return f"{'Vain ' if vain else ''}{pros} %", vain + ("prosentti" if pros == 1 else f"{sanoin(pros)} prosenttia")
+
+
 # ---------------------------------------------------------------- käsikirjoitus ja aikajana
 
 PIKA_PATKA = 2.2      # pätkä
@@ -291,6 +468,85 @@ def kumpi(kertoja, rnd, parit):
     return ajat, puheet, klipit, paljastukset, tapahtumat
 
 
+ARTISTI_PATKA = 4.0      # jokaisesta kolmesta biisistä; ääni ehtii kuulua
+ARTISTI_ARVAUS = 1.5
+ARTISTI_VASTAUS = 3.5    # artistin nimi ja kolme biisiä ruudulla
+YKSI_PATKAT = {"unohdettu": [2.5, 5.0], "vaikein": [1.0, 3.0]}   # lyhyt, sitten pidempi
+YKSI_ARVAUS = 1.5
+YKSI_VASTAUS = {"unohdettu": 6.0, "vaikein": 3.5}   # unohdettu saa soida: nostalgia
+
+
+def _puhuja(puheet, kertoja):
+    def sano(osat, t, tekstitys=True):
+        r = kertoja.sano(osat)
+        puheet.append((t, r, tekstitys))
+        return t + r.kesto
+    return sano
+
+
+def artisti(kertoja, rnd, biisit, nimi):
+    """Koukku -> 3 x [pätkä, "Tiedätkö jo?"] -> "Kuka artisti?" -> paljastus
+    (artisti ja kolme biisiä, viimeinen jatkuu) -> lopputaulu."""
+    puheet, klipit = [], []
+    sano = _puhuja(puheet, kertoja)
+    # Otsikko "Tunnistatko artistin?" ja selitys ovat ruudulla.
+    e = sano(sanat(rnd.choice(["Tunnistatko artistin?", "Kolme biisiä, sama artisti."])), 0.1, tekstitys=False)
+    koukku = max(1.2, e + 0.05)
+    t, lohkot = koukku, []
+    for i in range(3):
+        alku = t
+        e = alku if i == 0 else sano(sanat(rnd.choice([["Toinen biisi!", "Kolmas biisi!"][i - 1], "Seuraava!"])), alku + 0.1)
+        soitto = e + 0.3
+        klipit.append((i, soitto, ARTISTI_PATKA))
+        loppu = soitto + ARTISTI_PATKA
+        if i < 2:
+            loppu = sano(sanat(rnd.choice(["Tiedätkö jo?", "Tunnistatko?"])), loppu + 0.25) + 0.2
+        lohkot.append({"alku": alku, "soitto": soitto, "kesto": ARTISTI_PATKA, "loppu": loppu})
+        t = loppu
+    kysymys = t + 0.2
+    e = sano(sanat(rnd.choice(["Kenen biisejä nämä ovat?", "Kuka artisti?"])), kysymys)
+    vastaus = e + ARTISTI_ARVAUS
+    e = sano(sanat(f"Se oli {nimi}!"), vastaus + 0.2, tekstitys=False)   # nimi ruudulla
+    loppu_a = max(e + 0.8, vastaus + ARTISTI_VASTAUS)
+    e = sano(sanat(rnd.choice(["Monennestako biisistä tunnistit? Kommentoi!",
+                               "Montako biisiä tarvitsit? Kerro kommenteissa!"])), loppu_a + 0.3, tekstitys=False)
+    kesto = max(e + 0.8, loppu_a + 3.0)
+    ajat = {"koukku": koukku, "lohkot": lohkot, "kysymys": kysymys, "vastaus": vastaus, "loppu": loppu_a, "kesto": kesto}
+    tapahtumat = [("isku", "suhahdus", l["alku"] - 0.35, -6) for l in lohkot[1:]]
+    tapahtumat += [("nousu", "jannite", kysymys, vastaus, -6), ("isku", "paljastus", vastaus - 0.1, -6)]
+    return ajat, puheet, klipit, [(3 + 2, vastaus, loppu_a)], tapahtumat
+
+
+def yksi(kertoja, rnd, tyyppi, b, avaus, kysymykset, paljastus, lisa, lopetus):
+    """Yhden biisin video (unohdettu, vaikein): koukku -> lyhyt pätkä ->
+    "Tiedätkö jo?" -> pidempi pätkä -> kysymys ja arvausaika -> paljastus
+    (biisi jatkuu) -> mahdollinen lisärepliikki -> lopputaulu."""
+    puheet, klipit = [], []
+    sano = _puhuja(puheet, kertoja)
+    e = sano(sanat(avaus), 0.1, tekstitys=False)   # sama teksti ruudulla isona
+    koukku = max(1.2, e + 0.05)
+    p1, p2 = YKSI_PATKAT[tyyppi]
+    s1 = koukku + 0.3
+    klipit.append((0, s1, p1))
+    e = sano(sanat(rnd.choice(["Tiedätkö jo?", "Tunnistatko?"])), s1 + p1 + 0.25)
+    s2 = e + 0.3
+    klipit.append((0, s2, p2))
+    kysymys = s2 + p2 + 0.25
+    e = sano(sanat(rnd.choice(kysymykset)), kysymys)
+    vastaus = e + YKSI_ARVAUS
+    e = sano(paljastus, vastaus + 0.2, tekstitys=False)   # nimi ruudulla
+    if lisa:
+        e = sano(sanat(lisa), e + 0.3, tekstitys=False)   # sama ruudulla merkkinä
+    loppu_a = max(e + 0.8, vastaus + YKSI_VASTAUS[tyyppi])
+    e = sano(sanat(rnd.choice(lopetus)), loppu_a + 0.3, tekstitys=False)
+    kesto = max(e + 0.8, loppu_a + 3.0)
+    lohkot = [{"alku": koukku, "soitot": [s1, s2], "kestot": [p1, p2], "kysymys": kysymys, "vastaus": vastaus,
+               "loppu": loppu_a}]
+    ajat = {"koukku": koukku, "lohkot": lohkot, "kysymys": kysymys, "vastaus": vastaus, "loppu": loppu_a, "kesto": kesto}
+    tapahtumat = [("nousu", "jannite", kysymys, vastaus, -6), ("isku", "paljastus", vastaus - 0.1, -6)]
+    return ajat, puheet, klipit, [(1, vastaus, loppu_a)], tapahtumat
+
+
 # ---------------------------------------------------------------- tehosteet
 
 def tehosteet(n, tapahtumat, klipit, puheet):
@@ -351,7 +607,24 @@ def tee(args):
         print("Puhe: hiljainen arvio (ei ääntä, tekstitykset arvioiduissa kohdissa).")
 
     rnd_b = random.Random(f"ilta-{pvm}-{tyyppi}-{args.siemen}")
-    if tyyppi == "pikakierros":
+    d = date.fromisoformat(pvm)
+    ekstra = {}
+    if tyyppi == "artisti":
+        biisit = valitse_artisti(pvm, songs)
+        jatko = ARTISTI_PATKA
+        ekstra = {"artisti": biisit[0]["a"]}
+    elif tyyppi == "unohdettu":
+        numero, b = valitse_unohdettu(pvm, songs)
+        biisit, jatko = [b], YKSI_PATKAT[tyyppi][1]
+        ekstra = {"numero": numero, "merkkivuosi": merkkivuosi(b["v"], pvm)}
+    elif tyyppi == "vaikein":
+        b, luku = valitse_vaikein(pvm, songs)
+        biisit, jatko = [b], YKSI_PATKAT[tyyppi][1]
+        iso, luku_puhe = prosenttilause(luku["tunnisti"], luku["n"])
+        pd = date.fromisoformat(b["pelattu"])
+        ekstra = {"iso": iso, "pelattu": f"{pd.day}.{pd.month}."}
+        print(f"Vaikein: {luku['tunnisti']}/{luku['n']} tunnisti ({iso}).")
+    elif tyyppi == "pikakierros":
         biisit = valitse_pikakierros(rnd_b, pooli(pvm, set(PIKA_TASOT), songs))
         jatko = PIKA_PATKA            # paljastus jatkaa pätkän perästä
     else:
@@ -367,20 +640,42 @@ def tee(args):
     def tee_aikajana(rnd):
         if tyyppi == "pikakierros":
             return pikakierros(kertoja, rnd, biisit)
-        return kumpi(kertoja, rnd, parit)
+        if tyyppi == "kumpi":
+            return kumpi(kertoja, rnd, parit)
+        if tyyppi == "artisti":
+            return artisti(kertoja, rnd, biisit, siisti(biisit[0]["a"]))
+        b = biisit[0]
+        nimi = [("Se oli", None), (P.puheeksi(f"{siisti(b['a'])},"), None), (P.puheeksi(f"{siisti(b['t'])}!"), None)]
+        if tyyppi == "unohdettu":
+            mv = ekstra["merkkivuosi"]
+            # Jakson numero on ruudulla isona; ääneen lyhyt avaus (ensimmäinen pätkä <= 2,5 s).
+            return yksi(kertoja, rnd, tyyppi, b, rnd.choice(["Unohdettu hitti!", "Muistatko tämän?"]),
+                        ["Mikä biisi?", "Kenen biisi?", "Tunnistatko nyt?"], nimi,
+                        f"Se täyttää tänä vuonna {sanoin(mv)} vuotta!" if mv else None,
+                        ["Muistitko tämän? Kommentoi!", "Muistatko tämän? Kerro kommenteissa!"])
+        alku = luku_puhe[0].upper() + luku_puhe[1:]
+        return yksi(kertoja, rnd, tyyppi, b, rnd.choice([f"{alku} tunnisti tämän!", f"{alku} tunnisti!"]),
+                    ["Mikä biisi?", "Kenen biisi?", "Tunnistatko nyt?"], nimi, None,
+                    ["Tunnistitko sinä? Kommentoi!", "Tunnistitko? Kerro kommenteissa!"])
 
-    def arvo():
+    def arvo(raja=P.ENSIMMAINEN_MAX):
         """Ei lyhennettyjä varapolkuja: vain eri arvonnat täysimittaisista repliikeistä."""
         paras = None
         for y in range(8):
             tulos = tee_aikajana(random.Random(f"ilta-{pvm}-{args.siemen}-{y}"))
-            if tulos[0]["kesto"] <= P.KESTO_MAX and tulos[2][0][1] <= P.ENSIMMAINEN_MAX:
+            if tulos[0]["kesto"] <= P.KESTO_MAX and tulos[2][0][1] <= raja:
                 return tulos
-            if paras is None or tulos[0]["kesto"] < paras[0]["kesto"]:
+            if paras is None or tulos[2][0][1] < paras[2][0][1]:
                 paras = tulos
         return paras
 
+    raja = P.ENSIMMAINEN_MAX
     paras = arvo()
+    if tyyppi == "vaikein" and paras[2][0][1] > raja:
+        # Sama periaate kuin aamussa: koukun luku sanotaan, raja joustaa.
+        raja = P.ENSIMMAINEN_LUKU
+        print(f"Koukun lukulause ei mahdu {P.ENSIMMAINEN_MAX} s:iin; ensimmäinen pätkä saa alkaa {raja} s kohdalla.")
+        paras = arvo(raja)
     if tyyppi == "kumpi" and paras[0]["kesto"] > P.KESTO_MAX:
         # Kolme paria ei mahdu ilman pätkien lyhentämistä: kaksi paria.
         print(f"Kolme paria ei mahdu ({paras[0]['kesto']:.1f} s); tehdään kaksi.")
@@ -398,14 +693,13 @@ def tee(args):
     P.tarkista_ei_paallekkain(puheet, klipit)
     eka = klipit[0][1]
     print(f"Kesto {ajat['kesto']:.1f} s, ensimmäinen pätkä {eka:.2f} s, {len(puheet)} repliikkiä, {len(klipit)} pätkää.")
-    if eka > P.ENSIMMAINEN_MAX:
-        raise SystemExit(f"Ensimmäinen pätkä soi vasta {eka:.2f} s kohdalla (raja {P.ENSIMMAINEN_MAX} s).")
+    if eka > raja:
+        raise SystemExit(f"Ensimmäinen pätkä soi vasta {eka:.2f} s kohdalla (raja {raja} s).")
     if ajat["kesto"] > P.KESTO_MAX:
         raise SystemExit(f"Kesto {ajat['kesto']:.1f} s ylittää {P.KESTO_MAX:.0f} s (video/TYYLI.md). Kokeile --siemen.")
 
-    d = date.fromisoformat(pvm)
     data = {
-        "tyyppi": tyyppi, "nimi": NIMET[tyyppi], "pvm": f"{d.day}.{d.month}.", "bpm": P.BPM, "ajat": ajat,
+        "tyyppi": tyyppi, "ekstra": ekstra, "nimi": NIMET[tyyppi], "pvm": f"{d.day}.{d.month}.", "bpm": P.BPM, "ajat": ajat,
         "biisit": [{"tier": b["taso"], "artist": b["a"], "title": siisti(b["t"]), "year": b["v"],
                     "kansi": P.kansi(b["id"], songs)} for b in biisit],
         "sanat": [{**s, "a": round(t + s["a"], 3), "b": round(t + s["b"], 3)}

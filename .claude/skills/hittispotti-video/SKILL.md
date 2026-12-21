@@ -49,8 +49,11 @@ pätkin ja 2,5 s paljastuksin, muuten 2; vuosiero aikakauden mukaan: viimeiset 1
 vuosi värillä).
 Vuosi on aina katalogin `year` kuten pelissä, ei iTunesin päivämäärä. `video/kokoelmat.py`
 jättää kumpi-videosta pois biisit, joiden levy on kokoelma ja levyn vuosi sama kuin katalogin
-vuosi (epäilyttävä vuosi); `python3 video/kokoelmat.py --lista` listaa ne ylläpitäjälle. Muut tyypit
-ohitetaan ilmoituksella, kunnes ne tehdään.
+vuosi (epäilyttävä vuosi); `python3 video/kokoelmat.py --lista` listaa ne ylläpitäjälle. Lisäksi **artisti** (3 saman artistin biisiä tasoilta 1-3, vaikein ensin, 4 s pätkät, sama
+artisti ei 60 päivään, ArtistiSpotin artistit eilisestä +90 päivään pois `video/artistispotti.mjs`:llä,
+jonka tulostetta ei koskaan näytetä), **unohdettu** ("Unohdettu hitti #N" `ILTA_ALKU`sta laskien,
+taso 2-3, viimeistään 2012, merkkivuosi jos ikä on 10, 15, 20 ...) ja **vaikein** (viikon
+pelipäivien huonoiten tunnistettu tasoilta 1-3, tilastot 10 tunnistetta kerrallaan).
 
 Biisit katalogista (`katalogi.json`, ei täytebiisejä), pois pelin päivät tänään + 90 päivää
 pelin omalla arvonnalla (`laskin`) ja eilinen päivä (aamuvideo). Vain 30 s esikuuntelujen

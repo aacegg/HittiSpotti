@@ -45,16 +45,34 @@
 .nelio { position: relative; flex: none; width: 320px; height: 320px; display: grid; place-items: center; }
 .nelio .nr { font-size: 230px; font-weight: 800; line-height: 1; }
 .nelio img { position: absolute; inset: 0; width: 320px; height: 320px; }
-.kortti .palkki { position: absolute; left: 28px; right: 28px; bottom: 24px; height: 12px; border-radius: 6px; background: rgba(242,235,223,.14); overflow: hidden; }
-.kortti .palkki i { display: block; height: 100%; width: 0; background: #f2ebdf; }
+.palkki { position: absolute; left: 28px; right: 28px; bottom: 24px; height: 12px; border-radius: 6px; background: rgba(242,235,223,.14); overflow: hidden; }
+.palkki i { display: block; height: 100%; width: 0; background: #f2ebdf; }
 .tiedot { flex: 1; min-width: 0; padding: 0 26px 0 30px; display: flex; flex-direction: column; justify-content: center; }
 .vuosi { transform-origin: left center; font-size: 120px; font-weight: 800; letter-spacing: -4px; line-height: .95; }
 .pnimi { margin-top: 12px; overflow-wrap: anywhere; font-size: 46px; font-weight: 800; line-height: 1.06; letter-spacing: -.5px;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .part { margin-top: 6px; font-size: 42px; font-weight: 600; color: #a99f91; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Tunnistatko artistin: kiinteä otsikko ja kolme korttia allekkain;
+   paljastuksessa otsikon tilalle artistin nimi vihreällä (oikea vastaus). */
+.pino { position: absolute; left: 0; right: 0; top: 235px; display: grid; gap: 20px; }
+.akortti { position: relative; width: 680px; height: 200px; border-radius: 24px; display: flex; overflow: hidden; }
+.anelio { position: relative; flex: none; width: 200px; height: 200px; display: grid; place-items: center; }
+.anelio .nr { font-size: 140px; font-weight: 800; line-height: 1; }
+.anelio img { position: absolute; inset: 0; width: 200px; height: 200px; }
+.akortti .apaikka { font-size: 96px; font-weight: 800; color: #5a5148; line-height: 1; }
+.akortti .animi { font-size: 46px; font-weight: 800; line-height: 1.06; letter-spacing: -.5px; overflow-wrap: anywhere;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.akortti .avuosi { margin-top: 6px; font-size: 42px; font-weight: 600; color: #a99f91; }
+.kotsikko.nimi { color: #5ecf9a; text-wrap: balance; }
+/* Yhden biisin videot (unohdettu, vaikein): lisärivi paljastukseen. */
+.vastaus .vlisa { margin-top: 18px; font-size: 50px; font-weight: 800; }
+.yksi { display: grid; justify-items: center; margin-top: 40px; }
+.yksi img { width: 300px; height: 300px; border-radius: 28px; }
+.yksi div { margin-top: 24px; font-size: 56px; font-weight: 800; max-width: 680px; text-wrap: balance; }
 /* Lopputaulu */
 .lopetus { display: grid; justify-items: center; align-content: center; text-align: center; }
 .lopetus .otsikko { font-size: 84px; font-weight: 800; letter-spacing: -2px; line-height: 1.02; }
+.otsikko + .ruudukko { margin-top: 44px; }
 .ruudukko { display: grid; grid-template-columns: repeat(3, 200px); gap: 30px; }
 .ruudukko img, .ruudukko .auki { width: 200px; height: 200px; border-radius: 20px; }
 .ruudukko .auki { display: grid; place-items: center; background: #2a2521; font-size: 130px; font-weight: 800; color: #f2ebdf; }
@@ -87,10 +105,14 @@
   <div class="merkki">?<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" stroke="#1e1a16"/><circle id="kaari2" cx="50" cy="50" r="46" stroke="#f2ebdf" stroke-dasharray="289" stroke-dashoffset="289"/></svg></div>
   <div class="jata"><div class="j1">Tämän jätämme sinulle.</div><div class="j2">Mikä biisi?</div></div>
 </div>
-<div class="alue vastaus" id="vastaus"><img id="kansi"><div class="nimi" id="vnimi"></div><div class="artisti" id="vartisti"></div></div>
+<div class="alue vastaus" id="vastaus"><img id="kansi"><div class="nimi" id="vnimi"></div><div class="artisti" id="vartisti"></div><div class="vlisa" id="vlisa"></div></div>
 <div class="kotsikko" id="kotsikko">Kumpi on vanhempi?</div>
 <div class="kselitys" id="kumpiselitys">Kuuntele kaksi biisiä ja arvaa, kumpi julkaistiin ensin.</div>
 <div class="alue" id="kumpi"><div class="pari ryhma" id="pari"></div></div>
+<div class="kotsikko" id="aotsikko">Tunnistatko artistin?</div>
+<div class="kotsikko nimi" id="animi"></div>
+<div class="kselitys" id="aselitys">Kolme biisiä, sama artisti.</div>
+<div class="alue" id="artisti"><div class="pino ryhma" id="pino"></div></div>
 <div class="alue lopetus" id="lopetus">
   <div class="otsikko" id="lotsikko"></div>
   <div id="lsisalto"></div>
@@ -111,10 +133,13 @@ const DATA = window.DATA || (() => {
     ajat: { koukku: 2, kierrokset: k, loppu: 32, kesto: 35 }, sanat: [] };
 })();
 const BIISIT = DATA.biisit, A = DATA.ajat, BPM = DATA.bpm || 116, TYYPPI = DATA.tyyppi;
-const PIKA = TYYPPI === "pikakierros";
+const PIKA = TYYPPI === "pikakierros", ARTISTI = TYYPPI === "artisti";
+const YKSI = TYYPPI === "unohdettu" || TYYPPI === "vaikein";
+const EK = DATA.ekstra || {};
 const TASOT = ["", "Helppo", "Keskitaso", "Vaikea", "Mestari", "Mahdoton"];
 const KESTO = A.kesto;
-const LOHKOT = PIKA ? A.kierrokset : A.parit;
+const LOHKOT = PIKA ? A.kierrokset : A.parit || A.lohkot;
+const YLANIMI = TYYPPI === "unohdettu" ? `Unohdettu #${EK.numero}` : TYYPPI === "vaikein" ? "Viikon vaikein" : "Iltavisa";
 
 // Koukku: pikakierroksella iso luku, kumpi-videossa kiinteä otsikko ja selitys.
 if (PIKA) {
@@ -126,8 +151,43 @@ if (PIKA) {
   }
 }
 
+// Koukku: unohdetussa jakson numero, vaikeimmassa oikea tunnistusosuus.
+if (YKSI) {
+  $("kiso").textContent = TYYPPI === "unohdettu" ? `#${EK.numero}` : EK.iso;
+  $("kselitys").textContent = TYYPPI === "unohdettu" ? "Unohdettu hitti" : "tunnisti viikon vaikeimman biisin";
+  for (let k = 300; k >= 100; k -= 10) {
+    $("kiso").style.fontSize = k + "px";
+    if ($("kiso").scrollWidth <= 680 && $("kiso").offsetHeight <= 520) break;
+  }
+}
+if (ARTISTI) {
+  $("animi").textContent = EK.artisti;
+  for (let k = 100; k >= 56; k -= 4) {   // enintään kaksi riviä otsikon paikalle
+    $("animi").style.fontSize = k + "px";
+    if ($("animi").scrollHeight <= 200) break;
+  }
+  $("pino").innerHTML = BIISIT.map((b, k) => `<div class="akortti"><div class="anelio"><div class="nr">${k + 1}</div>`
+    + `<img src="${b.kansi}"></div><div class="tiedot"><div class="apaikka">?</div><div class="animi"></div>`
+    + `<div class="avuosi"></div></div><div class="palkki"><i></i></div></div>`).join("");
+  [...$("pino").children].forEach((s, k) => {
+    s.querySelector(".animi").textContent = BIISIT[k].title;
+    s.querySelector(".avuosi").textContent = BIISIT[k].year;
+  });
+}
+
 // Lopputaulu
-if (PIKA) {
+if (ARTISTI) {
+  $("lotsikko").textContent = "Monennestako tunnistit?";
+  $("lsisalto").className = "ruudukko ryhma";
+  $("lsisalto").innerHTML = BIISIT.map((b) => `<img src="${b.kansi}">`).join("");
+  $("kommentoi").textContent = "Kommentoi 👇";
+} else if (YKSI) {
+  $("lotsikko").textContent = TYYPPI === "unohdettu" ? "Muistitko tämän?" : "Tunnistitko sinä?";
+  $("lsisalto").className = "yksi";
+  $("lsisalto").innerHTML = `<img src="${BIISIT[0].kansi}"><div>${TYYPPI === "unohdettu" ? `Unohdettu hitti #${EK.numero}` : `${EK.iso} tunnisti`}</div>`;
+  $("kommentoi").textContent = "Kommentoi 👇";
+  $("tikkaat").innerHTML = A.lohkot[0].soitot.map(() => "<i></i>").join("");
+} else if (PIKA) {
   $("lsisalto").className = "ruudukko ryhma";
   $("lsisalto").innerHTML = BIISIT.map((b, i) => i < BIISIT.length - 1 ? `<img src="${b.kansi}">` : `<div class="auki">?</div>`).join("");
   $("kommentoi").textContent = "Kerro kommenteissa! 👇";
@@ -260,6 +320,75 @@ function kumpi(t, p, L) {
   return "";
 }
 
+function artistiRender(t) {
+  const Ls = A.lohkot;
+  let i = -1;
+  Ls.forEach((l, k) => { if (t >= l.alku) i = k; });
+  if (t < A.koukku || t >= A.loppu) ylarivi("alku", "Iltavisa", DATA.pvm);
+  else if (t < A.vastaus) ylarivi("b" + i, `Biisi ${i + 1}/3`, "", BIISIT[i].tier);
+  else ylarivi("v", "Vastaus", DATA.pvm);
+  const pal = t >= A.vastaus;
+  $("aotsikko").style.opacity = Math.min(sisaan(t, -.1, .3), ulos(t, A.vastaus - .2, .2));
+  $("animi").style.opacity = nakyy(t, A.vastaus, A.loppu - .3, .3);
+  $("animi").style.transform = `scale(${.96 + .04 * pomppu((t - A.vastaus) / .35)})`;
+  $("aselitys").style.opacity = nakyy(t, .1, A.koukku - .25, .25);
+  [...$("pino").children].forEach((s, k) => {
+    const a = Ls[k].soitto, soi = t >= a && t < a + Ls[k].kesto, kuultu = t >= a + Ls[k].kesto;
+    s.style.background = soi ? "#4a423a" : kuultu ? "#24201c" : "#1a1714";
+    s.querySelector(".nr").style.color = soi ? "#f2ebdf" : kuultu ? "#a99f91" : "#5a5148";
+    s.querySelector(".nr").style.opacity = pal ? 1 - sisaan(t, A.vastaus + k * .12, .3) : 1;
+    s.querySelector(".palkki").style.opacity = soi ? 1 : 0;
+    s.querySelector(".palkki i").style.width = `${100 * osuus(t, a, Ls[k].kesto)}%`;
+    s.querySelector("img").style.opacity = sisaan(t, A.vastaus + k * .12, .3);
+    s.querySelector(".apaikka").style.display = pal ? "none" : "";
+    for (const c of [".animi", ".avuosi"]) {
+      const el = s.querySelector(c);
+      el.style.display = pal ? "" : "none";
+      el.style.opacity = sisaan(t, A.vastaus + .15 + k * .12, .3);
+    }
+  });
+  $("artisti").style.opacity = Math.min(sisaan(t, A.koukku, .35), ulos(t, A.loppu - .25, .25));
+  $("artisti").style.transform = `translateY(${(1 - sisaan(t, A.koukku, .35)) * 40}px)`;
+  if (Ls.some((l) => t >= l.soitto && t < l.soitto + l.kesto)) return "Kuuntele";
+  if (t >= A.kysymys && t < A.vastaus) return "Arvaa!";
+  return "";
+}
+
+function yksiRender(t) {
+  const L = A.lohkot[0], b = BIISIT[0], vari = VARIT[b.tier - 1];
+  if (t < A.koukku || t >= A.loppu) ylarivi("alku", YLANIMI, DATA.pvm);
+  else ylarivi("b", YLANIMI, "", b.tier);
+  aseta("koukku", nakyy(t, -.1, A.koukku - .2, .2), 0, .96 + .04 * sisaan(t, -.1, .4));
+  let k = -1;
+  L.soitot.forEach((a, j) => { if (t >= a) k = j; });
+  const soi = k >= 0 && t < L.soitot[k] + L.kestot[k];
+  $("nappi").style.background = vari;
+  $("nappi").style.boxShadow = `0 18px 0 color-mix(in srgb, ${vari} 62%, #000)`;
+  $("kaari").style.stroke = vari;
+  $("kaari").style.strokeDashoffset = 289 * (1 - (k >= 0 ? osuus(t, L.soitot[k], L.kestot[k]) : 0));
+  $("nappi").style.transform = `scale(${soi ? 1.04 : 1})`;
+  [...$("tikkaat").children].forEach((d, j) => { d.style.background = j < k || (j === k && !soi) ? "#3a332d" : j === k ? vari : "#2a2521"; });
+  const sis = sisaan(t, A.koukku, .3);
+  $("pika").style.opacity = Math.min(sis, ulos(t, A.vastaus - .15, .15));
+  $("pika").style.transform = `translateY(${(1 - sis) * 24}px)`;
+  if ($("kansi").getAttribute("src") !== b.kansi) $("kansi").setAttribute("src", b.kansi);
+  $("kansi").style.width = $("kansi").style.height = "520px";
+  $("vnimi").textContent = b.title;
+  $("vartisti").textContent = `${b.artist}, ${b.year}`;
+  if (TYYPPI === "unohdettu") {
+    $("vlisa").textContent = EK.merkkivuosi ? `Täyttää ${EK.merkkivuosi} vuotta` : "";
+    $("vlisa").style.color = "#5ecf9a";
+  } else {
+    $("vlisa").textContent = `Päivän biisi ${EK.pelattu}`;
+    $("vlisa").style.color = "#a99f91";
+  }
+  $("vastaus").style.opacity = nakyy(t, A.vastaus, A.loppu - .2, .2);
+  $("vastaus").style.transform = `scale(${.97 + .03 * pomppu((t - A.vastaus) / .35)})`;
+  if (soi) return "Kuuntele";
+  if (t >= A.kysymys && t < A.vastaus) return "Arvaa!";
+  return "";
+}
+
 function render(t) {
   const loppu = A.loppu;
   tausta(t, BPM, t < A.koukku || t > loppu ? 1.4 : .35);
@@ -269,8 +398,12 @@ function render(t) {
   const lohkossa = L && t < L.loppu;
   const vaihto = Math.min(1, ...LOHKOT.flatMap((l) => [l.alku, l.loppu]).map((x) => Math.abs(t - x) / .18));
   $("ylarivi").style.opacity = Math.min(sisaan(t, -.1, .25), .35 + .65 * vaihto);
+  for (const id of ["aotsikko", "animi", "aselitys", "artisti"]) $(id).style.opacity = 0;
   if (PIKA) {
     aseta("koukku", nakyy(t, -.1, A.koukku - .2, .2), 0, .96 + .04 * sisaan(t, -.1, .4));
+    $("kotsikko").style.opacity = 0; $("kumpiselitys").style.opacity = 0;
+  } else if (ARTISTI || YKSI) {
+    $("koukku").style.opacity = 0;
     $("kotsikko").style.opacity = 0; $("kumpiselitys").style.opacity = 0;
   } else {
     $("koukku").style.opacity = 0;
@@ -279,13 +412,15 @@ function render(t) {
   }
   let ohje = "";
   for (const id of ["pika", "vastaus", "avoin", "kumpi"]) $(id).style.opacity = 0;
-  if (!lohkossa) ylarivi("alku", PIKA ? "Pikakierros" : "Iltavisa", DATA.pvm);
+  if (ARTISTI) ohje = artistiRender(t);
+  else if (YKSI) ohje = yksiRender(t);
+  else if (!lohkossa) ylarivi("alku", PIKA ? "Pikakierros" : "Iltavisa", DATA.pvm);
   else ohje = PIKA ? pikakierros(t, i, L) : kumpi(t, i, L);
   aseta("lopetus", sisaan(t, loppu, .45), 0, .96 + .04 * sisaan(t, loppu, .5));
   [...$("lsisalto").children].forEach((r, k) => aseta(r, sisaan(t, loppu + .15 + k * .06, .3), (1 - sisaan(t, loppu + .15 + k * .06, .4)) * 24));
   aseta("kommentoi", sisaan(t, loppu + .5, .4));
   $("osoite").style.transform = `scale(${t > loppu + 1 ? 1 + Math.max(0, Math.sin((t - loppu - 1) * Math.PI * 2)) * .035 : 1})`;
-  const puhuu = tekstitys(t, lohkossa ? L : null);
+  const puhuu = tekstitys(t, ARTISTI || YKSI ? { vastaus: A.vastaus } : lohkossa ? L : null);
   $("ohje").textContent = ohje;
   $("ohje").style.color = ohje === "Arvaa!" ? "#f2ebdf" : "#a99f91";
   $("ohje").style.opacity = !puhuu && ohje ? 1 : 0;

@@ -44,7 +44,7 @@ muista niin, ettei sama tyyppi ole koskaan kahtena päivänä peräkkäin (`tark
 ajetaan joka kerta). Tehty: **pikakierros** (6 biisiä, tasot 1,1,2,2,3,3, 2,2 s pätkä, 1,5 s
 arvausaika, kertoja sanoo biisin nimen, kuudes jätetään katsojalle ja pätkän jälkeen "Mikä biisi?
 Kerro kommenteissa!") ja **kumpi** (3 paria, jos mahtuvat 45 s:iin täysimittaisin 3,5 s
-pätkin, muuten 2; vuosiero aikakauden mukaan: viimeiset 10 vuotta 1-4, 2000-luku 2-7, vanhemmat
+pätkin ja 2,5 s paljastuksin, muuten 2; vuosiero aikakauden mukaan: viimeiset 10 vuotta 1-4, 2000-luku 2-7, vanhemmat
 3-12; kortit allekkain, vasemmalla kansi, oikealla iso vuosi, nimi ja artisti; vain vanhemman
 vuosi värillä).
 Vuosi on aina katalogin `year` kuten pelissä, ei iTunesin päivämäärä. `video/kokoelmat.py`

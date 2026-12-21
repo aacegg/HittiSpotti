@@ -320,8 +320,8 @@ def kasikirjoitus(rnd, biisit, luku):
                       f"Biisi {sanoin(i + 1)}, {taso}."]
         valinta = rnd.choice(vaihto)
         intro.append(sanat(valinta) if valinta else None)
-        arvaus.append(sanat(rnd.choice(["Kuka laulaa?", "Tiedätkö jo?", "Arvaa nyt!", "Mikä biisi?", "Tunnistitko?",
-                                        "Kuka se on?"])))
+        arvaus.append(sanat(rnd.choice(["Kenen biisi?", "Tiedätkö jo?", "Arvaa nyt!", "Mikä biisi?", "Tunnistitko?",
+                                        "Tunnistatko?"])))   # ei yhtä laulajaa olettavia (yhtyeet)
         paljastus.append([("Se oli", None)] + [(puheeksi(f"{siisti(b['a'])},"), None), (puheeksi(f"{siisti(b['t'])}!"), None)])
     loppu = sanat(rnd.choice(["Montako tunnistit? Kommentoi!", "Montako meni oikein? Kommentoi!",
                               "Montako sait? Kerro kommenteissa!"]))

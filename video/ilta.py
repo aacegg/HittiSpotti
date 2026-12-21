@@ -192,7 +192,7 @@ PIKA_VASTAUS = 2.0    # paljastus vähintään
 PIKA_AUKI = 3.0       # kuudes, katsojalle jätetty pätkä
 PIKA_LOPPU = 3.0      # lopputaulu vähintään
 KUMPI_PATKA = 3.5
-KUMPI_VASTAUS = 3.5
+KUMPI_VASTAUS = 2.5   # paljastus vähintään
 
 
 def pikakierros(kertoja, rnd, biisit):
@@ -260,19 +260,19 @@ def kumpi(kertoja, rnd, parit):
         alku = t
         e = alku if p == 0 else sano(sanat(rnd.choice([["Toinen pari!", "Kolmas pari!"][p - 1], "Seuraava!"])), alku + 0.1)
         a = e + 0.3
-        b = a + KUMPI_PATKA + 0.5
+        b = a + KUMPI_PATKA + 0.35
         i, j = 2 * p, 2 * p + 1
         klipit += [(i, a, KUMPI_PATKA), (j, b, KUMPI_PATKA)]
-        kysymys = b + KUMPI_PATKA + 0.25
+        kysymys = b + KUMPI_PATKA + 0.2
         kys = rnd.choice(["Kumpi on vanhempi?", "Ykkönen vai kakkonen?"])
         e = sano(sanat(kys), kysymys + 0.05, tekstitys=kys != "Kumpi on vanhempi?")
-        vastaus = e + 0.5
+        vastaus = e + 0.4
         o = 0 if pari[0]["v"] < pari[1]["v"] else 1
         ero = abs(pari[0]["v"] - pari[1]["v"])
         nimi = ["Ykkönen", "Kakkonen"][o]
         e = sano(sanat(rnd.choice([f"{nimi}! Vuoden vanhempi." if ero == 1 else f"{nimi}! {sanoin(ero).capitalize()} vuotta vanhempi.",
-                                   f"{nimi} on vanhempi!"])), vastaus + 0.3, tekstitys=False)   # vuodet ruudulla
-        loppu = max(e + 1.0, vastaus + KUMPI_VASTAUS)
+                                   f"{nimi} on vanhempi!"])), vastaus + 0.2, tekstitys=False)   # vuodet ruudulla
+        loppu = max(e + 0.7, vastaus + KUMPI_VASTAUS)
         paljastukset.append((2 * np_ + 2 * p + o, vastaus, loppu))   # vanhempi jatkuu pätkästään
         lohkot.append({"alku": alku, "soitot": [a, b], "kesto": KUMPI_PATKA, "kysymys": kysymys,
                        "vastaus": vastaus, "loppu": loppu, "vanhempi": o, "biisit": [i, j]})
@@ -280,7 +280,7 @@ def kumpi(kertoja, rnd, parit):
     loppu_a = t
     e = sano(sanat(rnd.choice(["Montako sait oikein? Kommentoi!", "Montako arvasit oikein? Kommentoi!"])),
              loppu_a + 0.3, tekstitys=False)
-    kesto = max(e + 0.8, loppu_a + 3.2)
+    kesto = max(e + 0.8, loppu_a + 3.0)
     ajat = {"koukku": koukku, "parit": lohkot, "loppu": loppu_a, "kesto": kesto}
     tapahtumat = []
     for p, l in enumerate(lohkot):

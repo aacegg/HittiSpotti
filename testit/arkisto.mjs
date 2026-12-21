@@ -67,8 +67,36 @@ vaita("karanteenissa ovat kaikki ikkunaa edeltävät pelatut", [...pelatut].ever
 
 // Julkaisun tarkistus: tuotannon koodi laskee kiinnittämättömät menneet
 // päivät samoin kuin nykyinen. Sama ajetaan julkaisussa.
+// Vertailukohta on oletuksena origin/main. Julkaisuputki antaa edellisen
+// julkaisun commitin (ARKISTO_VERTAA), koska siellä origin/main on jo uusi.
 let tuotanto = null;
-try { execFileSync("git", ["rev-parse", "--verify", "-q", "origin/main"], { stdio: "ignore" }); tuotanto = "origin/main"; } catch {}
+const vertaa = process.env.ARKISTO_VERTAA || "origin/main";
+try { execFileSync("git", ["rev-parse", "--verify", "-q", `${vertaa}^{commit}`], { stdio: "ignore" }); tuotanto = vertaa; } catch {}
+
+/* Menneet päivät täsmälleen samat kuin vertailukohdassa: arkisto ja
+ * menneet() ovat videogeneraattorin ja arkistosivun lähde, joten yksikään
+ * jo pelattu päivä ei saa vaihtua. Vertailu kattaa kaikki päivät
+ * ensimmäisestä eiliseen: kiinnitetyt arkisto.json:sta ja kiinnittämättömät
+ * kummankin version omalla laskennalla, samoin kuin menneet() ne kokoaa.
+ * Lisäksi jokainen vertailukohdan kiinnittämä päivä, myös kuluva, on
+ * arkisto.json:ssa sellaisenaan. */
+if (tuotanto) {
+  const tanaanFi = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Helsinki" }).format(new Date());
+  const nyt = menneet(tanaanFi);
+  const vanhaArk = JSON.parse(execFileSync("git", ["show", `${tuotanto}:arkisto.json`], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 })).paivat;
+  const vanhaL = laskin(tuotanto);
+  const vanhaPaiva = (k) => vanhaArk[k] || { b: vanhaL.biisit(k), a: vanhaL.artisti(k) || undefined };
+  const sama = (x, y) => !!x && !!y
+    && x.b.map((s) => s.id).join() === y.b.map((s) => s.id).join()
+    && ((x.a && x.a.n) || "") === ((y.a && y.a.n) || "");
+  const eri = [];
+  for (let k = "2026-09-03"; k < tanaanFi; k = lisaa(k, 1)) if (!sama(nyt[k], vanhaPaiva(k))) eri.push(k);
+  vaita(`menneet päivät samat kuin ${tuotanto}:ssa (${Object.keys(nyt).length} päivää)`
+    + (eri.length ? `, eroaa ${eri.length}, ensimmäinen ${eri[0]}` : ""), eri.length === 0);
+  const muuttuneet = Object.keys(vanhaArk).filter((k) => JSON.stringify(vanhaArk[k]) !== JSON.stringify(ark.paivat[k]));
+  vaita(`kiinnitetyt päivät ennallaan (${tuotanto})` + (muuttuneet.length ? `, muuttunut ${muuttuneet[0]}` : ""),
+    muuttuneet.length === 0);
+}
 if (tuotanto) {
   let tarkistus = true;
   try { execFileSync(process.execPath, ["scripts/arkisto.mjs", "tarkista", tuotanto], { stdio: "pipe" }); }

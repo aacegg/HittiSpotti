@@ -4515,6 +4515,48 @@
    "a": {
     "n": "Stratovarius"
    }
+  },
+  "2026-12-21": {
+   "b": [
+    {
+     "id": 252134904,
+     "a": "Hector",
+     "t": "Yhtenä iltana",
+     "v": 1990,
+     "taso": 1
+    },
+    {
+     "id": 1722048011,
+     "a": "Windows95Man",
+     "t": "No Rules!",
+     "v": 2024,
+     "taso": 2
+    },
+    {
+     "id": 287730909,
+     "a": "Apulanta",
+     "t": "Viisaus Ei Asu Meissä",
+     "v": 2004,
+     "taso": 3
+    },
+    {
+     "id": 1761164372,
+     "a": "Gasellit",
+     "t": "Perävalot (feat. Ellinoora)",
+     "v": 2024,
+     "taso": 4
+    },
+    {
+     "id": 929768752,
+     "a": "Esa Pakarinen",
+     "t": "Meiltähän tämä käy",
+     "v": 1973,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Olavi Uusivirta"
+   }
   }
  }
 }

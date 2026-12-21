@@ -93,6 +93,9 @@ def main() -> int:
             rivi["g"] = genret[s["id"]]
         else:
             ilman_genrea += 1
+        # Vapaan pelin Hitit, ks. scripts/tee_hitit.py.
+        if s.get("h"):
+            rivi["h"] = 1
         if not s.get("preview"):
             # Arvattava biisi ilman esikuuntelua ei voi tulla vastaan.
             # Peli suodatti sen ennen pois preview-kentän puuttumisen

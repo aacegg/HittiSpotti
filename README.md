@@ -207,6 +207,23 @@ Tämä on latausaikaa koskeva muutos, ei suojaus. `katalogi.json` kertoo yhä ko
 
    Sama numero versioi sekä katalogin että palat, joten vanha versio ei jää välimuistiin. Ilman sitä osa pelaajista saisi eri päivän biisit kuin muut.
 
+### Vapaan pelin Hitit
+
+Vapaan pelin Hitit-valinta soittaa vuosikymmenen tunnetuimpia biisejä:
+jokaisen vapaan pelin kauden nopeimmin tunnistettu neljännes pelaajien
+tilastoista (vähintään 40 kierrosta). Merkintä on `songs.json`:ssa ja
+katalogissa kenttänä `"h": 1`, eikä se vaikuta päivän biiseihin
+(`testit/hitit.mjs`). Päivitä merkinnät, kun tilastoja on kertynyt tai
+katalogi on muuttunut:
+
+```bash
+python3 scripts/tee_hitit.py      # --kuiva näyttää määrät kirjoittamatta
+python3 scripts/tee_aanet.py
+```
+
+ja kasvata `KATALOGI_K`. Hitit sulkee tyylilajit pois ja päinvastoin, ja
+vuosikymmenet toimivat molempien kanssa. Idea tuli pelaajalta 19.12.2026.
+
 Jos jokin esikuuntelun URL vanhenee, peli hakee sen pelin aikana automaattisesti uudestaan `id`-kentän avulla. Sama varareitti hoitaa senkin, jos äänipalan haku epäonnistuu.
 
 ## Muutosten julkaisu

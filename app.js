@@ -149,7 +149,7 @@
   /* Vapaan pelin koko rajaus otsikoihin ja jakoon: "Rock · 1990-luku".
    * Genre ensin, koska se on se mitä pelaaja tuli pelaamaan. */
   function rajausNimi() {
-    return [genreNimi(), kausiNimi()].filter(Boolean).join(", ");
+    return [state.hitit ? "Hitit" : genreNimi(), kausiNimi()].filter(Boolean).join(", ");
   }
 
   /* Napin painallus kääntää yhden kauden päälle tai pois JA kokoaa sarjan
@@ -206,6 +206,34 @@
       : state.genret.concat(genre);
     state.genret = GENRET.filter((g) => state.genret.includes(g));
     store.set("genret", state.genret);
+    // Tyylilaji ja Hitit sulkevat toisensa pois, ks. vaihdaHitit.
+    if (state.genret.length && state.hitit) {
+      state.hitit = false;
+      store.set("hitit", false);
+    }
+    refreshDrawer();
+    kokoaSarjaPian();
+  }
+
+  /* Hitit: vuosikymmenen nopeimmin tunnistettu neljännes pelaajien
+   * tilastoista (katalogin h-kenttä, ks. scripts/tee_hitit.py). Pelaajan
+   * toive oli "vuosikymmenten suosituimmat biisit".
+   *
+   * Hitit on tyylilajivalinnan rinnalla mutta sulkee tyylilajit pois ja
+   * päinvastoin: "Hitit + Rock" olisi kahden eri asian leikkaus, josta
+   * vanhoilla vuosikymmenillä jäisi käteen muutama biisi. Vuosikymmenet
+   * toimivat molempien kanssa, ja juuri se oli toiveen ydin: 90-luvun
+   * hitit. Hittejä on jokaisella kaudella vähintään 36, joten mikään
+   * yhdistelmä ei ole mahdoton. */
+  function vaihdaHitit() {
+    if (!pakkaAjastin && freeStarted()
+      && !confirm("Sarja alkaa alusta ja pisteet nollautuvat. Jatketaanko?")) return;
+    state.hitit = !state.hitit;
+    store.set("hitit", state.hitit);
+    if (state.hitit && state.genret.length) {
+      state.genret = [];
+      store.set("genret", state.genret);
+    }
     refreshDrawer();
     kokoaSarjaPian();
   }
@@ -256,6 +284,9 @@
     // Genrevalinta samalla periaatteella: tuntematon arvo suodatetaan pois.
     const genret = store.get("genret", []);
     if (Array.isArray(genret)) state.genret = GENRET.filter((g) => genret.includes(g));
+    // Hitit sulkee tyylilajit pois. Jos molemmat ovat tallessa, Hitit voittaa.
+    state.hitit = store.get("hitit", false) === true;
+    if (state.hitit) state.genret = [];
     /* Ennen estoa tallentunut mahdoton yhdistelmä: vuosikymmen pois,
      * genre jää, kuten poiminnan varasäännössäkin. Ajetaan katalogin
      * latauksen jälkeen, koska tarkistus tarvitsee biisit. */
@@ -274,7 +305,7 @@
    * välimuistissa tyylimuutosten yli, mutta uusi katalogi on eri osoite ja
    * tulee varmasti perille – vanha versio antaisi pelaajalle eri päivän
    * biisit kuin muille. */
-  const KATALOGI_K = 69;
+  const KATALOGI_K = 70;
 
   /* Katalogi on kahdessa osassa, ks. scripts/tee_aanet.py.
    *
@@ -377,6 +408,7 @@
     kaudet: [],
     // Vapaan pelin genrevalinta, GENRET-arvoja. Tyhjä = kaikki.
     genret: [],
+    hitit: false,    // vapaan pelin Hitit, ks. vaihdaHitit
     /* Kesken oleva kaverihaaste: koodi, siemen, kierrosten määrä, monesko
      * kierros on menossa ja aiempien kierrosten pisteet. null muissa
      * pelimuodoissa. */
@@ -1103,6 +1135,10 @@
       const paalla = state.genret.includes(b.dataset.genre);
       b.classList.toggle("is-on", paalla);
       b.setAttribute("aria-pressed", String(paalla));
+    });
+    document.querySelectorAll("[data-hitit]").forEach((b) => {
+      b.classList.toggle("is-on", state.hitit);
+      b.setAttribute("aria-pressed", String(state.hitit));
     });
     /* Himmeä nappi on mahdoton yhdistelmä. Ei disabled, jotta painallus
      * voi kertoa syyn: hiljaa kuollut nappi näyttää rikkinäiseltä.
@@ -4086,7 +4122,7 @@
     asetaHaasteOsoite(null);
     state.results = [];
     state.score = 0;
-    state.rounds = TIER_CYCLE.map((t) => newRound(pickFreeSong(t)));
+    state.rounds = (state.hitit ? pickHitit() : TIER_CYCLE.map(pickFreeSong)).map(newRound);
     state.at = 0;
     await varmistaAanet(state.rounds.map((r) => r.song));
     show("game");
@@ -4385,6 +4421,35 @@
     const song = pool[Math.floor(Math.random() * pool.length)];
     state.used.add(song.id);
     return song;
+  }
+
+  /* Hitit-sarja: viisi hittiä valituilta vuosikymmeniltä helpoimmasta
+   * vaikeimpaan. Tasokohtaista sääntöä (yksi biisi joka tasolta) ei ole,
+   * koska hitit ovat lähes kaikki Helppoja ja Keskitasoja: Mestari- tai
+   * Mahdoton-tason hittiä ei käytännössä ole. Pisteet ja tasomerkinnät
+   * ovat silti biisien omat.
+   *
+   * state.used on sama kuin muussa vapaassa pelissä, joten peräkkäisissä
+   * sarjoissa ei tule samoja hittejä. Kun valinnan hitit on käyty läpi,
+   * ne aloitetaan alusta. */
+  function pickHitit() {
+    const valitut = valitutKaudet();
+    const kuuluu = (s) => s.h === 1
+      && (!valitut.length || (s.year && valitut.some((k) => s.year >= k.alku && s.year <= k.loppu)));
+    let pool = state.pool.filter((s) => kuuluu(s) && !state.used.has(s.id));
+    if (pool.length < DAILY_COUNT) {
+      state.pool.forEach((s) => { if (kuuluu(s)) state.used.delete(s.id); });
+      pool = state.pool.filter(kuuluu);
+    }
+    const valinta = [];
+    while (valinta.length < DAILY_COUNT && pool.length) {
+      const song = pool.splice(Math.floor(Math.random() * pool.length), 1)[0];
+      valinta.push(song);
+      state.used.add(song.id);
+    }
+    // Varalla, jos katalogissa ei olisi hittimerkintöjä: tavallinen sarja.
+    if (valinta.length < DAILY_COUNT) return TIER_CYCLE.map(pickFreeSong);
+    return valinta.sort((a, b) => a.tier - b.tier);
   }
 
   /* Jokaisella biisillä on oma tilansa, joten päivän pelissä voi siirtyä
@@ -6724,6 +6789,8 @@
       b.addEventListener("click", () => vaihdaKausi(b.dataset.kausi)));
     document.querySelectorAll("[data-genre]").forEach((b) =>
       b.addEventListener("click", () => vaihdaGenre(b.dataset.genre)));
+    document.querySelectorAll("[data-hitit]").forEach((b) =>
+      b.addEventListener("click", vaihdaHitit));
 
     /* Aalto-luokka pysyy ensimmäisen aallon loppuun. Sen jälkeen aalto
      * jatkuu vain jos pätkä yhä soi (is-playing). */

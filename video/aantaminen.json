@@ -1,4 +1,7 @@
 {
-  "_ohje": "Ääntämissanakirja puhesynteesiä varten (video/puhe.py). Avain on nimi sellaisena kuin se on katalogissa, arvo kirjoitusasu, jonka kertoja lausuu oikein. Vain puheeseen: ruudulla ja tekstityksissä näkyy aina avain. Avain voi olla useampi sana. Kun avain lisätään tai arvo muuttuu, vanhat puheet, joissa avain esiintyy, poistetaan välimuistista automaattisesti.",
+  "_ohje": "Ääntämissanakirja puhesynteesiä varten (video/puhe.py). Avain on nimi sellaisena kuin se on katalogissa, arvo kirjoitusasu, jonka kertoja lausuu oikein. Vain puheeseen: ruudulla ja tekstityksissä näkyy aina avain. Avain voi olla useampi sana. Kun avain lisätään tai arvo muuttuu, vanhat puheet, joissa avain esiintyy, poistetaan välimuistista automaattisesti. _merkit: merkit, jotka luetaan aina sanana kaikkialla (esim. & -> ja).",
+  "_merkit": {
+    "&": "ja"
+  },
   "Chisu": "Khisu"
 }

@@ -48,10 +48,10 @@ VALIMERKIT = ",.!?:;\"'()"
 
 def lue_sanakirja():
     d = json.loads(SANAKIRJA_POLKU.read_text(encoding="utf-8")) if SANAKIRJA_POLKU.exists() else {}
-    return {k: v for k, v in d.items() if not k.startswith("_")}
+    return {k: v for k, v in d.items() if not k.startswith("_")}, d.get("_merkit", {})
 
 
-SANAKIRJA = lue_sanakirja()
+SANAKIRJA, MERKIT = lue_sanakirja()
 PISIN = max((len(k.split(" ")) for k in SANAKIRJA), default=1)
 
 
@@ -64,22 +64,31 @@ def aanna(puhe):
             pala = " ".join(sanat[i:i + k])
             ydin = pala.strip(VALIMERKIT)
             if ydin and ydin in SANAKIRJA:
-                out.append((pala.replace(ydin, SANAKIRJA[ydin], 1), pala))
+                out.append((merkit(pala.replace(ydin, SANAKIRJA[ydin], 1)), pala))
                 i += k
                 break
         else:
-            out.append((sanat[i], sanat[i]))
+            out.append((merkit(sanat[i]), sanat[i]))
             i += 1
     return out
+
+
+def merkit(sana):
+    """Merkit sanoiksi: "&" -> "ja", myös sanan sisällä ("J&J" -> "J ja J")."""
+    for m, v in MERKIT.items():
+        if m in sana:
+            sana = " ".join(sana.replace(m, f" {v} ").split())
+    return sana
 
 
 def siivoa_valimuisti(valimuisti):
     """Poistaa puheet, joissa sanakirjan nimi on vielä alkuperäisessä asussa:
     ne on tehty ennen kuin nimi lisättiin, ja uusi puhe tehdään foneettisena."""
     import re
-    if not SANAKIRJA or not Path(valimuisti).exists():
+    if not (SANAKIRJA or MERKIT) or not Path(valimuisti).exists():
         return 0
-    malli = re.compile(r"(?<!\w)(" + "|".join(re.escape(k) for k in SANAKIRJA) + r")(?!\w)")
+    osat = [r"(?<!\w)" + re.escape(k) + r"(?!\w)" for k in SANAKIRJA] + [re.escape(m) for m in MERKIT]
+    malli = re.compile("|".join(osat))
     n = 0
     for js in Path(valimuisti).glob("*.json"):
         try:

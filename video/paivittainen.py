@@ -263,6 +263,17 @@ def siisti(nimi):
 
 def puheeksi(teksti):
     """Numerot ja prosentit sanoiksi, ettei puhesyntetisaattori lue niitä oudosti."""
+    # Ääntämissanakirjan nimet ("2. Maanantai", "Neon 2") jätetään ennalleen:
+    # sanakirja lausuu ne itse.
+    from puhe import SANAKIRJA
+    avaimet = sorted((k for k in SANAKIRJA if re.search(r"\d", k)), key=len, reverse=True)
+    if avaimet:
+        malli = "(" + "|".join(r"(?<!\w)" + re.escape(k) + r"(?!\w)" for k in avaimet) + ")"
+        return "".join(o if i % 2 else puheeksi_osa(o) for i, o in enumerate(re.split(malli, teksti)))
+    return puheeksi_osa(teksti)
+
+
+def puheeksi_osa(teksti):
     teksti = re.sub(r"(\d+)\s*%", lambda m: f"{m.group(1)} prosenttia", teksti)
     return re.sub(r"\b\d{1,3}\b", lambda m: sanoin(int(m.group())) if int(m.group()) <= 100 else m.group(), teksti)
 

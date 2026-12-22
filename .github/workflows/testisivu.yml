@@ -53,7 +53,8 @@ jobs:
                   kohde.unlink()
 
           for kohde in sorted(Path("dist").rglob("*"), key=lambda p: -len(p.parts)):
-              if kohde.name.startswith((".", "_")):
+              # _headers on poikkeus: Cloudflare lukee siitä turvaotsakkeet.
+              if kohde.name.startswith((".", "_")) and kohde.name != "_headers":
                   shutil.rmtree(kohde) if kohde.is_dir() else kohde.unlink()
 
           tiedostot = [p for p in Path("dist").rglob("*") if p.is_file()]
@@ -111,7 +112,10 @@ jobs:
 
           # Hakukoneet pois. _headers-tiedostot kirjoitetaan vasta nyt,
           # koska kokoamisvaihe poistaa alaviivalla alkavat.
-          Path("dist/_headers").write_text("/*\n  X-Robots-Tag: noindex, nofollow\n", encoding="utf-8")
+          # Lisätään sivuston omien turvaotsakkeiden perään, ei niiden tilalle.
+          otsakkeet = Path("dist/_headers")
+          vanhat = otsakkeet.read_text(encoding="utf-8") if otsakkeet.exists() else ""
+          otsakkeet.write_text(vanhat + "\n/*\n  X-Robots-Tag: noindex, nofollow\n", encoding="utf-8")
           Path("dist/robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
           PY
 

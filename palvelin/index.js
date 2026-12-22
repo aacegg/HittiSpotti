@@ -160,6 +160,23 @@ function vastaus(body, status, origin, tyyppi = "application/json") {
   return new Response(body, { status, headers: h });
 }
 
+/* Lähetysten rajoitus. Tulokset tulevat selaimesta, joten skripti voisi
+ * lähettää niitä rajattomasti: vääristää vaikeustasodataa, nostaa itsensä
+ * joulukalenterin kärkeen tai sotkea harvinaisuuspisteet. Siksi kaikki
+ * kirjoitukset ja avaimella suojattu /tilastot rajoitetaan osoitetta
+ * kohti. Tavallinen pelaaja lähettää vapaassa pelissäkin korkeintaan
+ * kymmenkunta kierrosta minuutissa, joten 40 ei osu häneen koskaan.
+ * Osoitetta käytetään vain laskurin avaimena hetkellisesti, eikä sitä
+ * tallenneta mihinkään (tietosuoja.html). */
+async function rajoitettu(req, env, url) {
+  if (!env.RAJA) return false;
+  const kirjoitus = req.method === "POST";
+  if (!kirjoitus && url.pathname !== "/tilastot") return false;
+  const ip = req.headers.get("cf-connecting-ip") || "-";
+  const { success } = await env.RAJA.limit({ key: (kirjoitus ? "k:" : "t:") + ip });
+  return !success;
+}
+
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
@@ -173,6 +190,10 @@ export default {
         "access-control-allow-headers": "content-type",
         "access-control-max-age": "86400",
       } : {} });
+    }
+
+    if (await rajoitettu(req, env, url)) {
+      return vastaus('{"virhe":"liian monta pyyntöä"}', 429, origin);
     }
 
     /* ---- Koosteen julkinen luku ----

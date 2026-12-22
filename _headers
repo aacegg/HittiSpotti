@@ -1,0 +1,17 @@
+# Turvaotsakkeet kaikille sivuston tiedostoille. Cloudflare lukee tämän
+# julkaisussa eikä tarjoa tiedostoa itseään (ks. julkaise.yml, joka jättää
+# tämän yhden alaviivatiedoston paikalleen).
+#
+# frame-ancestors ja X-Frame-Options: HittiSpottia ei voi upottaa toisen
+#   sivuston kehykseen (clickjacking, pelin näyttäminen vieraiden mainosten
+#   kanssa). Mainokset upotetaan HittiSpottiin eikä toisin päin, joten tämä
+#   ei koske niitä.
+# nosniff: selain ei arvaa tiedoston tyyppiä vaan luottaa otsakkeeseen.
+# Referrer-Policy: ulkoisille sivuille kerrotaan vain verkkotunnus.
+# Permissions-Policy: kameraa, mikrofonia ja sijaintia ei käytetä.
+/*
+  Content-Security-Policy: frame-ancestors 'none'
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

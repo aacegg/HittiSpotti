@@ -107,7 +107,8 @@ jobs:
           # Kattaa _config.yml:n, .gitignoren, .githubin ja kaiken mitä
           # repoon jatkossa lisätään samalla nimeämistavalla.
           for kohde in sorted(Path("dist").rglob("*"), key=lambda p: -len(p.parts)):
-              if kohde.name.startswith((".", "_")):
+              # _headers on poikkeus: Cloudflare lukee siitä turvaotsakkeet.
+              if kohde.name.startswith((".", "_")) and kohde.name != "_headers":
                   shutil.rmtree(kohde) if kohde.is_dir() else kohde.unlink()
 
           tiedostot = [p for p in Path("dist").rglob("*") if p.is_file()]

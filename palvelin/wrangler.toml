@@ -16,3 +16,14 @@ database_id = "TÄYTÄ_TÄHÄN"
 # Joulukalenterin vanhojen rivien poisto, ks. scheduled index.js:ssä.
 [triggers]
 crons = ["23 3 * * *"]
+
+# Lähetysten rajoitus samasta osoitteesta, ks. RAJOITUS index.js:ssä.
+# Raja on Cloudflaren sijaintikohtainen ja likimääräinen, mikä riittää:
+# tarkoitus on estää skriptillä tehty tulvitus, ei laskea tarkasti.
+[[ratelimits]]
+name = "RAJA"
+namespace_id = "2601"
+
+  [ratelimits.simple]
+  limit = 40
+  period = 60

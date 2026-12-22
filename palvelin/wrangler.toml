@@ -27,3 +27,12 @@ namespace_id = "2601"
   [ratelimits.simple]
   limit = 40
   period = 60
+
+# Harvinaisimman kysymykset ja vastauslistat (scripts/harvinainen/tee_peli.py).
+# Workerin omia tiedostoja: run_worker_first ohjaa kaikki pyynnöt Workerille,
+# joka lukee niitä vain itse (env.HARV) eikä anna niitä ulos. Selain ei siis
+# näe hyväksyttyjä vastauksia eikä tulevien päivien kysymyksiä.
+[assets]
+directory = "./harvinainen"
+binding = "HARV"
+run_worker_first = true

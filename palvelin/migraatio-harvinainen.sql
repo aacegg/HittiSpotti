@@ -2,23 +2,27 @@
 -- (julkaisu tekee sen automaattisesti, ks. .github/workflows/palvelin.yml).
 -- Kaikki lauseet ovat toistettavia.
 --
--- harv_maara: montako kertaa kysymykseen on annettu mikäkin hyväksytty
+-- harv_vastaukset: montako kertaa kysymykseen on annettu mikäkin hyväksytty
 -- vastaus, kaikkien päivien yhteismäärä. Kun sama kysymys tulee uudestaan,
 -- harvinaisuus lasketaan kaikista aiemmista vastauksista. Pelaajista ei
 -- tallenneta mitään: ei tunnistetta, ei aikaa, ei mitään mikä yhdistäisi
 -- vastauksia toisiinsa.
 --
---   kysymys  kysymyksen tunniste harvinainen.json:sta, testisivulla
---            "testi:"-alkuinen, jotta kokeilut eivät sekoitu oikeisiin
---   vastaus  vastauksen tunniste harvinainen.json:sta
+--   kysymys  kysymyksen tunniste (palvelin/harvinainen/kysymykset.json),
+--            testisivulla "testi:"-alkuinen, jotta kokeilut eivät sekoitu
+--   vastaus  vastauksen tunniste
+--   nimi     vastauksen nimi yleisimpien listaan
+--   e        vastauksen ennuste (osuus) ennen oikeita vastauksia
 --   n        montako kertaa vastaus on annettu
 --
 -- harv_tuntematon: vastaukset, joita peli ei tunnistanut, sellaisinaan.
 -- Niistä ylläpitäjä näkee, mitä listoilta puuttuu. Rivit poistetaan 30
 -- päivän jälkeen (scheduled palvelin/index.js:ssä).
-CREATE TABLE IF NOT EXISTS harv_maara (
+CREATE TABLE IF NOT EXISTS harv_vastaukset (
   kysymys  TEXT NOT NULL,
   vastaus  TEXT NOT NULL,
+  nimi     TEXT NOT NULL,
+  e        REAL NOT NULL,
   n        INTEGER NOT NULL,
   PRIMARY KEY (kysymys, vastaus)
 );
@@ -29,5 +33,6 @@ CREATE TABLE IF NOT EXISTS harv_tuntematon (
   n        INTEGER NOT NULL,
   PRIMARY KEY (kysymys, teksti)
 );
--- Kokeiluversion päiväkohtainen taulu, ei enää käytössä.
+-- Aiempien kokeiluversioiden taulut, ei enää käytössä.
 DROP TABLE IF EXISTS harvinainen;
+DROP TABLE IF EXISTS harv_maara;

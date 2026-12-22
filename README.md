@@ -316,8 +316,15 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   Jokainen päivä ottaa yhden kysymyksen seitsemältä paikalta: suomalaiset
   artistit, ulkomaiset artistit, soittimet, artistin biisit,
   musiikkityylit, säveltäjät ja alkukirjainkysymykset.
-- **Vastauslistat** kootaan etukäteen hakemistoon `harvinainen/`
-  (`scripts/harvinainen/`): Wikidatasta noin 7800 suomalaista ja 21 000
+- **Vastaukset eivät näy selaimelle.** Kysymykset ja vastauslistat ovat
+  tilastopalvelimen omina tiedostoina (`palvelin/harvinainen/`, Workerin
+  `[assets]` ja `run_worker_first`), eivät sivustolla. Selain saa vain
+  päivän kysymysten tekstit (ei tulevia päiviä) ja lähettää vastauksen
+  tarkistettavaksi (`palvelin/harvinainen.js`). Yleisimmät vastaukset
+  tulevat vasta kun kysymykseen on vastattu. Listat on pilkottu paloihin
+  vastauksen kahden ensimmäisen kirjaimen mukaan, joten tarkistus lukee
+  vain yhden pienen tiedoston.
+- **Vastauslistat** kootaan etukäteen (`scripts/harvinainen/`): Wikidatasta noin 7800 suomalaista ja 21 000
   ulkomaista artistia tai yhtyettä, 1250 soitinta, 1000 musiikkityyliä ja
   9800 säveltäjää, lisäksi HittiSpotin katalogin artistit, euroviisu-
   edustajat, Vain elämää -artistit ja 25 artistin biisit iTunesista.
@@ -329,7 +336,7 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   sävellyksiä (muuten Marilyn Monroe olisi yleisin naisartisti),
   suomalaisille lisäksi HittiSpotin tunnistustilastoista. Ennuste painaa
   30 pelaajan verran, joten oikeat vastaukset ottavat vallan nopeasti.
-  Määrät ovat kysymyskohtaisia kaikkien päivien yli (taulu `harv_maara`).
+  Määrät ovat kysymyskohtaisia kaikkien päivien yli (taulu `harv_vastaukset`).
 - **Pisteet** lukittuvat vastaushetkellä.
 - **Kirjoitusvirheet** sallitaan (1-2 merkkiä nimen pituuden mukaan),
   henkilöistä kelpaa pelkkä sukunimi ja nimen alku riittää, jos se sopii
@@ -340,7 +347,9 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   koska palvelimen määrät ovat niiden alla (ks. `tee_peli.py`).
 
 Listojen päivitys: `hae_wikidata.py` (ja `TEOKSET=1 hae_wikidata.py`),
-`pankki.py`, `tee_peli.py`, sitten `node testit/harvinainen.mjs`.
+`pankki.py`, `tee_peli.py`, sitten `node testit/harvinainen.mjs` ja
+`node testit/harvinainen-palvelin.mjs`. Listat menevät käyttöön palvelimen
+julkaisussa (palvelin.yml).
 
 ## Ideoita jatkoon
 

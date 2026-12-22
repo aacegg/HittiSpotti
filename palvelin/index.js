@@ -1,3 +1,5 @@
+import * as H from "./harvinainen.js";
+
 /* HittiSpotin tilastopalvelin.
  *
  * Yksi tehtävä: kerätä kaikilta pelaajilta tieto siitä, monenko sekunnin
@@ -50,23 +52,33 @@ function jouluTulokset(k) {
   return k.tulokset;
 }
 
-/* Harvinaisin. Vastausmäärät ovat kysymyskohtaisia kaikkien päivien yli,
- * joten kysymyksen tullessa uudestaan harvinaisuus lasketaan kaikista
- * aiemmista vastauksista. Testisivun kysymykset ovat omia avaimiaan. */
-const HARV_TEHTAVIA = 7;          // päivän kysymykset: vastauksia lähetyksessä enintään
-const HARV_TUNTEMATTOMIA = 15;    // tunnistamattomia tekstejä lähetyksessä
+/* Harvinaisin. Pelilogiikka on tiedostossa harvinainen.js, kysymykset ja
+ * vastauslistat Workerin omina tiedostoina (env.HARV, wrangler.toml).
+ * Vastausmäärät ovat kysymyskohtaisia kaikkien päivien yli, joten
+ * kysymyksen tullessa uudestaan harvinaisuus lasketaan kaikista aiemmista
+ * vastauksista. Testisivun määrät ovat omia avaimiaan. */
 const HARV_SAILYTYS_PV = 30;      // tunnistamattomat tekstit
-const HARV_KYSYMYS = /^[a-z0-9-]{1,40}$/;
-const HARV_VASTAUS = /^[0-9a-z]{1,8}$/;
-
-function harvinainenKysymys(k, origin) {
-  if (typeof k !== "string" || !HARV_KYSYMYS.test(k)) return null;
-  return origin === TESTISIVU ? "testi:" + k : k;
-}
 
 function harvinainenTeksti(t) {
   if (typeof t !== "string") return "";
   return t.replace(/[\u0000-\u001f\u007f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 60);
+}
+
+/* Tiedostot luetaan kerran Workerin elinaikana ja pidetään muistissa. */
+const harvTiedostot = new Map();
+async function harvTiedosto(env, polku) {
+  if (!harvTiedostot.has(polku)) {
+    harvTiedostot.set(polku, (async () => {
+      const r = await env.HARV.fetch(new Request("https://harvinainen/" + polku));
+      return r.ok ? r.json() : null;
+    })());
+  }
+  return harvTiedostot.get(polku);
+}
+
+async function harvPaivan(env, p) {
+  const { kysymykset } = await harvTiedosto(env, "kysymykset.json");
+  return H.paivanKysymykset(kysymykset, p);
 }
 
 /* Kaverihaasteen tulos. Koodi samassa muodossa kuin pelin haastelinkissä
@@ -186,7 +198,8 @@ async function rajoitettu(req, env, url) {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
-    const sallitut = ["/haaste", "/joulu", "/harvinainen"].includes(url.pathname) ? HAASTE_SALLITUT : SALLITUT;
+    const sallitut = ["/haaste", "/joulu"].includes(url.pathname) || url.pathname.startsWith("/harvinainen/")
+      ? HAASTE_SALLITUT : SALLITUT;
     const origin = sallitut.includes(req.headers.get("origin")) ? req.headers.get("origin") : null;
 
     if (req.method === "OPTIONS") {
@@ -522,70 +535,68 @@ export default {
       return vast;
     }
 
-    /* Harvinaisin: pelaaja lähettää päivän vastauksensa kerran, pelin
-     * lopussa. Hyväksytyn vastauksen laskuri kasvaa yhdellä; rivejä on
-     * yksi jokaista eri vastausta kohti, ei pelaajaa kohti. Tekstit, joita
-     * peli ei tunnistanut, tallentuvat sellaisinaan ylläpitäjän luettaviksi.
-     *   { p: "2026-12-23", v: [[kysymys, vastaus], ...], t: [[kysymys, teksti], ...] } */
-    if (req.method === "POST" && url.pathname === "/harvinainen") {
-      if (!origin) return vastaus('{"virhe":"ei sallittu"}', 403, origin);
-      const teksti = await req.text();
-      if (teksti.length > 3000) return vastaus('{"virhe":"liian iso"}', 413, origin);
-      let k;
-      try { k = JSON.parse(teksti); } catch { return vastaus('{"virhe":"ei JSONia"}', 400, origin); }
-      const paiva = k && typeof k.p === "string" && /^\d{4}-\d{2}-\d{2}$/.test(k.p) ? k.p : null;
-      const v = k && Array.isArray(k.v) ? k.v : [];
-      const t = k && Array.isArray(k.t) ? k.t : [];
-      if (!paiva || v.length > HARV_TEHTAVIA || t.length > HARV_TUNTEMATTOMIA || !(v.length + t.length)) {
-        return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
-      }
-      const lauseet = [];
-      const nahty = new Set();
-      for (const r of v) {
-        const kys = Array.isArray(r) && harvinainenKysymys(r[0], origin);
-        if (!kys || typeof r[1] !== "string" || !HARV_VASTAUS.test(r[1]) || nahty.has(kys)) {
-          return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
-        }
-        nahty.add(kys);
-        lauseet.push(env.DB.prepare(`
-          INSERT INTO harv_maara (kysymys, vastaus, n) VALUES (?1, ?2, 1)
-          ON CONFLICT(kysymys, vastaus) DO UPDATE SET n = harv_maara.n + 1`).bind(kys, r[1]));
-      }
-      for (const r of t) {
-        const kys = Array.isArray(r) && harvinainenKysymys(r[0], origin);
-        const sana = Array.isArray(r) ? harvinainenTeksti(r[1]) : "";
-        if (!kys || !sana) return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
-        lauseet.push(env.DB.prepare(`
-          INSERT INTO harv_tuntematon (kysymys, teksti, paiva, n) VALUES (?1, ?2, ?3, 1)
-          ON CONFLICT(kysymys, teksti) DO UPDATE SET n = harv_tuntematon.n + 1, paiva = excluded.paiva`)
-          .bind(kys, sana.toLowerCase(), paiva));
-      }
-      await env.DB.batch(lauseet);
-      return vastaus('{"ok":true}', 200, origin);
+    /* Harvinaisin: päivän kysymykset. Vain tekstit, ei vastauksia, ja vain
+     * eilisestä huomiseen, jotta tulevia kysymyksiä ei näe etukäteen. */
+    if (req.method === "GET" && url.pathname === "/harvinainen/paiva") {
+      const p = url.searchParams.get("p");
+      if (!H.paivaKelpaa(p)) return vastaus('{"virhe":"kelpaamaton päivä"}', 400, origin);
+      const kysymykset = (await harvPaivan(env, p)).map((k) => ({ id: k.id, k: k.k }));
+      const vast = vastaus(JSON.stringify({ kysymykset }), 200, origin);
+      vast.headers.set("cache-control", "public, max-age=3600");
+      return vast;
     }
 
-    /* Kysymysten vastausmäärät ovat kaikille samat, joten ne ovat
-     * reunavälimuistissa puoli minuuttia. ?k=kysymys1,kysymys2,... */
-    if (req.method === "GET" && url.pathname === "/harvinainen") {
-      const kysymykset = [...new Set((url.searchParams.get("k") || "").split(","))]
-        .map((x) => harvinainenKysymys(x, origin));
-      if (!kysymykset.length || kysymykset.length > HARV_TEHTAVIA || kysymykset.some((x) => !x)) {
-        return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+    /* Harvinaisin: vastauksen tarkistus. { p, k, t } tai { p, k, ohi: true }.
+     * Hyväksytty vastaus lasketaan heti mukaan, tunnistamaton teksti
+     * tallentuu ylläpitäjän luettavaksi. Vastauksen mukana tulevat
+     * kysymyksen yleisimmät vastaukset, paitsi kun vastaus ei kelvannut ja
+     * pelaaja yrittää vielä: niitä ei näytetä ennen kuin kysymys on ohi. */
+    if (req.method === "POST" && url.pathname === "/harvinainen/vastaa") {
+      if (!origin) return vastaus('{"virhe":"ei sallittu"}', 403, origin);
+      const teksti = await req.text();
+      if (teksti.length > 500) return vastaus('{"virhe":"liian iso"}', 413, origin);
+      let k;
+      try { k = JSON.parse(teksti); } catch { return vastaus('{"virhe":"ei JSONia"}', 400, origin); }
+      if (!k || !H.paivaKelpaa(k.p) || typeof k.k !== "string") return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+      const kysymys = (await harvPaivan(env, k.p)).find((x) => x.id === k.k);
+      if (!kysymys) return vastaus('{"virhe":"ei päivän kysymys"}', 400, origin);
+      const avain = (origin === TESTISIVU ? "testi:" : "") + kysymys.id;
+      const maarat = async () => (await env.DB.prepare(
+        "SELECT vastaus, nimi, e, n FROM harv_vastaukset WHERE kysymys = ?1").bind(avain).all()).results || [];
+      const yleisimmat = (m) => H.yleisimmat(kysymys, m).map((x) => [x.nimi, Math.round(x.o * 10000) / 10000]);
+
+      if (k.ohi === true) {
+        return vastaus(JSON.stringify({ tila: "ohi", yleisimmat: yleisimmat(await maarat()) }), 200, origin);
       }
-      const avain = new Request(url.origin + "/harvinainen?k=" + encodeURIComponent(kysymykset.join(","))
-        + "&o=" + encodeURIComponent(origin || "-"));
-      const valimuisti = caches.default;
-      const osuma = await valimuisti.match(avain);
-      if (osuma) return osuma;
-      const paikat = kysymykset.map((_, i) => "?" + (i + 1)).join(",");
-      const { results } = await env.DB.prepare(
-        `SELECT kysymys, vastaus, n FROM harv_maara WHERE kysymys IN (${paikat})`).bind(...kysymykset).all();
-      const m = {};
-      for (const r of results || []) (m[r.kysymys.replace(/^testi:/, "")] ||= {})[r.vastaus] = r.n;
-      const vast = vastaus(JSON.stringify({ m }), 200, origin);
-      vast.headers.set("cache-control", "public, max-age=30");
-      ctx.waitUntil(valimuisti.put(avain, vast.clone()));
-      return vast;
+      const sana = harvinainenTeksti(k.t);
+      if (!sana) return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+      const norm = H.normalize(sana).replace(/^the /, "");
+      const pala = norm ? await harvTiedosto(env, `${kysymys.l}/${H.pala(norm)}.json`) : null;
+      const osuma = pala ? H.tunnista(pala, sana, kysymys.e) : null;
+
+      if (!osuma) {
+        await env.DB.prepare(`
+          INSERT INTO harv_tuntematon (kysymys, teksti, paiva, n) VALUES (?1, ?2, ?3, 1)
+          ON CONFLICT(kysymys, teksti) DO UPDATE SET n = harv_tuntematon.n + 1, paiva = excluded.paiva`)
+          .bind(avain, sana.toLowerCase(), k.p).run();
+        return vastaus('{"tila":"tuntematon"}', 200, origin);
+      }
+      if (!osuma.sopii) {
+        return vastaus(JSON.stringify({ tila: "eisovi", nimi: osuma.rivi.nimi, syy: H.syy(osuma.rivi, kysymys.e) }), 200, origin);
+      }
+      const m = await maarat();
+      const kaikki = m.reduce((a, r) => a + r.n, 0);
+      const oma = m.find((r) => r.vastaus === osuma.rivi.id);
+      const e = H.ennuste(kysymys, osuma.rivi.pop);
+      const o = H.osuus(oma ? oma.n : 0, kaikki, e);
+      await env.DB.prepare(`
+        INSERT INTO harv_vastaukset (kysymys, vastaus, nimi, e, n) VALUES (?1, ?2, ?3, ?4, 1)
+        ON CONFLICT(kysymys, vastaus) DO UPDATE SET n = harv_vastaukset.n + 1`)
+        .bind(avain, osuma.rivi.id, osuma.rivi.nimi, e).run();
+      return vastaus(JSON.stringify({
+        tila: "ok", nimi: osuma.rivi.nimi, osuus: Math.round(o * 10000) / 10000, pisteet: H.pisteet(o),
+        yleisimmat: yleisimmat(m),
+      }), 200, origin);
     }
 
     if (req.method === "GET" && url.pathname === "/haaste") {

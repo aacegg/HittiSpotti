@@ -1,16 +1,18 @@
-"""Kokoaa Harvinaisimman pelitiedostot hakemistoon harvinainen/.
+"""Kokoaa Harvinaisimman pelitiedostot palvelimelle: palvelin/harvinainen/.
 
     python3 scripts/harvinainen/hae_wikidata.py     (laajat listat, harvoin)
     python3 scripts/harvinainen/pankki.py           (pienet listat ja artistien biisit)
     python3 scripts/harvinainen/tee_peli.py
 
-TULOS
-  harvinainen/kysymykset.json  kaikki kysymykset: teksti, lista, ehto,
-                               paikka (päivän seitsemästä) ja alfa
-  harvinainen/<lista>.json     hyväksytyt vastaukset:
-                               [tunniste, nimi, suosio, "alias|alias", "tagit"]
+TULOS (Workerin omat tiedostot, eivät sivustolla, ks. palvelin/harvinainen.js)
+  kysymykset.json        kaikki kysymykset: teksti, lista, ehto, paikka
+                         (päivän seitsemästä), alfa, z ja ennusteen kärki
+  <lista>/<pala>.json    hyväksytyt vastaukset paloina aliaksen kahden
+                         ensimmäisen merkin mukaan:
+                         [alias, tunniste, nimi, suosio, "tagit"]
 
-Peli lataa vain päivän kysymysten listat. Kysymys on lista ja ehto, esim.
+Selain ei saa kumpaakaan: se saa päivän kysymysten tekstit ja vastauksen
+tarkistuksen tuloksen. Kysymys on lista ja ehto, esim.
 "ulkomaiset" + tagi "yhtye" + alkukirjain "k". Pelaajan vastaus etsitään
 koko listasta, joten peli osaa sanoa "Cheek ei ala K:lla" eikä vain "emme
 tunnista".
@@ -34,7 +36,7 @@ from pathlib import Path
 HAK = Path(__file__).resolve().parent
 JUURI = HAK.parent.parent
 DATA = HAK / "data"
-ULOS = JUURI / "harvinainen"
+ULOS = JUURI / "palvelin" / "harvinainen"
 sys.path.insert(0, str(HAK))
 os.chdir(DATA)          # koonti.py:n välimuisti data/-hakemistoon
 import koonti
@@ -261,9 +263,19 @@ def alfa(pop):
     return round(a, 4)
 
 
-ULOS.mkdir(exist_ok=True)
-for vanha in ULOS.glob("*.json"):
-    vanha.unlink()
+def pyorista(p):
+    return round(p, 4) if p < 10 else round(p, 1)
+
+
+def pala(alias):
+    """Sama kuin palvelin/harvinainen.js:n pala()."""
+    return (re.sub(r"^the ", "", alias) + "__")[:2].replace(" ", "_")
+
+
+import shutil
+if ULOS.exists():
+    shutil.rmtree(ULOS)
+ULOS.mkdir(parents=True)
 kaytetyt = set()
 ulos_k = []
 for q in K:
@@ -271,15 +283,27 @@ for q in K:
     if len(sopivat) < 30:
         print("POIS, liian vähän vastauksia:", q["id"], len(sopivat))
         continue
-    q["al"] = alfa([max(r["pop"], 1e-6) for r in sopivat])
+    pop = [max(pyorista(r["pop"]), 1e-6) for r in sopivat]
+    q["al"] = alfa(pop)
+    q["z"] = sum(p ** q["al"] for p in pop)
+    jarj = sorted(zip(pop, sopivat), key=lambda x: -x[0])[:30]
+    q["top"] = [[r["id"], r["nimi"], round(p ** q["al"] / q["z"], 6)] for p, r in jarj]
     kaytetyt.add(q["l"])
     ulos_k.append(q)
     print(f"{q['p']} {q['id']:42} {len(sopivat):5}  " + ", ".join(r["nimi"] for r in sopivat[:4]))
 
+# Palat: jokainen alias omalle rivilleen palaan, jonka nimi on aliaksen kaksi
+# ensimmäistä merkkiä (the-sana pois). Rivi: [alias, id, nimi, suosio, tagit].
+palat = 0
 for lid in kaytetyt:
-    rivit = [[r["id"], r["nimi"], round(r["pop"], 3) if r["pop"] < 10 else round(r["pop"]), "|".join(r["al"]), " ".join(r["tagit"])]
-             for r in LISTAT[lid]]
-    (ULOS / f"{lid}.json").write_text(json.dumps({"v": rivit}, ensure_ascii=False, separators=(",", ":")))
+    (ULOS / lid).mkdir()
+    jako = defaultdict(list)
+    for r in LISTAT[lid]:
+        for a in {re.sub(r"^the ", "", x) for x in [nrm(r["nimi"]), *r["al"]]} - {""}:
+            jako[pala(a)].append([a, r["id"], r["nimi"], pyorista(r["pop"]), " ".join(r["tagit"])])
+    for avain, rivit in jako.items():
+        (ULOS / lid / f"{avain}.json").write_text(json.dumps(rivit, ensure_ascii=False, separators=(",", ":")))
+        palat += 1
 (ULOS / "kysymykset.json").write_text(json.dumps({"kysymykset": ulos_k}, ensure_ascii=False, separators=(",", ":")))
-koko = sum(p.stat().st_size for p in ULOS.glob("*.json"))
-print(len(ulos_k), "kysymystä,", len(kaytetyt), "listaa,", koko // 1024, "kt")
+koko = sum(p.stat().st_size for p in ULOS.rglob("*.json"))
+print(len(ulos_k), "kysymystä,", len(kaytetyt), "listaa,", palat, "palaa,", koko // 1024, "kt")

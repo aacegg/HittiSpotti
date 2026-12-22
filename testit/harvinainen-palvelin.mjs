@@ -2,10 +2,15 @@
  *
  *   node testit/harvinainen-palvelin.mjs     (projektin juuresta, Node 22+)
  *
- * Ajaa palvelin/index.js:n /harvinainen-reittejä oikeaa SQLite-kantaa
- * vastaan (node:sqlite) ja tarkistaa, että määrät kertyvät kysymyksittäin,
- * testisivu pysyy erillään, tunnistamattomat tekstit tallentuvat siistittyinä
- * ja vanhat poistuvat, ja että kelvoton lähetys hylätään. */
+ * Ajaa palvelin/index.js:n /harvinainen/-reittejä oikeaa SQLite-kantaa
+ * (node:sqlite) ja oikeita kysymystiedostoja (palvelin/harvinainen/)
+ * vastaan ja tarkistaa, että
+ *   - päivän kysymyksistä annetaan vain tekstit, eikä tulevia päiviä
+ *   - vastaus tunnistetaan ja pisteytetään, ja määrät kertyvät
+ *   - oikea mutta kysymykseen sopimaton vastaus kerrotaan syineen
+ *   - tunnistamaton teksti tallentuu ja poistuu kuukauden jälkeen
+ *   - yleisimpiä vastauksia ei näe ennen kuin kysymys on ohi
+ *   - testisivu pysyy erillään ja kelvoton pyyntö hylätään */
 import fs from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 
@@ -28,23 +33,31 @@ const D1 = {
   },
   async batch(lauseet) { lauseet.forEach((l) => l._aja()); return []; },
 };
+const HARV = {
+  async fetch(req) {
+    const polku = "palvelin/harvinainen/" + new URL(req.url).pathname.slice(1);
+    return fs.existsSync(polku) ? new Response(fs.readFileSync(polku)) : new Response("", { status: 404 });
+  },
+};
 globalThis.caches = { default: { match: async () => null, put: async () => {} } };
 
 const { default: palvelin } = await import("../palvelin/index.js");
-const env = { DB: D1 };
+const H = await import("../palvelin/harvinainen.js");
+const env = { DB: D1, HARV };
 const ctx = { waitUntil() {} };
 const PELI = "https://hittispotti.fi";
 const TESTI = "https://hittispotti-testi.hittispotti.workers.dev";
+const p = new Date().toISOString().slice(0, 10);
 
-async function laheta(runko, origin = PELI) {
-  const r = await palvelin.fetch(new Request("https://x/harvinainen", {
+async function paiva(pv, origin = PELI) {
+  const r = await palvelin.fetch(new Request(`https://x/harvinainen/paiva?p=${pv}`, { headers: { origin } }), env, ctx);
+  return { status: r.status, data: r.status === 200 ? await r.json() : null };
+}
+async function vastaa(runko, origin = PELI) {
+  const r = await palvelin.fetch(new Request("https://x/harvinainen/vastaa", {
     method: "POST", headers: origin ? { origin } : {}, body: JSON.stringify(runko),
   }), env, ctx);
-  return r.status;
-}
-async function maarat(k, origin = PELI) {
-  const r = await palvelin.fetch(new Request("https://x/harvinainen?k=" + k, { headers: { origin } }), env, ctx);
-  return r.status === 200 ? (await r.json()).m : r.status;
+  return { status: r.status, data: r.status === 200 ? await r.json() : null };
 }
 
 let ok = true;
@@ -53,38 +66,66 @@ const vaita = (nimi, ehto, lisa = "") => {
   console.log((ehto ? "OK " : "EI ") + nimi + (lisa ? "  " + lisa : ""));
 };
 
-const p = "2026-12-23";
-vaita("lähetys hyväksytään", await laheta({ p, v: [["euroviisut", "abc1"], ["saveltajat", "x9"]] }) === 200);
-await laheta({ p, v: [["euroviisut", "abc1"]] });
-await laheta({ p: "2027-01-02", v: [["euroviisut", "zz"]] });
-let m = await maarat("euroviisut,saveltajat");
-vaita("määrät kertyvät kysymyksittäin päivästä riippumatta",
-  m.euroviisut.abc1 === 2 && m.euroviisut.zz === 1 && m.saveltajat.x9 === 1, JSON.stringify(m));
+// Päivän kysymykset
+const pv = await paiva(p);
+vaita(`päivän kysymykset: ${H.PAIVASSA} kpl`, pv.status === 200 && pv.data.kysymykset.length === H.PAIVASSA);
+vaita("kysymyksistä vain tunniste ja teksti", pv.data.kysymykset.every((k) => Object.keys(k).sort().join() === "id,k"));
+const huominen = new Date(Date.now() + 86400000).toISOString().slice(0, 10);
+const ylihuominen = new Date(Date.now() + 2 * 86400000).toISOString().slice(0, 10);
+vaita("huominen kelpaa (aikavyöhyke), ylihuominen ei", (await paiva(huominen)).status === 200 && (await paiva(ylihuominen)).status === 400);
 
-await laheta({ p, v: [["euroviisut", "abc1"]] }, TESTI);
-vaita("testisivun vastaukset erillään", (await maarat("euroviisut", TESTI)).euroviisut.abc1 === 1
-  && (await maarat("euroviisut")).euroviisut.abc1 === 2);
+// Kysymys, johon on helppo keksiä oikea ja sopimaton vastaus
+const kaikki = JSON.parse(fs.readFileSync("palvelin/harvinainen/kysymykset.json", "utf8")).kysymykset;
+const paivan = H.paivanKysymykset(kaikki, p);
+const k = paivan[0];
+const ylin = k.top[0];
+let v = await vastaa({ p, k: k.id, t: ylin[1].toLowerCase() });
+vaita(`yleisin vastaus hyväksytään (${k.id}: ${ylin[1]})`, v.data && v.data.tila === "ok" && v.data.nimi === ylin[1], JSON.stringify(v.data).slice(0, 120));
+vaita("yleisin vastaus antaa vähän pisteitä", v.data.pisteet <= 15, `${v.data.pisteet}`);
+vaita("vastauksen mukana yleisimmät", Array.isArray(v.data.yleisimmat) && v.data.yleisimmat.length === 5);
+const harvinainen = k.top[29];
+v = await vastaa({ p, k: k.id, t: harvinainen[1] });
+vaita("harvinaisempi antaa enemmän", v.data.tila === "ok" && v.data.pisteet > 15, `${harvinainen[1]} ${v.data.pisteet}`);
+for (let i = 0; i < 3; i++) await vastaa({ p, k: k.id, t: ylin[1] });
+const rivi = db.prepare("SELECT n FROM harv_vastaukset WHERE kysymys = ? AND nimi = ?").get(k.id, ylin[1]);
+vaita("määrät kertyvät", rivi && rivi.n === 4, JSON.stringify(rivi));
 
-vaita("tunnistamaton teksti tallentuu", await laheta({ p, t: [["euroviisut", "  Kim  <b>Floor</b>\u0007 "]] }) === 200);
-const rivi = db.prepare("SELECT * FROM harv_tuntematon").get();
-vaita("teksti siistitään", rivi.teksti === "kim bfloor/b", JSON.stringify(rivi));
-await laheta({ p, t: [["euroviisut", "Kim bFloor/b"]] });
-vaita("samat tekstit lasketaan yhteen", db.prepare("SELECT n FROM harv_tuntematon").get().n === 2);
+// Kirjoitusvirhe ja tunnistamaton
+const pitka = k.top.find((x) => H.normalize(x[1]).length >= 9);
+if (pitka) {
+  const n = H.normalize(pitka[1]);
+  const virhe = n.slice(0, 4) + n[5] + n[4] + n.slice(6);
+  v = await vastaa({ p, k: k.id, t: virhe });
+  vaita(`kirjoitusvirhe sallitaan ("${virhe}")`, v.data.tila === "ok" && v.data.nimi === pitka[1], JSON.stringify(v.data).slice(0, 80));
+}
+v = await vastaa({ p, k: k.id, t: "  Ei Tällaista <b>Vastausta</b> Ole\u0007 " });
+vaita("tunnistamaton: ei yleisimpiä", v.data.tila === "tuntematon" && !v.data.yleisimmat);
+const t = db.prepare("SELECT * FROM harv_tuntematon").get();
+vaita("tunnistamaton teksti tallentuu siistittynä", t && t.teksti === "ei tällaista bvastausta/b ole", JSON.stringify(t));
 
-vaita("vieras osoite hylätään", await laheta({ p, v: [["euroviisut", "a"]] }, "https://huijari.example") === 403);
-vaita("sama kysymys kahdesti hylätään", await laheta({ p, v: [["euroviisut", "a"], ["euroviisut", "b"]] }) === 400);
-vaita("liian monta vastausta hylätään", await laheta({ p, v: Array.from({ length: 8 }, (_, i) => [`k${i}`, "a"]) }) === 400);
-vaita("kelvoton kysymys hylätään", await laheta({ p, v: [["Euro viisut", "a"]] }) === 400);
-vaita("kelvoton vastaus hylätään", await laheta({ p, v: [["euroviisut", "a-b"]] }) === 400);
-vaita("tyhjä lähetys hylätään", await laheta({ p, v: [], t: [] }) === 400);
-vaita("kelvoton päivä hylätään", await laheta({ p: "eilen", v: [["euroviisut", "a"]] }) === 400);
-vaita("kelvoton haku hylätään", await maarat("a,b,c,d,e,f,g,h") === 400 && await maarat("") === 400);
+// Sopimaton: alkukirjainkysymys tai tagiehto
+const kirjainK = kaikki.find((x) => x.id === "suomalaiset-alku-k");
+vaita("ehtojen tarkistus", H.taytyy({ nimi: "Kaija Koo", tagit: "nainen" }, kirjainK.e) && !H.taytyy({ nimi: "Sanni", tagit: "nainen" }, kirjainK.e));
+vaita("syy kerrotaan", H.syy({ nimi: "Sanni" }, kirjainK.e) === "ei ala K-kirjaimella");
+
+// Ohitus: yleisimmät näytetään vasta nyt
+v = await vastaa({ p, k: paivan[1].id, ohi: true });
+vaita("ohitus palauttaa yleisimmät", v.data.tila === "ohi" && v.data.yleisimmat.length === 5);
+
+// Testisivu ja kelvottomat
+await vastaa({ p, k: k.id, t: ylin[1] }, TESTI);
+vaita("testisivun vastaukset erillään", db.prepare("SELECT n FROM harv_vastaukset WHERE kysymys = ?").get("testi:" + k.id).n === 1);
+vaita("vieras osoite hylätään", (await vastaa({ p, k: k.id, t: "x" }, "https://huijari.example")).status === 403);
+const eiPaivan = kaikki.find((x) => !paivan.some((y) => y.id === x.id));
+vaita("muun päivän kysymys hylätään", (await vastaa({ p, k: eiPaivan.id, t: "x" })).status === 400);
+vaita("tuleva päivä hylätään", (await vastaa({ p: ylihuominen, k: k.id, t: "x" })).status === 400);
+vaita("tyhjä vastaus hylätään", (await vastaa({ p, k: k.id, t: "  " })).status === 400);
 
 const oikeaNyt = Date.now;
-Date.now = () => Date.UTC(2027, 0, 30);
+Date.now = () => oikeaNyt() + 40 * 86400000;
 await palvelin.scheduled({}, env);
 vaita("tunnistamattomat poistuvat kuukauden jälkeen", db.prepare("SELECT COUNT(*) AS n FROM harv_tuntematon").get().n === 0);
-vaita("vastausmäärät säilyvät", db.prepare("SELECT COUNT(*) AS n FROM harv_maara").get().n > 0);
+vaita("vastausmäärät säilyvät", db.prepare("SELECT COUNT(*) AS n FROM harv_vastaukset").get().n > 0);
 Date.now = oikeaNyt;
 
 console.log(ok ? "LÄPI" : "HYLÄTTY");

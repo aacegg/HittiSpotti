@@ -40,6 +40,7 @@
 }
 .h-kentta:focus { outline: none; border-color: var(--t1); }
 .h-kentta::placeholder { color: var(--muted); font-weight: 400; }
+.h-odottaa { opacity: .6; pointer-events: none; }
 .h-viesti { min-height: 1.5em; margin: 14px 0 0; color: var(--t4); text-wrap: pretty; }
 .h-viesti:empty { margin: 0; min-height: 0; }
 

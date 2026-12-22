@@ -245,7 +245,7 @@ def main():
     ap.add_argument("tila", choices=["paiva", "ilta", "teaser"])
     ap.add_argument("--sivu", default=SIVU, help="teaser: pelin osoite (oletus hittispotti.fi)")
     ap.add_argument("--pvm", help="paiva: mennyt päivä VVVV-KK-PP (oletus eilinen); ilta: päivä (oletus tänään)")
-    ap.add_argument("--tyyppi", choices=["pikakierros", "kumpi", "artisti", "unohdettu", "vaikein"],
+    ap.add_argument("--tyyppi", choices=["pikakierros", "kumpi", "artisti", "unohdettu", "vaikein", "joulupikakierros"],
                     help="ilta: pakota tyyppi (oletus viikkorytmin mukaan)")
     ap.add_argument("--ei-puhetta", action="store_true", help="paiva: ei ElevenLabsia, puheen ajat arvioidaan")
     ap.add_argument("--siemen", default="", help="paiva: vaihtaa repliikkien arvontaa")

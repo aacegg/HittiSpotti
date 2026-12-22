@@ -22,6 +22,19 @@ TYYPIT JA VIIKKORYTMI (tyyppi_paivalle)
     la, su            vuorotellen jokin edellisistä niin, ettei sama tyyppi
                       ole koskaan kahtena päivänä peräkkäin
 
+POIKKEUSPÄIVÄT (POIKKEUKSET)
+
+    24.12.2026  joulupikakierros  torstain unohdetun hitin tilalle; unohdettu
+                      siirtyy seuraavaan torstaihin samalla numerolla ja
+                      biisillä (tyyppipaivat ohittaa poikkeuspäivän).
+                      Pikakierroksen rakenne ja ajoitus, kuusi suomalaista
+                      joulubiisiä joulukalenterin tiedostosta (joulu.json):
+                      ehdokkaat ovat tunnisteina tiedostossa
+                      video/joulupikakierros.json. Vuotta ei näytetä, koska
+                      joulubiisien levytysvuodet ovat usein kokoelmien.
+                      Jos joulukalenteri on päivänä auki (app.js), loppuun
+                      maininta siitä.
+
 MISTÄ BIISIT
 
 Katalogista (katalogi.json) vain arvattavat biisit (ei täytebiisejä), ja
@@ -53,8 +66,10 @@ POHJA = P.TAALLA / "pohjat" / "automaatti" / "ilta.html"
 TULEVAT_PV = 90
 
 TYYPIT = ["pikakierros", "kumpi", "artisti", "unohdettu", "vaikein"]
-TEHDYT = set(TYYPIT)
-NIMET = {"pikakierros": "Pikakierros", "kumpi": "Kumpi on vanhempi?", "artisti": "Tunnistatko artistin?",
+POIKKEUKSET = {"2026-12-24": "joulupikakierros"}   # päivä -> tyyppi (ks. POIKKEUSPÄIVÄT)
+TEHDYT = set(TYYPIT) | {"joulupikakierros"}
+PIKAT = {"pikakierros", "joulupikakierros"}       # sama rakenne ja ajoitus
+NIMET = {"pikakierros": "Pikakierros", "joulupikakierros": "Joulupikakierros", "kumpi": "Kumpi on vanhempi?", "artisti": "Tunnistatko artistin?",
          "unohdettu": "Unohdettu hitti", "vaikein": "Viikon vaikein"}
 VIIKKO0 = date(2026, 1, 5)   # maanantai, viikkolaskurin alku
 
@@ -66,7 +81,9 @@ def tyyppi_paivalle(pvm):
 
     Lauantai ei ole perjantain "vaikein", sunnuntai ei ole lauantain tyyppi
     eikä maanantain "pikakierros", joten sama tyyppi ei koskaan osu kahdelle
-    peräkkäiselle päivälle."""
+    peräkkäiselle päivälle. Poikkeuspäivinä (POIKKEUKSET) oma tyyppi."""
+    if pvm in POIKKEUKSET:
+        return POIKKEUKSET[pvm]
     d = date.fromisoformat(pvm)
     vp = d.weekday()
     if vp < 5:
@@ -143,6 +160,62 @@ def valitse_pikakierros(rnd, p):
             break
     if len(out) < len(PIKA_TASOT):
         raise SystemExit("Pikakierrokselle ei löytynyt tarpeeksi sopivia biisejä.")
+    return out
+
+
+JOULU_VALINNAT = P.TAALLA / "joulupikakierros.json"
+
+
+def joulubiisit():
+    """Joulukalenterin biisit (joulu.json) tunnisteittain."""
+    d = json.loads((P.JUURI / "joulu.json").read_text(encoding="utf-8"))
+    return {s["id"]: s for l in d["luukut"] for s in l}
+
+
+def joulukalenteri_auki(pvm):
+    """Onko pelin joulukalenteri auki päivänä pvm: "kaikki" (kaikki luukut
+    jo avattu), "auki" tai False. Rajat luetaan app.js:stä (JOULU_VUOSI,
+    JOULU_ALKU 1.12., JOULU_LOPPU 6.1., JOULU_LUUKKUJA), jotta video ei lupaa
+    kalenteria, joka on jo kiinni."""
+    js = (P.JUURI / "app.js").read_text(encoding="utf-8")
+    m = re.search(r"const JOULU_VUOSI = (\d{4});", js)
+    n = re.search(r"const JOULU_LUUKKUJA = (\d+);", js)
+    if not m or not n or "const JOULU_ALKU = `${JOULU_VUOSI}-12-01`;" not in js \
+            or "const JOULU_LOPPU = `${JOULU_VUOSI + 1}-01-06`;" not in js:
+        print("Joulukalenterin rajoja ei löytynyt app.js:stä; mainintaa ei tehdä.")
+        return False
+    v = int(m.group(1))
+    if not f"{v}-12-01" <= pvm <= f"{v + 1}-01-06":
+        return False
+    return "kaikki" if pvm >= f"{v}-12-{int(n.group(1)):02d}" else "auki"
+
+
+def valitse_joulupikakierros(pvm, songs):
+    """Kuusi joulubiisiä tiedostosta video/joulupikakierros.json: jokaiselle
+    paikalle ensimmäinen ehdokas, joka ei ole pelin tuleva tai eilinen biisi
+    (tunniste tai sama nimi katalogissa) eikä jo valittu. Lisää esikuuntelun
+    ja kannen songs-sanakirjaan. Nimiä ei tulosteta."""
+    paikat = json.loads(JOULU_VALINNAT.read_text(encoding="utf-8")).get(pvm)
+    if not paikat:
+        raise SystemExit(f"Joulupikakierroksen biisejä ei ole päivälle {pvm} ({JOULU_VALINNAT.name}).")
+    jb, pois = joulubiisit(), suljetut(pvm)
+    norm = lambda x: re.sub(r"\W", "", siisti(x).lower())
+    kat = json.loads((P.JUURI / "katalogi.json").read_text(encoding="utf-8"))
+    pois_nimet = {norm(s["title"]) for s in kat if s["id"] in pois}
+    out, ohi = [], 0
+    for ehd in paikat:
+        for i in ehd:
+            s = jb.get(i)
+            if not s or not s.get("preview") or i in pois or norm(s["title"]) in pois_nimet \
+                    or any(b["id"] == i for b in out):
+                ohi += 1
+                continue
+            out.append({"id": i, "a": s["artist"], "t": s["title"], "v": None, "taso": s["tier"]})
+            songs.setdefault(i, {"preview": s["preview"], "art": s.get("art")})
+            break
+        else:
+            raise SystemExit("Joulupikakierroksen paikalle ei löytynyt sopivaa biisiä.")
+    print(f"Joulupikakierros: {len(out)} biisiä, {ohi} ehdokasta ohitettu.")
     return out
 
 
@@ -386,7 +459,7 @@ KUMPI_PATKA = 3.5
 KUMPI_VASTAUS = 2.5   # paljastus vähintään
 
 
-def pikakierros(kertoja, rnd, biisit):
+def pikakierros(kertoja, rnd, biisit, koukut=("Kuusi biisiä. Montako tunnistat?", "Montako tunnistat?"), loppu_lisa=0.0):
     """Koukku -> 5 x [pätkä, arvaa, paljastus kansikuvalla] -> kuudes pätkä
     kysymysmerkin kanssa ("Tämän jätämme sinulle") -> lopputaulu."""
     puheet, klipit, paljastukset, kierrokset = [], [], [], []
@@ -397,7 +470,7 @@ def pikakierros(kertoja, rnd, biisit):
         return t + r.kesto
 
     n = len(biisit)
-    e = sano(sanat(rnd.choice(["Kuusi biisiä. Montako tunnistat?", "Montako tunnistat?"])), 0.1, tekstitys=False)
+    e = sano(sanat(rnd.choice(list(koukut))), 0.1, tekstitys=False)
     koukku = max(1.2, e + 0.05)
     t = koukku
     for i in range(n):
@@ -425,7 +498,7 @@ def pikakierros(kertoja, rnd, biisit):
                                "vastaus": v, "loppu": loppu})
         t = loppu
     loppu_a = t
-    kesto = loppu_a + PIKA_LOPPU
+    kesto = loppu_a + PIKA_LOPPU + loppu_lisa
     ajat = {"koukku": koukku, "kierrokset": kierrokset, "loppu": loppu_a, "kesto": kesto}
     tapahtumat = [("isku", "paljastus", k["vastaus"] - 0.08, -8) for k in kierrokset if k["vastaus"]]
     tapahtumat.append(("isku", "suhahdus", kierrokset[-1]["alku"] - 0.2, -6))
@@ -645,6 +718,11 @@ def tee(args):
     elif tyyppi == "pikakierros":
         biisit = valitse_pikakierros(rnd_b, pooli(pvm, set(PIKA_TASOT), songs))
         jatko = PIKA_PATKA            # paljastus jatkaa pätkän perästä
+    elif tyyppi == "joulupikakierros":
+        biisit = valitse_joulupikakierros(pvm, songs)
+        jatko = PIKA_PATKA
+        ekstra = {"joulukalenteri": joulukalenteri_auki(pvm)}
+        print(f"Joulukalenteri: {ekstra['joulukalenteri'] or 'kiinni'}.")
     else:
         try:   # tunnetuimmat ensin, Vaikea mukaan vain jos pareja ei muuten löydy
             parit = valitse_kumpi(rnd_b, pooli(pvm, {1, 2}, songs), pareja=3, vuosi=int(pvm[:4]))
@@ -653,11 +731,15 @@ def tee(args):
         biisit = [b for pari in parit for b in pari]
         jatko = KUMPI_PATKA
     print(f"Valittu {len(biisit)} biisiä, tasot {[b['taso'] for b in biisit]}, "
-          f"vuosikymmenet {sorted({b['v'] // 10 * 10 for b in biisit})}.")
+          f"vuosikymmenet {sorted({b['v'] // 10 * 10 for b in biisit if b['v']})}.")
 
     def tee_aikajana(rnd):
         if tyyppi == "pikakierros":
             return pikakierros(kertoja, rnd, biisit)
+        if tyyppi == "joulupikakierros":
+            # Lyhyet koukut: "6 joulubiisiä" on ruudulla, ensimmäinen pätkä <= 2,5 s.
+            return pikakierros(kertoja, rnd, biisit, ("Montako joulubiisiä tunnistat?", "Montako tunnistat?"),
+                               loppu_lisa=1.0 if ekstra.get("joulukalenteri") else 0.0)   # aikaa lukea maininta
         if tyyppi == "kumpi":
             return kumpi(kertoja, rnd, parit)
         if tyyppi == "artisti":

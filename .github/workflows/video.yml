@@ -46,7 +46,7 @@ on:
         required: false
         default: ""
         type: choice
-        options: ["", "pikakierros", "kumpi", "artisti", "unohdettu", "vaikein"]
+        options: ["", "pikakierros", "kumpi", "artisti", "unohdettu", "vaikein", "joulupikakierros"]
       siemen:
         description: "Vaihtaa repliikkien arvontaa (tyhjä = päivän oletus)"
         required: false

@@ -12,6 +12,11 @@ koukun prosenttiluku, vuosikymmenet, vuosierot, jakson numero ja ikä.
 Ei biisien eikä artistien nimiä (video/TYYLI.md), eikä vaikeimman
 biisin pelipäivää, josta vastauksen voisi hakea arkistosta.
 
+Joulupikakierroksella (poikkeuspäivä, video/ilta.py) on omat lauseensa
+ja tagit #joulubiisit ja #joulu, ja jos joulukalenteri on auki, sama
+maininta kuin videon lopussa. Erikoispäivinä (ERIKOISAVAUS, esim.
+joulupäivän vaikein) avaus on päivän oma, jos sen data sopii.
+
 Generaattorit tallentavat datan videon viereen (tallenna), ja
 julkaisuskripti lukee sen (lue).
 """
@@ -24,7 +29,9 @@ PERUSTAGIT = ["#hittispotti", "#suomimusiikki", "#musavisa", "#tunnistabiisi"]
 TYYPPITAGI = {
     "aamu": "#päivänbiisit", "pikakierros": "#pikakierros", "kumpi": "#kumpionvanhempi",
     "artisti": "#arvaaartisti", "unohdettu": "#unohdettuhitti", "vaikein": "#viikonvaikein",
+    "joulupikakierros": "#joulubiisit #joulu",
 }
+KALENTERI = {"kaikki": "Joulukalenterin kaikki luukut ovat auki.", "auki": "Joulukalenteri on auki."}
 ALKU = date(2026, 1, 1)
 
 
@@ -43,6 +50,8 @@ def tiedot_ilta(tyyppi, biisit, ekstra=None, parit=None, luku=None):
     vk = sorted({b["v"] // 10 * 10 for b in biisit if b.get("v")})
     if tyyppi == "pikakierros":
         return {"vuosikymmenet": vk, "biiseja": len(biisit)}
+    if tyyppi == "joulupikakierros":
+        return {"biiseja": len(biisit), "joulukalenteri": ekstra.get("joulukalenteri") or None}
     if tyyppi == "kumpi":
         return {"erot": [abs(a["v"] - b["v"]) for a, b in parit]}
     if tyyppi == "artisti":
@@ -205,6 +214,21 @@ AVAUKSET = {
         "Pelaajille viikon vaikein, entä sinulle? 🎧",
         "Kahden sekunnin haaste: {p} onnistui 😅",
     ],
+    "joulupikakierros": [
+        "Kuusi joulubiisiä, kaksi sekuntia per biisi 🎄",
+        "Joulupikakierros: montako tunnistat kuudesta? 🎄",
+        "Tunnistatko joulun klassikot pätkästä? 🎧",
+        "Kuudes joulubiisi jää sinulle arvattavaksi 👀",
+        "Kuusi joulubiisiä helposta vaikeaan 🔥",
+        "Joulun pikakierros alkaa, valmiina? 🎶",
+        "Montako joulubiisiä tunnistat heti? ⏱️",
+        "Tutut joulubiisit, mutta tunnistatko pätkästä? 🤔",
+        "Joulun soittolista pikakierroksena 🎄",
+    ],
+}
+# Päiväkohtainen avaus (tyyppi, KK-PP): käytetään, jos päivän data sopii siihen.
+ERIKOISAVAUS = {
+    ("vaikein", "12-25"): "Joulupäivän vaikein: {p} tunnisti tämän kahdesta sekunnista 🎄",
 }
 # Lauseet, jotka käyvät vain tietyssä tilanteessa (eivät pelkän muuttujan perusteella).
 VAIN_KUN = {("aamu", 2): "kukaan", ("aamu", 6): "vaikea"}
@@ -226,6 +250,10 @@ KOMMENTIT = {
     "unohdettu": ["Muistitko? Kerro kommenteissa!", "Mitä tästä muistuu mieleen? 👇", "Tunnistitko? Kommentoi!",
                   "Kerro kommenteissa, muistitko heti!", "Muistatko, missä kuulit tämän? 👇", "Kerro kommenteissa!",
                   "Tunnistitko heti? 👇", "Kerro muistosi kommenteissa!"],
+    "joulupikakierros": ["Montako kuudesta? Kerro kommenteissa!", "Mikä oli kuudes joulubiisi? Kommentoi! 👇",
+                         "Montako sait? 👇", "Kirjoita pisteesi kommentteihin!", "Mikä on sinun joulubiisisi? 👇",
+                         "Täydet kuusi? Kerro kommenteissa!", "Montako tunnistit? 👇",
+                         "Haasta kaveri ja kerro tulos kommenteissa!"],
     "vaikein": ["Tunnistitko sinä? Kerro kommenteissa!", "Kuinka nopeasti tunnistit? 👇", "Tunnistitko? Kommentoi!",
                 "Kerro kommenteissa, oliko liian vaikea!", "Oliko tämä sinulle helppo? 👇", "Kerro kommenteissa!",
                 "Tunnistitko kahdessa sekunnissa? 👇", "Haasta kaveri ja kerro tulos kommenteissa!"],
@@ -259,6 +287,14 @@ def kuvateksti(tyyppi, julkaisupaiva, tiedot):
     # niitä, joten kun sopivia on vähintään 7, sama ei toistu viikon sisällä.
     sopivat = [i for i in _jarjestys(tyyppi, "avaus", len(lauseet)) if _kelpaa(tyyppi, i, lauseet[i], m)]
     avaus = lauseet[sopivat[idx % len(sopivat)]].format(**m)
+    erikois = ERIKOISAVAUS.get((tyyppi, julkaisupaiva.strftime("%m-%d")))
+    if erikois:
+        try:
+            avaus = erikois.format(**m)
+        except KeyError:
+            pass
     kommentit = KOMMENTIT[tyyppi]
     kommentti = kommentit[_jarjestys(tyyppi, "kommentti", len(kommentit))[idx % len(kommentit)]]
-    return f"{avaus} {kommentti}\nPelaa: hittispotti.fi\n\n" + " ".join(PERUSTAGIT + [TYYPPITAGI[tyyppi]])
+    kalenteri = KALENTERI.get((tiedot or {}).get("joulukalenteri")) if tyyppi == "joulupikakierros" else None
+    return (f"{avaus} {kommentti}\n" + (f"{kalenteri}\n" if kalenteri else "") + "Pelaa: hittispotti.fi\n\n"
+            + " ".join(PERUSTAGIT + [TYYPPITAGI[tyyppi]]))

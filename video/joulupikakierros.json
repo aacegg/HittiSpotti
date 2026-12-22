@@ -1,0 +1,11 @@
+{
+  "_ohje": "Joulupikakierroksen biisit joulukalenterin tiedostosta (joulu.json), vain tunnisteet: nimiä ei kirjoiteta lokiin eikä tiedostonimiin. Jokaiselle paikalle ehdokkaat parhausjärjestyksessä; ilta.py ottaa ensimmäisen, joka ei ole pelin tuleva tai eilinen biisi (sama nimi katalogissa lasketaan samaksi). Taso on kalenterin oma taso. Kuudes jätetään katsojalle.",
+  "2026-12-24": [
+    [203885708, 203885282, 337563698],
+    [1168605125, 1297251375, 203885282],
+    [918529756, 203891339, 1443399276],
+    [713055821, 1443399276, 203891339],
+    [1443074292, 1443073601, 1165412182],
+    [936731711, 1297250650, 1165412182]
+  ]
+}

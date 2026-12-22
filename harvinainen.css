@@ -1,5 +1,18 @@
-/* Harvinaisin. Värit ja kirjasimet tulevat sivut.css:stä, tasojen värit
- * (t1-t5) samat kuin pääpelin vaikeustasoilla. */
+/* Harvinaisin. Kirjasimet tulevat sivut.css:stä. Pelillä on oma ilme:
+ * levykaupan kermainen paperi, tummanruskea muste ja julisteiden painovärit
+ * kummassakin teemassa. Tasojen värit (t1-t5) ovat pääpelin vaalean
+ * teeman tasovärit. */
+:root, :root[data-teema="tumma"], :root[data-teema="vaalea"] {
+  color-scheme: light;
+  --bg: #f3e9d7; --bg-lift: #ebdcc3; --line: #d8c5a6; --line-soft: #e6d6bb;
+  --text: #2a1d16; --muted: #75624f; --ink: #f3e9d7;
+  --t1: #2f8a5e; --t2: #7a9a12; --t3: #c98a00; --t4: #d2622a; --t5: #c8432f;
+  --muste: #2a1d16;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-teema="vaalea"]) { color-scheme: light; --bg: #f3e9d7; --bg-lift: #ebdcc3; --line: #d8c5a6; --line-soft: #e6d6bb; --text: #2a1d16; --muted: #75624f; }
+}
+body { background: var(--bg); color: var(--text); }
 .h-sivu { width: 100%; max-width: 560px; margin: 0 auto; padding: 20px 16px 56px; }
 .h-lataus { color: var(--muted); }
 .h-t1 { --tc: var(--t1); } .h-t2 { --tc: var(--t2); } .h-t3 { --tc: var(--t3); } .h-t4 { --tc: var(--t4); } .h-t5 { --tc: var(--t5); }
@@ -19,7 +32,7 @@
   color: var(--text); font: 700 17px var(--sans); cursor: pointer; transition: transform .08s ease;
 }
 .h-nappi:active, .h-vastaa:active { transform: scale(0.97); }
-.h-nappi-paa { background: var(--t1); border-color: var(--t1); color: var(--ink); }
+.h-nappi-paa { background: var(--muste); border-color: var(--muste); color: #f3e9d7; }
 .h-linkki {
   display: block; margin: 16px auto 0; padding: 8px; border: 0; background: none;
   color: var(--muted); font: 15px var(--sans); text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
@@ -55,12 +68,12 @@
 .h-lukee .h-kello { opacity: .45; }
 .h-kentta {
   min-width: 0; width: 100%; padding: 13px 14px; border: 2px solid var(--line); border-radius: 12px;
-  background: var(--bg-lift); color: var(--text); font: 600 18px var(--sans);
+  background: #fffaf1; color: var(--text); font: 600 18px var(--sans);
 }
-.h-kentta:focus { outline: none; border-color: var(--t1); }
+.h-kentta:focus { outline: none; border-color: var(--muste); }
 .h-kentta::placeholder { color: var(--muted); font-weight: 400; }
 .h-vastaa {
-  padding: 14px 16px; border: 0; border-radius: 12px; background: var(--t1); color: var(--ink);
+  padding: 14px 16px; border: 0; border-radius: 12px; background: var(--muste); color: #f3e9d7;
   font: 700 17px var(--sans); cursor: pointer; transition: transform .08s ease, opacity .2s;
 }
 .h-lukee .h-vastaa { opacity: .4; }
@@ -72,12 +85,15 @@
 
 /* Pelinäkymä: sivuston yläpalkki pois, tausta tummuu kohti kellaria */
 body.h-pelissa .s-yla { display: none; }
-body::before {
-  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background: linear-gradient(180deg, rgb(0 0 0 / 0) 0%, rgb(0 0 0 / calc(.12 + var(--syvyys, 0) * .38)) 100%);
-  transition: background 1s;
-}
 .h-takaisin { font-size: 22px; line-height: 1; color: var(--muted); text-decoration: none; }
+
+/* Kysymyksen aikana näkyy levykauppatalo poikkileikkauksena. Vastattaessa
+   kuva sukeltaa myymälän levyhyllyyn, ja paljastus tapahtuu hyllyssä. */
+.h-nakyma { position: relative; height: min(46vh, 380px); margin: 0 -16px 16px; overflow: hidden; }
+.h-talo { display: block; width: 100%; height: 100%; transform-origin: 76% 42%;
+  transition: transform .65s cubic-bezier(.6, 0, .9, .4), opacity .65s ease-in; }
+.h-sukella .h-talo { transform: scale(3.2); opacity: 0; }
+.h-vastattu .h-nakyma { display: none; }
 
 /* Paljastus: koko levyinen levyhylly, löytö sen alla */
 .h-vastattu .h-numero, .h-vastattu .h-iso { color: var(--muted); }
@@ -86,7 +102,7 @@ body::before {
 .h-paljastus[hidden] { display: none; }
 @keyframes h-esiin { from { opacity: 0; } }
 
-.h-hylly { position: relative; height: 310px; margin: 0 -16px; }
+.h-hylly { position: relative; height: 310px; margin: 0 -16px; background: #3a2414; }
 .h-oma-hylly { height: 260px; margin-bottom: 20px; }
 .h-hyllytaso { position: relative; height: 20%; }
 .h-selat {
@@ -95,16 +111,16 @@ body::before {
 }
 .h-selat b {
   flex: 0 0 auto; border-radius: 1px;
-  background: hsl(calc(18 + var(--s) * 38) 14% calc(20% + var(--s) * 2.5%));
+  background: var(--sv);
   box-shadow: inset -1px 0 rgb(0 0 0 / .25);
 }
 .h-hyllytaso::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 13px;
-  background: linear-gradient(#4a3c2f, #2a2119); box-shadow: 0 3px 6px rgb(0 0 0 / .45);
+  background: linear-gradient(#7a4f2d, #5a3a20); box-shadow: 0 3px 5px rgb(42 29 22 / .3);
 }
 .h-hyllynimi {
   position: absolute; left: 12px; bottom: 0; z-index: 1; line-height: 13px;
-  font-size: 10.5px; color: #b5a593;
+  font-size: 10.5px; color: #f3e9d7;
 }
 .h-osui .h-hyllynimi { color: var(--tc); font-weight: 700; }
 

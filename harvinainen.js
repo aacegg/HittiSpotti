@@ -69,15 +69,21 @@
 
   /* Levyhylly: viisi tasoa, Radiohitti ylimpänä, Keräilykappale pohjalla.
    * Selkämykset ovat koristetta, siemen pitää ne samoina joka piirrolla. */
+  const VARIT = ["#c8432f", "#2f6f73", "#f0c25a", "#2a1d16", "#7fb7b0", "#f3e9d7"];
   function hylly(levyt) {
     let r = 7;
     const satunnainen = () => (r = (r * 9301 + 49297) % 233280) / 233280;
     const tasot = TASOT.slice().reverse();
     return tasot.map((x, i) => {
       let selat = "";
-      for (let n = 0; n < 60; n++) selat += `<b style="width:${6 + Math.floor(satunnainen() * 4)}px;height:${90 + Math.floor(satunnainen() * 8)}%;--s:${Math.floor(satunnainen() * 6)}"></b>`;
+      // Julisteiden painovärit, alemmat tasot himmeämpiä kuten myymälän hyllyssä.
+      const himmeys = [1, 0.88, 0.74, 0.6, 0.46][i];
+      for (let n = 0; n < 60; n++) {
+        const v = VARIT[Math.floor(satunnainen() * VARIT.length)];
+        selat += `<b style="width:${6 + Math.floor(satunnainen() * 4)}px;height:${90 + Math.floor(satunnainen() * 8)}%;--sv:color-mix(in srgb, ${v} ${Math.round(himmeys * 100)}%, #000)"></b>`;
+      }
       const osui = levyt.some((l) => l.t === x.t);
-      return `<div class="h-hyllytaso h-t${x.t}${osui ? " h-osui" : ""}" style="--o:${(1 - i * 0.12).toFixed(2)}"><div class="h-selat">${selat}</div><span class="h-hyllynimi">${x.nimi}</span></div>`;
+      return `<div class="h-hyllytaso h-t${x.t}${osui ? " h-osui" : ""}" style="--o:1"><div class="h-selat">${selat}</div><span class="h-hyllynimi">${x.nimi}</span></div>`;
     }).join("") + levyt.map((l) => `<div class="h-kansi h-t${l.t}${l.pieni ? " h-pieni" : ""}" style="--x:${l.x};--ti:${tasot.findIndex((x) => x.t === l.t)}">
         <i class="h-vinyyli"></i><div class="h-kansipaperi"><span>${esc(l.yla)}</span><b>${esc(l.nimi)}</b></div></div>`).join("");
   }
@@ -111,7 +117,7 @@
     $("h-viesti").textContent = "";
     $("h-lomake").hidden = false;
     $("h-paljastus").hidden = true;
-    $("h-kysymys").classList.remove("h-vastattu");
+    $("h-kysymys").classList.remove("h-vastattu", "h-sukella");
     $("h-kysymys").classList.add("h-lukee");
     nayta("kysymys");
     $("h-kentta").focus();
@@ -179,7 +185,10 @@
     tila.peli.vastaukset[tila.nyt] = tulos;
     tallenna();
     $("h-lomake").hidden = true;
-    paljasta(tulos);
+    // Kuva sukeltaa talon levyhyllyyn, ja sen jälkeen paljastus hyllyssä.
+    $("h-kysymys").classList.add("h-sukella");
+    const odota = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 650;
+    setTimeout(() => paljasta(tulos), odota);
   }
 
   /* Paljastus: vastaus putoaa levyhyllyyn sitä syvemmälle, mitä

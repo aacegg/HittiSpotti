@@ -88,6 +88,8 @@
 .kommentoi { margin-top: 48px; font-size: 64px; font-weight: 800; white-space: nowrap; }
 .ruudukko ~ .kommentoi { font-size: 56px; }
 .lopetus .osoite { margin-top: 30px; }
+/* Joulupikakierros: maininta joulukalenterista ennen osoitetta. */
+.lopetus .llisa { margin-top: 40px; font-size: 48px; font-weight: 700; color: #a99f91; max-width: 680px; text-wrap: balance; }
 .kaista { position: absolute; z-index: 9; left: 200px; right: 200px; top: 1385px; height: 140px; display: grid; grid-template-columns: 100%; place-items: center; }
 .kaista > * { grid-area: 1 / 1; }
 .sana { display: inline-block; font-size: 112px; font-weight: 800; letter-spacing: -2px; line-height: 1; white-space: nowrap; color: #f2ebdf; }
@@ -117,6 +119,7 @@
   <div class="otsikko" id="lotsikko"></div>
   <div id="lsisalto"></div>
   <div class="kommentoi" id="kommentoi"></div>
+  <div class="llisa" id="llisa" hidden></div>
   <div class="osoite" id="osoite">hittispotti.fi</div>
 </div>
 <div class="kaista"><span class="sana" id="sana"></span><span class="ohje" id="ohje"></span></div>
@@ -133,7 +136,8 @@ const DATA = window.DATA || (() => {
     ajat: { koukku: 2, kierrokset: k, loppu: 32, kesto: 35 }, sanat: [] };
 })();
 const BIISIT = DATA.biisit, A = DATA.ajat, BPM = DATA.bpm || 116, TYYPPI = DATA.tyyppi;
-const PIKA = TYYPPI === "pikakierros", ARTISTI = TYYPPI === "artisti";
+const JOULU = TYYPPI === "joulupikakierros";
+const PIKA = TYYPPI === "pikakierros" || JOULU, ARTISTI = TYYPPI === "artisti";
 const YKSI = TYYPPI === "unohdettu" || TYYPPI === "vaikein";
 const EK = DATA.ekstra || {};
 const TASOT = ["", "Helppo", "Keskitaso", "Vaikea", "Mestari", "Mahdoton"];
@@ -143,7 +147,7 @@ const YLANIMI = TYYPPI === "unohdettu" ? `Unohdettu #${EK.numero}` : TYYPPI === 
 
 // Koukku: pikakierroksella iso luku, kumpi-videossa kiinteä otsikko ja selitys.
 if (PIKA) {
-  $("kiso").textContent = `${BIISIT.length} biisiä`;
+  $("kiso").textContent = `${BIISIT.length} ${JOULU ? "joulubiisiä" : "biisiä"}`;
   $("kselitys").textContent = "Montako tunnistat?";
   for (let k = 300; k >= 100; k -= 10) {
     $("kiso").style.fontSize = k + "px";
@@ -192,6 +196,10 @@ if (ARTISTI) {
   $("lsisalto").innerHTML = BIISIT.map((b, i) => i < BIISIT.length - 1 ? `<img src="${b.kansi}">` : `<div class="auki">?</div>`).join("");
   $("kommentoi").textContent = "Kerro kommenteissa! 👇";
   $("lotsikko").style.display = "none";
+  if (EK.joulukalenteri) {
+    $("llisa").hidden = false;
+    $("llisa").textContent = EK.joulukalenteri === "kaikki" ? "Joulukalenterin kaikki luukut ovat auki" : "Joulukalenteri on auki";
+  }
   $("tikkaat").innerHTML = BIISIT.map(() => "<i></i>").join("");
 } else {
   $("lotsikko").textContent = "Montako sait oikein?";
@@ -260,7 +268,7 @@ function pikakierros(t, i, L) {
   $("pika").style.transform = `translateY(${(1 - sis) * 24}px)`;
   if ($("kansi").getAttribute("src") !== b.kansi) $("kansi").setAttribute("src", b.kansi);
   $("vnimi").textContent = b.title;
-  $("vartisti").textContent = `${b.artist}, ${b.year}`;
+  $("vartisti").textContent = b.year ? `${b.artist}, ${b.year}` : b.artist;
   $("vastaus").style.opacity = nakyy(t, L.vastaus, L.loppu - .2, .2);
   $("vastaus").style.transform = `scale(${.97 + .03 * pomppu((t - L.vastaus) / .35)})`;
   if (soi) return "Kuuntele";
@@ -374,7 +382,7 @@ function yksiRender(t) {
   if ($("kansi").getAttribute("src") !== b.kansi) $("kansi").setAttribute("src", b.kansi);
   $("kansi").style.width = $("kansi").style.height = "520px";
   $("vnimi").textContent = b.title;
-  $("vartisti").textContent = `${b.artist}, ${b.year}`;
+  $("vartisti").textContent = b.year ? `${b.artist}, ${b.year}` : b.artist;
   if (TYYPPI === "unohdettu") {
     $("vlisa").textContent = EK.merkkivuosi ? `Täyttää ${EK.merkkivuosi} vuotta` : "";
     $("vlisa").style.color = "#5ecf9a";
@@ -414,11 +422,12 @@ function render(t) {
   for (const id of ["pika", "vastaus", "avoin", "kumpi"]) $(id).style.opacity = 0;
   if (ARTISTI) ohje = artistiRender(t);
   else if (YKSI) ohje = yksiRender(t);
-  else if (!lohkossa) ylarivi("alku", PIKA ? "Pikakierros" : "Iltavisa", DATA.pvm);
+  else if (!lohkossa) ylarivi("alku", PIKA ? DATA.nimi : "Iltavisa", DATA.pvm);
   else ohje = PIKA ? pikakierros(t, i, L) : kumpi(t, i, L);
   aseta("lopetus", sisaan(t, loppu, .45), 0, .96 + .04 * sisaan(t, loppu, .5));
   [...$("lsisalto").children].forEach((r, k) => aseta(r, sisaan(t, loppu + .15 + k * .06, .3), (1 - sisaan(t, loppu + .15 + k * .06, .4)) * 24));
   aseta("kommentoi", sisaan(t, loppu + .5, .4));
+  aseta("llisa", sisaan(t, loppu + .8, .4));
   $("osoite").style.transform = `scale(${t > loppu + 1 ? 1 + Math.max(0, Math.sin((t - loppu - 1) * Math.PI * 2)) * .035 : 1})`;
   const puhuu = tekstitys(t, ARTISTI || YKSI ? { vastaus: A.vastaus } : lohkossa ? L : null);
   $("ohje").textContent = ohje;

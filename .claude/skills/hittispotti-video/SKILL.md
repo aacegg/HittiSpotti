@@ -59,6 +59,12 @@ taso 2-3, viimeistään 2012, merkkivuosi jos ikä on 10, 15, 20 ...) ja **vaike
 pelipäivien biisi tasoilta 1-3, jonka 2 sekunnissa tai nopeammin tunnistaneiden osuus
 (a0+a1+a2)/kierrokset on pienin; koukku "Vain X % tunnisti tämän kahdesta sekunnista";
 tilastot 10 tunnistetta kerrallaan).
+Poikkeuspäivät (`POIKKEUKSET` ilta.py:ssä) ohittavat viikkorytmin: 24.12.2026 on
+**joulupikakierros** torstain unohdetun tilalla (unohdettu siirtyy seuraavaan kertaan samalla
+numerolla ja biisillä). Rakenne ja ajoitus kuin pikakierroksessa, biisit joulukalenterin
+`joulu.json`:sta tunnisteina tiedostossa `video/joulupikakierros.json` (ehdokkaat paikoittain,
+pelin tulevat ja eilinen ohitetaan), taso kalenterin oma, vuotta ei näytetä. Jos joulukalenteri on
+auki (rajat app.js:stä), lopputaulussa ja kuvatekstissä maininta siitä. Nimiä ei tulosteta.
 
 **Ääntäminen:** `video/aantaminen.json` vaihtaa nimet foneettiseen asuun vain puhesynteesille
 (esim. Chisu -> Khisu); ruudulla ja tekstityksissä alkuperäinen. Vanhat puheet, joissa avain on

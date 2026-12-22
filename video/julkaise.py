@@ -46,7 +46,7 @@ JSON_NIMI = "julkaisut.json"
 SAILYTYS_PAIVIA = 14
 
 AAMU = re.compile(r"^hittispotti-paiva-(\d{4}-\d{2}-\d{2})\.mp4$")
-ILTA = re.compile(r"^hittispotti-ilta-(\d{4}-\d{2}-\d{2})-(pikakierros|kumpi|artisti|unohdettu|vaikein)\.mp4$")
+ILTA = re.compile(r"^hittispotti-ilta-(\d{4}-\d{2}-\d{2})-(joulupikakierros|pikakierros|kumpi|artisti|unohdettu|vaikein)\.mp4$")
 
 def loyda_videot(kansio):
     """[(aika, tyyppi, sisällön päivä, polku)] aamu ensin. Vain tämän ajon perusnimet."""

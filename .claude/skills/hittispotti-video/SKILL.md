@@ -11,18 +11,22 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 
 | Tiedosto | Tehtävä |
 |---|---|
-| `video/generoi.py` | Komentorivi: `paiva` (päivittäinen video) ja `teaser` |
+| `video/generoi.py` | Komentorivi: `paiva` (aamuvideo), `ilta` (iltavideo) ja `teaser` |
+| `video/ilta.py` | Iltavideo: tyyppikierto, katalogipooli ilman pelin tulevia biisejä, pikakierros ja kumpi on vanhempi |
+| `video/pohjat/automaatti/ilta.html` | Iltavideon pohja (sama ulkoasu kuin aamussa) |
 | `video/paivittainen.py` | Päivittäisen videon logiikka: biisit, tilastokoukku, käsikirjoitus, aikajana, miksaus |
 | `video/puhe.py` | Kertoja: ElevenLabs with-timestamps, välimuisti, hiljainen arvio ilman avainta |
 | `video/renderoi.js` | Playwright piirtää pohjan kuva kerrallaan; tarkistaa turva-alueen ja keskityksen |
 | `video/pohjat/automaatti/paivittainen.html` | Päivittäisen videon pohja (ulkoasu ja animaatiot) |
 | `video/tee_tehosteet.py`, `video/aanet/` | ElevenLabs-tehosteet (jännite, paljastus, suhahdus), repossa valmiina |
 | `video/pohjat/mainokset/aanet.py` | Syntetisoitu taustamusiikki (`kappale`) |
-| `.github/workflows/video.yml` | Yöajo klo 1 Suomen aikaa, mp4 artefaktiksi |
+| `.github/workflows/video.yml` | Ajo klo 21.30 Suomen aikaa seuraavan päivän videoille, mp4 artefaktiksi ja R2:een |
+| `video/kuvateksti.py` | Kuvatekstit: 9 avausta + 8 kommenttipyyntöä per tyyppi, kierto julkaisupäivän mukaan (ei toistoa viikossa), päivän data ilman nimiä (`<video>.kuvateksti.json`) |
+| `video/julkaise.py` | Videot Cloudflare R2:een (vidIQ hakee), salainen `j/<R2_JSON_AVAIN>/julkaisut.json`, yli 14 pv vanhat pois |
 
 ## Video lyhyesti
 
-- 1080 x 1920, 30 fps, enintään 35 s (`KESTO_MAX`, ajo kaatuu jos ylittyy).
+- 1080 x 1920, 30 fps, enintään 45 s kaikissa videotyypeissä (`KESTO_MAX`, ajo kaatuu jos ylittyy). Tavoite tiivis, mutta laatu menee pituuden edelle: ei lyhennettyjä varapolkuja, eikä puhetta koskaan pätkien aikana.
 - Kolme biisiä **eiliseltä** päivältä `scripts/arkisto.mjs`:n `menneet()`-funktiosta. Kuluvaa päivää ei koskaan käytetä.
 - Koukku: oikea luku tilastopalvelimen julkisesta `/koonti`-koosteesta (osuus, joka tunnisti biisin 0,1 sekunnista; vähintään `TILASTO_MIN` = 30 kierrosta). Tilastobiisi soi viimeisenä. Ilman dataa koukku on geneerinen. **Lukuja ei koskaan keksitä.**
 - Rakenne: koukku → 3 × [0,1 s, 0,5 s, 2 s, 3-2-1, paljastus kansikuvalla] → tulostaulu (n. 3 s).
@@ -33,12 +37,51 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 - Tekstitys sana kerrallaan kaistalla y 1385–1525, ei koukussa, paljastuksessa eikä tulostaulussa.
 - Taustamusiikki −10 dB (`--musiikki hiljaa`, oletus), vaimenee puheen alle ja vaikenee pätkien ajaksi. Tehosteet 6 dB puhetta hiljempänä (`TEHOSTE_DB`), eivät koskaan pätkien aikana.
 
+## Iltavideo
+
+`python3 video/generoi.py ilta [--pvm VVVV-KK-PP] [--tyyppi kumpi]`, tulos
+`output/hittispotti-ilta-<pvm>-<tyyppi>.mp4`. Tyyppi viikkorytmin mukaan (`tyyppi_paivalle`):
+ma pikakierros, ti kumpi, ke artisti, to unohdettu, pe vaikein; la ja su vuorotellen jokin
+muista niin, ettei sama tyyppi ole koskaan kahtena päivänä peräkkäin (`tarkista_kierto`
+ajetaan joka kerta). Tehty: **pikakierros** (6 biisiä, tasot 1,1,2,2,3,3, 2,2 s pätkä, 1,5 s
+arvausaika, kertoja sanoo biisin nimen, kuudes jätetään katsojalle ja pätkän jälkeen "Mikä biisi?
+Kerro kommenteissa!") ja **kumpi** (3 paria, jos mahtuvat 45 s:iin täysimittaisin 3,5 s
+pätkin ja 2,5 s paljastuksin, muuten 2; vuosiero aikakauden mukaan: viimeiset 10 vuotta 1-4, 2000-luku 2-7, vanhemmat
+3-12; kortit allekkain, vasemmalla kansi, oikealla iso vuosi, nimi ja artisti; vain vanhemman
+vuosi värillä).
+Vuosi on aina katalogin `year` kuten pelissä, ei iTunesin päivämäärä. `video/kokoelmat.py`
+jättää kumpi-videosta pois biisit, joiden levy on kokoelma ja levyn vuosi sama kuin katalogin
+vuosi (epäilyttävä vuosi); `python3 video/kokoelmat.py --lista` listaa ne ylläpitäjälle. Lisäksi **artisti** (3 saman artistin biisiä tasoilta 1-3, vaikein ensin, 4 s pätkät, sama
+artisti ei 60 päivään, ArtistiSpotin artistit eilisestä +90 päivään pois `video/artistispotti.mjs`:llä,
+jonka tulostetta ei koskaan näytetä), **unohdettu** ("Unohdettu hitti #N" `ILTA_ALKU`sta laskien; ylläpitäjä kertoo julkaisun
+alkupäivän, siihen asti `None` ja numero aina 1, biisi vaihtuu silti,
+taso 2-3, viimeistään 2012, merkkivuosi jos ikä on 10, 15, 20 ...) ja **vaikein** (viikon
+pelipäivien biisi tasoilta 1-3, jonka 2 sekunnissa tai nopeammin tunnistaneiden osuus
+(a0+a1+a2)/kierrokset on pienin; koukku "Vain X % tunnisti tämän kahdesta sekunnista";
+tilastot 10 tunnistetta kerrallaan).
+Poikkeuspäivät (`POIKKEUKSET` ilta.py:ssä) ohittavat viikkorytmin: 24.12.2026 on
+**joulupikakierros** torstain unohdetun tilalla (unohdettu siirtyy seuraavaan kertaan samalla
+numerolla ja biisillä). Rakenne ja ajoitus kuin pikakierroksessa, biisit joulukalenterin
+`joulu.json`:sta tunnisteina tiedostossa `video/joulupikakierros.json` (ehdokkaat paikoittain,
+pelin tulevat ja eilinen ohitetaan), taso kalenterin oma, vuotta ei näytetä. Jos joulukalenteri on
+auki (rajat app.js:stä), lopputaulussa ja kuvatekstissä maininta siitä. Nimiä ei tulosteta.
+
+**Ääntäminen:** `video/aantaminen.json` vaihtaa nimet foneettiseen asuun vain puhesynteesille
+(esim. Chisu -> Khisu); ruudulla ja tekstityksissä alkuperäinen. Vanhat puheet, joissa avain on
+alkuperäisessä asussa, poistuvat välimuistista automaattisesti (`puhe.siivoa_valimuisti`).
+
+Biisit katalogista (`katalogi.json`, ei täytebiisejä), pois pelin päivät tänään + 90 päivää
+pelin omalla arvonnalla (`laskin`) ja eilinen päivä (aamuvideo). Vain 30 s esikuuntelujen
+pätkiä. Kertoja, miksaus, tehosteet, 45 s raja ja tarkistukset samat kuin aamussa.
+
 ## Asettelu (pohja)
 
 Yksi sarake x 200–880, keskikohta tasan x = 540. Sama pystyrytmi joka ruudussa:
 ylätunniste y 355–425, pääelementti y 455–1355, kaista y 1385–1525. Animaatiot vain pystysuunnassa.
 `renderoi.js` mittaa joka 1,5 s keskityksen (540 ± 5 px) ja tallentaa kaappaukset kansioon
-`output/kaappaukset/<pvm>/`; rike kaataa ajon. Turva-alue tarkistetaan 1/3 s välein.
+`output/kaappaukset/<pvm>/` (iltavideo `output/kaappaukset/ilta-<pvm>-<tyyppi>/`); rike kaataa ajon.
+Vierekkäiset kokonaisuudet (iltavideon parit, ruudukko) merkitään `.ryhma`-luokalla, jolloin
+niiden keskitys mitataan laatikkona. Turva-alue tarkistetaan 1/3 s välein.
 
 ## Komennot
 
@@ -71,14 +114,14 @@ hittispotti-tilastot.hittispotti.workers.dev, api.elevenlabs.io.
 
 1. Ajo meni läpi ilman `KESKITYS ... RIKE`- tai `TURVA-ALUE`-rivejä.
 2. Katso kaappaukset itse (esim. ruudukoksi: `ffmpeg -pattern_type glob -i 'k-*.png' -vf "scale=270:-1,tile=8x3" ruudukko.png`).
-3. Kesto ≤ 35 s ja ensimmäinen pätkä ≤ 2,5 s (tulostuu ajossa).
+3. Kesto ≤ 45 s ja ensimmäinen pätkä ≤ 2,5 s, tai ≤ 3,0 s jos koukun lukulause ei muuten mahdu (tulostuu ajossa).
 4. Lokiin ei tulostu biisien eikä artistien nimiä.
 
 ## Yöajo
 
-`.github/workflows/video.yml` ajaa klo 1 Suomen aikaa myös kesäaikana (cron 22:03 ja 23:03 UTC; väärä
-ajo tunnistetaan Suomen UTC-erosta ja ohitetaan) ja tallentaa mp4:n ja kaappaukset artefaktiksi 30 päiväksi. Käsiajo (Run workflow)
-ottaa valinnaisen päivän ja siemenen. Salaisuus `ELEVENLABS_API_KEY` repon asetuksissa;
+`.github/workflows/video.yml` ajaa klo 21.30 Suomen aikaa myös kesäaikana (cron 18:30 ja 19:30 UTC; väärä
+ajo tunnistetaan Suomen UTC-erosta ja ohitetaan) ja tekee SEURAAVAN päivän videot: aamuvideon kuluvan pelipäivän biiseistä (`--pvm` tänään, tilastot ajohetkeen asti) ja julkaisupäivän iltavideon (`ilta --pvm` huominen; spoilerisuojat lasketaan siitä, ja kuluvan päivän biisit on suljettu). Ylläpitäjä hyväksyy julkaisut illalla. Mp4 ja kaappaukset tallentuvat artefaktiksi 30 päiväksi. Lopuksi `video/julkaise.py --julkaisupaiva` lataa videot R2:een satunnaisilla nimillä ja kirjoittaa salaiseen osoitteeseen `j/<R2_JSON_AVAIN>/julkaisut.json`:n (julkaisupaiva = huominen, osoitteet, tyyppi, kuvateksti). Osoite on salainen, koska aamuvideossa ovat käynnissä olevan pelipäivän vastaukset: videoiden eikä JSONin osoitteita tulosteta lokiin. Salaisuudet R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET, R2_JULKINEN_URL ja R2_JSON_AVAIN; ilman niitä julkaisu ohitetaan. Käsiajo (Run workflow)
+ottaa valinnaisen julkaisupäivän ja siemenen. Salaisuus `ELEVENLABS_API_KEY` repon asetuksissa;
 ilman sitä ajo kaatuu (`--vaadi-puhe`) eikä tee hiljaista videota.
 
 `video/`, `output/` ja `.claude/` eivät kuulu sivuston julkaisuun: `_config.yml` ja pisteellä

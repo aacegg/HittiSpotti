@@ -2,7 +2,7 @@
 
     python3 video/generoi.py paiva [--pvm 2026-12-18] [--ei-puhetta]
 
-Tulos: output/hittispotti-paiva-<pvm>.mp4, 1080 x 1920, 30 fps, noin 35 s.
+Tulos: output/hittispotti-paiva-<pvm>.mp4, 1080 x 1920, 30 fps, enintään 45 s.
 
 MISTÄ BIISIT
 
@@ -40,7 +40,8 @@ import sys
 import tempfile
 import urllib.request
 import wave
-from datetime import datetime
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import numpy as np
@@ -67,18 +68,32 @@ JARJ = ["", "Ensimmäinen", "Toinen", "Kolmas"]
 # ---------------------------------------------------------------- data
 
 def eilinen(pvm=None):
-    """(pvm, [biisit]) viimeisimmältä menneeltä päivältä tai annetulta päivältä."""
+    """(pvm, [biisit]) viimeisimmältä menneeltä päivältä tai annetulta päivältä.
+
+    Annettu päivä voi olla myös kuluva pelipäivä: yöajo tekee klo 21.30
+    seuraavan aamun videon tämän päivän biiseistä (.github/workflows/video.yml).
+    Tulevia päiviä ei hyväksytä."""
     koodi = """
 import("./scripts/arkisto.mjs").then((m) => {
-  const p = m.menneet();
-  const k = process.argv[1] || Object.keys(p).sort().at(-1);
+  const k0 = process.argv[1], raja = process.argv[2];
+  const p = raja ? m.menneet(raja) : m.menneet();
+  const k = k0 || Object.keys(p).sort().at(-1);
   if (!p[k]) { console.error("Päivää " + k + " ei ole menneissä päivissä."); process.exit(3); }
   console.log(JSON.stringify({ pvm: k, b: p[k].b }));
 });"""
-    tulos = subprocess.run(["node", "-e", koodi, pvm or ""], cwd=JUURI, capture_output=True, text=True)
+    if pvm and pvm > datetime.now(ZoneInfo("Europe/Helsinki")).date().isoformat():
+        raise SystemExit(f"Päivä {pvm} on tulevaisuudessa; aamuvideo tehdään vain alkaneesta pelipäivästä.")
+    # menneet(raja) antaa päivät ennen rajaa, joten raja = annettu päivä + 1.
+    raja = (date.fromisoformat(pvm) + timedelta(days=1)).isoformat() if pvm else ""
+    tulos = subprocess.run(["node", "-e", koodi, pvm or "", raja], cwd=JUURI, capture_output=True, text=True)
     if tulos.returncode:
         raise SystemExit(tulos.stderr.strip() or "arkisto.mjs kaatui")
     d = json.loads(tulos.stdout)
+    # Vuosi aina katalogista, kuten pelissä: arkisto.json:n kiinnitetyissä
+    # päivissä voi olla vuosi ennen katalogin korjauksia.
+    vuodet = {s["id"]: s["year"] for s in json.loads((JUURI / "katalogi.json").read_text(encoding="utf-8"))}
+    for b in d["b"]:
+        b["v"] = vuodet.get(b["id"], b["v"])
     return d["pvm"], d["b"]
 
 
@@ -258,6 +273,17 @@ def siisti(nimi):
 
 def puheeksi(teksti):
     """Numerot ja prosentit sanoiksi, ettei puhesyntetisaattori lue niitä oudosti."""
+    # Ääntämissanakirjan nimet ("2. Maanantai", "Neon 2") jätetään ennalleen:
+    # sanakirja lausuu ne itse.
+    from puhe import SANAKIRJA
+    avaimet = sorted((k for k in SANAKIRJA if re.search(r"\d", k)), key=len, reverse=True)
+    if avaimet:
+        malli = "(" + "|".join(r"(?<!\w)" + re.escape(k) + r"(?!\w)" for k in avaimet) + ")"
+        return "".join(o if i % 2 else puheeksi_osa(o) for i, o in enumerate(re.split(malli, teksti)))
+    return puheeksi_osa(teksti)
+
+
+def puheeksi_osa(teksti):
     teksti = re.sub(r"(\d+)\s*%", lambda m: f"{m.group(1)} prosenttia", teksti)
     return re.sub(r"\b\d{1,3}\b", lambda m: sanoin(int(m.group())) if int(m.group()) <= 100 else m.group(), teksti)
 
@@ -266,21 +292,13 @@ def sanat(teksti):
     return [(puheeksi(teksti), None)]
 
 
-class Lyhin:
-    """Arvonnan tilalle: valitsee aina lyhimmän repliikin (varapolku, kun
-    yksikään arvonta ei mahdu KESTO_MAX:iin)."""
-    @staticmethod
-    def choice(vaihtoehdot):
-        return min(vaihtoehdot, key=lambda x: len(x) if x else 0)
-
-
-def kasikirjoitus(rnd, biisit, luku, tiivis=False):
+def kasikirjoitus(rnd, biisit, luku):
     """Repliikit osina (puhe, näyttö) ja koukun näyttöteksti.
 
-    Koukun luku näkyy ruudulla isona: sen ääneen lukeminen veisi kolme
-    sekuntia, ja ensimmäisen pätkän pitää soida viimeistään ENSIMMAINEN_MAX
-    kohdalla. Kertoja sanoo koukussa yksinään toimivan avauslauseen, ja luku
-    voi kuulua ääneen viimeisen biisin alussa."""
+    Kun tilastoluku on, kertoja sanoo sen koukussa ääneen lyhyenä,
+    yksinään toimivana lauseena (ruudulla sama luku isona). Ilman lukua
+    avaus on geneerinen. Ensimmäinen pätkä soi silti viimeistään
+    ENSIMMAINEN_MAX kohdalla."""
     avaukset = ["Tunnistatko nämä biisit?", "Kolme biisiä. Montako tunnistat?"]
     luku_puhe = None
     if luku:
@@ -289,21 +307,25 @@ def kasikirjoitus(rnd, biisit, luku, tiivis=False):
         selitys = "tunnisti viimeisen biisin 0,1 sekunnista"
         if a0 == 0:
             iso, selitys = "Kukaan", "ei tunnistanut viimeistä biisiä 0,1 sekunnista"
-            avaukset.append("Viimeistä ei tunnistanut kukaan.")
+            avaukset = ["Viimeistä ei tunnistanut kukaan."]
             luku_puhe = "Tätä ei tunnistanut kukaan sekunnin kymmenyksestä!"
         elif pros == 0:
             iso = "Alle 1 %"
-            avaukset.append("Viimeistä ei tunnistanut melkein kukaan.")
+            avaukset = ["Viimeistä ei tunnistanut melkein kukaan.", "Alle prosentti tunnisti viimeisen!"]
             luku_puhe = "Tämän tunnisti alle prosentti sekunnin kymmenyksestä!"
         else:
             iso = f"Vain {pros} %" if pros < 50 else f"{pros} %"
+            osuus = "prosentti" if pros == 1 else f"{sanoin(pros)} prosenttia"
+            vain = "vain " if pros < 50 else ""
+            avaukset = [f"{vain}{osuus} tunnisti viimeisen!", f"{vain}{osuus} tunnisti!"]
+            avaukset = [a[0].upper() + a[1:] for a in avaukset]
             if pros < 5:
                 avaukset.append("Viimeistä ei tunnistanut melkein kukaan.")
-            luku_puhe = f"Tämän tunnisti {'vain ' if pros < 50 else ''}{sanoin(pros)} prosenttia sekunnin kymmenyksestä!"
+            luku_puhe = f"Tämän tunnisti {vain}{osuus} sekunnin kymmenyksestä!"
         koukku = {"iso": iso, "selitys": selitys}
     else:
         koukku = {"iso": "0,1 s", "selitys": "Tunnistatko eilisen biisit näin lyhyestä pätkästä?"}
-    # Avauslause toimii yksinään ja kestää noin 1,5 s.
+    # Avauslause toimii yksinään; tilastoluku sanotaan aina, kun se on.
     puhe = sanat(rnd.choice(avaukset))
 
     intro, arvaus, paljastus = [], [], []
@@ -319,9 +341,9 @@ def kasikirjoitus(rnd, biisit, luku, tiivis=False):
                       f"Biisi {sanoin(i + 1)}, {taso}."]
         valinta = rnd.choice(vaihto)
         intro.append(sanat(valinta) if valinta else None)
-        arvaus.append(sanat(rnd.choice(["Kuka laulaa?", "Tiedätkö jo?", "Arvaa nyt!", "Mikä biisi?", "Tunnistitko?",
-                                        "Kuka se on?"])))
-        paljastus.append(([] if tiivis else [("Se oli", None)]) + [(puheeksi(f"{siisti(b['a'])},"), None), (puheeksi(f"{siisti(b['t'])}!"), None)])
+        arvaus.append(sanat(rnd.choice(["Kenen biisi?", "Tiedätkö jo?", "Arvaa nyt!", "Mikä biisi?", "Tunnistitko?",
+                                        "Tunnistatko?"])))   # ei yhtä laulajaa olettavia (yhtyeet)
+        paljastus.append([("Se oli", None)] + [(puheeksi(f"{siisti(b['a'])},"), None), (puheeksi(f"{siisti(b['t'])}!"), None)])
     loppu = sanat(rnd.choice(["Montako tunnistit? Kommentoi!", "Montako meni oikein? Kommentoi!",
                               "Montako sait? Kerro kommenteissa!"]))
     return puhe, koukku, intro, arvaus, paljastus, loppu
@@ -332,8 +354,9 @@ def kasikirjoitus(rnd, biisit, luku, tiivis=False):
 VALI = 0.3       # hiljainen väli puheen ja pätkän välissä
 PATKAT = [(0.1, 1), (0.5, 1), (2.0, 1)]   # (pituus, soittokerrat)
 ENSIMMAINEN_MAX = 2.5   # ensimmäinen pätkä soi viimeistään tässä
+ENSIMMAINEN_LUKU = 3.0  # ...paitsi jos koukun lukulause ei muuten mahdu (ylläpitäjä päättää)
 LOPPU = 3.0             # tulostaulun kesto
-KESTO_MAX = 35.0
+KESTO_MAX = 45.0   # kaikki videotyypit; tavoite tiivis, laatu ensin
 MUSIIKKI_HILJAA = 10 ** (-10 / 20)   # -10 dB
 
 
@@ -497,29 +520,31 @@ def tee(args):
         print("Puhe: hiljainen arvio (ei ääntä, tekstitykset arvioiduissa kohdissa).")
     # Repliikit arvotaan päivän siemenellä, joten saman päivän uusinta on
     # sama video. Jos tulos venyy yli KESTO_MAX:n, arvotaan lyhyemmät.
-    def kelpaa(tulos):
-        return tulos[1]["kesto"] <= KESTO_MAX and tulos[3][0][1] <= ENSIMMAINEN_MAX
+    def kelpaa(tulos, raja=ENSIMMAINEN_MAX):
+        return tulos[1]["kesto"] <= KESTO_MAX and tulos[3][0][1] <= raja
 
-    # Arvonnat ensin; jos mikään ei mahdu, lyhimmät repliikit ja lopuksi
-    # paljastus ilman "Se oli" -alkua (pitkät nimet venyttävät videota).
-    yritykset = [(random.Random(f"{pvm}-{args.siemen}-{y}" if y else f"{pvm}-{args.siemen}"), False)
-                 for y in range(16)] + [(Lyhin, False), (Lyhin, True)]
-    paras = None
-    for rnd, tiivis in yritykset:
-        puhe_k, koukku, intro, arvaus, paljastus, loppu = kasikirjoitus(rnd, biisit, luku, tiivis)
-        tulos = (koukku, *aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu))
-        if kelpaa(tulos):
-            paras = tulos
-            if rnd is Lyhin:
-                print("Arvotut repliikit eivät mahtuneet; käytetään lyhimpiä" + (" ja tiivistä paljastusta." if tiivis else "."))
+    # Ei lyhennettyjä varapolkuja: repliikit pysyvät täysimittaisina.
+    yritykset = [random.Random(f"{pvm}-{args.siemen}-{y}" if y else f"{pvm}-{args.siemen}") for y in range(16)]
+    tulokset = []
+    for rnd in yritykset:
+        puhe_k, koukku, intro, arvaus, paljastus, loppu = kasikirjoitus(rnd, biisit, luku)
+        tulokset.append((koukku, *aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu)))
+        if kelpaa(tulokset[-1]):
             break
-        if paras is None or tulos[1]["kesto"] < paras[1]["kesto"]:
-            paras = tulos
+    raja = ENSIMMAINEN_MAX
+    paras = next((t for t in tulokset if kelpaa(t)), None)
+    if paras is None and luku:   # koukun lukulause on pitkä (esim. iso prosenttiluku)
+        raja = ENSIMMAINEN_LUKU
+        paras = next((t for t in tulokset if kelpaa(t, raja)), None)
+        if paras:
+            print(f"Koukun lukulause ei mahdu {ENSIMMAINEN_MAX} s:iin; ensimmäinen pätkä saa alkaa {raja} s kohdalla.")
+    if paras is None:
+        paras = min(tulokset, key=lambda t: (t[3][0][1], t[1]["kesto"]))
     koukku, ajat, puheet, klipit, paljastukset = paras
     tarkista_ei_paallekkain(puheet, klipit)
     eka = klipit[0][1]
-    if eka > ENSIMMAINEN_MAX:
-        raise SystemExit(f"Ensimmäinen pätkä soi vasta {eka:.2f} s kohdalla (raja {ENSIMMAINEN_MAX} s).")
+    if eka > raja:
+        raise SystemExit(f"Ensimmäinen pätkä soi vasta {eka:.2f} s kohdalla (raja {raja} s).")
     print(f"Kesto {ajat['kesto']:.1f} s, ensimmäinen pätkä {eka:.2f} s, {len(puheet)} repliikkiä, {len(klipit)} pätkää.")
     if ajat["kesto"] > KESTO_MAX:
         raise SystemExit(f"Kesto {ajat['kesto']:.1f} s ylittää {KESTO_MAX:.0f} s (video/TYYLI.md). Kokeile --siemen.")
@@ -563,4 +588,8 @@ def tee(args):
                   f"{'tehosteilla' if mukaan else 'ilman tehosteita'})")
     if kertoja.merkkeja:
         print(f"ElevenLabs: {kertoja.merkkeja} merkkiä tilattu (loput välimuistista).")
+    # Kuvatekstin data julkaisua varten (video/kuvateksti.py): ei nimiä.
+    import kuvateksti
+    for v in versiot:
+        kuvateksti.tallenna(v[0], kuvateksti.tiedot_aamu(biisit, luku))
     return [v[0] for v in versiot]

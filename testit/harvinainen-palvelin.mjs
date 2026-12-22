@@ -77,13 +77,15 @@ vaita("huominen kelpaa (aikavyöhyke), ylihuominen ei", (await paiva(huominen)).
 // Kysymys, johon on helppo keksiä oikea ja sopimaton vastaus
 const kaikki = JSON.parse(fs.readFileSync("palvelin/harvinainen/kysymykset.json", "utf8")).kysymykset;
 const paivan = H.paivanKysymykset(kaikki, p);
-const k = paivan[0];
-const ylin = k.top[0];
+const k = paivan.find((x) => x.p === "biisit");
+const kRivit = JSON.parse(fs.readFileSync(`palvelin/harvinainen/${k.l}.json`, "utf8"));
+const jarj = [...new Map(kRivit.map((r) => [r[1], r])).values()].sort((a, b) => b[3] - a[3]);
+const ylin = [jarj[0][1], jarj[0][2]];
 let v = await vastaa({ p, k: k.id, t: ylin[1].toLowerCase() });
 vaita(`yleisin vastaus hyväksytään (${k.id}: ${ylin[1]})`, v.data && v.data.tila === "ok" && v.data.nimi === ylin[1], JSON.stringify(v.data).slice(0, 120));
 vaita("yleisin vastaus antaa vähän pisteitä", v.data.pisteet <= 15, `${v.data.pisteet}`);
 vaita("muiden vastauksia ei kerrota", Object.keys(v.data).sort().join() === "nimi,osuus,pisteet,tila");
-const harvinainen = k.top[29];
+const harvinainen = [jarj[60][1], jarj[60][2]];
 v = await vastaa({ p, k: k.id, t: harvinainen[1] });
 vaita("harvinaisempi antaa enemmän", v.data.tila === "ok" && v.data.pisteet > 15, `${harvinainen[1]} ${v.data.pisteet}`);
 for (let i = 0; i < 3; i++) await vastaa({ p, k: k.id, t: ylin[1] });
@@ -91,7 +93,7 @@ const rivi = db.prepare("SELECT n FROM harv_vastaukset WHERE kysymys = ? AND nim
 vaita("määrät kertyvät", rivi && rivi.n === 4, JSON.stringify(rivi));
 
 // Kirjoitusvirhe ja tunnistamaton
-const pitka = k.top.find((x) => H.normalize(x[1]).length >= 9);
+const pitka = jarj.map((r) => [r[1], r[2]]).find((x) => H.normalize(x[1]).length >= 12 && !x[1].includes("("));
 if (pitka) {
   const n = H.normalize(pitka[1]);
   const virhe = n.slice(0, 4) + n[5] + n[4] + n.slice(6);
@@ -115,7 +117,7 @@ vaita("ohitus ei kerro mitään", v.status === 400);
 await vastaa({ p, k: k.id, t: ylin[1] }, TESTI);
 vaita("testisivun vastaukset erillään", db.prepare("SELECT n FROM harv_vastaukset WHERE kysymys = ?").get("testi:" + k.id).n === 1);
 vaita("vieras osoite hylätään", (await vastaa({ p, k: k.id, t: "x" }, "https://huijari.example")).status === 403);
-const eiPaivan = kaikki.find((x) => !paivan.some((y) => y.id === x.id));
+const eiPaivan = kaikki.find((x) => !paivan.some((y) => y.id === x.id) && !H.paivanKysymykset(kaikki, huominen).some((y) => y.id === x.id));
 vaita("muun päivän kysymys hylätään", (await vastaa({ p, k: eiPaivan.id, t: "x" })).status === 400);
 vaita("tuleva päivä hylätään", (await vastaa({ p: ylihuominen, k: k.id, t: "x" })).status === 400);
 vaita("tyhjä vastaus hylätään", (await vastaa({ p, k: k.id, t: "  " })).status === 400);

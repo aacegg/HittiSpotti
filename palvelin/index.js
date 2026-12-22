@@ -80,6 +80,7 @@ async function harvPaivan(env, p) {
   const { kysymykset } = await harvTiedosto(env, "kysymykset.json");
   return H.paivanKysymykset(kysymykset, p);
 }
+const harvJaetut = async (env) => (await harvTiedosto(env, "kysymykset.json")).jaetut || [];
 
 /* Kaverihaasteen tulos. Koodi samassa muodossa kuin pelin haastelinkissä
  * (siemen-kierrokset-vuosikymmenet[-versio], base36). Pisteiden yläraja
@@ -563,7 +564,7 @@ export default {
       const sana = harvinainenTeksti(k.t);
       if (!sana) return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
       const norm = H.normalize(sana).replace(/^the /, "");
-      const pala = norm ? await harvTiedosto(env, `${kysymys.l}/${H.pala(norm)}.json`) : null;
+      const pala = norm ? await harvTiedosto(env, H.listaTiedosto(kysymys.l, await harvJaetut(env), norm)) : null;
       const osuma = pala ? H.tunnista(pala, sana, kysymys.e) : null;
 
       if (!osuma) {

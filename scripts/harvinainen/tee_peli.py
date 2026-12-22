@@ -274,6 +274,34 @@ kirjain("ulkomaiset", 7, "ulkomainen artisti tai yhtye", "abmst")
 kirjain("suomalaiset", 7, "suomalainen artisti tai yhtye", "ahjlprtv")
 
 
+# ---------------- Keruut (KERAYS.md) ----------------
+# Agenttien ja skriptien keruutiedostot: data/kerays/<aihe>.json.
+PAIKAT = ["suomi", "maailma", "biisit", "lajit", "klassinen", "tapahtumat", "kirjain"]
+NUMERO = {1: "suomi", 2: "maailma", 3: "lajit", 4: "biisit", 5: "lajit", 6: "klassinen", 7: "kirjain"}
+for q in K:
+    q["p"] = "tapahtumat" if q["id"] in ("euroviisut", "vainelamaa") else NUMERO[q["p"]]
+for polku in sorted((DATA / "kerays").glob("*.json")):
+    d = json.loads(polku.read_text())
+    for lid, rivit in d["listat"].items():
+        if lid in LISTAT:
+            print("VAROITUS: lista kahdesti, jälkimmäinen ohitetaan:", lid, polku.name)
+            continue
+        lisaa_lista(lid, [{"id": tunniste(f"{lid}:{nrm(r['n'])}"), "nimi": r["n"], "pop": float(r["s"]),
+                           "al": aliakset(r["n"], r.get("a", [])), "tagit": list(r.get("t", []))}
+                          for r in rivit if nrm(r.get("n", "")) and r.get("s", 0) > 0])
+    ennen = {q["id"] for q in K}
+    for q in d["kysymykset"]:
+        if q["id"] in ennen:
+            print("VAROITUS: kysymys kahdesti, jälkimmäinen ohitetaan:", q["id"], polku.name)
+            continue
+        e = dict(q.get("e", {}))
+        if e.get("s"):
+            e["s"] = nrm(e["s"])
+        K.append({"id": q["id"], "k": q["k"], "l": q["l"], "p": q["p"], "e": e, **({"v": 1} if q.get("vajaa") else {})})
+        ennen.add(q["id"])
+    print("keruu", polku.name, len(d["listat"]), "listaa", len(d["kysymykset"]), "kysymystä")
+
+
 def tayttaa(r, e):
     if any(not set(ryhma) & set(r["tagit"]) for ryhma in e.get("t", [])):
         return False
@@ -320,24 +348,36 @@ for q in K:
     pop = [max(pyorista(r["pop"]), 1e-6) for r in sopivat]
     q["al"] = alfa(pop)
     q["z"] = sum(p ** q["al"] for p in pop)
-    jarj = sorted(zip(pop, sopivat), key=lambda x: -x[0])[:30]
-    q["top"] = [[r["id"], r["nimi"], round(p ** q["al"] / q["z"], 6)] for p, r in jarj]
     kaytetyt.add(q["l"])
     ulos_k.append(q)
     print(f"{q['p']} {q['id']:42} {len(sopivat):5}  " + ", ".join(r["nimi"] for r in sopivat[:4]))
 
-# Palat: jokainen alias omalle rivilleen palaan, jonka nimi on aliaksen kaksi
-# ensimmäistä merkkiä (the-sana pois). Rivi: [alias, id, nimi, suosio, tagit].
+# Isot listat paloina: jokainen alias omalle rivilleen palaan, jonka nimi on
+# aliaksen kaksi ensimmäistä merkkiä (the-sana pois). Pienet listat yhtenä
+# tiedostona, koska Workerin tiedostomäärä on rajattu (20 000).
+# Rivi: [alias, id, nimi, suosio, tagit].
+JAA_YLI = 1500
 palat = 0
-for lid in kaytetyt:
+jaetut = []
+for lid in sorted(kaytetyt):
+    rivit_kaikki = []
+    for r in LISTAT[lid]:
+        for a in sorted({re.sub(r"^the ", "", x) for x in [nrm(r["nimi"]), *r["al"]]} - {""}):
+            rivit_kaikki.append([a, r["id"], r["nimi"], pyorista(r["pop"]), " ".join(r["tagit"])])
+    if len(LISTAT[lid]) <= JAA_YLI:
+        (ULOS / f"{lid}.json").write_text(json.dumps(rivit_kaikki, ensure_ascii=False, separators=(",", ":")))
+        palat += 1
+        continue
+    jaetut.append(lid)
     (ULOS / lid).mkdir()
     jako = defaultdict(list)
-    for r in LISTAT[lid]:
-        for a in {re.sub(r"^the ", "", x) for x in [nrm(r["nimi"]), *r["al"]]} - {""}:
-            jako[pala(a)].append([a, r["id"], r["nimi"], pyorista(r["pop"]), " ".join(r["tagit"])])
+    for r in rivit_kaikki:
+        jako[pala(r[0])].append(r)
     for avain, rivit in jako.items():
         (ULOS / lid / f"{avain}.json").write_text(json.dumps(rivit, ensure_ascii=False, separators=(",", ":")))
         palat += 1
-(ULOS / "kysymykset.json").write_text(json.dumps({"kysymykset": ulos_k}, ensure_ascii=False, separators=(",", ":")))
+(ULOS / "kysymykset.json").write_text(json.dumps({"kysymykset": ulos_k, "jaetut": jaetut}, ensure_ascii=False, separators=(",", ":")))
 koko = sum(p.stat().st_size for p in ULOS.rglob("*.json"))
-print(len(ulos_k), "kysymystä,", len(kaytetyt), "listaa,", palat, "palaa,", koko // 1024, "kt")
+maarat = {p: sum(1 for q in ulos_k if q["p"] == p) for p in PAIKAT}
+print(len(ulos_k), "kysymystä,", len(kaytetyt), "listaa,", palat, "tiedostoa,", koko // 1024, "kt;", maarat)
+assert palat < 19000, "liikaa tiedostoja Workerille"

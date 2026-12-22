@@ -7,9 +7,9 @@
  * takaisin vain tiedon, kelpasiko se, ja pisteet. Muiden vastauksia ei
  * näytetä koskaan.
  *
- * Listat on pilkottu paloihin vastauksen kahden ensimmäisen kirjaimen
+ * Isot listat on pilkottu paloihin vastauksen kahden ensimmäisen kirjaimen
  * mukaan (scripts/harvinainen/tee_peli.py), joten tarkistus lukee vain
- * yhden pienen palan. Kirjoitusvirhe kahdessa ensimmäisessä kirjaimessa
+ * yhden pienen palan; pienet listat ovat yhtenä tiedostona. Kirjoitusvirhe kahdessa ensimmäisessä kirjaimessa
  * jää siksi tunnistamatta; muualla sallitaan 1-2 virhettä, kun nimessä on
  * vähintään seitsemän merkkiä.
  *
@@ -19,7 +19,9 @@
  * saman.
  */
 
-export const PAIVASSA = 7;
+/* Päivän seitsemän kysymystä tulevat näistä paikoista, yksi kustakin. */
+export const PAIKAT = ["suomi", "maailma", "biisit", "lajit", "klassinen", "tapahtumat", "kirjain"];
+export const PAIVASSA = PAIKAT.length;
 export const K = 30;
 const ALKU = Date.UTC(2026, 11, 22);   // päivä 0
 
@@ -34,6 +36,12 @@ const ilmanThe = (s) => s.replace(/^the /, "");
  * Sama kuin tee_peli.py:n pala(). */
 export function pala(alias) {
   return (ilmanThe(alias) + "__").slice(0, 2).replace(/ /g, "_");
+}
+
+/* Tiedosto, josta vastaus etsitään: pala isoille listoille, koko lista
+ * pienille. jaetut: kysymykset.json:n lista pilkotuista listoista. */
+export function listaTiedosto(lista, jaetut, normalisoitu) {
+  return jaetut.includes(lista) ? `${lista}/${pala(normalisoitu)}.json` : `${lista}.json`;
 }
 
 function hashString(str) {
@@ -81,7 +89,7 @@ export function paivaKelpaa(p, nyt = Date.now()) {
 export function paivanKysymykset(kysymykset, pvm) {
   const paiva = paivaNumero(pvm);
   const out = [];
-  for (let p = 1; p <= PAIVASSA; p++) {
+  for (const p of PAIKAT) {
     const idt = kysymykset.filter((k) => k.p === p).map((k) => k.id).sort();
     if (!idt.length) continue;
     const jarj = sekoita(idt, hashString(`harvinaisin:${p}`));

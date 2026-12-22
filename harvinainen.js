@@ -247,6 +247,7 @@
       const v = tila.peli.vastaukset[i] || { ohi: true, pisteet: 0 };
       const t = v.ohi ? null : taso(v.pisteet);
       return `<li class="${t ? `h-t${t.t}` : ""}">
+        <span class="h-r-nro">${i + 1}</span>
         <p class="h-r-kysymys">${esc(k.k)}</p>
         <p class="h-r-vastaus"><span>${v.ohi ? "Ei vastausta" : esc(v.nimi)}</span><b>${v.pisteet} p</b></p>
         <p class="h-r-muut">${t ? t.nimi : "Aika loppui."}</p>
@@ -314,6 +315,8 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    // Alkuruudussa sama myymälä kuin kysymyksissä.
+    $("h-alkukuva").append(document.querySelector(".h-talo").cloneNode(true));
     $("h-aloita").addEventListener("click", () => { tila.nyt = tila.peli.vastaukset.length; aloitaKysymys(); });
     $("h-lomake").addEventListener("submit", (e) => { e.preventDefault(); yrita(); });
     $("h-ohita").addEventListener("click", ohita);

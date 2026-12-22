@@ -13,8 +13,8 @@
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sivut.css?v=4">
-  <link rel="stylesheet" href="harvinainen.css?v=12">
-  <script src="harvinainen.js?v=16" defer></script>
+  <link rel="stylesheet" href="harvinainen.css?v=13">
+  <script src="harvinainen.js?v=17" defer></script>
 </head>
 <body>
   <header class="s-yla">
@@ -28,6 +28,7 @@
     <p id="h-tulossa" class="h-lataus" hidden>Tulossa pian.</p>
 
     <section id="h-alku" hidden>
+      <div class="h-nakyma h-alkukuva" id="h-alkukuva" aria-hidden="true"></div>
       <h1 class="h-nimi">Harvinaisin</h1>
       <p class="h-ingressi">Päivän levyjahti: seitsemän musiikkikysymystä. Oikea vastaus ei riitä: mitä harvempi muu keksii saman, sitä syvemmältä levyhyllystä se löytyy ja sitä enemmän pisteitä saat.</p>
       <ol class="h-saannot">

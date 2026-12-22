@@ -13,7 +13,8 @@ body { background: var(--bg); color: var(--text); }
 .h-t1 { --tc: var(--t1); } .h-t2 { --tc: var(--t2); } .h-t3 { --tc: var(--t3); } .h-t4 { --tc: var(--t4); } .h-t5 { --tc: var(--t5); }
 
 /* Alku */
-.h-nimi { font-family: var(--display); font-size: clamp(44px, 12vw, 64px); line-height: 1; margin: 24px 0 16px; letter-spacing: -0.02em; }
+.h-nakyma.h-alkukuva { height: min(46vh, 380px); margin: -20px -16px 0; }
+.h-nimi { font-family: var(--display); font-size: clamp(44px, 12vw, 64px); line-height: 1; margin: 20px 0 14px; letter-spacing: -0.02em; }
 .h-ingressi { font-size: 19px; line-height: 1.45; margin: 0 0 28px; text-wrap: pretty; }
 .h-saannot { margin: 0 0 32px; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 14px; }
 .h-saannot li { counter-increment: s; position: relative; padding-left: 32px; color: var(--muted); text-wrap: pretty; }
@@ -174,8 +175,15 @@ body.h-pelissa .s-yla { display: none; }
 .h-kayra-viiva { fill: none; stroke: var(--t1); stroke-width: 2; vector-effect: non-scaling-stroke; }
 .h-kayra-oma { stroke: var(--text); stroke-width: 2; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
 .h-napit { margin-bottom: 24px; }
-.h-rivit { list-style: none; margin: 0 0 28px; padding: 0; display: grid; gap: 10px; }
-.h-rivit li { padding: 14px 16px; border-radius: 12px; background: var(--bg-lift); }
+.h-rivit { list-style: none; margin: 0 0 28px; padding: 0; }
+/* Rivit kuin levykaupan kuitti: numeroitu pikkukansi tason värissä. */
+.h-rivit li { position: relative; padding: 14px 0 14px 52px; border-top: 1px solid var(--line); }
+.h-rivit li:last-child { border-bottom: 1px solid var(--line); }
+.h-r-nro {
+  position: absolute; left: 0; top: 16px; width: 36px; height: 36px; border-radius: 3px;
+  display: grid; place-items: center; background: var(--tc, var(--line)); color: var(--ink);
+  font-family: var(--display); font-weight: 800; font-size: 16px; transform: rotate(-3deg);
+}
 .h-rivit p { margin: 0; }
 .h-r-kysymys { color: var(--muted); font-size: 15px; }
 .h-r-vastaus { display: flex; justify-content: space-between; gap: 12px; font-size: 18px; font-weight: 700; margin: 4px 0 4px !important; }

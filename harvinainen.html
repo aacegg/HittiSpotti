@@ -13,8 +13,8 @@
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sivut.css?v=4">
-  <link rel="stylesheet" href="harvinainen.css?v=1">
-  <script src="harvinainen.js?v=1" defer></script>
+  <link rel="stylesheet" href="harvinainen.css?v=3">
+  <script src="harvinainen.js?v=4" defer></script>
 </head>
 <body>
   <header class="s-yla">
@@ -28,39 +28,44 @@
     <p id="h-tulossa" class="h-lataus" hidden>Tulossa pian.</p>
 
     <section id="h-alku" hidden>
-      <h1>Harvinaisin</h1>
-      <p class="s-ingressi">Viisi tehtävää. Mitä harvinaisemman oikean vastauksen keksit,
-        sitä enemmän pisteitä saat.</p>
-      <ul class="h-saannot">
-        <li>Jokaiseen tehtävään on 30 sekuntia ja yksi vastaus.</li>
-        <li>Vastaus valitaan listasta, joten kirjoitusasulla ei ole väliä.</li>
-        <li>Pisteet: yleinen vastaus 10, yksi sadasta 100.</li>
-        <li>Samat tehtävät kaikille, uudet joka päivä.</li>
-      </ul>
+      <h1 class="h-nimi">Harvinaisin</h1>
+      <p class="h-ingressi">Kolme kysymystä. Oikea vastaus ei riitä: pisteet tulevat siitä, kuinka harva muu keksii saman.</p>
+      <ol class="h-saannot">
+        <li><b>Kirjoita vastaus itse.</b> Pienet kirjoitusvirheet eivät haittaa.</li>
+        <li><b>Yleisin vastaus</b> antaa 10 pistettä. Jos vain yksi sadasta keksii saman, saat 100.</li>
+        <li><b>Aikaa on 45 sekuntia</b> kysymystä kohti. Jos vastausta ei tunnisteta, voit yrittää uudestaan.</li>
+      </ol>
       <button type="button" class="h-nappi h-nappi-paa" id="h-aloita">Aloita</button>
     </section>
 
-    <section id="h-tehtava" hidden>
+    <section id="h-kysymys" class="h-kysymys" hidden>
       <div class="h-yla">
         <span id="h-edistys"></span>
         <span id="h-aika-teksti"></span>
       </div>
       <div class="h-aika"><i id="h-aika"></i></div>
-      <p class="h-ohje" id="h-ohje"></p>
       <h1 class="h-iso" id="h-iso"></h1>
-      <div id="h-lomake">
-        <input type="text" id="h-kentta" class="h-kentta" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
-        <ul class="h-ehdotukset" id="h-ehdotukset"></ul>
-        <button type="button" class="h-nappi" id="h-ohita">En keksi, ohita</button>
+      <form id="h-lomake" autocomplete="off">
+        <input type="text" id="h-kentta" class="h-kentta" placeholder="Kirjoita vastaus" aria-label="Vastaus"
+          autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" maxlength="60">
+        <button type="submit" class="h-nappi h-nappi-paa">Vastaa</button>
+        <p class="h-viesti" id="h-viesti" role="status" aria-live="polite"></p>
+        <button type="button" class="h-linkki" id="h-ohita">En keksi mitään</button>
+      </form>
+      <div id="h-paljastus" class="h-paljastus" hidden>
+        <p class="h-p-pisteet"><span id="h-p-pisteet">0</span> p</p>
+        <p class="h-p-vastaus" id="h-p-vastaus"></p>
+        <p class="h-p-osuus" id="h-p-osuus"></p>
+        <div class="h-palkit" id="h-p-palkit"></div>
+        <button type="button" class="h-nappi h-nappi-paa" id="h-seuraava">Seuraava kysymys</button>
       </div>
-      <div id="h-palaute" class="h-palaute" hidden></div>
     </section>
 
     <section id="h-tulos" hidden>
-      <h1>Päivän tulos</h1>
-      <p class="h-pisteet" id="h-pisteet"></p>
-      <p class="h-tarkentuu" id="h-tarkentuu">Pisteet tarkentuvat päivän mittaan, kun vastauksia tulee lisää. Katso tilanne illalla uudestaan.</p>
+      <p class="h-tulos-otsikko">Päivän tulos</p>
+      <p class="h-pisteet"><span id="h-pisteet"></span> <small id="h-maksimi"></small></p>
       <ol class="h-rivit" id="h-rivit"></ol>
+      <p class="h-tarkentuu">Pisteet lukittuivat vastatessa. Prosentit elävät, kun muut pelaavat. Uudet kysymykset huomenna.</p>
       <button type="button" class="h-nappi h-nappi-paa" id="h-jaa">Jaa tulos</button>
     </section>
   </main>

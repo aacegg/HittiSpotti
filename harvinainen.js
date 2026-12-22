@@ -1,39 +1,36 @@
-/* Harvinaisin: päivän musiikkitehtävät, joissa pisteet tulevat vastauksen
- * harvinaisuudesta. Kokeiluversio omalla sivullaan (harvinainen.html), jotta
- * se ei koske pääpeliin ennen kuin pisteytys on todettu toimivaksi.
+/* Harvinaisin: kolme kysymystä päivässä. Pelaaja kirjoittaa vastauksen
+ * itse, ja pisteet tulevat siitä, kuinka harva muu keksii saman.
  *
- * Päivän tehtävät arvotaan pelkästä päivämäärästä samoin kuin päivän
- * biisit, joten kaikilla on samat tehtävät ilman palvelinta. Vastaus
- * valitaan hakulistasta, joten kirjoitusasu ei ratkaise. Oikeellisuus
- * tarkistetaan katalogista ja ArtistiSpotin artistitiedoista.
+ * Kysymykset ja hyväksytyt vastaukset ovat harvinainen.json:ssa
+ * (scripts/harvinainen/pankki.py). Jokaisella vastauksella on ennuste:
+ * arvio siitä, kuinka suuri osa pelaajista vastaisi niin. Ennuste tulee
+ * Wikipedian katselukerroista, iTunesin suosiojärjestyksestä tai
+ * HittiSpotin tunnistustilastoista.
  *
- * Harvinaisuus: palvelin laskee montako pelaajaa antoi minkäkin vastauksen
- * (palvelin/index.js, /harvinainen). Aamulla pelaajia on vähän, joten
- * jokaisella vastauksella on lisäksi ennakkopaino: biisin vaikeustaso ja
- * hittimerkintä, artistin biisien määrä katalogissa. Paino vastaa K:ta
- * pelaajaa ja hukkuu sitä mukaa kun oikeita vastauksia tulee. Pisteet siis
- * tarkentuvat päivän mittaan, ja sivu kertoo sen.
+ * Harvinaisuus = (oikeat vastaukset + K * ennuste) / (kaikki + K).
+ * Alussa ennuste ratkaisee, ja oikeat vastaukset ottavat vallan sitä mukaa
+ * kuin niitä kertyy. Määrät ovat kysymyskohtaisia kaikkien päivien yli
+ * (palvelin/index.js, /harvinainen), joten kysymyksen tullessa uudestaan
+ * pohjana ovat kaikki aiemmat vastaukset.
+ *
+ * Pisteet lukittuvat vastaushetkellä. Tulosnäkymän prosentit päivittyvät,
+ * kun muut pelaavat, mutta jo saadut pisteet eivät muutu.
+ *
+ * Vastaus tunnistetaan kirjoitusvirheistä huolimatta. Jos sitä ei
+ * tunnisteta, pelaaja voi yrittää uudestaan, ja teksti tallentuu
+ * palvelimelle, jotta puuttuvat vastaukset voi lisätä listoille.
  */
 (() => {
   "use strict";
 
   const PALVELIN = "https://hittispotti-tilastot.hittispotti.workers.dev";
-  const TEHTAVIA = 5;
-  const AIKA = 30;            // sekuntia tehtävää kohti
-  const K = 20;               // ennakkopainon paino pelaajina
+  const PAIVASSA = 3;
+  const AIKA = 45;            // sekuntia kysymystä kohti
+  const K = 30;               // ennusteen paino pelaajina
   const ALKU = Date.UTC(2026, 11, 22);   // päivä 0
-  const STORE = "hittispotti:harv:";
+  const STORE = "hittispotti:harv2:";
 
-  /* Pisteportaat: osuus pelaajista jotka antoivat saman vastauksen. */
-  const PORTAAT = [
-    [0.25, 10, "Yleinen"],
-    [0.10, 25, "Tuttu"],
-    [0.04, 50, "Harvinainen"],
-    [0.01, 75, "Tosi harvinainen"],
-    [0, 100, "Yksi sadasta"],
-  ];
-
-  // ---------- Apufunktiot (samat kuin app.js:ssä) ----------
+  // ---------- Apufunktiot ----------
   function hashString(str) {
     let h = 2166136261 >>> 0;
     for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
@@ -58,11 +55,12 @@
     }
     return out;
   }
+  /* Sama normalisointi kuin pankki.py:n nrm(): pienet kirjaimet, ei
+   * tarkkeita, vain kirjaimet ja numerot. & on "ja". */
   function normalize(s) {
     return String(s).toLowerCase()
-      .replace(/ä/g, "a").replace(/ö/g, "o").replace(/å/g, "a")
       .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-      .replace(/&/g, " ja ").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+      .replace(/&/g, " ja ").replace(/[^a-z0-9]+/g, " ").trim();
   }
   const pad = (n) => String(n).padStart(2, "0");
   const paivaAvain = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -71,123 +69,101 @@
     return Math.round((Date.UTC(y, m - 1, d) - ALKU) / 86400000);
   };
 
-  /* Biisin esittäjät: "A & B feat. C" -> [A, B, C]. Tehtävä "Nimeä biisi
-   * tältä artistilta" hyväksyy myös yhteisbiisit ja vierailut, myös kun
-   * vierailija on nimessä: "Nelostie (feat. Juha Tapio)". */
-  function esittajat(artist, title = "") {
-    const vieras = (/\((?:feat\.?|ft\.?|featuring)\s+([^)]+)\)/i.exec(title) || [])[1] || "";
-    return [artist, vieras].filter(Boolean).join(" & ")
-      .split(/\s+(?:&|feat\.?|ft\.?|ja|x)\s+|,\s+/i).map((s) => s.trim()).filter(Boolean);
-  }
-
-  const GENRE_PIENI = { Pop: "pop", Rap: "rap", Rock: "rock", Iskelmä: "iskelmä", Metalli: "metalli",
-    Elektroninen: "elektroninen", Reggae: "reggae", Muu: "muu" };
-  const SONG_PAINO = { 1: 8, 2: 4, 3: 2, 4: 1, 5: 0.5 };
-
-  // ---------- Tehtävät ----------
-  /* Rakentaa tehtävätyypit ehdokkaineen. Jokainen ehdokas on
-   * { iso, ohje, tyyppi: "biisi"|"artisti", kelpaa: Set(id) }.
-   * Vain ehdokkaat, joilla on tarpeeksi oikeita vastauksia: kun oikeita
-   * on vähän, kaikki keksivät samat eikä harvinaisuutta synny. */
-  function teeTyypit(kat, artistit) {
-    const biisit = kat.filter((s) => s.id && s.artist && s.title && s.year);
-    const tyypit = [];
-
-    // 1. Artistin biisit
-    const artistinBiisit = new Map();
-    for (const s of biisit) for (const a of esittajat(s.artist, s.title)) {
-      if (!artistinBiisit.has(a)) artistinBiisit.set(a, new Set());
-      artistinBiisit.get(a).add(String(s.id));
-    }
-    tyypit.push([...artistinBiisit].filter(([, v]) => v.size >= 8).sort(([a], [b]) => (a < b ? -1 : 1))
-      .map(([a, v]) => ({ iso: a, ohje: "Nimeä biisi tältä artistilta", tyyppi: "biisi", kelpaa: v })));
-
-    // 2. Vuoden biisit
-    const vuodet = new Map();
-    for (const s of biisit) {
-      if (!vuodet.has(s.year)) vuodet.set(s.year, new Set());
-      vuodet.get(s.year).add(String(s.id));
-    }
-    tyypit.push([...vuodet].filter(([, v]) => v.size >= 20).sort(([a], [b]) => a - b)
-      .map(([y, v]) => ({ iso: String(y), ohje: "Nimeä biisi tältä vuodelta", tyyppi: "biisi", kelpaa: v })));
-
-    // 3. Vuosikymmenen tyylilaji
-    const kymmen = new Map();
-    for (const s of biisit) {
-      if (!s.g || !GENRE_PIENI[s.g] || s.g === "Muu") continue;
-      const k = `${Math.floor(s.year / 10) * 10}|${s.g}`;
-      if (!kymmen.has(k)) kymmen.set(k, new Set());
-      kymmen.get(k).add(String(s.id));
-    }
-    tyypit.push([...kymmen].filter(([, v]) => v.size >= 25).sort(([a], [b]) => (a < b ? -1 : 1))
-      .map(([k, v]) => {
-        const [d, g] = k.split("|");
-        return { iso: `${d}-luvun ${GENRE_PIENI[g]}`, ohje: "Nimeä biisi", tyyppi: "biisi", kelpaa: v };
-      }));
-
-    // 4. Maakunnan artistit
-    const maakunnat = new Map();
-    for (const a of artistit) {
-      if (!a.a || a.a === "Ulkomaat") continue;
-      if (!maakunnat.has(a.a)) maakunnat.set(a.a, new Set());
-      maakunnat.get(a.a).add(a.id);
-    }
-    tyypit.push([...maakunnat].filter(([, v]) => v.size >= 6).sort(([a], [b]) => (a < b ? -1 : 1))
-      .map(([m, v]) => ({ iso: m, ohje: "Nimeä artisti tästä maakunnasta", tyyppi: "artisti", kelpaa: v })));
-
-    // 5. Debyytin vuosikymmen ja kokoonpano
-    const debyytit = new Map();
-    for (const a of artistit) {
-      if (!a.v) continue;
-      const laji = a.j > 1 ? "yhtye" : a.s === "Nainen" ? "naisartisti" : a.s === "Mies" ? "miesartisti" : null;
-      if (!laji) continue;
-      const k = `${Math.floor(a.v / 10) * 10}|${laji}`;
-      if (!debyytit.has(k)) debyytit.set(k, new Set());
-      debyytit.get(k).add(a.id);
-    }
-    tyypit.push([...debyytit].filter(([, v]) => v.size >= 6).sort(([a], [b]) => (a < b ? -1 : 1))
-      .map(([k, v]) => {
-        const [d, laji] = k.split("|");
-        return { iso: `${d}-luvulla debytoinut ${laji}`, ohje: "Nimeä artisti", tyyppi: "artisti", kelpaa: v };
-      }));
-
-    return tyypit;
-  }
-
-  /* Päivän tehtävät: yksi jokaisesta tyypistä. Ehdokkaat käydään läpi
-   * sekoitetussa järjestyksessä kierros kerrallaan, joten sama tehtävä
-   * toistuu vasta kun tyypin kaikki ehdokkaat on nähty. */
-  function paivanTehtavat(tyypit, pvm) {
-    const paiva = paivaNumero(pvm);
-    return tyypit.slice(0, TEHTAVIA).map((ehdokkaat, t) => {
-      const n = ehdokkaat.length;
-      const kierros = Math.floor(paiva / n);
-      const jarj = sekoita(ehdokkaat, hashString(`harvinainen:${t}:${kierros}`));
-      return jarj[((paiva % n) + n) % n];
+  // ---------- Kysymykset ----------
+  /* Valmistelee kysymyksen tunnistusta varten: aliakset hakemistoon,
+   * ensimmäinen (suosituin) vastaus voittaa, jos sama alias on usealla. */
+  function valmistele(k) {
+    const vastaukset = k.v.map(([id, nimi, ennuste, al]) => ({ id, nimi, ennuste }));
+    const hakemisto = new Map();
+    const lisaa = (alias, v) => {
+      if (!alias) return;
+      if (!hakemisto.has(alias)) hakemisto.set(alias, v);
+      const ilmanThe = alias.replace(/^the /, "");
+      if (!hakemisto.has(ilmanThe)) hakemisto.set(ilmanThe, v);
+    };
+    k.v.forEach(([, nimi, , al], i) => {
+      lisaa(normalize(nimi), vastaukset[i]);
+      for (const a of String(al || "").split("|")) lisaa(normalize(a), vastaukset[i]);
     });
+    return { id: k.id, teksti: k.k, vastaukset, hakemisto, aliakset: [...hakemisto.keys()] };
+  }
+
+  /* Päivän kysymykset: kaikki kysymykset kiinteässä sekoitetussa
+   * järjestyksessä, kolme päivässä, ja alusta uudestaan kun lista loppuu.
+   * Sama kysymys tulee siis uudestaan vasta kun kaikki muut on nähty.
+   * Kysymysmäärä ei ole kolmella jaollinen, joten samat kolme eivät tule
+   * joka kierroksella samana päivänä. */
+  function paivanKysymykset(kysymykset, pvm) {
+    const jarjestys = sekoita(kysymykset.map((k) => k.id).sort(), hashString("harvinaisin"));
+    const n = jarjestys.length;
+    const alku = paivaNumero(pvm) * PAIVASSA;
+    const idt = [];
+    for (let i = 0; i < Math.min(PAIVASSA, n); i++) idt.push(jarjestys[(((alku + i) % n) + n) % n]);
+    return idt.map((id) => kysymykset.find((k) => k.id === id));
+  }
+
+  // ---------- Tunnistus ----------
+  /* Editointietäisyys (vierekkäinen vaihto lasketaan yhdeksi virheeksi). */
+  function etaisyys(a, b, raja) {
+    if (Math.abs(a.length - b.length) > raja) return raja + 1;
+    const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+    for (let j = 1; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) {
+      let rivinMin = Infinity;
+      for (let j = 1; j <= b.length; j++) {
+        const c = a[i - 1] === b[j - 1] ? 0 : 1;
+        d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+        rivinMin = Math.min(rivinMin, d[i][j]);
+      }
+      if (rivinMin > raja) return raja + 1;
+    }
+    return d[a.length][b.length];
+  }
+  const sallittu = (pituus) => (pituus <= 4 ? 0 : pituus <= 8 ? 1 : 2);
+
+  /* Palauttaa vastauksen tai null. Järjestys: täsmälleen sama, kirjoitus-
+   * virhe, alku ("kaikki häipyy" = "Kaikki häipyy, on vain nyt"), kun alku
+   * on tarpeeksi pitkä ja sopii vain yhteen vastaukseen. */
+  function tunnista(kysymys, teksti) {
+    let t = normalize(teksti);
+    if (!t) return null;
+    const suora = kysymys.hakemisto.get(t) || kysymys.hakemisto.get(t.replace(/^the /, ""));
+    if (suora) return suora;
+    let paras = null, parasD = Infinity;
+    for (const a of kysymys.aliakset) {
+      const raja = Math.min(sallittu(t.length), sallittu(a.length));
+      if (!raja) continue;
+      const d = etaisyys(t, a, raja);
+      const v = kysymys.hakemisto.get(a);
+      if (d <= raja && (d < parasD || (d === parasD && v.ennuste > paras.ennuste))) { paras = v; parasD = d; }
+    }
+    if (paras) return paras;
+    if (t.length >= 6) {
+      const alut = new Set();
+      for (const a of kysymys.aliakset) if (a.startsWith(t + " ")) alut.add(kysymys.hakemisto.get(a));
+      if (alut.size === 1) return [...alut][0];
+    }
+    return null;
   }
 
   // ---------- Pisteet ----------
-  function ennakko(tehtava, painot) {
-    let summa = 0;
-    for (const id of tehtava.kelpaa) summa += painot.get(id) || 1;
-    return (id) => (painot.get(id) || 1) / summa;
+  /* Osuus muista pelaajista, jotka antavat saman vastauksen. maarat:
+   * { vastausId: n } palvelimelta. Pelaajan omaa vastausta ei lasketa:
+   * pisteet kertovat, kuinka moni muu keksi saman. */
+  function osuus(v, maarat) {
+    const m = maarat || {};
+    const kaikki = Object.values(m).reduce((a, b) => a + b, 0);
+    return ((m[v.id] || 0) + K * v.ennuste) / (kaikki + K);
   }
 
-  /* Osuus pelaajista, joka antoi saman vastauksen. maarat: { vastaus: n }
-   * palvelimelta, oma vastaus mukana. */
-  function osuus(id, maarat, ennakkoOsuus) {
-    const kaikki = Object.values(maarat || {}).reduce((a, b) => a + b, 0);
-    const oma = (maarat && maarat[id]) || 0;
-    return (oma + K * ennakkoOsuus) / (kaikki + K);
+  /* Oikea vastaus antaa aina vähintään 10 p. 20 % vastaajista = 12 p, ja
+   * jokainen puolitus tuo 20 p lisää: 1 % = 98 p, harvempi 100 p. */
+  function pisteet(o) {
+    return Math.max(10, Math.min(100, Math.round(20 * Math.log2(0.3 / o))));
   }
 
-  function porras(o) {
-    for (const [raja, pisteet, nimi] of PORTAAT) if (o >= raja) return { pisteet, nimi };
-    return { pisteet: PORTAAT.at(-1)[1], nimi: PORTAAT.at(-1)[2] };
-  }
-
-  const ydin = { teeTyypit, paivanTehtavat, osuus, porras, ennakko, esittajat, normalize, PORTAAT, TEHTAVIA, K };
+  const ydin = { valmistele, paivanKysymykset, tunnista, etaisyys, osuus, pisteet, normalize, PAIVASSA, K };
   if (typeof module !== "undefined") { module.exports = ydin; return; }
   if (typeof document === "undefined") return;
 
@@ -203,188 +179,191 @@
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const pros = (o) => (o < 0.01 ? "alle 1 %" : `${Math.round(o * 100)} %`);
 
-  const tila = { pvm: paivaAvain(), tehtavat: [], vastaukset: [], nyt: 0, ajastin: 0, loppuu: 0,
-    biisit: [], artistit: [], painot: new Map(), nimet: new Map(), maarat: {}, valittu: null };
+  const tila = { pvm: paivaAvain(), kysymykset: [], peli: null, nyt: 0, ajastin: 0, loppuu: 0, maarat: {} };
 
   async function haeMaarat() {
     if (PAIKALLINEN) return {};
     try {
-      const r = await fetch(`${PALVELIN}/harvinainen?p=${tila.pvm}`);
-      return r.ok ? (await r.json()).t || {} : {};
+      const k = tila.kysymykset.map((x) => x.id).join(",");
+      const r = await fetch(`${PALVELIN}/harvinainen?k=${encodeURIComponent(k)}`);
+      return r.ok ? (await r.json()).m || {} : {};
     } catch { return {}; }
   }
 
   async function laheta() {
-    if (PAIKALLINEN || store.get(`lahetetty:${tila.pvm}`, false)) return;
-    const v = tila.vastaukset.map((x, i) => (x && x.oikein ? [i, x.id] : null)).filter(Boolean);
-    if (!v.length) { store.set(`lahetetty:${tila.pvm}`, true); return; }
+    const p = tila.peli;
+    if (PAIKALLINEN || p.lahetetty) return;
+    const v = p.vastaukset.map((x, i) => (x && x.id ? [tila.kysymykset[i].id, x.id] : null)).filter(Boolean);
+    const t = p.tuntemattomat.slice(0, 15);
+    if (!v.length && !t.length) { p.lahetetty = true; tallenna(); return; }
     try {
       const r = await fetch(`${PALVELIN}/harvinainen`, {
-        method: "POST", body: JSON.stringify({ p: tila.pvm, v }), headers: { "content-type": "text/plain" },
+        method: "POST", body: JSON.stringify({ p: tila.pvm, v, t }), headers: { "content-type": "text/plain" },
       });
-      if (r.ok) store.set(`lahetetty:${tila.pvm}`, true);
+      if (r.ok) { p.lahetetty = true; tallenna(); }
     } catch { /* yritetään seuraavalla avauksella */ }
   }
 
-  async function lataa() {
-    const [kat, artistit] = await Promise.all([
-      fetch(`katalogi.json?k=${versio}`).then((r) => r.json()),
-      fetch(`artistit.json?k=${versio}`).then((r) => r.json()),
-    ]);
-    tila.biisit = kat.filter((s) => s.id && s.artist && s.title)
-      .map((s) => ({ id: String(s.id), nimi: `${s.artist} – ${s.title}`,
-        sanat: normalize(`${s.artist} ${s.title}`).split(" "), artistiSanat: normalize(s.artist).split(" ") }));
-    tila.artistit = artistit.map((a) => ({ id: a.id, nimi: a.n, sanat: normalize(a.n).split(" "), artistiSanat: normalize(a.n).split(" ") }));
-    for (const s of kat) tila.painot.set(String(s.id), (SONG_PAINO[s.tier] || 1) * (s.h ? 2 : 1));
-    const maara = new Map();
-    for (const s of kat) for (const a of esittajat(s.artist)) maara.set(normalize(a), (maara.get(normalize(a)) || 0) + 1);
-    for (const a of artistit) tila.painot.set(a.id, 1 + (maara.get(normalize(a.n)) || 0));
-    for (const x of tila.biisit.concat(tila.artistit)) tila.nimet.set(x.id, x.nimi);
-    tila.tehtavat = paivanTehtavat(teeTyypit(kat, artistit), tila.pvm);
-  }
+  const tallenna = () => store.set(tila.pvm, tila.peli);
 
   function nayta(nakyma) {
-    for (const n of ["alku", "tehtava", "tulos"]) $(`h-${n}`).hidden = n !== nakyma;
+    for (const n of ["alku", "kysymys", "tulos"]) $(`h-${n}`).hidden = n !== nakyma;
+    window.scrollTo(0, 0);
   }
 
-  // Tehtävä
-  function aloitaTehtava() {
-    const t = tila.tehtavat[tila.nyt];
-    $("h-edistys").textContent = `Tehtävä ${tila.nyt + 1}/${tila.tehtavat.length}`;
-    $("h-iso").textContent = t.iso;
-    $("h-ohje").textContent = t.ohje;
+  // Kysymys
+  function aloitaKysymys() {
+    const k = tila.kysymykset[tila.nyt];
+    $("h-edistys").textContent = `${tila.nyt + 1}/${tila.kysymykset.length}`;
+    $("h-iso").textContent = k.teksti;
     $("h-kentta").value = "";
-    $("h-kentta").placeholder = t.tyyppi === "biisi" ? "Artisti tai biisi" : "Artistin nimi";
-    $("h-palaute").hidden = true;
+    $("h-viesti").textContent = "";
     $("h-lomake").hidden = false;
-    tila.valittu = null;
-    piirraEhdotukset();
-    nayta("tehtava");
+    $("h-paljastus").hidden = true;
+    $("h-kysymys").classList.remove("h-vastattu");
+    nayta("kysymys");
     $("h-kentta").focus();
     tila.loppuu = Date.now() + AIKA * 1000;
     clearInterval(tila.ajastin);
-    tila.ajastin = setInterval(tikitys, 100);
+    tila.ajastin = setInterval(tikitys, 200);
     tikitys();
   }
 
   function tikitys() {
     const jaljella = Math.max(0, tila.loppuu - Date.now());
-    $("h-aika").style.width = `${(jaljella / (AIKA * 1000)) * 100}%`;
+    $("h-aika").style.transform = `scaleX(${jaljella / (AIKA * 1000)})`;
     $("h-aika-teksti").textContent = `${Math.ceil(jaljella / 1000)} s`;
-    if (!jaljella) vastaa(null);
+    $("h-aika-teksti").classList.toggle("h-kiire", jaljella < 10000);
+    if (!jaljella) lukitse(null);
   }
 
-  function piirraEhdotukset() {
-    const t = tila.tehtavat[tila.nyt];
-    const haku = normalize($("h-kentta").value);
-    const lista = $("h-ehdotukset");
-    if (haku.length < 2) { lista.innerHTML = ""; return; }
-    const sanat = haku.split(" ");
-    const joukko = t.tyyppi === "biisi" ? tila.biisit : tila.artistit;
-    // Jokainen kirjoitettu sana osuu jonkin sanan alkuun: "j k" löytää
-    // J. Karjalaisen eikä kaikkea missä on j- ja k-kirjain.
-    // Artistin nimeen osuvat ensin: "j k" on J. Karjalainen eikä
-    // Haloo Helsinki! – Vapaus käteen jää.
-    const osuu = (lista) => sanat.every((w) => lista.some((y) => y.startsWith(w)));
-    const kaikki = joukko.filter((x) => osuu(x.sanat));
-    const osumat = kaikki.filter((x) => osuu(x.artistiSanat)).concat(kaikki.filter((x) => !osuu(x.artistiSanat))).slice(0, 8);
-    lista.innerHTML = osumat.length
-      ? osumat.map((x) => `<li><button type="button" data-id="${esc(x.id)}">${esc(x.nimi)}</button></li>`).join("")
-      : `<li class="h-tyhja">Ei osumia</li>`;
+  function yrita() {
+    const teksti = $("h-kentta").value.trim();
+    if (!teksti) return;
+    const k = tila.kysymykset[tila.nyt];
+    const v = tunnista(k, teksti);
+    if (v) { lukitse(v); return; }
+    const t = [k.id, teksti.slice(0, 60)];
+    if (!tila.peli.tuntemattomat.some((x) => x[0] === t[0] && normalize(x[1]) === normalize(t[1]))) {
+      tila.peli.tuntemattomat.push(t);
+      tallenna();
+    }
+    $("h-viesti").textContent = `Emme tunnista vastausta "${teksti}". Tarkista kirjoitusasu tai keksi toinen.`;
+    $("h-kentta").select();
   }
 
-  function vastaa(id) {
+  function lukitse(v) {
     if ($("h-lomake").hidden) return;
     clearInterval(tila.ajastin);
-    const t = tila.tehtavat[tila.nyt];
-    const oikein = !!id && t.kelpaa.has(id);
-    tila.vastaukset[tila.nyt] = id ? { id, oikein } : null;
-    store.set(tila.pvm, tila.vastaukset);
+    const k = tila.kysymykset[tila.nyt];
+    const m = tila.maarat[k.id] || {};
+    const tulos = v ? { id: v.id, nimi: v.nimi, osuus: osuus(v, m), pisteet: pisteet(osuus(v, m)) } : { ohi: true, pisteet: 0 };
+    tila.peli.vastaukset[tila.nyt] = tulos;
+    tallenna();
     $("h-lomake").hidden = true;
-    $("h-ehdotukset").innerHTML = "";
-    const p = $("h-palaute");
+    paljasta(k, tulos, m);
+  }
+
+  /* Paljastus: pisteet, oma osuus ja yleisimmät vastaukset palkkeina. */
+  function paljasta(k, tulos, m) {
+    const p = $("h-paljastus");
     p.hidden = false;
-    if (oikein) {
-      const o = osuus(id, (tila.maarat[tila.nyt] || {}), ennakko(t, tila.painot)(id));
-      const { pisteet, nimi } = porras(o);
-      p.innerHTML = `<p class="h-p-otsikko">${esc(nimi)}, ${pisteet} p</p>
-        <p>${esc(tila.nimet.get(id))}</p>`;
-    } else {
-      p.innerHTML = `<p class="h-p-otsikko">${id ? "Ei kelpaa" : "Aika loppui"}, 0 p</p>
-        ${id ? `<p>${esc(tila.nimet.get(id))} ei sovi tähän.</p>` : ""}`;
-    }
-    const viimeinen = tila.nyt === tila.tehtavat.length - 1;
-    p.insertAdjacentHTML("beforeend",
-      `<button type="button" class="h-nappi h-nappi-paa" id="h-seuraava">${viimeinen ? "Katso tulos" : "Seuraava"}</button>`);
-    $("h-seuraava").addEventListener("click", () => {
-      if (viimeinen) naytaTulos(); else { tila.nyt++; aloitaTehtava(); }
-    });
+    $("h-kysymys").classList.add("h-vastattu");
+    $("h-p-pisteet").textContent = "0";
+    $("h-p-vastaus").textContent = tulos.ohi ? "Ei vastausta" : tulos.nimi;
+    $("h-p-osuus").textContent = tulos.ohi ? "Aika loppui."
+      : tulos.osuus >= 0.2 ? `Yleinen vastaus: noin ${pros(tulos.osuus)} vastaa samoin.`
+        : tulos.osuus >= 0.05 ? `Noin ${pros(tulos.osuus)} vastaa samoin.`
+          : `Harvinainen! ${tulos.osuus < 0.01 ? "Alle 1 %" : `Vain ${pros(tulos.osuus)}`} vastaa samoin.`;
+    $("h-p-palkit").innerHTML = palkit(k, m, tulos.id);
+    laskuri($("h-p-pisteet"), tulos.pisteet);
+    const viimeinen = tila.nyt === tila.kysymykset.length - 1;
+    $("h-seuraava").textContent = viimeinen ? "Katso tulos" : "Seuraava kysymys";
     $("h-seuraava").focus();
+  }
+
+  function palkit(k, m, omaId) {
+    const rivit = k.vastaukset.map((v) => ({ v, o: osuus(v, m) })).sort((a, b) => b.o - a.o);
+    const nayta = rivit.slice(0, 5);
+    const oma = rivit.find((r) => r.v.id === omaId);
+    if (oma && !nayta.includes(oma)) nayta.push(oma);
+    const max = rivit[0].o;
+    return `<p class="h-palkit-otsikko">Yleisimmät vastaukset</p>` + nayta.map((r) => `
+      <div class="h-palkki${r.v.id === omaId ? " h-oma" : ""}">
+        <span class="h-palkki-nimi">${esc(r.v.nimi)}</span>
+        <span class="h-palkki-pros">${pros(r.o)}</span>
+        <i style="transform:scaleX(${(r.o / max).toFixed(3)})"></i>
+      </div>`).join("");
+  }
+
+  function laskuri(el, loppu) {
+    const alku = performance.now();
+    const kesto = 600 + loppu * 6;
+    const askel = (nyt) => {
+      const t = Math.min(1, (nyt - alku) / kesto);
+      el.textContent = String(Math.round(loppu * (1 - Math.pow(1 - t, 3))));
+      if (t < 1) requestAnimationFrame(askel);
+    };
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) el.textContent = String(loppu);
+    else requestAnimationFrame(askel);
+  }
+
+  function seuraava() {
+    if (tila.nyt < tila.kysymykset.length - 1) { tila.nyt++; aloitaKysymys(); } else naytaTulos();
   }
 
   // Tulos
   async function naytaTulos() {
     nayta("tulos");
+    const yht = tila.peli.vastaukset.reduce((a, v) => a + ((v && v.pisteet) || 0), 0);
+    $("h-pisteet").textContent = `${yht}`;
+    $("h-maksimi").textContent = `/ ${tila.kysymykset.length * 100} pistettä`;
+    piirraRivit(tila.maarat);
     await laheta();
-    const maarat = await haeMaarat();
-    let yht = 0;
-    const rivit = tila.tehtavat.map((t, i) => {
-      const v = tila.vastaukset[i];
-      const m = maarat[i] || {};
-      const pelaajia = Object.values(m).reduce((a, b) => a + b, 0);
-      const ennakkoOsuus = ennakko(t, tila.painot);
-      let tulos = "0 p";
-      if (v && v.oikein) {
-        const o = osuus(v.id, m, ennakkoOsuus(v.id));
-        const { pisteet, nimi } = porras(o);
-        yht += pisteet;
-        tulos = `${nimi}, ${pisteet} p`;
-      }
-      const yleisimmat = Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, 3)
-        .map(([id, n]) => `${esc(tila.nimet.get(id) || id)} (${pros(n / pelaajia)})`).join(", ");
-      return `<li><p class="h-r-tehtava">${esc(t.iso)}</p>
-        <p class="h-r-vastaus">${v ? esc(tila.nimet.get(v.id) || "") : "Ei vastausta"}${v && !v.oikein ? " (ei kelpaa)" : ""}</p>
-        <p class="h-r-pisteet">${tulos}</p>
-        ${pelaajia ? `<p class="h-r-muut">Yleisimmät: ${yleisimmat}</p>` : ""}</li>`;
-    });
-    const pelaajiaMin = Math.min(...tila.tehtavat.map((_, i) => Object.values(maarat[i] || {}).reduce((a, b) => a + b, 0)));
-    $("h-pisteet").textContent = `${yht} / ${tila.tehtavat.length * 100} p`;
-    $("h-tarkentuu").hidden = pelaajiaMin >= 50;
-    $("h-rivit").innerHTML = rivit.join("");
-    tila.yht = yht;
+    const uudet = await haeMaarat();
+    if (Object.keys(uudet).length) { tila.maarat = uudet; piirraRivit(uudet); }
+  }
+
+  function piirraRivit(maarat) {
+    $("h-rivit").innerHTML = tila.kysymykset.map((k, i) => {
+      const v = tila.peli.vastaukset[i] || { ohi: true, pisteet: 0 };
+      const m = maarat[k.id] || {};
+      const yleisimmat = k.vastaukset.map((x) => ({ x, o: osuus(x, m) })).sort((a, b) => b.o - a.o).slice(0, 3)
+        .map((r) => `${esc(r.x.nimi)} ${pros(r.o)}`).join(", ");
+      return `<li>
+        <p class="h-r-kysymys">${esc(k.teksti)}</p>
+        <p class="h-r-vastaus"><span>${v.ohi ? "Ei vastausta" : esc(v.nimi)}</span><b>${v.pisteet} p</b></p>
+        <p class="h-r-muut">Yleisimmät: ${yleisimmat}.</p>
+      </li>`;
+    }).join("");
   }
 
   async function jaa() {
-    const teksti = [`🔎 Harvinaisin ${tila.pvm.split("-").reverse().map(Number).slice(0, 2).join(".")}.`,
-      `${tila.yht} / ${tila.tehtavat.length * 100} pistettä`, "https://hittispotti.fi"].join("\n");
+    const yht = tila.peli.vastaukset.reduce((a, v) => a + ((v && v.pisteet) || 0), 0);
+    const [, kk, pp] = tila.pvm.split("-").map(Number);
+    const rivit = tila.peli.vastaukset.map((v) => (!v || v.ohi ? "▫️ 0" : `${v.pisteet >= 60 ? "💎" : v.pisteet >= 25 ? "🔹" : "▪️"} ${v.pisteet}`));
+    const teksti = [`Harvinaisin ${pp}.${kk}.`, rivit.join("  "), `${yht} / ${tila.kysymykset.length * 100}`,
+      "https://hittispotti.fi/harvinainen"].join("\n");
     if (navigator.share) { try { await navigator.share({ text: teksti }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
     try { await navigator.clipboard.writeText(teksti); $("h-jaa").textContent = "Kopioitu"; } catch { /* ei leikepöytää */ }
   }
 
   async function kaynnista() {
     if (TUOTANTO) { $("h-tulossa").hidden = false; $("h-lataus").hidden = true; return; }
-    await lataa();
+    const data = await fetch(`harvinainen.json?k=${versio}`).then((r) => r.json());
+    tila.kysymykset = paivanKysymykset(data.kysymykset.map(valmistele), tila.pvm);
     tila.maarat = await haeMaarat();
-    tila.vastaukset = store.get(tila.pvm, []);
+    tila.peli = store.get(tila.pvm, null) || { vastaukset: [], tuntemattomat: [], lahetetty: false };
     $("h-lataus").hidden = true;
-    if (tila.vastaukset.length >= tila.tehtavat.length) { naytaTulos(); return; }
+    if (tila.peli.vastaukset.length >= tila.kysymykset.length) { naytaTulos(); return; }
     nayta("alku");
-    $("h-aloita").addEventListener("click", () => { tila.nyt = tila.vastaukset.length; aloitaTehtava(); });
-    $("h-kentta").addEventListener("input", piirraEhdotukset);
-    $("h-ehdotukset").addEventListener("click", (e) => {
-      const b = e.target.closest("button[data-id]");
-      if (b) vastaa(b.dataset.id);
-    });
-    $("h-ohita").addEventListener("click", () => vastaa(null));
-    $("h-kentta").addEventListener("keydown", (e) => {
-      if (e.key !== "Enter") return;
-      e.preventDefault();
-      const eka = $("h-ehdotukset").querySelector("button[data-id]");
-      if (eka) vastaa(eka.dataset.id);
-    });
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    $("h-aloita").addEventListener("click", () => { tila.nyt = tila.peli.vastaukset.length; aloitaKysymys(); });
+    $("h-lomake").addEventListener("submit", (e) => { e.preventDefault(); yrita(); });
+    $("h-ohita").addEventListener("click", () => lukitse(null));
+    $("h-seuraava").addEventListener("click", seuraava);
     $("h-jaa").addEventListener("click", jaa);
     kaynnista().catch((e) => { console.error(e); $("h-lataus").textContent = "Lataus ei onnistunut. Päivitä sivu."; });
   });

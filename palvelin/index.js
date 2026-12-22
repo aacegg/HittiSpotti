@@ -50,17 +50,23 @@ function jouluTulokset(k) {
   return k.tulokset;
 }
 
-/* Harvinaisuuspeli. Päivä kelpaa eilisestä huomiseen (UTC), koska Suomen
- * päivä vaihtuu eri aikaan kuin palvelimen. Testisivun päivät ovat omia
- * avaimiaan. */
-const HARV_TEHTAVIA = 7;
-const HARV_SAILYTYS_PV = 30;
+/* Harvinaisin. Vastausmäärät ovat kysymyskohtaisia kaikkien päivien yli,
+ * joten kysymyksen tullessa uudestaan harvinaisuus lasketaan kaikista
+ * aiemmista vastauksista. Testisivun kysymykset ovat omia avaimiaan. */
+const HARV_TEHTAVIA = 5;          // vastauksia yhdessä lähetyksessä enintään
+const HARV_TUNTEMATTOMIA = 15;    // tunnistamattomia tekstejä lähetyksessä
+const HARV_SAILYTYS_PV = 30;      // tunnistamattomat tekstit
+const HARV_KYSYMYS = /^[a-z0-9-]{1,40}$/;
+const HARV_VASTAUS = /^[0-9a-z]{1,8}$/;
 
-function harvinainenPaiva(p, origin) {
-  if (typeof p !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(p)) return null;
-  const ero = Date.parse(p + "T00:00:00Z") - Date.now();
-  if (!(ero > -2 * 86400000 && ero < 86400000)) return null;
-  return origin === TESTISIVU ? "testi:" + p : p;
+function harvinainenKysymys(k, origin) {
+  if (typeof k !== "string" || !HARV_KYSYMYS.test(k)) return null;
+  return origin === TESTISIVU ? "testi:" + k : k;
+}
+
+function harvinainenTeksti(t) {
+  if (typeof t !== "string") return "";
+  return t.replace(/[\u0000-\u001f\u007f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 60);
 }
 
 /* Kaverihaasteen tulos. Koodi samassa muodossa kuin pelin haastelinkissä
@@ -516,51 +522,67 @@ export default {
       return vast;
     }
 
-    /* Harvinaisuuspeli: pelaaja lähettää päivän oikeat vastauksensa kerran,
-     * ja jokaisen vastauksen laskuri kasvaa yhdellä. Rivejä on yksi
-     * jokaista eri vastausta kohti, ei pelaajaa kohti. Testisivun
-     * vastaukset ovat omina päivinään. */
+    /* Harvinaisin: pelaaja lähettää päivän vastauksensa kerran, pelin
+     * lopussa. Hyväksytyn vastauksen laskuri kasvaa yhdellä; rivejä on
+     * yksi jokaista eri vastausta kohti, ei pelaajaa kohti. Tekstit, joita
+     * peli ei tunnistanut, tallentuvat sellaisinaan ylläpitäjän luettaviksi.
+     *   { p: "2026-12-23", v: [[kysymys, vastaus], ...], t: [[kysymys, teksti], ...] } */
     if (req.method === "POST" && url.pathname === "/harvinainen") {
       if (!origin) return vastaus('{"virhe":"ei sallittu"}', 403, origin);
       const teksti = await req.text();
-      if (teksti.length > 1000) return vastaus('{"virhe":"liian iso"}', 413, origin);
+      if (teksti.length > 3000) return vastaus('{"virhe":"liian iso"}', 413, origin);
       let k;
       try { k = JSON.parse(teksti); } catch { return vastaus('{"virhe":"ei JSONia"}', 400, origin); }
-      const paiva = harvinainenPaiva(k && k.p, origin);
-      const v = k && Array.isArray(k.v) ? k.v : null;
-      if (!paiva || !v || !v.length || v.length > HARV_TEHTAVIA) {
+      const paiva = k && typeof k.p === "string" && /^\d{4}-\d{2}-\d{2}$/.test(k.p) ? k.p : null;
+      const v = k && Array.isArray(k.v) ? k.v : [];
+      const t = k && Array.isArray(k.t) ? k.t : [];
+      if (!paiva || v.length > HARV_TEHTAVIA || t.length > HARV_TUNTEMATTOMIA || !(v.length + t.length)) {
         return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
       }
+      const lauseet = [];
       const nahty = new Set();
       for (const r of v) {
-        if (!Array.isArray(r) || !Number.isInteger(r[0]) || r[0] < 0 || r[0] >= HARV_TEHTAVIA
-          || typeof r[1] !== "string" || !/^[0-9A-Za-z-]{1,40}$/.test(r[1]) || nahty.has(r[0])) {
+        const kys = Array.isArray(r) && harvinainenKysymys(r[0], origin);
+        if (!kys || typeof r[1] !== "string" || !HARV_VASTAUS.test(r[1]) || nahty.has(kys)) {
           return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
         }
-        nahty.add(r[0]);
+        nahty.add(kys);
+        lauseet.push(env.DB.prepare(`
+          INSERT INTO harv_maara (kysymys, vastaus, n) VALUES (?1, ?2, 1)
+          ON CONFLICT(kysymys, vastaus) DO UPDATE SET n = harv_maara.n + 1`).bind(kys, r[1]));
       }
-      await env.DB.batch(v.map((r) => env.DB.prepare(`
-        INSERT INTO harvinainen (paiva, tehtava, vastaus, n) VALUES (?1, ?2, ?3, 1)
-        ON CONFLICT(paiva, tehtava, vastaus) DO UPDATE SET n = harvinainen.n + 1`)
-        .bind(paiva, r[0], r[1])));
+      for (const r of t) {
+        const kys = Array.isArray(r) && harvinainenKysymys(r[0], origin);
+        const sana = Array.isArray(r) ? harvinainenTeksti(r[1]) : "";
+        if (!kys || !sana) return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+        lauseet.push(env.DB.prepare(`
+          INSERT INTO harv_tuntematon (kysymys, teksti, paiva, n) VALUES (?1, ?2, ?3, 1)
+          ON CONFLICT(kysymys, teksti) DO UPDATE SET n = harv_tuntematon.n + 1, paiva = excluded.paiva`)
+          .bind(kys, sana.toLowerCase(), paiva));
+      }
+      await env.DB.batch(lauseet);
       return vastaus('{"ok":true}', 200, origin);
     }
 
-    /* Päivän vastausmäärät kaikille samat, joten ne ovat reunavälimuistissa
-     * puoli minuuttia ja D1:tä luetaan kerran puolessa minuutissa. */
+    /* Kysymysten vastausmäärät ovat kaikille samat, joten ne ovat
+     * reunavälimuistissa puoli minuuttia. ?k=kysymys1,kysymys2,... */
     if (req.method === "GET" && url.pathname === "/harvinainen") {
-      const paiva = harvinainenPaiva(url.searchParams.get("p"), origin);
-      if (!paiva) return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
-      const avain = new Request(url.origin + "/harvinainen?p=" + encodeURIComponent(paiva)
+      const kysymykset = [...new Set((url.searchParams.get("k") || "").split(","))]
+        .map((x) => harvinainenKysymys(x, origin));
+      if (!kysymykset.length || kysymykset.length > HARV_TEHTAVIA || kysymykset.some((x) => !x)) {
+        return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+      }
+      const avain = new Request(url.origin + "/harvinainen?k=" + encodeURIComponent(kysymykset.join(","))
         + "&o=" + encodeURIComponent(origin || "-"));
       const valimuisti = caches.default;
       const osuma = await valimuisti.match(avain);
       if (osuma) return osuma;
+      const paikat = kysymykset.map((_, i) => "?" + (i + 1)).join(",");
       const { results } = await env.DB.prepare(
-        "SELECT tehtava, vastaus, n FROM harvinainen WHERE paiva = ?1").bind(paiva).all();
-      const t = {};
-      for (const r of results || []) (t[r.tehtava] ||= {})[r.vastaus] = r.n;
-      const vast = vastaus(JSON.stringify({ t }), 200, origin);
+        `SELECT kysymys, vastaus, n FROM harv_maara WHERE kysymys IN (${paikat})`).bind(...kysymykset).all();
+      const m = {};
+      for (const r of results || []) (m[r.kysymys.replace(/^testi:/, "")] ||= {})[r.vastaus] = r.n;
+      const vast = vastaus(JSON.stringify({ m }), 200, origin);
       vast.headers.set("cache-control", "public, max-age=30");
       ctx.waitUntil(valimuisti.put(avain, vast.clone()));
       return vast;
@@ -701,9 +723,9 @@ export default {
    * pelaajarivit poistetaan, kun kalenteri on ollut kiinni kaksi kuukautta,
    * kuten tietosuojaselosteessa luvataan. */
   async scheduled(event, env) {
-    // Harvinaisuuspelin vanhat päivät pois. Päivämäärä on avaimen lopussa.
+    // Harvinaisimman tunnistamattomat vastaukset pois kuukauden jälkeen.
     const raja = new Date(Date.now() - HARV_SAILYTYS_PV * 86400000).toISOString().slice(0, 10);
-    await env.DB.prepare("DELETE FROM harvinainen WHERE substr(paiva, -10) < ?1").bind(raja).run();
+    await env.DB.prepare("DELETE FROM harv_tuntematon WHERE paiva < ?1").bind(raja).run();
     if (Date.now() < JOULU_POISTO) return;
     await env.DB.batch([
       env.DB.prepare("DELETE FROM joulu_pelaaja WHERE vuosi IN (?1, ?2)").bind(JOULU_VUOSI, JOULU_TESTI),

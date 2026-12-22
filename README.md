@@ -303,6 +303,35 @@ scripts/tee_aanet.py      katalogin jako julkaistaviin osiin
 
 `katalogi.json` ja `aanet/` ovat koneen kirjoittamia. Älä muokkaa niitä käsin: seuraava `tee_aanet.py`-ajo ylikirjoittaa ne. Kaikki muutokset tehdään `songs.json`-tiedostoon.
 
+## Harvinaisin (kehitteillä)
+
+Krillionin tapainen sanapeli musiikista: kolme kysymystä päivässä
+("Nimeä Suomen euroviisuedustaja", "Nimeä Eppu Normaalin biisi"), ja
+pisteet tulevat siitä, kuinka harva muu keksii saman oikean vastauksen.
+Sivu `harvinainen.html` toimii vain testisivulla, tuotannossa näkyy
+"Tulossa pian".
+
+- **Vastauslistat** kootaan etukäteen (`scripts/harvinainen/pankki.py` ->
+  `harvinainen.json`): Wikipedia, Wikidata ja iTunes. Mukana vain
+  kysymykset, joiden lista on kattava. Biisin nimeen perustuvat kysymykset
+  ("biisi, jonka nimessä on eläin") ja festarit jätettiin pois, koska lista
+  tunsi vain osan oikeista vastauksista.
+- **Harvinaisuus** on ennusteen (Wikipedian katselut, iTunesin
+  suosiojärjestys, HittiSpotin tunnistustilastot) ja pelaajien oikeiden
+  vastausten sekoitus. Ennuste painaa 30 pelaajan verran, joten oikeat
+  vastaukset ottavat vallan nopeasti. Määrät ovat kysymyskohtaisia kaikkien
+  päivien yli (taulu `harv_maara`), joten kysymyksen toistuessa pohjana on
+  kaikki aiempi.
+- **Pisteet** lukittuvat vastaushetkellä: yleisin vastaus 10, yksi sadasta
+  100.
+- **Kirjoitusvirheet** sallitaan (1-2 merkkiä nimen pituuden mukaan), ja
+  nimen alku riittää, jos se sopii vain yhteen vastaukseen.
+- **Tunnistamattomat vastaukset** tallentuvat sellaisinaan tauluun
+  `harv_tuntematon` 30 päiväksi. Niistä näkee, mitä listoilta puuttuu:
+  lisää puuttuva vastaus lähtötietoihin ja aja `pankki.py` uudestaan.
+  Vastauksen tunniste lasketaan nimestä, joten julkaistun vastauksen
+  kirjoitusasua ei pidä muuttaa.
+
 ## Ideoita jatkoon
 
 - Useampi pelaaja samalla laitteella (vuorottelu ja pistetaulu)

@@ -1,15 +1,15 @@
-/* Harvinaisin-kokeilun testit.
+/* Harvinaisimman testit.
  *
  *   node testit/harvinainen.mjs             (projektin juuresta)
  *
- * Tehtävien arvonta ja pisteytys luetaan harvinainen.js:stä sellaisenaan. */
+ * Kysymysten arvonta, tunnistus ja pisteytys luetaan harvinainen.js:stä
+ * sellaisenaan, kysymykset harvinainen.json:sta. */
 import fs from "node:fs";
 const src = fs.readFileSync("harvinainen.js", "utf8");
 const mod = {};
 new Function("module", src)(mod);
 const h = mod.exports;
-const kat = JSON.parse(fs.readFileSync("katalogi.json", "utf8"));
-const artistit = JSON.parse(fs.readFileSync("artistit.json", "utf8"));
+const data = JSON.parse(fs.readFileSync("harvinainen.json", "utf8"));
 
 let ok = true;
 const vaita = (nimi, ehto, lisa = "") => {
@@ -18,51 +18,65 @@ const vaita = (nimi, ehto, lisa = "") => {
 };
 const lisaa = (k, n) => { const [y, m, d] = k.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10); };
 
-// 1. Tehtävätyypit
-const tyypit = h.teeTyypit(kat, artistit);
-vaita(`tyyppejä vähintään ${h.TEHTAVIA}`, tyypit.length >= h.TEHTAVIA, `${tyypit.length}`);
-tyypit.forEach((t, i) => vaita(`tyypissä ${i + 1} vähintään 6 ehdokasta`, t.length >= 6,
-  `${t.length} ehdokasta, oikeita vastauksia ${Math.min(...t.map((x) => x.kelpaa.size))}-${Math.max(...t.map((x) => x.kelpaa.size))}`));
+// 1. Data
+const kysymykset = data.kysymykset.map(h.valmistele);
+const KYS = /^[a-z0-9-]{1,40}$/, VAST = /^[0-9a-z]{1,8}$/;   // samat kuin palvelin/index.js
+vaita("kysymyksiä vähintään 20", kysymykset.length >= 20, `${kysymykset.length}`);
+vaita("kysymysten tunnisteet kelpaavat palvelimelle", data.kysymykset.every((k) => KYS.test(k.id)));
+vaita("kysymysten tunnisteet ovat eri", new Set(data.kysymykset.map((k) => k.id)).size === data.kysymykset.length);
+vaita("vastausten tunnisteet kelpaavat palvelimelle", data.kysymykset.every((k) => k.v.every((v) => VAST.test(v[0]))));
+vaita("vastausten tunnisteet ovat kysymyksen sisällä eri",
+  data.kysymykset.every((k) => new Set(k.v.map((v) => v[0])).size === k.v.length));
+vaita("joka kysymyksessä vähintään 40 vastausta", kysymykset.every((k) => k.vastaukset.length >= 40),
+  `${Math.min(...kysymykset.map((k) => k.vastaukset.length))}`);
+vaita("ennusteet summautuvat ykköseen", kysymykset.every((k) => Math.abs(k.vastaukset.reduce((a, v) => a + v.ennuste, 0) - 1) < 0.01));
+vaita("jokainen vastaus tunnistetaan omalla nimellään",
+  kysymykset.every((k) => k.vastaukset.every((v) => h.tunnista(k, v.nimi))),
+  kysymykset.flatMap((k) => k.vastaukset.filter((v) => !h.tunnista(k, v.nimi)).map((v) => `${k.id}: ${v.nimi}`)).slice(0, 5).join("; "));
 
-const biisiIdt = new Set(kat.map((s) => String(s.id)));
-const artistiIdt = new Set(artistit.map((a) => a.id));
-vaita("oikeat vastaukset löytyvät hakulistasta",
-  tyypit.flat().every((t) => [...t.kelpaa].every((id) => (t.tyyppi === "biisi" ? biisiIdt : artistiIdt).has(id))));
-vaita("tehtävätekstit ovat täytetyt", tyypit.flat().every((t) => t.iso && t.ohje && !/undefined|null/.test(t.iso)));
+// 2. Päivän kysymykset
+const alku = "2026-12-22";
+const paivat = Array.from({ length: 400 }, (_, i) => lisaa(alku, i));
+const sarjat = paivat.map((p) => h.paivanKysymykset(kysymykset, p).map((k) => k.id));
+vaita(`joka päivä ${h.PAIVASSA} eri kysymystä`, sarjat.every((s) => s.length === h.PAIVASSA && new Set(s).size === s.length));
+vaita("sama päivä antaa saman sarjan", JSON.stringify(h.paivanKysymykset(kysymykset, "2027-03-01").map((k) => k.id))
+  === JSON.stringify(h.paivanKysymykset([...kysymykset].reverse(), "2027-03-01").map((k) => k.id)));
+const kierros = Math.ceil(kysymykset.length / h.PAIVASSA);
+const ekat = new Set(sarjat.slice(0, kierros - 1).flat());
+vaita("ensimmäisellä kierroksella ei toistoja", ekat.size === (kierros - 1) * h.PAIVASSA, `${ekat.size}`);
+let lyhinVali = Infinity;
+const viimeksi = new Map();
+sarjat.forEach((s, i) => s.forEach((id) => { if (viimeksi.has(id)) lyhinVali = Math.min(lyhinVali, i - viimeksi.get(id)); viimeksi.set(id, i); }));
+vaita("sama kysymys aikaisintaan viikon päästä", lyhinVali >= 7, `${lyhinVali} pv`);
 
-// 2. Päivän tehtävät
-const p1 = h.paivanTehtavat(tyypit, "2026-12-22").map((t) => t.iso).join("|");
-const p2 = h.paivanTehtavat(tyypit, "2026-12-22").map((t) => t.iso).join("|");
-vaita("sama päivä antaa samat tehtävät", p1 === p2);
-vaita(`päivässä ${h.TEHTAVIA} tehtävää`, h.paivanTehtavat(tyypit, "2026-12-22").length === h.TEHTAVIA);
-vaita("peräkkäiset päivät eroavat", p1 !== h.paivanTehtavat(tyypit, "2026-12-23").map((t) => t.iso).join("|"));
-let toisto = false;
-tyypit.slice(0, h.TEHTAVIA).forEach((t, i) => {
-  const nahty = new Set();
-  for (let d = 0; d < t.length; d++) {
-    const x = h.paivanTehtavat(tyypit, lisaa("2026-12-22", d))[i].iso;
-    if (nahty.has(x)) toisto = true;
-    nahty.add(x);
-  }
-});
-vaita("sama tehtävä ei toistu ennen kuin tyypin ehdokkaat on käyty läpi", !toisto);
+// 3. Tunnistus
+const K = Object.fromEntries(kysymykset.map((k) => [k.id, k]));
+const tunnistaa = (id, teksti, odotus) => {
+  const v = K[id] && h.tunnista(K[id], teksti);
+  vaita(`"${teksti}" -> ${odotus || "ei tunnisteta"}`, odotus ? v && v.nimi === odotus : !v, v ? v.nimi : "");
+};
+tunnistaa("euroviisut", "kaarija", "Käärijä");
+tunnistaa("euroviisut", "Erika Wikman", "Erika Vikman");
+tunnistaa("euroviisut", "rasmus", "The Rasmus");
+tunnistaa("euroviisut", "Cheek", null);
+tunnistaa("euroviisut", "x", null);
+tunnistaa("saveltajat", "sibelius", "Jean Sibelius");
+tunnistaa("artisti-eppu-normaali", "kaikki häipyy", "Kaikki Häipyy, On Vain Nyt");
+tunnistaa("artisti-eppu-normaali", "vihreän joen rannalla", "Vihreän Joen Rannalla (Kauan Sitten)");
+tunnistaa("artisti-queen", "bohemian rapsody", "Bohemian Rhapsody");
+tunnistaa("artisti-queen", "rhapsody", null);
+vaita("lyhyt sana ei hyväksy kirjoitusvirhettä", h.etaisyys("yö", "yo", 0) > 0 && !h.tunnista(K["artisti-queen"], "quen"));
 
-// 3. Pisteytys
-vaita("ilman pelaajia osuus on ennakko", h.osuus("a", {}, 0.3) === 0.3);
-const paljon = { a: 900, b: 100 };
-vaita("paljon pelaajia: osuus lähestyy todellista", Math.abs(h.osuus("b", paljon, 0.9) - 0.1) < 0.02,
-  h.osuus("b", paljon, 0.9).toFixed(3));
-vaita("portaat: 30 % = 10 p", h.porras(0.3).pisteet === 10);
-vaita("portaat: 5 % = 50 p", h.porras(0.05).pisteet === 50);
-vaita("portaat: 0,5 % = 100 p", h.porras(0.005).pisteet === 100);
-const t0 = tyypit[0][0];
-const e = h.ennakko(t0, new Map());
-const summa = [...t0.kelpaa].reduce((s, id) => s + e(id), 0);
-vaita("ennakko-osuudet summautuvat yhteen", Math.abs(summa - 1) < 1e-9);
+// 4. Pisteet
+const v0 = K.euroviisut.vastaukset[0];
+const harv = K.euroviisut.vastaukset.at(-1);
+vaita("ennustetuin vastaus antaa vähän pisteitä", h.pisteet(h.osuus(v0, {})) <= 15, `${h.pisteet(h.osuus(v0, {}))}`);
+vaita("harvinaisin vastaus antaa 100", h.pisteet(h.osuus(harv, {})) === 100);
+vaita("oikea vastaus antaa aina vähintään 10", h.pisteet(1) === 10);
+const kaikkiSamaa = { [harv.id]: 1000 };
+vaita("oikeat vastaukset ohittavat ennusteen", h.pisteet(h.osuus(harv, kaikkiSamaa)) === 10 && h.pisteet(h.osuus(v0, kaikkiSamaa)) === 100);
+vaita("pisteet laskevat yleisyyden mukana",
+  [0.5, 0.3, 0.1, 0.03, 0.01, 0.001].map(h.pisteet).every((p, i, a) => i === 0 || p >= a[i - 1]));
 
-// 4. Esittäjät
-vaita("yhteisbiisi jakautuu esittäjiin",
-  h.esittajat("Juice Leskinen ja Coitus Int").join("|") === "Juice Leskinen|Coitus Int");
-
-console.log(ok ? "\nLÄPI" : "\nHYLÄTTY");
+console.log(ok ? "\nKaikki kunnossa." : "\nVIRHEITÄ.");
 process.exit(ok ? 0 : 1);

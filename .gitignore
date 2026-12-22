@@ -32,3 +32,10 @@ video/pohjat/arvaus/aani/
 video/pohjat/arvaus/kannet/
 video/pohjat/**/*.wav
 video/pohjat/**/*.mp4
+
+# Harvinaisimman kysymyspankin välimuistit ja tarkistuslistat: johdettavissa.
+scripts/harvinainen/valimuisti/
+scripts/harvinainen/data/koonti-valimuisti.json
+scripts/harvinainen/data/pankki.json
+scripts/harvinainen/data/tarkistus.md
+scripts/harvinainen/data/liite-vastaukset.md

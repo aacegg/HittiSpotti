@@ -64,7 +64,9 @@ Poikkeuspäivät (`POIKKEUKSET` ilta.py:ssä) ohittavat viikkorytmin: 24.12.2026
 numerolla ja biisillä). Rakenne ja ajoitus kuin pikakierroksessa, biisit joulukalenterin
 `joulu.json`:sta tunnisteina tiedostossa `video/joulupikakierros.json` (ehdokkaat paikoittain,
 pelin tulevat ja eilinen ohitetaan), taso kalenterin oma, vuotta ei näytetä. Jos joulukalenteri on
-auki (rajat app.js:stä), lopputaulussa ja kuvatekstissä maininta siitä. Nimiä ei tulosteta.
+auki (rajat app.js:stä), lopputaulussa ja kuvatekstissä maininta siitä. Nimiä ei tulosteta. Jouluinen ilme
+(vihreä tausta, lumi, joulun väriset pylväät, tähti) ja oma syntetisoitu jouluinstrumentaali
+(`aanet.joulukappale`); ruudulla näytettävän nimen voi korjata `kirjoitusasu`-avaimella.
 
 **Ääntäminen:** `video/aantaminen.json` vaihtaa nimet foneettiseen asuun vain puhesynteesille
 (esim. Chisu -> Khisu); ruudulla ja tekstityksissä alkuperäinen. Vanhat puheet, joissa avain on

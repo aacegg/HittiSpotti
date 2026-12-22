@@ -88,6 +88,23 @@
 .kommentoi { margin-top: 48px; font-size: 64px; font-weight: 800; white-space: nowrap; }
 .ruudukko ~ .kommentoi { font-size: 56px; }
 .lopetus .osoite { margin-top: 30px; }
+/* Joulupikakierros: tumma joulun vihreä tausta (canvas, joulutausta), pinnat
+   vihreän sävyisiä, yksi kultainen tähti koukussa ja lopputaulussa. Tasovärit
+   ja oikean vastauksen vihreä ennallaan. */
+body.joulu { background: #08160f; }
+body.joulu .merkki, body.joulu .ruudukko .auki { background: #1d3527; }
+body.joulu .tikkaat i, body.joulu .mittari i { background: #1d3527; }
+.tahti { display: none; width: 96px; height: 96px; }
+body.joulu .tahti { display: block; }
+.koukku .tahti { margin-bottom: 36px; }
+.lopetus .tahti { width: 64px; height: 64px; margin-bottom: 18px; }
+body.joulu .lopetus .ruudukko { grid-template-columns: repeat(3, 172px); gap: 22px; }
+body.joulu .lopetus .ruudukko img, body.joulu .lopetus .ruudukko .auki { width: 172px; height: 172px; }
+body.joulu .lopetus .ruudukko .auki { font-size: 112px; }
+/* Lopputaulussa tähti ja kalenterimaininta: tiiviimmät välit, jotta taulu pysyy pääalueella. */
+body.joulu .lopetus .kommentoi { margin-top: 30px; }
+body.joulu .lopetus .llisa { margin-top: 26px; }
+body.joulu .lopetus .osoite { margin-top: 26px; }
 /* Joulupikakierros: maininta joulukalenterista ennen osoitetta. */
 .lopetus .llisa { margin-top: 40px; font-size: 48px; font-weight: 700; color: #a99f91; max-width: 680px; text-wrap: balance; }
 .kaista { position: absolute; z-index: 9; left: 200px; right: 200px; top: 1385px; height: 140px; display: grid; grid-template-columns: 100%; place-items: center; }
@@ -98,7 +115,7 @@
 <body>
 <canvas id="tausta" width="1080" height="1920"></canvas>
 <div class="ylarivi" id="ylarivi"><div class="nro" id="nro"></div><div class="taso" id="taso"><span class="mittari" id="mittari"></span><span id="tasonimi"></span></div></div>
-<div class="alue koukku" id="koukku"><div class="iso" id="kiso"></div><div class="selitys" id="kselitys"></div></div>
+<div class="alue koukku" id="koukku"><svg class="tahti" viewBox="0 0 100 100"><path d="M50 4 61.8 36.6 96.5 37.6 69.1 58.9 78.8 92.2 50 72.6 21.2 92.2 30.9 58.9 3.5 37.6 38.2 36.6Z" fill="#e0b54e"/></svg><div class="iso" id="kiso"></div><div class="selitys" id="kselitys"></div></div>
 <div class="alue" id="pika">
   <div class="nappi" id="nappi"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" stroke="#2a2521"/><circle id="kaari" cx="50" cy="50" r="46" stroke-dasharray="289" stroke-dashoffset="289"/></svg></div>
   <div class="tikkaat" id="tikkaat"></div>
@@ -116,6 +133,7 @@
 <div class="kselitys" id="aselitys">Kolme biisiä, sama artisti.</div>
 <div class="alue" id="artisti"><div class="pino ryhma" id="pino"></div></div>
 <div class="alue lopetus" id="lopetus">
+  <svg class="tahti" viewBox="0 0 100 100"><path d="M50 4 61.8 36.6 96.5 37.6 69.1 58.9 78.8 92.2 50 72.6 21.2 92.2 30.9 58.9 3.5 37.6 38.2 36.6Z" fill="#e0b54e"/></svg>
   <div class="otsikko" id="lotsikko"></div>
   <div id="lsisalto"></div>
   <div class="kommentoi" id="kommentoi"></div>
@@ -137,6 +155,51 @@ const DATA = window.DATA || (() => {
 })();
 const BIISIT = DATA.biisit, A = DATA.ajat, BPM = DATA.bpm || 116, TYYPPI = DATA.tyyppi;
 const JOULU = TYYPPI === "joulupikakierros";
+if (JOULU) document.body.classList.add("joulu");
+
+/* Joulutausta: tumma vihreä liukuväri ja vinjetti, taajuuspylväät joulun
+   väreissä (punainen, vihreä, kulta) ja hiljalleen satava lumi. Kaikki
+   lasketaan ajasta t, joten jokainen ruutu on toistettavissa. Lumi on
+   taustakerroksessa tekstien alla ja läpinäkyvyys matala. */
+const JOULUVARIT = ["#c4434d", "#3f9c66", "#d9ab43", "#3f9c66", "#c4434d"];
+const LUMI = (() => {
+  let s = 20261224;
+  const r = () => ((s = (s * 1664525 + 1013904223) % 4294967296) / 4294967296);
+  return Array.from({ length: 110 }, () => {
+    const syv = r();   // 0 kaukana ... 1 lähellä: isompi, nopeampi, näkyvämpi
+    return { x: r() * 1080, y: r() * 1960, r: 3.5 + syv * 10, v: 35 + syv * 75, a: .16 + syv * .26,
+             heilu: 10 + r() * 26, tahti: .3 + r() * .6, vaihe: r() * 6.28 };
+  });
+})();
+function joulutausta(t, bpm, voima = 1) {
+  const g = $("tausta").getContext("2d");
+  const pohja = g.createRadialGradient(540, 760, 80, 540, 900, 1250);
+  pohja.addColorStop(0, "#143524");
+  pohja.addColorStop(.55, "#0c2117");
+  pohja.addColorStop(1, "#040b07");
+  g.fillStyle = pohja;
+  g.fillRect(0, 0, W, H);
+  const isku = (t * bpm / 60) % 1, syke = Math.exp(-isku * 5);
+  const korkeudet = [.42, .74, 1, .6, .84];
+  const lev = 150, vali = 36, x0 = (W - (5 * lev + 4 * vali)) / 2;
+  g.globalAlpha = .16 * voima;
+  korkeudet.forEach((k, i) => {
+    const h = (k + Math.sin(t * 2.1 + i * 1.3) * .08 + syke * .06 * (i % 2 ? 1 : .6)) * 620;
+    g.fillStyle = JOULUVARIT[i];
+    g.beginPath(); g.roundRect(x0 + i * (lev + vali), H + 60 - h, lev, h + 100, 75); g.fill();
+  });
+  g.globalAlpha = 1;
+  for (const h of LUMI) {
+    const y = (h.y + h.v * t) % 1960 - 20;
+    const x = (h.x + Math.sin(t * h.tahti + h.vaihe) * h.heilu + 1080) % 1080;
+    const pehmea = g.createRadialGradient(x, y, 0, x, y, h.r * 1.8);
+    pehmea.addColorStop(0, `rgba(242,235,223,${h.a})`);
+    pehmea.addColorStop(.45, `rgba(242,235,223,${h.a * .8})`);
+    pehmea.addColorStop(1, "rgba(242,235,223,0)");
+    g.fillStyle = pehmea;
+    g.beginPath(); g.arc(x, y, h.r * 1.8, 0, 6.2832); g.fill();
+  }
+}
 const PIKA = TYYPPI === "pikakierros" || JOULU, ARTISTI = TYYPPI === "artisti";
 const YKSI = TYYPPI === "unohdettu" || TYYPPI === "vaikein";
 const EK = DATA.ekstra || {};
@@ -399,7 +462,7 @@ function yksiRender(t) {
 
 function render(t) {
   const loppu = A.loppu;
-  tausta(t, BPM, t < A.koukku || t > loppu ? 1.4 : .35);
+  (JOULU ? joulutausta : tausta)(t, BPM, t < A.koukku || t > loppu ? 1.4 : .35);
   let i = -1;
   LOHKOT.forEach((l, k) => { if (t >= l.alku) i = k; });
   const L = LOHKOT[i];

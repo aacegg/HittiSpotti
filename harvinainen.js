@@ -42,7 +42,6 @@
     set(k, v) { try { localStorage.setItem(STORE + k, JSON.stringify(v)); } catch { /* yksityinen tila */ } },
   };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const pros = (o) => (o < 0.01 ? "alle 1 %" : `${Math.round(o * 100)} %`);
 
   const tila = { pvm: paivaAvain(), kysymykset: [], peli: null, nyt: 0, ajastin: 0, alkaa: 0, loppuu: 0, odottaa: false };
   const tallenna = () => store.set(tila.pvm, tila.peli);
@@ -69,7 +68,7 @@
 
   /* Levyhylly: viisi tasoa, Radiohitti ylimpänä, Keräilykappale pohjalla.
    * Selkämykset ovat koristetta, siemen pitää ne samoina joka piirrolla. */
-  const VARIT = ["#c8432f", "#2f6f73", "#f0c25a", "#2a1d16", "#7fb7b0", "#f3e9d7"];
+  const VARIT = ["#ff5f6d", "#f5b32e", "#5ecf9a", "#bcd14a", "#ff8a4c", "#3a3532", "#f2ebdf"];
   function hylly(levyt) {
     let r = 7;
     const satunnainen = () => (r = (r * 9301 + 49297) % 233280) / 233280;
@@ -85,7 +84,7 @@
       const osui = levyt.some((l) => l.t === x.t);
       return `<div class="h-hyllytaso h-t${x.t}${osui ? " h-osui" : ""}" style="--o:1"><div class="h-selat">${selat}</div><span class="h-hyllynimi">${x.nimi}</span></div>`;
     }).join("") + levyt.map((l) => `<div class="h-kansi h-t${l.t}${l.pieni ? " h-pieni" : ""}" style="--x:${l.x};--ti:${tasot.findIndex((x) => x.t === l.t)}">
-        <i class="h-vinyyli"></i><div class="h-kansipaperi"><span>${esc(l.yla)}</span><b>${esc(l.nimi)}</b></div></div>`).join("");
+        <i class="h-vinyyli"></i><div class="h-kansipaperi"><span>${esc(l.yla)}</span><b>${esc(l.nimi)}</b></div>${l.pieni ? "" : `<span class="h-tarra">+0</span>`}</div>`).join("");
   }
 
   /* Pudottaa kannet tasoilleen: alku hyllyn yläpuolelta, perillä heilahdus. */
@@ -201,28 +200,27 @@
     $("h-kysymys").classList.remove("h-kiire");
     $("h-paljastus").dataset.t = t ? t.t : "";
     $("h-taso").textContent = t ? t.nimi : "Hiljaisuus";
-    $("h-p-pisteet").textContent = "0";
-    $("h-p-vastaus").textContent = tulos.ohi ? "Ei vastausta" : `"${tulos.nimi}"`;
     $("h-p-osuus").textContent = tulos.ohi ? "Aika loppui."
       : t.kuvaus;
     $("h-hylly").innerHTML = hylly(tulos.ohi ? [] : [{ t: t.t, nimi: tulos.nimi, yla: "Sinun vastauksesi", x: 0.5 }]);
     pudota($("h-hylly"));
     syvenna();
-    laskuri($("h-p-pisteet"), tulos.pisteet);
+    const tarra = $("h-hylly").querySelector(".h-tarra");
+    if (tarra) laskuri(tarra, tulos.pisteet, "+");
     const viimeinen = tila.nyt === tila.kysymykset.length - 1;
     $("h-seuraava").textContent = viimeinen ? "Katso tulos" : "Seuraava kysymys";
     $("h-seuraava").focus();
   }
 
-  function laskuri(el, loppu) {
+  function laskuri(el, loppu, etu = "") {
     const alku = performance.now();
     const kesto = 600 + loppu * 6;
     const askel = (nyt) => {
       const t = Math.min(1, (nyt - alku) / kesto);
-      el.textContent = String(Math.round(loppu * (1 - Math.pow(1 - t, 3))));
+      el.textContent = etu + Math.round(loppu * (1 - Math.pow(1 - t, 3)));
       if (t < 1) requestAnimationFrame(askel);
     };
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) el.textContent = String(loppu);
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) el.textContent = etu + loppu;
     else requestAnimationFrame(askel);
   }
 

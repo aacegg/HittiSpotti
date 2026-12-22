@@ -4,7 +4,7 @@
     python3 video/julkaise.py --julkaisupaiva 2026-12-22
     python3 video/julkaise.py --julkaisupaiva 2026-12-22 --kuiva   ei latausta, tulostaa JSONin
 
-Yöajo tekee klo 21.30 seuraavan päivän videot (.github/workflows/video.yml):
+Yöajo tekee klo 20.00 (varmistus 21.15) seuraavan päivän videot (.github/workflows/video.yml):
 aamuvideo kuluvan pelipäivän biiseistä ja seuraavan päivän iltavideo.
 Ylläpitäjä hyväksyy ne illalla, ja vidIQ julkaisee ne julkaisupäivänä.
 

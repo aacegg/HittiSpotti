@@ -4,8 +4,8 @@
 # Iltavideon spoilerisuojat (pelin tulevat 90 päivää, ArtistiSpotti) lasketaan
 # julkaisupäivästä, ja kuluvan päivän biisit on suljettu iltavideosta.
 #
-# Ajetaan joka ilta klo 21.30 Suomen aikaa, jotta ylläpitäjä ehtii hyväksyä
-# julkaisut illalla. Valmis mp4 tallentuu ajon artefaktiksi (Actions -> ajo ->
+# Ajetaan joka ilta klo 20.00 Suomen aikaa (varmistus klo 21.15), jotta
+# vidIQ:n klo 22.01 julkaisutehtävä löytää videot. Valmis mp4 tallentuu ajon artefaktiksi (Actions -> ajo ->
 # Artifacts). Lopuksi videot ladataan Cloudflare R2:een (video/julkaise.py):
 # satunnaiset tiedostonimet, ja vidIQ:n julkaisutehtävä lukee ne salaisesta
 # osoitteesta j/<R2_JSON_AVAIN>/julkaisut.json. Osoite on salainen, koska
@@ -28,12 +28,17 @@
 name: Päivän video
 
 on:
-  # GitHubin ajastus on UTC:ssä. Klo 21.30 Suomessa on talvella 19.30 UTC ja
-  # kesällä 18.30 UTC, joten ajastetaan molemmat ja ensimmäinen askel jättää
-  # väärän ajon väliin.
+  # GitHubin ajastus on UTC:ssä ja myöhästyy usein 10-60 min (22.12.2026
+  # ajastus jäi kokonaan tulematta). Siksi pääajo on jo klo 20.00 Suomen
+  # aikaa, reilusti ennen vidIQ:n klo 22.01 julkaisutehtävää, ja varmistus
+  # klo 21.15. Kumpikin ajastetaan kesä- ja talviajalle; ensimmäinen askel
+  # jättää väärän vuodenajan ajon väliin, ja jokainen ajastettu ajo lopettaa
+  # heti, jos julkaisut.json:ssa on jo seuraavan päivän julkaisupäivä.
   schedule:
-    - cron: "30 18 * * *"   # kesäaika (UTC+3)
-    - cron: "30 19 * * *"   # talviaika (UTC+2)
+    - cron: "0 17 * * *"    # pääajo, kesäaika (UTC+3) klo 20.00
+    - cron: "0 18 * * *"    # pääajo, talviaika (UTC+2) klo 20.00
+    - cron: "15 18 * * *"   # varmistus, kesäaika klo 21.15
+    - cron: "15 19 * * *"   # varmistus, talviaika klo 21.15
   # Käsiajo: valinnainen julkaisupäivä ja siemen, esim. uusintaa varten.
   workflow_dispatch:
     inputs:
@@ -69,26 +74,27 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Onko Suomessa klo 21.30
-        id: aika
+      - name: Oikean vuodenajan ajastus
         # Oikea ajastus valitaan Suomen UTC-erosta eikä kellonajasta, koska
-        # GitHub voi myöhästyttää ajastettua ajoa jopa tunnin.
+        # GitHub voi myöhästyttää ajastettua ajoa jopa tunnin. Muut askeleet
+        # ajetaan vain, kun AJA=kylla.
         env:
           AJASTUS: ${{ github.event.schedule }}
         run: |
-          if [ "$(TZ=Europe/Helsinki date +%z)" = "+0300" ]; then oikea="30 18 * * *"; else oikea="30 19 * * *"; fi
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$AJASTUS" != "$oikea" ]; then
-            echo "Tämä ajastus ($AJASTUS) ei ole nyt klo 21.30 Suomessa, ei aja tällä kertaa."
-            echo "aja=ei" >> "$GITHUB_OUTPUT"
+          if [ "$(TZ=Europe/Helsinki date +%z)" = "+0300" ]; then vaara="0 18 * * *|15 19 * * *"; else vaara="0 17 * * *|15 18 * * *"; fi
+          if [ "${{ github.event_name }}" = "schedule" ] && echo "|$vaara|" | grep -qF "|$AJASTUS|"; then
+            echo "Ajastus ($AJASTUS) on toisen vuodenajan, ei aja tällä kertaa."
+            echo "AJA=ei" >> "$GITHUB_ENV"
           else
-            echo "aja=kylla" >> "$GITHUB_OUTPUT"
+            echo "Käynnistyi $(TZ=Europe/Helsinki date '+%F %H.%M') Suomen aikaa (${{ github.event_name }} $AJASTUS)."
+            echo "AJA=kylla" >> "$GITHUB_ENV"
           fi
 
       # Julkaisupäivä on huominen. Jos ajastettu ajo myöhästyisi yli
       # puolenyön, huominen on jo alkanut päivä: aamua ennen klo 12 käytetään
       # kuluvaa päivää, jotta videot eivät hyppää päivän yli.
       - name: Päivät
-        if: steps.aika.outputs.aja == 'kylla'
+        if: env.AJA == 'kylla'
         env:
           ANNETTU: ${{ github.event.inputs.julkaisupaiva }}
         run: |
@@ -100,21 +106,40 @@ jobs:
           echo "AAMU_PVM=$aamu" >> "$GITHUB_ENV"
           echo "Julkaisupäivä $julk: aamuvideo päivän $aamu biiseistä, iltavideo päivälle $julk."
 
+      # Ajastettu ajo (pääajo, varmistus tai myöhästynyt) ei tee videoita
+      # uudestaan, jos päivän julkaisu on jo ladattu. Käsiajo ajaa aina.
+      # Osoitetta ei tulosteta (salainen polku; GitHub peittää salaisuudet).
+      - name: Onko julkaisu jo tehty
+        if: env.AJA == 'kylla' && github.event_name == 'schedule'
+        env:
+          URL: ${{ secrets.R2_JULKINEN_URL }}
+          AVAIN: ${{ secrets.R2_JSON_AVAIN }}
+        run: |
+          if [ -z "$URL" ] || [ -z "$AVAIN" ]; then echo "R2-salaisuudet puuttuvat, ajetaan."; exit 0; fi
+          valmis=$(curl -sf --max-time 20 "${URL%/}/j/$AVAIN/julkaisut.json" \
+            | python3 -c 'import json,sys; print(json.load(sys.stdin).get("julkaisupaiva",""))' 2>/dev/null || true)
+          if [ "$valmis" = "$JULKAISU" ]; then
+            echo "julkaisut.json:ssa on jo julkaisupäivä $JULKAISU, videoita ei tehdä uudestaan."
+            echo "AJA=ei" >> "$GITHUB_ENV"
+          else
+            echo "Julkaisupäivän $JULKAISU julkaisua ei vielä ole (nyt: ${valmis:-ei luettavissa}), tehdään videot."
+          fi
+
       - uses: actions/checkout@v4
-        if: steps.aika.outputs.aja == 'kylla'
+        if: env.AJA == 'kylla'
 
       - uses: actions/setup-python@v5
-        if: steps.aika.outputs.aja == 'kylla'
+        if: env.AJA == 'kylla'
         with:
           python-version: "3.12"
 
       - uses: actions/setup-node@v4
-        if: steps.aika.outputs.aja == 'kylla'
+        if: env.AJA == 'kylla'
         with:
           node-version: "22"
 
       - name: Riippuvuudet
-        if: steps.aika.outputs.aja == 'kylla'
+        if: env.AJA == 'kylla'
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q ffmpeg fonts-noto-color-emoji
@@ -126,14 +151,14 @@ jobs:
       # Puheet, esikuuntelut ja kannet talteen ajosta toiseen, ettei samoja
       # lauseita tilata ElevenLabsilta uudestaan.
       - uses: actions/cache@v4
-        if: steps.aika.outputs.aja == 'kylla'
+        if: env.AJA == 'kylla'
         with:
           path: output/.valimuisti
           key: video-valimuisti-${{ github.run_id }}
           restore-keys: video-valimuisti-
 
       - name: Tee video
-        if: steps.aika.outputs.aja == 'kylla'
+        if: env.AJA == 'kylla'
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           SIEMEN: ${{ github.event.inputs.siemen }}
@@ -143,7 +168,7 @@ jobs:
           echo "NIMI=$(basename "$tiedosto" .mp4)" >> "$GITHUB_ENV"
 
       - uses: actions/upload-artifact@v4
-        if: steps.aika.outputs.aja == 'kylla'
+        if: env.AJA == 'kylla'
         with:
           name: ${{ env.NIMI }}
           path: |
@@ -156,7 +181,7 @@ jobs:
       # mukaan. Ajetaan aamuvideon jälkeen, vaikka se olisi kaatunut.
       - name: Tee iltavideo
         id: ilta
-        if: steps.aika.outputs.aja == 'kylla' && !cancelled()
+        if: env.AJA == 'kylla' && !cancelled()
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           TYYPPI: ${{ github.event.inputs.tyyppi }}
@@ -167,7 +192,7 @@ jobs:
           if [ -n "$tiedosto" ]; then echo "ILTA=$(basename "$tiedosto" .mp4)" >> "$GITHUB_ENV"; fi
 
       - uses: actions/upload-artifact@v4
-        if: steps.aika.outputs.aja == 'kylla' && !cancelled() && env.ILTA != ''
+        if: env.AJA == 'kylla' && !cancelled() && env.ILTA != ''
         with:
           name: ${{ env.ILTA }}
           path: |
@@ -181,7 +206,7 @@ jobs:
       # silloin vain onnistunut. Käsiajossa vain, jos julkaise on valittu.
       - name: Julkaise R2:een
         if: >-
-          steps.aika.outputs.aja == 'kylla' && !cancelled() &&
+          env.AJA == 'kylla' && !cancelled() &&
           (github.event_name == 'schedule' || github.event.inputs.julkaise == 'true')
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}

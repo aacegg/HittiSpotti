@@ -279,7 +279,7 @@ for q in PANKKI:
             nahty[a] = t
         rivit.append([t, x["n"], round(x["o"], 5), "|".join(al)])
     peli.append({"id": q["id"], "k": q["kysymys"], "v": rivit})
-ULOS = os.environ.get("HARV_ULOS", str(JUURI / "harvinainen.json"))
+ULOS = os.environ.get("HARV_ULOS", "vanha-peli.json")   # vanha yhden tiedoston muoto, ei enää pelissä
 json.dump({"kysymykset": peli}, open(ULOS, "w"), ensure_ascii=False, separators=(",", ":"))
 print(ULOS, len(peli), "kysymystä", os.path.getsize(ULOS) // 1024, "kt")
 

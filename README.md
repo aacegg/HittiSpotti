@@ -305,32 +305,42 @@ scripts/tee_aanet.py      katalogin jako julkaistaviin osiin
 
 ## Harvinaisin (kehitteillä)
 
-Krillionin tapainen sanapeli musiikista: kolme kysymystä päivässä
-("Nimeä Suomen euroviisuedustaja", "Nimeä Eppu Normaalin biisi"), ja
-pisteet tulevat siitä, kuinka harva muu keksii saman oikean vastauksen.
-Sivu `harvinainen.html` toimii vain testisivulla, tuotannossa näkyy
-"Tulossa pian".
+Krillionin kaltainen peli musiikista: seitsemän kysymystä päivässä,
+25 sekuntia kysymystä kohti. Pelaaja kirjoittaa vastauksen itse, ja
+pisteet tulevat siitä, kuinka harva muu keksii saman oikean vastauksen:
+yleisin 10, harvinaisin 100. Sivu `harvinainen.html` toimii vain
+testisivulla, tuotannossa näkyy "Tulossa pian".
 
-- **Vastauslistat** kootaan etukäteen (`scripts/harvinainen/pankki.py` ->
-  `harvinainen.json`): Wikipedia, Wikidata ja iTunes. Mukana vain
-  kysymykset, joiden lista on kattava. Biisin nimeen perustuvat kysymykset
-  ("biisi, jonka nimessä on eläin") ja festarit jätettiin pois, koska lista
-  tunsi vain osan oikeista vastauksista.
-- **Harvinaisuus** on ennusteen (Wikipedian katselut, iTunesin
-  suosiojärjestys, HittiSpotin tunnistustilastot) ja pelaajien oikeiden
-  vastausten sekoitus. Ennuste painaa 30 pelaajan verran, joten oikeat
-  vastaukset ottavat vallan nopeasti. Määrät ovat kysymyskohtaisia kaikkien
-  päivien yli (taulu `harv_maara`), joten kysymyksen toistuessa pohjana on
-  kaikki aiempi.
-- **Pisteet** lukittuvat vastaushetkellä: yleisin vastaus 10, yksi sadasta
-  100.
-- **Kirjoitusvirheet** sallitaan (1-2 merkkiä nimen pituuden mukaan), ja
-  nimen alku riittää, jos se sopii vain yhteen vastaukseen.
+- **Kysymykset** ovat laajoja ("Nimeä brittiläinen yhtye", "Nimeä
+  kielisoitin", "Nimeä suomalainen artisti, jonka nimi alkaa K:lla").
+  Jokainen päivä ottaa yhden kysymyksen seitsemältä paikalta: suomalaiset
+  artistit, ulkomaiset artistit, soittimet, artistin biisit,
+  musiikkityylit, säveltäjät ja alkukirjainkysymykset.
+- **Vastauslistat** kootaan etukäteen hakemistoon `harvinainen/`
+  (`scripts/harvinainen/`): Wikidatasta noin 7800 suomalaista ja 21 000
+  ulkomaista artistia tai yhtyettä, 1250 soitinta, 1000 musiikkityyliä ja
+  9800 säveltäjää, lisäksi HittiSpotin katalogin artistit, euroviisu-
+  edustajat, Vain elämää -artistit ja 25 artistin biisit iTunesista.
+  Kysymys on lista ja ehto, ja vastaus etsitään koko listasta, joten peli
+  osaa sanoa "Sanni ei ala K-kirjaimella".
+- **Harvinaisuus** on ennusteen ja pelaajien oikeiden vastausten
+  sekoitus. Ennuste tulee Wikipedia-kieliversioiden määrästä kerrottuna
+  sillä, kuinka paljon henkilön nimissä on Wikidatassa levytyksiä tai
+  sävellyksiä (muuten Marilyn Monroe olisi yleisin naisartisti),
+  suomalaisille lisäksi HittiSpotin tunnistustilastoista. Ennuste painaa
+  30 pelaajan verran, joten oikeat vastaukset ottavat vallan nopeasti.
+  Määrät ovat kysymyskohtaisia kaikkien päivien yli (taulu `harv_maara`).
+- **Pisteet** lukittuvat vastaushetkellä.
+- **Kirjoitusvirheet** sallitaan (1-2 merkkiä nimen pituuden mukaan),
+  henkilöistä kelpaa pelkkä sukunimi ja nimen alku riittää, jos se sopii
+  vain yhteen vastaukseen.
 - **Tunnistamattomat vastaukset** tallentuvat sellaisinaan tauluun
-  `harv_tuntematon` 30 päiväksi. Niistä näkee, mitä listoilta puuttuu:
-  lisää puuttuva vastaus lähtötietoihin ja aja `pankki.py` uudestaan.
-  Vastauksen tunniste lasketaan nimestä, joten julkaistun vastauksen
-  kirjoitusasua ei pidä muuttaa.
+  `harv_tuntematon` 30 päiväksi. Niistä näkee, mitä listoilta puuttuu.
+  Vastauksen ja kysymyksen tunnisteita ei saa muuttaa julkaisun jälkeen,
+  koska palvelimen määrät ovat niiden alla (ks. `tee_peli.py`).
+
+Listojen päivitys: `hae_wikidata.py` (ja `TEOKSET=1 hae_wikidata.py`),
+`pankki.py`, `tee_peli.py`, sitten `node testit/harvinainen.mjs`.
 
 ## Ideoita jatkoon
 

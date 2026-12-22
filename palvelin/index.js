@@ -53,7 +53,7 @@ function jouluTulokset(k) {
 /* Harvinaisin. Vastausmäärät ovat kysymyskohtaisia kaikkien päivien yli,
  * joten kysymyksen tullessa uudestaan harvinaisuus lasketaan kaikista
  * aiemmista vastauksista. Testisivun kysymykset ovat omia avaimiaan. */
-const HARV_TEHTAVIA = 5;          // vastauksia yhdessä lähetyksessä enintään
+const HARV_TEHTAVIA = 7;          // päivän kysymykset: vastauksia lähetyksessä enintään
 const HARV_TUNTEMATTOMIA = 15;    // tunnistamattomia tekstejä lähetyksessä
 const HARV_SAILYTYS_PV = 30;      // tunnistamattomat tekstit
 const HARV_KYSYMYS = /^[a-z0-9-]{1,40}$/;

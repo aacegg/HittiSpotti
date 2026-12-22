@@ -73,12 +73,12 @@ vaita("samat tekstit lasketaan yhteen", db.prepare("SELECT n FROM harv_tuntemato
 
 vaita("vieras osoite hylätään", await laheta({ p, v: [["euroviisut", "a"]] }, "https://huijari.example") === 403);
 vaita("sama kysymys kahdesti hylätään", await laheta({ p, v: [["euroviisut", "a"], ["euroviisut", "b"]] }) === 400);
-vaita("liian monta vastausta hylätään", await laheta({ p, v: Array.from({ length: 6 }, (_, i) => [`k${i}`, "a"]) }) === 400);
+vaita("liian monta vastausta hylätään", await laheta({ p, v: Array.from({ length: 8 }, (_, i) => [`k${i}`, "a"]) }) === 400);
 vaita("kelvoton kysymys hylätään", await laheta({ p, v: [["Euro viisut", "a"]] }) === 400);
 vaita("kelvoton vastaus hylätään", await laheta({ p, v: [["euroviisut", "a-b"]] }) === 400);
 vaita("tyhjä lähetys hylätään", await laheta({ p, v: [], t: [] }) === 400);
 vaita("kelvoton päivä hylätään", await laheta({ p: "eilen", v: [["euroviisut", "a"]] }) === 400);
-vaita("kelvoton haku hylätään", await maarat("a,b,c,d,e,f") === 400 && await maarat("") === 400);
+vaita("kelvoton haku hylätään", await maarat("a,b,c,d,e,f,g,h") === 400 && await maarat("") === 400);
 
 const oikeaNyt = Date.now;
 Date.now = () => Date.UTC(2027, 0, 30);

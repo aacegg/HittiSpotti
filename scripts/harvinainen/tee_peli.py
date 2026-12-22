@@ -1,0 +1,285 @@
+"""Kokoaa Harvinaisimman pelitiedostot hakemistoon harvinainen/.
+
+    python3 scripts/harvinainen/hae_wikidata.py     (laajat listat, harvoin)
+    python3 scripts/harvinainen/pankki.py           (pienet listat ja artistien biisit)
+    python3 scripts/harvinainen/tee_peli.py
+
+TULOS
+  harvinainen/kysymykset.json  kaikki kysymykset: teksti, lista, ehto,
+                               paikka (päivän seitsemästä) ja alfa
+  harvinainen/<lista>.json     hyväksytyt vastaukset:
+                               [tunniste, nimi, suosio, "alias|alias", "tagit"]
+
+Peli lataa vain päivän kysymysten listat. Kysymys on lista ja ehto, esim.
+"ulkomaiset" + tagi "yhtye" + alkukirjain "k". Pelaajan vastaus etsitään
+koko listasta, joten peli osaa sanoa "Cheek ei ala K:lla" eikä vain "emme
+tunnista".
+
+ENNUSTE
+Vastauksen ennuste on suosio^alfa / summa ehdon täyttävistä. Alfa haetaan
+kysymyskohtaisesti niin, että yleisin vastaus saa KARKI-osuuden. Suosio:
+Wikipedia-kieliversioiden määrä (Wikidata), suomalaisille artisteille
+lisäksi HittiSpotin tunnistustilastot, artistien biiseille iTunesin
+hakujärjestys.
+
+TUNNISTEET
+Vastauksen tunniste lasketaan listan nimestä ja Wikidata-id:stä (tai
+nimestä), kysymyksen tunniste on kirjoitettu alle käsin. Kumpaakaan ei saa
+muuttaa julkaisun jälkeen: palvelimen vastausmäärät ovat niiden alla.
+"""
+import json, os, re, sys, unicodedata
+from collections import defaultdict
+from pathlib import Path
+
+HAK = Path(__file__).resolve().parent
+JUURI = HAK.parent.parent
+DATA = HAK / "data"
+ULOS = JUURI / "harvinainen"
+sys.path.insert(0, str(HAK))
+os.chdir(DATA)          # koonti.py:n välimuisti data/-hakemistoon
+import koonti
+
+KARKI = 0.2
+
+
+def nrm(s):
+    s = unicodedata.normalize("NFD", str(s).lower().replace("&", " ja "))
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+def tunniste(teksti):
+    h = 2166136261
+    for c in teksti.encode():
+        h = ((h ^ c) * 16777619) & 0xFFFFFFFF
+    n, out = h, ""
+    while n:
+        n, r = divmod(n, 36)
+        out = "0123456789abcdefghijklmnopqrstuvwxyz"[r] + out
+    return out or "0"
+
+
+def aliakset(nimi, muut=()):
+    a = set()
+    for x in [nimi, *muut]:
+        a.add(x)
+        a.add(re.sub(r"\s*[\(\[][^)\]]*[\)\]]", "", x).strip())
+    a = {nrm(x) for x in a} - {nrm(nimi), ""}
+    return sorted(a)
+
+
+# ---------------- Siivous ----------------
+SOITIN_POIS = re.compile(
+    r"^(fender|gibson|jackson|shure|roland|korg|yamaha|technics|esp|rickenbacker|martin|minimoog|polymoog|moog taurus|ems|"
+    r"fairlight|synclavier|wii|airpods|continuum|upic|telharmonium|trautonium|rhodes$|humbucker|p-90|fuzz|e-bow|talk box)"
+    r"|mikrofon|kaiutin|kuuloke|subwoofer|miksaus|äänityöasema|musiikkityöasema|efekti|pedaali|pianolanka|sormio$|äänirasia|"
+    r"kaikulaite|stenomaski|tracker|circuit bending|luettelo|multimedia|hypermedia|^hyrrä$|spinneri|dreidel|sireeni|"
+    r"hälytin|megafoni|hydrofoni|kunnialaukaus|tuulikone|myrskykone|^kieli$|^se$|^tiny$|laidallinen|jalkio|gramofoni|"
+    r"fonografi|äänipalkki|resonanssikieli|automaattisoitin|kansansoitin|soittorasia|"
+    r"sopraano|sopranista|tenori|tenor buffo|basso buffo|baritoni|bassobaritoni|baritenori|altto$|kontra-altto|"
+    r"haute-contre|subretti|lauluääni|naisääni|puhelaulu|"
+    r"(^|\s)(idiofoni|membranofoni|aerofoni|kordofoni|elektrofoni)|fonit$|aerofonit|idiofonit|"
+    r"^(kielisoitin|kielisoittimet|lyömäsoitin|puhallinsoitin|kosketinsoitin|jousisoitin|näppäilysoitin|sähkösoitin|"
+    r"signaalisoitin|laattasoitin|viulusoittimet|vapaalehdykkäsoitin|ruokolehdykkäsoitin|yksilehdykkäinen ruokolehtisoitin|"
+    r"kaksoisruokolehdykkäsoittimet|tuulikapselisoitin|kiinteärakenteinen kordofoni|varsiluuttu|vapaa-aerofoni|"
+    r"kehykselliset näppäilyidiofonit|lastuidiofonit|levymäiset tai kammanmuotoiset näppäilyidiofonit|näppäilyidiofonit)$",
+    re.I)
+
+
+def lue(nimi):
+    p = DATA / f"wd-{nimi}.json"
+    return json.loads(p.read_text()) if p.exists() else []
+
+
+# ---------------- Listat ----------------
+LISTAT = {}          # lista -> [ {id, nimi, pop, al, tagit} ]
+
+
+def lisaa_lista(lid, rivit):
+    nahty, out = set(), []
+    for r in sorted(rivit, key=lambda r: -r["pop"]):
+        k = nrm(r["nimi"])
+        if not k or k in nahty:
+            continue
+        nahty.add(k)
+        out.append(r)
+    idt = [r["id"] for r in out]
+    assert len(idt) == len(set(idt)), lid
+    LISTAT[lid] = out
+
+
+kat = json.load(open(JUURI / "katalogi.json"))
+tilastot = koonti.hae([s["id"] for s in kat])
+maine = defaultdict(float)
+for s in kat:
+    for a in re.split(r"\s+(?:&|feat\.?|ft\.?|x)\s+|,\s+", s["artist"]):
+        maine[nrm(a)] += koonti.tunnettuus(tilastot.get(s["id"]), s.get("tier")) ** 2
+
+
+def musiikki(e, taysi=15):
+    """Wikipedia-kieliversiot kerrottuna sillä, kuinka paljon Wikidatassa on
+    henkilön tai yhtyeen nimissä biisejä ja levyjä (sävellyksiä): yksi levytys
+    ei tee Marilyn Monroesta tai Franz Beckenbauerista yleistä vastausta."""
+    return e["s"] * (0.1 + 0.9 * min(1, e.get("w", 0) / taysi))
+
+
+def sukunimi(e):
+    """Henkilön sukunimi omaksi aliakseen ("Mozart", "Presley"), kun se on
+    tarpeeksi pitkä ollakseen tunnistettava. Jos sama sukunimi on usealla,
+    peli tulkitsee sen tunnetuimmaksi."""
+    if e.get("t", "henkilo") == "yhtye":
+        return []
+    osat = re.sub(r"\s*\([^)]*\)", "", e["n"]).split()
+    return [osat[-1]] if len(osat) >= 2 and len(osat[-1]) >= 5 else []
+
+
+def wd_lista(lid, nimi, suodin=None, tagit=lambda e: [], pop=musiikki, henkilot=False):
+    rivit = []
+    for e in lue(nimi):
+        if suodin and not suodin(e):
+            continue
+        rivit.append({"id": tunniste(f"{lid}:{e['q']}"), "nimi": e["n"], "pop": pop(e),
+                      "al": aliakset(e["n"], e.get("a", []) + (sukunimi(e) if henkilot else [])), "tagit": tagit(e)})
+    return rivit
+
+
+# Suomalaiset artistit ja yhtyeet: Wikidata + HittiSpotin katalogin artistit.
+suo = wd_lista("suomalaiset", "suomalaiset", tagit=lambda e: [e["t"]], henkilot=True,
+               pop=lambda e: musiikki(e) + 20 * maine.get(nrm(e["n"]), 0))
+tunnetut = {nrm(r["nimi"]) for r in suo} | {a for r in suo for a in r["al"]}
+lisatyt = 0
+for a, m in maine.items():
+    if a and a not in tunnetut and m > 0.3:
+        nimi = next((x for s in kat for x in re.split(r"\s+(?:&|feat\.?|ft\.?|x)\s+|,\s+", s["artist"]) if nrm(x) == a), a)
+        suo.append({"id": tunniste(f"suomalaiset:{a}"), "nimi": nimi, "pop": 20 * m, "al": [], "tagit": []})
+        lisatyt += 1
+lisaa_lista("suomalaiset", suo)
+print("suomalaiset", len(LISTAT["suomalaiset"]), "joista katalogista lisätty", lisatyt)
+
+# Pitkä häntä pois: tuskin kukaan kirjoittaa henkilöä, jolla on kaksi
+# kieliversiota eikä yhtään levytystä, ja lista on joka päivä ladattavana.
+lisaa_lista("ulkomaiset", wd_lista("ulkomaiset", "ulkomaiset", suodin=lambda e: e["s"] > 2 or e.get("w", 0) > 0, henkilot=True,
+                                   tagit=lambda e: [e["t"], *e.get("m", [])]))
+lisaa_lista("soittimet", wd_lista("soittimet", "soittimet", suodin=lambda e: not SOITIN_POIS.search(e["n"]),
+                                  tagit=lambda e: e.get("laji", [])))
+lisaa_lista("genret", wd_lista("genret", "genret"))
+lisaa_lista("saveltajat", wd_lista("saveltajat", "saveltajat", suodin=lambda e: e["s"] > 2 or e.get("w", 0) > 0, henkilot=True,
+                                   tagit=lambda e: e.get("m", []), pop=lambda e: musiikki(e, 30)))
+
+# Pienet listat pankki.py:ltä (euroviisut, Vain elämää, artistien biisit).
+PIENET = {"euroviisut": "euroviisut", "vainelamaa": "vainelamaa"}
+pankki = json.loads((DATA / "pankki.json").read_text())
+for q in pankki:
+    if q["id"] in PIENET or q["id"].startswith("artisti-"):
+        lid = PIENET.get(q["id"], q["id"].replace("artisti-", "biisit-"))
+        lisaa_lista(lid, [{"id": tunniste(f"{lid}:{nrm(x['n'])}"), "nimi": x["n"], "pop": x["o"],
+                           "al": [a for a in x["a"] if a != nrm(x["n"])], "tagit": []} for x in q["vastaukset"]])
+
+# ---------------- Kysymykset ----------------
+MAAT = {"ruotsalainen": "Q34", "norjalainen": "Q20", "tanskalainen": "Q35", "brittiläinen": "Q145",
+        "yhdysvaltalainen": "Q30", "saksalainen": "Q183", "ranskalainen": "Q142", "italialainen": "Q38",
+        "kanadalainen": "Q16", "venäläinen": "Q159", "itävaltalainen": "Q40", "irlantilainen": "Q27",
+        "australialainen": "Q408", "virolainen": "Q191"}
+K = []
+
+
+def kys(paikka, kid, teksti, lista, tagit=(), alku=None, sana=None):
+    K.append({"id": kid, "k": teksti, "l": lista, "p": paikka,
+              "e": {k: v for k, v in (("t", [list(t) for t in tagit]), ("a", alku), ("s", sana)) if v}})
+
+
+def kirjain(lista, paikka, kuvaus, kirjaimet):
+    for x in kirjaimet:
+        kys(paikka, f"{lista}-alku-{x}", f"Nimeä {kuvaus}, jonka nimi alkaa {x.upper()}-kirjaimella", lista, alku=x)
+
+
+# 1 suomalaiset
+kys(1, "suomalainen-yhtye", "Nimeä suomalainen yhtye", "suomalaiset", [["yhtye"]])
+kys(1, "suomalainen-naisartisti", "Nimeä suomalainen naisartisti", "suomalaiset", [["nainen"]])
+kys(1, "suomalainen-miesartisti", "Nimeä suomalainen miesartisti", "suomalaiset", [["mies"]])
+kys(1, "suomalainen-artisti", "Nimeä suomalainen artisti tai yhtye", "suomalaiset")
+kys(1, "euroviisut", "Nimeä Suomen euroviisuedustaja", "euroviisut")
+kys(1, "vainelamaa", "Nimeä artisti, joka on ollut Vain elämää -ohjelmassa", "vainelamaa")
+kirjain("suomalaiset", 1, "suomalainen artisti tai yhtye", "kms")
+# 2 ulkomaiset
+kys(2, "ulkomainen-yhtye", "Nimeä ulkomainen yhtye", "ulkomaiset", [["yhtye"]])
+kys(2, "ulkomainen-naisartisti", "Nimeä ulkomainen naisartisti", "ulkomaiset", [["nainen"]])
+kys(2, "ulkomainen-miesartisti", "Nimeä ulkomainen miesartisti", "ulkomaiset", [["mies"]])
+kys(2, "ruotsalainen-artisti", "Nimeä ruotsalainen artisti tai yhtye", "ulkomaiset", [[MAAT["ruotsalainen"]]])
+kys(2, "brittilainen-yhtye", "Nimeä brittiläinen yhtye", "ulkomaiset", [["yhtye"], [MAAT["brittiläinen"]]])
+kys(2, "yhdysvaltalainen-naisartisti", "Nimeä yhdysvaltalainen naisartisti", "ulkomaiset", [["nainen"], [MAAT["yhdysvaltalainen"]]])
+kys(2, "pohjoismainen-artisti", "Nimeä ruotsalainen, norjalainen, tanskalainen tai islantilainen artisti tai yhtye",
+    "ulkomaiset", [["Q34", "Q20", "Q35", "Q189"]])
+kys(2, "saksalainen-artisti", "Nimeä saksalainen artisti tai yhtye", "ulkomaiset", [[MAAT["saksalainen"]]])
+# 3 soittimet
+kys(3, "soitin", "Nimeä soitin", "soittimet")
+kys(3, "kielisoitin", "Nimeä kielisoitin", "soittimet", [["kieli"]])
+kys(3, "puhallinsoitin", "Nimeä puhallinsoitin", "soittimet", [["puhallin"]])
+kys(3, "lyomasoitin", "Nimeä lyömäsoitin", "soittimet", [["lyomä"]])
+kys(3, "kosketinsoitin", "Nimeä kosketinsoitin", "soittimet", [["kosketin"]])
+kirjain("soittimet", 3, "soitin", "kbt")
+# 4 artistien biisit
+for lid in sorted(l for l in LISTAT if l.startswith("biisit-")):
+    q = next(x for x in pankki if x["id"] == lid.replace("biisit-", "artisti-"))
+    kys(4, lid, q["kysymys"], lid)
+# 5 musiikkityylit
+kys(5, "musiikkityyli", "Nimeä musiikkityyli", "genret")
+kys(5, "rock-tyyli", "Nimeä musiikkityyli, jonka nimessä on sana rock", "genret", sana="rock")
+kys(5, "metal-tyyli", "Nimeä musiikkityyli, jonka nimessä on sana metal", "genret", sana="metal")
+kys(5, "pop-tyyli", "Nimeä musiikkityyli, jonka nimessä on sana pop", "genret", sana="pop")
+kirjain("genret", 5, "musiikkityyli", "bfps")
+# 6 säveltäjät
+kys(6, "saveltaja", "Nimeä säveltäjä", "saveltajat")
+kys(6, "suomalainen-saveltaja", "Nimeä suomalainen säveltäjä", "saveltajat", [["Q33"]])
+for maa in ("saksalainen", "italialainen", "ranskalainen", "venäläinen", "itävaltalainen"):
+    kys(6, f"{maa.replace('ä', 'a')}-saveltaja", f"Nimeä {maa} säveltäjä", "saveltajat", [[MAAT[maa]]])
+# 7 kirjaimet sekaisin
+kirjain("ulkomaiset", 7, "ulkomainen artisti tai yhtye", "abmst")
+kirjain("suomalaiset", 7, "suomalainen artisti tai yhtye", "ahjlprtv")
+
+
+def tayttaa(r, e):
+    if any(not set(ryhma) & set(r["tagit"]) for ryhma in e.get("t", [])):
+        return False
+    n = nrm(r["nimi"])
+    if e.get("a") and not re.sub(r"^the ", "", n).startswith(e["a"]):
+        return False
+    if e.get("s") and e["s"] not in n:
+        return False
+    return True
+
+
+def alfa(pop):
+    ala, yla = 0.05, 4.0
+    for _ in range(50):
+        a = (ala + yla) / 2
+        s = sum(p ** a for p in pop)
+        if max(pop) ** a / s > KARKI:
+            yla = a
+        else:
+            ala = a
+    return round(a, 4)
+
+
+ULOS.mkdir(exist_ok=True)
+for vanha in ULOS.glob("*.json"):
+    vanha.unlink()
+kaytetyt = set()
+ulos_k = []
+for q in K:
+    sopivat = [r for r in LISTAT[q["l"]] if tayttaa(r, q["e"])]
+    if len(sopivat) < 30:
+        print("POIS, liian vähän vastauksia:", q["id"], len(sopivat))
+        continue
+    q["al"] = alfa([max(r["pop"], 1e-6) for r in sopivat])
+    kaytetyt.add(q["l"])
+    ulos_k.append(q)
+    print(f"{q['p']} {q['id']:42} {len(sopivat):5}  " + ", ".join(r["nimi"] for r in sopivat[:4]))
+
+for lid in kaytetyt:
+    rivit = [[r["id"], r["nimi"], round(r["pop"], 3) if r["pop"] < 10 else round(r["pop"]), "|".join(r["al"]), " ".join(r["tagit"])]
+             for r in LISTAT[lid]]
+    (ULOS / f"{lid}.json").write_text(json.dumps({"v": rivit}, ensure_ascii=False, separators=(",", ":")))
+(ULOS / "kysymykset.json").write_text(json.dumps({"kysymykset": ulos_k}, ensure_ascii=False, separators=(",", ":")))
+koko = sum(p.stat().st_size for p in ULOS.glob("*.json"))
+print(len(ulos_k), "kysymystä,", len(kaytetyt), "listaa,", koko // 1024, "kt")

@@ -43,11 +43,13 @@ def otsikko(art):
     return re.sub(r"\s*\([^)]*\)$", "", unquote(art.rsplit("/wiki/", 1)[1]).replace("_", " "))
 
 
-def koosta(rivit, lisa=()):
+def koosta(rivit, lisa=(), englanti=False):
+    """englanti: nimeksi englanninkielinen, jos suomenkielistä ei ole
+    (musiikkityylit: punk rockilla ei ole suomenkielistä nimeä)."""
     out = {}
     for r in rivit:
         q = r["x"].rsplit("/", 1)[1]
-        nimi = r.get("l") or (r.get("art") and otsikko(r["art"]))
+        nimi = r.get("l") or (r.get("art") and otsikko(r["art"])) or (englanti and r.get("en"))
         if not nimi:
             continue
         e = out.setdefault(q, {"q": q, "n": nimi, "a": set(), "s": int(r["s"])})
@@ -119,7 +121,8 @@ def soittimet():
 
 
 def genret():
-    return koosta(wd.sparql(f"""SELECT ?x ?l ?al ?s ?art WHERE {{ ?x wdt:P31/wdt:P279* wd:Q188451. {nimet()} }}"""))
+    return koosta(wd.sparql(f"""SELECT ?x ?l ?al ?en ?s ?art WHERE {{ ?x wdt:P31/wdt:P279* wd:Q188451. {nimet(kieli_en=True)} }}"""),
+                  englanti=True)
 
 
 def saveltajat():

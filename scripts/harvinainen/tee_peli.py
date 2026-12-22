@@ -164,7 +164,41 @@ lisaa_lista("ulkomaiset", wd_lista("ulkomaiset", "ulkomaiset", suodin=lambda e: 
                                    tagit=lambda e: [e["t"], *e.get("m", [])]))
 lisaa_lista("soittimet", wd_lista("soittimet", "soittimet", suodin=lambda e: not SOITIN_POIS.search(e["n"]),
                                   tagit=lambda e: e.get("laji", [])))
-lisaa_lista("genret", wd_lista("genret", "genret"))
+# Musiikkityylit: Wikidatan kieliversiomäärä painottaa maailmalla tunnettuja
+# (flamenco, samba) suomalaisten tuttujen (iskelmä, humppa) ohi. Tutuimmille
+# annetaan suosio käsin, ja yleiset kirjoitusasut lisätään aliaksiksi.
+TUTUT_TYYLIT = {"rock": 200, "popmusiikki": 190, "rap": 160, "metallimusiikki": 150, "jazz": 150,
+                "punk rock": 130, "iskelmämusiikki": 130, "blues": 120, "länsimainen taidemusiikki": 110,
+                "heavy metal": 110, "reggae": 100, "country": 100, "tango": 90, "disko": 90, "tekno": 90,
+                "kansanmusiikki": 80, "ooppera": 80, "humppa": 80, "soul": 70, "rock and roll": 70, "hard rock": 70,
+                "funk": 60, "house": 60, "rhythm and blues": 60, "elektroninen musiikki": 60, "gospel": 50, "ska": 50,
+                "grunge": 50, "trance": 50, "black metal": 50, "death metal": 50, "indie rock": 50, "emo": 40,
+                "dubstep": 40, "swing": 40, "valssi": 40, "jenkka": 30}
+LISA_ALIAKSET = {"punk rock": ["punk", "punkrock", "punk-rock"], "rap": ["hiphop", "hip hop", "hip-hop", "räppi"],
+                 "kansanmusiikki": ["folk", "folkmusiikki"], "indie rock": ["indie"], "metallimusiikki": ["metalli", "metal", "hevi", "heavy"],
+                 "iskelmämusiikki": ["iskelmä", "schlager"], "länsimainen taidemusiikki": ["klassinen", "klassinen musiikki"],
+                 "country": ["kantri"], "elektroninen musiikki": ["elektroninen", "elektro"]}
+TUTUT_TYYLIT_N = {nrm(k): v for k, v in TUTUT_TYYLIT.items()}
+LISA_N = {nrm(k): v for k, v in LISA_ALIAKSET.items()}
+genret = wd_lista("genret", "genret")
+for r in genret:
+    n = nrm(r["nimi"])
+    r["pop"] = TUTUT_TYYLIT_N.get(n, r["pop"])
+    r["al"] = sorted(set(r["al"]) | {nrm(a) for a in LISA_N.get(n, [])})
+# Tutut tyylit, jotka puuttuvat Wikidatan haulta (punk rockilta puuttuu
+# Wikidatassa nimi kaikilla kielillä), lisätään käsin.
+loytyy = {nrm(r["nimi"]) for r in genret}
+for nimi, pop in TUTUT_TYYLIT.items():
+    if nrm(nimi) not in loytyy:
+        genret.append({"id": tunniste(f"genret:{nrm(nimi)}"), "nimi": nimi, "pop": pop,
+                       "al": sorted({nrm(a) for a in LISA_ALIAKSET.get(nimi, [])}), "tagit": []})
+        print("musiikkityyli lisätty käsin:", nimi)
+
+# Käsin lisätty kirjoitusasu voittaa samannimisen vähäisen kohteen: "punk"
+# on punk rock eikä Wikidatan pieni "punk"-kohde.
+varatut = {nrm(a) for v in LISA_ALIAKSET.values() for a in v}
+genret = [r for r in genret if nrm(r["nimi"]) not in varatut or nrm(r["nimi"]) in TUTUT_TYYLIT_N]
+lisaa_lista("genret", genret)
 lisaa_lista("saveltajat", wd_lista("saveltajat", "saveltajat", suodin=lambda e: e["s"] > 2 or e.get("w", 0) > 0, henkilot=True,
                                    tagit=lambda e: e.get("m", []), pop=lambda e: musiikki(e, 30)))
 

@@ -34,6 +34,7 @@
 
   const $ = (id) => document.getElementById(id);
   const TUOTANTO = /(^|\.)hittispotti\.fi$/.test(location.hostname);
+  const TESTISIVU = location.hostname.startsWith("hittispotti-testi.");
   const PAIKALLINEN = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === "file:";
   const pad = (n) => String(n).padStart(2, "0");
   const paivaAvain = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -305,6 +306,9 @@
       $("h-lataus").textContent = "Peli tarvitsee palvelimen: kokeile testisivulla.";
       return;
     }
+    // Testisivulla ?p=VVVV-KK-PP pelaa minkä tahansa päivän (Uusi kierros -nappi).
+    const testiPaiva = new URLSearchParams(location.search).get("p");
+    if ((TESTISIVU || PAIKALLINEN) && /^20\d\d-\d\d-\d\d$/.test(testiPaiva || "")) tila.pvm = testiPaiva;
     tila.kysymykset = (await palvelin(`/harvinainen/paiva?p=${tila.pvm}`)).kysymykset;
     const idt = tila.kysymykset.map((k) => k.id).join();
     const tallennettu = store.get(tila.pvm, null);
@@ -322,6 +326,15 @@
     $("h-ohita").addEventListener("click", ohita);
     $("h-seuraava").addEventListener("click", seuraava);
     $("h-jaa").addEventListener("click", jaa);
+    if (TESTISIVU || PAIKALLINEN) {
+      $("h-uusi").hidden = false;
+      $("h-uusi").addEventListener("click", () => {
+        const d = new Date(Date.UTC(2027, 0, 1) + Math.floor(Math.random() * 3650) * 86400000);
+        const q = new URLSearchParams(location.search);
+        q.set("p", d.toISOString().slice(0, 10));
+        location.search = q.toString();
+      });
+    }
     kaynnista().catch((e) => { console.error(e); $("h-lataus").textContent = "Lataus ei onnistunut. Päivitä sivu."; });
   });
 })();

@@ -136,6 +136,12 @@ function arvioKelpaa(k) {
 const MAKSIMI = 6000;
 const KORI = 500;
 
+/* Harvinaisin: testisivulla saa pelata minkä tahansa päivän, jotta peliä voi
+ * testata loputtomasti. Testisivun vastaukset tallentuvat testi:-avaimilla. */
+const harvPaivaOk = (p, origin) => origin === TESTISIVU
+  ? typeof p === "string" && /^20\d\d-\d\d-\d\d$/.test(p) && !Number.isNaN(Date.parse(p))
+  : H.paivaKelpaa(p);
+
 function paivaKelpaa(k) {
   if (!k || !Number.isInteger(k.pisteet) || k.pisteet < 0 || k.pisteet > MAKSIMI) return false;
   if (typeof k.paiva !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(k.paiva)) return false;
@@ -540,7 +546,7 @@ export default {
      * eilisestä huomiseen, jotta tulevia kysymyksiä ei näe etukäteen. */
     if (req.method === "GET" && url.pathname === "/harvinainen/paiva") {
       const p = url.searchParams.get("p");
-      if (!H.paivaKelpaa(p)) return vastaus('{"virhe":"kelpaamaton päivä"}', 400, origin);
+      if (!harvPaivaOk(p, origin)) return vastaus('{"virhe":"kelpaamaton päivä"}', 400, origin);
       const kysymykset = (await harvPaivan(env, p)).map((k) => ({ id: k.id, k: k.k }));
       const vast = vastaus(JSON.stringify({ kysymykset }), 200, origin);
       vast.headers.set("cache-control", "public, max-age=3600");
@@ -557,7 +563,7 @@ export default {
       if (teksti.length > 500) return vastaus('{"virhe":"liian iso"}', 413, origin);
       let k;
       try { k = JSON.parse(teksti); } catch { return vastaus('{"virhe":"ei JSONia"}', 400, origin); }
-      if (!k || !H.paivaKelpaa(k.p) || typeof k.k !== "string") return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+      if (!k || !harvPaivaOk(k.p, origin) || typeof k.k !== "string") return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
       const kysymys = (await harvPaivan(env, k.p)).find((x) => x.id === k.k);
       if (!kysymys) return vastaus('{"virhe":"ei päivän kysymys"}', 400, origin);
       const avain = (origin === TESTISIVU ? "testi:" : "") + kysymys.id;
@@ -611,7 +617,7 @@ export default {
           return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
         }
       }
-      if (!H.paivaKelpaa(p)) return vastaus('{"virhe":"kelpaamaton päivä"}', 400, origin);
+      if (!harvPaivaOk(p, origin)) return vastaus('{"virhe":"kelpaamaton päivä"}', 400, origin);
       const avain = (origin === TESTISIVU ? "testi:" : "") + p;
       if (pisteet !== null) {
         await env.DB.prepare(`

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 400 800; src: url("file:///home/user/SongSpot-Suomi/fonts/bricolage-latin.woff2") format("woff2"); }
+:root { --display: "Bricolage Grotesque", system-ui, sans-serif; --sans: system-ui, -apple-system, sans-serif;
+  --t1: #4fae7f; --t2: #9db43c; --t3: #e0a233; --t4: #e8794a; --t5: #df5c66; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; display: flex; gap: 28px; background: #2b2b2b; font-family: var(--sans); }
+
+/* Kerrokset: väripaletti vaihtuu, kun pisteitä kertyy */
+.myymala { --tausta: linear-gradient(180deg, #f6eee1 0%, #eadcc6 100%); --teksti: #231a12; --himmea: #7a6b5b; --puu1: #b48a5f; --puu2: #8a6440;
+  --sela-l: 52%; --sela-s: 30%; --nappi: #231a12; --nappi-teksti: #f6eee1; --kentta: #fffaf2; --raja: #cdb89c; --pala: #dccbb2; }
+.takahuone { --tausta: linear-gradient(180deg, #5a4634 0%, #3a2c20 100%); --teksti: #f3e8d8; --himmea: #c2ad95; --puu1: #6e5640; --puu2: #45362a;
+  --sela-l: 34%; --sela-s: 20%; --nappi: #ece2d2; --nappi-teksti: #1a140e; --kentta: #2a2018; --raja: #7d6750; --pala: #4d3c2d; }
+.kellari { --tausta: radial-gradient(70% 45% at 50% 0%, #2c2219 0%, #120e0b 60%, #070605 100%); --teksti: #ece2d2; --himmea: #9c8f80; --puu1: #4a3a2c; --puu2: #241b14;
+  --sela-l: 20%; --sela-s: 12%; --nappi: #ece2d2; --nappi-teksti: #1a140e; --kentta: #0f0c09; --raja: #5a4a3a; --pala: #2e251c; }
+
+.puhelin { position: relative; width: 390px; height: 844px; overflow: hidden; color: var(--teksti); background: var(--tausta); border-radius: 28px; }
+/* Myymälän ikkunavalo ja kellarin pöly */
+.myymala::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(115deg, rgb(255 255 255 / .55) 0 18%, transparent 18% 26%, rgb(255 255 255 / .35) 26% 34%, transparent 34%); opacity: .5; }
+.kellari::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background-image: radial-gradient(circle, rgb(236 226 210 / .5) 0 1px, transparent 1.5px), radial-gradient(circle, rgb(236 226 210 / .3) 0 1px, transparent 1.5px);
+  background-size: 37px 53px, 61px 41px; background-position: 7px 11px, 23px 29px; }
+
+.yla { position: relative; display: flex; align-items: center; gap: 14px; padding: 22px 18px 0; }
+.takaisin { font-size: 22px; color: var(--himmea); }
+.palat { flex: 1; display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+.palat i { height: 6px; border-radius: 3px; background: var(--pala); }
+.syvyys { text-align: right; line-height: 1.1; }
+.syvyys b { display: block; font-family: var(--display); font-weight: 800; font-size: 18px; }
+.syvyys span { font-size: 12px; color: var(--himmea); }
+
+.numero { position: relative; margin: 26px 18px 6px; color: var(--himmea); font-size: 14px; }
+.kysymys { position: relative; margin: 0 18px; font-family: var(--display); font-weight: 800; font-size: 32px; line-height: 1.06; letter-spacing: -.01em; }
+.rivi { position: relative; display: grid; grid-template-columns: 44px 1fr; gap: 10px; align-items: center; margin: 24px 18px 0; }
+.kello { position: relative; width: 44px; height: 44px; }
+.kello svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.kello span { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 16px; }
+.kentta { padding: 14px; border-radius: 10px; border: 1.5px solid var(--raja); background: var(--kentta); color: var(--teksti); font-size: 18px; }
+.nappi { position: relative; display: block; margin: 12px 18px 0; padding: 16px; border-radius: 10px; background: var(--nappi); color: var(--nappi-teksti);
+  font: 700 17px var(--sans); text-align: center; }
+
+.hylly { position: absolute; left: 0; right: 0; }
+.taso { position: relative; height: 62px; }
+.taso::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: linear-gradient(var(--puu1), var(--puu2)); box-shadow: 0 3px 6px rgb(0 0 0 / .3); }
+.selat { position: absolute; left: 0; right: 0; bottom: 12px; height: 84%; padding: 0 10px; display: flex; align-items: flex-end; gap: 2px; overflow: hidden; }
+.selat b { flex: 0 0 auto; border-radius: 1px; box-shadow: inset -1px 0 rgb(0 0 0 / .2); }
+.tasonimi { position: absolute; left: 12px; bottom: 0; line-height: 12px; font-size: 10px; color: rgb(255 245 230 / .75); z-index: 1; }
+
+.kansi { position: absolute; width: 140px; height: 140px; filter: drop-shadow(0 12px 14px rgb(0 0 0 / .55)); }
+.vinyyli { position: absolute; left: 36%; top: 4%; width: 92%; height: 92%; border-radius: 50%; background: repeating-radial-gradient(circle, #141211 0 1.5px, #201d1b 1.5px 3px); }
+.vinyyli::after { content: ""; position: absolute; inset: 34%; border-radius: 50%; background: var(--tc); }
+.paperi { position: absolute; inset: 0; border-radius: 3px; background: #ece2d2; color: #1a140e; padding: 11px; display: flex; flex-direction: column; justify-content: space-between; }
+.paperi span { font-size: 10.5px; color: #6b6155; }
+.paperi b { font-family: var(--display); font-weight: 800; font-size: 20px; line-height: 1.02; }
+.tarra { position: absolute; right: -12px; bottom: -12px; width: 58px; height: 58px; border-radius: 50%; background: var(--tc); color: #1a140e;
+  display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 21px; transform: rotate(-8deg); box-shadow: 0 3px 8px rgb(0 0 0 / .4); }
+.loyto { position: absolute; left: 18px; right: 18px; }
+.loyto .taso-nimi { margin: 0; font-family: var(--display); font-weight: 800; font-size: 28px; color: var(--tc); }
+.loyto p { margin: 4px 0 0; color: var(--himmea); font-size: 16px; }
+.otsikko { position: absolute; left: 0; right: 0; bottom: 16px; text-align: center; font-size: 13px; color: #ccc; }
+</style>
+</head>
+<body>
+  <div class="puhelin myymala">
+    <div class="yla"><span class="takaisin">←</span><div class="palat"><i style="background:#8a7d6e"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="syvyys"><b>0 p</b><span>Myymälä</span></div></div>
+    <p class="numero">Kysymys 1/7</p>
+    <p class="kysymys">Nimeä brittiläinen yhtye</p>
+    <div class="rivi"><div class="kello"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="none" stroke="#dccbb2" stroke-width="4"/><circle cx="22" cy="22" r="19" fill="none" stroke="#c98a00" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="10"/></svg><span>23</span></div>
+      <div class="kentta">Blur|</div></div>
+    <span class="nappi">Vastaa</span>
+    <div class="hylly" id="h1" style="bottom:-40px"></div>
+  </div>
+
+  <div class="puhelin takahuone">
+    <div class="yla"><span class="takaisin">←</span><div class="palat"><i style="background:var(--t1)"></i><i style="background:var(--t3)"></i><i style="background:var(--t4)"></i><i style="background:#c2ad95"></i><i></i><i></i><i></i></div>
+      <div class="syvyys"><b>210 p</b><span>Takahuone</span></div></div>
+    <p class="numero">Kysymys 4/7</p>
+    <p class="kysymys">Nimeä kielisoitin</p>
+    <div class="rivi"><div class="kello"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="none" stroke="#4d3c2d" stroke-width="4"/><circle cx="22" cy="22" r="19" fill="none" stroke="#e9b04a" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="45"/></svg><span>16</span></div>
+      <div class="kentta">kantele|</div></div>
+    <span class="nappi">Vastaa</span>
+    <div class="hylly" id="h2" style="bottom:-40px"></div>
+  </div>
+
+  <div class="puhelin kellari">
+    <div class="yla"><span class="takaisin">←</span><div class="palat"><i style="background:var(--t1)"></i><i style="background:var(--t3)"></i><i style="background:var(--t4)"></i><i style="background:var(--t5)"></i><i style="background:var(--t3)"></i><i style="background:var(--t4)"></i><i style="background:var(--t5)"></i></i></div>
+      <div class="syvyys"><b>482 p</b><span>Kellari</span></div></div>
+    <p class="numero">Kysymys 7/7</p>
+    <p class="kysymys" style="font-size:24px;color:var(--himmea)">Nimeä Popedan biisi</p>
+    <div class="hylly" id="h3" style="top:140px"></div>
+    <div class="loyto" style="top:470px; --tc:var(--t5)"><p class="taso-nimi">Keräilykappale</p><p>Tätä ei keksi juuri kukaan.</p></div>
+    <span class="nappi" style="position:absolute; left:0; right:0; bottom:28px">Katso tulos</span>
+  </div>
+
+<script>
+  const tasot = ["Radiohitti", "Soittolistalla", "B-puoli", "Levyhyllyn pohjalta", "Keräilykappale"];
+  const hylly = (id, lisa) => {
+    const el = document.getElementById(id);
+    let r = 7; const s = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+    el.innerHTML = tasot.map((t, i) => {
+      let selat = ""; for (let n = 0; n < 60; n++) { const k = Math.floor(s() * 6);
+        selat += `<b style="width:${6 + Math.floor(s() * 4)}px;height:${90 + Math.floor(s() * 8)}%;background:hsl(${10 + k * 45} var(--sela-s) calc(var(--sela-l) + ${k * 2}%))"></b>`; }
+      return `<div class="taso"><div class="selat">${selat}</div><span class="tasonimi" style="${lisa && lisa.taso === i ? `color:var(--t5);font-weight:700` : ""}">${t}</span></div>`;
+    }).join("") + (lisa ? lisa.html : "");
+  };
+  hylly("h1"); hylly("h2");
+  hylly("h3", { taso: 4, html: `<div class="kansi" style="left:124px; top:${4 * 62 + 62 - 12 - 134}px; transform:rotate(-1.5deg); --tc:var(--t5)"><i class="vinyyli"></i><div class="paperi"><span>Sinun vastauksesi</span><b>Mää ja Tapparan mies</b></div><div class="tarra">+100</div></div>` });
+</script>
+</body>
+</html>

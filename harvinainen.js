@@ -7,9 +7,8 @@
  * ja pisteytys ovat palvelimella (palvelin/harvinainen.js), jotta
  * vastauksia ja tulevia kysymyksiä ei näe selaimesta etukäteen:
  *   GET  /harvinainen/paiva?p=   päivän kysymysten tekstit
- *   POST /harvinainen/vastaa     { p, k, t } -> ok / eisovi / tuntematon,
- *                                tai { p, k, ohi: true } kun aika loppui
- * Yleisimmät vastaukset tulevat vasta kun kysymykseen on vastattu.
+ *   POST /harvinainen/vastaa     { p, k, t } -> ok / eisovi / tuntematon
+ * Muiden vastauksia ei näytetä koskaan, vain oma vastaus ja sen osuus.
  *
  * Pisteet lukittuvat vastaushetkellä ja tallentuvat selaimeen, joten sivun
  * voi sulkea kesken ja jatkaa samana päivänä.
@@ -128,7 +127,7 @@
       tila.odottaa = false;
       $("h-lomake").classList.remove("h-odottaa");
     }
-    if (v.tila === "ok") { lukitse({ nimi: v.nimi, osuus: v.osuus, pisteet: v.pisteet, yleisimmat: v.yleisimmat }); return; }
+    if (v.tila === "ok") { lukitse({ nimi: v.nimi, osuus: v.osuus, pisteet: v.pisteet }); return; }
     $("h-viesti").textContent = v.tila === "eisovi"
       ? `${v.nimi} ${v.syy}. Keksi toinen.`
       : `Ei löydy hyllystä: "${teksti}". Kokeile toista.`;
@@ -140,14 +139,9 @@
     if (Date.now() >= tila.loppuu) ohita();
   }
 
-  async function ohita() {
+  function ohita() {
     if ($("h-lomake").hidden || tila.odottaa) return;
-    clearInterval(tila.ajastin);
-    $("h-lomake").hidden = true;
-    const k = tila.kysymykset[tila.nyt];
-    let yleisimmat = [];
-    try { yleisimmat = (await palvelin("/harvinainen/vastaa", { p: tila.pvm, k: k.id, ohi: true })).yleisimmat; } catch { /* ei verkkoa */ }
-    lukitse({ ohi: true, pisteet: 0, yleisimmat });
+    lukitse({ ohi: true, pisteet: 0 });
   }
 
   function lukitse(tulos) {
@@ -159,7 +153,7 @@
   }
 
   /* Paljastus: vastaus putoaa levyhyllyyn sitä syvemmälle, mitä
-   * harvinaisempi se on. Sen alla taso, pisteet ja yleisimmät vastaukset. */
+   * harvinaisempi se on. Vieressä taso, pisteet ja oman vastauksen osuus. */
   function paljasta(tulos) {
     const t = tulos.ohi ? null : taso(tulos.pisteet);
     piirraTila();
@@ -179,25 +173,10 @@
       const syvyys = Math.max(0, Math.min(1, (tulos.pisteet - 10) / 90));
       requestAnimationFrame(() => requestAnimationFrame(() => { levy.style.top = `calc(${(syvyys * 100).toFixed(1)}% - ${(syvyys * 28).toFixed(1)}px)`; }));
     }
-    $("h-p-palkit").innerHTML = palkit(tulos);
     laskuri($("h-p-pisteet"), tulos.pisteet);
     const viimeinen = tila.nyt === tila.kysymykset.length - 1;
     $("h-seuraava").textContent = viimeinen ? "Katso tulos" : "Seuraava kysymys";
     $("h-seuraava").focus();
-  }
-
-  function palkit(tulos) {
-    const rivit = (tulos.yleisimmat || []).map(([nimi, o]) => ({ nimi, o }));
-    if (!rivit.length) return "";
-    const oma = !tulos.ohi && (rivit.find((r) => r.nimi === tulos.nimi) || { nimi: tulos.nimi, o: tulos.osuus, lisatty: true });
-    if (oma && oma.lisatty) rivit.push(oma);
-    const max = Math.max(...rivit.map((r) => r.o));
-    return `<p class="h-palkit-otsikko">Yleisimmät vastaukset</p>` + rivit.map((r) => `
-      <div class="h-palkki${oma && r.nimi === oma.nimi ? " h-oma" : ""}">
-        <span class="h-palkki-nimi">${esc(r.nimi)}</span>
-        <span class="h-palkki-pros">${pros(r.o)}</span>
-        <i style="transform:scaleX(${(r.o / max).toFixed(3)})"></i>
-      </div>`).join("");
   }
 
   function laskuri(el, loppu) {
@@ -232,11 +211,10 @@
     $("h-rivit").innerHTML = tila.kysymykset.map((k, i) => {
       const v = tila.peli.vastaukset[i] || { ohi: true, pisteet: 0 };
       const t = v.ohi ? null : taso(v.pisteet);
-      const yleisimmat = (v.yleisimmat || []).slice(0, 3).map(([nimi, o]) => `${esc(nimi)} ${pros(o)}`).join(", ");
       return `<li class="${t ? `h-t${t.t}` : ""}">
         <p class="h-r-kysymys">${esc(k.k)}</p>
         <p class="h-r-vastaus"><span>${v.ohi ? "Ei vastausta" : esc(v.nimi)}</span><b>${v.pisteet} p</b></p>
-        <p class="h-r-muut">${t ? `${t.nimi}. ` : ""}${yleisimmat ? `Yleisimmät: ${yleisimmat}.` : ""}</p>
+        <p class="h-r-muut">${t ? `${t.nimi}, ${v.osuus < 0.01 ? "alle 1 %" : `noin ${pros(v.osuus)}`} vastasi samoin.` : "Aika loppui."}</p>
       </li>`;
     }).join("");
     $("h-tasot").innerHTML = TASOT.map((x, i) => `<li class="h-t${x.t}"><b>${x.nimi}</b> <span>${x.min}${i ? `–${TASOT[i - 1].min - 1}` : "–100"} p.</span> ${x.kuvaus}</li>`).join("");
@@ -258,7 +236,7 @@
   /* Vertailu muihin: osuus päivän pelaajista, joita pelaaja paremmin
    * (tasapelit puoliksi), ja jakaumakäyrä, jossa oma kohta merkittynä. */
   function piirraVertailu({ k, n }, yht) {
-    if (n < 5) { $("h-vertailu").textContent = "Olet päivän ensimmäisten diggaajien joukossa."; return; }
+    if (n < 5) { $("h-vertailu").textContent = "Olet päivän ensimmäisten pelaajien joukossa."; return; }
     const oma = Math.min(70, Math.floor(yht / 10));
     let alle = 0, sama = 0;
     for (const [kori, m] of k) { if (kori < oma) alle += m; else if (kori === oma) sama += m; }

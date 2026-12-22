@@ -119,7 +119,7 @@ def soittimet():
 
 
 def genret():
-    return koosta(wd.sparql(f"""SELECT ?x ?l ?al ?s ?art WHERE {{ ?x wdt:P31 wd:Q188451. {nimet()} }}"""))
+    return koosta(wd.sparql(f"""SELECT ?x ?l ?al ?s ?art WHERE {{ ?x wdt:P31/wdt:P279* wd:Q188451. {nimet()} }}"""))
 
 
 def saveltajat():

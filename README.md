@@ -320,8 +320,8 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   tilastopalvelimen omina tiedostoina (`palvelin/harvinainen/`, Workerin
   `[assets]` ja `run_worker_first`), eivät sivustolla. Selain saa vain
   päivän kysymysten tekstit (ei tulevia päiviä) ja lähettää vastauksen
-  tarkistettavaksi (`palvelin/harvinainen.js`). Yleisimmät vastaukset
-  tulevat vasta kun kysymykseen on vastattu. Listat on pilkottu paloihin
+  tarkistettavaksi (`palvelin/harvinainen.js`). Muiden vastauksia ei
+  näytetä koskaan, vain oman vastauksen osuus. Listat on pilkottu paloihin
   vastauksen kahden ensimmäisen kirjaimen mukaan, joten tarkistus lukee
   vain yhden pienen tiedoston.
 - **Vastauslistat** kootaan etukäteen (`scripts/harvinainen/`): Wikidatasta noin 7800 suomalaista ja 21 000

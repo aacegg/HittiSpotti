@@ -4,8 +4,8 @@
  * (palvelin/harvinainen/, wrangler.toml [assets]), eivät sivustolla:
  * selain ei näe hyväksyttyjä vastauksia eikä tulevien päivien kysymyksiä.
  * Selain saa päivän kysymysten tekstit, lähettää vastauksen ja saa
- * takaisin vain tiedon, kelpasiko se, ja pisteet. Yleisimmät vastaukset
- * tulevat vasta kun kysymykseen on vastattu.
+ * takaisin vain tiedon, kelpasiko se, ja pisteet. Muiden vastauksia ei
+ * näytetä koskaan.
  *
  * Listat on pilkottu paloihin vastauksen kahden ensimmäisen kirjaimen
  * mukaan (scripts/harvinainen/tee_peli.py), joten tarkistus lukee vain
@@ -178,21 +178,6 @@ export function osuus(n, kaikki, ennusteOsuus) {
  * jokainen puolitus tuo 20 p lisää: 1 % = 98 p, harvempi 100 p. */
 export function pisteet(o) {
   return Math.max(10, Math.min(100, Math.round(20 * Math.log2(0.3 / o))));
-}
-
-/* Yleisimmät vastaukset: ennusteen kärki ja pelaajien vastaukset yhdessä.
- * maarat: [{ vastaus, nimi, n }] tietokannasta. */
-export function yleisimmat(kysymys, maarat, montako = 5) {
-  const kaikki = maarat.reduce((a, r) => a + r.n, 0);
-  const rivit = new Map();
-  for (const [id, nimi, e] of kysymys.top) rivit.set(id, { id, nimi, e, n: 0 });
-  for (const r of maarat) {
-    const x = rivit.get(r.vastaus) || { id: r.vastaus, nimi: r.nimi, e: r.e || 0, n: 0 };
-    x.n = r.n;
-    rivit.set(r.vastaus, x);
-  }
-  return [...rivit.values()].map((x) => ({ id: x.id, nimi: x.nimi, o: osuus(x.n, kaikki, x.e) }))
-    .sort((a, b) => b.o - a.o).slice(0, montako);
 }
 
 /* Päivän tulosten jakauma: pisteet kymmenen pisteen koreissa 0-70. */

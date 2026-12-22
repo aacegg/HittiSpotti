@@ -13,8 +13,8 @@
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sivut.css?v=4">
-  <link rel="stylesheet" href="harvinainen.css?v=7">
-  <script src="harvinainen.js?v=9" defer></script>
+  <link rel="stylesheet" href="harvinainen.css?v=8">
+  <script src="harvinainen.js?v=10" defer></script>
 </head>
 <body>
   <header class="s-yla">
@@ -35,7 +35,7 @@
         <li><b>Aikaa on 25 sekuntia.</b> Kello lähtee, kun olet ehtinyt lukea kysymyksen.</li>
         <li><b>Yleisin vastaus antaa 10 pistettä,</b> keräilykappale 100.</li>
       </ol>
-      <button type="button" class="h-nappi h-nappi-paa" id="h-aloita">Aloita diggaus</button>
+      <button type="button" class="h-nappi h-nappi-paa" id="h-aloita">Aloita</button>
     </section>
 
     <section id="h-kysymys" class="h-kysymys" hidden>
@@ -66,13 +66,12 @@
           <p class="h-p-vastaus" id="h-p-vastaus"></p>
           <p class="h-p-osuus" id="h-p-osuus"></p>
         </div>
-        <div class="h-palkit" id="h-p-palkit"></div>
         <button type="button" class="h-nappi h-nappi-paa" id="h-seuraava">Seuraava kysymys</button>
       </div>
     </section>
 
     <section id="h-tulos" hidden>
-      <p class="h-tulos-otsikko">Päivän diggaus</p>
+      <p class="h-tulos-otsikko">Päivän tulos</p>
       <p class="h-pisteet"><span id="h-pisteet"></span> <small id="h-maksimi"></small></p>
       <p class="h-vertailu" id="h-vertailu"></p>
       <svg class="h-kayra" id="h-kayra" viewBox="0 0 320 90" preserveAspectRatio="none" aria-hidden="true"></svg>

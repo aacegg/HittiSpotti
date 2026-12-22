@@ -99,19 +99,7 @@
 }
 .h-p-vastaus { font-size: 19px; font-weight: 700; margin: 0 0 4px; overflow-wrap: anywhere; }
 .h-p-osuus { color: var(--muted); margin: 0; font-size: 15px; text-wrap: pretty; }
-.h-palkit, .h-paljastus .h-nappi { grid-column: 1 / -1; }
-.h-palkit-otsikko { font-weight: 700; margin: 4px 0 10px; }
-.h-palkki {
-  position: relative; display: flex; justify-content: space-between; gap: 12px;
-  padding: 9px 12px; margin-bottom: 6px; border-radius: 8px; overflow: hidden; background: var(--bg-lift); font-size: 15px;
-}
-.h-palkki i { position: absolute; inset: 0; background: var(--line); transform-origin: left; z-index: 0; }
-.h-palkki span { position: relative; z-index: 1; }
-.h-palkki-nimi { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.h-palkki-pros { flex: none; font-variant-numeric: tabular-nums; color: var(--muted); }
-.h-oma { font-weight: 700; }
-.h-oma i { background: color-mix(in srgb, var(--tc, var(--t1)) 40%, var(--bg-lift)); }
-.h-oma .h-palkki-pros { color: var(--text); }
+.h-paljastus .h-nappi { grid-column: 1 / -1; }
 
 /* Tulos */
 .h-tulos-otsikko { font-weight: 700; margin: 20px 0 0; }

@@ -546,11 +546,10 @@ export default {
       return vast;
     }
 
-    /* Harvinaisin: vastauksen tarkistus. { p, k, t } tai { p, k, ohi: true }.
-     * Hyväksytty vastaus lasketaan heti mukaan, tunnistamaton teksti
-     * tallentuu ylläpitäjän luettavaksi. Vastauksen mukana tulevat
-     * kysymyksen yleisimmät vastaukset, paitsi kun vastaus ei kelvannut ja
-     * pelaaja yrittää vielä: niitä ei näytetä ennen kuin kysymys on ohi. */
+    /* Harvinaisin: vastauksen tarkistus. { p, k, t }. Hyväksytty vastaus
+     * lasketaan heti mukaan, tunnistamaton teksti tallentuu ylläpitäjän
+     * luettavaksi. Muiden vastauksia ei kerrota koskaan, ei edes kysymyksen
+     * jälkeen: vain oma vastaus, sen osuus ja pisteet. */
     if (req.method === "POST" && url.pathname === "/harvinainen/vastaa") {
       if (!origin) return vastaus('{"virhe":"ei sallittu"}', 403, origin);
       const teksti = await req.text();
@@ -561,13 +560,6 @@ export default {
       const kysymys = (await harvPaivan(env, k.p)).find((x) => x.id === k.k);
       if (!kysymys) return vastaus('{"virhe":"ei päivän kysymys"}', 400, origin);
       const avain = (origin === TESTISIVU ? "testi:" : "") + kysymys.id;
-      const maarat = async () => (await env.DB.prepare(
-        "SELECT vastaus, nimi, e, n FROM harv_vastaukset WHERE kysymys = ?1").bind(avain).all()).results || [];
-      const yleisimmat = (m) => H.yleisimmat(kysymys, m).map((x) => [x.nimi, Math.round(x.o * 10000) / 10000]);
-
-      if (k.ohi === true) {
-        return vastaus(JSON.stringify({ tila: "ohi", yleisimmat: yleisimmat(await maarat()) }), 200, origin);
-      }
       const sana = harvinainenTeksti(k.t);
       if (!sana) return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
       const norm = H.normalize(sana).replace(/^the /, "");
@@ -584,7 +576,8 @@ export default {
       if (!osuma.sopii) {
         return vastaus(JSON.stringify({ tila: "eisovi", nimi: osuma.rivi.nimi, syy: H.syy(osuma.rivi, kysymys.e) }), 200, origin);
       }
-      const m = await maarat();
+      const m = (await env.DB.prepare(
+        "SELECT vastaus, n FROM harv_vastaukset WHERE kysymys = ?1").bind(avain).all()).results || [];
       const kaikki = m.reduce((a, r) => a + r.n, 0);
       const oma = m.find((r) => r.vastaus === osuma.rivi.id);
       const e = H.ennuste(kysymys, osuma.rivi.pop);
@@ -595,7 +588,6 @@ export default {
         .bind(avain, osuma.rivi.id, osuma.rivi.nimi, e).run();
       return vastaus(JSON.stringify({
         tila: "ok", nimi: osuma.rivi.nimi, osuus: Math.round(o * 10000) / 10000, pisteet: H.pisteet(o),
-        yleisimmat: yleisimmat(m),
       }), 200, origin);
     }
 

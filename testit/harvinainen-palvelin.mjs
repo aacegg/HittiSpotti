@@ -9,7 +9,7 @@
  *   - vastaus tunnistetaan ja pisteytetään, ja määrät kertyvät
  *   - oikea mutta kysymykseen sopimaton vastaus kerrotaan syineen
  *   - tunnistamaton teksti tallentuu ja poistuu kuukauden jälkeen
- *   - yleisimpiä vastauksia ei näe ennen kuin kysymys on ohi
+ *   - muiden vastauksia ei kerrota koskaan
  *   - testisivu pysyy erillään ja kelvoton pyyntö hylätään */
 import fs from "node:fs";
 import { DatabaseSync } from "node:sqlite";
@@ -82,7 +82,7 @@ const ylin = k.top[0];
 let v = await vastaa({ p, k: k.id, t: ylin[1].toLowerCase() });
 vaita(`yleisin vastaus hyväksytään (${k.id}: ${ylin[1]})`, v.data && v.data.tila === "ok" && v.data.nimi === ylin[1], JSON.stringify(v.data).slice(0, 120));
 vaita("yleisin vastaus antaa vähän pisteitä", v.data.pisteet <= 15, `${v.data.pisteet}`);
-vaita("vastauksen mukana yleisimmät", Array.isArray(v.data.yleisimmat) && v.data.yleisimmat.length === 5);
+vaita("muiden vastauksia ei kerrota", Object.keys(v.data).sort().join() === "nimi,osuus,pisteet,tila");
 const harvinainen = k.top[29];
 v = await vastaa({ p, k: k.id, t: harvinainen[1] });
 vaita("harvinaisempi antaa enemmän", v.data.tila === "ok" && v.data.pisteet > 15, `${harvinainen[1]} ${v.data.pisteet}`);
@@ -99,7 +99,7 @@ if (pitka) {
   vaita(`kirjoitusvirhe sallitaan ("${virhe}")`, v.data.tila === "ok" && v.data.nimi === pitka[1], JSON.stringify(v.data).slice(0, 80));
 }
 v = await vastaa({ p, k: k.id, t: "  Ei Tällaista <b>Vastausta</b> Ole\u0007 " });
-vaita("tunnistamaton: ei yleisimpiä", v.data.tila === "tuntematon" && !v.data.yleisimmat);
+vaita("tunnistamaton", v.data.tila === "tuntematon" && Object.keys(v.data).length === 1);
 const t = db.prepare("SELECT * FROM harv_tuntematon").get();
 vaita("tunnistamaton teksti tallentuu siistittynä", t && t.teksti === "ei tällaista bvastausta/b ole", JSON.stringify(t));
 
@@ -108,9 +108,8 @@ const kirjainK = kaikki.find((x) => x.id === "suomalaiset-alku-k");
 vaita("ehtojen tarkistus", H.taytyy({ nimi: "Kaija Koo", tagit: "nainen" }, kirjainK.e) && !H.taytyy({ nimi: "Sanni", tagit: "nainen" }, kirjainK.e));
 vaita("syy kerrotaan", H.syy({ nimi: "Sanni" }, kirjainK.e) === "ei ala K-kirjaimella");
 
-// Ohitus: yleisimmät näytetään vasta nyt
 v = await vastaa({ p, k: paivan[1].id, ohi: true });
-vaita("ohitus palauttaa yleisimmät", v.data.tila === "ohi" && v.data.yleisimmat.length === 5);
+vaita("ohitus ei kerro mitään", v.status === 400);
 
 // Testisivu ja kelvottomat
 await vastaa({ p, k: k.id, t: ylin[1] }, TESTI);

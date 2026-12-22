@@ -50,6 +50,19 @@ function jouluTulokset(k) {
   return k.tulokset;
 }
 
+/* Harvinaisuuspeli. Päivä kelpaa eilisestä huomiseen (UTC), koska Suomen
+ * päivä vaihtuu eri aikaan kuin palvelimen. Testisivun päivät ovat omia
+ * avaimiaan. */
+const HARV_TEHTAVIA = 7;
+const HARV_SAILYTYS_PV = 30;
+
+function harvinainenPaiva(p, origin) {
+  if (typeof p !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(p)) return null;
+  const ero = Date.parse(p + "T00:00:00Z") - Date.now();
+  if (!(ero > -2 * 86400000 && ero < 86400000)) return null;
+  return origin === TESTISIVU ? "testi:" + p : p;
+}
+
 /* Kaverihaasteen tulos. Koodi samassa muodossa kuin pelin haastelinkissä
  * (siemen-kierrokset-vuosikymmenet[-versio], base36). Pisteiden yläraja
  * on kierrosten maksimi, nimi on pelaajan oma nimimerkki. */
@@ -150,7 +163,7 @@ function vastaus(body, status, origin, tyyppi = "application/json") {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
-    const sallitut = url.pathname === "/haaste" || url.pathname === "/joulu" ? HAASTE_SALLITUT : SALLITUT;
+    const sallitut = ["/haaste", "/joulu", "/harvinainen"].includes(url.pathname) ? HAASTE_SALLITUT : SALLITUT;
     const origin = sallitut.includes(req.headers.get("origin")) ? req.headers.get("origin") : null;
 
     if (req.method === "OPTIONS") {
@@ -482,6 +495,56 @@ export default {
       return vast;
     }
 
+    /* Harvinaisuuspeli: pelaaja lähettää päivän oikeat vastauksensa kerran,
+     * ja jokaisen vastauksen laskuri kasvaa yhdellä. Rivejä on yksi
+     * jokaista eri vastausta kohti, ei pelaajaa kohti. Testisivun
+     * vastaukset ovat omina päivinään. */
+    if (req.method === "POST" && url.pathname === "/harvinainen") {
+      if (!origin) return vastaus('{"virhe":"ei sallittu"}', 403, origin);
+      const teksti = await req.text();
+      if (teksti.length > 1000) return vastaus('{"virhe":"liian iso"}', 413, origin);
+      let k;
+      try { k = JSON.parse(teksti); } catch { return vastaus('{"virhe":"ei JSONia"}', 400, origin); }
+      const paiva = harvinainenPaiva(k && k.p, origin);
+      const v = k && Array.isArray(k.v) ? k.v : null;
+      if (!paiva || !v || !v.length || v.length > HARV_TEHTAVIA) {
+        return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+      }
+      const nahty = new Set();
+      for (const r of v) {
+        if (!Array.isArray(r) || !Number.isInteger(r[0]) || r[0] < 0 || r[0] >= HARV_TEHTAVIA
+          || typeof r[1] !== "string" || !/^[0-9A-Za-z-]{1,40}$/.test(r[1]) || nahty.has(r[0])) {
+          return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+        }
+        nahty.add(r[0]);
+      }
+      await env.DB.batch(v.map((r) => env.DB.prepare(`
+        INSERT INTO harvinainen (paiva, tehtava, vastaus, n) VALUES (?1, ?2, ?3, 1)
+        ON CONFLICT(paiva, tehtava, vastaus) DO UPDATE SET n = harvinainen.n + 1`)
+        .bind(paiva, r[0], r[1])));
+      return vastaus('{"ok":true}', 200, origin);
+    }
+
+    /* Päivän vastausmäärät kaikille samat, joten ne ovat reunavälimuistissa
+     * puoli minuuttia ja D1:tä luetaan kerran puolessa minuutissa. */
+    if (req.method === "GET" && url.pathname === "/harvinainen") {
+      const paiva = harvinainenPaiva(url.searchParams.get("p"), origin);
+      if (!paiva) return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+      const avain = new Request(url.origin + "/harvinainen?p=" + encodeURIComponent(paiva)
+        + "&o=" + encodeURIComponent(origin || "-"));
+      const valimuisti = caches.default;
+      const osuma = await valimuisti.match(avain);
+      if (osuma) return osuma;
+      const { results } = await env.DB.prepare(
+        "SELECT tehtava, vastaus, n FROM harvinainen WHERE paiva = ?1").bind(paiva).all();
+      const t = {};
+      for (const r of results || []) (t[r.tehtava] ||= {})[r.vastaus] = r.n;
+      const vast = vastaus(JSON.stringify({ t }), 200, origin);
+      vast.headers.set("cache-control", "public, max-age=30");
+      ctx.waitUntil(valimuisti.put(avain, vast.clone()));
+      return vast;
+    }
+
     if (req.method === "GET" && url.pathname === "/haaste") {
       const koodi = url.searchParams.get("k") || "";
       const pelaaja = url.searchParams.get("p") || "";
@@ -617,6 +680,9 @@ export default {
    * pelaajarivit poistetaan, kun kalenteri on ollut kiinni kaksi kuukautta,
    * kuten tietosuojaselosteessa luvataan. */
   async scheduled(event, env) {
+    // Harvinaisuuspelin vanhat päivät pois. Päivämäärä on avaimen lopussa.
+    const raja = new Date(Date.now() - HARV_SAILYTYS_PV * 86400000).toISOString().slice(0, 10);
+    await env.DB.prepare("DELETE FROM harvinainen WHERE substr(paiva, -10) < ?1").bind(raja).run();
     if (Date.now() < JOULU_POISTO) return;
     await env.DB.batch([
       env.DB.prepare("DELETE FROM joulu_pelaaja WHERE vuosi IN (?1, ?2)").bind(JOULU_VUOSI, JOULU_TESTI),

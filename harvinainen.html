@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Harvinaisin – HittiSpotti</title>
+  <!-- Kokeiluversio: ei hakukoneisiin eikä linkkiä mistään. Toimii vain
+       testisivulla, tuotannossa näkyy "tulossa". Ks. harvinainen.js. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0908" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="sivut.css?v=4">
+  <link rel="stylesheet" href="harvinainen.css?v=1">
+  <script src="harvinainen.js?v=1" defer></script>
+</head>
+<body>
+  <header class="s-yla">
+    <div class="s-yla-sisus">
+      <a class="s-merkki" href="/">Hitti<em>Spotti</em></a>
+      <a class="s-pelaa" href="/">Pelaa</a>
+    </div>
+  </header>
+  <main class="h-sivu">
+    <p id="h-lataus" class="h-lataus">Ladataan…</p>
+    <p id="h-tulossa" class="h-lataus" hidden>Tulossa pian.</p>
+
+    <section id="h-alku" hidden>
+      <h1>Harvinaisin</h1>
+      <p class="s-ingressi">Viisi tehtävää. Mitä harvinaisemman oikean vastauksen keksit,
+        sitä enemmän pisteitä saat.</p>
+      <ul class="h-saannot">
+        <li>Jokaiseen tehtävään on 30 sekuntia ja yksi vastaus.</li>
+        <li>Vastaus valitaan listasta, joten kirjoitusasulla ei ole väliä.</li>
+        <li>Pisteet: yleinen vastaus 10, yksi sadasta 100.</li>
+        <li>Samat tehtävät kaikille, uudet joka päivä.</li>
+      </ul>
+      <button type="button" class="h-nappi h-nappi-paa" id="h-aloita">Aloita</button>
+    </section>
+
+    <section id="h-tehtava" hidden>
+      <div class="h-yla">
+        <span id="h-edistys"></span>
+        <span id="h-aika-teksti"></span>
+      </div>
+      <div class="h-aika"><i id="h-aika"></i></div>
+      <p class="h-ohje" id="h-ohje"></p>
+      <h1 class="h-iso" id="h-iso"></h1>
+      <div id="h-lomake">
+        <input type="text" id="h-kentta" class="h-kentta" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
+        <ul class="h-ehdotukset" id="h-ehdotukset"></ul>
+        <button type="button" class="h-nappi" id="h-ohita">En keksi, ohita</button>
+      </div>
+      <div id="h-palaute" class="h-palaute" hidden></div>
+    </section>
+
+    <section id="h-tulos" hidden>
+      <h1>Päivän tulos</h1>
+      <p class="h-pisteet" id="h-pisteet"></p>
+      <p class="h-tarkentuu" id="h-tarkentuu">Pisteet tarkentuvat päivän mittaan, kun vastauksia tulee lisää. Katso tilanne illalla uudestaan.</p>
+      <ol class="h-rivit" id="h-rivit"></ol>
+      <button type="button" class="h-nappi h-nappi-paa" id="h-jaa">Jaa tulos</button>
+    </section>
+  </main>
+</body>
+</html>

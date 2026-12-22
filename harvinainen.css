@@ -1,0 +1,47 @@
+/* Harvinaisin-kokeilun omat tyylit. Värit ja fontit tulevat sivut.css:stä. */
+.h-sivu { padding-bottom: 48px; }
+.h-lataus { color: var(--muted); }
+.h-saannot { color: var(--muted); padding-left: 20px; margin: 0 0 24px; }
+.h-saannot li { margin-bottom: 6px; }
+
+.h-nappi {
+  display: block; width: 100%; margin-top: 12px; padding: 14px 16px;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--bg-lift);
+  color: var(--text); font: 600 16px var(--sans); cursor: pointer;
+}
+.h-nappi-paa { background: var(--t1); border-color: var(--t1); color: var(--ink); font-weight: 700; }
+.h-nappi:focus-visible { outline: 2px solid var(--t3); outline-offset: 2px; }
+
+.h-yla { display: flex; justify-content: space-between; color: var(--muted); font-size: 14px; margin: 8px 0; }
+.h-aika { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.h-aika i { display: block; height: 100%; background: var(--t3); transition: width .1s linear; }
+
+.h-ohje { margin: 28px 0 4px; color: var(--muted); font-size: 16px; }
+.h-iso { margin: 0 0 20px; font-size: 34px; line-height: 1.1; text-wrap: balance; }
+
+.h-kentta {
+  width: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--bg-lift); color: var(--text); font: 17px var(--sans);
+}
+.h-kentta:focus { outline: 2px solid var(--t1); outline-offset: 1px; }
+.h-ehdotukset { list-style: none; margin: 6px 0 0; padding: 0; }
+.h-ehdotukset button {
+  display: block; width: 100%; padding: 11px 14px; border: 0; border-bottom: 1px solid var(--line-soft);
+  background: none; color: var(--text); font: 15px var(--sans); text-align: left; cursor: pointer;
+}
+.h-ehdotukset button:hover, .h-ehdotukset button:focus-visible { background: var(--bg-lift); outline: none; }
+.h-tyhja { padding: 11px 14px; color: var(--muted); font-size: 15px; }
+
+.h-palaute { margin-top: 8px; padding: 20px 16px; border-radius: 10px; background: var(--bg-lift); }
+.h-palaute p { margin: 0 0 6px; }
+.h-p-otsikko { font-family: var(--display); font-size: 24px; font-weight: 800; }
+
+.h-pisteet { font-family: var(--display); font-size: 40px; font-weight: 800; margin: 0 0 8px; }
+.h-tarkentuu { color: var(--muted); font-size: 14px; }
+.h-rivit { list-style: none; margin: 20px 0; padding: 0; display: grid; gap: 8px; }
+.h-rivit li { padding: 14px 16px; border-radius: 10px; background: var(--bg-lift); }
+.h-rivit p { margin: 0 0 4px; }
+.h-r-tehtava { font-weight: 700; }
+.h-r-vastaus { color: var(--text); }
+.h-r-pisteet { font-family: var(--display); font-weight: 700; }
+.h-r-muut { color: var(--muted); font-size: 14px; }

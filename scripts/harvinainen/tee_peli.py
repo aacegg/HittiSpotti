@@ -258,6 +258,7 @@ kirjain("soittimet", 3, "soitin", "kbt")
 for lid in sorted(l for l in LISTAT if l.startswith("biisit-")):
     q = next(x for x in pankki if x["id"] == lid.replace("biisit-", "artisti-"))
     kys(4, lid, q["kysymys"], lid)
+    K[-1]["r"] = 0      # käsin valitut 25 tunnettua artistia
 # 5 musiikkityylit
 kys(5, "musiikkityyli", "Nimeä musiikkityyli", "genret")
 kys(5, "rock-tyyli", "Nimeä musiikkityyli, jonka nimessä on sana rock", "genret", sana="rock")
@@ -280,6 +281,11 @@ PAIKAT = ["suomi", "maailma", "biisit", "lajit", "klassinen", "tapahtumat", "kir
 NUMERO = {1: "suomi", 2: "maailma", 3: "lajit", 4: "biisit", 5: "lajit", 6: "klassinen", 7: "kirjain"}
 for q in K:
     q["p"] = "tapahtumat" if q["id"] in ("euroviisut", "vainelamaa") else NUMERO[q["p"]]
+# Biisipaikan tunnettuusjärjestys: keruut käsittelivät artistit tunnetuimmasta
+# alkaen, joten kysymyksen sija tiedostossa on artistin sija. Suomalaiset
+# painavat enemmän kuin ulkomaiset. Albumikysymykset vain tunnetuimmille.
+SIJAKERROIN = {"biisit-suomi.json": 1.0, "biisit-maailma.json": 1.6}
+ALBUMIT_ENINTAAN = 40
 for polku in sorted((DATA / "kerays").glob("*.json")):
     d = json.loads(polku.read_text())
     for lid, rivit in d["listat"].items():
@@ -298,7 +304,15 @@ for polku in sorted((DATA / "kerays").glob("*.json")):
         e = dict(q.get("e", {}))
         if e.get("s"):
             e["s"] = nrm(e["s"])
-        K.append({"id": q["id"], "k": q["k"], "l": q["l"], "p": q["p"], "e": e, **({"v": 1} if q.get("vajaa") else {})})
+        sija = None
+        if polku.name in SIJAKERROIN:
+            sija = round(d["kysymykset"].index(q) * SIJAKERROIN[polku.name], 1)
+            if "albumi" in q["k"]:
+                if sija > ALBUMIT_ENINTAAN:
+                    continue
+                sija = round(sija * 3 + 60, 1)    # albumit biisejä vaikeampia: harvemmin
+        K.append({"id": q["id"], "k": q["k"], "l": q["l"], "p": q["p"], "e": e, **({"v": 1} if q.get("vajaa") else {}),
+                  **({"r": sija} if sija is not None else {})})
         ennen.add(q["id"])
     print("keruu", polku.name, len(d["listat"]), "listaa", len(d["kysymykset"]), "kysymystä")
 

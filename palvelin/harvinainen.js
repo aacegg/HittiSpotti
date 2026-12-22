@@ -85,16 +85,39 @@ export function paivaKelpaa(p, nyt = Date.now()) {
 /* Päivän kysymykset: jokaiselta seitsemältä paikalta yksi. Paikan
  * kysymykset ovat kiinteässä sekoitetussa järjestyksessä ja vaihtuvat
  * päivittäin, joten sama kysymys tulee uudestaan vasta kun paikan kaikki
- * muut on nähty. */
+ * muut on nähty.
+ *
+ * Kun paikan kysymyksillä on tunnettuussija r (biisit: artistin sija),
+ * paikka jakautuu kahteen joukkoon: TUNNETUT ensimmäistä sijaa ja muut.
+ * Kolmena päivänä neljästä kysymys tulee tunnettujen joukosta, joten
+ * "Nimeä Queenin biisi" tulee useammin kuin harvinaisen artistin. */
+const TUNNETUT = 150;
+const joukosta = (lista, siemen, n) => {
+  const jarj = sekoita(lista.map((k) => k.id).sort(), hashString(siemen));
+  return jarj[((n % jarj.length) + jarj.length) % jarj.length];
+};
+const muidenPaiva = (p, paiva) => hashString(`harvinaisin:${p}:${paiva}`) % 4 === 0;
+
 export function paivanKysymykset(kysymykset, pvm) {
   const paiva = paivaNumero(pvm);
   const out = [];
   for (const p of PAIKAT) {
-    const idt = kysymykset.filter((k) => k.p === p).map((k) => k.id).sort();
-    if (!idt.length) continue;
-    const jarj = sekoita(idt, hashString(`harvinaisin:${p}`));
-    const id = jarj[((paiva % jarj.length) + jarj.length) % jarj.length];
-    out.push(kysymykset.find((k) => k.id === id));
+    const omat = kysymykset.filter((k) => k.p === p);
+    if (!omat.length) continue;
+    let id;
+    if (omat.some((k) => k.r !== undefined)) {
+      const sija = (k) => (k.r === undefined ? Infinity : k.r);
+      const jarj = [...omat].sort((a, b) => sija(a) - sija(b) || (a.id < b.id ? -1 : 1));
+      const tunnetut = jarj.slice(0, TUNNETUT), muut = jarj.slice(TUNNETUT);
+      const muille = muut.length && muidenPaiva(p, paiva);
+      // Monesko kerta tämä joukko vuorossa: lasketaan päivät alusta.
+      let n = 0;
+      for (let d = 0; d < paiva; d++) if (Boolean(muut.length && muidenPaiva(p, d)) === Boolean(muille)) n++;
+      id = joukosta(muille ? muut : tunnetut, `harvinaisin:${p}:${muille ? "muut" : "tunnetut"}`, n);
+    } else {
+      id = joukosta(omat, `harvinaisin:${p}`, paiva);
+    }
+    out.push(omat.find((k) => k.id === id));
   }
   return out;
 }

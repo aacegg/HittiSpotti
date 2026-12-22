@@ -270,6 +270,18 @@ biisit (PELATUT_IDT). Ilman sitä katalogin muutos arpoo pakat uudelleen ja
 jo pelattu biisi voi palata viikkojen päästä: ennen tätä niin kävi 12
 kertaa 47 päivässä. Komento muuttaa app.js:ää, joten `?v=`-numero nousee.
 
+`karanteeni` kiinnittää samalla julkaisupäivän biisit peliin
+(KIINNITETTY_PAIVA ja KIINNITETYT_IDT): sinä päivänä peli ottaa biisit
+arkistosta eikä laske niitä. Ne ovat samat, jotka edellinen versio laski,
+joten **julkaisu ei vaihda kesken päivän pelattavia biisejä**, vaikka
+katalogi tai karanteeni muuttuisi. Ennen tätä katalogimuutokset
+julkaistiin klo 23.55, ja 22.12.2026 tarkistus huomasi, että pelkkä
+karanteenin uusi ikkuna olisi vaihtanut kuluvan päivän biisin. Testi
+(`testit/arkisto.mjs`) varmistaa, että julkaisupäivä on kiinnitetty ja
+täsmää arkistoon. Kellonajalla ei ole enää väliä, paitsi että selain,
+jossa on vanha versio välimuistissa, laskee seuraavan päivän vanhalla
+katalogilla, kunnes sivu päivittyy.
+
 Kuluvan päivän biisit ovat kiinnityksen jälkeen `arkisto.json`:ssa, joten
 sitä ei julkaista (`_config.yml`). Sivulle tulee vain mennyt päivä, ja päivän
 artisti vasta kun sitä ei voi enää pelata jälkikäteen.

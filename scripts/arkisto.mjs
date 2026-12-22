@@ -247,7 +247,16 @@ function karanteeniin(alku) {
   const idt = [...new Set(paivat.flatMap(([, p]) => p.b.map((b) => b.id)))].sort((a, b) => a - b);
   const rivit = [];
   for (let i = 0; i < idt.length; i += 6) rivit.push("    " + idt.slice(i, i + 6).join(", ") + ",");
+  /* Julkaisupäivä kiinnitetään peliin: sen biisit tulevat arkistosta eikä
+   * laskennasta. Karanteenin ikkuna alkaa huomisesta, joten ilman tätä
+   * kuluvan päivän paikka jäisi ikkunan ulkopuolelle ja sen biisi voisi
+   * vaihtua kesken päivän (22.12.2026). */
+  const kiinniPv = lisaa(alku, -1);
+  if (!ark.paivat[kiinniPv]) throw new Error(`Arkistossa ei ole päivää ${kiinniPv}. Aja ensin kiinnita.`);
+  const kiinniIdt = ark.paivat[kiinniPv].b.map((b) => b.id);
   const lohko = `  // PELATUT ALKU
+  const KIINNITETTY_PAIVA = "${kiinniPv}";
+  const KIINNITETYT_IDT = [${kiinniIdt.join(", ")}];
   const PELATUT_ALKU = dayIndex("${alku}");
   const PELATUT_IDT = new Set([
 ${rivit.join("\n")}
@@ -256,7 +265,7 @@ ${rivit.join("\n")}
   const uusi = src.replace(/  \/\/ PELATUT ALKU[\s\S]*?  \/\/ PELATUT LOPPU/, lohko);
   if (uusi === src && !src.includes(lohko)) throw new Error("app.js: PELATUT-merkit puuttuvat");
   fs.writeFileSync(polku, uusi);
-  console.log(`Karanteeniin ${idt.length} biisiä, ikkuna ${alku} alkaen ${pv} päivää.`);
+  console.log(`Karanteeniin ${idt.length} biisiä, ikkuna ${alku} alkaen ${pv} päivää. Kiinnitetty peliin ${kiinniPv}.`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

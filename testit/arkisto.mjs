@@ -65,6 +65,16 @@ vaita("karanteeni kirjoitettu viimeisimmän kiinnityksen jälkeen (kiinnita ja k
   avaimet.at(-1) === lisaa(pAlku, -1));
 vaita("karanteenissa ovat kaikki ikkunaa edeltävät pelatut", [...pelatut].every((id) => pIdt.has(id)));
 
+/* Julkaisupäivä kiinnitetty peliin: pelin laskema päivä on täsmälleen
+ * arkiston päivä, joten julkaisu ei voi vaihtaa kesken päivän pelattavia
+ * biisejä (22.12.2026 karanteenin uusi ikkuna olisi vaihtanut yhden). */
+const kiinniPv = (appSrc.match(/const KIINNITETTY_PAIVA = "([\d-]*)";/) || [])[1];
+vaita(`julkaisupäivä kiinnitetty peliin (${kiinniPv || "puuttuu"})`, kiinniPv === avaimet.at(-1));
+if (kiinniPv && ark.paivat[kiinniPv]) {
+  vaita("kiinnitetyn päivän biisit samat kuin arkistossa",
+    l.biisit(kiinniPv).map((s) => s.id).join() === ark.paivat[kiinniPv].b.map((s) => s.id).join());
+}
+
 // Julkaisun tarkistus: tuotannon koodi laskee kiinnittämättömät menneet
 // päivät samoin kuin nykyinen. Sama ajetaan julkaisussa.
 // Vertailukohta on oletuksena origin/main. Julkaisuputki antaa edellisen

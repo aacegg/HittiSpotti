@@ -4557,6 +4557,48 @@
    "a": {
     "n": "Olavi Uusivirta"
    }
+  },
+  "2026-12-22": {
+   "b": [
+    {
+     "id": 1565583286,
+     "a": "Laura Voutilainen",
+     "t": "Miks ei",
+     "v": 2016,
+     "taso": 1
+    },
+    {
+     "id": 1631200447,
+     "a": "Ares",
+     "t": "C'est la vie",
+     "v": 2022,
+     "taso": 2
+    },
+    {
+     "id": 273961222,
+     "a": "Chisu",
+     "t": "Mun Koti Ei Oo Täällä",
+     "v": 2007,
+     "taso": 3
+    },
+    {
+     "id": 1059545126,
+     "a": "Skädäm",
+     "t": "Katujen kuningatar",
+     "v": 1986,
+     "taso": 4
+    },
+    {
+     "id": 903454686,
+     "a": "Lasse Hoikka & Souvarit",
+     "t": "Pariiseja",
+     "v": 1999,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Aurora"
+   }
   }
  }
 }

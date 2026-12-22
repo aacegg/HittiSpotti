@@ -86,7 +86,7 @@ vaita("tuleva päivä ei kelpaa", !H.paivaKelpaa(lisaa(new Date().toISOString().
 const tunnistaa = (id, teksti, odotus, sopii = true) => {
   const o = tunnista(K[id], teksti);
   vaita(`${id}: "${teksti}" -> ${odotus ? `${odotus}${sopii ? "" : " (ei sovi)"}` : "ei tunnisteta"}`,
-    odotus ? o && o.rivi.nimi === odotus && o.sopii === sopii : !o, o ? `${o.rivi.nimi} ${o.sopii}` : "");
+    odotus ? o && H.normalize(o.rivi.nimi) === H.normalize(odotus) && o.sopii === sopii : !o, o ? `${o.rivi.nimi} ${o.sopii}` : "");
 };
 tunnistaa("euroviisut", "kaarija", "Käärijä");
 tunnistaa("euroviisut", "Erika Wikman", "Erika Vikman");

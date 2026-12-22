@@ -85,7 +85,7 @@ let v = await vastaa({ p, k: k.id, t: ylin[1].toLowerCase() });
 vaita(`yleisin vastaus hyväksytään (${k.id}: ${ylin[1]})`, v.data && v.data.tila === "ok" && v.data.nimi === ylin[1], JSON.stringify(v.data).slice(0, 120));
 vaita("yleisin vastaus antaa vähän pisteitä", v.data.pisteet <= 15, `${v.data.pisteet}`);
 vaita("muiden vastauksia ei kerrota", Object.keys(v.data).sort().join() === "nimi,osuus,pisteet,tila");
-const harvinainen = [jarj[60][1], jarj[60][2]];
+const harvinainen = [jarj[Math.min(60, jarj.length - 1)][1], jarj[Math.min(60, jarj.length - 1)][2]];
 v = await vastaa({ p, k: k.id, t: harvinainen[1] });
 vaita("harvinaisempi antaa enemmän", v.data.tila === "ok" && v.data.pisteet > 15, `${harvinainen[1]} ${v.data.pisteet}`);
 for (let i = 0; i < 3; i++) await vastaa({ p, k: k.id, t: ylin[1] });

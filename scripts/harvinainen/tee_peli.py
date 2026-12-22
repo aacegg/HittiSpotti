@@ -283,9 +283,10 @@ for q in K:
 for polku in sorted((DATA / "kerays").glob("*.json")):
     d = json.loads(polku.read_text())
     for lid, rivit in d["listat"].items():
-        if lid in LISTAT:
+        if lid in LISTAT and not lid.startswith("biisit-"):
             print("VAROITUS: lista kahdesti, jälkimmäinen ohitetaan:", lid, polku.name)
             continue
+        # Keruun biisilista korvaa vanhan pankki.py:n listan (laajempi).
         lisaa_lista(lid, [{"id": tunniste(f"{lid}:{nrm(r['n'])}"), "nimi": r["n"], "pop": float(r["s"]),
                            "al": aliakset(r["n"], r.get("a", [])), "tagit": list(r.get("t", []))}
                           for r in rivit if nrm(r.get("n", "")) and r.get("s", 0) > 0])

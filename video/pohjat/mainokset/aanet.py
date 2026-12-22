@@ -229,6 +229,53 @@ def kappale(m, bpm, soinnut, alku_pudotus, loppu, kesto, melodia_pohja):
     m.lisaa(nousu(alku_pudotus * 0.9), alku_pudotus * 0.1, 0.5)
 
 
+def kulkunen(voima=1.0):
+    """Kulkusten helähdys: muutama epäharmoninen korkea osasävel ja kaistasuodatettu
+    kohina, kolme pientä iskua 25 ms:n sisällä kuin ravistettaessa. Pehmeä alku."""
+    t = aika(0.32)
+    s = np.zeros(len(t))
+    for viive in (0.0, 0.011, 0.024):
+        i = int(viive * SR)
+        tt = t[: len(t) - i]
+        osa = sum(np.sin(2 * np.pi * f * tt + rng.random() * 6.28) * np.exp(-tt * d)
+                  for f, d in [(3150, 26), (4420, 30), (5310, 34), (6870, 40), (8150, 46)]) / 5
+        k = suodin(rng.standard_normal(len(tt)), [5000, 11000], "band") * np.exp(-tt * 38) * 0.6
+        s[i:] += (osa + k) * (1 if viive == 0 else 0.6)
+    return s * np.minimum(1, t / 0.002) * voima * 0.5
+
+
+def joulukappale(m, bpm, kesto, soinnut=(48, 45, 41, 43)):
+    """Oma jouluinen instrumentaali (ei mikään olemassa oleva joululaulu):
+    duurikierto, lämmin matto, basso, celestamainen kellomelodia
+    sointuäänistä ja kulkuset kahdeksasosina, painotus 2. ja 4. iskulla.
+    Ei klikkaus- eikä kilahdusefektejä erikseen; kulkuset ovat osa musiikkia."""
+    isku = 60 / bpm
+    tahti = 4 * isku
+    kuviot = [[0, 2, 3, None, 2, 1, 0, None], [1, None, 2, 3, None, 2, 1, None],
+              [0, 1, 2, None, 3, 2, None, 1], [2, None, 1, 0, None, 1, 2, None]]
+    t, j = 0.0, 0
+    while t < kesto:
+        juuri = soinnut[j % len(soinnut)]
+        terssi = 3 if juuri % 12 in (9, 4, 2, 1) else 4
+        sointu = [juuri + 12, juuri + 12 + terssi, juuri + 19]
+        m.lisaa(matto(sointu, tahti + 0.3), t, 0.22)
+        if j >= 1:   # ensimmäinen tahti: vain matto ja kulkuset
+            m.lisaa(basso(juuri - 12, 2 * isku), t, 0.3)
+            m.lisaa(basso(juuri - 12 + 7, 2 * isku), t + 2 * isku, 0.26)
+            savel = [sointu[0] + 24, sointu[1] + 24, sointu[2] + 24, sointu[0] + 36]
+            for k, v in enumerate(kuviot[j % 4]):
+                if v is not None and t + k * isku / 2 < kesto:
+                    m.lisaa(kello(savel[v], 1.0), t + k * isku / 2, 0.11, pan=-0.25 if k % 2 else 0.25)
+            for k in (0, 2):
+                m.lisaa(potku(), t + k * isku, 0.18)
+        for k in range(8):
+            tt = t + k * isku / 2
+            if tt < kesto:
+                m.lisaa(kulkunen(1.0 if k in (2, 6) else 0.55), tt, 0.16, pan=0.35)
+        t += tahti
+        j += 1
+
+
 def kirjoita(m, nimi):
     v, o = m.v, m.o
     h = int(SR * 0.9)

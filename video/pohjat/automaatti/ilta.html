@@ -167,7 +167,7 @@ const LUMI = (() => {
   const r = () => ((s = (s * 1664525 + 1013904223) % 4294967296) / 4294967296);
   return Array.from({ length: 110 }, () => {
     const syv = r();   // 0 kaukana ... 1 lähellä: isompi, nopeampi, näkyvämpi
-    return { x: r() * 1080, y: r() * 1960, r: 2 + syv * 6, v: 35 + syv * 75, a: .1 + syv * .22,
+    return { x: r() * 1080, y: r() * 1960, r: 3.5 + syv * 10, v: 35 + syv * 75, a: .16 + syv * .26,
              heilu: 10 + r() * 26, tahti: .3 + r() * .6, vaihe: r() * 6.28 };
   });
 })();
@@ -194,6 +194,7 @@ function joulutausta(t, bpm, voima = 1) {
     const x = (h.x + Math.sin(t * h.tahti + h.vaihe) * h.heilu + 1080) % 1080;
     const pehmea = g.createRadialGradient(x, y, 0, x, y, h.r * 1.8);
     pehmea.addColorStop(0, `rgba(242,235,223,${h.a})`);
+    pehmea.addColorStop(.45, `rgba(242,235,223,${h.a * .8})`);
     pehmea.addColorStop(1, "rgba(242,235,223,0)");
     g.fillStyle = pehmea;
     g.beginPath(); g.arc(x, y, h.r * 1.8, 0, 6.2832); g.fill();

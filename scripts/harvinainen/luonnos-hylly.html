@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 400 800; src: url("file:///home/user/SongSpot-Suomi/fonts/bricolage-latin.woff2") format("woff2"); }
+:root {
+  --text: #f2ebdf; --muted: #8a8073; --ink: #17120a;
+  --t1: #5ecf9a; --t2: #bcd14a; --t3: #f5b32e; --t4: #ff8a4c; --t5: #ff5f6d;
+  --display: "Bricolage Grotesque", system-ui, sans-serif; --sans: system-ui, -apple-system, sans-serif;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; width: 390px; height: 844px; overflow: hidden; color: var(--text); font-family: var(--sans);
+  /* Levykaupasta kellariin: valo ylhäällä, pimeä pohjalla */
+  background: linear-gradient(180deg, #2a221a 0%, #1a1511 38%, #0e0c0a 72%, #070605 100%);
+}
+.yla { display: flex; align-items: center; gap: 14px; padding: 18px 16px 0; }
+.takaisin { font-size: 22px; color: var(--muted); }
+.palat { flex: 1; display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+.palat i { height: 7px; border-radius: 3px; background: #2e2822; }
+.summa { font-family: var(--display); font-weight: 800; font-size: 19px; }
+.kysymys { padding: 22px 16px 0; color: var(--muted); font-family: var(--display); font-weight: 700; font-size: 21px; line-height: 1.15; }
+.kysymys small { display: block; font-family: var(--sans); font-weight: 400; font-size: 14px; margin-bottom: 4px; }
+
+/* Hylly: viisi hyllytasoa, joilla levyjen selkämyksiä */
+.hylly { position: relative; margin: 22px 0 0; height: 372px; }
+.taso { position: relative; height: 74.4px; display: flex; align-items: flex-end; }
+.taso::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px;
+  background: linear-gradient(#4a3c2f, #2a2119); box-shadow: 0 3px 6px rgb(0 0 0 / .5); }
+.selat { position: absolute; left: 0; right: 0; bottom: 6px; height: 58px; display: flex; gap: 2px; padding: 0 8px; opacity: var(--o); }
+.selat b { flex: 0 0 auto; height: 100%; border-radius: 1px; }
+.nimi { position: absolute; left: 14px; top: 8px; font-size: 12px; letter-spacing: .01em; color: var(--muted); z-index: 2;
+  background: rgb(10 9 8 / .7); padding: 2px 7px; border-radius: 4px; }
+.taso.osui .nimi { color: var(--ink); background: var(--t4); font-weight: 700; }
+
+/* Pudonnut levy: kansi ja levy, joka on puoliksi ulkona */
+.loyto { position: absolute; left: 176px; top: 220px; width: 118px; height: 118px; z-index: 3;
+  transform: rotate(-4deg); filter: drop-shadow(0 10px 14px rgb(0 0 0 / .6)); }
+.levy { position: absolute; left: 44px; top: 4px; width: 110px; height: 110px; border-radius: 50%;
+  background: repeating-radial-gradient(circle, #151312 0 1.5px, #1f1c1a 1.5px 3px); }
+.levy::after { content: ""; position: absolute; inset: 37px; border-radius: 50%; background: var(--t4); }
+.kansi { position: absolute; inset: 0; border-radius: 3px; background: #e9dfcf; color: var(--ink); padding: 10px;
+  display: flex; flex-direction: column; justify-content: space-between; }
+.kansi span { font-size: 10px; color: #6b6155; }
+.kansi b { font-family: var(--display); font-weight: 800; font-size: 19px; line-height: 1.05; }
+.reitti { position: absolute; left: 235px; top: 0; width: 2px; height: 218px;
+  background: linear-gradient(transparent, rgb(255 138 76 / .35)); }
+
+.tulos { padding: 10px 16px 0; }
+.tulos .taso-nimi { margin: 0; font-family: var(--display); font-weight: 800; font-size: 26px; color: var(--t4); }
+.tulos .pisteet { margin: 0; color: var(--text); font-family: var(--display); font-weight: 800; font-size: 54px; line-height: 1; }
+.tulos p { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+.nappi { position: absolute; left: 16px; right: 16px; bottom: 20px; padding: 16px; border-radius: 12px; text-align: center;
+  background: var(--t1); color: var(--ink); font-weight: 700; font-size: 17px; }
+</style>
+</head>
+<body>
+  <div class="yla">
+    <span class="takaisin">←</span>
+    <div class="palat"><i style="background:var(--t1)"></i><i style="background:var(--t3)"></i><i style="background:var(--t4)"></i><i></i><i></i><i></i><i></i></div>
+    <span class="summa">141 p</span>
+  </div>
+  <div class="kysymys"><small>Kysymys 3/7</small>Nimeä kosketinsoitin</div>
+
+  <div class="hylly" id="hylly"></div>
+
+  <div class="tulos">
+    <p class="taso-nimi">Levyhyllyn pohjalta</p>
+    <p class="pisteet">+80 p</p>
+    <p>Harvinainen löytö. Noin 2 % vastasi samoin.</p>
+  </div>
+  <div class="nappi">Seuraava kysymys</div>
+
+<script>
+  const tasot = ["Radiohitti", "Soittolistalla", "B-puoli", "Levyhyllyn pohjalta", "Keräilykappale"];
+  const varit = ["#6b4f3a", "#3e4a3f", "#5a3b3b", "#4b4a5c", "#7a6a4e", "#30383f", "#5c4a2e", "#463a52", "#3c3c3c", "#6a5643"];
+  let r = 7;
+  const satunnainen = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+  document.getElementById("hylly").innerHTML = tasot.map((t, i) => {
+    let selat = "";
+    for (let x = 0; x < 70; x++) selat += `<b style="width:${3 + Math.floor(satunnainen() * 4)}px;background:${varit[Math.floor(satunnainen() * varit.length)]};height:${86 + Math.floor(satunnainen() * 14)}%"></b>`;
+    return `<div class="taso${i === 3 ? " osui" : ""}"><span class="nimi">${t}</span><div class="selat" style="--o:${(1 - i * 0.14).toFixed(2)}">${selat}</div></div>`;
+  }).join("") + `<div class="reitti"></div><div class="loyto"><div class="levy"></div><div class="kansi"><span>Sinun vastauksesi</span><b>concertina</b></div></div>`;
+</script>
+</body>
+</html>

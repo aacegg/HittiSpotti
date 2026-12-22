@@ -71,7 +71,7 @@ JARJ = ["", "Ensimmäinen", "Toinen", "Kolmas"]
 def eilinen(pvm=None):
     """(pvm, [biisit]) viimeisimmältä menneeltä päivältä tai annetulta päivältä.
 
-    Annettu päivä voi olla myös kuluva pelipäivä: yöajo tekee klo 21.30
+    Annettu päivä voi olla myös kuluva pelipäivä: yöajo tekee klo 20.00
     seuraavan aamun videon tämän päivän biiseistä (.github/workflows/video.yml).
     Tulevia päiviä ei hyväksytä."""
     koodi = """

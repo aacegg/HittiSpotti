@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 400 800; src: url("file:///home/user/SongSpot-Suomi/fonts/bricolage-latin.woff2") format("woff2"); }
+body { margin: 0; background: #2b2b2b; padding: 24px; font-family: system-ui, sans-serif; }
+.puhelin { position: relative; width: 390px; height: 844px; overflow: hidden; border-radius: 28px; background: #f3e9d7; color: #2a1d16; }
+svg.talo { position: absolute; left: 0; top: 0; width: 390px; height: 844px; }
+.yla { position: absolute; left: 16px; right: 16px; top: 18px; display: flex; align-items: center; gap: 12px; }
+.palat { flex: 1; display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.palat i { height: 7px; border-radius: 4px; background: #e2d3bb; }
+.summa { font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 18px; }
+.kysymys { position: absolute; left: 16px; right: 16px; top: 50px; }
+.kysymys small { font-size: 13px; color: #7b6a5a; }
+.kysymys b { display: block; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 22px; line-height: 1.1; margin-top: 2px; }
+.tulos { position: absolute; left: 16px; right: 16px; bottom: 96px; padding: 14px 16px; background: #f3e9d7; border-radius: 14px;
+  box-shadow: 0 0 0 2px #2a1d16; }
+.tulos .t { margin: 0; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 26px; color: #c8432f; }
+.tulos p { margin: 2px 0 0; font-size: 15px; color: #5f4f40; }
+.tulos .p { position: absolute; right: 16px; top: 12px; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: 34px; }
+.nappi { position: absolute; left: 16px; right: 16px; bottom: 26px; padding: 16px; border-radius: 14px; background: #2a1d16; color: #f3e9d7;
+  text-align: center; font-weight: 700; font-size: 17px; }
+</style>
+</head>
+<body>
+<div class="puhelin">
+<svg class="talo" viewBox="0 0 390 844">
+  <defs>
+    <!-- Silkkipainon rae -->
+    <filter id="rae" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.16  0 0 0 0 0.11  0 0 0 0 0.08  0 0 0 1.6 -0.75"/>
+    </filter>
+    <pattern id="tiili" width="22" height="12" patternUnits="userSpaceOnUse">
+      <rect width="22" height="12" fill="#b9573f"/><rect x="0" y="5.5" width="22" height="1" fill="#9c4532"/><rect x="10" y="0" width="1" height="6" fill="#9c4532"/><rect x="0" y="6" width="1" height="6" fill="#9c4532"/>
+    </pattern>
+    <pattern id="betoni" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#5b5a63"/><circle cx="7" cy="9" r="1.2" fill="#4c4b53"/><circle cx="28" cy="24" r="1.5" fill="#4c4b53"/><circle cx="17" cy="33" r="1" fill="#6a6972"/>
+    </pattern>
+  </defs>
+
+  <g>
+    <!-- Taivas ja katutaso -->
+    <rect x="0" y="96" width="390" height="124" fill="#f0c25a"/>
+    <circle cx="330" cy="130" r="20" fill="#f7dc8f"/>
+    <!-- Talon seinä ja katto -->
+    <rect x="14" y="128" width="362" height="92" fill="url(#tiili)"/>
+    <rect x="8" y="120" width="374" height="10" fill="#2a1d16"/>
+    <!-- Näyteikkuna ja kyltti -->
+    <rect x="34" y="148" width="148" height="66" fill="#2f6f73"/>
+    <rect x="40" y="154" width="136" height="54" fill="#7fb7b0"/>
+    <rect x="52" y="172" width="30" height="30" fill="#c8432f"/><circle cx="67" cy="187" r="6" fill="#2a1d16"/>
+    <rect x="92" y="168" width="34" height="34" fill="#f3e9d7"/><circle cx="109" cy="185" r="10" fill="#2a1d16"/><circle cx="109" cy="185" r="3" fill="#f0c25a"/>
+    <rect x="136" y="176" width="26" height="26" fill="#f0c25a"/>
+    <rect x="200" y="140" width="156" height="26" fill="#2a1d16"/>
+    <text x="278" y="159" text-anchor="middle" font-family="Bricolage Grotesque" font-weight="800" font-size="17" fill="#f3e9d7">LEVYKAUPPA</text>
+    <rect x="232" y="174" width="34" height="46" fill="#2f6f73"/><rect x="236" y="178" width="26" height="22" fill="#7fb7b0"/>
+    <rect x="290" y="176" width="58" height="38" fill="#7fb7b0"/><rect x="290" y="194" width="58" height="2" fill="#2f6f73"/>
+    <rect x="0" y="216" width="390" height="8" fill="#2a1d16"/>
+
+    <!-- Myymälä -->
+    <rect x="14" y="224" width="362" height="104" fill="#e8d6b8"/>
+    <rect x="26" y="236" width="70" height="44" fill="#c8432f"/><rect x="34" y="244" width="22" height="22" fill="#f3e9d7"/><circle cx="74" cy="258" r="11" fill="#2a1d16"/>
+    <rect x="110" y="238" width="52" height="38" fill="#2f6f73"/><rect x="118" y="246" width="36" height="6" fill="#f0c25a"/>
+    <g fill="#2a1d16"><rect x="186" y="280" width="168" height="5"/></g>
+    <g>
+      <rect x="192" y="248" width="8" height="32" fill="#c8432f"/><rect x="202" y="252" width="6" height="28" fill="#2f6f73"/><rect x="210" y="246" width="9" height="34" fill="#f0c25a"/>
+      <rect x="221" y="250" width="7" height="30" fill="#2a1d16"/><rect x="230" y="248" width="8" height="32" fill="#7fb7b0"/><rect x="240" y="252" width="7" height="28" fill="#c8432f"/>
+      <rect x="249" y="246" width="9" height="34" fill="#f3e9d7"/><rect x="260" y="250" width="7" height="30" fill="#2f6f73"/><rect x="269" y="248" width="8" height="32" fill="#f0c25a"/>
+      <rect x="279" y="252" width="6" height="28" fill="#2a1d16"/><rect x="287" y="246" width="9" height="34" fill="#c8432f"/><rect x="298" y="250" width="7" height="30" fill="#7fb7b0"/>
+    </g>
+    <rect x="40" y="296" width="96" height="26" fill="#9c6b3e"/><rect x="50" y="284" width="26" height="14" fill="#2f6f73"/><rect x="80" y="282" width="26" height="16" fill="#f0c25a"/>
+    <rect x="300" y="290" width="56" height="32" fill="#9c6b3e"/><rect x="310" y="278" width="26" height="12" fill="#2a1d16"/>
+    <rect x="0" y="328" width="390" height="10" fill="#2a1d16"/>
+
+    <!-- Takahuone -->
+    <rect x="14" y="338" width="362" height="104" fill="#c7b08e"/>
+    <g fill="#9c6b3e" stroke="#2a1d16" stroke-width="2">
+      <rect x="30" y="394" width="46" height="40"/><rect x="36" y="358" width="40" height="36"/><rect x="82" y="404" width="40" height="30"/>
+      <rect x="250" y="390" width="50" height="44"/><rect x="304" y="404" width="44" height="30"/>
+    </g>
+    <line x1="195" y1="338" x2="195" y2="362" stroke="#2a1d16" stroke-width="2"/>
+    <circle cx="195" cy="368" r="7" fill="#f0c25a"/>
+    <polygon points="188,372 202,372 240,442 150,442" fill="#f7dc8f" opacity=".45"/>
+    <rect x="0" y="442" width="390" height="10" fill="#2a1d16"/>
+
+    <!-- Kellari -->
+    <rect x="14" y="452" width="362" height="104" fill="url(#betoni)"/>
+    <rect x="14" y="460" width="362" height="7" fill="#3d3c44"/><circle cx="120" cy="463" r="6" fill="#3d3c44"/><circle cx="260" cy="463" r="6" fill="#3d3c44"/>
+    <g fill="#6f4a2c" stroke="#2a1d16" stroke-width="2"><rect x="30" y="510" width="54" height="40"/><rect x="88" y="520" width="38" height="30"/><rect x="300" y="500" width="54" height="50"/></g>
+    <path d="M20 470 L44 470 L20 494 Z" fill="none" stroke="#a9a8b0" stroke-width="1"/>
+    <rect x="0" y="556" width="390" height="10" fill="#2a1d16"/>
+
+    <!-- Holvi -->
+    <rect x="14" y="566" width="362" height="104" fill="#3a2d3f"/>
+    <circle cx="330" cy="618" r="30" fill="#2a1d16"/><circle cx="330" cy="618" r="22" fill="#5d4a63"/><circle cx="330" cy="618" r="5" fill="#f0c25a"/>
+    <rect x="36" y="592" width="90" height="60" fill="#2a1d16"/><rect x="44" y="600" width="74" height="44" fill="#5d4a63"/>
+    <rect x="0" y="670" width="390" height="174" fill="#2a1d16"/>
+
+    <!-- Kerrosten nimet -->
+  </g>
+  <rect x="0" y="100" width="390" height="744" filter="url(#rae)" opacity=".55"/>
+
+  <!-- Kerrosten nimet rakeen päällä, jotta pysyvät luettavina -->
+  <g font-family="Bricolage Grotesque" font-weight="700" font-size="12">
+    <text x="20" y="214" fill="#f3e9d7">Radiohitti</text>
+    <text x="20" y="322" fill="#2a1d16">Soittolistalla</text>
+    <text x="20" y="436" fill="#2a1d16">B-puoli</text>
+    <text x="20" y="550" fill="#f3e9d7">Levyhyllyn pohjalta</text>
+    <text x="20" y="664" fill="#f0c25a">Keräilykappale</text>
+  </g>
+
+  <!-- Putoamisreitti ja pudonnut levy kellarissa -->
+  <line x1="214" y1="110" x2="214" y2="486" stroke="#c8432f" stroke-width="2" stroke-dasharray="4 5"/>
+  <g transform="translate(176 486) rotate(-6)">
+    <circle cx="62" cy="34" r="32" fill="#2a1d16"/><circle cx="62" cy="34" r="10" fill="#c8432f"/>
+    <rect x="0" y="0" width="68" height="68" rx="2" fill="#f3e9d7" stroke="#2a1d16" stroke-width="2"/>
+    <text x="7" y="16" font-size="7" fill="#7b6a5a" font-family="system-ui">Sinun vastauksesi</text>
+    <text x="7" y="32" font-size="11" font-weight="800" fill="#2a1d16" font-family="Bricolage Grotesque">Mää ja</text>
+    <text x="7" y="45" font-size="11" font-weight="800" fill="#2a1d16" font-family="Bricolage Grotesque">Tapparan</text><text x="7" y="58" font-size="11" font-weight="800" fill="#2a1d16" font-family="Bricolage Grotesque">mies</text><text x="7" y="64" font-size="1" fill="none"> </text>
+  </g>
+</svg>
+  <div class="yla"><div class="palat"><i style="background:#2f6f73"></i><i style="background:#f0c25a"></i><i style="background:#c8432f"></i><i></i><i></i><i></i><i></i></div><div class="summa">151 p</div></div>
+  <div class="kysymys"><small>Kysymys 3/7</small><b>Nimeä Popedan biisi</b></div>
+  <div class="tulos"><p class="t">Levyhyllyn pohjalta</p><p>Harvinainen löytö. Päädyit kellariin.</p><span class="p">+80</span></div>
+  <div class="nappi">Seuraava kysymys</div>
+</div>
+</body>
+</html>

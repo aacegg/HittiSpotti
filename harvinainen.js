@@ -57,7 +57,36 @@
 
   function nayta(nakyma) {
     for (const n of ["alku", "kysymys", "tulos"]) $(`h-${n}`).hidden = n !== nakyma;
+    document.body.classList.toggle("h-pelissa", nakyma === "kysymys");
     window.scrollTo(0, 0);
+  }
+
+  /* Tausta tummuu kohti kellaria, kun kysymyksiä on vastattu. */
+  function syvenna() {
+    const vastattu = tila.peli ? tila.peli.vastaukset.length : 0;
+    document.body.style.setProperty("--syvyys", String(Math.min(1, vastattu / Math.max(1, tila.kysymykset.length))));
+  }
+
+  /* Levyhylly: viisi tasoa, Radiohitti ylimpänä, Keräilykappale pohjalla.
+   * Selkämykset ovat koristetta, siemen pitää ne samoina joka piirrolla. */
+  function hylly(levyt) {
+    let r = 7;
+    const satunnainen = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+    const tasot = TASOT.slice().reverse();
+    return tasot.map((x, i) => {
+      let selat = "";
+      for (let n = 0; n < 60; n++) selat += `<b style="width:${6 + Math.floor(satunnainen() * 4)}px;height:${90 + Math.floor(satunnainen() * 8)}%;--s:${Math.floor(satunnainen() * 6)}"></b>`;
+      const osui = levyt.some((l) => l.t === x.t);
+      return `<div class="h-hyllytaso h-t${x.t}${osui ? " h-osui" : ""}" style="--o:${(1 - i * 0.12).toFixed(2)}"><div class="h-selat">${selat}</div><span class="h-hyllynimi">${x.nimi}</span></div>`;
+    }).join("") + levyt.map((l) => `<div class="h-kansi h-t${l.t}${l.pieni ? " h-pieni" : ""}" style="--x:${l.x};--ti:${tasot.findIndex((x) => x.t === l.t)}">
+        <i class="h-vinyyli"></i><div class="h-kansipaperi"><span>${esc(l.yla)}</span><b>${esc(l.nimi)}</b></div></div>`).join("");
+  }
+
+  /* Pudottaa kannet tasoilleen: alku hyllyn yläpuolelta, perillä heilahdus. */
+  function pudota(sailio) {
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      for (const k of sailio.querySelectorAll(".h-kansi")) k.classList.add("h-perilla");
+    }));
   }
 
   // Kysymys
@@ -75,6 +104,7 @@
   function aloitaKysymys() {
     const k = tila.kysymykset[tila.nyt];
     piirraTila();
+    syvenna();
     $("h-numero").textContent = `Kysymys ${tila.nyt + 1}/${tila.kysymykset.length}`;
     $("h-iso").textContent = k.k;
     $("h-kentta").value = "";
@@ -166,13 +196,9 @@
     $("h-p-vastaus").textContent = tulos.ohi ? "Ei vastausta" : `"${tulos.nimi}"`;
     $("h-p-osuus").textContent = tulos.ohi ? "Aika loppui."
       : t.kuvaus;
-    $("h-hylly").innerHTML = TASOT.slice().reverse().map((x) => `<div class="h-hyllytaso h-t${x.t}"><span>${x.nimi}</span></div>`).join("")
-      + (tulos.ohi ? "" : `<b class="h-levy h-t${t.t}"></b>`);
-    if (!tulos.ohi) {
-      const levy = $("h-hylly").querySelector(".h-levy");
-      const syvyys = Math.max(0, Math.min(1, (tulos.pisteet - 10) / 90));
-      requestAnimationFrame(() => requestAnimationFrame(() => { levy.style.top = `calc(${(syvyys * 100).toFixed(1)}% - ${(syvyys * 28).toFixed(1)}px)`; }));
-    }
+    $("h-hylly").innerHTML = hylly(tulos.ohi ? [] : [{ t: t.t, nimi: tulos.nimi, yla: "Sinun vastauksesi", x: 0.5 }]);
+    pudota($("h-hylly"));
+    syvenna();
     laskuri($("h-p-pisteet"), tulos.pisteet);
     const viimeinen = tila.nyt === tila.kysymykset.length - 1;
     $("h-seuraava").textContent = viimeinen ? "Katso tulos" : "Seuraava kysymys";
@@ -203,11 +229,13 @@
     const yht = yhteensa();
     $("h-pisteet").textContent = `${yht}`;
     $("h-maksimi").textContent = `/ ${tila.kysymykset.length * 100} pistettä`;
-    $("h-loki").innerHTML = tila.kysymykset.map((k, i) => {
-      const v = tila.peli.vastaukset[i] || { ohi: true, pisteet: 0 };
-      const t = v.ohi ? null : taso(v.pisteet);
-      return `<div class="h-loki-sarake" title="${esc(k.k)}"><i class="${t ? `h-t${t.t}` : "h-tyhja"}" style="height:${Math.max(4, v.pisteet)}%"></i><span>${i + 1}</span></div>`;
-    }).join("");
+    const levyt = tila.kysymykset.map((k, i) => {
+      const v = tila.peli.vastaukset[i];
+      const t = v && !v.ohi ? taso(v.pisteet) : null;
+      return t ? { t: t.t, nimi: v.nimi, yla: `${i + 1}.`, x: (i + 0.5) / tila.kysymykset.length, pieni: true } : null;
+    }).filter(Boolean);
+    $("h-loki").innerHTML = hylly(levyt);
+    pudota($("h-loki"));
     $("h-rivit").innerHTML = tila.kysymykset.map((k, i) => {
       const v = tila.peli.vastaukset[i] || { ohi: true, pisteet: 0 };
       const t = v.ohi ? null : taso(v.pisteet);

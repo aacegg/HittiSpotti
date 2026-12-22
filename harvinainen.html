@@ -13,8 +13,8 @@
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sivut.css?v=4">
-  <link rel="stylesheet" href="harvinainen.css?v=8">
-  <script src="harvinainen.js?v=12" defer></script>
+  <link rel="stylesheet" href="harvinainen.css?v=9">
+  <script src="harvinainen.js?v=13" defer></script>
 </head>
 <body>
   <header class="s-yla">
@@ -40,6 +40,7 @@
 
     <section id="h-kysymys" class="h-kysymys" hidden>
       <div class="h-tila">
+        <a class="h-takaisin" href="/" aria-label="HittiSpotin etusivulle">←</a>
         <div class="h-edistys" id="h-edistys" aria-label="Edistyminen"></div>
         <p class="h-summa"><span id="h-summa">0</span> p</p>
       </div>
@@ -75,7 +76,7 @@
       <p class="h-pisteet"><span id="h-pisteet"></span> <small id="h-maksimi"></small></p>
       <p class="h-vertailu" id="h-vertailu"></p>
       <svg class="h-kayra" id="h-kayra" viewBox="0 0 320 90" preserveAspectRatio="none" aria-hidden="true"></svg>
-      <div class="h-loki" id="h-loki" aria-label="Pisteet kysymyksittäin"></div>
+      <div class="h-hylly h-oma-hylly" id="h-loki" aria-label="Vastauksesi levyhyllyssä"></div>
       <div class="h-napit">
         <button type="button" class="h-nappi h-nappi-paa" id="h-jaa">Jaa tulos</button>
       </div>

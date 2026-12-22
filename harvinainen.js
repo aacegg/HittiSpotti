@@ -236,7 +236,7 @@
   /* Vertailu muihin: osuus päivän pelaajista, joita pelaaja paremmin
    * (tasapelit puoliksi), ja jakaumakäyrä, jossa oma kohta merkittynä. */
   function piirraVertailu({ k, n }, yht) {
-    if (n < 5) { $("h-vertailu").textContent = "Olet päivän ensimmäisten pelaajien joukossa."; return; }
+    if (n < 5) { $("h-vertailu").textContent = "Olet päivän ensimmäisten levyjahtaajien joukossa."; return; }
     const oma = Math.min(70, Math.floor(yht / 10));
     let alle = 0, sama = 0;
     for (const [kori, m] of k) { if (kori < oma) alle += m; else if (kori === oma) sama += m; }
@@ -255,7 +255,7 @@
   async function jaa() {
     const [, kk, pp] = tila.pvm.split("-").map(Number);
     const rivit = tila.peli.vastaukset.map((v) => (!v || v.ohi ? "⬛" : taso(v.pisteet).merkki));
-    const teksti = [`Harvinaisin ${pp}.${kk}.`, rivit.join(""), `${yhteensa()} / ${tila.kysymykset.length * 100} p`,
+    const teksti = [`Harvinaisin: levyjahti ${pp}.${kk}.`, rivit.join(""), `${yhteensa()} / ${tila.kysymykset.length * 100} p`,
       "https://hittispotti.fi/harvinainen"].join("\n");
     if (navigator.share) { try { await navigator.share({ text: teksti }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
     try { await navigator.clipboard.writeText(teksti); $("h-jaa").textContent = "Kopioitu"; } catch { /* ei leikepöytää */ }

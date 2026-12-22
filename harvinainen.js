@@ -8,7 +8,7 @@
  * vastauksia ja tulevia kysymyksiä ei näe selaimesta etukäteen:
  *   GET  /harvinainen/paiva?p=   päivän kysymysten tekstit
  *   POST /harvinainen/vastaa     { p, k, t } -> ok / eisovi / tuntematon
- * Muiden vastauksia ei näytetä koskaan, vain oma vastaus ja sen osuus.
+ * Muiden vastauksia ei näytetä koskaan, vain oma vastaus, sen taso ja pisteet.
  *
  * Pisteet lukittuvat vastaushetkellä ja tallentuvat selaimeen, joten sivun
  * voi sulkea kesken ja jatkaa samana päivänä.
@@ -165,7 +165,7 @@
     $("h-p-pisteet").textContent = "0";
     $("h-p-vastaus").textContent = tulos.ohi ? "Ei vastausta" : `"${tulos.nimi}"`;
     $("h-p-osuus").textContent = tulos.ohi ? "Aika loppui."
-      : `${t.kuvaus} ${tulos.osuus < 0.01 ? "Alle 1 %" : `Noin ${pros(tulos.osuus)}`} vastaa samoin.`;
+      : t.kuvaus;
     $("h-hylly").innerHTML = TASOT.slice().reverse().map((x) => `<div class="h-hyllytaso h-t${x.t}"><span>${x.nimi}</span></div>`).join("")
       + (tulos.ohi ? "" : `<b class="h-levy h-t${t.t}"></b>`);
     if (!tulos.ohi) {
@@ -214,7 +214,7 @@
       return `<li class="${t ? `h-t${t.t}` : ""}">
         <p class="h-r-kysymys">${esc(k.k)}</p>
         <p class="h-r-vastaus"><span>${v.ohi ? "Ei vastausta" : esc(v.nimi)}</span><b>${v.pisteet} p</b></p>
-        <p class="h-r-muut">${t ? `${t.nimi}, ${v.osuus < 0.01 ? "alle 1 %" : `noin ${pros(v.osuus)}`} vastasi samoin.` : "Aika loppui."}</p>
+        <p class="h-r-muut">${t ? t.nimi : "Aika loppui."}</p>
       </li>`;
     }).join("");
     $("h-tasot").innerHTML = TASOT.map((x, i) => `<li class="h-t${x.t}"><b>${x.nimi}</b> <span>${x.min}${i ? `–${TASOT[i - 1].min - 1}` : "–100"} p.</span> ${x.kuvaus}</li>`).join("");

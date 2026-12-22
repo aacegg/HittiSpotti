@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 400 800; src: url("file:///home/user/SongSpot-Suomi/fonts/bricolage-latin.woff2") format("woff2"); }
+:root {
+  --tausta: #16110d; --puu: #4a3a2c; --paperi: #ece2d2; --muste: #1a140e; --himmea: #9c8f80;
+  --t1: #6fc69a; --t2: #b9c95a; --t3: #e9b04a; --t4: #ee8a55; --t5: #e86a72;
+  --display: "Bricolage Grotesque", system-ui, sans-serif; --sans: system-ui, -apple-system, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; display: flex; gap: 28px; background: #2b2b2b; font-family: var(--sans); }
+.puhelin { position: relative; width: 390px; height: 844px; overflow: hidden; color: var(--paperi);
+  background: radial-gradient(120% 70% at 50% 0%, #2a2018 0%, var(--tausta) 55%, #0a0806 100%); border-radius: 28px; }
+.yla { display: flex; align-items: center; gap: 14px; padding: 22px 18px 0; }
+.takaisin { font-size: 22px; color: var(--himmea); }
+.palat { flex: 1; display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+.palat i { height: 6px; border-radius: 3px; background: #33291f; }
+.summa { font-family: var(--display); font-weight: 800; font-size: 18px; }
+.nappi { display: block; width: 100%; padding: 16px; border: 0; border-radius: 10px; background: var(--paperi); color: var(--muste);
+  font: 700 17px var(--sans); text-align: center; box-shadow: 0 2px 0 #b9ab95; }
+
+/* Hylly */
+.hylly { position: relative; }
+.taso { position: relative; height: 62px; }
+.taso::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: linear-gradient(#56442f, #2c2219); box-shadow: 0 3px 6px rgb(0 0 0 / .45); }
+.selat { position: absolute; left: 0; right: 0; bottom: 12px; height: 84%; padding: 0 10px; display: flex; align-items: flex-end; gap: 2px; overflow: hidden; }
+.selat b { flex: 0 0 auto; border-radius: 1px; box-shadow: inset -1px 0 rgb(0 0 0 / .25); }
+.tasonimi { position: absolute; left: 12px; bottom: 0; line-height: 12px; font-size: 10px; color: #b5a593; z-index: 1; }
+
+.kansi { position: absolute; width: 150px; height: 150px; filter: drop-shadow(0 12px 14px rgb(0 0 0 / .6)); }
+.vinyyli { position: absolute; left: 36%; top: 4%; width: 92%; height: 92%; border-radius: 50%; background: repeating-radial-gradient(circle, #141211 0 1.5px, #201d1b 1.5px 3px); }
+.vinyyli::after { content: ""; position: absolute; inset: 34%; border-radius: 50%; background: var(--tc, var(--t3)); }
+.paperi { position: absolute; inset: 0; border-radius: 3px; background: var(--paperi); color: var(--muste); padding: 12px;
+  display: flex; flex-direction: column; justify-content: space-between; }
+.paperi span { font-size: 11px; color: #6b6155; }
+.paperi b { font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1.02; }
+.tarra { position: absolute; right: -14px; top: -14px; width: 62px; height: 62px; border-radius: 50%; background: var(--tc);
+  color: var(--muste); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 22px;
+  transform: rotate(10deg); box-shadow: 0 3px 8px rgb(0 0 0 / .4); }
+.tarra small { display: block; font-size: 10px; margin-top: -6px; text-align: center; }
+
+/* Alku */
+.alku { padding: 26px 22px 0; }
+.alku h1 { margin: 0; font-family: var(--display); font-size: 54px; letter-spacing: -.02em; line-height: 1; }
+.alku p { margin: 14px 0 0; font-size: 18px; line-height: 1.45; color: #d7cbbb; }
+.alku .pieni { font-size: 14px; color: var(--himmea); }
+
+/* Kysymys */
+.numero { margin: 26px 18px 6px; color: var(--himmea); font-size: 14px; }
+.kysymys { margin: 0 18px; font-family: var(--display); font-weight: 800; font-size: 34px; line-height: 1.06; letter-spacing: -.01em; }
+.rivi { display: grid; grid-template-columns: 44px 1fr; gap: 10px; align-items: center; margin: 26px 18px 0; }
+.kello { position: relative; width: 44px; height: 44px; }
+.kello svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.kello span { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 16px; }
+.kentta { padding: 14px 14px; border-radius: 10px; border: 1.5px solid #5a4a3a; background: #0f0c09; color: var(--paperi); font-size: 18px; }
+.vihje { margin: 12px 18px 0; color: var(--himmea); font-size: 14px; }
+
+/* Paljastus */
+.loyto { padding: 6px 18px 0; }
+.loyto .taso-nimi { margin: 0; font-family: var(--display); font-weight: 800; font-size: 28px; color: var(--tc); }
+.loyto p { margin: 4px 0 0; color: #d7cbbb; font-size: 16px; }
+</style>
+</head>
+<body>
+  <!-- 1. Alku -->
+  <div class="puhelin">
+    <div class="alku">
+      <h1>Harvinaisin</h1>
+      <p>Seitsemän musiikkikysymystä. Keksi oikea vastaus, jota muut eivät keksi.</p>
+      <p class="pieni">25 sekuntia kysymystä kohti. Mitä harvinaisempi vastaus, sitä syvemmältä hyllystä se löytyy.</p>
+    </div>
+    <div class="hylly" id="h1" style="position:absolute; left:0; right:0; bottom:120px;"></div>
+    <div style="position:absolute; left:22px; right:22px; bottom:34px;"><span class="nappi">Aloita levyjahti</span></div>
+  </div>
+
+  <!-- 2. Kysymys -->
+  <div class="puhelin">
+    <div class="yla"><span class="takaisin">←</span><div class="palat"><i style="background:var(--t1)"></i><i style="background:var(--t3)"></i><i style="background:#8a7d6e"></i><i></i><i></i><i></i><i></i></div><span class="summa">71 p</span></div>
+    <p class="numero">Kysymys 3/7</p>
+    <p class="kysymys">Nimeä Popedan biisi</p>
+    <div class="rivi">
+      <div class="kello"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="none" stroke="#33291f" stroke-width="4"/><circle cx="22" cy="22" r="19" fill="none" stroke="#e9b04a" stroke-width="4" stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="40"/></svg><span>17</span></div>
+      <div class="kentta">Matkalla Alab|</div>
+    </div>
+    <div style="margin:12px 18px 0"><span class="nappi">Vastaa</span></div>
+    <p class="vihje">Väärä vastaus ei maksa mitään, voit yrittää uudestaan.</p>
+    <div class="hylly" id="h2" style="position:absolute; left:0; right:0; bottom:-40px; opacity:.55"></div>
+  </div>
+
+  <!-- 3. Paljastus -->
+  <div class="puhelin">
+    <div class="yla"><span class="takaisin">←</span><div class="palat"><i style="background:var(--t1)"></i><i style="background:var(--t3)"></i><i style="background:var(--t4)"></i><i></i><i></i><i></i><i></i></div><span class="summa">151 p</span></div>
+    <p class="numero">Kysymys 3/7</p>
+    <p class="kysymys" style="font-size:24px; color:var(--himmea)">Nimeä Popedan biisi</p>
+    <div class="hylly" id="h3" style="margin-top:18px"></div>
+    <div class="loyto" style="--tc:var(--t4)">
+      <p class="taso-nimi">Levyhyllyn pohjalta</p>
+      <p>Harvinainen löytö.</p>
+    </div>
+    <div style="position:absolute; left:18px; right:18px; bottom:28px;"><span class="nappi">Seuraava kysymys</span></div>
+  </div>
+
+<script>
+  const tasot = ["Radiohitti", "Soittolistalla", "B-puoli", "Levyhyllyn pohjalta", "Keräilykappale"];
+  const hylly = (id, lisa) => {
+    let r = 7; const s = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+    document.getElementById(id).innerHTML = tasot.map((t, i) => {
+      let selat = ""; for (let n = 0; n < 60; n++) { const k = Math.floor(s() * 6); selat += `<b style="width:${6 + Math.floor(s() * 4)}px;height:${90 + Math.floor(s() * 8)}%;background:hsl(${18 + k * 38} 14% ${20 + k * 2.5}%)"></b>`; }
+      return `<div class="taso"><div class="selat">${selat}</div><span class="tasonimi" style="${lisa && lisa.taso === i ? `color:var(--t4);font-weight:700` : ""}">${t}</span></div>`;
+    }).join("") + (lisa ? lisa.html : "");
+  };
+  hylly("h1", { html: `<div class="kansi" style="left:120px; top:-70px; transform:rotate(-3deg); --tc:var(--t3)"><i class="vinyyli"></i><div class="paperi"><span>HittiSpotti</span><b>Harvin&shy;aisin</b></div></div>` });
+  hylly("h2");
+  hylly("h3", { taso: 3, html: `<div class="kansi" style="left:128px; top:${3 * 62 + 62 - 12 - 144}px; transform:rotate(-1.5deg); --tc:var(--t4)"><i class="vinyyli"></i><div class="paperi"><span>Sinun vastauksesi</span><b>Matkalla Alabamaan</b></div><div class="tarra"><div>+80<small>p</small></div></div></div>` });
+</script>
+</body>
+</html>

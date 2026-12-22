@@ -121,11 +121,27 @@ vaita("muun päivän kysymys hylätään", (await vastaa({ p, k: eiPaivan.id, t:
 vaita("tuleva päivä hylätään", (await vastaa({ p: ylihuominen, k: k.id, t: "x" })).status === 400);
 vaita("tyhjä vastaus hylätään", (await vastaa({ p, k: k.id, t: "  " })).status === 400);
 
+// Päivän tulosjakauma
+async function tulos(runko, origin = PELI) {
+  const r = await palvelin.fetch(new Request("https://x/harvinainen/tulos", {
+    method: "POST", headers: origin ? { origin } : {}, body: JSON.stringify(runko) }), env, ctx);
+  return { status: r.status, data: r.status === 200 ? await r.json() : null };
+}
+await tulos({ p, pisteet: 120 });
+await tulos({ p, pisteet: 125 });
+const tj = await tulos({ p, pisteet: 700 });
+vaita("tulokset koreihin", tj.data.n === 3 && JSON.stringify(tj.data.k) === "[[12,2],[70,1]]", JSON.stringify(tj.data));
+vaita("liikaa pisteitä hylätään", (await tulos({ p, pisteet: 701 })).status === 400 && (await tulos({ p, pisteet: 1.5 })).status === 400);
+await tulos({ p, pisteet: 300 }, TESTI);
+const tg = await palvelin.fetch(new Request(`https://x/harvinainen/tulos?p=${p}`, { headers: { origin: TESTI } }), env, ctx);
+vaita("testisivun tulokset erillään", (await tg.json()).n === 1);
+
 const oikeaNyt = Date.now;
 Date.now = () => oikeaNyt() + 40 * 86400000;
 await palvelin.scheduled({}, env);
 vaita("tunnistamattomat poistuvat kuukauden jälkeen", db.prepare("SELECT COUNT(*) AS n FROM harv_tuntematon").get().n === 0);
 vaita("vastausmäärät säilyvät", db.prepare("SELECT COUNT(*) AS n FROM harv_vastaukset").get().n > 0);
+vaita("tulosjakaumat poistuvat kuukauden jälkeen", db.prepare("SELECT COUNT(*) AS n FROM harv_tulos").get().n === 0);
 Date.now = oikeaNyt;
 
 console.log(ok ? "LÄPI" : "HYLÄTTY");

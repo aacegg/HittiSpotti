@@ -33,6 +33,15 @@ CREATE TABLE IF NOT EXISTS harv_tuntematon (
   n        INTEGER NOT NULL,
   PRIMARY KEY (kysymys, teksti)
 );
+-- harv_tulos: päivän kokonaispisteiden jakauma kymmenen pisteen koreissa,
+-- jotta pelaaja näkee, miten pärjäsi muihin verrattuna. Ei pelaajarivejä.
+-- Rivit poistetaan 30 päivän jälkeen.
+CREATE TABLE IF NOT EXISTS harv_tulos (
+  paiva  TEXT NOT NULL,
+  kori   INTEGER NOT NULL,
+  n      INTEGER NOT NULL,
+  PRIMARY KEY (paiva, kori)
+);
 -- Aiempien kokeiluversioiden taulut, ei enää käytössä.
 DROP TABLE IF EXISTS harvinainen;
 DROP TABLE IF EXISTS harv_maara;

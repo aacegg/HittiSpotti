@@ -10,7 +10,8 @@
  * Listat on pilkottu paloihin vastauksen kahden ensimmäisen kirjaimen
  * mukaan (scripts/harvinainen/tee_peli.py), joten tarkistus lukee vain
  * yhden pienen palan. Kirjoitusvirhe kahdessa ensimmäisessä kirjaimessa
- * jää siksi tunnistamatta; muualla sallitaan 1-2 virhettä.
+ * jää siksi tunnistamatta; muualla sallitaan 1-2 virhettä, kun nimessä on
+ * vähintään seitsemän merkkiä.
  *
  * Harvinaisuus = (oikeat vastaukset + K * ennuste) / (kaikki + K), missä
  * ennuste = suosio^alfa / z (alfa ja z kysymyksessä valmiina). Pelaajan oma
@@ -107,7 +108,9 @@ export function etaisyys(a, b, raja) {
   }
   return d[a.length][b.length];
 }
-const sallittu = (pituus) => (pituus <= 4 ? 0 : pituus <= 8 ? 1 : 2);
+/* Sallitut kirjoitusvirheet nimen pituuden mukaan. Lyhyissä ei yhtään:
+ * muuten "kitara" olisi laulaja Kiiara ja kelpaisi naisartistiksi. */
+const sallittu = (pituus) => (pituus <= 6 ? 0 : pituus <= 10 ? 1 : 2);
 
 /* Täyttääkö rivi kysymyksen ehdon. e.t: tagiryhmät (jokaisesta ryhmästä
  * jokin), e.a: nimen alkukirjain (the-sana ohitetaan), e.s: sana nimessä. */
@@ -191,3 +194,7 @@ export function yleisimmat(kysymys, maarat, montako = 5) {
   return [...rivit.values()].map((x) => ({ id: x.id, nimi: x.nimi, o: osuus(x.n, kaikki, x.e) }))
     .sort((a, b) => b.o - a.o).slice(0, montako);
 }
+
+/* Päivän tulosten jakauma: pisteet kymmenen pisteen koreissa 0-70. */
+export const KOREJA = (PAIVASSA * 100) / 10 + 1;
+export const kori = (pisteet) => Math.max(0, Math.min(KOREJA - 1, Math.floor(pisteet / 10)));

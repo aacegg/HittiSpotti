@@ -599,6 +599,38 @@ export default {
       }), 200, origin);
     }
 
+    /* Harvinaisin: päivän tulosten jakauma, jotta pelaaja näkee, miten
+     * pärjäsi muihin verrattuna. Kymmenen pisteen korit, ei pelaajarivejä.
+     * POST { p, pisteet } lisää oman tuloksen ja palauttaa jakauman, GET
+     * pelkän jakauman. */
+    if (url.pathname === "/harvinainen/tulos" && (req.method === "GET" || req.method === "POST")) {
+      let p = url.searchParams.get("p");
+      let pisteet = null;
+      if (req.method === "POST") {
+        if (!origin) return vastaus('{"virhe":"ei sallittu"}', 403, origin);
+        const teksti = await req.text();
+        if (teksti.length > 200) return vastaus('{"virhe":"liian iso"}', 413, origin);
+        let k;
+        try { k = JSON.parse(teksti); } catch { return vastaus('{"virhe":"ei JSONia"}', 400, origin); }
+        p = k && k.p;
+        pisteet = k && k.pisteet;
+        if (!Number.isInteger(pisteet) || pisteet < 0 || pisteet > H.PAIVASSA * 100) {
+          return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+        }
+      }
+      if (!H.paivaKelpaa(p)) return vastaus('{"virhe":"kelpaamaton päivä"}', 400, origin);
+      const avain = (origin === TESTISIVU ? "testi:" : "") + p;
+      if (pisteet !== null) {
+        await env.DB.prepare(`
+          INSERT INTO harv_tulos (paiva, kori, n) VALUES (?1, ?2, 1)
+          ON CONFLICT(paiva, kori) DO UPDATE SET n = harv_tulos.n + 1`).bind(avain, H.kori(pisteet)).run();
+      }
+      const { results } = await env.DB.prepare(
+        "SELECT kori, n FROM harv_tulos WHERE paiva = ?1 ORDER BY kori").bind(avain).all();
+      const k = (results || []).map((r) => [r.kori, r.n]);
+      return vastaus(JSON.stringify({ k, n: k.reduce((a, r) => a + r[1], 0) }), 200, origin);
+    }
+
     if (req.method === "GET" && url.pathname === "/haaste") {
       const koodi = url.searchParams.get("k") || "";
       const pelaaja = url.searchParams.get("p") || "";
@@ -736,7 +768,10 @@ export default {
   async scheduled(event, env) {
     // Harvinaisimman tunnistamattomat vastaukset pois kuukauden jälkeen.
     const raja = new Date(Date.now() - HARV_SAILYTYS_PV * 86400000).toISOString().slice(0, 10);
-    await env.DB.prepare("DELETE FROM harv_tuntematon WHERE paiva < ?1").bind(raja).run();
+    await env.DB.batch([
+      env.DB.prepare("DELETE FROM harv_tuntematon WHERE paiva < ?1").bind(raja),
+      env.DB.prepare("DELETE FROM harv_tulos WHERE substr(paiva, -10) < ?1").bind(raja),
+    ]);
     if (Date.now() < JOULU_POISTO) return;
     await env.DB.batch([
       env.DB.prepare("DELETE FROM joulu_pelaaja WHERE vuosi IN (?1, ?2)").bind(JOULU_VUOSI, JOULU_TESTI),

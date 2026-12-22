@@ -13,8 +13,8 @@
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sivut.css?v=4">
-  <link rel="stylesheet" href="harvinainen.css?v=5">
-  <script src="harvinainen.js?v=7" defer></script>
+  <link rel="stylesheet" href="harvinainen.css?v=7">
+  <script src="harvinainen.js?v=9" defer></script>
 </head>
 <body>
   <header class="s-yla">
@@ -29,44 +29,61 @@
 
     <section id="h-alku" hidden>
       <h1 class="h-nimi">Harvinaisin</h1>
-      <p class="h-ingressi">Seitsemän musiikkikysymystä. Oikea vastaus ei riitä: pisteet tulevat siitä, kuinka harva muu keksii saman.</p>
+      <p class="h-ingressi">Seitsemän musiikkikysymystä. Oikea vastaus ei riitä: mitä harvempi muu keksii saman, sitä syvemmältä levyhyllystä se löytyy ja sitä enemmän pisteitä saat.</p>
       <ol class="h-saannot">
-        <li><b>Kirjoita vastaus itse.</b> Pienet kirjoitusvirheet eivät haittaa.</li>
-        <li><b>Yleisin vastaus</b> antaa 10 pistettä. Jos vain yksi sadasta keksii saman, saat 100.</li>
-        <li><b>Aikaa on 25 sekuntia</b> kysymystä kohti. Jos vastaus ei kelpaa, voit yrittää uudestaan.</li>
+        <li><b>Kirjoita yksi vastaus.</b> Pienet kirjoitusvirheet eivät haittaa, ja jos vastaus ei kelpaa, voit yrittää uudestaan.</li>
+        <li><b>Aikaa on 25 sekuntia.</b> Kello lähtee, kun olet ehtinyt lukea kysymyksen.</li>
+        <li><b>Yleisin vastaus antaa 10 pistettä,</b> keräilykappale 100.</li>
       </ol>
-      <button type="button" class="h-nappi h-nappi-paa" id="h-aloita">Aloita</button>
+      <button type="button" class="h-nappi h-nappi-paa" id="h-aloita">Aloita diggaus</button>
     </section>
 
     <section id="h-kysymys" class="h-kysymys" hidden>
-      <div class="h-yla">
-        <span id="h-edistys"></span>
-        <span id="h-aika-teksti"></span>
+      <div class="h-tila">
+        <div class="h-edistys" id="h-edistys" aria-label="Edistyminen"></div>
+        <p class="h-summa"><span id="h-summa">0</span> p</p>
       </div>
-      <div class="h-aika"><i id="h-aika"></i></div>
+      <p class="h-numero" id="h-numero"></p>
       <h1 class="h-iso" id="h-iso"></h1>
       <form id="h-lomake" autocomplete="off">
-        <input type="text" id="h-kentta" class="h-kentta" placeholder="Kirjoita vastaus" aria-label="Vastaus"
-          autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" maxlength="60">
-        <button type="submit" class="h-nappi h-nappi-paa">Vastaa</button>
+        <div class="h-rivi">
+          <div class="h-kello" aria-hidden="true">
+            <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" class="h-kello-pohja"/><circle cx="22" cy="22" r="19" class="h-kello-kaari" id="h-kaari"/></svg>
+            <span id="h-aika-teksti">25</span>
+          </div>
+          <input type="text" id="h-kentta" class="h-kentta" placeholder="Kirjoita vastaus" aria-label="Vastaus"
+            autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" maxlength="60">
+          <button type="submit" class="h-vastaa">Vastaa</button>
+        </div>
         <p class="h-viesti" id="h-viesti" role="status" aria-live="polite"></p>
         <button type="button" class="h-linkki" id="h-ohita">En keksi mitään</button>
       </form>
       <div id="h-paljastus" class="h-paljastus" hidden>
-        <p class="h-p-pisteet"><span id="h-p-pisteet">0</span> p</p>
-        <p class="h-p-vastaus" id="h-p-vastaus"></p>
-        <p class="h-p-osuus" id="h-p-osuus"></p>
+        <div class="h-hylly" id="h-hylly" aria-hidden="true"></div>
+        <div class="h-loyto">
+          <p class="h-taso" id="h-taso"></p>
+          <p class="h-p-pisteet">+<span id="h-p-pisteet">0</span> p</p>
+          <p class="h-p-vastaus" id="h-p-vastaus"></p>
+          <p class="h-p-osuus" id="h-p-osuus"></p>
+        </div>
         <div class="h-palkit" id="h-p-palkit"></div>
         <button type="button" class="h-nappi h-nappi-paa" id="h-seuraava">Seuraava kysymys</button>
       </div>
     </section>
 
     <section id="h-tulos" hidden>
-      <p class="h-tulos-otsikko">Päivän tulos</p>
+      <p class="h-tulos-otsikko">Päivän diggaus</p>
       <p class="h-pisteet"><span id="h-pisteet"></span> <small id="h-maksimi"></small></p>
+      <p class="h-vertailu" id="h-vertailu"></p>
+      <svg class="h-kayra" id="h-kayra" viewBox="0 0 320 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="h-loki" id="h-loki" aria-label="Pisteet kysymyksittäin"></div>
+      <div class="h-napit">
+        <button type="button" class="h-nappi h-nappi-paa" id="h-jaa">Jaa tulos</button>
+      </div>
       <ol class="h-rivit" id="h-rivit"></ol>
-      <p class="h-tarkentuu">Pisteet lukittuivat vastatessa. Uudet kysymykset huomenna.</p>
-      <button type="button" class="h-nappi h-nappi-paa" id="h-jaa">Jaa tulos</button>
+      <h2 class="h-tasot-otsikko">Levyhyllyn tasot</h2>
+      <ul class="h-tasot" id="h-tasot"></ul>
+      <p class="h-tarkentuu">Pisteet lukittuvat vastatessa. Uudet kysymykset huomenna.</p>
     </section>
   </main>
 </body>

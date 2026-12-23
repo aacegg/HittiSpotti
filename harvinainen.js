@@ -150,7 +150,44 @@
     // Vasen: laari lattialla
     ["#bcd14a", "#ff8a4c", "#f2ebdf"].forEach((cc, i) => o.push(rec(-250 + i * 8, 672 + i * 3, 56 - i * 4, 48 - i * 3, "#0a0908"), rec(-248 + i * 8, 674 + i * 3, 52 - i * 4, 44 - i * 3, cc)));
     o.push(rec(-262, 708, 104, 44, "#4a301c"), rec(-262, 708, 104, 5, "#5a3a22"));
-    return `<g id="h-sivut">${o.join("")}</g>`;
+    // Kauempana sama kalustus toistuu, jotta leveälläkään näytöllä reunat eivät jää tyhjiksi.
+    return `<g id="h-sivut"><g id="h-sivut-sis">${o.join("")}</g><use href="#h-sivut-sis" x="-1130"/><use href="#h-sivut-sis" x="1130"/></g>`;
+  }
+
+  /* Kaupan täyte, joka näkyy puhelimellakin: kehystetyt levynkannet seinällä,
+   * jouluvalot, matto, levylaatikot ja kukka lattialla. */
+  function seinat(sat) {
+    const rec = (x, y, w, h, f) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`;
+    const V = ["#ff5f6d", "#f5b32e", "#5ecf9a", "#bcd14a", "#ff8a4c", "#f2ebdf"];
+    const vari = () => V[Math.floor(sat() * V.length)];
+    const o = [];
+    // Kehystetyt levynkannet seinällä hyllyn ja ikkunan yläpuolella
+    const kansi = (x, y, s) => {
+      const p = vari(), q = vari();
+      o.push(rec(x - 3, y - 3, s + 6, s + 6, "#0a0908"), rec(x, y, s, s, p));
+      const m = Math.floor(sat() * 3);
+      if (m === 0) o.push(`<circle cx="${x + s / 2}" cy="${y + s / 2}" r="${s * 0.3}" fill="#18120e"/><circle cx="${x + s / 2}" cy="${y + s / 2}" r="${s * 0.09}" fill="${q}"/>`);
+      else if (m === 1) o.push(rec(x, y + s * 0.55, s, s * 0.12, q), rec(x, y + s * 0.74, s, s * 0.12, q));
+      else o.push(`<polygon points="${x + s * 0.2},${y + s * 0.8} ${x + s / 2},${y + s * 0.2} ${x + s * 0.8},${y + s * 0.8}" fill="${q}"/>`);
+    };
+    [[20, 280], [62, 284], [104, 280], [158, 276], [200, 282], [298, 280], [342, 276]].forEach(([x, y]) => kansi(x, y, 32));
+    // Jouluvalot seinän poikki
+    let polku = "M-1200 228";
+    const pallot = [];
+    for (let x = -1200; x <= 1600; x += 10) {
+      const y = 228 + 16 * Math.sin(Math.PI * (((x + 40) % 160) + 160) % 160 / 160);
+      polku += ` L${x} ${y.toFixed(1)}`;
+      if (x % 20 === 0) pallot.push(`<circle cx="${x}" cy="${(y + 4).toFixed(1)}" r="3" fill="${["#ffd98a", "#ff5f6d", "#5ecf9a", "#f5b32e"][(x / 20 + 400) % 4]}"/>`);
+    }
+    o.push(`<path d="${polku}" fill="none" stroke="#0a0908" stroke-width="1.2"/>`, `<g opacity=".9">${pallot.join("")}</g>`);
+    // Matto, levylaatikot ja kukka lattialla
+    o.push(rec(118, 742, 190, 30, "#4a2420"), rec(118, 748, 190, 3, "#ff8a4c"), rec(118, 762, 190, 3, "#ff8a4c"));
+    for (const [bx, n] of [[16, 5], [300, 4]]) {
+      for (let i = 0; i < n; i++) o.push(rec(bx + 6 + i * 6, 686 + i * 2, 50 - i * 3, 40 - i * 2, "#0a0908"), rec(bx + 7 + i * 6, 687 + i * 2, 48 - i * 3, 38 - i * 2, vari()));
+      o.push(rec(bx, 716, 80, 34, "#5a3a22"), rec(bx, 716, 80, 4, "#6a4426"), rec(bx + 30, 726, 20, 3, "#3a2618"));
+    }
+    o.push(rec(352, 652, 26, 30, "#ff8a4c"), `<circle cx="365" cy="632" r="16" fill="#3c7a4a"/><circle cx="352" cy="620" r="11" fill="#4f9159"/><circle cx="378" cy="618" r="11" fill="#4f9159"/><circle cx="365" cy="606" r="10" fill="#3c7a4a"/>`);
+    return o.join("");
   }
 
   function kauppaSvg() {
@@ -160,6 +197,7 @@
     const o = [];
     // Seinä ja lattia jatkuvat kauas reunojen yli (leveä näyttö, lennot).
     o.push(rec(-5000, -3000, 10390, 3650, "url(#h-seina)"));
+    o.push(seinat(sat));
     // Ikkuna illan hämärässä ja kukka ikkunalaudalla
     o.push(rec(14, 330, 118, 140, "#3a2c20"), rec(21, 337, 104, 126, "#2d3e66"), rec(21, 420, 104, 43, "#c96f3f"));
     o.push(rec(71, 337, 4, 126, "#3a2c20"), rec(21, 398, 104, 4, "#3a2c20"), rec(8, 468, 130, 7, "#5a3a22"));
@@ -254,7 +292,7 @@
     const leve = innerWidth >= 700;
     // Kauppa on taustaa: sen paikka ei riipu näppäimistöstä, joten se ei
     // kutistu eikä hypi, kun näppäimistö aukeaa tai sulkeutuu.
-    return sovita(leve ? { x: -340, y: OFS + 240, w: 1120, h: 520 } : { x: 0, y: OFS + 240, w: KW, h: 520 }, 0.4, 0.84);
+    return sovita(leve ? { x: -340, y: OFS + 200, w: 1120, h: 520 } : { x: 6, y: OFS + 216, w: KW - 12, h: 560 }, 0.36, 0.86);
   };
   const hyllyAsento = () => sovita({ x: HY.x - 8, y: OFS + HY.y - 10, w: HY.w + 16, h: HY.t * 5 + 14 }, 0.1, 0.71);
   const tasoAsento = (ti) => sovita({ x: HY.x - 4, y: OFS + tasonYla(ti) - 14, w: 150, h: HY.t + 22 }, 0.24, 0.66);
@@ -557,26 +595,6 @@
     document.addEventListener("touchmove", (e) => {
       if (document.body.classList.contains("h-pelissa")) e.preventDefault();
     }, { passive: false });
-    // Näkyvän alueen paikka ja korkeus: pelinäkymä asettuu siihen, joten
-    // näppäimistön auetessa vastausrivi on sen päällä ja kysymys ylhäällä.
-    const vv = window.visualViewport;
-    if (vv) {
-      let odottaa = false;
-      const nakyvaAlue = () => {
-        odottaa = false;
-        const s = document.documentElement.style;
-        s.setProperty("--vvy", `${vv.offsetTop}px`);
-        s.setProperty("--vvh", `${vv.height}px`);
-        // Koko ruudun korkeus ilman näppäimistöä (näppäimistö pienentää vain vv:tä).
-        if (vv.height > (parseFloat(s.getPropertyValue("--lh")) || 0) * 0.85 || !s.getPropertyValue("--lh")) {
-          s.setProperty("--lh", `${Math.max(innerHeight, vv.height)}px`);
-        }
-      };
-      const ajasta = () => { if (!odottaa) { odottaa = true; requestAnimationFrame(nakyvaAlue); } };
-      vv.addEventListener("resize", ajasta);
-      vv.addEventListener("scroll", ajasta);
-      nakyvaAlue();
-    }
     addEventListener("resize", () => {
       if (!$("h-kysymys").classList.contains("h-vastattu")) { const a = kokoAsento(); asetaKamera(a.k, a.x, a.y); }
     });

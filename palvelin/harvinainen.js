@@ -450,24 +450,29 @@ export function harvinaisuus(kysymys, pop, vastaus = null, rivit = []) {
     const cx = x.n + paino * x.e;
     if (cx < c) harvemmat += cx; else if (cx === c) harvemmat += cx / 2;
   }
-  return { osuus: c / (kaikki + paino), harvemmat: Math.min(1, Math.max(0, harvemmat / (kaikki + paino))), e };
+  return { osuus: c / (kaikki + paino), harvemmat: Math.min(1, Math.max(0, harvemmat / (kaikki + paino))),
+    ennuste: hanta(r + 0.5, kysymys.n), e };
 }
 
 /* Pisteet sen mukaan, kuinka moni keksii harvinaisemman vastauksen. Näin
  * hyllytasot jakautuvat joka kysymyksessä samalla tavalla, oli vastauksia
- * kymmenen tai tuhansia: Keräilykappale on harvinaisin 2 %, Levyhyllyn
- * pohjalta seuraavat 10 %, B-puoli 23 %, Soittolistalla 30 %, loput
+ * kymmenen tai tuhansia: Keräilykappale on harvinaisin 0,5 % (yksi
+ * 200 vastauksesta, päivän pelissä noin kerran kuussa), Levyhyllyn
+ * pohjalta seuraavat 7,5 %, B-puoli 22 %, Soittolistalla 30 %, loput
  * Radiohitteja. Lisäksi yleinen vastaus ei voi olla harvinainen: joka
- * viidennen keksimä antaa 10 p, ja yli 95 p vaatii alle 0,7 % osuuden. */
-const ASTEIKKO = [[0, 100], [0.02, 95], [0.12, 75], [0.35, 50], [0.65, 25], [0.9, 10], [1, 10]];
-export function pisteet({ osuus, harvemmat }) {
+ * viidennen keksimä antaa 10 p. Keräilykappaleelta vaaditaan lisäksi, että
+ * saman antaa alle 0,25 % ja että se on harvinainen myös ennusteen mukaan:
+ * muuten ensimmäinen, joka sattuu sanomaan jotain tuttua, saisi sellaisen. */
+const ASTEIKKO = [[0, 100], [0.005, 95], [0.08, 75], [0.3, 50], [0.6, 25], [0.88, 10], [1, 10]];
+export function pisteet({ osuus, harvemmat, ennuste: arvio = 0 }) {
   let p = 10;
   for (let i = 1; i < ASTEIKKO.length; i++) {
     const [a, x] = ASTEIKKO[i - 1], [b, y] = ASTEIKKO[i];
     if (harvemmat <= b) { p = x + (y - x) * (harvemmat - a) / (b - a); break; }
   }
   const katto = 10 + 90 * Math.log(0.2 / osuus) / Math.log(40);
-  return Math.max(10, Math.min(100, Math.round(Math.min(p, katto))));
+  const yla = osuus <= 0.0025 && arvio <= 0.015 ? 100 : 94;
+  return Math.max(10, Math.min(yla, Math.round(Math.min(p, katto))));
 }
 
 /* Päivän tulosten jakauma: pisteet kymmenen pisteen koreissa 0-70. */

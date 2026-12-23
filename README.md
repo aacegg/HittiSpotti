@@ -356,9 +356,9 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   Määrät ovat kysymyskohtaisia kaikkien päivien yli (taulu `harv_vastaukset`).
 - **Pisteet** lukittuvat vastaushetkellä. Ne kertovat, kuinka moni keksii
   harvinaisemman vastauksen kuin pelaaja, joten hyllytasot jakautuvat joka
-  kysymyksessä samalla tavalla: Keräilykappale on harvinaisin noin 2 %
-  vastauksista, Levyhyllyn pohjalta seuraavat 10 %, B-puoli 23 %,
-  Soittolistalla 30 % ja loput Radiohitteja (`ASTEIKKO`). Aiemmin pisteet
+  kysymyksessä samalla tavalla: Keräilykappale on harvinaisin noin 0,5 %
+  vastauksista (päivän pelissä noin kerran kuussa), Levyhyllyn pohjalta
+  seuraavat 7,5 %, B-puoli 22 %, Soittolistalla 30 % ja loput Radiohitteja (`ASTEIKKO`). Aiemmin pisteet
   tulivat pelkästä osuudesta, ja isoissa kysymyksissä jo 40. tunnetuin
   vastaus (Chisu, Super Trouper) oli Keräilykappale.
   Vastaus putoaa levyhyllyyn

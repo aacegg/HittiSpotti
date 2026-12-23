@@ -166,8 +166,10 @@ valilla("ulkomainen-yhtye", "One Direction", 25, 60);
 valilla("reggae-artisti", "Jukka Poika", 25, 74);
 valilla("biisit-abba", "Super Trouper", 25, 55);
 valilla("ulkomainen-miesartisti", "Michael Bublé", 50, 94);
+valilla("suomalainen-miesartisti", "Toni Wirtanen", 50, 94);
+valilla("suomalainen-artisti", "Mikko Alatalo", 50, 94);
 {
-  // Ennusteen mukaan harvinaisin 2 % vastauksista on Keräilykappaleita, joka kysymyksessä.
+  // Ennusteen mukaan harvinaisin 0,5 % vastauksista on Keräilykappaleita, joka kysymyksessä.
   const osuudet = kaikki.map((k) => {
     const suosiot = new Map(kaikkiRivit(k.l).filter((r) => H.taytyy({ nimi: r[2], tagit: r[4] }, k.e)).map((r) => [r[1], r[3]]));
     let kera = 0, summa = 0, radio = 0;
@@ -177,8 +179,10 @@ valilla("ulkomainen-miesartisti", "Michael Bublé", 50, 94);
     }
     return { id: k.id, kera: kera / summa, radio: radio / summa };
   });
-  const yli = osuudet.filter((x) => x.kera > 0.05);
-  vaita("Keräilykappaleita korkeintaan 5 % vastauksista joka kysymyksessä", !yli.length, yli.slice(0, 6).map((x) => `${x.id} ${x.kera.toFixed(3)}`).join(", "));
+  const yli = osuudet.filter((x) => x.kera > 0.03);
+  const ka = osuudet.reduce((a, x) => a + x.kera, 0) / osuudet.length;
+  vaita("Keräilykappaleita keskimäärin alle 1 % vastauksista", ka > 0 && ka < 0.01, `${(ka * 100).toFixed(2)} %`);
+  vaita("Keräilykappaleita korkeintaan 3 % vastauksista joka kysymyksessä", !yli.length, yli.slice(0, 6).map((x) => `${x.id} ${x.kera.toFixed(3)}`).join(", "));
 }
 {
   // Oikeat vastaukset ohittavat ennusteen: kun harvinaista vastaavat kaikki, se on radiohitti.
@@ -186,7 +190,7 @@ valilla("ulkomainen-miesartisti", "Michael Bublé", 50, 94);
   vaita("suosittu vastaus menettää harvinaisuutensa", H.pisteet(H.harvinaisuus(k, o.pop, o.id, [{ vastaus: o.id, e, n: 5000 }])) === 10);
   const cheek = tunnista(k, "Cheek").rivi;
   const muut = Array.from({ length: 200 }, (_, i) => ({ vastaus: `x${i}`, e: 1e-5, n: 50 }));
-  vaita("vastaus, jota kukaan ei anna, on harvinainen", H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut)) >= 85, `${H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut))}`);
+  vaita("vastaus, jota kukaan ei anna, on harvinainen", H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut)) >= 75, `${H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut))}`);
 }
 
 console.log(ok ? "\nKaikki kunnossa." : "\nVIRHEITÄ.");

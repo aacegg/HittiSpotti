@@ -1712,7 +1712,7 @@ button.tchip:hover { background: color-mix(in srgb, var(--tier-hue) 14%, transpa
   border: 1px solid var(--line);
   border-radius: var(--r);
   background: var(--bg-lift);
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: var(--sans);
   font-size: var(--f2);
   line-height: 1.7;
   white-space: pre-wrap;

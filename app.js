@@ -146,7 +146,7 @@
     return `${k.replace(/-luku$/, "-luvun")} ${genret_} ei ole tarpeeksi.`;
   }
 
-  /* Vapaan pelin koko rajaus otsikoihin ja jakoon: "Rock · 1990-luku".
+  /* Vapaan pelin koko rajaus otsikoihin ja jakoon: "Rock, 1990-luku".
    * Genre ensin, koska se on se mitä pelaaja tuli pelaamaan. */
   function rajausNimi() {
     return [state.hitit ? "Hitit" : genreNimi(), kausiNimi()].filter(Boolean).join(", ");
@@ -966,7 +966,7 @@
        * tuottaa pitkän nimen. Nimi saa katketa, edistyminen ei: jos palkkiin
        * mahtuu vain toinen, "3/5" on se jota katsotaan kesken sarjan. */
       el.barTag.innerHTML = `<b>${rajausNimi() || "Vapaa peli"}</b>`
-        + `<span>· ${valmis}/${state.rounds.length}</span>`;
+        + `<span>${valmis}/${state.rounds.length}</span>`;
     } else {
       el.barTag.textContent = `${valmis}/${state.rounds.length} valmis`;
     }
@@ -2237,7 +2237,7 @@
   function artistiJakoteksti() {
     const n = artistiTila.arvaukset.length;
     const rivit = [
-      `🎤 ArtistiSpotti · ${keyToDate(artistiTila.pvm).toLocaleDateString("fi-FI")}`,
+      `🎤 ArtistiSpotti ${keyToDate(artistiTila.pvm).toLocaleDateString("fi-FI")}`,
       `${artistiTila.voitto ? n : "X"}/${ARTISTI_ARVAUKSIA}`,
       "",
     ];
@@ -2379,7 +2379,7 @@
     }).join("");
 
     el.atKorttiYla.textContent =
-      `ArtistiSpotti · ${keyToDate(artistiTila.pvm).toLocaleDateString("fi-FI")} · `
+      `ArtistiSpotti ${keyToDate(artistiTila.pvm).toLocaleDateString("fi-FI")}, `
       + `${artistiTila.voitto ? n : "X"}/${ARTISTI_ARVAUKSIA}`;
     /* Kortissa vain värit, ei tekstiä. Se on sama ruudukko jonka pelaaja
      * jakaa, ja arvattujen artistien nimet jäävät pois samasta syystä kuin
@@ -4536,7 +4536,7 @@
       const li = document.createElement("li");
       li.className = i < r.step ? "is-done" : i === r.step ? "is-current" : "";
       li.textContent = fmtSec(sec).replace(" s", "");
-      li.title = `${fmtSec(sec)} · ${fmt(POINTS[i])} pistettä`;
+      li.title = `${fmtSec(sec)}, ${fmt(POINTS[i])} pistettä`;
       el.ladder.appendChild(li);
     });
     renderAction();
@@ -5108,19 +5108,19 @@
   function shareText() {
     const lines = [];
     if (state.mode === "daily") {
-      lines.push(`🎵 HittiSpotti · ${todayPretty()}`);
+      lines.push(`🎵 HittiSpotti ${todayPretty()}`);
       lines.push(`${fmt(state.score)} / ${fmt(POINTS[0] * DAILY_COUNT)} pistettä`);
     } else if (state.mode === "haaste" && state.haaste) {
       const h = state.haaste;
       const rajaus = haasteRajaus(h);
-      lines.push(`🎵 HittiSpotti · kaverihaaste${rajaus ? " · " + rajaus.toLowerCase() : ""}`);
+      lines.push(`🎵 HittiSpotti kaverihaaste${rajaus ? ", " + rajaus.toLowerCase() : ""}`);
       lines.push(`${fmt(state.score)} pistettä, kierros ${h.kierros + 1}/${h.kierroksia}`);
     } else if (state.mode === "joulu") {
       lines.push(`🎄 HittiSpotti joulukalenteri, luukku ${joulu.luukku}`);
       lines.push(`${fmt(state.score)} / ${fmt(POINTS[0] * DAILY_COUNT)} pistettä`);
     } else {
       const rajaus = rajausNimi();
-      lines.push(`🎵 HittiSpotti · ${rajaus ? rajaus.toLowerCase() : "vapaa sarja"}`);
+      lines.push(`🎵 HittiSpotti vapaa peli${rajaus ? ", " + rajaus.toLowerCase() : ""}`);
       lines.push(`${fmt(state.score)} / ${fmt(POINTS[0] * state.results.length)} pistettä`);
     }
     lines.push("");
@@ -5508,7 +5508,7 @@
      * biisitoiveelle, mutta sen voi myös tyhjentää ja kirjoittaa muuta. */
     if (el.feedbackLink) {
       el.feedbackLink.href = postilinkki("HittiSpotti-palaute",
-        `\n\nBiisitoive (artisti ja kappale):\n\n---\nversio ${TUOTEVERSIO} (${versio}) · ${laite()}`);
+        `\n\nBiisitoive (artisti ja kappale):\n\n---\nversio ${TUOTEVERSIO} (${versio}), ${laite()}`);
     }
   }
 

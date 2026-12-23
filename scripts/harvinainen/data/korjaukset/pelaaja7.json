@@ -1,0 +1,146 @@
+{
+ "lisaa": {
+  "soittimet": [
+   {
+    "n": "timpani",
+    "t": [
+     "lyomä"
+    ]
+   },
+   {
+    "n": "trombooni",
+    "t": [
+     "puhallin"
+    ]
+   },
+   {
+    "n": "tsello",
+    "t": [
+     "kieli"
+    ]
+   },
+   {
+    "n": "tuubakellot",
+    "t": [
+     "lyomä"
+    ]
+   }
+  ],
+  "maat-artistit": [
+   {
+    "n": "Kneecap",
+    "t": [
+     "Q27"
+    ]
+   }
+  ],
+  "perinne-biisit-fi": [
+   {
+    "n": "Nemo",
+    "t": [
+     "englanniksi"
+    ]
+   }
+  ],
+  "nimet2-biisit": [
+   {
+    "n": "99 Red Balloons",
+    "a": [
+     "99 luftballons"
+    ],
+    "t": [
+     "punainen"
+    ]
+   }
+  ],
+  "suomart-suomenruotsalainen": [
+   {
+    "n": "Lill Lindfors",
+    "t": [
+     "nainen"
+    ],
+    "sijalle": 20
+   }
+  ],
+  "artnimi-artistit": [
+   {
+    "n": "Vesala",
+    "t": [
+     "nainen",
+     "suomi"
+    ],
+    "sijalle": 20
+   }
+  ],
+  "suomalaiset": [
+   {
+    "n": "Vesala",
+    "t": [
+     "nainen"
+    ],
+    "sijalle": 30
+   }
+  ]
+ },
+ "alias": {
+  "nimet-biisit": {
+   "Take Me Home, Country Roads": [
+    "country roads"
+   ]
+  },
+  "yhtye-jasenet": {
+   "Brendon Urie": [
+    "brandon urie"
+   ]
+  }
+ },
+ "pois": {
+  "biisit-mamba": [
+   "Mitä yhdestä särkyneestä sydämestä (ÄLÄ KÄYTÄ) Kts. 1984"
+  ]
+ },
+ "kysymys_pois": [
+  "biisit-lauri-haav",
+  "biisit-reino-nordin",
+  "biisit-jope-ruonansuu",
+  "biisit-joel-hallikainen",
+  "biisit-uniikki",
+  "biisit-costee",
+  "biisit-cledos",
+  "biisit-ellinoora",
+  "biisit-pete-parkkonen",
+  "biisit-anna-hanski",
+  "biisit-arja-koriseva",
+  "biisit-tommi-lantinen",
+  "biisit-lauri-tahka",
+  "biisit-raappana",
+  "biisit-marion-rung",
+  "biisit-kaj",
+  "biisit-laura-voutilainen",
+  "biisit-the-69-eyes",
+  "biisit-blind-channel",
+  "biisit-korpiklaani",
+  "biisit-amorphis",
+  "biisit-children-of-bodom",
+  "biisit-stratovarius",
+  "biisit-kwan",
+  "biisit-pate-mustajarvi",
+  "biisit-tuure-boelius",
+  "biisit-irina",
+  "biisit-darude",
+  "tutut-robyn",
+  "tutut-tarja-turunen",
+  "tutut-sabaton",
+  "tutut-tiesto",
+  "alb-popeda",
+  "alb-abba",
+  "tapahtumat-masked",
+  "suomart-karjala",
+  "suomi-yhtye-alku-v"
+ ],
+ "teksti": {
+  "sanat-lava-ihminen": "Nimeä tehtävä tai ammatti, jota tehdään keikalla lavalla tai lavan takana",
+  "nimet-ala": "Nimeä biisi, jonka nimessä on sana älä tai don't",
+  "laulut-elo-musikaali": "Nimeä laulu jostakin musikaalista"
+ }
+}

@@ -114,11 +114,23 @@ export function paivaKelpaa(p, nyt = Date.now()) {
  * vastauslistasta (esim. kaksi suomalaisten artistien kirjainkysymystä). */
 const jarjestysMuisti = new WeakMap();
 /* Kysymyksen ryhmät: samana päivänä ei tule kahta saman ryhmän kysymystä.
- * Ryhmä on lista (suomalaisia artisteja on kahdessa listassa) ja lisäksi
- * kaikki "alkaa K-kirjaimella" -kysymykset ovat keskenään samaa ryhmää. */
-const SAMA_LISTA = { "suomi-artistit": "suomalaiset" };
+ * Ryhmä on lista, ja lisäksi samantapaiset kysymykset eri listoista ovat
+ * keskenään samaa ryhmää: kaksi euroviisukysymystä samana päivänä tylsistyttää. */
+const SAMAT = [
+  ["alkukirjain", (k) => k.e && k.e.a],
+  ["viisut", (k) => /viisu/i.test(k.id)],
+  ["albumi", (k) => /^(levyt|alb|albumit)-/.test(k.id) || / (studio)?albumi$/.test(k.k)],
+  ["biisin nimessä", (k) => /^nimet-/.test(k.id) || /biisin nimessä$/.test(k.k)],
+  ["suomalainen artisti", (k) => /^Nimeä .*(suomalai|helsinkiläi|tamperelai|turkulai|oululai|lahtelai|porilai|kuopiolai|lappilai|savolai|karjalai|pohjanmaa).*(artisti|yhtye|bändi|laulaja|duo)/i.test(k.k) && !/biisi|albumi/.test(k.k)],
+  ["soitin", (k) => /soitin|soitti|soittime/.test(k.k)],
+  ["joulu", (k) => /joulu/i.test(k.k)],
+  ["festarit", (k) => /festar|festivaal/i.test(k.k)],
+  ["musiikkityyli", (k) => /tyyli|alalaji/i.test(k.k)],
+];
+const ryhmaMuisti = new WeakMap();
 export function ryhmat(k) {
-  return [SAMA_LISTA[k.l] || k.l, ...(k.e && k.e.a ? ["alkukirjain"] : [])];
+  if (!ryhmaMuisti.has(k)) ryhmaMuisti.set(k, [`lista ${k.l}`, ...SAMAT.filter(([, kuuluu]) => kuuluu(k)).map(([nimi]) => nimi)]);
+  return ryhmaMuisti.get(k);
 }
 
 export function pankinJarjestys(kysymykset) {
@@ -132,21 +144,22 @@ export function pankinJarjestys(kysymykset) {
   const paivia = Math.max(1, Math.floor(ids.length / PAIVASSA));
   const perPaiva = (jonot[0].length / ids.length) * PAIVASSA;
   const tulos = [];
+  const jaljella = new Map();     // ryhmä -> montako kysymystä vielä jakamatta
+  for (const id of ids) for (const r of ryhmat(kaikki.get(id))) jaljella.set(r, (jaljella.get(r) || 0) + 1);
   for (let d = 0; d < paivia; d++) {
     const kaytetyt = new Set();
     const paiva = [];
-    const jaljella = new Map();
-    for (const id of jonot.flat()) for (const r of ryhmat(kaikki.get(id))) jaljella.set(r, (jaljella.get(r) || 0) + 1);
     // Ryhmä, jota on jäljellä yhtä monta kuin päiviä, on käytettävä nyt,
     // muuten se kasautuisi viimeisiin päiviin.
-    const kiire = (id) => ryhmat(kaikki.get(id)).some((r) => jaljella.get(r) >= paivia - d);
+    const kiireiset = new Set([...jaljella].filter(([, n]) => n >= paivia - d).map(([r]) => r));
+    const kiire = (id) => ryhmat(kaikki.get(id)).some((r) => kiireiset.has(r));
     const vapaa = (id) => !ryhmat(kaikki.get(id)).some((r) => kaytetyt.has(r));
     const ota = (jono) => {
       if (!jono.length) return false;
-      let i = jono.findIndex((id) => vapaa(id) && kiire(id));
+      let i = kiireiset.size ? jono.findIndex((id) => kiire(id) && vapaa(id)) : -1;
       if (i < 0) i = Math.max(0, jono.findIndex(vapaa));
       const [id] = jono.splice(i, 1);
-      ryhmat(kaikki.get(id)).forEach((r) => kaytetyt.add(r));
+      for (const r of ryhmat(kaikki.get(id))) { kaytetyt.add(r); jaljella.set(r, jaljella.get(r) - 1); }
       paiva.push(id);
       return true;
     };

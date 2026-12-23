@@ -1,0 +1,471 @@
+// [lista]  karki: tunnetuimmat järjestyksessä, "+Nimi|alias|alias #tagi" on uusi
+// uusi N: uudet vastaukset sijalle N   alias: Nimi=asu, asu   tagi: Nimi=tagi   pois: väärät
+
+[soittimet]
+karki: kitara;piano;viulu;rumpusetti;huilu;trumpetti;rumpu;harmonikka;basso;sähkökitara;saksofoni;sello;klarinetti;harppu;bassokitara;huuliharppu;kontrabasso;ukulele;kantele;urut;nokkahuilu;banjo;syntetisaattori;pasuuna;tuuba;akustinen kitara;triangeli;ksylofoni;säkkipilli;alttoviulu;mandoliini;oboe;käyrätorvi;flyygeli;fagotti;cembalo;tamburiini;marakassi;poikkihuilu
+karki: +koskettimet|kosketinsoitin|kosketinsoittimet|keyboard|keyboards|kosketin|koskettimisto|kosketinsoitto #kosketin
+karki: lautanen;patarummut;munniharppu;panhuilu;bassorumpu;pikkurumpu;djembe;Bongorummut;luuttu;pianiino;torvi;didgeridoo;kornetti;piccolo;Kastanjetit;kellopeli;jouhikko;gongi;balalaikka;alttosaksofoni;congarumpu;cajón;sähköpiano;klassinen kitara;Hi-hat;kello;kirkkourut;baritonitorvi;Vuvuzela;sitar;marimba;okariina;melodika;Lehmänkello;Hammond-urut;tenorisaksofoni;kazoo;kulkunen;harmoni;Busuki;rytmikapulat;vibrafoni;shaker;pilli;Lyyra;Sähkörummut;steel-kitara;12-kielinen kitara;Flyygelitorvi;alppitorvi;lusikat;theremin;+rytmimuna|munamarakassi;pajupilli;bassoklarinetti;rumpukone;kehärumpu;noitarumpu;kampiliira;Putkikellot;saha;tuohitorvi;englannintorvi;levysoitin;sähkökantele;tinapilli;posetiivi;metallofoni;puublokki;tom-tom;pianoharmonikka;steel pan;kalimba;handpan;alttotorvi;keytar
+karki: +sopraanosaksofoni|sopraanosaksi|sopraanosakso #puhallin
+karki: tabla;kirkonkello;puukala;räikkä;Guiro;+soittorasia;Celesta;avainviulu;kontrafagotti;pyykkilauta;sousafoni;tenoritorvi
+uusi 60: +kongat|kongarummut|kongarumpu|congat #lyomä
+uusi 95: +crash-symbaali|crash|crash-lautanen|crash symbaali|crash pelti #lyomä;+ride-symbaali|ride|ride-lautanen|ride pelti #lyomä;+tiuku|tiu'ut|tiuvut #lyomä;+teräsrumpu|peltirumpu|teräsrummut #lyomä;+käsirumpu|käsirummut #lyomä
+uusi 110: +lelupiano|leikkipiano|toy piano #kosketin;+tenorirumpu #lyomä;+marssirumpu|marssirummut #lyomä;+Stratocaster|strato|fender stratocaster #kieli;+Telecaster|tele|fender telecaster #kieli;+Les Paul|gibson les paul #kieli;+bluesharppu|bluesharmonikka|blues harp #puhallin;+konserttiflyygeli #kosketin kieli lyomä
+uusi 150: +fanfaaritorvi|fanfaaritrumpetti #puhallin;+tenoripasuuna #puhallin;+bassoharmonikka #puhallin;+baritonikitara|barytonikitara #kieli;+bassosyntetisaattori|bassosyntikka #kosketin;+bassokantele #kieli;+baritoniukulele #kieli;+tenoriukulele #kieli;+tenoribanjo #kieli;+boomwhackers|boomwhacker|boomwhackerit #lyomä;+MIDI-koskettimisto|midi|midi-kontrolleri|midi-koskettimet|midikoskettimisto #kosketin;+tremoloharmonikka #puhallin;+ruoska #lyomä;+tuulikone;+kontrabassotuuba|kontratuuba #puhallin;+timple #kieli
+tagi: marimba=lyomä;Guiro=lyomä;rytmimuna=lyomä;timbaalit=lyomä;Sähkörummut=lyomä;kalimba=lyomä;tuulikello=lyomä;alasin=lyomä;digitaalipiano=kosketin;kirkkourut=puhallin;sähköurut=puhallin;talharpa=kieli;alttosaksofoni=puhallin;akustinen kitara=kieli;klassinen kitara=kieli
+alias: saksofoni=saksa, sakso, foni, saksofooni, saksofonit
+alias: sähkökitara=skeba, keppari, kepparit, sähkökitarat
+alias: kitara=skitta, kitta, kitra, kitarat, skitat
+alias: klarinetti=klaru, klarra, klanetti
+alias: huuliharppu=munnari, suuharppu
+alias: syntetisaattori=syna, syntsa, syntikat, synat, analogisyntikka, digisyntikka, korg, minikorg
+alias: harmonikka=hanurit, haitarit, iskelmäharmonikka, kurttu, pelit
+alias: pianoharmonikka=pianohaitari, pianohanuri
+alias: näppäinharmonikka=näppäinhaitari, näppäinhanuri
+alias: 2-rivinen harmonikka=kaksirivinen haitari, kaksirivinen, kaksirivinen harmonikka, 2-rivinen
+alias: digitaalipiano=digipiano, stage piano, keikkapiano
+alias: sähköpiano=wurlitzer, fender rhodes, wurlitzer-piano
+alias: automaattipiano=itsesoittava piano
+alias: sähköurut=kotiurut, combourut, farfisa, farfisa-urut
+alias: urut=urku
+alias: Hi-hat=haikka, haitsu, hihatit, hi-hatit
+alias: tom-tom=tomit, tomtomit, tomi, tom, tomrumpu, tomtom-rumpu
+alias: puublokki=puupalikka, woodblock, puupalikat
+alias: shaker=sheikkeri, sheikker, helistimet
+alias: kulkunen=kulkuset, tiuku, aisatiuku
+alias: sadetikku=sadeputki, sadekeppi, rainstick, sadepuu
+alias: rumpukapula=kapula, vispilät, rumpupalikat, rumputikut
+alias: avainviulu=nyckelharpa
+alias: noitarumpu=shamaanirumpu, lapinrumpu, saamelaisrumpu
+alias: steel-kitara=slidekitara, slide-kitara, lap steel, lapsteel, havaijikitara
+alias: klassinen kitara=nailonkitara, nailonkielinen kitara, nylonkielinen kitara, konserttikitara, espanjalainen kitara
+alias: Puoliakustinen sähkökitara=puolikielinen, semiakustinen kitara, puoliakustinen
+alias: Moog-syntetisaattori=minimoog
+alias: kontrabasso=kontra, bassoviulu
+alias: djembe=djembe-rumpu, afrikkalainen rumpu, djemberumpu
+alias: Bongorummut=bongorumpu, bongo
+alias: congarumpu=kongas, konga, conga
+alias: saha=soittosaha, laulava saha
+alias: levysoitin=turntable, turntables, dj-soitin, dj-pöytä, vinyylisoitin, levylautanen
+alias: huilu=huilut, puhallinhuilu
+alias: alttoviulu=altto
+alias: baritonitorvi=baritoni
+alias: steel pan=teräsrumpu, peltirumpu, steelpan, steeldrum, steel drum
+alias: pikkurumpu=snare, virvelirumpu
+alias: triangeli=triangle, trianglin, kolmio
+alias: timbaalit=timbalesit, timbales
+alias: sousafoni=susafoni, suzafoni
+alias: signaalitorvi=merkkitorvi, huutotorvi, metsästäjän torvi
+alias: pilli=soittopilli, huilupilli, vihellyspilli
+alias: kotilotorvi=simpukka, kotilo, simpukkatorvi, simpukankuori
+alias: fagotti=basson
+alias: äänimalja=tiibetiläinen kulho, tiibetinkulho, laulava kulho, tiibetiläinen äänimalja, tiibetiläiset kulhot
+alias: Bajan-harmonikka=bajaani
+alias: sitra=zither
+alias: marakassi=marakassit, maracas, maracasit, rumbapallot
+alias: Sähkörummut=sähkörumpusetti, sähkörumpu
+alias: panhuilu=pan-huilu, paanihuilu
+
+[lajit-vaski]
+karki: trumpetti;pasuuna;tuuba;käyrätorvi;kornetti;+torvi|torvet;baritonitorvi;flyygelitorvi;alttotorvi;eufonium;tenoritorvi;sousafoni;bassopasuuna;alppitorvi;metsästystorvi;vuvuzela;signaalitorvi;helikoni;+bassotuuba;postitorvi;fanfare trumpet;vetopasuuna;tenoripasuuna;pikkolotrumpetti
+uusi 40: +kontrabassotuuba|kontratuuba;+es-kornetti|esikornetti|es kornetti
+alias: fanfare trumpet=fanfaaritorvi, fanfaaritrumpetti
+alias: signaalitorvi=merkkitorvi, sotilastorvi
+alias: käyrätorvi=ranskantorvi, french horn, valttorna
+alias: baroque trumpet=barokkitrumpetti
+alias: sackbut=sakbutti
+alias: tuuba=b-tuuba, es-tuuba, c-tuuba, f-tuuba, tuuva
+alias: trumpetti=c-trumpetti, b-trumpetti, jazztrumpetti, venttiilitrumpetti, d-trumpetti
+alias: flyygelitorvi=flygelhorni, flygelhorn
+alias: tuohitorvi=paimentorvi
+alias: bass trumpet=bassotrumpetti
+
+[lajit-orkesteri]
+uusi 14: +rummut|rumpu|lyömäsoittimet|lyömäsoitin|perkussiot|perkussio
+uusi 45: +kulkuset|kulkunen|tiuku;+kirkonkello|kello|kellot|kirkonkellot;+harmoni|harmooni;+tenoritorvi
+alias: viulu=ykkösviulu, kakkosviulu, 1. viulu, 2. viulu, ykkösviulut, kakkosviulut, viulut
+alias: alttoviulu=altto, altot, viola
+alias: sello=sellot
+alias: kontrabasso=kontrabassot, bassot
+alias: putkikellot=tuubakellot
+alias: puulaatikko=puublokki, woodblock
+alias: marakassit=maracas, marakassi
+alias: urut=kirkkourut
+alias: lautaset=symbaali, pelti
+
+[lajit-aanityypit]
+karki: sopraano;altto;tenori;basso;baritoni;mezzosopraano;kontratenori;falsetti;koloratuurisopraano;bassobaritoni;poikasopraano;diskantti
+karki: +naisääni|naisen ääni;+miesääni|miehen ääni;kastraattilaulaja;lyyrinen sopraano;dramaattinen sopraano;+lapsiääni|lapsen ääni;lyyrinen tenori;sankaritenori;basso profondo;matala lauluääni;korkea lauluääni
+uusi 25: +rintaääni|rintarekisteri;+pääääni|päärekisteri
+alias: sopraano=ykkössopraano, kakkossopraano, 1. sopraano, 2. sopraano, toinen sopraano, ensimmäinen sopraano, sopraanot
+alias: altto=ykkösaltto, kakkosaltto, 1. altto, 2. altto, altot
+alias: tenori=ykköstenori, kakkostenori, 1. tenori, 2. tenori, tenorit
+alias: basso=ykkösbasso, kakkosbasso, 1. basso, 2. basso, bassot
+alias: mezzosopraano=metso, metsosopraano, mezo, metzo, mezzo sopraano
+alias: basso profondo=syvä basso, matala basso, syväbasso
+alias: basso buffo=buffobasso, koominen basso
+alias: draamallinen mezzosopraano=dramaattinen mezzo, dramaattinen mezzosopraano
+alias: lyric baritone=lyyrinen baritoni
+alias: dramatic baritone=dramaattinen baritoni
+alias: Wagnerian soprano=wagner-sopraano, wagneriaaninen sopraano
+alias: lyric mezzo-soprano=lyyrinen mezzosopraano, lyyrinen mezzo
+alias: poikasopraano=poikaääni, kuoropoika, pojan ääni
+
+[lajit-tyylit]
+karki: rock;pop;metalli;rap;jazz;iskelmä;punk;klassinen musiikki;blues;tekno;country;reggae;disko;humppa;kansanmusiikki;soul;tango;house;funk;hard rock;gospel;trance;R&B;indie;ooppera;grunge;rock and roll;elektroninen musiikki;suomirock;suomipop;suomirap;death metal;black metal;K-pop;dubstep;ska;drum and bass;lastenmusiikki;eurodance;+folk|folkkia|folkki|folkmusiikki|folk-musiikki #folk;power metal;thrash metal;swing;salsa;trap;samba;valssi;emo;kuoromusiikki;folk metal
+uusi 26: +punk rock|punkrock|punkrokki #rock punk
+uusi 48: +joulumusiikki|joululaulut|joululaulu|joulumusa;+suomi-iskelmä|suomalainen iskelmä|suomiskelmä|suomi iskelmä
+uusi 56: +suomimetalli|suomihevi|suomi metalli|suomi metal|suomalainen metalli|suomalainen heavy #metal rock;+operetti|operetit;+kasarirock|80-luvun rock|kasarirokki #rock;+kasarihevi|kasarimetalli|80-luvun hevi #metal rock
+uusi 66: +iskelmärock|iskelmä-rock|iskelmärokki #rock;+suomipunk|suomipunkki|suomalainen punk|suomi punk #rock punk;+emorock|emo rock|emorokki #rock punk;+lavatanssimusiikki|tanssilavamusiikki|lavamusiikki|tanssilavamusa
+uusi 90: +electro|elektro|elektromusiikki|elektroa #elektro;+hissimusiikki|taustamusiikki|muzak|taustamusa;+sinfoninen musiikki|sinfonia|sinfoniamusiikki|sinfoniaorkesteri #klassinen;+orkesterimusiikki|orkesteri #klassinen;+kasaripop|80-luvun pop #pop;+ysäripop|90-luvun pop #pop;+aikuispop|aikuispoppi #pop;+rakkauslaulut|rakkauslaulu|rakkauslaulumusiikki
+uusi 115: +sotilasmusiikki|sotilasmarssi|soittokuntamusiikki;+a cappella|acappella|a capella|acapella;+instrumentaalimusiikki|instrumentaali|soitinmusiikki|instrumental;+tuutulaulu|kehtolaulu|tuutulaulut;+purkkapop|purukumipop|purkkapoppi|purkka #pop;+rillumarei|rillumarei-musiikki;+saamelaismusiikki|saamenmusiikki;+perinnemusiikki|perinteinen musiikki;+kupletti|kupletit|kuplettilaulu;+puhallinmusiikki|puhallinorkesterimusiikki|torvisoitto|torvimusiikki|puhallinorkesteri;+pianomusiikki;+baletti|balettimusiikki #klassinen;+Motown|motown-soul|motownsoul #soul;+singer-songwriter|laulaja-lauluntekijä|singer songwriter;+rockballadi|rock-balladi|rock ballad #rock;+popballadi|pop-balladi|pop ballad #pop
+uusi 160: +power ballad|powerballadi|voimaballadi #rock pop;+pop-iskelmä|popiskelmä|pop iskelmä #pop;+melodinen metalli|melodic metal|melodinen heavy metal|melodinen heavy #metal rock;+eeppinen metalli|epic metal|eeppinen heavy metal #metal rock;+afrikkalainen musiikki|afrikkalainen;+akustinen rock|acoustic rock #rock;+akustinen pop|acoustic pop #pop;+humppametalli|humppa metal #metal rock;+sellometalli|cello metal|sello metalli #metal rock;+suomireggae|suomalainen reggae;+menuetti #klassinen;+fuuga|fuugat #klassinen;+itkuvirsi|itkuvirret;+atonaalinen musiikki|atonaalinen|atonaalisuus #klassinen;+dodekafonia|12-säveljärjestelmä|kaksitoistasäveljärjestelmä|12-sävelmusiikki #klassinen;+diskopop|disco pop|disco-pop|discopop #pop;+joulupop|joulu pop #pop;+lastenpop|lasten pop #pop;+gospelpop|gospel pop|kristillinen pop #pop;+radiopop|radio pop #pop;+ruotsipop|ruotsalainen pop|ruotsi pop #pop;+japanilainen pop|japanipop #pop;+reggaepop|reggae pop #pop;+rautalankarock|rautalanka rock #rock;+Balkan-musiikki|balkanmusiikki|balkanilainen musiikki;+britti-invaasio|british invasion|brittiaalto #rock pop;+barokkipop|barokki pop #pop;+filmimusiikki|film music|film score|elokuvamusa;+pelimusiikki|pelimusa|videopelimusa #elektro;+animemusiikki|anime|anisong|anime-musiikki;+spirituaali|spirituaalit|hengellinen laulu;+poploore|poploori|pop-loore;+polyfonia|polyfoninen musiikki;+brittipunk|brittipunkki|uk punk #rock punk;+rytmimusiikki
+uusi 260: +atmosfäärinen black metal|atmospheric black metal #metal rock;+depressiivinen black metal|depressive black metal #metal rock;+raw black metal|raaka black metal #metal rock;+math metal #metal rock;+modern metal|moderni metalli #metal rock;+instrumentaalimetalli|instrumental metal #metal rock;+battle metal|taistelumetalli #metal rock;+epic doom metal|epic doom|eeppinen doom metal #metal rock;+melodic techno|melodinen tekno|melodinen techno #elektro;+dark techno|dark tekno #elektro
+tagi: Lo-fi=elektro
+alias: rock=rokkia, rockia, rokkimusiikki, rockmusiikkia, rokki
+alias: pop=poppia, popmusiikkia, poppis, popmusa
+alias: metalli=heviä, hevii, heavya, metallia, metallimusiikkia, raskas metalli, perinteinen heavy metal, classic heavy metal, klassinen heavy metal, true metal, raskas musiikki, hevimusiikki, heavymusiikki
+alias: rap=räppiä, räppii, rapia, hiphoppia, hoppi, hiphoppi, räppimusiikki, rapmusiikki, räp
+alias: jazz=jazzia, jatsia, jatsimusiikki
+alias: iskelmä=iskelmää, iskelmiä, suomi-iskelmä
+alias: punk=punkkia, punkia, punkit
+alias: blues=bluesia, bluesmusiikki
+alias: tekno=teknoa, teknoo, teknomusiikki
+alias: country=countrya, kantria, kantrimusiikki, countrymusiikki, kantrii
+alias: reggae=reggaeta, reggie, rege, regee, regeetä, reggaemusiikki
+alias: disko=diskoa, discoa, diskomusiikkia, diskomusa
+alias: humppa=humppaa, humppamusiikki
+alias: soul=soulia, soulmusiikki
+alias: tango=tangoa, tangot, tangomusiikki
+alias: house=housea, hausi, housemusiikki, house-musiikki
+alias: funk=funkkia, funkia, funkki
+alias: kansanmusiikki=kansanmusa, kansanmusiikkia, kansanlaulu, kansanlaulut, pelimannimusiikki
+alias: trance=trancea, transsi, trancemusiikki
+alias: klassinen musiikki=klassista, klassinen, klassista musiikkia, klassinen musa, taidemusiikki
+alias: elektroninen musiikki=konemusiikkia, konemusa, elektronista
+alias: gospel=gospeli, gospelia
+alias: ooppera=oopperaa, oopperamusiikki
+alias: grunge=grungea, grunch
+alias: drum and bass=rumpubasso, drum'n'bass
+alias: death metal=dödö, dödis, dödömetalli, kuolometalli, dödömetal, deathia, örinä, örinämetalli
+alias: black metal=mustametalli, blackmetalli, bläkkis
+alias: folk metal=folkmetalli, kansanmetalli
+alias: Pirate metal=merirosvometalli
+alias: industrial metal=teollinen metalli
+alias: New Wave of British Heavy Metal=british heavy metal, brittimetalli
+alias: Slam Metal=slam death metal
+alias: progressiivinen metalli=proge, progemetal
+alias: glam metal=kasarihevi, tukkaheavy
+alias: eurodance=eurobiitti, ysäridance, ysäri, ysäritekno, eurotekno, ysärimusiikki, 90-luvun dance
+alias: synthpop=synapoppi, synapop, syntikkapoppi, syna-pop
+alias: bubblegum pop=purkka, purkkapoppi
+alias: pop-punk=poppunkki, pop punkki, punkpoppi
+alias: pop rock=poppirokki, poppirock, poprokki
+alias: soft rock=pehmorock, pehmorokki
+alias: country rock=kantrirock, kantri rock, kantrirokki
+alias: Southern rock=etelän rock, etelävaltiorock
+alias: stadionrock=melodinen rock
+alias: kristillinen rock=gospelrock, gospel rock
+alias: Lo-fi=lofi hip hop, lofi-musiikki
+alias: latinomusiikki=lattarit, latinalainen musiikki, latinalaisamerikkalainen musiikki, latino, latin, lattarimusiikki, latinomusa
+alias: New Age -musiikki=meditaatiomusiikki, rentoutusmusiikki, meditointimusiikki
+alias: työväenmusiikki=taistelulaulu, taistelulaulut, työväenlaulut
+alias: noise=melu, melumusiikki
+alias: Chanson=ranskalainen chanson, chansonit
+alias: romanimusiikki=mustalaismusiikki, mustalaismusa
+alias: runolaulu=kalevalainen, kalevalainen laulu, kalevalamusiikki
+alias: lastenmusiikki=lastenlaulu, lastenlaulut, lasten musiikki, lastenmusa
+alias: marssimusiikki=marssit, marsseja
+alias: musikaali=musikaalimusiikki, musikaalit
+alias: Bedroom pop=makuuhuonepop
+alias: C-pop=kiinapop, kiinalainen pop
+alias: Italian popular music=italopop, italialainen pop
+alias: Country pop=kantripop, country-pop
+alias: Russian pop=venäläinen pop
+alias: elektropop=elektroninen pop
+alias: tekninen death metal=teknillinen death metal
+alias: Minimal techno=minimaalinen tekno, minimalistinen tekno
+alias: chiptune=kasibittinen, 8-bittinen, 8bit
+alias: metalcore=metalli core
+alias: rautalanka=rautalankamusa
+
+[lajit-tanssit]
+karki: tango;valssi;humppa;jenkka;salsa;polkka;samba;foksi;cha-cha;rumba;baletti;breakdance;jive;letkajenkka;flamenco;disko;hidas valssi;Wienervalssi;steppi
+karki: +kansantanssi|kansantanssit|kansan tanssi|kansantanssia|kansantanhu #kansan
+karki: Twist;street dance;Hiphop-tanssi;bugg;Masurkka;fusku;itämainen tanssi;Quickstep;Paso doble;macarena;Lambada;swing;Charleston;Countrytanssi;twerkkaus;nykytanssi
+karki: +hitaat|hidas|hitaita|hidas tanssi|slovari|slovarit #pari
+karki: Rock ’n’ Roll;poloneesi;katrilli;bachata;+tankotanssi|pole dance|poletanssi|poledance;jazztanssi;Can-can;Mambo;+piiritanssi|piirileikki|piiritanssit|rinkitanssi #kansan;Ripaska;Menuetti;zumba;Moonwalk;+tanhu|tanhut|tanhuaminen #kansan;merengue;+purpuri|purpurit #kansan pari;Lindy hop;+vanhojen tanssit|vanhojentanssit|vanhojen tanssi;argentiinalainen tango;Sirtaki;Tiputanssi;+striptease|strippaus|strippi;hula;Floss;Dab;+häävalssi #pari;Limbo;+robottitanssi|robotti;capoeira;boogie woogie;lavatanssit;showtanssi;latinalaistanssi;Kizomba;shuffle;sadetanssi;+beat|biitti #pari;suomalainen tango;+gangnam style;paritanssi;vakiotanssi;Irlantilainen tanssi
+uusi 75: +jäätanssi|jää tanssi #pari;+raatikko #kansan;+pogo|pogoilu|pogoaminen;+moshaus|moshpit|mosh|moshaaminen|slämmäys;+ketsuppitanssi|ketchup|asereje|las ketchup|ketchup-tanssi;+tiktok-tanssi|tiktok tanssi|tiktok|tiktok-tanssit;+Bollywood-tanssi|bollywood|intialainen tanssi|bollywoodtanssi;+reggaeton;+dancehall;+afrikkalainen tanssi|afro|afrotanssi|afro-tanssi
+uusi 100: +cicapo|kikapo|kikapoo|kickapoo|cicapoo #pari;+enkeliska #kansan pari;+franseesi|fransesi|française|fransiisi #kansan;+satutanssi|lastentanssi|lasten tanssi|vauvatanssi;+tanssi-improvisaatio|improvisaatio|improvisaatiotanssi;+headbanging|tukan heilutus|tukanheilutus|heviletitys;+tangovalssi|valssitango #pari;+kävelyhumppa|kävely #pari
+tagi: Polska=pari;katrilli=pari;poloneesi=pari
+alias: cha-cha=chachacha, cha cha cha, tsatsa, tsa-tsa-tsa, cha cha
+alias: letkajenkka=letka jenkka, letka
+alias: foksi=foksitrotti, hidas foksi, slowfox
+alias: jazztanssi=jatsitanssi, showjazz, show jazz
+alias: steppi=tappitanssi, steppaus, steppitanssi
+alias: Irlantilainen tanssi=riverdance, irlantilainen steppi, irlantilainen kansantanssi
+alias: Ripaska=kasatška, kasakka, kasakkatanssi, venäläinen kasakkatanssi
+alias: hula=hulatanssi, hula hula, hula-hula, havaijilainen tanssi
+alias: Countrytanssi=linetanssi, country line dance, line-tanssi, country, countrytanssit
+alias: latinalaistanssi=lattarit, lattaritanssi, lattari, latinalaistanssit, latinotanssi
+alias: Krumping=krump, krumppaus
+alias: Tiputanssi=lintutanssi, ankkatanssi, kanatanssi
+alias: Limbo=limbotanssi
+alias: Rock ’n’ Roll=akrobaattinen rock'n'roll, rokki, rock, rock-tanssi
+alias: disko=discotanssi, diskotanssi, disco
+alias: samba=sambatanssi
+alias: Dab=dabbaus, dabbi, dabbaaminen
+alias: Floss=flossaus, flossi, flossing
+alias: twerkkaus=twerkki, twerkkaaminen, twerking
+alias: shuffle=shufflaus, shuffletanssi
+alias: Sirtaki=zorban tanssi, zorbas, zorba, zorbaksen tanssi
+alias: disco fox=diskofoksi
+alias: Quickstep=kviksteppi, quick step
+alias: Hiphop-tanssi=hip hop, hiphop, hiphop
+alias: nykytanssi=moderni tanssi
+alias: suomalainen tango=suomitango
+
+[arki-radiot]
+karki: Radio Nova;Radio Suomipop;NRJ;YleX;Radio Rock;Iskelmä;Yle Radio Suomi;Yle Radio 1;Radio Nostalgia;Loop;SuomiRock;Radio Aalto;Kiss FM;Radio City;HitMix;Groove FM;Basso;Radio Helsinki;Radio Dei;Järviradio;Radio Classic;Kasari;Aito Iskelmä;SuomiRäp;Yle Puhe;Auran Aallot;Radio 957;Radio Mafia;The Voice;Radio Pooki;Yle Vega;Yle X3M;Radio Sandels;Sävelradio;Radio Ysäri;Easy Hits;Jouluradio;Pop FM;Metro Helsinki;Radio Voima
+karki: +Yle Tampere|Tampereen radio|Radio Tampere|Yle Tampereen Radio;+Yle Turku|Turun radio|Yle Turun Radio|Radio Turku;+Yle Oulu|Oulu Radio|Yle Oulu Radio|Radio Oulu|Oulun radio;Radio Jyväskylä;Radio Kajaus;Radio Pori;Radio Moreeni;+Radio Robin Hood|Robin Hood;Yle Sámi Radio;+Yle Lahti|Lahden radio|Yle Lahden Radio|Radio Lahti;+Yle Helsinki|Ylen läntinen|Ylen aikainen|Yle Uusimaa;+Yle Rovaniemi|Lapin radio|Yle Lapin Radio|Yle Lappi|Radio Lappi;+Yle Pori|Satakunnan radio|Yle Satakunnan Radio|Radio Satakunta|Yle Satakunta;+Yle Kuopio|Radio Savo|Yle Radio Savo|Yle Savo;+Yle Joensuu|Pohjois-Karjalan radio|Yle Pohjois-Karjalan Radio|Karjalan radio|Yle Pohjois-Karjala;+Yle Kotka|Kymenlaakson Radio|Yle Kymenlaakson Radio|Kymen radio|Yle Kymenlaakso;+Yle Hämeenlinna|Hämeen radio|Yle Häme|Yle Radio Häme|Radio Häme;+Yle Kajaani|Kainuun radio|Yle Kainuun Radio|Yle Kainuu;+Yle Pohjanmaa|Pohjanmaan radio|Yle Radio Pohjanmaa|Yle Vaasa|Yle Seinäjoki;+Yle Kokkola|Keski-Pohjanmaan radio|Radio Keski-Pohjanmaa|Yle Radio Keski-Pohjanmaa|Yle Keski-Pohjanmaa
+uusi 110: +Yle Kemi|Radio Perämeri|Yle Perämeri|Yle Radio Perämeri;+YleQ|Yle Q|Radio Q;+Radio Peili|Yle Radio Peili;+Mix Megapol|Radio Mix Megapol;+Rockklassiker|Rock Klassiker|Åland Rockklassiker;+Sveriges Radio Finska|Sisuradio|Sisu radio
+alias: NRJ=radio energy, energy, energia, nrj radio, enärjii, nrj suomi
+alias: Radio Rock=rockradio, rock radio, rokkiradio
+alias: Radio Suomipop=suomi pop, suomipoppi
+alias: Radio Pooki=pooki, puuki, radio puuki
+alias: SuomiRäp=radio suomirap, radio suomiräp, radio suomirapp, suomirap
+alias: Radio Patmos=patmos
+alias: Yle Mondo=mondo, radio mondo
+alias: Metro Helsinki=metroradio, metro radio, radio metro, metro fm
+alias: Kiss FM=kissfm, radio kiss, kiss
+alias: Radio City=radio city tampere, radio city helsinki, city
+alias: Kasari=kasariradio, radio kasari
+alias: Yle Radio 1=ykkönen, yle radio ykkönen, radio ykkönen yle, ylen ykkösradio
+alias: Yle Sámi Radio=saamen radio, saameradio, saamenradio, sámi radio
+alias: Yle Puhe=radio puhe, puheradio, yle puheradio
+alias: Yle Jyväskylä=keski-suomen radio, yle keski-suomi, yle keski-suomen radio
+alias: Yle Lappeenranta=etelä-karjalan radio, yle etelä-karjala, radio lappeenranta
+alias: Yle Mikkeli=etelä-savon radio, yle etelä-savo, yle etelä-savon radio
+alias: Top51=top 51, radio top 51
+alias: Aito Iskelmä Oikea Asema=radio oikea asema, oikea asema
+alias: Play=radio play, play radio
+alias: Pop FM=radio pop, popfm
+alias: Radio Classic=classic fm, klassinen radio
+alias: Ålands Radio=radio åland, ahvenanmaan radio
+alias: Kantriradio=radio kantri, countryradio
+alias: Radio Aalto=aalto fm
+alias: Basso=bassoradio, basso radio
+alias: Loop=radio loop
+alias: Iskelmä=iskelmäradio, iskelmä radio, uusi iskelmä
+
+[tapahtumat-festarit-suomi]
+karki: Ruisrock;Provinssi;Ilosaarirock;Pori Jazz;Seinäjoen Tangomarkkinat;Tuska;Flow Festival;Blockfest;Qstock;Weekend Festival
+karki: +Himos Juhannus|Himos|Himos Festival|Himosfestivaali|Himoksen juhannus|Himosjuhannus|Himosfestarit|Himos Festivaali|Himoksen festarit #x
+karki: Kuopiorock;Savonlinnan Oopperajuhlat;Kaustinen Folk Music Festival;Nummirock;Ankkarock;Sideways Festival
+karki: +RMJ|Raumanmeren Juhannus|RMJ Juhannus|Raumanmeren RMJ|Raumanmeri|Rauman meren juhannus #x
+karki: Tammerfest;Down by the Laituri;Rockfest
+karki: +Iskelmä Festivaali|Iskelmäfestivaali|Iskelmä Festival|Iskelmäfestarit|Himoksen iskelmäfestivaali #x;+Suomipop Festivaali|Suomipopfestivaali|Suomipop festarit|Radio Suomipop Festivaali|Suomipop-festivaali|Suomipop Festival #x
+karki: John Smith Rock Festival;Puistoblues;Myötätuulirock;Sauna Open Air;Kivenlahti Rock;Vauhtiajot;Saapasjalkarock
+karki: +Helsingin juhlaviikot|Juhlaviikot|Helsinki Festival|Helsingin juhlaviikko #x
+karki: Maailma kylässä;Faces;Jurassic Rock;Kuhmon kamarimusiikki;April Jazz;Tampere Jazz Happening;South Park Tampere;Kalajoen Juhannus;Kesärauha;Hellsinki Metal Festival;Steelfest Open Air;Solstice Festival;Maata näkyvissä -festarit;Miljoona Rock;Rotuaari Piknik;Simerock
+karki: +Kotkan Meripäivät|Meripäivät #x;+We Love the 90's|We Love the 90s|Welove the 90's|We Love 90's|We love ysäri #x
+karki: Sata-Häme Soi;Naantalin Musiikkijuhlat;Turun musiikkijuhlat;Pispalan Sottiisi;Lappeenrannan humppafestivaalit;Työväen Musiikkitapahtuma;Jyrock;Rakuuna Rock
+karki: +SummerUp|Summer Up|Summer Up Festival|Summerup Lahti #x;+Dark River Festival|Dark River #x;+Kaisafest|Kaisa Fest #x
+karki: Sataman Yö;Sonisphere;Tikkurila Festivaali;H2Ö;Aura Fest;Vaasa Festival;Kuusrock;Koneisto;Baltic Jazz;Imatra Big Band Festival;Turku Jazz;Hamina Tattoo;Jalometalli Festival;Puntala-rock;Wanaja Festival;Rock the Beach
+uusi 85: +Jyväskylän Kesä|Jyväskylä Arts Festival|Jyväskylän kulttuuripäivät #x;+Oulun Juhlaviikot|Oulu August Festival #x;+Oulun musiikkivideofestivaalit|Oulun musiikkivideofestivaali|Ilmakitaransoiton MM-kilpailut|ilmakitaran mm-kisat|ilmakitarakisat|air guitar world championships|pumpeli #x;+Kallio Block Party|Kallion block party #x;+Elojazz|Elojazz & Blues|Oulun Elojazz #x;+Härmärock|Härmä Rock|PowerPark Rock #x;+Avantin Suvisoitto|Suvisoitto|Avanti|Avanti Suvisoitto|Avanti! #x;+Sibelius-festivaali|Lahden Sibelius-festivaali|Sibelius Festivaali|Sibelius Festival|Lahti Sibelius Festival #x
+uusi 100: +Kuopion viinijuhlat|Kuopio Wine Festival|Viinijuhlat|Kuopion kansainväliset viinijuhlat #x;+Etnosoi!|Etnosoi #x;+Viapori Jazz|Suomenlinna Jazz #x;+We Jazz Festival|We Jazz #x;+Valtteri|Valtteri Festivaali|Valtteri festival #x;+Ylläs Jazz Blues|Ylläs Jazz & Blues|Ylläs Jazz #x;+Ylläs Soikoon #x;+Kaamosjazz|Kaamos Jazz|Kaamos #x;+Kalottijazz|Kalottjazz|Kalottjazz & Blues|Kalottijazz ja Blues #x;+Monsters of Pop #x;+LouhelaJam|Louhela Jam #x;+Lutakko Liekeissä #x;+PianoEspoo|Piano Espoo #x;+Loviisan Sibelius-päivät|Sibeliuspäivät|Loviisa Sibelius #x;+RUSK|Rusk Festival|RUSK-kamarimusiikkifestivaali #x;+Alandia Jazz|Ålandia Jazz #x;+Lahden Jazztori|Jazztori #x;+Ahvenanmaan urkufestivaali|Ålands orgelfestival|Åland Organ Festival #x;+Helsinki Psych Fest|Psych Fest #x;+Fishbait Rock Festival|Fishbait #x;+Vaasan kesä #x;+Yläkaupungin Yö|Jyväskylän Yläkaupungin Yö #x;+Helsinki-päivä|Helsinki Day|Helsingin päivä|Kaivarin konsertti #x
+alias: Ruisrock=ruissalo, ruissalon festarit, turun ruisrock, ruissi, ruisrokki
+alias: Provinssi=provinssirock, provinssirokki, seinäjoen provinssi, prossa
+alias: Ilosaarirock=ilosaaren festarit, ilosaarirokki, joensuun ilosaarirock
+alias: Pori Jazz=pori jatsi, porin jazz, porin jazzit, porin jatsit, pori jazzit, porijazz, kirjurinluoto, jazzit
+alias: Seinäjoen Tangomarkkinat=tangomarkkinat, tango markkinat, tangofestivaali, tangofestivaalit
+alias: Tuska=tuska festival, tuska-festivaali, tuska metal festival, helsingin tuska
+alias: Qstock=q stock, q-stock, qstokki, oulun qstock, kuustokki
+alias: Blockfest=block fest, tampereen blockfest, blokfest
+alias: Weekend Festival=weekend helsinki, weekend festivaali, wknd
+alias: Savonlinnan Oopperajuhlat=oopperajuhlat, savonlinnan ooppera, savonlinnan musiikkijuhlat, olavinlinna
+alias: Kaustinen Folk Music Festival=kaustisen kansanmusiikkijuhlat, kaustisen festivaalit, kaustisen festivaali, kaustinen, kaustisen folk, kaustinen festival, kaustisen juhlat, kaustisen kansanmusiikkifestivaali
+alias: Nummirock=nummijärvi, nummirokki
+alias: Down by the Laituri=turku dbtl, dbtl, laituri
+alias: Sideways Festival=sideways
+alias: Hellsinki Metal Festival=helsinki metal, helsinki metal festival, hellsinki
+alias: Tampere Jazz Happening=jazz happening, tampere jazz, tampereen jazz
+alias: April Jazz=espoo jazz, espoon jazz
+alias: Imatra Big Band Festival=imatran big band, imatran bigband-festivaali, imatra big band
+alias: Työväen Musiikkitapahtuma=valmu, valkeakosken työväen musiikkitapahtuma, valkeakosken musiikkitapahtuma
+alias: Oulugospel=oulun gospel, oulu gospel
+alias: Kymijoen Lohisoitto=lohisoitto
+alias: Musiikin aika=viitasaaren musiikin aika, viitasaaren kesäakatemia
+alias: Lahden kansainvälinen urkuviikko=lahden urkuviikko, urkuviikko
+alias: Porispere=porisphere, pori sphere
+alias: Rockoff=åland rock off, rock off, rockoff åland
+alias: Wanaja Festival=wanajafest, vanajafest, wanaja
+alias: Sata-Häme Soi=ikaalisten harmonikkafestivaali, harmonikkafestivaali, haitarifestivaali, harmonikkafestivaalit, ikaalinen
+alias: Maata näkyvissä -festarit=maata näkyvissä, gospelfestivaali, gospel festivaali, maata näkyvissä festivaali
+alias: Maailma kylässä=world village festival, maailma kylässä -festivaali
+alias: Helsingin sambakarnevaali=sambakarnevaali, samba carnaval, sambakarnevaalit
+alias: Varjo=varjo festival, varjofestival
+alias: Hetan musiikkipäivät=hetta
+alias: Kiuruveden Iskelmäviikko=iskelmäviikko
+alias: Kuhmon kamarimusiikki=kuhmo, kuhmon kamarimusiikkifestivaali
+alias: Vauhtiajot=seinäjoen vauhtiajot
+alias: Tammerfest=tampereen tammerfest
+
+[kisat-keikkapaikka-suomi]
+karki: Tavastia;Helsingin olympiastadion;Nokia Arena;Helsinki-halli;Helsingin jäähalli;Helsingin Musiikkitalo;Finlandia-talo;Tampere-talo;Nosturi;Turkuhalli;Kulttuuritalo;Logomo;Ratinan stadion;Sibeliustalo;Kaapelitehdas;Suvilahti;Kansallisooppera;On the Rocks;Pakkahuone;Klubi;Savoy-teatteri;G Livelab;Apollo Live Club;The Circus;Kirjurinluoto Arena;Olavinlinna;Tanssisali Lutakko;Kaisaniemen puisto;Himos;Semifinal
+karki: +Linnanmäki|Lintsi|Linnanmäen huvipuisto;+Kaivopuisto|Kaivari|Kaivopuiston puisto;Bolt Arena;45 Special;Messukeskus;Rytmikorjaamo;Raatin stadion;Ruissalo;Espoo Metro Areena;Kulttuuritehdas Korjaamo;Virgin Oil Co.;Ääniwalli;+Senaatintori|Helsingin senaatintori;Bar Loose;+Allas Sea Pool|Allas Live|Allas;Temppeliaukion kirkko;Kuopion Musiikkikeskus;Laulurinne;Vanha ylioppilastalo;+Dynamo|Klubi Dynamo|Dynamo Turku;Tavara-asema;Jyväskylän Paviljonki;Verkatehdas;YO-talo;Gloria;Kuudes Linja;Vastavirta-klubi;Telakka;Turun konserttitalo;Oulun musiikkikeskus;Lepakko
+karki: +Särkänniemi|Särkänniemen huvipuisto;+Hakametsä|Hakametsän jäähalli|Tampereen jäähalli|Hakametsän halli;+Oulun Energia Areena|Raksilan jäähalli|Oulun jäähalli|Energia Areena Oulu|Raksila;+Lahden Messuhalli|Lahden messukeskus|Messuhalli;Suomenlinna;Siltanen;+Kansalaistori;+Turun messukeskus|Turun Messu- ja kongressikeskus|Turun messuhalli;+Hamburger Börs|Börs|Ravintola Börs|Turun Börs;Teerenpeli;Seinäjoki-areena;+Trio Areena|Vantaan Energia Areena|Energia Areena|Tikkurilan Trio Areena
+karki: Mikaeli;Ilokivi;+Kerubi|Kulttuuriravintola Kerubi|Kerubiini;+Ritz|Vaasan Ritz;+Henry's Pub|Henry's Pub Kuopio|Henkka;Sellosali;Malmitalo;+Stoa|Kulttuurikeskus Stoa|Kulttuurikeskus Stoa Itäkeskus;+Tampereen messukeskus|Pirkkahalli|Tampereen Messu- ja Urheilukeskus;Hullu Poro Areena;+Hietaniemi|Hietsu|Hietaniemen ranta|Hietsun paviljonki;+Rautatientori;+Narinkkatori|Narinkka;+Casino Helsinki|Kasino|Casino|Helsingin kasino;+Storyville|Jazzravintola Storyville
+uusi 95: +Helsingin tuomiokirkko|Tuomiokirkko;+Turun tuomiokirkko;+Tampereen tuomiokirkko;+Johanneksenkirkko|Johanneksen kirkko;+Kallion kirkko;+Ostrobotnia|Botta|Manala|Bottalo|Botta Helsinki;+Kaivohuone;+Lost & Found|Lostari|Hideaway;+PRKL Club|PRKL;+Bäkkäri|Bar Bäkkäri|Rock Bar Bäkkäri;+Kaiku|Ravintola Kaiku;+Kupittaanpuisto|Kupittaa|Kupittaan puisto;+Espoon kulttuurikeskus|Louhisali|Tapiola-sali|Tapiolan kulttuurikeskus;+Martinus|Martinus-sali|Konserttitalo Martinus;+Järvenpää-talo;+Kuusankoskitalo;+Kuopio-halli|Kuopiohalli;+Promenadisali|Promenadikeskus|Porin Promenadikeskus;+Bio Rex;+Ravintola Torvi|Torvi|Torvi Lahti;+Suisto-klubi|Suisto|Suistoklubi;+Amarillo|Bar Amarillo;+Bar 15|Bar15;+Pavi|Vantaan Pavi|Pavi Vantaa|Tanssiravintola Pavi;+Ilosaari|Joensuun Ilosaari;+Holiday Club Caribia|Caribia;+Flamingo|Viihdekeskus Flamingo
+uusi 125: +Sawohouse Underground|Sawohouse|Savohouse;+Kaarlenholvi|45 Special Kaarlenholvi;+Doo-Bop Club|Doo-Bop|Doobop;+TVO|TVO Turku;+Utopia|Kulttuuriravintola Utopia;+Saaristobaari;+Monk|Jazz Club Monk|Flame Jazz;+Koitto|Ravintola Koitto;+Bar Kuka|Kuka;+S-Osis;+Säätämö|Gong|Klubi Gong;+Juttutupa;+Mustikkamaa;+Vernissa|Kulttuuritehdas Vernissa;+Vuotalo;+Caisa|Kulttuurikeskus Caisa;+Kulttuurikeskus Poleeni|Poleeni;+Krapin paja|Krapi;+Bar Kino;+Validi Karkelo|Validi;+Karhuhalli|Porin Karhuhalli;+Tanhuhovi;+Valasranta|Valasrannan tanssilava;+Naapurinvaara|Naapurinvaaran lava;+Post Bar;+Stidilä;+Sibelius-museo;+Sibelius-Akatemia;+Ritarihuone;+Astoria-sali|Astoria;+Marilyn|Night Club Marilyn;+Tiketti Galleria;+Olympia-kortteli|Olympia|Olympia Kortteli Tampere;+Paapan Kapakka;+Dog's Home;+Doris|Klubi Doris;+Ruma|Bar Ruma;+Jack the Rooster;+Varjobaari|Varjo Baari;+Laterna|Ravintola Laterna;+Eteläpuisto;+Ratinanniemi|Ratinan niemi;+Tampereen Keskustori|Keskustori;+Laikku|Kulttuuritalo Laikku;+Samppalinnan kesäteatteri|Samppalinna;+Kuusisaari|Oulun Kuusisaari;+Rotuaari;+Valve|Kulttuuritalo Valve|Valvesali;+Hevimesta;+Never Grow Old;+Tukikohta;+Törnävänsaari|Törnävä|Törnävän saari;+House of Rock|House of Rock Kouvola;+Kairo|Kotkan Kairo|Ravintola Kairo;+Vermon ravirata|Vermo;+Malmin lentokenttä|Malmin lentoasema;+Alppipuisto|Alppipuiston lava;+Töölönlahti|Töölönlahden puisto;+Hernesaari|Hernesaaren ranta;+Konepaja|Konepajan Bruno|Bruno;+Merikaapelihalli;+Pannuhalli;+Mascot|Bar Mascot;+Korundi|Kulttuuritalo Korundi;+Roy Club;+Leipätehdas|Vaasan Leipätehdas;+Peräniemen Kasino|Peräniemi;+Brummi|Rauman Brummi;+Ikaalisten kylpylä|Ikaalinen Spa;+Peurunka|Kylpylähotelli Peurunka;+Pohjankartano;+Turun linna;+Hämeen linna|Hämeenlinnan linna;+Bomba|Bomban talo|Bombantalo
+alias: Helsingin olympiastadion=stadion, stadikka, olympiastadion, stadi, olympiastadioni, stadioni
+alias: G Livelab=livelab, live lab, g livelab tampere, g livelab helsinki, g-livelab
+alias: Kansallisooppera=ooppera, oopperatalo, helsingin ooppera, helsingin oopperatalo
+alias: Bolt Arena=sonera stadion, finnair stadium, telia 5g areena, töölön jalkapallostadion, telia 5g -areena
+alias: Espoo Metro Areena=länsiauto areena, barona areena, espoon länsiauto areena
+alias: YO-talo=yotalo, tampereen yo-talo
+alias: Vanha ylioppilastalo=ylioppilastalo, vanha, vanhan kellari
+alias: Lahden jäähalli=isku areena, isku-areena
+alias: Espan lava=esplanadin lava, espa
+alias: Club Teatria=teatria, teatria oulu
+alias: 45 Special=nelivitonen, neljävitonen, nelivitosen
+alias: Kerava-sali=keuda-talo
+alias: Isomäen jäähalli=isomäki, porin jäähalli
+alias: Kuudes Linja=kutonen, kuutoslinja, kuudeslinja, kutoslinja
+alias: Turkuhalli=typhoon, elysée arena, elysée areena, gatorade center, hk areena, hk arena, turku-halli
+alias: Jyväskylän jäähalli=synergia-areena, hippos, lähitapiola areena, synergia areena
+alias: Kuopion jäähalli=niiralan monttu, olvi areena, olvi-areena
+alias: Pyynikin kesäteatteri=pyynikki, pyynikin pyörivä kesäteatteri
+alias: Pakkahuone=tullikamarin pakkahuone, tampereen pakkahuone
+alias: Klubi=klubi tampere, tampereen klubi, tullikamarin klubi, tullin klubi
+alias: Ilokivi=pub ilokivi, ravintola ilokivi
+alias: Hullu Poro Areena=hullu poro, levi, hulluporo
+alias: Tavastia=tavastia-klubi, tavastiaklubi, helsingin tavastia, tavis
+alias: Jumo Jazz Bar=jumo, jumo jazz club
+alias: Himos=himos park, himos areena, himoshalli, himos arena
+alias: Nokia Arena=tampereen areena, uros live, nokia-areena, tampere arena, tampereen kansi
+alias: Helsinki-halli=hartwall areena, hartwall arena, veikkaus arena, hartwall-areena, hartsu
+alias: Helsingin jäähalli=nordis, helsingin nordis, jäähalli
+alias: Kulttuuritalo=kultsa, kulttis
+alias: Kirjurinluoto Arena=kirjurinluoto, kirjurinluodon areena
+
+[kisat-areena-maailma]
+karki: Wembley Stadium;Madison Square Garden;Royal Albert Hall;Globen;Sydneyn oopperatalo;O2 Arena;Teatro alla Scala;Carnegie Hall;Ullevi;Strawberry Arena;Tele2 Arena;Sphere;Colosseum
+karki: +Gröna Lund|Grönan|Gröna Lundin huvipuisto;Hollywood Bowl;Camp Nou;Old Trafford;Red Rocks Amphitheatre;Moulin Rouge;Tallinnan laululava;Saku Suurhall;Metropolitan-ooppera;Bolšoi-teatteri;Stade de France;Estadio Santiago Bernabéu;+San Siro|Giuseppe Meazza|Stadio Giuseppe Meazza;Allianz Arena;Wienin valtionooppera;Elbphilharmonie;Royal Opera House;+Liseberg|Lisebergin huvipuisto;+Skansen|Sollidenscenen|Solliden;Radio City Music Hall;The Cavern Club;+Rose Bowl|Rose Bowl Stadium;Scandinavium;Parken;Royal Arena;Telenor Arena;Anfield;Berghain;CBGB's;Studio 54;Hyde Park;Arena di Verona;+Yankee Stadium;+Central Park|Keskuspuisto New York;+Tokyo Dome|Tokio Dome;+Cirkus|Cirkus Tukholma
+uusi 60: +Tukholman olympiastadion|Stockholms stadion|Tukholman stadion;+Broadway;+Estonia-teatteri|Estonian ooppera|Tallinnan ooppera|Rahvusooper Estonia|Viron kansallisooppera;+Tukholman ooppera|Kuninkaallinen ooppera|Kungliga Operan|Royal Swedish Opera;+Grand Ole Opry|Grand Ole Opry House;+Kremlin palatsi|Kremlin Palace|State Kremlin Palace|Kreml|Kremlin kongressipalatsi;+Alexandra Palace|Ally Pally;+Croke Park;+Shea Stadium;+Allegiant Stadium;+Lincoln Center;+House of Blues;+Debaser;+Nalen;+Malmö Live|Malmö Live Konserthus;+Annexet|Annexet Tukholma;+Rockefeller|Rockefeller Music Hall|Oslo Rockefeller;+Vega|Store Vega|Vega Kööpenhamina;+Münchenbryggeriet;+Fryshuset;+Berns|Berns Tukholma;+Södra Teatern;+Chinateatern|China Teatern;+Ullevaal Stadion|Ullevaal;+OVO Hydro|SSE Hydro|The Hydro|The SSE Hydro;+Co-op Live;+Barclays Arena Hampuri|Barclaycard Arena|O2 World Hamburg|Color Line Arena;+Dodger Stadium;+Kultuurikatel|Kulttuurikattila;+Noblessner|Noblessneri valukoda;+Herodes Atticuksen teatteri|Herodes Atticus|Ateenan Akropolis|Odeon of Herodes Atticus|Akropolis;+Epidauroksen teatteri|Epidauros;+Pompejin amfiteatteri|Pompeji;+The Roxy|Roxy Theatre|Roxy;+K.B. Hallen|KB Hallen;+Pumpehuset;+John Dee;+Blå
+alias: Globen=globe arena, avicii arena, avicii areena, ericsson globe, tukholman globen
+alias: O2 Arena=o2 areena, lontoon o2, o2-areena, millennium dome
+alias: Teatro alla Scala=la scala, milanon la scala, scala, milanon ooppera, milanon oopperatalo
+alias: Elbphilharmonie=hampurin filharmonia, elbphilharmonia, hampurin konserttitalo
+alias: Wienin valtionooppera=wienin ooppera, wienin oopperatalo, staatsoper
+alias: Bolšoi-teatteri=moskovan bolshoi, bolshoi, bolshoi teatteri, bolshoi-teatteri, bolsoi
+alias: Tallinnan laululava=laululava, lauluväljak, tallinnan laulukenttä, tallinnan laululavat
+alias: Olympia-teatteri=pariisin olympia, l'olympia, olympia pariisi
+alias: Wembley Arena=sse arena, ovo arena wembley, sse arena wembley
+alias: City of Manchester Stadium=etihad stadium, etihad
+alias: Lanxess Arena=kölnarena, kölnin areena
+alias: Veltins-Arena=gelsenkirchen, arena aufschalke
+alias: Rooman olympiastadion=olimpico, stadio olimpico
+alias: Palais Garnier=pariisin ooppera, opera garnier, pariisin oopperatalo
+alias: Tele2 Arena=3arena stockholm, 3arena tukholma, tele 2 arena
+alias: Bataclan=le bataclan, bataclan pariisi
+alias: Pietarin jääpalatsi=ledovy, ledovy dvorets
+alias: Mariinski-teatteri=marinski, mariinski, marinskin teatteri
+alias: Riika-areena=arena riga, riian areena, xiaomi arena, arēna rīga
+alias: MetLife Stadium=giants stadium
+alias: Caesars Superdome=superdome, new orleansin superdome
+alias: Hammersmith Apollo=hammersmith odeon, eventim apollo
+alias: O2 Academy Brixton=brixton academy, brixton
+alias: Radio City Music Hall=radio city
+alias: Saku Suurhall=saku suurhalli, saku-halli, unibet arena, tallinnan saku
+
+[tapahtumat-umk]
+uusi 30: +Sebastian Rejman|Darude feat. Sebastian Rejman|Darude ja Sebastian Rejman #umk v-2010
+alias: Pertti Kurikan Nimipäivät=pkn
+alias: Windows95man=henri piispanen, windows 95 man, teemu keisteri
+alias: Linda Lampenius and Pete Parkkonen=pete parkkonen, linda lampenius, lampenius ja parkkonen, linda ja pete
+alias: Teflon Brothers and Pandora=pandora, teflon brothers x pandora, teflon brothers
+alias: Mikael Gabriel and Nublu=nublu, mikael gabriel, mikael gabriel x nublu
+alias: Käärijä=jere pöyhönen
+alias: The Rasmus=lauri ylönen, rasmus
+alias: Norma John=leena tirronen
+
+[tapahtumat-umk-biisit]
+uusi 9: +Monsters #umk v-2010;+Look Away #umk v-2010
+uusi 60: +Domino #umk v-2010;+Queens #umk v-2010;+Superman #umk v-2010;+Release Me #umk v-2010
+
+[tapahtumat-idols]
+alias: Anna Puustjärvi=anna puu
+
+[perinne-tangokuninkaalliset]
+alias: Jari Sillanpää=siltsu
+
+[euroviisut-esittajat]
+alias: Lordi=mr lordi, tomi putaansuu, mr. lordi
+alias: Käärijä=jere pöyhönen
+alias: The Rasmus=lauri ylönen, rasmus
+alias: Linda Lampenius ja Pete Parkkonen=linda ja pete, lampenius ja parkkonen, linda lampenius, pete parkkonen, linda lampenius & pete parkkonen
+alias: Windows95man=windows 95 man, henri piispanen, teemu keisteri, windows95
+alias: Kirka=kirka babitzin, kirill babitzin
+alias: Vesa-Matti Loiri=vesku loiri, vesku, loiri
+alias: Pertti Kurikan Nimipäivät=pkn
+alias: Teräsbetoni=jarkko ahola
+alias: Waldo's People=waldo
+alias: Fredi ja the Friends=fredi ja friends, fredi & friends, fredi
+alias: Markku Aro ja Koivisto Sisters=koivistolaiset, markku aro, koivisto sisters
+alias: Jari Sillanpää=siltsu
+alias: Vicky Rosti=virve rosti, virve vicky rosti, vicky rosti ja boulevard
+alias: CatCat=cat cat, cat-cat, kat kat
+alias: Kojo=timo kojo
+alias: Jasmine=jasmine valentin
+alias: Norma John=leena tirronen
+alias: Darude feat. Sebastian Rejman=darude ja rejman, darude, sebastian rejman, darude ja sebastian rejman
+alias: Alexander Rybak=rybak, aleksandr rybak
+alias: ABBA=agnetha fältskog, björn ulvaeus, benny andersson, anni-frid lyngstad, agnetha
+alias: Måneskin=damiano david, maneskin
+alias: Herreys=herreysit, herreyn veljekset, herrey's
+alias: Olsen Brothers=olsenin veljekset, olsenit
+alias: Sunstroke Project & Olia Tira=epic sax guy
+alias: Buranovskiye Babushki=venäjän mummot, venäjän mummot, buranovon mummot, babushkat, mummot, venäläiset mummot
+alias: Lena Philipsson=lena ph
+alias: The Ark=ola salo
+alias: Chips=elisabeth andreassen, elisabeth andreasson
+alias: Senhit=flo rida, senhit ja flo rida
+alias: Daði og Gagnamagnið=daði freyr, dadi freyr, dadi
+alias: Lena=lena meyer-landrut
+alias: Al Bano and Romina Power=al bano ja romina, al bano, romina power
+
+[euroviisut-kappaleet]
+alias: Pump-Pump=pumppumppu, pumppu pumppu
+alias: Reggae O.K.=reggae okay, reggae okei
+alias: Takes 2 to Tango=takes two to tango, it takes two to tango
+alias: Diggi-Loo Diggi-Ley=diggiloo, diggi loo, diggiloo diggiley
+alias: Diva=viva la diva
+alias: Ein bißchen Frieden=ein bisschen frieden, hiukan rauhaa, vähän rauhaa
+alias: Nel blu, dipinto di blu=volare
+alias: Dancing Lasha Tumbai=lasha tumbai, russia goodbye
+alias: Serving=kant
+alias: Take Me to Your Heaven=tusen och en natt
+alias: Invincible=evighet
+alias: It Hurts=det gör ont
+alias: Listen to Your Heartbeat=lyssna till ditt hjärta
+alias: Boogaloo=fyra bugg och en coca-cola, fyra bugg
+alias: When Spirits Are Calling My Name=när vindarna viskar mitt namn
+alias: Tipi-tii=tipitii, tipi tii
+alias: Hard Rock Hallelujah=hard rock halleluja, hardrock hallelujah
+
+[paikat-viisukieli]
+uusi 30: +viittomakieli|viittomakielet;+vöyrin murre|suomenruotsi|suomenruotsin murre|pohjanmaanruotsi
+alias: georgia=gruusia
+alias: romani=mustalaiskieli, romanikieli
+
+[paikat-festaripaikka]
+uusi 40: +Kiuruvesi;+Iitti;+Enontekiö|Hetta|Enontekiön Hetta
+uusi 60: +Joroinen;+Nilsiä|Tahko;+Lempäälä|Puntala;+Kauhava|Alahärmä|Härmä|Ylihärmä|PowerPark;+Pälkäne|Aitoo;+Rääkkylä;+Lemi;+Liminka;+Lappajärvi;+Eurajoki;+Kaavi;+Muhos;+Parainen|Nauvo;+Oulunsalo
+alias: Kuusamo=ruka
+alias: Turku=ruissalo
+alias: Sastamala=vammala
+alias: Korsholm=mustasaari, korsholma
+alias: Jämsä=himos
+
+[laulut-elo-bond]
+alias: James Bond Theme=bond-tunnari, 007, bond theme, james bond tunnari, bond tunnusmusiikki, james bond, 007 theme

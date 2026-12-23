@@ -1,0 +1,429 @@
+# Artisti;tyyppi(m/n/y/d);maa;tyylit(r rock, p pop, k metalli, H hard rock, u punk, h rap, t tanssi, d disko, g reggae, c kantri, s soul, b poikabändi, w tyttöbändi): Biisi vuosi[!+]
+# ! = lähes jokainen suomalainen tuntee, + = hyvin tuttu
+Queen;y;gb;rH: Bohemian Rhapsody 1975!, We Will Rock You 1977!, We Are the Champions 1977!, Don't Stop Me Now 1978!, I Want to Break Free 1984!, Radio Ga Ga 1984+, Another One Bites the Dust 1980!, Somebody to Love 1976+, Killer Queen 1974+, Under Pressure 1981+, The Show Must Go On 1991!, Who Wants to Live Forever 1986+, A Kind of Magic 1986+
+ABBA;y;se;pd: Dancing Queen 1976!, Mamma Mia 1975!, Waterloo 1974!, Money, Money, Money 1976!, The Winner Takes It All 1980!, Gimme! Gimme! Gimme! (A Man After Midnight) 1979!, Fernando 1976!, Super Trouper 1980!, Take a Chance on Me 1978+, SOS 1975+, Chiquitita 1979+, Happy New Year 1980+, Thank You for the Music 1977+
+The Beatles;y;gb;rp: Yesterday 1965!, Hey Jude 1968!, Let It Be 1970!, Help! 1965!, Yellow Submarine 1966!, She Loves You 1963!, All You Need Is Love 1967!, Here Comes the Sun 1969!, I Want to Hold Your Hand 1963+, Twist and Shout 1963+, Love Me Do 1962+, Come Together 1969+, Penny Lane 1967+, Ob-La-Di, Ob-La-Da 1968+, Eleanor Rigby 1966+, Michelle 1965+
+Michael Jackson;m;us;psd: Billie Jean 1982!, Thriller 1982!, Beat It 1982!, Bad 1987!, Smooth Criminal 1987!, Black or White 1991!, Heal the World 1991+, Earth Song 1995+, Man in the Mirror 1987+, They Don't Care About Us 1995+
+Madonna;n;us;pt: Like a Virgin 1984!, Like a Prayer 1989!, La Isla Bonita 1986!, Vogue 1990+, Material Girl 1984+, Hung Up 2005!, Frozen 1998+, Holiday 1983+, Papa Don't Preach 1986+
+Elvis Presley;m;us;r: Jailhouse Rock 1957!, Love Me Tender 1956!, Hound Dog 1956!, Can't Help Falling in Love 1961!, Suspicious Minds 1969+, Heartbreak Hotel 1956+, Blue Suede Shoes 1956+, In the Ghetto 1969+, Always on My Mind 1972+, It's Now or Never 1960+
+The Rolling Stones;y;gb;r: (I Can't Get No) Satisfaction 1965!, Paint It Black 1966!, Angie 1973!, Start Me Up 1981+, Sympathy for the Devil 1968+, Brown Sugar 1971+
+AC/DC;y;au;rH: Highway to Hell 1979!, Thunderstruck 1990!, Back in Black 1980!, T.N.T. 1975!, Hells Bells 1980!, You Shook Me All Night Long 1980+, Whole Lotta Rosie 1977+
+Metallica;y;us;rkH: Nothing Else Matters 1991!, Enter Sandman 1991!, Master of Puppets 1986!, One 1988!, The Unforgiven 1991+, Sad but True 1991+, For Whom the Bell Tolls 1984+, Fade to Black 1984+, Fuel 1997+, Seek & Destroy 1983+
+Nirvana;y;us;r: Smells Like Teen Spirit 1991!, Come as You Are 1991!, Lithium 1991+, Heart-Shaped Box 1993+
+Guns N' Roses;y;us;rH: Sweet Child o' Mine 1987!, Welcome to the Jungle 1987!, Paradise City 1987!, November Rain 1991!, Knockin' on Heaven's Door 1990!, Don't Cry 1991+
+Bon Jovi;y;us;rH: Livin' on a Prayer 1986!, It's My Life 2000!, You Give Love a Bad Name 1986!, Always 1994+, Bed of Roses 1992+
+Europe;y;se;rH: The Final Countdown 1986!, Carrie 1986+
+Roxette;d;se;pr: The Look 1988!, Listen to Your Heart 1988!, It Must Have Been Love 1987!, Joyride 1991!, Sleeping in My Car 1994+
+Ace of Base;y;se;pt: All That She Wants 1992!, The Sign 1993!, Happy Nation 1992!, Beautiful Life 1995+
+Avicii;m;se;t: Wake Me Up 2013!, Levels 2011!, Hey Brother 2013!, The Nights 2014!, Waiting for Love 2015!, Without You 2017+
+Swedish House Mafia;y;se;t: Don't You Worry Child 2012!
+Basshunter;m;se;t: Boten Anna 2006!
+Loreen;n;se;p: Euphoria 2012!, Tattoo 2023!
+Carola;n;se;p: Främling 1983!, Fångad av en stormvind 1991!
+Måns Zelmerlöw;m;se;p: Heroes 2015!
+Zara Larsson;n;se;p: Lush Life 2015!, Symphony 2017+, Ain't My Fault 2016+
+Icona Pop;d;se;pt: I Love It 2012+
+Rednex;y;se;tc: Cotton Eye Joe 1994!
+Dr. Alban;m;se;t: It's My Life 1992!, Sing Hallelujah 1992+
+Herreys;y;se;p: Diggi-Loo Diggi-Ley 1984+
+Gyllene Tider;y;se;p: Sommartider 1982+
+Crazy Frog;m;se;t: Axel F 2005!
+Robyn;n;se;p: Dancing on My Own 2010+
+The Cardigans;y;se;pr: Lovefool 1996+
+a-ha;y;no;p: Take On Me 1984!, The Sun Always Shines on T.V. 1985+, Hunting High and Low 1985+
+Ylvis;d;no;p: The Fox (What Does the Fox Say?) 2013!
+Alexander Rybak;m;no;p: Fairytale 2009!
+Alan Walker;m;no;t: Faded 2015!, Alone 2016+
+Kygo;m;no;t: Firestone 2014+
+Aqua;y;dk;pt: Barbie Girl 1997!, Doctor Jones 1997!
+Lukas Graham;y;dk;p: 7 Years 2015+
+Whigfield;n;dk;t: Saturday Night 1994!
+Eminem;m;us;h: Lose Yourself 2002!, Without Me 2002!, The Real Slim Shady 2000!, Stan 2000!, Love the Way You Lie 2010!, My Name Is 1999+, Mockingbird 2004!, Rap God 2013!, Not Afraid 2010+, Houdini 2024+
+50 Cent;m;us;h: In da Club 2003!, Candy Shop 2005!
+2Pac;m;us;h: California Love 1995+, Changes 1998+
+Snoop Dogg;m;us;h: Drop It Like It's Hot 2004+
+Dr. Dre;m;us;h: Still D.R.E. 1999!, The Next Episode 1999+
+Coolio;m;us;h: Gangsta's Paradise 1995!
+MC Hammer;m;us;h: U Can't Touch This 1990!
+Vanilla Ice;m;us;h: Ice Ice Baby 1990!
+Will Smith;m;us;hp: Men in Black 1997+
+House of Pain;y;us;h: Jump Around 1992+
+Jay-Z;m;us;h: Empire State of Mind 2009!
+Kanye West;m;us;h: Gold Digger 2005+, Stronger 2007+, Heartless 2008+
+OutKast;d;us;h: Hey Ya! 2003!
+Kendrick Lamar;m;us;h: HUMBLE. 2017!, Not Like Us 2024!
+Drake;m;ca;h: Hotline Bling 2015!, God's Plan 2018!, One Dance 2016!
+Travis Scott;m;us;h: Sicko Mode 2018+, Goosebumps 2016+, FE!N 2023+
+Post Malone;m;us;hp: Rockstar 2017!, Sunflower 2018!, Circles 2019+
+Lil Nas X;m;us;hp: Old Town Road 2019!, Industry Baby 2021+
+Macklemore & Ryan Lewis;d;us;h: Thrift Shop 2012!, Can't Hold Us 2011!
+Nicki Minaj;n;us;hp: Super Bass 2010+, Starships 2012+, Anaconda 2014+
+Flo Rida;m;us;hp: Low 2007!, Whistle 2012!
+Pitbull;m;us;hp: Timber 2013!, Give Me Everything 2011!
+LMFAO;d;us;ht: Party Rock Anthem 2011!, Sexy and I Know It 2011!
+Black Eyed Peas;y;us;hp: I Gotta Feeling 2009!, Where Is the Love? 2003!, Pump It 2005!, Shut Up 2003+
+Doja Cat;n;us;hp: Say So 2019+, Paint the Town Red 2023+
+Cardi B;n;us;h: WAP 2020+
+Psy;m;kr;p: Gangnam Style 2012!
+Britney Spears;n;us;p: ...Baby One More Time 1998!, Oops!... I Did It Again 2000!, Toxic 2003!, Womanizer 2008!, Gimme More 2007+, Circus 2008+
+Christina Aguilera;n;us;p: Beautiful 2002+, Genie in a Bottle 1999+, Hurt 2006+
+Spice Girls;y;gb;pw: Wannabe 1996!, Spice Up Your Life 1997!, 2 Become 1 1996+, Viva Forever 1998+, Stop 1997+
+Backstreet Boys;y;us;pb: Everybody (Backstreet's Back) 1997!, I Want It That Way 1999!, As Long as You Love Me 1997!, Quit Playing Games (with My Heart) 1996+
+NSYNC;y;us;pb: Bye Bye Bye 2000!
+Take That;y;gb;pb: Back for Good 1995+, Relight My Fire 1993+
+Westlife;y;ie;pb: My Love 2000+, Flying Without Wings 1999+, Uptown Girl 2001+
+One Direction;y;gb;pb: What Makes You Beautiful 2011!, Story of My Life 2013!, Best Song Ever 2013+, Drag Me Down 2015+, Night Changes 2014+
+BTS;y;kr;pb: Dynamite 2020!, Butter 2021!
+BLACKPINK;y;kr;pw: DDU-DU DDU-DU 2018+, How You Like That 2020+
+ROSÉ;n;kr;p: APT. 2024!
+HUNTR/X;y;us;pw: Golden 2025!
+Destiny's Child;y;us;pws: Survivor 2001+, Say My Name 1999+
+Pussycat Dolls;y;us;pw: Don't Cha 2005!
+The Bangles;y;us;pw: Eternal Flame 1988+, Walk Like an Egyptian 1986+
+t.A.T.u.;d;ru;pw: All the Things She Said 2002!
+Las Ketchup;y;es;pw: Aserejé (The Ketchup Song) 2002!
+Hanson;y;us;pb: MMMBop 1997+
+Rihanna;n;us;ps: Umbrella 2007!, Diamonds 2012!, We Found Love 2011!, Only Girl (In the World) 2010+, Don't Stop the Music 2007!, SOS 2006+, Work 2016+, Stay 2012+
+Beyoncé;n;us;ps: Single Ladies (Put a Ring on It) 2008!, Crazy in Love 2003!, Halo 2008!, If I Were a Boy 2008+, Texas Hold 'Em 2024+
+Lady Gaga;n;us;pt: Poker Face 2008!, Bad Romance 2009!, Just Dance 2008!, Alejandro 2009!, Paparazzi 2008!, Telephone 2009+, Born This Way 2011+, Shallow 2018!, Abracadabra 2025!, Die with a Smile 2024!
+Katy Perry;n;us;p: Firework 2010!, Roar 2013!, I Kissed a Girl 2008!, Hot n Cold 2008!, California Gurls 2010+, Teenage Dream 2010+, Dark Horse 2013+, Last Friday Night (T.G.I.F.) 2010+
+Taylor Swift;n;us;p: Shake It Off 2014!, Blank Space 2014!, Love Story 2008!, You Belong with Me 2008!, Anti-Hero 2022!, Cruel Summer 2019!, Bad Blood 2014+, We Are Never Ever Getting Back Together 2012+, The Fate of Ophelia 2025!
+Adele;n;gb;ps: Rolling in the Deep 2010!, Someone Like You 2011!, Hello 2015!, Skyfall 2012!, Set Fire to the Rain 2011!, Easy on Me 2021+
+Ed Sheeran;m;gb;p: Shape of You 2017!, Perfect 2017!, Thinking Out Loud 2014!, Galway Girl 2017+, Bad Habits 2021+, Photograph 2014+, Azizam 2025+
+Justin Bieber;m;ca;p: Baby 2010!, Sorry 2015!, Love Yourself 2015!, What Do You Mean? 2015!, Peaches 2021+
+Shawn Mendes;m;ca;p: Treat You Better 2016+, Stitches 2015+, Señorita 2019!
+The Weeknd;m;ca;ps: Blinding Lights 2019!, Starboy 2016!, Can't Feel My Face 2015+, Save Your Tears 2020!
+Billie Eilish;n;us;p: Bad Guy 2019!, Birds of a Feather 2024!, Ocean Eyes 2015!, Lovely 2018+, What Was I Made For? 2023+
+Olivia Rodrigo;n;us;pr: Drivers License 2021!, Good 4 U 2021!, Vampire 2023+
+Dua Lipa;n;gb;pt: New Rules 2017!, Don't Start Now 2019!, Levitating 2020!, One Kiss 2018+, Dance the Night 2023+
+Ariana Grande;n;us;ps: 7 Rings 2019!, Thank U, Next 2018!, Problem 2014+, Side to Side 2016+, Santa Tell Me 2014+
+Miley Cyrus;n;us;p: Wrecking Ball 2013!, Flowers 2023!, Party in the U.S.A. 2009!
+Selena Gomez;n;us;p: Come & Get It 2013+, Lose You to Love Me 2019+
+Sabrina Carpenter;n;us;p: Espresso 2024!, Please Please Please 2024!, Manchild 2025+
+Chappell Roan;n;us;p: Good Luck, Babe! 2024!, Pink Pony Club 2020+
+Harry Styles;m;gb;p: As It Was 2022!, Watermelon Sugar 2019!, Sign of the Times 2017+
+Benson Boone;m;us;p: Beautiful Things 2024!
+Teddy Swims;m;us;ps: Lose Control 2023!
+Alex Warren;m;us;p: Ordinary 2025!
+Hozier;m;ie;pr: Take Me to Church 2013!, Too Sweet 2024+
+Lola Young;n;gb;p: Messy 2024+
+Shaboozey;m;us;ch: A Bar Song (Tipsy) 2024!
+Lewis Capaldi;m;gb;p: Someone You Loved 2018!
+Sam Smith;m;gb;ps: Stay with Me 2014!, Unholy 2022+
+Coldplay;y;gb;rp: Viva la Vida 2008!, Yellow 2000!, Fix You 2005!, A Sky Full of Stars 2014!, The Scientist 2002!, Paradise 2011!, Clocks 2002+, Hymn for the Weekend 2015+, Something Just Like This 2017+
+U2;y;ie;r: With or Without You 1987!, One 1991!, Sunday Bloody Sunday 1983!, Beautiful Day 2000!, Where the Streets Have No Name 1987+, I Still Haven't Found What I'm Looking For 1987+, Vertigo 2004+
+Linkin Park;y;us;rkh: In the End 2000!, Numb 2003!, Crawling 2000+, What I've Done 2007+, The Emptiness Machine 2024+
+Green Day;y;us;ru: American Idiot 2004!, Boulevard of Broken Dreams 2004!, Basket Case 1994!, Wake Me Up When September Ends 2004!, 21 Guns 2009+
+The Offspring;y;us;ru: Pretty Fly (for a White Guy) 1998!, Self Esteem 1994+, The Kids Aren't Alright 1998+
+Blink-182;y;us;ru: All the Small Things 1999!, What's My Age Again? 1999+
+Avril Lavigne;n;ca;pr: Complicated 2002!, Sk8er Boi 2002!, Girlfriend 2007+
+Red Hot Chili Peppers;y;us;r: Californication 1999!, Under the Bridge 1991!, By the Way 2002+, Otherside 1999+, Can't Stop 2002+, Snow (Hey Oh) 2006+
+Foo Fighters;y;us;r: Everlong 1997+, Best of You 2005+, The Pretender 2007+
+Oasis;y;gb;r: Wonderwall 1995!, Don't Look Back in Anger 1995!
+Blur;y;gb;r: Song 2 1997+
+The Verve;y;gb;r: Bitter Sweet Symphony 1997+
+Radiohead;y;gb;r: Creep 1992!, Karma Police 1997+
+Muse;y;gb;r: Supermassive Black Hole 2006+, Uprising 2009+, Starlight 2006+
+Arctic Monkeys;y;gb;r: Do I Wanna Know? 2013!, I Wanna Be Yours 2013+
+The Killers;y;us;r: Mr. Brightside 2003!, Somebody Told Me 2004+, Human 2008+
+Kings of Leon;y;us;r: Sex on Fire 2008!, Use Somebody 2008+
+The White Stripes;d;us;r: Seven Nation Army 2003!
+Imagine Dragons;y;us;rp: Believer 2017!, Radioactive 2012!, Demons 2012!, Thunder 2017!
+Twenty One Pilots;d;us;rp: Stressed Out 2015+
+Maroon 5;y;us;pr: Moves Like Jagger 2011!, Sugar 2014!, This Love 2002+, Payphone 2012+, Memories 2019+
+OneRepublic;y;us;pr: Counting Stars 2013!, Apologize 2006!
+Train;y;us;pr: Hey, Soul Sister 2009!
+Nickelback;y;ca;r: How You Remind Me 2001!, Rockstar 2005!, Photograph 2005!, Far Away 2005+
+Evanescence;y;us;rk: Bring Me to Life 2003!, My Immortal 2003+
+Limp Bizkit;y;us;rkh: Rollin' (Air Raid Vehicle) 2000+, Break Stuff 1999+
+System of a Down;y;us;rk: Chop Suey! 2001!, Toxicity 2001!, B.Y.O.B. 2005+, Aerials 2001+
+Rage Against the Machine;y;us;rkh: Killing in the Name 1992!
+Slipknot;y;us;k: Duality 2004+, Psychosocial 2008+
+Marilyn Manson;m;us;rk: The Beautiful People 1996+
+Rammstein;y;de;rk: Du hast 1997!, Sonne 2001!, Engel 1997!, Deutschland 2019!, Ich will 2001+, Amerika 2004+
+Iron Maiden;y;gb;kH: The Trooper 1983!, Fear of the Dark 1992!, Run to the Hills 1982!, The Number of the Beast 1982!
+Black Sabbath;y;gb;kHr: Paranoid 1970!, Iron Man 1970!, War Pigs 1970+
+Ozzy Osbourne;m;gb;kHr: Crazy Train 1980+, No More Tears 1991+, Dreamer 2001+
+Motörhead;y;gb;kHr: Ace of Spades 1980!
+Judas Priest;y;gb;kH: Breaking the Law 1980!, Painkiller 1990+
+Deep Purple;y;gb;rH: Smoke on the Water 1972!, Child in Time 1970+, Black Night 1970+, Highway Star 1972+
+Rainbow;y;gb;rH: Since You Been Gone 1979+
+Dio;y;us;kH: Holy Diver 1983!
+Led Zeppelin;y;gb;rH: Stairway to Heaven 1971!, Whole Lotta Love 1969!, Immigrant Song 1970+, Black Dog 1971+
+Pink Floyd;y;gb;r: Another Brick in the Wall 1979!, Wish You Were Here 1975!, Money 1973+, Comfortably Numb 1979+
+KISS;y;us;rH: I Was Made for Lovin' You 1979!, Rock and Roll All Nite 1975!, Detroit Rock City 1976+
+Alice Cooper;m;us;rH: Poison 1989!, School's Out 1972!
+Aerosmith;y;us;rH: I Don't Want to Miss a Thing 1998!, Dream On 1973+, Crazy 1993+, Walk This Way 1975+
+Van Halen;y;us;rH: Jump 1983!
+Def Leppard;y;gb;rH: Pour Some Sugar on Me 1987+
+Whitesnake;y;gb;rH: Here I Go Again 1987!, Is This Love 1987+
+Scorpions;y;de;rH: Wind of Change 1990!, Rock You Like a Hurricane 1984!, Still Loving You 1984!
+Twisted Sister;y;us;rH: We're Not Gonna Take It 1984!, I Wanna Rock 1984+
+Mötley Crüe;y;us;rH: Kickstart My Heart 1989+, Girls, Girls, Girls 1987+
+Poison;y;us;rH: Every Rose Has Its Thorn 1988+
+Skid Row;y;us;rH: 18 and Life 1989+
+Extreme;y;us;rH: More Than Words 1990!
+Ramones;y;us;ru: Blitzkrieg Bop 1976!, Sheena Is a Punk Rocker 1977+, Pet Sematary 1989+
+Sex Pistols;y;gb;ru: Anarchy in the U.K. 1976!, God Save the Queen 1977!
+The Clash;y;gb;ru: Should I Stay or Should I Go 1982!, London Calling 1979!
+My Chemical Romance;y;us;ru: Welcome to the Black Parade 2006+
+Paramore;y;us;ru: Misery Business 2007+
+Sum 41;y;ca;ru: In Too Deep 2001+, Fat Lip 2001+
+The Cranberries;y;ie;r: Zombie 1994!, Linger 1993+
+Thin Lizzy;y;ie;rH: The Boys Are Back in Town 1976!, Whiskey in the Jar 1972!
+Sinéad O'Connor;n;ie;p: Nothing Compares 2 U 1990!
+Enya;n;ie;p: Only Time 2000!, Orinoco Flow 1988+
+Johnny Logan;m;ie;p: Hold Me Now 1987!, What's Another Year 1980+
+David Bowie;m;gb;rp: Heroes 1977!, Space Oddity 1969!, Let's Dance 1983!, Starman 1972+, Life on Mars? 1971+
+Elton John;m;gb;p: Your Song 1970!, Rocket Man 1972!, Candle in the Wind 1973!, I'm Still Standing 1983!, Can You Feel the Love Tonight 1994!, Crocodile Rock 1972+, Tiny Dancer 1971+, Cold Heart 2021+
+Robbie Williams;m;gb;p: Angels 1997!, Feel 2002!, Let Me Entertain You 1998!, Rock DJ 2000!
+George Michael;m;gb;ps: Careless Whisper 1984!, Faith 1987!
+Wham!;d;gb;p: Last Christmas 1984!, Wake Me Up Before You Go-Go 1984!
+Phil Collins;m;gb;p: In the Air Tonight 1981!, Another Day in Paradise 1989!
+The Police;y;gb;r: Every Breath You Take 1983!, Roxanne 1978!, Message in a Bottle 1979+
+Sting;m;gb;p: Englishman in New York 1987!, Fields of Gold 1993+
+Dire Straits;y;gb;r: Sultans of Swing 1978!, Money for Nothing 1985!, Brothers in Arms 1985!, Walk of Life 1985+
+Depeche Mode;y;gb;p: Enjoy the Silence 1990!, Personal Jesus 1989!, Just Can't Get Enough 1981+
+Pet Shop Boys;d;gb;pt: West End Girls 1984!, Go West 1993!, It's a Sin 1987!
+Eurythmics;d;gb;p: Sweet Dreams (Are Made of This) 1983!
+Culture Club;y;gb;p: Karma Chameleon 1983!, Do You Really Want to Hurt Me 1982+
+Soft Cell;d;gb;p: Tainted Love 1981!
+Frankie Goes to Hollywood;y;gb;p: Relax 1983!
+Rick Astley;m;gb;p: Never Gonna Give You Up 1987!, Together Forever 1987+
+Kylie Minogue;n;au;pt: Can't Get You Out of My Head 2001!, I Should Be So Lucky 1987!, Padam Padam 2023+
+Men at Work;y;au;pr: Down Under 1981!
+Midnight Oil;y;au;r: Beds Are Burning 1987+
+Natalie Imbruglia;n;au;p: Torn 1997!
+Savage Garden;d;au;p: Truly Madly Deeply 1997!
+Olivia Newton-John;n;au;p: Physical 1981!, Xanadu 1980+
+Sia;n;au;p: Chandelier 2014!, Cheap Thrills 2016!, Snowman 2017+
+Gotye;m;au;p: Somebody That I Used to Know 2011!
+Tones and I;n;au;p: Dance Monkey 2019!
+Bee Gees;y;au;pd: Stayin' Alive 1977!, How Deep Is Your Love 1977!, Night Fever 1977+
+Céline Dion;n;ca;p: My Heart Will Go On 1997!, The Power of Love 1993!, It's All Coming Back to Me Now 1996+, Because You Loved Me 1996+, All by Myself 1996+
+Shania Twain;n;ca;cp: Man! I Feel Like a Woman! 1997!, That Don't Impress Me Much 1997!, You're Still the One 1997+
+Bryan Adams;m;ca;rp: Summer of '69 1984!, (Everything I Do) I Do It for You 1991!, Heaven 1984+
+Alanis Morissette;n;ca;pr: Ironic 1995!
+Nelly Furtado;n;ca;p: I'm Like a Bird 2000!, Maneater 2006!
+Leonard Cohen;m;ca;p: Hallelujah 1984!, Suzanne 1967+
+Neil Young;m;ca;r: Heart of Gold 1972!, Rockin' in the Free World 1989!
+Carly Rae Jepsen;n;ca;p: Call Me Maybe 2011!
+Steppenwolf;y;ca;rH: Born to Be Wild 1968!
+K'naan;m;ca;hp: Wavin' Flag 2009!
+Whitney Houston;n;us;ps: I Will Always Love You 1992!, I Wanna Dance with Somebody 1987!, How Will I Know 1985+, Greatest Love of All 1985+
+Mariah Carey;n;us;ps: All I Want for Christmas Is You 1994!, Hero 1993+, Without You 1993+
+Tina Turner;n;us;prs: The Best 1989!, What's Love Got to Do with It 1984!, Private Dancer 1984+, Proud Mary 1971+
+Cher;n;us;pt: Believe 1998!, Strong Enough 1998+, If I Could Turn Back Time 1989+
+Cyndi Lauper;n;us;p: Girls Just Want to Have Fun 1983!, Time After Time 1983!, True Colors 1986+
+Bonnie Tyler;n;gb;pr: Total Eclipse of the Heart 1983!, Holding Out for a Hero 1984!, It's a Heartache 1977+
+Kim Wilde;n;gb;p: Kids in America 1981!
+Sandra;n;de;p: Maria Magdalena 1985!
+Samantha Fox;n;gb;p: Touch Me (I Want Your Body) 1986!
+Modern Talking;d;de;pt: You're My Heart, You're My Soul 1984!, Cheri Cheri Lady 1985!, Brother Louie 1986!
+Boney M.;y;de;pd: Daddy Cool 1976!, Rasputin 1978!, Rivers of Babylon 1978!, Ma Baker 1977!, Sunny 1976+
+Alphaville;y;de;p: Forever Young 1984!, Big in Japan 1984!
+Nena;n;de;p: 99 Luftballons 1983!
+Falco;m;at;ph: Rock Me Amadeus 1985!, Der Kommissar 1981+
+Scooter;y;de;t: How Much Is the Fish? 1998!, Hyper Hyper 1994!, Maria (I Like It Loud) 2003+
+Culture Beat;y;de;t: Mr. Vain 1993!
+Snap!;y;de;t: Rhythm Is a Dancer 1992!, The Power 1990+
+La Bouche;y;de;t: Be My Lover 1995!
+Mr. President;y;de;t: Coco Jamboo 1996!
+Haddaway;m;de;t: What Is Love 1993!
+Lou Bega;m;de;p: Mambo No. 5 (A Little Bit of...) 1999!
+Cascada;y;de;t: Everytime We Touch 2005!, Evacuate the Dancefloor 2009+
+Tokio Hotel;y;de;pr: Durch den Monsun 2005+
+Lena;n;de;p: Satellite 2010+
+Helene Fischer;n;de;p: Atemlos durch die Nacht 2013!
+Gloria Gaynor;n;us;ds: I Will Survive 1978!
+Donna Summer;n;us;ds: Hot Stuff 1979!, I Feel Love 1977+
+Village People;y;us;d: Y.M.C.A. 1978!, In the Navy 1979!, Macho Man 1978+
+Earth, Wind & Fire;y;us;ds: September 1978!, Boogie Wonderland 1979+
+Chic;y;us;ds: Le Freak 1978+
+Kool & the Gang;y;us;ds: Celebration 1980!
+Sister Sledge;y;us;ds: We Are Family 1979!
+Lipps Inc.;y;us;d: Funkytown 1979!
+Patrick Hernandez;m;fr;d: Born to Be Alive 1978!
+Carl Douglas;m;gb;d: Kung Fu Fighting 1974!
+The Weather Girls;d;us;ds: It's Raining Men 1982!
+Baccara;d;es;pd: Yes Sir, I Can Boogie 1977!
+Ottawan;d;fr;d: D.I.S.C.O. 1979!, Hands Up (Give Me Your Heart) 1981+
+Blondie;y;us;rp: Heart of Glass 1978!, Call Me 1980!
+Jackson 5;y;us;sbp: ABC 1970!, I Want You Back 1969+
+Stevie Wonder;m;us;s: Superstition 1972!, I Just Called to Say I Love You 1984!, Isn't She Lovely 1976+
+Aretha Franklin;n;us;s: Respect 1967!
+James Brown;m;us;s: I Got You (I Feel Good) 1965!, Get Up (I Feel Like Being a) Sex Machine 1970+
+Ray Charles;m;us;s: Hit the Road Jack 1961!, Georgia on My Mind 1960+
+Otis Redding;m;us;s: (Sittin' On) The Dock of the Bay 1968!
+Bill Withers;m;us;s: Ain't No Sunshine 1971!, Lovely Day 1977+
+Lionel Richie;m;us;ps: Hello 1984!, All Night Long (All Night) 1983!
+Prince;m;us;psr: Purple Rain 1984!, Kiss 1986!, When Doves Cry 1984+
+Amy Winehouse;n;gb;ps: Rehab 2006!, Back to Black 2006!, Valerie 2007+
+Alicia Keys;n;us;ps: Fallin' 2001+, No One 2007+, Girl on Fire 2012+
+Bruno Mars;m;us;ps: Just the Way You Are 2010!, Uptown Funk 2014!, Locked Out of Heaven 2012!, Grenade 2010!
+John Legend;m;us;ps: All of Me 2013!
+Pharrell Williams;m;us;ps: Happy 2013!
+Justin Timberlake;m;us;ps: Cry Me a River 2002+, SexyBack 2006+, Can't Stop the Feeling! 2016!
+Jennifer Lopez;n;us;p: On the Floor 2011!, Let's Get Loud 1999+
+Shakira;n;co;p: Hips Don't Lie 2005!, Waka Waka (This Time for Africa) 2010!, Whenever, Wherever 2001!, Dai Dai 2026+
+Pink;n;us;pr: Get the Party Started 2001!, So What 2008!, Try 2012+, Just Give Me a Reason 2012+
+Gwen Stefani;n;us;p: Hollaback Girl 2004+
+No Doubt;y;us;rp: Don't Speak 1995!
+Kesha;n;us;p: TiK ToK 2009!
+Lana Del Rey;n;us;p: Summertime Sadness 2012!, Video Games 2011+
+Lorde;n;nz;p: Royals 2013!
+Ellie Goulding;n;gb;p: Love Me Like You Do 2015+, Burn 2013+
+Jessie J;n;gb;p: Price Tag 2011!
+Clean Bandit;y;gb;pt: Rather Be 2014+, Rockabye 2016+
+Calvin Harris;m;gb;t: Summer 2014!, This Is What You Came For 2016!, Feel So Close 2011+
+David Guetta;m;fr;t: Titanium 2011!, When Love Takes Over 2009!, Sexy Bitch 2009+, Memories 2009+, I'm Good (Blue) 2022+
+Daft Punk;d;fr;t: One More Time 2000!, Get Lucky 2013!, Around the World 1997!, Harder, Better, Faster, Stronger 2001!
+DJ Snake;m;fr;t: Lean On 2015!
+Gala;n;it;t: Freed from Desire 1996!
+Eiffel 65;y;it;t: Blue (Da Ba Dee) 1998!
+Gigi D'Agostino;m;it;t: L'amour toujours 1999!
+Corona;y;it;t: The Rhythm of the Night 1993!
+Baltimora;y;it;pt: Tarzan Boy 1985!
+Laura Branigan;n;us;pt: Self Control 1984!, Gloria 1982!
+Eros Ramazzotti;m;it;p: Più bella cosa 1996+, Se bastasse una canzone 1990!
+Umberto Tozzi;m;it;p: Ti amo 1977!, Gloria 1979!
+Ricchi e Poveri;y;it;p: Sarà perché ti amo 1981!
+Al Bano & Romina Power;d;it;p: Felicità 1982!
+Toto Cutugno;m;it;p: L'italiano 1983!
+Domenico Modugno;m;it;p: Volare 1958!
+Andrea Bocelli;m;it;p: Con te partirò 1995!
+Måneskin;y;it;r: Zitti e buoni 2021!, I Wanna Be Your Slave 2021!, Beggin' 2017!
+Édith Piaf;n;fr;p: Non, je ne regrette rien 1960!, La vie en rose 1947!
+Vanessa Paradis;n;fr;p: Joe le taxi 1987!
+Desireless;n;fr;p: Voyage, voyage 1986!
+Joe Dassin;m;fr;p: Les Champs-Élysées 1969!
+Alizée;n;fr;p: Moi... Lolita 2000+
+Stromae;m;be;pt: Alors on danse 2009!, Papaoutai 2013+
+Bob Marley;m;jm;g: No Woman, No Cry 1974!, One Love 1977!, Three Little Birds 1977!, Is This Love 1978!, Could You Be Loved 1980!, Buffalo Soldier 1983+
+UB40;y;gb;gp: Red Red Wine 1983!, Kingston Town 1989+
+Inner Circle;y;jm;g: Sweat (A La La La La Long) 1992!, Bad Boys 1987+
+Shaggy;m;jm;g: It Wasn't Me 2000+, Boombastic 1995+
+Sean Paul;m;jm;gh: Temperature 2005+, Get Busy 2003+
+Magic!;y;ca;pg: Rude 2013!
+Bobby McFerrin;m;us;p: Don't Worry, Be Happy 1988!
+Laid Back;d;dk;gp: Sunshine Reggae 1982!
+Madness;y;gb;gp: Our House 1982!
+Johnny Cash;m;us;c: Ring of Fire 1963!, Hurt 2002!, I Walk the Line 1956!
+Dolly Parton;n;us;c: Jolene 1973!, 9 to 5 1980!
+Kenny Rogers;m;us;c: The Gambler 1978!, Lucille 1976+
+John Denver;m;us;c: Take Me Home, Country Roads 1971!
+Billy Ray Cyrus;m;us;c: Achy Breaky Heart 1992!
+Hank Williams;m;us;c: Jambalaya (On the Bayou) 1952!
+Creedence Clearwater Revival;y;us;r: Bad Moon Rising 1969!, Proud Mary 1969!, Have You Ever Seen the Rain? 1971!, Fortunate Son 1969!
+Eagles;y;us;r: Hotel California 1976!
+Lynyrd Skynyrd;y;us;rH: Sweet Home Alabama 1974!, Free Bird 1973+
+ZZ Top;y;us;rH: La Grange 1973+, Gimme All Your Lovin' 1983+, Sharp Dressed Man 1983+
+Bruce Springsteen;m;us;r: Born in the U.S.A. 1984!, Born to Run 1975!, Dancing in the Dark 1984!, Streets of Philadelphia 1994+, The River 1980+
+Bob Dylan;m;us;r: Blowin' in the Wind 1963!, Like a Rolling Stone 1965!, Knockin' on Heaven's Door 1973!
+Simon & Garfunkel;d;us;p: The Sound of Silence 1964!, Mrs. Robinson 1968!, Bridge over Troubled Water 1970!, El Condor Pasa (If I Could) 1970+
+The Beach Boys;y;us;pr: Good Vibrations 1966!, Surfin' U.S.A. 1963!, Kokomo 1988+, Barbara Ann 1965+
+The Doors;y;us;r: Light My Fire 1967!, Riders on the Storm 1971+
+Jimi Hendrix;m;us;rH: Purple Haze 1967!, Hey Joe 1966!
+Janis Joplin;n;us;r: Piece of My Heart 1968+, Mercedes Benz 1971+
+The Who;y;gb;r: My Generation 1965!
+The Kinks;y;gb;r: You Really Got Me 1964!, Lola 1970!
+The Animals;y;gb;r: The House of the Rising Sun 1964!
+Eric Clapton;m;gb;r: Tears in Heaven 1991!, Layla 1970!, Wonderful Tonight 1977+, Cocaine 1977+
+Fleetwood Mac;y;gb;rp: Dreams 1977!, Go Your Own Way 1976!, Everywhere 1987+
+Status Quo;y;gb;r: Rockin' All Over the World 1977!, In the Army Now 1986!
+Smokie;y;gb;rp: Living Next Door to Alice 1976!, Lay Back in the Arms of Someone 1977+
+Slade;y;gb;r: Merry Xmas Everybody 1973+, Far Far Away 1974+
+Sweet;y;gb;rH: The Ballroom Blitz 1973+, Fox on the Run 1975+
+Suzi Quatro;n;us;rH: Can the Can 1973+, 48 Crash 1973+, Stumblin' In 1978+
+Uriah Heep;y;gb;rH: Lady in Black 1971!
+Electric Light Orchestra;y;gb;rp: Mr. Blue Sky 1977!, Don't Bring Me Down 1979+
+Toto;y;us;rp: Africa 1982!, Hold the Line 1978!, Rosanna 1982+
+Foreigner;y;us;rH: I Want to Know What Love Is 1984!, Cold as Ice 1977+
+Journey;y;us;rH: Don't Stop Believin' 1981!
+Survivor;y;us;r: Eye of the Tiger 1982!, Burning Heart 1985+
+Billy Idol;m;gb;r: White Wedding 1982+, Rebel Yell 1983+
+Joan Jett;n;us;rH: I Love Rock 'n' Roll 1981!
+John Lennon;m;gb;pr: Imagine 1971!, Happy Xmas (War Is Over) 1971+
+Paul McCartney;m;gb;pr: Live and Let Die 1973+, Mull of Kintyre 1977+
+Rod Stewart;m;gb;rp: Sailing 1975!, Da Ya Think I'm Sexy? 1978+, Maggie May 1971+
+Joe Cocker;m;gb;r: You Can Leave Your Hat On 1986!, Unchain My Heart 1987+, With a Little Help from My Friends 1968+
+Tom Jones;m;gb;p: Delilah 1968!, Sex Bomb 1999!, It's Not Unusual 1965+, Green, Green Grass of Home 1966+
+Cliff Richard;m;gb;p: Summer Holiday 1963!, Congratulations 1968!, Living Doll 1959+
+Nancy Sinatra;n;us;p: These Boots Are Made for Walkin' 1965!, Bang Bang (My Baby Shot Me Down) 1966+
+Frank Sinatra;m;us;p: My Way 1969!, New York, New York 1980!, Strangers in the Night 1966!, Fly Me to the Moon 1964!
+Louis Armstrong;m;us;s: What a Wonderful World 1967!, Hello, Dolly! 1964+
+Chuck Berry;m;us;r: Johnny B. Goode 1958!, Roll Over Beethoven 1956+
+Little Richard;m;us;r: Tutti Frutti 1955!, Long Tall Sally 1956+
+Jerry Lee Lewis;m;us;r: Great Balls of Fire 1957!
+Bill Haley & His Comets;y;us;r: Rock Around the Clock 1954!, See You Later, Alligator 1955+
+Roy Orbison;m;us;rp: Oh, Pretty Woman 1964!, Only the Lonely 1960+
+Ritchie Valens;m;us;r: La Bamba 1958!
+Ben E. King;m;us;s: Stand by Me 1961!
+Chubby Checker;m;us;p: The Twist 1960+, Let's Twist Again 1961!
+Percy Sledge;m;us;s: When a Man Loves a Woman 1966!
+Neil Diamond;m;us;p: Sweet Caroline 1969!
+Barry Manilow;m;us;p: Copacabana (At the Copa) 1978!
+Billy Joel;m;us;p: Piano Man 1973!, Uptown Girl 1983!, We Didn't Start the Fire 1989+
+Don McLean;m;us;p: American Pie 1971!, Vincent 1971+
+Bette Midler;n;us;p: The Rose 1979+, Wind Beneath My Wings 1988+
+Meat Loaf;m;us;rH: I'd Do Anything for Love (But I Won't Do That) 1993!, Bat Out of Hell 1977+
+R.E.M.;y;us;r: Losing My Religion 1991!, Everybody Hurts 1992!
+The Cure;y;gb;r: Friday I'm in Love 1992!, Boys Don't Cry 1979!
+New Order;y;gb;pt: Blue Monday 1983!
+Simple Minds;y;gb;rp: Don't You (Forget About Me) 1985!
+Tears for Fears;y;gb;p: Shout 1984!, Everybody Wants to Rule the World 1985!, Mad World 1982+
+Kate Bush;n;gb;p: Wuthering Heights 1978!, Running Up That Hill 1985!
+Mike Oldfield;m;gb;p: Moonlight Shadow 1983!
+Chris Rea;m;gb;r: Driving Home for Christmas 1986!, The Road to Hell 1989+
+Chris de Burgh;m;ie;p: The Lady in Red 1986!
+Seal;m;gb;ps: Kiss from a Rose 1994+
+The Prodigy;y;gb;t: Firestarter 1996!, Breathe 1996+
+Faithless;y;gb;t: Insomnia 1995!
+Gorillaz;y;gb;hp: Feel Good Inc. 2005!, Clint Eastwood 2001+
+2 Unlimited;d;nl;t: No Limit 1993!, Get Ready for This 1991+
+Vengaboys;y;nl;t: Boom, Boom, Boom, Boom!! 1998!, We're Going to Ibiza! 1999!, We Like to Party! (The Vengabus) 1998+
+Alice Deejay;y;nl;t: Better Off Alone 1999!
+Tiësto;m;nl;t: Adagio for Strings 2004+
+Martin Garrix;m;nl;t: Animals 2013!
+Passenger;m;gb;p: Let Her Go 2012!
+James Blunt;m;gb;p: You're Beautiful 2005!, Goodbye My Lover 2004+
+George Ezra;m;gb;p: Budapest 2013+, Shotgun 2018!
+Keane;y;gb;p: Somewhere Only We Know 2004+
+Santana;y;us;r: Smooth 1999!, Black Magic Woman 1970+
+4 Non Blondes;y;us;r: What's Up? 1993!
+Tom Petty;m;us;r: Free Fallin' 1989+
+Chris Isaak;m;us;rp: Wicked Game 1989!
+Robert Palmer;m;gb;pr: Addicted to Love 1985+
+Ricky Martin;m;pr;p: Livin' la Vida Loca 1999!
+Enrique Iglesias;m;es;p: Hero 2001!, Bailando 2014!
+Los del Río;d;es;p: Macarena 1993!
+Luis Fonsi;m;pr;p: Despacito 2017!
+Daddy Yankee;m;pr;hp: Gasolina 2004!
+Don Omar;m;pr;hp: Danza Kuduro 2010!
+Kaoma;y;fr;p: Lambada 1989!
+O-Zone;y;md;pt: Dragostea din tei 2003!
+Helena Paparizou;n;gr;p: My Number One 2005+
+Ruslana;n;ua;p: Wild Dances 2004!
+Verka Serduchka;m;ua;p: Dancing Lasha Tumbai 2007!
+Conchita Wurst;m;at;p: Rise Like a Phoenix 2014!
+Netta;n;il;p: Toy 2018!
+Baby Lasagna;m;hr;p: Rim Tim Tagi Dim 2024!
+Joost Klein;m;nl;pt: Europapa 2024!
+Tommy Cash;m;ee;hp: Espresso macchiato 2025!
+Katrina and the Waves;y;gb;pr: Walking on Sunshine 1983!
+USA for Africa;y;us;p: We Are the World 1985!
+Band Aid;y;gb;p: Do They Know It's Christmas? 1984+
+Ray Parker Jr.;m;us;p: Ghostbusters 1984!
+Bill Medley & Jennifer Warnes;d;us;p: (I've Had) The Time of My Life 1987!
+Irene Cara;n;us;pd: Flashdance... What a Feeling 1983!, Fame 1980+
+Kenny Loggins;m;us;pr: Footloose 1984!, Danger Zone 1986!
+Berlin;y;us;p: Take My Breath Away 1986!
+Huey Lewis and the News;y;us;rp: The Power of Love 1985!
+John Travolta & Olivia Newton-John;d;us;p: You're the One That I Want 1978!, Summer Nights 1978!
+Right Said Fred;y;gb;p: I'm Too Sexy 1991!
+Scatman John;m;us;t: Scatman (Ski-Ba-Bop-Ba-Dop-Bop) 1994!
+Baha Men;y;bs;pt: Who Let the Dogs Out 2000!
+Bloodhound Gang;y;us;rh: The Bad Touch 1999!
+Technotronic;y;be;t: Pump Up the Jam 1989!
+Reel 2 Real;d;us;t: I Like to Move It 1993!
+DJ BoBo;m;ch;t: Chihuahua 2002+

@@ -163,7 +163,7 @@ valilla("suomalainen-artisti", "Chisu", 10, 60);
 valilla("suomalainen-artisti", "Mikko Björk", 95, 100);
 valilla("ulkomainen-yhtye", "Oasis", 40, 74);
 valilla("ulkomainen-yhtye", "One Direction", 25, 60);
-valilla("reggae-artisti", "Jukka Poika", 25, 74);
+valilla("reggae-artisti", "Jukka Poika", 10, 30);
 valilla("biisit-abba", "Super Trouper", 25, 55);
 valilla("ulkomainen-miesartisti", "Michael Bublé", 50, 94);
 valilla("suomalainen-miesartisti", "Toni Wirtanen", 50, 94);

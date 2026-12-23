@@ -259,6 +259,19 @@
   "maat-islantilainen-artisti",
   "maat-jamaikalainen-artisti",
   "maat-norjalainen-yhtye",
+  "r8-artisti-luonto",
+  "r8-artisti-u",
+  "r8-artisti-z",
+  "r8-duetto-suomi",
+  "r8-etunimi-suomi",
+  "r8-etunimi-ulkomaat",
+  "r8-kuollut-2000",
+  "r8-kuollut-suomi-mies",
+  "r8-listaykkonen-suomi",
+  "r8-listaykkonen-ulko",
+  "r8-sana-musiikkiharrastus",
+  "r8-sukunimi-suomi",
+  "r8-tv-tunnari",
   "sanat-adjektiivi",
   "sanat-bandin-perustaminen",
   "sanat-disko",
@@ -390,6 +403,19 @@
   },
   "suomi-ykkossinglet": {
    "Justin Timberlake": 50
+  }
+ },
+ "tagi_pois": {
+  "levyt-albumit": {
+   "Heinola 10": [
+    "metalli"
+   ],
+   "Kolme": [
+    "metalli"
+   ],
+   "Aivan kuin kaikki muutkin": [
+    "metalli"
+   ]
   }
  }
 }

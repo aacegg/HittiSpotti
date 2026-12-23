@@ -74,6 +74,7 @@ vaita("kärjen vastaukset tunnistetaan omalla nimellään", puuttuu.length <= ka
 // 3. Päivän kysymykset
 const sarjat = Array.from({ length: 400 }, (_, i) => H.paivanKysymykset(kaikki, lisaa("2026-12-22", i)).map((k) => k.id));
 vaita(`joka päivä ${H.PAIVASSA} eri kysymystä`, sarjat.every((s) => s.length === H.PAIVASSA && new Set(s).size === s.length));
+vaita("päivässä ei kahta kysymystä samasta listasta", sarjat.every((s) => new Set(s.map((id) => kaikki.find((k) => k.id === id).l)).size === s.length));
 vaita("sama päivä antaa saman sarjan", JSON.stringify(H.paivanKysymykset(kaikki, "2027-03-01").map((k) => k.id))
   === JSON.stringify(H.paivanKysymykset([...kaikki].reverse(), "2027-03-01").map((k) => k.id)));
 let lyhin = Infinity;

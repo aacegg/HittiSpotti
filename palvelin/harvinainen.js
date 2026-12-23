@@ -20,8 +20,10 @@
  */
 
 /* Päivän seitsemän kysymystä tulevat näistä paikoista, yksi kustakin. */
+// Kysymyksen p kertoo aiheen (tilastoja ja ylläpitoa varten), päivän
+// valinta ei käytä sitä: ei kategorioita.
 export const PAIKAT = ["suomi", "maailma", "biisit", "lajit", "klassinen", "tapahtumat", "kirjain"];
-export const PAIVASSA = PAIKAT.length;
+export const PAIVASSA = 7;
 export const K = 30;
 const ALKU = Date.UTC(2026, 11, 22);   // päivä 0
 
@@ -82,44 +84,37 @@ export function paivaKelpaa(p, nyt = Date.now()) {
   return ero > -2 * 86400000 && ero < 86400000;
 }
 
-/* Päivän kysymykset: jokaiselta seitsemältä paikalta yksi. Paikan
- * kysymykset ovat kiinteässä sekoitetussa järjestyksessä ja vaihtuvat
- * päivittäin, joten sama kysymys tulee uudestaan vasta kun paikan kaikki
- * muut on nähty.
- *
- * Kun paikan kysymyksillä on tunnettuussija r (biisit: artistin sija),
- * paikka jakautuu kahteen joukkoon: TUNNETUT ensimmäistä sijaa ja muut.
- * Kolmena päivänä neljästä kysymys tulee tunnettujen joukosta, joten
- * "Nimeä Queenin biisi" tulee useammin kuin harvinaisen artistin. */
-const TUNNETUT = 150;
-const joukosta = (lista, siemen, n) => {
-  const jarj = sekoita(lista.map((k) => k.id).sort(), hashString(siemen));
-  return jarj[((n % jarj.length) + jarj.length) % jarj.length];
-};
-const muidenPaiva = (p, paiva) => hashString(`harvinaisin:${p}:${paiva}`) % 4 === 0;
+/* Päivän kysymykset ilman kategorioita. Koko pankki sekoitetaan kerran
+ * kiinteään järjestykseen ja jaetaan seitsemän kysymyksen päiväpaketteihin,
+ * joten kysymys toistuu vasta kun koko pankki on käyty läpi. Järjestystä
+ * korjataan niin, ettei samassa paketissa ole kahta kysymystä samasta
+ * vastauslistasta (esim. kaksi suomalaisten artistien kirjainkysymystä). */
+const jarjestysMuisti = new WeakMap();
+function pankinJarjestys(kysymykset) {
+  if (jarjestysMuisti.has(kysymykset)) return jarjestysMuisti.get(kysymykset);
+  const ids = sekoita(kysymykset.map((k) => k.id).sort(), hashString("levyjahti:kaikki"));
+  const lista = new Map(kysymykset.map((k) => [k.id, k.l]));
+  for (let alku = 0; alku + PAIVASSA <= ids.length; alku += PAIVASSA) {
+    const kaytetyt = new Set();
+    for (let i = alku; i < alku + PAIVASSA; i++) {
+      if (!kaytetyt.has(lista.get(ids[i]))) { kaytetyt.add(lista.get(ids[i])); continue; }
+      // Vaihda myöhempään kysymykseen, jonka lista ei vielä ole tässä paketissa.
+      for (let j = alku + PAIVASSA; j < ids.length; j++) {
+        if (!kaytetyt.has(lista.get(ids[j]))) { [ids[i], ids[j]] = [ids[j], ids[i]]; break; }
+      }
+      kaytetyt.add(lista.get(ids[i]));
+    }
+  }
+  jarjestysMuisti.set(kysymykset, ids);
+  return ids;
+}
 
 export function paivanKysymykset(kysymykset, pvm) {
-  const paiva = paivaNumero(pvm);
-  const out = [];
-  for (const p of PAIKAT) {
-    const omat = kysymykset.filter((k) => k.p === p);
-    if (!omat.length) continue;
-    let id;
-    if (omat.some((k) => k.r !== undefined)) {
-      const sija = (k) => (k.r === undefined ? Infinity : k.r);
-      const jarj = [...omat].sort((a, b) => sija(a) - sija(b) || (a.id < b.id ? -1 : 1));
-      const tunnetut = jarj.slice(0, TUNNETUT), muut = jarj.slice(TUNNETUT);
-      const muille = muut.length && muidenPaiva(p, paiva);
-      // Monesko kerta tämä joukko vuorossa: lasketaan päivät alusta.
-      let n = 0;
-      for (let d = 0; d < paiva; d++) if (Boolean(muut.length && muidenPaiva(p, d)) === Boolean(muille)) n++;
-      id = joukosta(muille ? muut : tunnetut, `harvinaisin:${p}:${muille ? "muut" : "tunnetut"}`, n);
-    } else {
-      id = joukosta(omat, `harvinaisin:${p}`, paiva);
-    }
-    out.push(omat.find((k) => k.id === id));
-  }
-  return out;
+  const ids = pankinJarjestys(kysymykset);
+  const paketteja = Math.max(1, Math.floor(ids.length / PAIVASSA));
+  const n = ((paivaNumero(pvm) % paketteja) + paketteja) % paketteja;
+  const kaikki = new Map(kysymykset.map((k) => [k.id, k]));
+  return ids.slice(n * PAIVASSA, n * PAIVASSA + PAIVASSA).map((id) => kaikki.get(id));
 }
 
 /* Editointietäisyys (vierekkäinen vaihto lasketaan yhdeksi virheeksi). */

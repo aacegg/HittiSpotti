@@ -419,14 +419,19 @@ basshunter scorpions modern-talking slipknot daft-punk-pharrell-williams-j arcti
 bad-bunny charli-xcx teddy-swims chris-brown kanye-west""".split())
 ALBUMIT_TUTUT = ("Queenin", "The Beatlesin", "Metallican", "ABBA:n", "Madonnan", "Eppu Normaalin", "J. Karjalaisen",
                  "Popedan", "Leevi and the Leavingsin", "Nightwishin", "Apulannan", "Cheekin", "HIMin")
+# Helppouden mukaan kerätyt keruut (laulut, biisinimet, arki, tutut artistit)
+# menevät sellaisinaan; niiden agentit ohjeistettiin tekemään vain helppoja.
+HELPOT = ("laulut-", "nimet-", "arki-", "tutut-")
 def tuttu_biisi(q):
+    if q["id"].startswith(HELPOT):
+        return True
     if "albumi" in q["k"]:
         return any(f"Nimeä {n} " in q["k"] for n in ALBUMIT_TUTUT)
     if q["l"].startswith("bm-"):
         return q["l"][3:] in TUTUT_ULKOMAISET and ("albumi" not in q["k"] or q.get("r", 9999) <= 60)
     r = q.get("r", 9999)
     return r <= 120
-K[:] = [q for q in K if (tuttu_biisi(q) if q["p"] == "biisit" else bool(SALLITUT_RE.search(q["k"])))]
+K[:] = [q for q in K if q["id"].startswith(HELPOT) or (tuttu_biisi(q) if q["p"] == "biisit" else bool(SALLITUT_RE.search(q["k"])))]
 # Sama artisti sekä "albumi" että "studioalbumi": vain jälkimmäinen.
 _studio = {q["k"].replace(" studioalbumi", " albumi") for q in K if q["k"].endswith(" studioalbumi")}
 K[:] = [q for q in K if not (q["k"].endswith(" albumi") and q["k"] in _studio)]

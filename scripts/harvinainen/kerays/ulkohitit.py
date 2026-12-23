@@ -5,7 +5,7 @@
 Lähteet: en.wikipedian diskografia-artikkelit (singlet, listabiisit) ja
 Wikidata (singlet ja laulut; suosio = kieliversioiden määrä). Kärki (12) on
 käsin järjestetty (ulkohitit_karki.txt).
-Tulos: data/korjaukset/biisit3.json
+Tulos: data/korjaukset/q-biisit3.json
 """
 import hashlib, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
@@ -15,12 +15,16 @@ sys.path.insert(0, str(HAK))
 import wd
 
 TILA = Path(sys.argv[1])
-ULOS = HAK / "data" / "korjaukset" / "biisit3.json"
+ULOS = HAK / "data" / "korjaukset" / "q-biisit3.json"
 
 def nrm(s):
-    s = unicodedata.normalize("NFD", s.lower().replace("’", "'").replace("&", " and "))
-    s = "".join(c for c in s if unicodedata.category(c) != "Mn").replace("'", "")
-    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+    """Sama vertailu kuin pelin tunnistuksessa: & = and = 'n' = ja."""
+    s = unicodedata.normalize("NFD", s.lower())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    s = re.sub(r"['’‘`´]n['’‘`´]", " n ", s)
+    s = re.sub(r"['’‘`´]", "", s).replace("&", " ja ")
+    sanat = re.sub(r"[^a-z0-9]+", " ", s).split()
+    return " ".join("ja" if x in ("and", "n") else "pt" if x == "part" else x for x in sanat)
 
 def avaimet(t):
     """Vertailuavaimet: koko nimi, ilman sulkeita ja ilman viivaosaa."""
@@ -81,7 +85,9 @@ def singlet(teksti):
         m = re.match(r"^[|!].*?\b((?:19|20)\d\d)\s*$", r)
         if m and len(r) < 60:
             vuosi = int(m.group(1))
-        if r.startswith("!") and not re.search(r"scope\s*=\s*\"?col", r):
+        if r.startswith("!"):
+            if re.search(r"scope\s*=\s*\"?col", r):
+                continue
             r = re.sub(r"[\w-]+\s*=\s*\"[^\"]*\"", "", r)
         if r.startswith("!") and '"' in r:
             solu = re.sub(r"^!\s*(scope\s*=\s*\"?row\"?)?[^\[\"{|]*\|?\s*", "", r)
@@ -90,7 +96,7 @@ def singlet(teksti):
             m = re.search(r'"([^"]+)"', solu)
             if m:
                 n = m.group(1).replace("''", "").strip()
-                if 1 < len(n) < 80 and not re.search(r"[\[\]{}|=<]", n):
+                if 1 < len(n) < 80 and not re.fullmatch(r"\d{1,3}|col|.*(width|font-size).*", n) and not re.search(r"[\[\]{}|=<]", n):
                     out.append((n, vuosi))
     return out
 

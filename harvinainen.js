@@ -85,7 +85,7 @@
       const osui = levyt.some((l) => l.t === x.t);
       return `<div class="h-hyllytaso h-t${x.t}${osui ? " h-osui" : ""}" style="--o:1"><div class="h-selat">${selat}</div><span class="h-hyllynimi">${x.nimi}</span></div>`;
     }).join("") + levyt.map((l) => `<div class="h-kansi h-t${l.t}${l.pieni ? " h-pieni" : ""}" style="--x:${l.x};--ti:${tasot.findIndex((x) => x.t === l.t)}">
-        <i class="h-vinyyli"></i><div class="h-kansipaperi"><span>${esc(l.yla)}</span><b>${esc(l.nimi)}</b></div>${l.pieni ? "" : `<span class="h-tarra">+0</span>`}</div>`).join("");
+        <i class="h-vinyyli"></i><div class="h-kansipaperi">${l.yla ? `<span>${esc(l.yla)}</span>` : ""}<b>${esc(l.nimi)}</b></div>${l.pieni ? "" : `<span class="h-tarra">+0</span>`}</div>`).join("");
   }
 
   /* Pudottaa kannet tasoilleen: alku hyllyn yläpuolelta, perillä heilahdus. */
@@ -93,6 +93,16 @@
     requestAnimationFrame(() => requestAnimationFrame(() => {
       for (const k of sailio.querySelectorAll(".h-kansi")) k.classList.add("h-perilla");
     }));
+  }
+
+  /* Paljastuksen levy esitellään ensin isona hyllyn edessä, sitten se
+   * arkistoidaan omalle tasolleen. Laskeuduttua muut tasot himmenevät. */
+  function arkistoi(sailio) {
+    sailio.classList.remove("h-valmis");
+    if (!sailio.querySelector(".h-kansi")) return;
+    const odota = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 1450;
+    clearTimeout(tila.valmis);
+    tila.valmis = setTimeout(() => sailio.classList.add("h-valmis"), odota);
   }
 
   // Kysymys
@@ -115,7 +125,9 @@
     $("h-iso").textContent = k.k;
     $("h-kentta").value = "";
     $("h-viesti").textContent = "";
+    tila.ehdotus = null;
     $("h-lomake").hidden = false;
+    $("h-lomake").classList.remove("h-pois");
     $("h-paljastus").hidden = true;
     $("h-kysymys").classList.remove("h-vastattu", "h-sukella");
     $("h-kysymys").classList.add("h-lukee");
@@ -144,26 +156,44 @@
     $("h-kaari").style.strokeDashoffset = String(119.4 * (1 - jaljella / (AIKA * 1000)));
     $("h-aika-teksti").textContent = String(Math.ceil(jaljella / 1000));
     $("h-kysymys").classList.toggle("h-kiire", jaljella < 8000);
-    if (!jaljella && !tila.odottaa) ohita();
+    if (!jaljella && !tila.odottaa) aikaLoppui();
   }
 
-  async function yrita() {
+  /* Aika loppui: kentässä oleva teksti lähetetään vastauksena (ehdotus
+   * hyväksytään suoraan), tyhjä kenttä on ohitus. */
+  function aikaLoppui() {
+    if ($("h-kentta").value.trim()) yrita(true); else ohita();
+  }
+
+  async function yrita(pakota = false) {
     const teksti = $("h-kentta").value.trim();
-    if (!teksti || tila.odottaa || $("h-lomake").hidden || Date.now() < tila.alkaa) return;
+    if (!teksti || tila.odottaa || $("h-lomake").hidden || $("h-lomake").classList.contains("h-pois") || Date.now() < tila.alkaa) return;
+    if (Date.now() >= tila.loppuu) pakota = true;
     const k = tila.kysymykset[tila.nyt];
     tila.odottaa = true;
     $("h-lomake").classList.add("h-odottaa");
     let v;
     try {
-      v = await palvelin("/harvinainen/vastaa", { p: tila.pvm, k: k.id, t: teksti });
+      // Toinen Enter ehdotuksen päälle vahvistaa sen.
+      const vahvista = pakota || (tila.ehdotus !== null && teksti === tila.ehdotus);
+      v = await palvelin("/harvinainen/vastaa", { p: tila.pvm, k: k.id, t: teksti, ...(vahvista ? { v: 1 } : {}) });
     } catch {
       $("h-viesti").textContent = "Yhteys palvelimeen katkesi. Yritä uudestaan.";
+      if (Date.now() >= tila.loppuu) setTimeout(ohita, 0);
       return;
     } finally {
       tila.odottaa = false;
       $("h-lomake").classList.remove("h-odottaa");
     }
     if (v.tila === "ok") { lukitse({ nimi: v.nimi, osuus: v.osuus, pisteet: v.pisteet }); return; }
+    if (v.tila === "ehdotus") {
+      tila.ehdotus = v.nimi;
+      $("h-kentta").value = v.nimi;
+      $("h-viesti").textContent = "Tarkoititko tätä? Vahvista painamalla Enter.";
+      $("h-kentta").focus();
+      if (Date.now() >= tila.loppuu) ohita();
+      return;
+    }
     $("h-viesti").textContent = v.tila === "eisovi"
       ? `${v.nimi} ${v.syy}. Keksi toinen.`
       : `Ei löydy hyllystä: "${teksti}". Kokeile toista.`;
@@ -176,7 +206,7 @@
   }
 
   function ohita() {
-    if ($("h-lomake").hidden || tila.odottaa) return;
+    if ($("h-lomake").hidden || $("h-lomake").classList.contains("h-pois") || tila.odottaa) return;
     lukitse({ ohi: true, pisteet: 0 });
   }
 
@@ -184,10 +214,11 @@
     clearInterval(tila.ajastin);
     tila.peli.vastaukset[tila.nyt] = tulos;
     tallenna();
-    $("h-lomake").hidden = true;
-    // Kuva sukeltaa talon levyhyllyyn, ja sen jälkeen paljastus hyllyssä.
+    $("h-kentta").blur();
+    $("h-lomake").classList.add("h-pois");
+    // Kuva sukeltaa myymälän levyhyllyyn, ja sen jälkeen paljastus hyllyssä.
     $("h-kysymys").classList.add("h-sukella");
-    const odota = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 650;
+    const odota = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 700;
     setTimeout(() => paljasta(tulos), odota);
   }
 
@@ -196,15 +227,17 @@
   function paljasta(tulos) {
     const t = tulos.ohi ? null : taso(tulos.pisteet);
     piirraTila();
+    $("h-lomake").hidden = true;
     $("h-paljastus").hidden = false;
     $("h-kysymys").classList.add("h-vastattu");
     $("h-kysymys").classList.remove("h-kiire");
     $("h-paljastus").dataset.t = t ? t.t : "";
     $("h-taso").textContent = t ? t.nimi : "Hiljaisuus";
+    $("h-p-vastaus").textContent = tulos.ohi ? "" : tulos.nimi;
     $("h-p-osuus").textContent = tulos.ohi ? "Aika loppui."
       : t.kuvaus;
-    $("h-hylly").innerHTML = hylly(tulos.ohi ? [] : [{ t: t.t, nimi: tulos.nimi, yla: "Sinun vastauksesi", x: 0.5 }]);
-    pudota($("h-hylly"));
+    $("h-hylly").innerHTML = hylly(tulos.ohi ? [] : [{ t: t.t, nimi: tulos.nimi, yla: "", x: 0.5 }]);
+    arkistoi($("h-hylly"));
     syvenna();
     const tarra = $("h-hylly").querySelector(".h-tarra");
     if (tarra) laskuri(tarra, tulos.pisteet, "+");

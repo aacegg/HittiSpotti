@@ -97,8 +97,12 @@ const pitka = jarj.map((r) => [r[1], r[2]]).find((x) => H.normalize(x[1]).length
 if (pitka) {
   const n = H.normalize(pitka[1]);
   const virhe = n.slice(0, 4) + n[5] + n[4] + n.slice(6);
+  const ennen = db.prepare("SELECT SUM(n) s FROM harv_vastaukset").get().s;
   v = await vastaa({ p, k: k.id, t: virhe });
-  vaita(`kirjoitusvirhe sallitaan ("${virhe}")`, v.data.tila === "ok" && v.data.nimi === pitka[1], JSON.stringify(v.data).slice(0, 80));
+  vaita(`kirjoitusvirheestä ehdotus ("${virhe}")`, v.data.tila === "ehdotus" && v.data.nimi === pitka[1], JSON.stringify(v.data).slice(0, 80));
+  vaita("ehdotus ei tallennu", db.prepare("SELECT SUM(n) s FROM harv_vastaukset").get().s === ennen);
+  v = await vastaa({ p, k: k.id, t: virhe, v: 1 });
+  vaita("vahvistettu ehdotus hyväksytään", v.data.tila === "ok" && v.data.nimi === pitka[1], JSON.stringify(v.data).slice(0, 80));
 }
 v = await vastaa({ p, k: k.id, t: "  Ei Tällaista <b>Vastausta</b> Ole\u0007 " });
 vaita("tunnistamaton", v.data.tila === "tuntematon" && Object.keys(v.data).length === 1);

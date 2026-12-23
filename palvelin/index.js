@@ -553,7 +553,9 @@ export default {
       return vast;
     }
 
-    /* Harvinaisin: vastauksen tarkistus. { p, k, t }. Hyväksytty vastaus
+    /* Harvinaisin: vastauksen tarkistus. { p, k, t, v }. Jos teksti tunnistui
+     * vain kirjoitusvirheen tai alun perusteella, palautetaan ensin ehdotus
+     * eikä mitään tallenneta; pelaaja vahvistaa sen (v: 1). Hyväksytty vastaus
      * lasketaan heti mukaan, tunnistamaton teksti tallentuu ylläpitäjän
      * luettavaksi. Muiden vastauksia ei kerrota koskaan, ei edes kysymyksen
      * jälkeen: vain oma vastaus, sen osuus ja pisteet. */
@@ -579,6 +581,9 @@ export default {
           ON CONFLICT(kysymys, teksti) DO UPDATE SET n = harv_tuntematon.n + 1, paiva = excluded.paiva`)
           .bind(avain, sana.toLowerCase(), k.p).run();
         return vastaus('{"tila":"tuntematon"}', 200, origin);
+      }
+      if (osuma.tapa !== "suora" && osuma.sopii && k.v !== 1) {
+        return vastaus(JSON.stringify({ tila: "ehdotus", nimi: osuma.rivi.nimi }), 200, origin);
       }
       if (!osuma.sopii) {
         return vastaus(JSON.stringify({ tila: "eisovi", nimi: osuma.rivi.nimi, syy: H.syy(osuma.rivi, kysymys.e) }), 200, origin);

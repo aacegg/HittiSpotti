@@ -85,10 +85,14 @@ body.h-pelissa .s-yla { display: none; }
 
 /* Kysymyksen aikana näkyy levykauppatalo poikkileikkauksena. Vastattaessa
    kuva sukeltaa myymälän levyhyllyyn, ja paljastus tapahtuu hyllyssä. */
-.h-nakyma { position: relative; height: min(46vh, 380px); margin: 0 -16px 16px; overflow: hidden; }
+.h-nakyma { position: relative; height: min(46vh, 380px); margin: 8px -16px 0; overflow: hidden; }
+/* Sukellus: myymälän hylly (piirroksen x 76 %, y 42 %) liukuu keskelle ja
+   täyttää ruudun, ja paljastuksen hylly jatkaa siitä samasta kohdasta. */
 .h-talo { display: block; width: 100%; height: 100%; transform-origin: 76% 42%;
-  transition: transform .65s cubic-bezier(.6, 0, .9, .4), opacity .65s ease-in; }
-.h-sukella .h-talo { transform: scale(3.2); opacity: 0; }
+  transition: transform .7s cubic-bezier(.55, 0, .25, 1), opacity .25s ease-in .5s; }
+.h-sukella .h-talo { transform: translate(-26%, 8%) scale(2.4); opacity: .2; }
+#h-lomake { transition: opacity .2s; }
+#h-lomake.h-pois { opacity: 0; pointer-events: none; }
 .h-vastattu .h-nakyma { display: none; }
 
 /* Paljastus: koko levyinen levyhylly, löytö sen alla */
@@ -97,8 +101,11 @@ body.h-pelissa .s-yla { display: none; }
 .h-paljastus { animation: h-esiin .25s ease-out; }
 .h-paljastus[hidden] { display: none; }
 @keyframes h-esiin { from { opacity: 0; } }
+#h-hylly { animation: h-hyllyyn .45s cubic-bezier(.2, .7, .3, 1); }
+@keyframes h-hyllyyn { from { transform: scale(1.15); opacity: .3; } }
 
 .h-hylly { position: relative; height: 310px; margin: 0 -16px; background: #1a120c; }
+#h-hylly { height: 310px; overflow: hidden; }
 .h-oma-hylly { height: 260px; margin-bottom: 20px; }
 .h-hyllytaso { position: relative; height: 20%; }
 .h-selat {
@@ -118,7 +125,13 @@ body.h-pelissa .s-yla { display: none; }
   position: absolute; left: 12px; bottom: 0; z-index: 1; line-height: 13px;
   font-size: 10.5px; color: #f2ebdf;
 }
-.h-osui .h-hyllynimi { color: var(--tc); font-weight: 700; }
+.h-oma-hylly .h-osui .h-hyllynimi { color: var(--tc); font-weight: 700; }
+/* Paljastuksen hylly: laskeutumisen jälkeen oma taso korostuu, muut himmenevät. */
+#h-hylly .h-hyllytaso { transition: opacity .45s; }
+#h-hylly.h-valmis .h-hyllytaso:not(.h-osui) { opacity: .28; }
+#h-hylly .h-hyllynimi { transition: background .3s, color .3s; border-radius: 3px; }
+#h-hylly.h-valmis .h-osui .h-hyllynimi { background: var(--tc); color: var(--ink); font-weight: 800; font-size: 12px; padding: 0 7px; left: 8px; }
+#h-hylly.h-valmis .h-osui::after { background: linear-gradient(color-mix(in srgb, var(--tc) 55%, #7a4f2d), color-mix(in srgb, var(--tc) 35%, #5a3a20)); }
 
 .h-kansi {
   --k: 108px;
@@ -128,6 +141,22 @@ body.h-pelissa .s-yla { display: none; }
   filter: drop-shadow(0 10px 12px rgb(0 0 0 / .55));
 }
 .h-kansi.h-perilla { top: calc(var(--ti) * 20% + 20% - 13px - var(--k) * .96); animation: h-heilahdus .6s .75s ease-out; }
+/* Paljastuksen levy: tason kokoinen, esitellään ensin isona hyllyn keskellä
+   ja liukuu sitten omalle tasolleen (taso 62 px, keskimmäinen ti = 2). */
+#h-hylly .h-kansi {
+  --k: 60px; left: calc(50% - var(--k) * .62);
+  top: calc(var(--ti) * 20% + 20% - 13px - var(--k) * .96); transition: none;
+  animation: h-arkistoi 1.4s cubic-bezier(.6, 0, .2, 1) both; transform: rotate(-1deg);
+}
+@keyframes h-arkistoi {
+  0% { transform: translateY(calc((2 - var(--ti)) * 62px)) scale(1.9); opacity: 0; }
+  12% { opacity: 1; }
+  45% { transform: translateY(calc((2 - var(--ti)) * 62px)) scale(2.2) rotate(-3deg); }
+  85% { transform: translateY(0) scale(.94) rotate(-2deg); }
+  100% { transform: translateY(0) scale(1) rotate(-1deg); }
+}
+#h-hylly .h-kansipaperi { padding: 5px; justify-content: flex-end; }
+#h-hylly .h-kansipaperi b { font-size: 11px; line-height: 1.1; }
 @keyframes h-heilahdus { 0% { transform: rotate(0); } 35% { transform: rotate(-4deg); } 70% { transform: rotate(1.5deg); } 100% { transform: rotate(-1deg); } }
 .h-kansi.h-perilla { transform: rotate(-1deg); }
 .h-vinyyli {
@@ -156,12 +185,14 @@ body.h-pelissa .s-yla { display: none; }
 .h-paljastus[data-t="4"] { --tc: var(--t4); } .h-paljastus[data-t="5"] { --tc: var(--t5); }
 /* Pisteet ovat hintalappu kannen kulmassa. */
 .h-tarra {
-  position: absolute; right: -14px; bottom: -14px; width: 54px; height: 54px; border-radius: 50%;
+  position: absolute; right: -12px; top: -10px; width: 32px; height: 32px; border-radius: 50%;
   display: grid; place-items: center; background: var(--tc); color: var(--ink);
-  font-family: var(--display); font-weight: 800; font-size: 19px; font-variant-numeric: tabular-nums;
+  font-family: var(--display); font-weight: 800; font-size: 12px; font-variant-numeric: tabular-nums;
   transform: rotate(-8deg); box-shadow: 0 3px 8px rgb(0 0 0 / .45);
 }
-.h-p-osuus { color: var(--muted); margin: 4px 0 0; font-size: 17px; text-wrap: pretty; }
+.h-p-vastaus { margin: 6px 0 0; font-size: 19px; font-weight: 700; overflow-wrap: anywhere; }
+.h-p-vastaus:empty { display: none; }
+.h-p-osuus { color: var(--muted); margin: 2px 0 0; font-size: 17px; text-wrap: pretty; }
 .h-paljastus .h-nappi { grid-column: 1 / -1; }
 
 /* Tulos */
@@ -199,4 +230,5 @@ body.h-pelissa .s-yla { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .h-paljastus, .h-ravistus .h-rivi { animation: none; }
   .h-kansi, .h-kello-kaari { transition: none; animation: none; }
+  #h-hylly, #h-hylly .h-kansi, .h-talo, #h-lomake { animation: none; transition: none; }
 }

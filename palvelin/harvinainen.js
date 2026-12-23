@@ -171,13 +171,14 @@ export function tunnista(rivit, teksti, e = {}) {
   const t = ilmanThe(normalize(teksti));
   if (!t) return null;
   const olio = (r) => ({ alias: r[0], id: r[1], nimi: r[2], pop: r[3], tagit: r[4] });
-  const paras = (ehdokkaat) => {
+  // tapa: suora (nimi tai alias sellaisenaan), lahin (kirjoitusvirhe) tai alku.
+  const paras = (ehdokkaat, tapa) => {
     const o = ehdokkaat.map(olio).map((r) => ({ rivi: r, sopii: taytyy(r, e), oma: ilmanThe(normalize(r.nimi)) === r.alias }));
     o.sort((a, b) => (b.sopii - a.sopii) || (b.oma - a.oma) || (b.rivi.pop - a.rivi.pop));
-    return { rivi: o[0].rivi, sopii: o[0].sopii };
+    return { rivi: o[0].rivi, sopii: o[0].sopii, tapa };
   };
   const suora = rivit.filter((r) => r[0] === t);
-  if (suora.length) return paras(suora);
+  if (suora.length) return paras(suora, "suora");
   let lahin = [], lahinD = Infinity;
   for (const r of rivit) {
     const raja = Math.min(sallittu(t.length), sallittu(r[0].length));
@@ -187,14 +188,14 @@ export function tunnista(rivit, teksti, e = {}) {
     if (d < lahinD) { lahin = []; lahinD = d; }
     lahin.push(r);
   }
-  if (lahin.length) return paras(lahin);
+  if (lahin.length) return paras(lahin, "lahin");
   if (t.length >= 6) {
     const alut = new Map();
     for (const r of rivit) if (r[0].startsWith(t + " ")) alut.set(r[1], r);
     const o = [...alut.values()].map((r) => ({ r, sopii: taytyy(olio(r), e) }));
     const sopivat = o.filter((x) => x.sopii);
-    if (sopivat.length === 1) return paras([sopivat[0].r]);
-    if (!sopivat.length && o.length === 1) return paras([o[0].r]);
+    if (sopivat.length === 1) return paras([sopivat[0].r], "alku");
+    if (!sopivat.length && o.length === 1) return paras([o[0].r], "alku");
   }
   return null;
 }

@@ -14,7 +14,9 @@ import glob, json, multiprocessing, os, re, sys
 
 HAKEMISTO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from biisit_suomi import nrm, siivoa  # noqa: E402
+sys.path.insert(0, HAKEMISTO)
+from biisit_suomi import siivoa  # noqa: E402
+from nimet import nrm, slug  # noqa: E402
 
 
 # Kokoelmalta löytynyt vuosi on kokoelman vuosi, ei biisin.
@@ -37,7 +39,7 @@ def lue(polku):
         nimi, artisti, pvm = r.get("trackName"), r.get("artistName"), r.get("releaseDate")
         if not nimi or not artisti or not pvm or r.get("kind") != "song":
             continue
-        k = (nrm(artisti), nrm(siivoa(nimi)))
+        k = (slug(artisti), nrm(siivoa(nimi)))
         v = (int(pvm[:4]), int((r.get("trackCount") or 0) >= 18 or bool(KOKOELMA.search(r.get("collectionName") or ""))))
         if k[1] and v[0] > 1900 and v < out.get(k, (9999, 0)):
             out[k] = v
@@ -61,7 +63,7 @@ if __name__ == "__main__":
     for (artisti, _), (v, _k) in vuodet.items():
         ensimmainen[artisti] = min(v, ensimmainen.get(artisti, 9999))
     for (artisti, biisi), (v, kokoelma) in sorted(vuodet.items()):
-        m = maa.get(artisti.replace(" ", "-"))
+        m = maa.get(artisti)
         if m:
             ulos[m].setdefault(artisti, {})[biisi] = [ensimmainen[artisti] if kokoelma else v, v]
     json.dump(ulos, open(os.path.join(HAKEMISTO, "data", "biisivuodet.json"), "w"), ensure_ascii=False, separators=(",", ":"))

@@ -1,0 +1,2786 @@
+{
+ "lisaa": {
+  "soittimet": [
+   {
+    "n": "balalaikka",
+    "t": [
+     "kieli"
+    ]
+   },
+   {
+    "n": "jouhikko",
+    "t": [
+     "kieli"
+    ]
+   },
+   {
+    "n": "dobro",
+    "t": [
+     "kieli"
+    ]
+   },
+   {
+    "n": "sitra",
+    "t": [
+     "kieli"
+    ]
+   },
+   {
+    "n": "shamisen",
+    "t": [
+     "kieli"
+    ]
+   },
+   {
+    "n": "virsikantele",
+    "t": [
+     "kieli"
+    ]
+   },
+   {
+    "n": "Busuki",
+    "t": [
+     "kieli"
+    ]
+   },
+   {
+    "n": "kornetti",
+    "t": [
+     "puhallin"
+    ]
+   },
+   {
+    "n": "kazoo",
+    "t": [
+     "puhallin"
+    ]
+   },
+   {
+    "n": "huuliharppu",
+    "t": [
+     "puhallin"
+    ]
+   },
+   {
+    "n": "harmonikka",
+    "t": [
+     "puhallin"
+    ]
+   },
+   {
+    "n": "Bongorummut",
+    "t": [
+     "lyomä"
+    ]
+   },
+   {
+    "n": "vibrafoni",
+    "t": [
+     "lyomä"
+    ]
+   },
+   {
+    "n": "Putkikellot",
+    "t": [
+     "lyomä"
+    ]
+   },
+   {
+    "n": "tabla",
+    "t": [
+     "lyomä"
+    ]
+   },
+   {
+    "n": "lautanen",
+    "t": [
+     "lyomä"
+    ]
+   },
+   {
+    "n": "Hi-hat",
+    "t": [
+     "lyomä"
+    ]
+   },
+   {
+    "n": "syntetisaattori",
+    "t": [
+     "kosketin"
+    ]
+   },
+   {
+    "n": "sähköpiano",
+    "t": [
+     "kosketin"
+    ]
+   },
+   {
+    "n": "mellotron",
+    "t": [
+     "kosketin"
+    ]
+   },
+   {
+    "n": "piano",
+    "t": [
+     "kieli",
+     "lyomä"
+    ]
+   },
+   {
+    "n": "flyygeli",
+    "t": [
+     "kieli",
+     "kosketin"
+    ]
+   },
+   {
+    "n": "pianiino",
+    "t": [
+     "kosketin"
+    ],
+    "sijalle": 40
+   },
+   {
+    "n": "kosketinsoitin",
+    "a": [
+     "keyboard",
+     "kiippari",
+     "kiipparit",
+     "kosketinsoittimet"
+    ],
+    "t": [
+     "kosketin"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "baritonitorvi",
+    "a": [
+     "baritoni torvi"
+    ],
+    "t": [
+     "puhallin"
+    ],
+    "sijalle": 90
+   },
+   {
+    "n": "tenoritorvi",
+    "t": [
+     "puhallin"
+    ],
+    "sijalle": 110
+   },
+   {
+    "n": "baritonisaksofoni",
+    "t": [
+     "puhallin"
+    ],
+    "sijalle": 100
+   },
+   {
+    "n": "tenorisaksofoni",
+    "a": [
+     "tenorisaksi"
+    ],
+    "t": [
+     "puhallin"
+    ],
+    "sijalle": 80
+   },
+   {
+    "n": "tom-tom",
+    "a": [
+     "tomtom",
+     "tomi"
+    ],
+    "t": [
+     "lyomä"
+    ],
+    "sijalle": 90
+   },
+   {
+    "n": "shaker",
+    "a": [
+     "shakeri",
+     "helistin"
+    ],
+    "t": [
+     "lyomä"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "bassotuuba",
+    "t": [
+     "puhallin"
+    ],
+    "sijalle": 100
+   },
+   {
+    "n": "taikahuilu",
+    "t": [
+     "puhallin"
+    ],
+    "sijalle": 150
+   }
+  ],
+  "lajit-tyylit": [
+   {
+    "n": "metalli",
+    "t": [
+     "metal"
+    ]
+   },
+   {
+    "n": "industrial",
+    "t": [
+     "metal"
+    ]
+   },
+   {
+    "n": "metalli",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "alternative",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "tekno",
+    "t": [
+     "elektro"
+    ]
+   },
+   {
+    "n": "disko",
+    "t": [
+     "elektro"
+    ]
+   },
+   {
+    "n": "Lo-fi",
+    "a": [
+     "lofi"
+    ]
+   },
+   {
+    "n": "love metal",
+    "t": [
+     "metal",
+     "rock"
+    ],
+    "sijalle": 250
+   },
+   {
+    "n": "nu rock",
+    "t": [
+     "rock"
+    ],
+    "sijalle": 400
+   },
+   {
+    "n": "iskelmäpop",
+    "sijalle": 150
+   },
+   {
+    "n": "soundtrack",
+    "a": [
+     "saundtrack",
+     "elokuvamusiikki"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "balladi",
+    "sijalle": 100
+   },
+   {
+    "n": "virsi",
+    "a": [
+     "virret",
+     "virsimusiikki"
+    ],
+    "sijalle": 150
+   }
+  ],
+  "saveltajat": [
+   {
+    "n": "Bernhard Henrik Crusell",
+    "t": [
+     "Q33"
+    ]
+   },
+   {
+    "n": "Fredrik Pacius",
+    "t": [
+     "Q33"
+    ]
+   },
+   {
+    "n": "Karl Collan",
+    "t": [
+     "Q33"
+    ]
+   }
+  ],
+  "laulut-lasten": [
+   {
+    "n": "Kuusi pientä ankkaa",
+    "sijalle": 80
+   },
+   {
+    "n": "Nuku nuku nurmilintu",
+    "a": [
+     "nukku nukku nurmilintu",
+     "nurmilintu"
+    ],
+    "sijalle": 60
+   }
+  ],
+  "arki-radiot": [
+   {
+    "n": "Sun Radio",
+    "a": [
+     "sunradio"
+    ],
+    "sijalle": 45
+   }
+  ],
+  "vainelamaa": [
+   {
+    "n": "Meiju Suvas",
+    "sijalle": 60
+   },
+   {
+    "n": "Waldo",
+    "sijalle": 60
+   },
+   {
+    "n": "Remu Aaltonen",
+    "sijalle": 60
+   },
+   {
+    "n": "Marion Rung",
+    "sijalle": 60
+   }
+  ],
+  "ulkomaiset": [
+   {
+    "n": "Miley Cyrus",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Demi Lovato",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Sade",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Cara Delevingne",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Diane Keaton",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Milla Jovovich",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Marion Cotillard",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Antonio Banderas",
+    "t": [
+     "mies"
+    ]
+   },
+   {
+    "n": "Robert Pattinson",
+    "t": [
+     "mies"
+    ]
+   },
+   {
+    "n": "Taron Egerton",
+    "t": [
+     "mies"
+    ]
+   }
+  ],
+  "maat-artistit": [
+   {
+    "n": "Miley Cyrus",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Demi Lovato",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Dr. Alban",
+    "t": [
+     "Q34",
+     "pohjola"
+    ]
+   },
+   {
+    "n": "Cornelis Vreeswijk",
+    "t": [
+     "Q34",
+     "pohjola"
+    ]
+   },
+   {
+    "n": "Alan Walker",
+    "t": [
+     "Q20",
+     "pohjola"
+    ]
+   },
+   {
+    "n": "Van Morrison",
+    "t": [
+     "Q27"
+    ]
+   },
+   {
+    "n": "Snow Patrol",
+    "t": [
+     "Q27"
+    ]
+   },
+   {
+    "n": "Gary Moore",
+    "t": [
+     "Q27"
+    ]
+   },
+   {
+    "n": "VÆB",
+    "a": [
+     "vaeb"
+    ],
+    "t": [
+     "Q189",
+     "pohjola",
+     "ulk",
+     "yhtye",
+     "v-2020"
+    ],
+    "sijalle": 800
+   },
+   {
+    "n": "Nik & Jay",
+    "a": [
+     "nik and jay",
+     "nik ja jay"
+    ],
+    "t": [
+     "Q35",
+     "pohjola",
+     "ulk",
+     "yhtye",
+     "v-2000"
+    ],
+    "sijalle": 600
+   },
+   {
+    "n": "Me & My",
+    "a": [
+     "me and my"
+    ],
+    "t": [
+     "Q35",
+     "pohjola",
+     "ulk",
+     "yhtye",
+     "v-1990"
+    ],
+    "sijalle": 800
+   },
+   {
+    "n": "Raf",
+    "t": [
+     "Q38",
+     "ulk",
+     "mies",
+     "v-1980"
+    ],
+    "sijalle": 800
+   }
+  ],
+  "suomalaiset": [
+   {
+    "n": "Ege Zulu",
+    "t": [
+     "mies"
+    ]
+   },
+   {
+    "n": "Poju",
+    "t": [
+     "mies"
+    ]
+   },
+   {
+    "n": "Sara Bee",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "helmi marleena",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Blacflaco",
+    "t": [
+     "mies"
+    ]
+   },
+   {
+    "n": "Justimus",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Mustat Lasit",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Fintelligens",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Koirat",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Axel Kala",
+    "t": [
+     "mies"
+    ]
+   },
+   {
+    "n": "Elias Seppälä",
+    "t": [
+     "mies"
+    ]
+   },
+   {
+    "n": "Hank Solo",
+    "t": [
+     "mies"
+    ]
+   },
+   {
+    "n": "Jean-Pierre Kusela",
+    "t": [
+     "mies"
+    ]
+   },
+   {
+    "n": "J. Karjalainen Electric Sauna",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Pilvi Hämäläinen",
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Kaartin soittokunta",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Polyteknikkojen Kuoro",
+    "t": [
+     "yhtye"
+    ]
+   }
+  ],
+  "tyylit-artistit-metalli": [
+   {
+    "n": "Nightwish",
+    "t": [
+     "g-heavy"
+    ]
+   },
+   {
+    "n": "Sabaton",
+    "t": [
+     "g-heavy"
+    ]
+   },
+   {
+    "n": "Helloween",
+    "t": [
+     "g-heavy"
+    ]
+   },
+   {
+    "n": "Stratovarius",
+    "t": [
+     "g-heavy"
+    ]
+   },
+   {
+    "n": "Sonata Arctica",
+    "t": [
+     "g-heavy"
+    ]
+   }
+  ],
+  "tyylit-artistit-hiphop": [
+   {
+    "n": "Post Malone",
+    "t": [
+     "r-rappari"
+    ]
+   },
+   {
+    "n": "Turisti",
+    "t": [
+     "r-rappari"
+    ]
+   },
+   {
+    "n": "PastoriPike",
+    "t": [
+     "r-rappari"
+    ]
+   },
+   {
+    "n": "Fintelligens",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "Kwan",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "Raptori",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 40
+   },
+   {
+    "n": "Notkea Rotta",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 80
+   },
+   {
+    "n": "Kemmuru",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 80
+   },
+   {
+    "n": "N.W.A",
+    "a": [
+     "nwa",
+     "n w a"
+    ],
+    "t": [
+     "Q30",
+     "yhtye"
+    ],
+    "sijalle": 15
+   },
+   {
+    "n": "Macklemore & Ryan Lewis",
+    "a": [
+     "macklemore and ryan lewis"
+    ],
+    "t": [
+     "Q30",
+     "yhtye"
+    ],
+    "sijalle": 60
+   }
+  ],
+  "tyylit-artistit-punk": [
+   {
+    "n": "Problems",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 12
+   },
+   {
+    "n": "Ratsia",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 10
+   },
+   {
+    "n": "Briard",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "Widows",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "Vaavi",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "Sehr Schnell",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "Tampere SS",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "Ne Luumäet",
+    "a": [
+     "luumäet"
+    ],
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "Pelle Miljoona",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Rattus",
+    "t": [
+     "Q33"
+    ]
+   }
+  ],
+  "tyylit-artistit-poikabandit": [
+   {
+    "n": "One Direction",
+    "a": [
+     "1d"
+    ],
+    "t": [
+     "yhtye",
+     "Q145"
+    ],
+    "sijalle": 1
+   },
+   {
+    "n": "Backstreet Boys",
+    "a": [
+     "bsb"
+    ],
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 1
+   },
+   {
+    "n": "Westlife",
+    "t": [
+     "yhtye",
+     "Q27"
+    ],
+    "sijalle": 4
+   },
+   {
+    "n": "New Kids on the Block",
+    "a": [
+     "nkotb"
+    ],
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 5
+   },
+   {
+    "n": "Jonas Brothers",
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 5
+   },
+   {
+    "n": "5 Seconds of Summer",
+    "a": [
+     "5sos"
+    ],
+    "t": [
+     "yhtye",
+     "Q408"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "Boyzone",
+    "t": [
+     "yhtye",
+     "Q27"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "Boyz II Men",
+    "a": [
+     "boys to men"
+    ],
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 12
+   },
+   {
+    "n": "Jackson 5",
+    "a": [
+     "jackson five",
+     "the jackson 5"
+    ],
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 6
+   },
+   {
+    "n": "The Monkees",
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "Blue",
+    "t": [
+     "yhtye",
+     "Q145"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "Five",
+    "a": [
+     "5ive"
+    ],
+    "t": [
+     "yhtye",
+     "Q145"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "East 17",
+    "t": [
+     "yhtye",
+     "Q145"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "Hanson",
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "McFly",
+    "t": [
+     "yhtye",
+     "Q145"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "Busted",
+    "t": [
+     "yhtye",
+     "Q145"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "O-Town",
+    "a": [
+     "o town"
+    ],
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 40
+   },
+   {
+    "n": "Menudo",
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 50
+   },
+   {
+    "n": "Why Don't We",
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 40
+   },
+   {
+    "n": "Ryhmä-X",
+    "a": [
+     "ryhmä x"
+    ],
+    "t": [
+     "yhtye",
+     "Q33"
+    ],
+    "sijalle": 30
+   }
+  ],
+  "tyylit-artistit-tyttobandit": [
+   {
+    "n": "Destiny’s Child",
+    "a": [
+     "destinys child"
+    ],
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 3
+   },
+   {
+    "n": "The Bangles",
+    "a": [
+     "bangles"
+    ],
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "Nylon Beat",
+    "t": [
+     "yhtye",
+     "Q33"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "Tiktak",
+    "a": [
+     "tik tak"
+    ],
+    "t": [
+     "yhtye",
+     "Q33"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "The Runaways",
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "The Go-Go's",
+    "a": [
+     "go gos"
+    ],
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 35
+   },
+   {
+    "n": "Haim",
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 40
+   },
+   {
+    "n": "Vanilla Ninja",
+    "t": [
+     "yhtye",
+     "Q191"
+    ],
+    "sijalle": 40
+   }
+  ],
+  "tyylit-artistit-iskelma": [
+   {
+    "n": "Jari Sillanpää",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 1
+   },
+   {
+    "n": "Kirka",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 2
+   },
+   {
+    "n": "Tapani Kansa",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 10
+   },
+   {
+    "n": "Lea Laven",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 10
+   },
+   {
+    "n": "Meiju Suvas",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 12
+   },
+   {
+    "n": "Annikki Tähti",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 12
+   },
+   {
+    "n": "Metro-tytöt",
+    "a": [
+     "metro tytöt"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "Erkki Junkkarinen",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "Teppo Ruohonen",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 50
+   },
+   {
+    "n": "Jukka Hallikainen",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "Marko Maunuksela",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 45
+   },
+   {
+    "n": "Amadeus Lundberg",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 50
+   },
+   {
+    "n": "Markus",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 30
+   }
+  ],
+  "tyylit-artistit-rockandroll": [
+   {
+    "n": "Hurriganes",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 6
+   },
+   {
+    "n": "Remu Aaltonen",
+    "a": [
+     "remu"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 12
+   },
+   {
+    "n": "Cisse Häkkinen",
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 40
+   },
+   {
+    "n": "Shakin' Stevens",
+    "sijalle": 15
+   },
+   {
+    "n": "Jussi & The Boys",
+    "a": [
+     "jussi and the boys",
+     "jussi ja boys"
+    ],
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 30
+   }
+  ],
+  "tyylit-artistit-hardrock": [
+   {
+    "n": "The Rasmus",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "Dio",
+    "t": [
+     "yhtye"
+    ],
+    "sijalle": 30
+   }
+  ],
+  "tyylit-artistit-eurodance": [
+   {
+    "n": "Taikapeili",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "Alexia",
+    "t": [
+     "Q38"
+    ],
+    "sijalle": 50
+   }
+  ],
+  "tyylit-artistit-blues": [
+   {
+    "n": "Dave Lindholm",
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 10
+   },
+   {
+    "n": "Eero Raittinen",
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 30
+   }
+  ],
+  "tyylit-artistit-soul": [
+   {
+    "n": "Boyz II Men",
+    "t": [
+     "yhtye",
+     "Q30"
+    ],
+    "sijalle": 25
+   }
+  ],
+  "tyylit-artistit-disko": [
+   {
+    "n": "Baby",
+    "t": [
+     "Q33",
+     "yhtye"
+    ],
+    "sijalle": 60
+   }
+  ],
+  "tyylit-artistit-dj": [
+   {
+    "n": "Jimi Tenor",
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "DJ Oku Luukkainen",
+    "a": [
+     "oku luukkainen"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "DJ Kridlokk",
+    "a": [
+     "kridlokk"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "Jaakko Salovaara",
+    "a": [
+     "js16"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "Vladislav Delay",
+    "a": [
+     "sasu ripatti",
+     "luomo"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 40
+   },
+   {
+    "n": "Super8 & Tab",
+    "a": [
+     "super8 ja tab"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 30
+   }
+  ],
+  "tyylit-artistit-kitaristi": [
+   {
+    "n": "Sami Yaffa",
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Lauri Porra",
+    "t": [
+     "Q33"
+    ],
+    "sijalle": 200
+   }
+  ],
+  "tyylit-artistit-lauluntekija": [
+   {
+    "n": "Bob Dylan",
+    "t": [
+     "henkilo"
+    ],
+    "sijalle": 0
+   },
+   {
+    "n": "Elton John",
+    "t": [
+     "henkilo"
+    ],
+    "sijalle": 4
+   },
+   {
+    "n": "Bruce Springsteen",
+    "t": [
+     "henkilo"
+    ],
+    "sijalle": 6
+   },
+   {
+    "n": "Joni Mitchell",
+    "t": [
+     "henkilo"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "Hozier",
+    "t": [
+     "henkilo"
+    ],
+    "sijalle": 12
+   },
+   {
+    "n": "Sia",
+    "t": [
+     "henkilo"
+    ],
+    "sijalle": 12
+   },
+   {
+    "n": "Juice Leskinen",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 0
+   },
+   {
+    "n": "Juha Tapio",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 2
+   },
+   {
+    "n": "J. Karjalainen",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 2
+   },
+   {
+    "n": "Anna Puu",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 6
+   },
+   {
+    "n": "Hector",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 2
+   },
+   {
+    "n": "Chisu",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 5
+   },
+   {
+    "n": "Ismo Alanko",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 4
+   },
+   {
+    "n": "A.W. Yrjänä",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "Pauli Hanhiniemi",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "Dave Lindholm",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 10
+   },
+   {
+    "n": "Paula Vesala",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "Sanni",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 10
+   },
+   {
+    "n": "Jukka Poika",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 12
+   },
+   {
+    "n": "Lauri Tähkä",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "Toni Wirtanen",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "Mikko Alatalo",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 15
+   },
+   {
+    "n": "Samuli Putro",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 10
+   },
+   {
+    "n": "Olli Lindholm",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 12
+   },
+   {
+    "n": "Jonna Tervomaa",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 15
+   },
+   {
+    "n": "Pekka Ruuska",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "Litku Klemetti",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "Erin",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "Arttu Wiskari",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 5
+   },
+   {
+    "n": "Ellinoora",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 10
+   },
+   {
+    "n": "Maija Vilkkumaa",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 4
+   },
+   {
+    "n": "Anssi Kela",
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "sijalle": 4
+   }
+  ],
+  "suomi-artistit": [
+   {
+    "n": "Eppu Normaali",
+    "t": [
+     "k-tampere"
+    ]
+   },
+   {
+    "n": "Juice Leskinen",
+    "t": [
+     "k-tampere"
+    ]
+   },
+   {
+    "n": "Martti Syrjä",
+    "t": [
+     "k-tampere"
+    ]
+   },
+   {
+    "n": "Sentenced",
+    "t": [
+     "k-oulu"
+    ]
+   },
+   {
+    "n": "Radiopuhelimet",
+    "t": [
+     "k-oulu"
+    ]
+   },
+   {
+    "n": "22-Pistepirkko",
+    "t": [
+     "k-oulu"
+    ]
+   },
+   {
+    "n": "Neon 2",
+    "t": [
+     "k-helsinki"
+    ]
+   },
+   {
+    "n": "PMMP",
+    "t": [
+     "duo"
+    ]
+   },
+   {
+    "n": "Fintelligens",
+    "t": [
+     "k-helsinki",
+     "yhtye",
+     "duo",
+     "r-uusimaa"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "Ege Zulu",
+    "t": [
+     "mies"
+    ],
+    "sijalle": 80
+   },
+   {
+    "n": "Blacflaco",
+    "t": [
+     "mies"
+    ],
+    "sijalle": 120
+   }
+  ],
+  "tapahtumat-festarit-suomi": [
+   {
+    "n": "John Smith Rock Festival",
+    "a": [
+     "john smith"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "Ämyrirock",
+    "sijalle": 40
+   },
+   {
+    "n": "Maailma kylässä",
+    "sijalle": 50
+   },
+   {
+    "n": "Solstice Festival",
+    "a": [
+     "solstice"
+    ],
+    "sijalle": 60
+   }
+  ],
+  "tapahtumat-festarit-ulko": [
+   {
+    "n": "Woodstock",
+    "sijalle": 3
+   },
+   {
+    "n": "Burning Man",
+    "sijalle": 25
+   },
+   {
+    "n": "Ultra Music Festival",
+    "a": [
+     "ultra"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "Primavera Sound",
+    "a": [
+     "primavera"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "Pinkpop",
+    "sijalle": 40
+   },
+   {
+    "n": "Øyafestivalen",
+    "a": [
+     "øya",
+     "oya"
+    ],
+    "sijalle": 40
+   },
+   {
+    "n": "Lowlands",
+    "sijalle": 50
+   },
+   {
+    "n": "Rolling Loud",
+    "sijalle": 30
+   },
+   {
+    "n": "Newport Folk Festival",
+    "a": [
+     "newport"
+    ],
+    "sijalle": 60
+   }
+  ],
+  "tapahtumat-musikaalit": [
+   {
+    "n": "Jesus Christ Superstar",
+    "sijalle": 15
+   },
+   {
+    "n": "Vampyyrien tanssi",
+    "a": [
+     "tanz der vampire"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "The Lion King",
+    "a": [
+     "leijonakuningas"
+    ],
+    "sijalle": 8
+   }
+  ],
+  "tapahtumat-umk": [
+   {
+    "n": "Darude",
+    "sijalle": 5
+   }
+  ],
+  "tapahtumat-idols": [
+   {
+    "n": "Diandra",
+    "a": [
+     "diandra flores"
+    ],
+    "sijalle": 10
+   }
+  ],
+  "tapahtumat-grammy-artistit": [
+   {
+    "n": "Esa-Pekka Salonen",
+    "a": [
+     "salonen"
+    ],
+    "t": [
+     "Q33",
+     "mies"
+    ],
+    "sijalle": 200
+   }
+  ],
+  "klassinen-baletit": [
+   {
+    "n": "La Sylphide",
+    "a": [
+     "sylfidi"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "Peter Pan",
+    "sijalle": 60
+   },
+   {
+    "n": "Pieni merenneito",
+    "a": [
+     "pikku merenneito"
+    ],
+    "sijalle": 50
+   },
+   {
+    "n": "Lumikki",
+    "sijalle": 50
+   }
+  ],
+  "ihmiset-idat": [
+   {
+    "n": "Dolly Parton",
+    "t": [
+     "elossa",
+     "laulaja",
+     "nainen",
+     "ulk",
+     "soolo",
+     "yli70",
+     "nayttelija"
+    ],
+    "sijalle": 5
+   }
+  ],
+  "artnimi-artistit": [
+   {
+    "n": "deadmau5",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Hevisaurus",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Great White",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "The Beatles",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Lapinlahden Linnut",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "The Moody Blues",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Sixx: A.M.",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "Hanoi Rocks",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Calexico",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Gorky Park",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Lapinlahden Linnut",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Black Country Communion",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Beirut",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Marilyn Manson",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Robin Packalen",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "David Essex",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "David Kushner",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "John Coltrane",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John Bonham",
+    "t": [
+     "n-etu-john"
+    ],
+    "sijalle": 15
+   },
+   {
+    "n": "Michael Anthony",
+    "t": [
+     "n-etu-michael"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "Michael Patrick Kelly",
+    "t": [
+     "n-etu-michael"
+    ],
+    "sijalle": 30
+   }
+  ],
+  "arki-soitinmerkit": [
+   {
+    "n": "DW",
+    "a": [
+     "dw drums"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "Meinl",
+    "sijalle": 40
+   },
+   {
+    "n": "Nord",
+    "a": [
+     "clavia"
+    ],
+    "sijalle": 25
+   }
+  ],
+  "arki-kitaramerkit": [
+   {
+    "n": "LTD",
+    "a": [
+     "esp ltd"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "Amfisound",
+    "sijalle": 50
+   },
+   {
+    "n": "G&L",
+    "a": [
+     "gl",
+     "g and l"
+    ],
+    "sijalle": 40
+   }
+  ],
+  "arki-audiomerkit": [
+   {
+    "n": "Apple",
+    "a": [
+     "airpods"
+    ],
+    "sijalle": 3
+   },
+   {
+    "n": "Bang & Olufsen",
+    "a": [
+     "bang olufsen",
+     "b o",
+     "bang and olufsen"
+    ],
+    "sijalle": 12
+   },
+   {
+    "n": "Bowers & Wilkins",
+    "a": [
+     "bowers wilkins",
+     "b w",
+     "bowers and wilkins"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "Ultimate Ears",
+    "a": [
+     "ue"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "Marantz",
+    "sijalle": 30
+   },
+   {
+    "n": "Gradient",
+    "sijalle": 60
+   }
+  ],
+  "arki-musiikkielokuvat": [
+   {
+    "n": "Pianisti",
+    "a": [
+     "the pianist"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "Badding",
+    "sijalle": 25
+   },
+   {
+    "n": "Sound of Metal",
+    "sijalle": 40
+   },
+   {
+    "n": "The Bodyguard",
+    "a": [
+     "bodyguard"
+    ],
+    "sijalle": 15
+   },
+   {
+    "n": "Teräsleidit",
+    "sijalle": 60
+   },
+   {
+    "n": "Rööperi",
+    "sijalle": 60
+   }
+  ],
+  "arki-artistielokuvat": [
+   {
+    "n": "Bob Marley: One Love",
+    "a": [
+     "one love"
+    ],
+    "sijalle": 10
+   },
+   {
+    "n": "Badding",
+    "sijalle": 25
+   },
+   {
+    "n": "Olavi Virta",
+    "sijalle": 25
+   },
+   {
+    "n": "Tom of Finland",
+    "sijalle": 50
+   },
+   {
+    "n": "Sid and Nancy",
+    "a": [
+     "sid ja nancy"
+    ],
+    "sijalle": 30
+   },
+   {
+    "n": "Nowhere Boy",
+    "sijalle": 30
+   },
+   {
+    "n": "Coal Miner's Daughter",
+    "sijalle": 40
+   },
+   {
+    "n": "Love & Mercy",
+    "a": [
+     "love and mercy"
+    ],
+    "sijalle": 40
+   },
+   {
+    "n": "Lords of Chaos",
+    "sijalle": 40
+   },
+   {
+    "n": "What's Love Got to Do with It",
+    "sijalle": 25
+   }
+  ],
+  "arki-tanssielokuvat": [
+   {
+    "n": "Fame",
+    "sijalle": 10
+   },
+   {
+    "n": "Honey",
+    "sijalle": 15
+   },
+   {
+    "n": "Take the Lead",
+    "sijalle": 25
+   },
+   {
+    "n": "Center Stage",
+    "sijalle": 30
+   },
+   {
+    "n": "Happy Feet",
+    "sijalle": 25
+   },
+   {
+    "n": "You Got Served",
+    "sijalle": 30
+   }
+  ],
+  "arki-tvohjelmat": [
+   {
+    "n": "Putous",
+    "sijalle": 25
+   },
+   {
+    "n": "Sävelten aika",
+    "sijalle": 30
+   },
+   {
+    "n": "Tanssii tähtien kanssa",
+    "sijalle": 12
+   },
+   {
+    "n": "Biisikärpänen",
+    "sijalle": 30
+   },
+   {
+    "n": "Got Talent",
+    "sijalle": 20
+   },
+   {
+    "n": "Sävelradio",
+    "sijalle": 60
+   }
+  ],
+  "arki-musiikkipelit": [
+   {
+    "n": "Magic Tiles",
+    "a": [
+     "magic tiles 3"
+    ],
+    "sijalle": 15
+   },
+   {
+    "n": "Audiosurf",
+    "sijalle": 30
+   }
+  ],
+  "arki-sovellukset": [
+   {
+    "n": "FL Studio",
+    "sijalle": 20
+   },
+   {
+    "n": "Ableton",
+    "a": [
+     "ableton live"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "MuseScore",
+    "sijalle": 30
+   },
+   {
+    "n": "Genius",
+    "sijalle": 25
+   },
+   {
+    "n": "Audacity",
+    "sijalle": 25
+   },
+   {
+    "n": "Simply Piano",
+    "sijalle": 30
+   },
+   {
+    "n": "Singa",
+    "sijalle": 25
+   },
+   {
+    "n": "Radioplay",
+    "sijalle": 20
+   }
+  ],
+  "laulut-elo-musikaali": [
+   {
+    "n": "Somewhere Over the Rainbow",
+    "a": [
+     "over the rainbow"
+    ],
+    "sijalle": 8
+   }
+  ],
+  "laulut-kansan": [
+   {
+    "n": "Peltoniemen Hintriikan surumarssi",
+    "sijalle": 40
+   }
+  ],
+  "laulut-isanmaa": [
+   {
+    "n": "Äänisen aallot",
+    "sijalle": 30
+   },
+   {
+    "n": "Evakon laulu",
+    "sijalle": 30
+   }
+  ]
+ },
+ "alias": {
+  "soittimet": {
+   "saksofoni": [
+    "sax",
+    "saxi"
+   ],
+   "syntetisaattori": [
+    "syntikka",
+    "synta"
+   ],
+   "sähköpiano": [
+    "rhodes"
+   ],
+   "harmonikka": [
+    "hanuri"
+   ],
+   "Hi-hat": [
+    "hihat"
+   ],
+   "lautanen": [
+    "symbaalit"
+   ],
+   "congarumpu": [
+    "conga",
+    "congat",
+    "kongat"
+   ],
+   "perkussiosauvat": [
+    "kapulat"
+   ],
+   "pianiino": [
+    "pianino"
+   ]
+  },
+  "lajit-tyylit": {
+   "death metal": [
+    "death",
+    "kuolonmetalli"
+   ],
+   "black metal": [
+    "black",
+    "mustametalli"
+   ],
+   "power metal": [
+    "power",
+    "voimametalli"
+   ],
+   "thrash metal": [
+    "thrash"
+   ],
+   "doom metal": [
+    "doom",
+    "tuomiometalli"
+   ],
+   "folk metal": [
+    "kansanmetalli"
+   ],
+   "sinfoninen metalli": [
+    "sinfoninen"
+   ],
+   "stoner rock": [
+    "stoner"
+   ],
+   "glam metal": [
+    "hair metal",
+    "hiusmetalli"
+   ],
+   "progressiivinen metalli": [
+    "proge metal"
+   ],
+   "psykedeelinen rock": [
+    "psykedelia"
+   ],
+   "goottirock": [
+    "gootti"
+   ],
+   "tekno": [
+    "techno"
+   ],
+   "kansanmusiikki": [
+    "folk"
+   ]
+  },
+  "saveltajat": {
+   "Pjotr Tšaikovski": [
+    "tchaikovsky"
+   ],
+   "Kalevi Aho": [
+    "aho"
+   ],
+   "Sergei Prokofjev": [
+    "prokofiev"
+   ],
+   "Carl Orff": [
+    "orff"
+   ]
+  },
+  "lajit-tanssit": {
+   "fusku": [
+    "fuskutanssi",
+    "fuski"
+   ]
+  },
+  "laulut-joulu": {
+   "Kilisee, kilisee kulkunen": [
+    "kilisee kilisee"
+   ],
+   "Last Christmas": [
+    "last xmas"
+   ]
+  },
+  "laulut-lasten": {
+   "Jaakko kulta": [
+    "jaakko kulta herää jo"
+   ],
+   "Leijonan metsästys": [
+    "leijonaa metsästän",
+    "leijonaa mä metsästän"
+   ],
+   "Bussilaulu": [
+    "bussin pyörät",
+    "pyörät bussin",
+    "bussin pyörät pyörii"
+   ],
+   "Ihahaa": [
+    "ihahaa hepo hirnahtaa"
+   ]
+  },
+  "suomalaiset": {
+   "Scandinavian Music Group": [
+    "smg"
+   ],
+   "Jenni Vartiainen": [
+    "jenni"
+   ]
+  },
+  "vainelamaa": {
+   "Vesa Jokinen": [
+    "vesku jokinen"
+   ],
+   "Virve Rosti": [
+    "vicky rosti"
+   ],
+   "Janna Hurmerinta": [
+    "janna"
+   ],
+   "Maarit Hurmerinta": [
+    "maarit"
+   ],
+   "Marion Rung": [
+    "marion"
+   ],
+   "Remu Aaltonen": [
+    "remu"
+   ]
+  },
+  "maat-artistit": {
+   "Kylie Minogue": [
+    "kylie"
+   ],
+   "Lena Meyer-Landrut": [
+    "lena"
+   ],
+   "Anni-Frid Lyngstad": [
+    "frida"
+   ],
+   "Måns Zelmerlöw": [
+    "mans"
+   ]
+  },
+  "tyylit-artistit-hiphop": {
+   "A$AP Rocky": [
+    "asa rocky"
+   ],
+   "Snoop Dogg": [
+    "snoop"
+   ],
+   "Sere": [
+    "seremoniamestari"
+   ],
+   "Costi": [
+    "costee"
+   ]
+  },
+  "tyylit-artistit-punk": {
+   "Pelle Miljoona": [
+    "pelle miljoona oy"
+   ]
+  },
+  "tyylit-artistit-poikabandit": {
+   "’N Sync": [
+    "nsync",
+    "n sync"
+   ]
+  },
+  "tyylit-artistit-blues": {
+   "B. B. King": [
+    "bb king"
+   ],
+   "Ben Granfelt Band": [
+    "ben granfelt"
+   ],
+   "Honey B and the T-Bones": [
+    "honey b and the t bones"
+   ],
+   "Micke Björklöf & Blue Strip": [
+    "micke björklöf"
+   ]
+  },
+  "tyylit-artistit-soul": {
+   "Destiny’s Child": [
+    "destinys child"
+   ]
+  },
+  "tyylit-artistit-kitaristi": {
+   "B. B. King": [
+    "bb king"
+   ]
+  },
+  "tyylit-artistit-lauluntekija": {
+   "Paula Vesala": [
+    "vesala"
+   ]
+  },
+  "suomi-artistit": {
+   "Scandinavian Music Group": [
+    "smg"
+   ],
+   "Slow": [
+    "dj slow"
+   ]
+  },
+  "tapahtumat-festarit-suomi": {
+   "Ruisrock": [
+    "ruissi",
+    "ruis"
+   ],
+   "Pori Jazz": [
+    "jazzit",
+    "porin jazzit"
+   ],
+   "Ilosaarirock": [
+    "ilosaari"
+   ],
+   "Kaustinen Folk Music Festival": [
+    "kaustinen",
+    "kaustisen kansanmusiikkijuhlat"
+   ],
+   "Weekend Festival": [
+    "weekend"
+   ]
+  },
+  "tapahtumat-festarit-ulko": {
+   "Reading and Leeds Festivals": [
+    "reading",
+    "leeds"
+   ],
+   "Download Festival": [
+    "download"
+   ],
+   "Montreux Jazz Festival": [
+    "montreux",
+    "montreux jazz"
+   ],
+   "Defqon 1": [
+    "defqon"
+   ],
+   "San Remon musiikkifestivaalit": [
+    "sanremo"
+   ]
+  },
+  "tapahtumat-musikaalit": {
+   "Les Misérables": [
+    "kurjat"
+   ]
+  },
+  "tapahtumat-umk": {
+   "Teflon Brothers and Pandora": [
+    "teflon brothers"
+   ],
+   "Mikael Gabriel and Nublu": [
+    "mikael gabriel"
+   ]
+  },
+  "klassinen-oopperat": {
+   "La traviata": [
+    "traviata"
+   ],
+   "La bohème": [
+    "boheme"
+   ]
+  },
+  "klassinen-baletit": {
+   "Don Quixote": [
+    "don quijote"
+   ]
+  },
+  "artnimi-artistit": {
+   "Robin Packalen": [
+    "robin"
+   ]
+  },
+  "euroviisut-esittajat": {
+   "Marcus & Martinus": [
+    "marcus and martinus"
+   ]
+  },
+  "arki-soitinmerkit": {
+   "Yanagisawa Wind Instruments": [
+    "yanagisawa"
+   ]
+  },
+  "arki-tanssielokuvat": {
+   "Street Dancer": [
+    "street dance"
+   ]
+  },
+  "arki-musiikkipelit": {
+   "Piano Tiles 2": [
+    "piano tiles"
+   ]
+  },
+  "laulut-elo-musikaali": {
+   "If I Were a Rich Man": [
+    "jos rikas oisin"
+   ]
+  },
+  "laulut-isanmaa": {
+   "Olet maamme armahin Suomenmaa": [
+    "olet maamme armahin"
+   ]
+  }
+ },
+ "pois": {
+  "tyylit-artistit-metalli": [
+   "Red Hot Chili Peppers"
+  ],
+  "tyylit-artistit-punk": [
+   "HIM",
+   "Haloo Helsinki!",
+   "The 69 Eyes",
+   "Popeda",
+   "Lauri Ylönen",
+   "Käärijä",
+   "Tiktak"
+  ]
+ },
+ "suosio": {
+  "soittimet": {
+   "basso": 10.0,
+   "sähkökitara": 10.8,
+   "rumpusetti": 9.6,
+   "ukulele": 9.0,
+   "kantele": 9.3,
+   "banjo": 8.5,
+   "kello": 5.0,
+   "äänirauta": 2.0,
+   "vaskipuhallin": 1.5,
+   "puupuhallin": 1.5
+  },
+  "saveltajat": {
+   "Wolfgang Amadeus Mozart": 420,
+   "Ludwig van Beethoven": 400,
+   "Johann Sebastian Bach": 360,
+   "Jean Sibelius": 350,
+   "Antonio Vivaldi": 280,
+   "Frédéric Chopin": 260,
+   "Pjotr Tšaikovski": 250,
+   "Michael Jackson": 150,
+   "Charles Chaplin": 60,
+   "Rabindranath Tagore": 4,
+   "Basshunter": 10,
+   "Martti Luther": 20,
+   "Satyajit Ray": 4,
+   "Toivo Kärki": 22,
+   "Oskar Merikanto": 20,
+   "Mr. Lordi": 6,
+   "Darude": 5,
+   "Ville Valo": 6
+  },
+  "tyylit-artistit-metalli": {
+   "Queen": 40,
+   "Bon Jovi": 30
+  },
+  "tyylit-artistit-iskelma": {
+   "Katri Helena": 30000,
+   "Kari Tapio": 28000,
+   "Olavi Virta": 25000,
+   "Paula Koivuniemi": 24000,
+   "Danny": 16000,
+   "Fredi": 6000,
+   "Eino Grön": 5000,
+   "Reijo Taipale": 8000,
+   "Arja Koriseva": 7000,
+   "Frederik": 6500
+  },
+  "tyylit-artistit-rockandroll": {
+   "Chuck Berry": 100000,
+   "Little Richard": 80000,
+   "Buddy Holly": 60000,
+   "Jerry Lee Lewis": 55000,
+   "Bill Haley": 2000,
+   "Roy Orbison": 3000,
+   "Cliff Richard": 2000,
+   "Johnny Cash": 300,
+   "Wanda Jackson": 200,
+   "Ritchie Valens": 900,
+   "Ricky Nelson": 200,
+   "The Beatles": 5000
+  },
+  "tyylit-artistit-dj": {
+   "Darude": 15000,
+   "Basshunter": 12000,
+   "David Guetta": 87000,
+   "Avicii": 60000,
+   "Paris Hilton": 900,
+   "Moby": 5000,
+   "Aphex Twin": 3000
+  },
+  "tyylit-artistit-kitaristi": {
+   "Andy McCoy": 900,
+   "Alexi Laiho": 800,
+   "Emppu Vuorinen": 600,
+   "Erja Lyytinen": 300,
+   "Ellie Goulding": 20
+  },
+  "tyylit-artistit-rumpali": {
+   "John Bonham": 30000,
+   "Lars Ulrich": 25000,
+   "Dave Grohl": 24000,
+   "Keith Moon": 15000,
+   "Charlie Watts": 12000,
+   "Neil Peart": 9000,
+   "Jukka Nevalainen": 600,
+   "Remu Aaltonen": 500,
+   "Edward Vesala": 100
+  },
+  "ulkomaiset": {
+   "Basshunter": 40,
+   "Corbin Bleu": 3,
+   "Amitabh Bachchan": 2,
+   "Valeri Leontjev": 2,
+   "Vladimir Vysotski": 6,
+   "Robin Williams": 8,
+   "Johnny Depp": 8,
+   "Bruce Willis": 4,
+   "Christopher Lee": 3,
+   "Pierce Brosnan": 2,
+   "John Travolta": 10,
+   "Eminem": 250,
+   "Ed Sheeran": 200,
+   "Elton John": 150,
+   "David Bowie": 140,
+   "Prince": 100,
+   "Madonna": 450,
+   "Taylor Swift": 300,
+   "Shakira": 180,
+   "Marlene Dietrich": 25,
+   "Brigitte Bardot": 8,
+   "Marilyn Monroe": 20,
+   "Hebe Camargo": 1,
+   "Agnes Monica": 1,
+   "Anggun": 3,
+   "Meryl Streep": 4,
+   "Judy Garland": 15
+  }
+ }
+}

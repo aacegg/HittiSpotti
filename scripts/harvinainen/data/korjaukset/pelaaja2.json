@@ -1,0 +1,7933 @@
+{
+ "lisaa": {
+  "bm-lady-gaga": [
+   {
+    "n": "Applause",
+    "sijalle": 15
+   }
+  ],
+  "bm-david-bowie": [
+   {
+    "n": "Under Pressure",
+    "sijalle": 10
+   }
+  ],
+  "bm-justin-bieber": [
+   {
+    "n": "Stay",
+    "sijalle": 8
+   },
+   {
+    "n": "Despacito",
+    "a": [
+     "despacito remix"
+    ],
+    "sijalle": 8
+   }
+  ],
+  "bm-selena-gomez": [
+   {
+    "n": "Calm Down",
+    "sijalle": 6
+   }
+  ],
+  "bm-ariana-grande": [
+   {
+    "n": "Bang Bang",
+    "sijalle": 10
+   }
+  ],
+  "bm-dua-lipa": [
+   {
+    "n": "One Kiss",
+    "sijalle": 5
+   }
+  ],
+  "bm-bruno-mars": [
+   {
+    "n": "Uptown Funk",
+    "sijalle": 1
+   },
+   {
+    "n": "Die With a Smile",
+    "sijalle": 8
+   },
+   {
+    "n": "APT.",
+    "a": [
+     "apt"
+    ],
+    "sijalle": 8
+   }
+  ],
+  "bm-george-michael": [
+   {
+    "n": "Last Christmas",
+    "sijalle": 1
+   }
+  ],
+  "bm-snoop-dogg": [
+   {
+    "n": "California Gurls",
+    "sijalle": 6
+   },
+   {
+    "n": "Still D.R.E.",
+    "a": [
+     "still dre"
+    ],
+    "sijalle": 3
+   }
+  ],
+  "bm-celine-dion": [
+   {
+    "n": "Tell Him",
+    "sijalle": 30
+   },
+   {
+    "n": "Pour que tu m'aimes encore",
+    "a": [
+     "pour que tu maimes encore"
+    ],
+    "sijalle": 25
+   }
+  ],
+  "bm-charli-xcx": [
+   {
+    "n": "I Love It",
+    "sijalle": 2
+   },
+   {
+    "n": "Fancy",
+    "sijalle": 4
+   }
+  ],
+  "bm-bad-bunny": [
+   {
+    "n": "I Like It",
+    "sijalle": 4
+   }
+  ],
+  "bm-sam-smith": [
+   {
+    "n": "Promises",
+    "sijalle": 15
+   }
+  ],
+  "bm-daft-punk-pharrell-williams-j": [
+   {
+    "n": "Starboy",
+    "sijalle": 8
+   }
+  ],
+  "bm-rammstein": [
+   {
+    "n": "Pussy",
+    "sijalle": 20
+   }
+  ],
+  "tutut-pitbull": [
+   {
+    "n": "On the Floor",
+    "sijalle": 2
+   }
+  ],
+  "tutut-macklemore": [
+   {
+    "n": "Downtown",
+    "sijalle": 4
+   }
+  ],
+  "alb-j-karjalainen": [
+   {
+    "n": "J. Karjalainen ja Mustat Lasit",
+    "a": [
+     "mustat lasit",
+     "j karjalainen ja mustat lasit"
+    ],
+    "sijalle": 6
+   },
+   {
+    "n": "Yö kun saapuu Helsinkiin",
+    "a": [
+     "yö kun saapuu"
+    ],
+    "sijalle": 6
+   },
+   {
+    "n": "Tatsum tisal",
+    "sijalle": 6
+   },
+   {
+    "n": "Doris",
+    "sijalle": 6
+   },
+   {
+    "n": "Varaani",
+    "sijalle": 6
+   },
+   {
+    "n": "Kookospähkinäkitara",
+    "sijalle": 6
+   },
+   {
+    "n": "Lumipallo",
+    "sijalle": 6
+   },
+   {
+    "n": "J. Karjalainen Electric Sauna",
+    "a": [
+     "electric sauna"
+    ],
+    "sijalle": 6
+   },
+   {
+    "n": "Electric Picnic",
+    "sijalle": 6
+   },
+   {
+    "n": "Marjaniemessä",
+    "sijalle": 6
+   },
+   {
+    "n": "Valtatie",
+    "sijalle": 6
+   }
+  ]
+ },
+ "alias": {
+  "biisit-abba": {
+   "Don't Shut Me Down": [
+    "Dont Shut Me Down"
+   ],
+   "If It Wasn't for the Nights": [
+    "If It Wasnt for the Nights"
+   ],
+   "I've Been Waiting for You": [
+    "Ive Been Waiting for You"
+   ],
+   "That's Me": [
+    "Thats Me"
+   ],
+   "She's My Kind of Girl": [
+    "Shes My Kind of Girl"
+   ],
+   "I'm a Marionette": [
+    "Im a Marionette"
+   ],
+   "I'm Still Alive": [
+    "Im Still Alive"
+   ],
+   "Love Isn't Easy (But It Sure Is Hard Enough)": [
+    "Love Isnt Easy"
+   ],
+   "Me and Bobby and Bobby's Brother": [
+    "Me and Bobby and Bobbys Brother"
+   ],
+   "Rock'n Roll Band": [
+    "Rockn Roll Band"
+   ]
+  },
+  "biisit-anssi-kela": {
+   "Do They Know It’s Christmas?": [
+    "Do They Know Its Christmas?"
+   ],
+   "Mikan Faijan BMW": [
+    "mikan faijan bemari",
+    "faijan bmw",
+    "mikan faijan bemu"
+   ]
+  },
+  "biisit-dingo": {
+   "The House Without a Name - Autiotalo": [
+    "The House Without a Name"
+   ],
+   "Levoton tuhkimo": [
+    "tuhkimo"
+   ],
+   "Valkoiset tiikerit": [
+    "tiikerit"
+   ]
+  },
+  "biisit-eppu-normaali": {
+   "Lainelautaileva Lehmänmaha R & R": [
+    "Lainelautaileva Lehmänmaha R and R"
+   ],
+   "Jäähyväiset Rock'n'Rollille": [
+    "Jäähyväiset RocknRollille"
+   ],
+   "Lainelautailevan Lehmän Maha Rock'n'roll": [
+    "Lainelautailevan Lehmän Maha Rocknroll"
+   ],
+   "Nyt reppuni jupiset riimisi rupiset": [
+    "nyt reppuni",
+    "nyt reppuni jupiset"
+   ],
+   "Kaikki häipyy, on vain nyt": [
+    "kaikki häipyy"
+   ]
+  },
+  "biisit-haloo-helsinki": {
+   "Oh No Let's Go": [
+    "Oh No Lets Go"
+   ]
+  },
+  "biisit-him": {
+   "Passion's Killing Floor": [
+    "Passions Killing Floor"
+   ],
+   "Don't Fear the Reaper": [
+    "Dont Fear the Reaper"
+   ],
+   "Please Don't Let It Go": [
+    "Please Dont Let It Go"
+   ],
+   "It's All Tears (Drown In This Love)": [
+    "Its All Tears"
+   ],
+   "Don't Close Your Heart": [
+    "Dont Close Your Heart"
+   ],
+   "Love's Requiem": [
+    "Loves Requiem"
+   ],
+   "It's All Tears": [
+    "Its All Tears"
+   ],
+   "Drawn & Quartered": [
+    "Drawn and Quartered"
+   ],
+   "Lucifer's Chorale": [
+    "Lucifers Chorale"
+   ],
+   "Bury Me Deep Inside": [
+    "bury me deep inside your arms",
+    "bury me deep inside your heart"
+   ],
+   "Wings of a Butterfly": [
+    "rip out the wings of a butterfly"
+   ]
+  },
+  "biisit-irwin-goodman": {
+   "Makea elämä - makeat vuodet": [
+    "Makea elämä"
+   ],
+   "Pikkutonttu - Maitoparta": [
+    "Pikkutonttu"
+   ],
+   "I'm Livin', I'm Lovin'": [
+    "Im Livin, Im Lovin"
+   ],
+   "Minä pidän susta - sinä pidät musta": [
+    "Minä pidän susta"
+   ],
+   "M*******o Ja Lakupelle": [
+    "lakupelle"
+   ]
+  },
+  "biisit-juice-leskinen": {
+   "Turvallisuus & Yhteistyö": [
+    "Turvallisuus and Yhteistyö"
+   ],
+   "Rock'n'roll'n'blues'n'jazz": [
+    "Rocknrollnbluesnjazz"
+   ],
+   "Alfa Romeo & Julia": [
+    "Alfa Romeo and Julia"
+   ],
+   "I'm a Woman You're a Woman": [
+    "Im a Woman Youre a Woman"
+   ]
+  },
+  "biisit-jvg": {
+   "Matti & Teppo": [
+    "Matti and Teppo"
+   ]
+  },
+  "biisit-kaija-koo": {
+   "Won't Let Go": [
+    "Wont Let Go"
+   ],
+   "Pariisi - Helsinki": [
+    "Pariisi"
+   ],
+   "Velho - I Can Hear Your Heartbeat": [
+    "Velho"
+   ],
+   "Minun Tuulessa Soi": [
+    "tuulessa soi"
+   ]
+  },
+  "biisit-kari-tapio": {
+   "Juna kulkee - Il Treno Va": [
+    "Juna kulkee",
+    "juna kulkee"
+   ],
+   "Elämältä kaiken sain - Every Little Move She Makes": [
+    "Elämältä kaiken sain"
+   ],
+   "Aikaan täysikuun - California Blue": [
+    "Aikaan täysikuun"
+   ],
+   "Vihreät niittyt - Greenfields": [
+    "Vihreät niittyt"
+   ],
+   "Maailman valot - Za okoshkom svetu malo": [
+    "Maailman valot"
+   ],
+   "Se päivä tulee kerran - The Way It Used To Be": [
+    "Se päivä tulee kerran"
+   ],
+   "Sateenkaaren tuolla puolen - Somewhere Over the Rainbow": [
+    "Sateenkaaren tuolla puolen"
+   ],
+   "Miten väärin tein - Let Me Try Again": [
+    "Miten väärin tein"
+   ],
+   "Olet kaikki - You're My World": [
+    "Olet kaikki - Youre My World"
+   ],
+   "Etäisyyden äänet - Everybody's Talking": [
+    "Etäisyyden äänet - Everybodys Talking"
+   ],
+   "Romantica - Romantica": [
+    "Romantica"
+   ],
+   "Rakkauskirjeitä hiekassa - Love Letters In the Sand": [
+    "Rakkauskirjeitä hiekassa"
+   ],
+   "Uneen aika vaipuu - Charly": [
+    "Uneen aika vaipuu"
+   ]
+  },
+  "biisit-katri-helena": {
+   "Lintu ja lapsi - L'oiseau et l'enfant": [
+    "Lintu ja lapsi - Loiseau et lenfant"
+   ],
+   "Taivas Sylissäni - Himlen I Min Famn": [
+    "Taivas Sylissäni"
+   ],
+   "Jouluyö, Juhlayö - Stille Nacht, Heilige Nacht": [
+    "Jouluyö, Juhlayö"
+   ],
+   "Maa On Niin Kaunis - Härlig Är Jorden": [
+    "Maa On Niin Kaunis"
+   ],
+   "Valheita Vain - Little Lies": [
+    "Valheita Vain"
+   ],
+   "Miksi et Viereen Jää - Love Is All Around Me": [
+    "Miksi et Viereen Jää"
+   ],
+   "Lapset eilispäivän auringon - Bez tebja": [
+    "Lapset eilispäivän auringon"
+   ],
+   "Kesään - Sommer": [
+    "Kesään"
+   ]
+  },
+  "biisit-lordi": {
+   "Who's Your Daddy": [
+    "Whos Your Daddy"
+   ],
+   "Let's Go Slaughter He-Man (I Wanna Be the Beast-Man in the Masters of the Universe)": [
+    "Lets Go Slaughter He-Man"
+   ],
+   "We're Not Bad For the Kids (We're Worse)": [
+    "Were Not Bad For the Kids"
+   ],
+   "She's a Demon": [
+    "Shes a Demon"
+   ],
+   "I'm the Best": [
+    "Im the Best"
+   ],
+   "I'm Sorry I'm Not Sorry": [
+    "Im Sorry Im Not Sorry"
+   ],
+   "SCG5: It's a Boy!": [
+    "SCG5: Its a Boy!"
+   ],
+   "Amen's Lament to Ra": [
+    "Amens Lament to Ra"
+   ],
+   "Granny's Gone Crazy": [
+    "Grannys Gone Crazy"
+   ],
+   "Devil's Lullaby": [
+    "Devils Lullaby"
+   ],
+   "Amen's Lament to Ra II": [
+    "Amens Lament to Ra II"
+   ],
+   "Hella's Kitchen": [
+    "Hellas Kitchen"
+   ],
+   "Your Tongue's Got the Cat": [
+    "Your Tongues Got the Cat"
+   ]
+  },
+  "biisit-nightwish": {
+   "How's the Heart?": [
+    "Hows the Heart?"
+   ],
+   "All the Works of Nature Which Adorn the World - Vista": [
+    "All the Works of Nature Which Adorn the World"
+   ],
+   "All the Works of Nature Which Adorn the World - The Blue": [
+    "All the Works of Nature Which Adorn the World"
+   ],
+   "All the Works of Nature Which Adorn the World - Ad Astra": [
+    "All the Works of Nature Which Adorn the World"
+   ],
+   "All the Works of Nature Which Adorn the World - The Green": [
+    "All the Works of Nature Which Adorn the World"
+   ],
+   "All the Works of Nature Which Adorn the World - Moors": [
+    "All the Works of Nature Which Adorn the World"
+   ],
+   "All the Works of Nature Which Adorn the World - Aurorae": [
+    "All the Works of Nature Which Adorn the World"
+   ],
+   "All the Works of Nature Which Adorn the World - Quiet as the Show": [
+    "All the Works of Nature Which Adorn the World"
+   ],
+   "All the Works of Nature Which Adorn the World - Anthropocene (Including \"Hurrian Hymn to Nikkal\")": [
+    "All the Works of Nature Which Adorn the World"
+   ],
+   "Dead Boy's Poem": [
+    "Dead Boys Poem"
+   ],
+   "Creek Mary's Blood": [
+    "Creek Marys Blood"
+   ],
+   "Devil & the Deep Dark Ocean": [
+    "Devil and the Deep Dark Ocean"
+   ]
+  },
+  "biisit-queen": {
+   "Don't Stop Me Now": [
+    "Dont Stop Me Now"
+   ],
+   "Don't Stop Me Now (With Long-Lost Guitars)": [
+    "Dont Stop Me Now"
+   ],
+   "Thank God It's Christmas": [
+    "Thank God Its Christmas"
+   ],
+   "You're My Best Friend": [
+    "Youre My Best Friend"
+   ],
+   "It's A Hard Life": [
+    "Its A Hard Life"
+   ],
+   "Now I'm Here": [
+    "Now Im Here"
+   ],
+   "I'm Going Slightly Mad": [
+    "Im Going Slightly Mad"
+   ],
+   "Don't Stop Me Now (...Revisited)": [
+    "Dont Stop Me Now"
+   ],
+   "You Don't Fool Me": [
+    "You Dont Fool Me"
+   ],
+   "I'm In Love With My Car": [
+    "Im In Love With My Car"
+   ],
+   "(You're So Square) Baby I Don't Care": [
+    "Baby I Dont Care"
+   ],
+   "A Winter's Tale": [
+    "A Winters Tale"
+   ],
+   "All God's People": [
+    "All Gods People"
+   ],
+   "Can't Get Enough": [
+    "Cant Get Enough"
+   ],
+   "Don't Lose Your Head": [
+    "Dont Lose Your Head"
+   ],
+   "Don't Try So Hard": [
+    "Dont Try So Hard"
+   ],
+   "Don't Try Suicide": [
+    "Dont Try Suicide"
+   ],
+   "Dreamer's Ball": [
+    "Dreamers Ball"
+   ],
+   "Flash's Theme": [
+    "Flashs Theme"
+   ],
+   "Flash's Theme Reprise": [
+    "Flashs Theme Reprise"
+   ],
+   "I Can't Live With You": [
+    "I Cant Live With You"
+   ],
+   "I Can't Live With You (1997 Rocks Retake)": [
+    "I Cant Live With You"
+   ],
+   "I Guess We’re All Falling Out": [
+    "I Guess Were All Falling Out"
+   ],
+   "If You Can't Beat Them": [
+    "If You Cant Beat Them"
+   ],
+   "It's A Beautiful Day": [
+    "Its A Beautiful Day"
+   ],
+   "It's A Beautiful Day (Reprise)": [
+    "Its A Beautiful Day"
+   ],
+   "It's Late": [
+    "Its Late"
+   ],
+   "Khashoggi's Ship": [
+    "Khashoggis Ship"
+   ],
+   "Khashoggi's Ship (Backing Track)": [
+    "Khashoggis Ship"
+   ],
+   "Khashoggi's Ship (Original Take)": [
+    "Khashoggis Ship"
+   ],
+   "Leaving Home Ain't Easy": [
+    "Leaving Home Aint Easy"
+   ],
+   "Looks Like It's Gonna Be A Good Night": [
+    "Looks Like Its Gonna Be A Good Night"
+   ],
+   "Ming's Theme (In The Court Of Ming The Merciless)": [
+    "Mings Theme"
+   ],
+   "Radio Ga Ga": [
+    "radio gaga"
+   ]
+  },
+  "biisit-the-beatles": {
+   "A Hard Day's Night": [
+    "A Hard Days Night"
+   ],
+   "Sgt. Pepper's Lonely Hearts Club Band": [
+    "Sgt. Peppers Lonely Hearts Club Band"
+   ],
+   "Octopus's Garden": [
+    "Octopuss Garden"
+   ],
+   "Can't Buy Me Love": [
+    "Cant Buy Me Love"
+   ],
+   "Maxwell's Silver Hammer": [
+    "Maxwells Silver Hammer"
+   ],
+   "You've Got to Hide Your Love Away": [
+    "Youve Got to Hide Your Love Away"
+   ],
+   "Don't Let Me Down": [
+    "Dont Let Me Down"
+   ],
+   "When I'm Sixty-Four": [
+    "When Im Sixty-Four"
+   ],
+   "I'm Only Sleeping": [
+    "Im Only Sleeping"
+   ],
+   "I've Just Seen a Face": [
+    "Ive Just Seen a Face"
+   ],
+   "I'm So Tired": [
+    "Im So Tired"
+   ],
+   "She's Leaving Home": [
+    "Shes Leaving Home"
+   ],
+   "I'm Looking Through You": [
+    "Im Looking Through You"
+   ],
+   "You Won't See Me": [
+    "You Wont See Me"
+   ],
+   "I'll Follow the Sun": [
+    "Ill Follow the Sun"
+   ],
+   "Mother Nature's Son": [
+    "Mother Natures Son"
+   ],
+   "Baby, You're a Rich Man": [
+    "Baby, Youre a Rich Man"
+   ],
+   "Don't Pass Me By": [
+    "Dont Pass Me By"
+   ],
+   "Sgt. Pepper's Lonely Hearts Club Band (Reprise)": [
+    "Sgt. Peppers Lonely Hearts Club Band"
+   ],
+   "Why Don't We Do It In the Road?": [
+    "Why Dont We Do It In the Road?"
+   ],
+   "Everybody's Got Something to Hide Except Me and My Monkey": [
+    "Everybodys Got Something to Hide Except Me and My Monkey"
+   ],
+   "You're Going to Lose That Girl": [
+    "Youre Going to Lose That Girl"
+   ],
+   "I'm Happy Just to Dance with You": [
+    "Im Happy Just to Dance with You"
+   ],
+   "It's Only Love": [
+    "Its Only Love"
+   ],
+   "(You're So Square) Baby I Don’t Care (Studio Jam)": [
+    "Baby I Dont Care"
+   ],
+   "A Hard Day's Night (Take 1)": [
+    "A Hard Days Night"
+   ],
+   "Ain't She Sweet": [
+    "Aint She Sweet"
+   ],
+   "Ain't She Sweet (Studio Jam)": [
+    "Aint She Sweet"
+   ],
+   "All I've Got To Do": [
+    "All Ive Got To Do"
+   ],
+   "Baby It's You": [
+    "Baby Its You"
+   ],
+   "Baby's In Black": [
+    "Babys In Black"
+   ],
+   "Baby, You're A Rich Man (Takes 11 And 12)": [
+    "Baby, Youre A Rich Man"
+   ],
+   "Can't Buy Me Love (Takes 1 & 2)": [
+    "Cant Buy Me Love"
+   ]
+  },
+  "biisit-the-rasmus": {
+   "October & April": [
+    "October and April"
+   ],
+   "I'm a Mess": [
+    "Im a Mess"
+   ],
+   "It's Your Night": [
+    "Its Your Night"
+   ],
+   "One & Only": [
+    "One and Only"
+   ],
+   "Lucifer's Angel": [
+    "Lucifers Angel"
+   ],
+   "I'm Coming for You": [
+    "Im Coming for You"
+   ],
+   "Someone's Gonna Light You Up": [
+    "Someones Gonna Light You Up"
+   ],
+   "Don't Let Go": [
+    "Dont Let Go"
+   ],
+   "You Don't See Me": [
+    "You Dont See Me"
+   ],
+   "Can't Stop Me": [
+    "Cant Stop Me"
+   ],
+   "Friends Don't Do Like That": [
+    "Friends Dont Do Like That"
+   ],
+   "Since You've Been Gone": [
+    "Since Youve Been Gone"
+   ],
+   "F-F-F-Falling": [
+    "falling",
+    "fffalling",
+    "ffffalling",
+    "f f falling"
+   ]
+  },
+  "biisit-yo": {
+   "Puolet taivaasta - puolet helvetistä": [
+    "Puolet taivaasta"
+   ],
+   "Likaiset legendat I": [
+    "likaiset legendat"
+   ]
+  },
+  "alb-popeda": {
+   "Kans'an Popeda": [
+    "Kansan Popeda"
+   ],
+   "500 cc": [
+    "500cc"
+   ],
+   "H.Ö.N.Ö.": [
+    "hönö"
+   ],
+   "Raswaa koneeseen!": [
+    "rasvaa koneeseen"
+   ]
+  },
+  "alb-the-beatles": {
+   "A Hard Day’s Night": [
+    "A Hard Days Night"
+   ],
+   "Sgt. Pepper’s Lonely Hearts Club Band": [
+    "Sgt. Peppers Lonely Hearts Club Band"
+   ]
+  },
+  "alb-leevi-and-the-leavings": {
+   "Mies joka toi rock’n’rollin Suomeen": [
+    "Mies joka toi rocknrollin Suomeen"
+   ]
+  },
+  "alb-madonna": {
+   "I’m Breathless": [
+    "Im Breathless"
+   ],
+   "Who’s That Girl: Original Motion Picture Soundtrack": [
+    "Whos That Girl: Original Motion Picture Soundtrack"
+   ],
+   "Confessions on a Dance Floor": [
+    "confessions"
+   ]
+  },
+  "alb-cheek": {
+   "Human & Beast": [
+    "Human and Beast",
+    "human and beast"
+   ],
+   "Jare Henrik Tiihonen 2": [
+    "jht 2",
+    "jht2"
+   ],
+   "50/50": [
+    "fifty fifty"
+   ],
+   "\"Pitää Pystyy Elää\" Streetteippi": [
+    "pitää pystyy elää"
+   ]
+  },
+  "bm-michael-jackson": {
+   "Don't Stop 'Til You Get Enough": [
+    "Dont Stop Til You Get Enough"
+   ],
+   "They Don't Care About Us": [
+    "They Dont Care About Us"
+   ],
+   "I Just Can't Stop Loving You": [
+    "I Just Cant Stop Loving You"
+   ],
+   "She's Out of My Life": [
+    "Shes Out of My Life"
+   ],
+   "I Can't Help It": [
+    "I Cant Help It"
+   ],
+   "It's the Falling in Love": [
+    "Its the Falling in Love"
+   ],
+   "Don't Walk Away": [
+    "Dont Walk Away"
+   ],
+   "Can't Let Her Get Away": [
+    "Cant Let Her Get Away"
+   ]
+  },
+  "bm-elvis-presley": {
+   "Can't Help Falling In Love": [
+    "Cant Help Falling In Love"
+   ],
+   "Don't Be Cruel": [
+    "Dont Be Cruel"
+   ],
+   "I'll Be Home for Christmas": [
+    "Ill Be Home for Christmas"
+   ],
+   "It's Now or Never": [
+    "Its Now or Never"
+   ],
+   "That's All Right": [
+    "Thats All Right"
+   ],
+   "There's Always Me": [
+    "Theres Always Me"
+   ],
+   "Don't": [
+    "Dont"
+   ],
+   "I Just Can't Help Believin'": [
+    "I Just Cant Help Believin"
+   ],
+   "Don't Cry Daddy": [
+    "Dont Cry Daddy"
+   ],
+   "Baby Let's Play House": [
+    "Baby Lets Play House"
+   ],
+   "I've Got a Thing About You Baby": [
+    "Ive Got a Thing About You Baby"
+   ],
+   "You've Lost That Lovin' Feelin'": [
+    "Youve Lost That Lovin Feelin"
+   ],
+   "I've Lost You": [
+    "Ive Lost You"
+   ],
+   "I´m Gonna Sit Right Down and Cry": [
+    "Im Gonna Sit Right Down and Cry"
+   ],
+   "I'm Gonna Sit Right Down & Cry (Over You)": [
+    "Im Gonna Sit Right Down & Cry",
+    "Im Gonna Sit Right Down and Cry"
+   ],
+   "You're a Heartbreaker": [
+    "Youre a Heartbreaker"
+   ],
+   "That's Alright Mama": [
+    "Thats Alright Mama"
+   ],
+   "I'll Be There": [
+    "Ill Be There"
+   ],
+   "I'm So Lonesome I Could Cry": [
+    "Im So Lonesome I Could Cry"
+   ],
+   "Until It's Time for You to Go": [
+    "Until Its Time for You to Go"
+   ],
+   "You Can't Say No In Acapulco": [
+    "You Cant Say No In Acapulco"
+   ],
+   "I Can't Help It": [
+    "I Cant Help It"
+   ],
+   "I Don't Care If the Sun Don't Shine": [
+    "I Dont Care If the Sun Dont Shine"
+   ],
+   "You'll Never Walk Alone": [
+    "Youll Never Walk Alone"
+   ],
+   "It's Midnight": [
+    "Its Midnight"
+   ],
+   "I’m Left, You’re Right, She’s Gone": [
+    "Im Left, Youre Right, Shes Gone"
+   ],
+   "That's All Right Mama": [
+    "Thats All Right Mama"
+   ],
+   "In My Father's House": [
+    "In My Fathers House"
+   ],
+   "Let's Play House": [
+    "Lets Play House"
+   ]
+  },
+  "bm-shakira": {
+   "Hips Don't Lie": [
+    "Hips Dont Lie",
+    "hips dont lie"
+   ],
+   "Can't Remember to Forget You": [
+    "Cant Remember to Forget You"
+   ],
+   "Don't Wait Up": [
+    "Dont Wait Up"
+   ],
+   "Don't Bother": [
+    "Dont Bother"
+   ],
+   "You Don't Care About Me": [
+    "You Dont Care About Me"
+   ],
+   "Je L'aime a Mourir": [
+    "Je Laime a Mourir"
+   ]
+  },
+  "bm-madonna": {
+   "Papa Don't Preach": [
+    "Papa Dont Preach"
+   ],
+   "You'll See": [
+    "Youll See"
+   ],
+   "Don't Tell Me": [
+    "Dont Tell Me"
+   ],
+   "Don't Cry for Me Argentina": [
+    "Dont Cry for Me Argentina"
+   ],
+   "Who's That Girl": [
+    "Whos That Girl"
+   ],
+   "I'll Remember": [
+    "Ill Remember"
+   ],
+   "Love Don't Live Here Anymore": [
+    "Love Dont Live Here Anymore"
+   ],
+   "Where's the Party": [
+    "Wheres the Party"
+   ],
+   "Can't Stop": [
+    "Cant Stop"
+   ],
+   "He's a Man": [
+    "Hes a Man"
+   ]
+  },
+  "bm-lady-gaga": {
+   "I'll Never Love Again": [
+    "Ill Never Love Again"
+   ],
+   "I Don't Know What Love Is": [
+    "I Dont Know What Love Is"
+   ],
+   "Don't Call Tonight": [
+    "Dont Call Tonight"
+   ],
+   "Sinner's Prayer": [
+    "Sinners Prayer"
+   ],
+   "Can’t Stop the High": [
+    "Cant Stop the High"
+   ],
+   "That's Entertainment": [
+    "Thats Entertainment"
+   ]
+  },
+  "bm-taylor-swift": {
+   "Don’t Blame Me": [
+    "Dont Blame Me"
+   ],
+   "Miss Americana & The Heartbreak Prince": [
+    "Miss Americana and The Heartbreak Prince"
+   ],
+   "Who’s Afraid of Little Old Me?": [
+    "Whos Afraid of Little Old Me?"
+   ],
+   "You're On Your Own, Kid": [
+    "Youre On Your Own, Kid"
+   ],
+   "New Year’s Day": [
+    "New Years Day"
+   ],
+   "This Is Why We Can’t Have Nice Things": [
+    "This Is Why We Cant Have Nice Things"
+   ],
+   "You’re Losing Me": [
+    "Youre Losing Me"
+   ],
+   "It’s Nice To Have A Friend": [
+    "Its Nice To Have A Friend"
+   ],
+   "Now That We Don't Talk": [
+    "Now That We Dont Talk"
+   ],
+   "Would've, Could've, Should've": [
+    "Wouldve, Couldve, Shouldve"
+   ],
+   "Say Don't Go": [
+    "Say Dont Go"
+   ],
+   "Soon You’ll Get Better": [
+    "Soon Youll Get Better"
+   ],
+   "I Look in People's Windows": [
+    "I Look in Peoples Windows"
+   ],
+   "it's time to go": [
+    "its time to go"
+   ],
+   "We Are Never Ever Getting Back Together": [
+    "we are never getting back together"
+   ]
+  },
+  "bm-metallica": {
+   "Seek & Destroy": [
+    "Seek and Destroy",
+    "seek and destroy"
+   ],
+   "Don't Tread On Me": [
+    "Dont Tread On Me"
+   ],
+   "Now That We’re Dead": [
+    "Now That Were Dead"
+   ],
+   "Suicide & Redemption": [
+    "Suicide and Redemption"
+   ],
+   "Tuesday's Gone": [
+    "Tuesdays Gone"
+   ],
+   "It's Electric": [
+    "Its Electric"
+   ],
+   "Devil's Dance": [
+    "Devils Dance"
+   ],
+   "Low Man's Lyric": [
+    "Low Mans Lyric"
+   ],
+   "Broken, Beat & Scarred": [
+    "Broken, Beat and Scarred"
+   ],
+   "Welcome Home (Sanitarium)": [
+    "sanitarium"
+   ]
+  },
+  "bm-celine-dion": {
+   "It's All Coming Back to Me Now": [
+    "Its All Coming Back to Me Now"
+   ],
+   "I'm Alive": [
+    "Im Alive"
+   ],
+   "That's the Way It Is": [
+    "Thats the Way It Is"
+   ],
+   "Hymne à l'amour": [
+    "Hymne à lamour"
+   ],
+   "Tout l'or des hommes": [
+    "Tout lor des hommes"
+   ],
+   "Don't Save It All for Christmas Day": [
+    "Dont Save It All for Christmas Day"
+   ],
+   "S'il suffisait d'aimer": [
+    "Sil suffisait daimer"
+   ],
+   "If That's What It Takes": [
+    "If Thats What It Takes"
+   ],
+   "L'étoile": [
+    "Létoile"
+   ],
+   "I'm Your Angel": [
+    "Im Your Angel"
+   ],
+   "Si c'était à refaire": [
+    "Si cétait à refaire"
+   ],
+   "D'amour ou d'amitié": [
+    "Damour ou damitié"
+   ],
+   "Goodbye's (The Saddest Word)": [
+    "Goodbyes"
+   ],
+   "Nobody's Watching": [
+    "Nobodys Watching"
+   ],
+   "Love Doesn't Ask Why": [
+    "Love Doesnt Ask Why"
+   ],
+   "J'irai où tu iras": [
+    "Jirai où tu iras"
+   ],
+   "On s'est aimé à cause": [
+    "On sest aimé à cause"
+   ],
+   "Let's Talk About Love": [
+    "Lets Talk About Love"
+   ],
+   "It's Hard to Say Goodbye": [
+    "Its Hard to Say Goodbye"
+   ],
+   "Je n'ai pas besoin d'amour": [
+    "Je nai pas besoin damour"
+   ],
+   "I Don't Know": [
+    "I Dont Know"
+   ],
+   "La mer et l'enfant": [
+    "La mer et lenfant"
+   ],
+   "I'll Be": [
+    "Ill Be"
+   ],
+   "Si je n'ai rien de toi": [
+    "Si je nai rien de toi"
+   ],
+   "Une chance qu'on s'a (duo Jean-Pierre Ferland)": [
+    "Une chance quon sa"
+   ],
+   "Plus qu'ailleurs": [
+    "Plus quailleurs"
+   ],
+   "Celle qui m'a tout appris": [
+    "Celle qui ma tout appris"
+   ],
+   "Et s'il n'en restait qu'une (je serais celle-là)": [
+    "Et sil nen restait quune"
+   ],
+   "Je cherche l'ombre": [
+    "Je cherche lombre"
+   ],
+   "It's a Man's Man's Man's World": [
+    "Its a Mans Mans Mans World"
+   ],
+   "Ain't Gonna Look the Other Way": [
+    "Aint Gonna Look the Other Way"
+   ],
+   "Hymne à l'amitié": [
+    "Hymne à lamitié"
+   ],
+   "A Mother's Prayer": [
+    "A Mothers Prayer"
+   ],
+   "My Heart Will Go On": [
+    "titanic"
+   ]
+  },
+  "bm-the-rolling-stones": {
+   "You Can't Always Get What You Want": [
+    "You Cant Always Get What You Want"
+   ],
+   "It's Only Rock 'N' Roll (But I Like It)": [
+    "Its Only Rock N Roll"
+   ],
+   "She's a Rainbow": [
+    "Shes a Rainbow"
+   ],
+   "Can't You Hear Me Knocking": [
+    "Cant You Hear Me Knocking"
+   ],
+   "Let's Spend the Night Together": [
+    "Lets Spend the Night Together"
+   ],
+   "You Know I'm No Good": [
+    "You Know Im No Good"
+   ],
+   "Mother's Little Helper": [
+    "Mothers Little Helper"
+   ],
+   "She's So Cold": [
+    "Shes So Cold"
+   ],
+   "Ain't Too Proud to Beg": [
+    "Aint Too Proud to Beg"
+   ],
+   "It's All Over Now": [
+    "Its All Over Now"
+   ],
+   "Where There's A Will": [
+    "Where Theres A Will"
+   ],
+   "I Can't Quit You Baby": [
+    "I Cant Quit You Baby"
+   ],
+   "Little T&A": [
+    "Little TandA"
+   ],
+   "Don't Stop": [
+    "Dont Stop"
+   ],
+   "Jumpin' Jack Flash": [
+    "jumping jack flash"
+   ]
+  },
+  "bm-david-bowie": {
+   "Let's Dance": [
+    "Lets Dance"
+   ],
+   "I Can't Give Everything Away": [
+    "I Cant Give Everything Away"
+   ],
+   "It Ain't Easy": [
+    "It Aint Easy"
+   ],
+   "I'm Afraid of Americans": [
+    "Im Afraid of Americans"
+   ],
+   "Valentine's Day": [
+    "Valentines Day"
+   ],
+   "John, I'm Only Dancing": [
+    "John, Im Only Dancing"
+   ],
+   "It's No Game, Pt. 1": [
+    "Its No Game, Pt. 1"
+   ],
+   "I'd Rather Be High": [
+    "Id Rather Be High"
+   ],
+   "Let's Spend the Night Together": [
+    "Lets Spend the Night Together"
+   ],
+   "Because You're Young": [
+    "Because Youre Young"
+   ],
+   "It's No Game, Pt. 2": [
+    "Its No Game, Pt. 2"
+   ],
+   "I'm Deranged": [
+    "Im Deranged"
+   ],
+   "Thursday's Child": [
+    "Thursdays Child"
+   ],
+   "Can't Help Thinking About Me": [
+    "Cant Help Thinking About Me"
+   ],
+   "The Heart's Filthy Lesson": [
+    "The Hearts Filthy Lesson"
+   ],
+   "Lucy Can't Dance": [
+    "Lucy Cant Dance"
+   ],
+   "Space Oddity": [
+    "major tom",
+    "ground control to major tom"
+   ]
+  },
+  "bm-miley-cyrus": {
+   "We Can't Stop": [
+    "We Cant Stop"
+   ],
+   "Let’s Get Married": [
+    "Lets Get Married"
+   ],
+   "Can't Be Tamed": [
+    "Cant Be Tamed"
+   ],
+   "Mother's Daughter": [
+    "Mothers Daughter"
+   ],
+   "Every Girl You've Ever Loved": [
+    "Every Girl Youve Ever Loved"
+   ],
+   "Maybe You're Right": [
+    "Maybe Youre Right"
+   ],
+   "We Can't Stop X Where Is My Mind?": [
+    "We Cant Stop X Where Is My Mind?"
+   ],
+   "Pretend You're God": [
+    "Pretend Youre God"
+   ],
+   "Maybe It's": [
+    "Maybe Its"
+   ],
+   "Mother's Daughter X Boys Don't Cry": [
+    "Mothers Daughter X Boys Dont Cry"
+   ],
+   "Don't Walk Away": [
+    "Dont Walk Away"
+   ],
+   "Party In the U.S.A.": [
+    "party in the usa"
+   ]
+  },
+  "bm-whitney-houston": {
+   "It's Not Right but It's Okay": [
+    "Its Not Right but Its Okay"
+   ],
+   "I'm Your Baby Tonight": [
+    "Im Your Baby Tonight"
+   ],
+   "Didn't We Almost Have It All": [
+    "Didnt We Almost Have It All"
+   ],
+   "I'm Every Woman": [
+    "Im Every Woman"
+   ],
+   "I Didn't Know My Own Strength": [
+    "I Didnt Know My Own Strength"
+   ],
+   "You're Still My Man": [
+    "Youre Still My Man"
+   ],
+   "You'll Never Stand Alone": [
+    "Youll Never Stand Alone"
+   ],
+   "I'll Be Home for Christmas": [
+    "Ill Be Home for Christmas"
+   ],
+   "We Didn't Know": [
+    "We Didnt Know"
+   ],
+   "I'm Knockin'": [
+    "Im Knockin"
+   ],
+   "Don't Cry For Me": [
+    "Dont Cry For Me"
+   ]
+  },
+  "bm-amy-winehouse": {
+   "You Know I'm No Good": [
+    "You Know Im No Good"
+   ],
+   "Fool's Gold": [
+    "Fools Gold"
+   ],
+   "You're Wondering Now": [
+    "Youre Wondering Now"
+   ],
+   "We're Still Friends": [
+    "Were Still Friends"
+   ],
+   "Don't Go To Strangers": [
+    "Dont Go To Strangers"
+   ],
+   "Me & Mr Jones": [
+    "Me and Mr Jones"
+   ],
+   "I'm No Good": [
+    "Im No Good"
+   ],
+   "I've Been Drinkin'": [
+    "Ive Been Drinkin"
+   ]
+  },
+  "bm-britney-spears": {
+   "I'm A Slave 4 U": [
+    "Im A Slave 4 U"
+   ],
+   "She'll Never Be Me": [
+    "Shell Never Be Me"
+   ],
+   "I'm Not a Girl, Not Yet a Woman": [
+    "Im Not a Girl, Not Yet a Woman"
+   ],
+   "Til It's Gone": [
+    "Til Its Gone"
+   ],
+   "Don't Let Me Be the Last to Know": [
+    "Dont Let Me Be the Last to Know"
+   ],
+   "Can't Make You Love Me": [
+    "Cant Make You Love Me"
+   ],
+   "Don't Go Knockin' On My Door": [
+    "Dont Go Knockin On My Door"
+   ],
+   "If I'm Dancing": [
+    "If Im Dancing"
+   ],
+   "Don't Cry": [
+    "Dont Cry"
+   ],
+   "That's Where You Take Me": [
+    "Thats Where You Take Me"
+   ],
+   "What It's Like to Be Me": [
+    "What Its Like to Be Me"
+   ],
+   "Don't Keep Me Waiting": [
+    "Dont Keep Me Waiting"
+   ],
+   "...Baby One More Time": [
+    "hit me baby one more time"
+   ]
+  },
+  "bm-rihanna": {
+   "Don't Stop the Music": [
+    "Dont Stop the Music"
+   ],
+   "S&M": [
+    "SandM",
+    "s and m"
+   ],
+   "If It's Lovin' That You Want": [
+    "If Its Lovin That You Want"
+   ],
+   "You Don't Love Me (No, No, No)": [
+    "You Dont Love Me"
+   ],
+   "Kisses Don't Lie": [
+    "Kisses Dont Lie"
+   ],
+   "If It's Lovin That You Want, Pt. 2": [
+    "If Its Lovin That You Want, Pt. 2"
+   ],
+   "What's My Name?": [
+    "Whats My Name?"
+   ],
+   "Nobody's Business": [
+    "Nobodys Business"
+   ]
+  },
+  "bm-frank-sinatra": {
+   "That's Life": [
+    "Thats Life"
+   ],
+   "I've Got My Love to Keep Me Warm": [
+    "Ive Got My Love to Keep Me Warm"
+   ],
+   "I'll Be Home for Christmas": [
+    "Ill Be Home for Christmas"
+   ],
+   "I've Got You Under My Skin": [
+    "Ive Got You Under My Skin"
+   ],
+   "Baby, It's Cold Outside": [
+    "Baby, Its Cold Outside"
+   ],
+   "I've Got the World On a String": [
+    "Ive Got the World On a String"
+   ],
+   "Baby Won't You Please Come Home": [
+    "Baby Wont You Please Come Home"
+   ],
+   "I'm a Fool to Want You": [
+    "Im a Fool to Want You"
+   ],
+   "Let's Face the Music and Dance": [
+    "Lets Face the Music and Dance"
+   ],
+   "I'll Be Seeing You": [
+    "Ill Be Seeing You"
+   ],
+   "Let's Fall In Love": [
+    "Lets Fall In Love"
+   ],
+   "I've Got a Crush on You": [
+    "Ive Got a Crush on You"
+   ],
+   "You'd Be So Nice to Come Home To": [
+    "Youd Be So Nice to Come Home To"
+   ],
+   "Love's Been Good to Me": [
+    "Loves Been Good to Me"
+   ],
+   "I'll Never Smile Again": [
+    "Ill Never Smile Again"
+   ],
+   "Let's Take an Old Fashioned Walk": [
+    "Lets Take an Old Fashioned Walk"
+   ],
+   "It's Only a Paper Moon": [
+    "Its Only a Paper Moon"
+   ],
+   "It's Easy to Remember": [
+    "Its Easy to Remember"
+   ],
+   "Maybe You'll Be There": [
+    "Maybe Youll Be There"
+   ],
+   "You're Lonely and I'm Lonely": [
+    "Youre Lonely and Im Lonely"
+   ],
+   "The Lord's Prayer": [
+    "The Lords Prayer"
+   ],
+   "I'll Take Tallulah": [
+    "Ill Take Tallulah"
+   ],
+   "Mam'selle": [
+    "Mamselle"
+   ],
+   "Brahms's Lullaby": [
+    "Brahmss Lullaby"
+   ],
+   "They Can't Take That Away From Me": [
+    "They Cant Take That Away From Me"
+   ],
+   "IT´S a GOOD DAY": [
+    "ITS a GOOD DAY"
+   ],
+   "I'll Never Smile Again (I'll Never Smile Again)": [
+    "Ill Never Smile Again"
+   ],
+   "You're Sensational": [
+    "Youre Sensational"
+   ],
+   "I'm Gonna Sit Right Down and Write Myself a Letter": [
+    "Im Gonna Sit Right Down and Write Myself a Letter"
+   ],
+   "I'll Never Be the Same": [
+    "Ill Never Be the Same"
+   ],
+   "I'll Be Around": [
+    "Ill Be Around"
+   ],
+   "Can't We Be Friends": [
+    "Cant We Be Friends"
+   ],
+   "They Can't Get That Away From Me": [
+    "They Cant Get That Away From Me"
+   ],
+   "I'm Gonna Sit Right Down & Write Myself a Letter": [
+    "Im Gonna Sit Right Down & Write Myself a Letter",
+    "Im Gonna Sit Right Down and Write Myself a Letter"
+   ],
+   "Let It Snow! Let It Snow! Let It Snow!": [
+    "let it snow"
+   ]
+  },
+  "bm-beyonce": {
+   "That's How You Like It": [
+    "Thats How You Like It"
+   ],
+   "You Don't Love Me (No, No, No)": [
+    "You Dont Love Me"
+   ],
+   "Lift Ev'ry Voice and Sing": [
+    "Lift Evry Voice and Sing"
+   ],
+   "Why Don't You Love Me": [
+    "Why Dont You Love Me"
+   ],
+   "I'd Rather Go Blind": [
+    "Id Rather Go Blind"
+   ],
+   "03' Bonnie & Clyde": [
+    "03' Bonnie and Clyde",
+    "03 Bonnie and Clyde"
+   ],
+   "VIRGO'S GROOVE": [
+    "VIRGOS GROOVE"
+   ],
+   "I'M THAT GIRL": [
+    "IM THAT GIRL"
+   ],
+   "TEXAS HOLD 'EM": [
+    "texas holdem"
+   ]
+  },
+  "bm-jennifer-lopez": {
+   "Let's Get Loud": [
+    "Lets Get Loud"
+   ],
+   "Ain't Your Mama": [
+    "Aint Your Mama"
+   ],
+   "Love Don't Cost a Thing": [
+    "Love Dont Cost a Thing"
+   ],
+   "Ain't It Funny": [
+    "Aint It Funny"
+   ],
+   "I'm Into You": [
+    "Im Into You"
+   ],
+   "I'm Gonna Be Alright": [
+    "Im Gonna Be Alright"
+   ],
+   "I'm Glad": [
+    "Im Glad"
+   ],
+   "I'm Real": [
+    "Im Real"
+   ],
+   "Nobody's Watching (Marry Me)": [
+    "Nobodys Watching"
+   ],
+   "Should've Never": [
+    "Shouldve Never"
+   ],
+   "I've Been Thinkin'": [
+    "Ive Been Thinkin"
+   ],
+   "Can't Get Enough": [
+    "Cant Get Enough"
+   ],
+   "That's Not Me": [
+    "Thats Not Me"
+   ]
+  },
+  "bm-lana-del-rey": {
+   "Don't Let Me Be Misunderstood": [
+    "Dont Let Me Be Misunderstood"
+   ],
+   "Grandfather please stand on the shoulders of my father while he's deep-sea fishing": [
+    "Grandfather please stand on the shoulders of my father while hes deep-sea fishing"
+   ],
+   "Buddy's Rendezvous": [
+    "Buddys Rendezvous"
+   ],
+   "Gods & Monsters": [
+    "Gods and Monsters"
+   ],
+   "A&W": [
+    "AandW"
+   ],
+   "Did you know that there's a tunnel under Ocean Blvd": [
+    "Did you know that theres a tunnel under Ocean Blvd"
+   ]
+  },
+  "bm-avril-lavigne": {
+   "I'm with You": [
+    "Im with You"
+   ],
+   "When You're Gone": [
+    "When Youre Gone"
+   ],
+   "Nobody's Home": [
+    "Nobodys Home"
+   ],
+   "Things I'll Never Say": [
+    "Things Ill Never Say"
+   ],
+   "I’m a Mess": [
+    "Im a Mess"
+   ],
+   "Young & Dumb": [
+    "Young and Dumb"
+   ],
+   "He Wasn't": [
+    "He Wasnt"
+   ],
+   "Tell Me It's Over": [
+    "Tell Me Its Over"
+   ],
+   "Nobody's Fool": [
+    "Nobodys Fool"
+   ],
+   "Knockin' on Heaven's Door": [
+    "Knockin on Heavens Door"
+   ],
+   "You Ain't Seen Nothin' Yet": [
+    "You Aint Seen Nothin Yet"
+   ],
+   "I Don't Give": [
+    "I Dont Give"
+   ],
+   "Here's To Never Growing Up": [
+    "Heres To Never Growing Up"
+   ],
+   "Baby It's Cold Outside": [
+    "Baby Its Cold Outside"
+   ],
+   "Don't Tell Me": [
+    "Dont Tell Me"
+   ],
+   "Sk8er Boi": [
+    "skater boy",
+    "skater boi"
+   ]
+  },
+  "bm-adele": {
+   "Don't You Remember": [
+    "Dont You Remember"
+   ],
+   "He Won't Go": [
+    "He Wont Go"
+   ],
+   "I'll Be Waiting": [
+    "Ill Be Waiting"
+   ],
+   "I Can't Make You Love Me": [
+    "I Cant Make You Love Me"
+   ],
+   "That’s It, I Quit, I’m Movin’ On": [
+    "Thats It, I Quit, Im Movin On"
+   ]
+  },
+  "bm-basshunter": {
+   "Now You're Gone": [
+    "Now Youre Gone"
+   ],
+   "I'm Your Bass Creator": [
+    "Im Your Bass Creator"
+   ],
+   "Angels Ain't Listening": [
+    "Angels Aint Listening"
+   ],
+   "Please Don't Go": [
+    "Please Dont Go"
+   ],
+   "Day & Night": [
+    "Day and Night"
+   ],
+   "Don't Walk Away": [
+    "Dont Walk Away"
+   ],
+   "I Can't Deny": [
+    "I Cant Deny"
+   ],
+   "You're Not Alone": [
+    "Youre Not Alone"
+   ],
+   "Crash & Burn": [
+    "Crash and Burn"
+   ],
+   "The Celtic Harmony & The Chilling Acid": [
+    "The Celtic Harmony and The Chilling Acid"
+   ],
+   "I've Got You Now": [
+    "Ive Got You Now"
+   ],
+   "Vi Sitter I Ventrilo Och Spelar DotA": [
+    "vi sitter i ventrilo"
+   ]
+  },
+  "bm-justin-bieber": {
+   "I THINK YOU'RE SPECIAL": [
+    "I THINK YOURE SPECIAL"
+   ],
+   "I'll Show You": [
+    "Ill Show You"
+   ],
+   "She Don't Like the Lights": [
+    "She Dont Like the Lights"
+   ],
+   "That's What Love Is": [
+    "Thats What Love Is"
+   ],
+   "What's Hatnin'": [
+    "Whats Hatnin"
+   ],
+   "I Don't Care": [
+    "I Dont Care"
+   ]
+  },
+  "bm-selena-gomez": {
+   "Come & Get It": [
+    "Come and Get It",
+    "come and get it"
+   ],
+   "My Mind & Me": [
+    "My Mind and Me"
+   ],
+   "Me & My Girls": [
+    "Me and My Girls"
+   ],
+   "Me & the Rhythm": [
+    "Me and the Rhythm"
+   ],
+   "Don’t Take It Personally": [
+    "Dont Take It Personally"
+   ],
+   "Round & Round": [
+    "Round and Round"
+   ],
+   "Tell Me Something I Don't Know": [
+    "Tell Me Something I Dont Know"
+   ],
+   "Guess You Could Say I’m In Love": [
+    "Guess You Could Say Im In Love"
+   ],
+   "That's More Like It": [
+    "Thats More Like It"
+   ],
+   "Kiss & Tell": [
+    "Kiss and Tell"
+   ],
+   "Don’t Wanna Cry": [
+    "Dont Wanna Cry"
+   ],
+   "Summer's Not Hot": [
+    "Summers Not Hot"
+   ]
+  },
+  "bm-eminem": {
+   "'97 Bonnie & Clyde": [
+    "'97 Bonnie and Clyde",
+    "97 Bonnie and Clyde"
+   ],
+   "It's O.K.": [
+    "Its O.K."
+   ],
+   "Hailie's Song": [
+    "Hailies Song"
+   ],
+   "Alfred's Theme": [
+    "Alfreds Theme"
+   ],
+   "When I'm Gone": [
+    "When Im Gone"
+   ],
+   "I'm Back": [
+    "Im Back"
+   ],
+   "Just Don't Give a Fuck": [
+    "Just Dont Give a Fuck"
+   ],
+   "You Don't Know": [
+    "You Dont Know"
+   ],
+   "My Dad's Gone Crazy": [
+    "My Dads Gone Crazy"
+   ],
+   "Everybody’s Looking At Me": [
+    "Everybodys Looking At Me"
+   ],
+   "Kyrie & Luka": [
+    "Kyrie and Luka"
+   ]
+  },
+  "bm-bob-marley": {
+   "Pimper's Paradise": [
+    "Pimpers Paradise"
+   ],
+   "She's Gone": [
+    "Shes Gone"
+   ],
+   "Baby We've Got A Date (Rock It Baby)": [
+    "Baby Weve Got A Date"
+   ],
+   "Don't Rock My Boat": [
+    "Dont Rock My Boat"
+   ],
+   "I Don't Need Your Love": [
+    "I Dont Need Your Love"
+   ]
+  },
+  "bm-ariana-grande": {
+   "we can't be friends (wait for your love)": [
+    "we cant be friends"
+   ],
+   "Don't Call Me Angel (Charlie's Angels)": [
+    "Dont Call Me Angel"
+   ],
+   "You Don't Know Me": [
+    "You Dont Know Me"
+   ],
+   "They Don't Know": [
+    "They Dont Know"
+   ],
+   "You’ll Never Know": [
+    "Youll Never Know"
+   ],
+   "don't wanna break up again": [
+    "dont wanna break up again"
+   ],
+   "break up with your girlfriend, i'm bored": [
+    "break up with your girlfriend, im bored"
+   ]
+  },
+  "bm-katy-perry": {
+   "WOMAN’S WORLD": [
+    "WOMANS WORLD"
+   ],
+   "Tommie Sunshine's Megasix Smash-Up": [
+    "Tommie Sunshines Megasix Smash-Up"
+   ],
+   "I'm Still Breathing": [
+    "Im Still Breathing"
+   ],
+   "NO TEARS FOR NEW YEAR'S": [
+    "NO TEARS FOR NEW YEARS"
+   ],
+   "I'M HIS, HE'S MINE": [
+    "IM HIS, HES MINE"
+   ]
+  },
+  "bm-pink-floyd": {
+   "Don't Leave Me Now": [
+    "Dont Leave Me Now"
+   ],
+   "The Gunner's Dream": [
+    "The Gunners Dream"
+   ],
+   "The Hero's Return": [
+    "The Heros Return"
+   ],
+   "Wot's... Uh the Deal?": [
+    "Wots... Uh the Deal?"
+   ],
+   "Side 1, pt. 2: It's What We Do": [
+    "Side 1, pt. 2: Its What We Do"
+   ],
+   "Alan's Psychedelic Breakfast": [
+    "Alans Psychedelic Breakfast"
+   ],
+   "Childhood's End": [
+    "Childhoods End"
+   ],
+   "The Gold It's In the...": [
+    "The Gold Its In the..."
+   ],
+   "Shine On You Crazy Diamond, Pts. 1-5 & 7": [
+    "Shine On You Crazy Diamond, Pts. 1-5 and 7"
+   ],
+   "When You're In": [
+    "When Youre In"
+   ],
+   "Rick's Theme": [
+    "Ricks Theme"
+   ]
+  },
+  "bm-billie-eilish": {
+   "when the party's over": [
+    "when the partys over"
+   ],
+   "L’AMOUR DE MA VIE": [
+    "LAMOUR DE MA VIE"
+   ],
+   "Halley's Comet": [
+    "Halleys Comet"
+   ],
+   "&burn": [
+    "andburn"
+   ],
+   "I Didn't Change My Number": [
+    "I Didnt Change My Number"
+   ]
+  },
+  "bm-mariah-carey": {
+   "It's Like That": [
+    "Its Like That"
+   ],
+   "I Don't Wanna Cry": [
+    "I Dont Wanna Cry"
+   ],
+   "It's A Wrap": [
+    "Its A Wrap"
+   ],
+   "Don't Forget About Us": [
+    "Dont Forget About Us"
+   ],
+   "Can't Let Go": [
+    "Cant Let Go"
+   ],
+   "I'll Be There": [
+    "Ill Be There"
+   ],
+   "I Don't": [
+    "I Dont"
+   ],
+   "If It's Over": [
+    "If Its Over"
+   ],
+   "And You Don't Remember": [
+    "And You Dont Remember"
+   ],
+   "There's Got to Be a Way": [
+    "Theres Got to Be a Way"
+   ],
+   "I'm That Chick": [
+    "Im That Chick"
+   ],
+   "You're So Cold": [
+    "Youre So Cold"
+   ],
+   "Can't Take That Away (Mariah's Theme)": [
+    "Cant Take That Away"
+   ],
+   "You're Mine (Eternal)": [
+    "Youre Mine"
+   ],
+   "Rainbow's End": [
+    "Rainbows End"
+   ],
+   "I'll Be Lovin' U Long Time": [
+    "Ill Be Lovin U Long Time"
+   ],
+   "Confetti & Champagne": [
+    "Confetti and Champagne"
+   ],
+   "Auld Lang Syne - The New Year's Anthem": [
+    "Auld Lang Syne - The New Years Anthem"
+   ],
+   "All I Want for Christmas Is You": [
+    "all i want for christmas"
+   ]
+  },
+  "bm-bts": {
+   "Blood Sweat & Tears": [
+    "Blood Sweat and Tears",
+    "blood sweat and tears"
+   ],
+   "I'm Fine": [
+    "Im Fine"
+   ],
+   "Blue & Grey": [
+    "Blue and Grey"
+   ],
+   "Don't Leave Me": [
+    "Dont Leave Me"
+   ],
+   "they don’t know ’bout us": [
+    "they dont know bout us"
+   ],
+   "Burning Up (FIRE)": [
+    "fire"
+   ]
+  },
+  "bm-kylie-minogue": {
+   "Can't Get You Out of My Head": [
+    "Cant Get You Out of My Head",
+    "la la la"
+   ],
+   "Can't Get Blue Monday Out of My Head": [
+    "Cant Get Blue Monday Out of My Head"
+   ],
+   "Music's Too Sad Without You": [
+    "Musics Too Sad Without You"
+   ],
+   "Can't Stop Writing Songs About You": [
+    "Cant Stop Writing Songs About You"
+   ],
+   "Say the Word - I'll Be There": [
+    "Say the Word - Ill Be There"
+   ],
+   "Wouldn't Change a Thing": [
+    "Wouldnt Change a Thing"
+   ],
+   "It's the Most Wonderful Time of the Year": [
+    "Its the Most Wonderful Time of the Year"
+   ],
+   "Can't Beat the Feeling": [
+    "Cant Beat the Feeling"
+   ]
+  },
+  "bm-led-zeppelin": {
+   "Since I've Been Loving You": [
+    "Since Ive Been Loving You"
+   ],
+   "Babe I'm Gonna Leave You": [
+    "Babe Im Gonna Leave You"
+   ],
+   "D'yer Mak'er": [
+    "Dyer Maker"
+   ],
+   "I Can't Quit You Baby": [
+    "I Cant Quit You Baby"
+   ],
+   "That's the Way": [
+    "Thats the Way"
+   ],
+   "Nobody's Fault But Mine": [
+    "Nobodys Fault But Mine"
+   ],
+   "We're Gonna Groove": [
+    "Were Gonna Groove"
+   ],
+   "I'm Gonna Crawl": [
+    "Im Gonna Crawl"
+   ],
+   "Bonzo's Montreux": [
+    "Bonzos Montreux"
+   ],
+   "Walter's Walk": [
+    "Walters Walk"
+   ],
+   "Brandy & Coke (Trampled Under Foot)": [
+    "Brandy and Coke"
+   ],
+   "St. Tristan's Sword": [
+    "St. Tristans Sword"
+   ]
+  },
+  "bm-elton-john": {
+   "I'm Still Standing": [
+    "Im Still Standing"
+   ],
+   "Don't Go Breaking My Heart": [
+    "Dont Go Breaking My Heart"
+   ],
+   "I Guess That's Why They Call It The Blues": [
+    "I Guess Thats Why They Call It The Blues"
+   ],
+   "Saturday Night's Alright for Fighting": [
+    "Saturday Nights Alright for Fighting"
+   ],
+   "Don't Let the Sun Go Down On Me": [
+    "Dont Let the Sun Go Down On Me"
+   ],
+   "It's a sin": [
+    "Its a sin"
+   ],
+   "I've Seen That Movie Too": [
+    "Ive Seen That Movie Too"
+   ],
+   "This Train Don't Stop There Anymore": [
+    "This Train Dont Stop There Anymore"
+   ],
+   "I Think I'm Going to Kill Myself": [
+    "I Think Im Going to Kill Myself"
+   ],
+   "Little Richard’s Bible": [
+    "Little Richards Bible"
+   ],
+   "Your Sister Can't Twist (But She Can Rock 'N Roll)": [
+    "Your Sister Cant Twist"
+   ],
+   "A Woman's Needs": [
+    "A Womans Needs"
+   ],
+   "I Don't Wanna Go On With You Like That": [
+    "I Dont Wanna Go On With You Like That"
+   ],
+   "When a Woman Doesn't Want You": [
+    "When a Woman Doesnt Want You"
+   ],
+   "I Just Can't Wait to Be King": [
+    "I Just Cant Wait to Be King"
+   ],
+   "Elton's Song": [
+    "Eltons Song"
+   ],
+   "The Emperor's New Clothes": [
+    "The Emperors New Clothes"
+   ],
+   "My Father's Gun": [
+    "My Fathers Gun"
+   ]
+  },
+  "bm-linkin-park": {
+   "What I've Done": [
+    "What Ive Done"
+   ],
+   "Don't Stay": [
+    "Dont Stay"
+   ],
+   "Until It's Gone": [
+    "Until Its Gone"
+   ],
+   "I'LL BE GONE": [
+    "ILL BE GONE"
+   ],
+   "Nobody's Listening": [
+    "Nobodys Listening"
+   ],
+   "Valentine's Day": [
+    "Valentines Day"
+   ],
+   "She Couldn't": [
+    "She Couldnt"
+   ]
+  },
+  "bm-dua-lipa": {
+   "Don't Start Now": [
+    "Dont Start Now"
+   ],
+   "We’re Good": [
+    "Were Good"
+   ],
+   "If It Ain’t Me": [
+    "If It Aint Me"
+   ]
+  },
+  "bm-u2": {
+   "I Still Haven't Found What I'm Looking For": [
+    "I Still Havent Found What Im Looking For"
+   ],
+   "You're the Best Thing About Me": [
+    "Youre the Best Thing About Me"
+   ],
+   "New Year's Day": [
+    "New Years Day"
+   ],
+   "Who's Gonna Ride Your Wild Horses": [
+    "Whos Gonna Ride Your Wild Horses"
+   ],
+   "Stuck In a Moment You Can't Get Out Of": [
+    "Stuck In a Moment You Cant Get Out Of"
+   ],
+   "In God's Country": [
+    "In Gods Country"
+   ],
+   "Sometimes You Can't Make It On Your Own": [
+    "Sometimes You Cant Make It On Your Own"
+   ],
+   "Van Diemen's Land": [
+    "Van Diemens Land"
+   ],
+   "Pride (In the Name of Love)": [
+    "in the name of love"
+   ]
+  },
+  "bm-nirvana": {
+   "You Know You're Right": [
+    "You Know Youre Right"
+   ],
+   "Jesus Doesn't Want Me for a Sunbeam": [
+    "Jesus Doesnt Want Me for a Sunbeam"
+   ],
+   "Tourette's": [
+    "Tourettes"
+   ],
+   "Molly's Lips": [
+    "Mollys Lips"
+   ],
+   "Smells Like Teen Spirit": [
+    "teen spirit"
+   ]
+  },
+  "bm-tina-turner": {
+   "What's Love Got to Do with It": [
+    "Whats Love Got to Do with It"
+   ],
+   "We Don't Need Another Hero (Thunderdome)": [
+    "We Dont Need Another Hero"
+   ],
+   "I Can't Stand the Rain": [
+    "I Cant Stand the Rain"
+   ],
+   "Let's Stay Together": [
+    "Lets Stay Together"
+   ],
+   "I Don't Wanna Fight": [
+    "I Dont Wanna Fight"
+   ],
+   "It's Only Love": [
+    "Its Only Love"
+   ],
+   "I Don't Wanna Lose You": [
+    "I Dont Wanna Lose You"
+   ],
+   "You Can't Stop Me Loving You": [
+    "You Cant Stop Me Loving You"
+   ],
+   "I'm Ready": [
+    "Im Ready"
+   ],
+   "It's Only Rock 'N' Roll (But I Like It)": [
+    "Its Only Rock N Roll"
+   ],
+   "Absolutely Nothing's Changed": [
+    "Absolutely Nothings Changed"
+   ],
+   "Don't Leave Me This Way": [
+    "Dont Leave Me This Way"
+   ],
+   "Let's Dance": [
+    "Lets Dance"
+   ],
+   "Let's Pretend We're Married": [
+    "Lets Pretend Were Married"
+   ],
+   "It's Gonna Work Out Fine": [
+    "Its Gonna Work Out Fine"
+   ],
+   "Hold On I'm Coming": [
+    "Hold On Im Coming"
+   ]
+  },
+  "bm-blackpink": {
+   "As If It's Your Last": [
+    "As If Its Your Last"
+   ],
+   "Don't Know What To Do": [
+    "Dont Know What To Do"
+   ],
+   "AS IF IT'S YOUR LAST -JP Ver.": [
+    "AS IF ITS YOUR LAST -JP Ver."
+   ],
+   "YOU & I + ONLY LOOK AT ME": [
+    "YOU and I + ONLY LOOK AT ME"
+   ]
+  },
+  "bm-prince": {
+   "Let's Go Crazy": [
+    "Lets Go Crazy"
+   ],
+   "Mary Don't You Weep": [
+    "Mary Dont You Weep"
+   ],
+   "Let's Work": [
+    "Lets Work"
+   ],
+   "When We're Dancing Close and Slow": [
+    "When Were Dancing Close and Slow"
+   ],
+   "It's Gonna Be Lonely": [
+    "Its Gonna Be Lonely"
+   ],
+   "Baby I'm a Star": [
+    "Baby Im a Star"
+   ],
+   "Girls & Boys": [
+    "Girls and Boys"
+   ],
+   "How Come U Don't Call Me Anymore": [
+    "How Come U Dont Call Me Anymore"
+   ],
+   "It's About That Walk": [
+    "Its About That Walk"
+   ],
+   "It's Gonna Be a Beautiful Night": [
+    "Its Gonna Be a Beautiful Night"
+   ],
+   "I'm Yours": [
+    "Im Yours"
+   ],
+   "Let's Pretend We're Married": [
+    "Lets Pretend Were Married"
+   ],
+   "Father's Song": [
+    "Fathers Song"
+   ],
+   "Christopher Tracy's Parade": [
+    "Christopher Tracys Parade"
+   ]
+  },
+  "bm-50-cent": {
+   "If I Can't": [
+    "If I Cant"
+   ],
+   "I'll Whip Ya Head Boy": [
+    "Ill Whip Ya Head Boy"
+   ],
+   "Still Think I'm Nothing": [
+    "Still Think Im Nothing"
+   ],
+   "Hustler's Ambition": [
+    "Hustlers Ambition"
+   ],
+   "Up feat. Young Geezy & T.I.": [
+    "Up feat. Young Geezy and T.I."
+   ],
+   "I'm Not Rich and Still Lying (Dissin' the Game)": [
+    "Im Not Rich and Still Lying"
+   ],
+   "Don't Push Me": [
+    "Dont Push Me"
+   ],
+   "Life's On the Line": [
+    "Lifes On the Line"
+   ],
+   "I Don't Know, Officer": [
+    "I Dont Know, Officer"
+   ],
+   "Don't Worry 'Bout It": [
+    "Dont Worry Bout It"
+   ],
+   "I'll Still Kill": [
+    "Ill Still Kill"
+   ],
+   "I'm the Man": [
+    "Im the Man"
+   ],
+   "I'm Supposed to Die Tonight": [
+    "Im Supposed to Die Tonight"
+   ],
+   "Guess Who's Back": [
+    "Guess Whos Back"
+   ],
+   "I'm a Rider": [
+    "Im a Rider"
+   ],
+   "Gangsta'd Up": [
+    "Gangstad Up"
+   ],
+   "Could've Been You": [
+    "Couldve Been You"
+   ],
+   "Gangsta's Delight": [
+    "Gangstas Delight"
+   ],
+   "P.I.M.P.": [
+    "pimp"
+   ]
+  },
+  "bm-kanye-west": {
+   "Can't Tell Me Nothing": [
+    "Cant Tell Me Nothing"
+   ],
+   "Don't Like.1": [
+    "Dont Like.1"
+   ]
+  },
+  "bm-iron-maiden": {
+   "Childhood's End": [
+    "Childhoods End"
+   ],
+   "These Colours Don't Run": [
+    "These Colours Dont Run"
+   ],
+   "Don't Look To the Eyes of a Stranger": [
+    "Dont Look To the Eyes of a Stranger"
+   ]
+  },
+  "bm-bruno-mars": {
+   "That's What I Like": [
+    "Thats What I Like"
+   ],
+   "Straight Up & Down": [
+    "Straight Up and Down"
+   ],
+   "Love's Train": [
+    "Loves Train"
+   ]
+  },
+  "bm-ozzy-osbourne": {
+   "Mama, I'm Coming Home": [
+    "Mama, Im Coming Home"
+   ],
+   "I Don't Wanna Stop": [
+    "I Dont Wanna Stop"
+   ],
+   "I Don't Know": [
+    "I Dont Know"
+   ],
+   "You're No Different": [
+    "Youre No Different"
+   ],
+   "You Can't Kill Rock and Roll": [
+    "You Cant Kill Rock and Roll"
+   ],
+   "I Don't Want to Change the World": [
+    "I Dont Want to Change the World"
+   ],
+   "Devil's Daughter (Holy War)": [
+    "Devils Daughter"
+   ],
+   "My Jekyll Doesn't Hide": [
+    "My Jekyll Doesnt Hide"
+   ],
+   "Life Won't Wait": [
+    "Life Wont Wait"
+   ],
+   "Whole World's Fallin' Down": [
+    "Whole Worlds Fallin Down"
+   ],
+   "Don't Blame Me": [
+    "Dont Blame Me"
+   ],
+   "Countdown's Begun": [
+    "Countdowns Begun"
+   ],
+   "For Heaven's Sake 2000": [
+    "For Heavens Sake 2000"
+   ],
+   "It's A Raid": [
+    "Its A Raid"
+   ]
+  },
+  "bm-george-michael": {
+   "Don't Let the Sun Go Down on Me": [
+    "Dont Let the Sun Go Down on Me"
+   ],
+   "I Can't Make You Love Me": [
+    "I Cant Make You Love Me"
+   ],
+   "It Doesn't Really Matter": [
+    "It Doesnt Really Matter"
+   ],
+   "You've Changed": [
+    "Youve Changed"
+   ],
+   "I Want Your Sex, Pts. 1 & 2": [
+    "I Want Your Sex, Pts. 1 and 2"
+   ],
+   "They Won't Go When I Go": [
+    "They Wont Go When I Go"
+   ],
+   "Love's in Need of Love Today": [
+    "Loves in Need of Love Today"
+   ],
+   "Freedom! '90": [
+    "freedom"
+   ]
+  },
+  "bm-red-hot-chili-peppers": {
+   "Can't Stop": [
+    "Cant Stop"
+   ],
+   "White Braids & Pillow Chair": [
+    "White Braids and Pillow Chair"
+   ],
+   "She's a Lover": [
+    "Shes a Lover"
+   ],
+   "It's Only Natural": [
+    "Its Only Natural"
+   ],
+   "She's Only 18": [
+    "Shes Only 18"
+   ],
+   "True Men Don't Kill Coyotes": [
+    "True Men Dont Kill Coyotes"
+   ],
+   "Brendan's Death Song": [
+    "Brendans Death Song"
+   ],
+   "C'mon Girl": [
+    "Cmon Girl"
+   ],
+   "Don't Forget Me": [
+    "Dont Forget Me"
+   ],
+   "The Shape I'm Takin'": [
+    "The Shape Im Takin"
+   ],
+   "They're Red Hot": [
+    "Theyre Red Hot"
+   ],
+   "I'll Be Your Domino": [
+    "Ill Be Your Domino"
+   ],
+   "The Righteous & the Wicked": [
+    "The Righteous and the Wicked"
+   ]
+  },
+  "bm-coldplay": {
+   "Up&Up": [
+    "UpandUp"
+   ],
+   "Don't Panic": [
+    "Dont Panic"
+   ],
+   "Another's Arms": [
+    "Anothers Arms"
+   ],
+   "X&Y": [
+    "XandY"
+   ],
+   "Everything's Not Lost": [
+    "Everythings Not Lost"
+   ],
+   "Don't Let It Break Your Heart": [
+    "Dont Let It Break Your Heart"
+   ]
+  },
+  "bm-ac-dc": {
+   "It's a Long Way to the Top (If You Wanna Rock 'N' Roll)": [
+    "Its a Long Way to the Top"
+   ],
+   "Rock and Roll Ain't Noise Pollution": [
+    "Rock and Roll Aint Noise Pollution"
+   ],
+   "Kick You When You're Down": [
+    "Kick You When Youre Down"
+   ],
+   "Witch's Spell": [
+    "Witchs Spell"
+   ],
+   "No Man's Land": [
+    "No Mans Land"
+   ],
+   "Hell Ain't a Bad Place to Be": [
+    "Hell Aint a Bad Place to Be"
+   ],
+   "Got Some Rock & Roll Thunder": [
+    "Got Some Rock and Roll Thunder"
+   ],
+   "That's the Way I Wanna Rock 'N' Roll": [
+    "Thats the Way I Wanna Rock N Roll"
+   ],
+   "Let's Get It Up": [
+    "Lets Get It Up"
+   ],
+   "She's Got Balls": [
+    "Shes Got Balls"
+   ],
+   "What's Next to the Moon": [
+    "Whats Next to the Moon"
+   ],
+   "There's Gonna Be Some Rockin'": [
+    "Theres Gonna Be Some Rockin"
+   ],
+   "Let's Make It": [
+    "Lets Make It"
+   ],
+   "Two's Up": [
+    "Twos Up"
+   ],
+   "Baby, Please Don't Go": [
+    "Baby, Please Dont Go"
+   ],
+   "Can't Stand Still": [
+    "Cant Stand Still"
+   ],
+   "You Ain't Got a Hold On Me": [
+    "You Aint Got a Hold On Me"
+   ],
+   "Can't Stop Rock 'N' Roll": [
+    "Cant Stop Rock N Roll"
+   ],
+   "T.N.T.": [
+    "tnt"
+   ],
+   "Dirty Deeds Done Dirt Cheap": [
+    "dirty deeds"
+   ],
+   "Moneytalks": [
+    "money talks"
+   ]
+  },
+  "bm-one-direction": {
+   "Fool's Gold": [
+    "Fools Gold"
+   ],
+   "You & I": [
+    "You and I"
+   ],
+   "Live While We're Young": [
+    "Live While Were Young"
+   ],
+   "They Don't Know About Us": [
+    "They Dont Know About Us"
+   ],
+   "Don't Forget Where You Belong": [
+    "Dont Forget Where You Belong"
+   ],
+   "Why Don't We Go There": [
+    "Why Dont We Go There"
+   ],
+   "C'mon, C'mon": [
+    "Cmon, Cmon"
+   ],
+   "She's Not Afraid": [
+    "Shes Not Afraid"
+   ]
+  },
+  "bm-snoop-dogg": {
+   "Young, Wild & Free": [
+    "Young, Wild and Free",
+    "young wild and free"
+   ],
+   "Drop It Like It's Hot": [
+    "Drop It Like Its Hot"
+   ],
+   "It Ain't Nuthin'": [
+    "It Aint Nuthin"
+   ],
+   "Gin & Juice II": [
+    "Gin and Juice II"
+   ],
+   "Down 4 My N's": [
+    "Down 4 My Ns"
+   ],
+   "Let's Get Blown": [
+    "Lets Get Blown"
+   ],
+   "Me & Your Girlfriend": [
+    "Me and Your Girlfriend"
+   ],
+   "They Don't Know": [
+    "They Dont Know"
+   ],
+   "Snoop's Upside Ya Head": [
+    "Snoops Upside Ya Head"
+   ],
+   "I'm From 21st Street": [
+    "Im From 21st Street"
+   ],
+   "Let's Go Study": [
+    "Lets Go Study"
+   ],
+   "Snoop Dogg (What's My Name, Pt. 2)": [
+    "whats my name",
+    "who am i whats my name"
+   ]
+  },
+  "bm-ed-sheeran": {
+   "I Don't Care": [
+    "I Dont Care"
+   ],
+   "Don't": [
+    "Dont"
+   ],
+   "Hearts Don't Break Around Here": [
+    "Hearts Dont Break Around Here"
+   ],
+   "I'm a Mess": [
+    "Im a Mess"
+   ],
+   "I Don't Want Your Money": [
+    "I Dont Want Your Money"
+   ],
+   "You Need Me, I Don't Need You": [
+    "You Need Me, I Dont Need You"
+   ]
+  },
+  "bm-enrique-iglesias": {
+   "I'm a Freak": [
+    "Im a Freak"
+   ],
+   "Somebody's Me": [
+    "Somebodys Me"
+   ],
+   "Don't Turn Off the Lights": [
+    "Dont Turn Off the Lights"
+   ],
+   "You're My #1": [
+    "Youre My #1"
+   ],
+   "I'm Your Man": [
+    "Im Your Man"
+   ],
+   "Don't You Forget About Me": [
+    "Dont You Forget About Me"
+   ],
+   "Everything's Gonna Be Alright": [
+    "Everythings Gonna Be Alright"
+   ]
+  },
+  "bm-guns-n-roses": {
+   "Don't Cry": [
+    "Dont Cry"
+   ],
+   "Knockin' On Heaven's Door": [
+    "Knockin On Heavens Door"
+   ],
+   "Shackler's Revenge": [
+    "Shacklers Revenge"
+   ],
+   "You Ain't The First": [
+    "You Aint The First"
+   ],
+   "You're Crazy": [
+    "Youre Crazy"
+   ],
+   "Ain't Goin' Down No More": [
+    "Aint Goin Down No More"
+   ],
+   "Ain't It Fun": [
+    "Aint It Fun"
+   ],
+   "It's Alright": [
+    "Its Alright"
+   ],
+   "Don't Damn Me": [
+    "Dont Damn Me"
+   ],
+   "It's So Easy": [
+    "Its So Easy"
+   ],
+   "Since I Don't Have You": [
+    "Since I Dont Have You"
+   ],
+   "Sweet Child O' Mine": [
+    "sweet child of mine"
+   ]
+  },
+  "bm-green-day": {
+   "She's a Rebel": [
+    "Shes a Rebel"
+   ],
+   "Macy's Day Parade": [
+    "Macys Day Parade"
+   ],
+   "Christian's Inferno": [
+    "Christians Inferno"
+   ],
+   "Poprocks & Coke": [
+    "Poprocks and Coke"
+   ],
+   "A Quick One, While He's Away": [
+    "A Quick One, While Hes Away"
+   ],
+   "When It's Time": [
+    "When Its Time"
+   ],
+   "Ha Ha You're Dead": [
+    "Ha Ha Youre Dead"
+   ],
+   "Good Riddance (Time of Your Life)": [
+    "time of your life"
+   ]
+  },
+  "bm-bryan-adams": {
+   "You Can't Take Me": [
+    "You Cant Take Me"
+   ],
+   "We're Gonna Win": [
+    "Were Gonna Win"
+   ],
+   "Thought I'd Died and Gone to Heaven": [
+    "Thought Id Died and Gone to Heaven"
+   ],
+   "Can't Stop This Thing We Started": [
+    "Cant Stop This Thing We Started"
+   ],
+   "When You're Gone": [
+    "When Youre Gone"
+   ],
+   "It's Only Love": [
+    "Its Only Love"
+   ],
+   "I'm Ready": [
+    "Im Ready"
+   ],
+   "Let's Make A Night To Remember": [
+    "Lets Make A Night To Remember"
+   ],
+   "Don't Let Go": [
+    "Dont Let Go"
+   ],
+   "Nothing I've Ever Known": [
+    "Nothing Ive Ever Known"
+   ],
+   "She's Only Happy When She's Dancin'": [
+    "Shes Only Happy When Shes Dancin"
+   ],
+   "Ain't Gonna Cry": [
+    "Aint Gonna Cry"
+   ],
+   "I'll Always Be Right There": [
+    "Ill Always Be Right There"
+   ],
+   "Hey Honey - I'm Packin' You In": [
+    "Hey Honey - Im Packin You In"
+   ],
+   "You're Still Beautiful To Me": [
+    "Youre Still Beautiful To Me"
+   ],
+   "That's How Strong Our Love Is": [
+    "Thats How Strong Our Love Is"
+   ],
+   "Don't Drop That Bomb On Me": [
+    "Dont Drop That Bomb On Me"
+   ],
+   "It Ain't A Party - If You Can't Come 'Round": [
+    "It Aint A Party - If You Cant Come Round"
+   ],
+   "I Don't Wanna Live Forever": [
+    "I Dont Wanna Live Forever"
+   ],
+   "If Ya Wanna Be Bad, Ya Gotta Be Good/Let's Make a Night to Remember": [
+    "If Ya Wanna Be Bad, Ya Gotta Be Good/Lets Make a Night to Remember"
+   ],
+   "Don't Even Try": [
+    "Dont Even Try"
+   ],
+   "How's It Goin'": [
+    "Hows It Goin"
+   ],
+   "You're Awesome": [
+    "Youre Awesome"
+   ],
+   "I've Been Looking For You": [
+    "Ive Been Looking For You"
+   ],
+   "That's Rock and Roll": [
+    "Thats Rock and Roll"
+   ],
+   "I'm a Liar": [
+    "Im a Liar"
+   ],
+   "Someone's Daughter, Someone's Son": [
+    "Someones Daughter, Someones Son"
+   ],
+   "Don't Leave Me Lonely": [
+    "Dont Leave Me Lonely"
+   ],
+   "The Battle Of Lundy's Lane": [
+    "The Battle Of Lundys Lane"
+   ],
+   "C'mon C'mon C'mon": [
+    "Cmon Cmon Cmon"
+   ],
+   "Let's Get Christmas Going": [
+    "Lets Get Christmas Going"
+   ],
+   "What's It Gonna Be": [
+    "Whats It Gonna Be"
+   ],
+   "Let's Do This": [
+    "Lets Do This"
+   ],
+   "You've Been A Friend To Me": [
+    "Youve Been A Friend To Me"
+   ],
+   "I Can't Stop Loving You": [
+    "I Cant Stop Loving You"
+   ],
+   "(Everything I Do) I Do It For You": [
+    "everything i do"
+   ]
+  },
+  "bm-robbie-williams": {
+   "She's the One": [
+    "Shes the One"
+   ],
+   "She's Madonna": [
+    "Shes Madonna"
+   ],
+   "David's Song": [
+    "Davids Song"
+   ],
+   "I Wan'na Be like You": [
+    "I Wanna Be like You"
+   ],
+   "Can't Stop Christmas": [
+    "Cant Stop Christmas"
+   ],
+   "I Don't Want to Hurt You": [
+    "I Dont Want to Hurt You"
+   ],
+   "Let's Not Go Shopping": [
+    "Lets Not Go Shopping"
+   ],
+   "Ain't That a Kick In the Head": [
+    "Aint That a Kick In the Head"
+   ],
+   "It's a Wonderful Life": [
+    "Its a Wonderful Life"
+   ],
+   "Coco's Christmas Lullaby": [
+    "Cocos Christmas Lullaby"
+   ],
+   "They Can't Take That Away From Me": [
+    "They Cant Take That Away From Me"
+   ],
+   "Where There's Muck": [
+    "Where Theres Muck"
+   ],
+   "Yeah! It's Christmas": [
+    "Yeah! Its Christmas"
+   ],
+   "BONGO BONG and Je Ne T'Aime Plus": [
+    "BONGO BONG and Je Ne TAime Plus"
+   ],
+   "New Year's Day": [
+    "New Years Day"
+   ],
+   "Please Don't Die": [
+    "Please Dont Die"
+   ],
+   "It's Only Us": [
+    "Its Only Us"
+   ],
+   "She's the One (XXV)": [
+    "Shes the One"
+   ],
+   "If It's Hurting You": [
+    "If Its Hurting You"
+   ],
+   "We're the Pet Shop Boys": [
+    "Were the Pet Shop Boys"
+   ],
+   "Let's Face the Music and Dance": [
+    "Lets Face the Music and Dance"
+   ],
+   "That's Life": [
+    "Thats Life"
+   ],
+   "Won't Do That": [
+    "Wont Do That"
+   ]
+  },
+  "bm-pink": {
+   "Please Don't Leave Me": [
+    "Please Dont Leave Me"
+   ],
+   "Wild Hearts Can't Be Broken": [
+    "Wild Hearts Cant Be Broken"
+   ],
+   "Don't Let Me Get Me": [
+    "Dont Let Me Get Me"
+   ],
+   "I Don't Believe You": [
+    "I Dont Believe You"
+   ],
+   "It's All Your Fault": [
+    "Its All Your Fault"
+   ],
+   "Today's the Day": [
+    "Todays the Day"
+   ],
+   "I'm Not Dead": [
+    "Im Not Dead"
+   ],
+   "How Come You're Not Here": [
+    "How Come Youre Not Here"
+   ],
+   "Just Say I'm Sorry": [
+    "Just Say Im Sorry"
+   ],
+   "Catch Me While I'm Sleeping": [
+    "Catch Me While Im Sleeping"
+   ],
+   "Crash & Burn": [
+    "Crash and Burn"
+   ],
+   "When We're Through": [
+    "When Were Through"
+   ],
+   "Won't Back Down": [
+    "Wont Back Down"
+   ],
+   "Can't Take Me Home": [
+    "Cant Take Me Home"
+   ]
+  },
+  "bm-phil-collins": {
+   "You'll Be In My Heart": [
+    "Youll Be In My Heart"
+   ],
+   "You Can't Hurry Love": [
+    "You Cant Hurry Love"
+   ],
+   "Can't Stop Loving You": [
+    "Cant Stop Loving You"
+   ],
+   "Don't Lose My Number": [
+    "Dont Lose My Number"
+   ],
+   "I Don't Care Anymore": [
+    "I Dont Care Anymore"
+   ],
+   "Can't Turn Back the Years": [
+    "Cant Turn Back the Years"
+   ],
+   "That's Just the Way It Is": [
+    "Thats Just the Way It Is"
+   ],
+   "I Don't Wanna Know": [
+    "I Dont Wanna Know"
+   ],
+   "There's a Place for Us": [
+    "Theres a Place for Us"
+   ],
+   "It's In Your Eyes": [
+    "Its In Your Eyes"
+   ],
+   "I Cannot Believe It's True": [
+    "I Cannot Believe Its True"
+   ],
+   "Doesn't Anybody Stay Together Anymore": [
+    "Doesnt Anybody Stay Together Anymore"
+   ],
+   "Don't Let Him Steal Your Heart Away": [
+    "Dont Let Him Steal Your Heart Away"
+   ],
+   "Why Can't It Wait 'Til Morning": [
+    "Why Cant It Wait Til Morning"
+   ],
+   "It's Over": [
+    "Its Over"
+   ],
+   "I've Forgotten Everything": [
+    "Ive Forgotten Everything"
+   ],
+   "I'm Not Moving": [
+    "Im Not Moving"
+   ],
+   "It Don't Matter to Me": [
+    "It Dont Matter to Me"
+   ],
+   "I've Been Trying": [
+    "Ive Been Trying"
+   ],
+   "Se rèveiller dans la peau d'un ours": [
+    "Se rèveiller dans la peau dun ours"
+   ],
+   "Never Dreamed You'd Leave in Summer": [
+    "Never Dreamed Youd Leave in Summer"
+   ],
+   "That's What You Said": [
+    "Thats What You Said"
+   ]
+  },
+  "bm-avicii": {
+   "Let's Ride Away": [
+    "Lets Ride Away"
+   ],
+   "Can't Catch Me": [
+    "Cant Catch Me"
+   ],
+   "Hope There's Someone": [
+    "Hope Theres Someone"
+   ],
+   "Ain't A Thing": [
+    "Aint A Thing"
+   ]
+  },
+  "bm-drake": {
+   "Hold On, We're Going Home": [
+    "Hold On, Were Going Home"
+   ],
+   "Don’t Matter To Me": [
+    "Dont Matter To Me"
+   ],
+   "Flight's Booked": [
+    "Flights Booked"
+   ],
+   "God's Plan": [
+    "Gods Plan"
+   ],
+   "Search & Rescue": [
+    "Search and Rescue"
+   ],
+   "What's Next": [
+    "Whats Next"
+   ],
+   "P***y & Millions": [
+    "P***y and Millions"
+   ],
+   "Yebba’s Heartbreak": [
+    "Yebbas Heartbreak"
+   ],
+   "Let's Call It Off": [
+    "Lets Call It Off"
+   ],
+   "I'm Upset": [
+    "Im Upset"
+   ],
+   "Fire & Desire": [
+    "Fire and Desire"
+   ],
+   "Can’t Take A Joke": [
+    "Cant Take A Joke"
+   ]
+  },
+  "bm-olivia-rodrigo": {
+   "Can’t Catch Me Now": [
+    "Cant Catch Me Now"
+   ],
+   "what’s wrong with me": [
+    "whats wrong with me"
+   ],
+   "girl i’ve always been": [
+    "girl ive always been"
+   ],
+   "pretty isn’t pretty": [
+    "pretty isnt pretty"
+   ],
+   "Friday I'm In Love": [
+    "Friday Im In Love"
+   ],
+   "What I've Been Looking For": [
+    "What Ive Been Looking For"
+   ],
+   "good 4 u": [
+    "good for you"
+   ]
+  },
+  "bm-sabrina-carpenter": {
+   "Don’t Smile": [
+    "Dont Smile"
+   ],
+   "santa doesn’t know you like i do": [
+    "santa doesnt know you like i do"
+   ],
+   "Can't Blame a Girl for Trying": [
+    "Cant Blame a Girl for Trying"
+   ],
+   "I'm Fakin": [
+    "Im Fakin"
+   ],
+   "We'll Be the Stars": [
+    "Well Be the Stars"
+   ],
+   "I Can't Stop Me": [
+    "I Cant Stop Me"
+   ],
+   "Don't Want It Back": [
+    "Dont Want It Back"
+   ],
+   "Your Love's Like": [
+    "Your Loves Like"
+   ],
+   "Darling I'm a Mess": [
+    "Darling Im a Mess"
+   ],
+   "Dumb & Poetic": [
+    "Dumb and Poetic"
+   ],
+   "Nobody’s Son": [
+    "Nobodys Son"
+   ],
+   "emails i can’t send": [
+    "emails i cant send"
+   ],
+   "It's Finally Christmas": [
+    "Its Finally Christmas"
+   ],
+   "Don’t Worry I’ll Make You Worry": [
+    "Dont Worry Ill Make You Worry"
+   ],
+   "Couldn’t Make It Any Harder": [
+    "Couldnt Make It Any Harder"
+   ]
+  },
+  "bm-bon-jovi": {
+   "It's My Life": [
+    "Its My Life"
+   ],
+   "I'll Be There For You": [
+    "Ill Be There For You"
+   ],
+   "I'd Die for You": [
+    "Id Die for You"
+   ],
+   "This Ain't a Love Song": [
+    "This Aint a Love Song"
+   ],
+   "We Weren't Born to Follow": [
+    "We Werent Born to Follow"
+   ],
+   "Who Says You Can't Go Home": [
+    "Who Says You Cant Go Home"
+   ],
+   "We Don't Run": [
+    "We Dont Run"
+   ],
+   "I'll Sleep When I'm Dead": [
+    "Ill Sleep When Im Dead"
+   ],
+   "She Don't Know Me": [
+    "She Dont Know Me"
+   ],
+   "Someday I'll Be Saturday Night": [
+    "Someday Ill Be Saturday Night"
+   ],
+   "If That's What It Takes": [
+    "If Thats What It Takes"
+   ],
+   "Blame It On the Love of Rock & Roll": [
+    "Blame It On the Love of Rock and Roll"
+   ],
+   "The People's House": [
+    "The Peoples House"
+   ],
+   "I'm Your Man": [
+    "Im Your Man"
+   ],
+   "Say It Isn't So": [
+    "Say It Isnt So"
+   ],
+   "I'm With You": [
+    "Im With You"
+   ],
+   "That's What the Water Made Me": [
+    "Thats What the Water Made Me"
+   ],
+   "Till We Ain't Strangers Anymore": [
+    "Till We Aint Strangers Anymore"
+   ],
+   "Christmas Isn’t Christmas": [
+    "Christmas Isnt Christmas"
+   ],
+   "Good Guys Don't Always Wear White": [
+    "Good Guys Dont Always Wear White"
+   ],
+   "New Year's Day": [
+    "New Years Day"
+   ],
+   "Livin' On a Prayer": [
+    "living on a prayer"
+   ]
+  },
+  "bm-kiss": {
+   "Heaven's On Fire": [
+    "Heavens On Fire"
+   ],
+   "I've Had Enough (Into The Fire)": [
+    "Ive Had Enough"
+   ],
+   "Let's Put the X In Sex": [
+    "Lets Put the X In Sex"
+   ],
+   "I'm A Legend Tonight": [
+    "Im A Legend Tonight"
+   ],
+   "C'mon and Love Me": [
+    "Cmon and Love Me"
+   ],
+   "Rock And Roll All Nite": [
+    "rock n roll all night",
+    "rock and roll all night",
+    "rock n roll all nite"
+   ],
+   "I Was Made for Lovin' You": [
+    "i was made for loving you"
+   ],
+   "God Gave Rock 'N' Roll to You II": [
+    "god gave rock n roll to you"
+   ]
+  },
+  "bm-aerosmith": {
+   "I Don't Want to Miss a Thing": [
+    "I Dont Want to Miss a Thing"
+   ],
+   "Janie's Got a Gun": [
+    "Janies Got a Gun"
+   ],
+   "Adam's Apple": [
+    "Adams Apple"
+   ],
+   "Heart's Done Time": [
+    "Hearts Done Time"
+   ],
+   "Ain't That a Bitch": [
+    "Aint That a Bitch"
+   ],
+   "Baby, Please Don't Go": [
+    "Baby, Please Dont Go"
+   ],
+   "Nobody's Fault": [
+    "Nobodys Fault"
+   ],
+   "Don't Get Mad, Get Even": [
+    "Dont Get Mad, Get Even"
+   ],
+   "Something's Gotta Give": [
+    "Somethings Gotta Give"
+   ],
+   "I'm Down": [
+    "Im Down"
+   ],
+   "Pandora's Box": [
+    "Pandoras Box"
+   ],
+   "Can't Stop Lovin' You": [
+    "Cant Stop Lovin You"
+   ],
+   "Devil's Got a New Disguise": [
+    "Devils Got a New Disguise"
+   ]
+  },
+  "bm-harry-styles": {
+   "Carla's Song": [
+    "Carlas Song"
+   ]
+  },
+  "bm-sia": {
+   "Santa's Coming For Us": [
+    "Santas Coming For Us"
+   ],
+   "Soon We'll Be Found": [
+    "Soon Well Be Found"
+   ],
+   "I'm Still Here": [
+    "Im Still Here"
+   ],
+   "You've Changed": [
+    "Youve Changed"
+   ],
+   "You're Never Fully Dressed Without a Smile": [
+    "Youre Never Fully Dressed Without a Smile"
+   ],
+   "I'm In Here": [
+    "Im In Here"
+   ],
+   "Fame Won’t Love You": [
+    "Fame Wont Love You"
+   ],
+   "Don't Bring Me Down": [
+    "Dont Bring Me Down"
+   ],
+   "I'm Not Important to You": [
+    "Im Not Important to You"
+   ],
+   "Natale's Song": [
+    "Natales Song"
+   ],
+   "The Church of What's Happening Now": [
+    "The Church of Whats Happening Now"
+   ],
+   "Santa's Coming for Us, Pt. 3 (Lofi Soundscape)": [
+    "Santas Coming for Us, Pt. 3"
+   ],
+   "Santa's Coming for Us, Pt. 2 (Lofi Soundscape)": [
+    "Santas Coming for Us, Pt. 2"
+   ],
+   "Santa's Coming for Us, Pt. 1 (Lofi Soundscape)": [
+    "Santas Coming for Us, Pt. 1"
+   ]
+  },
+  "bm-spice-girls": {
+   "Say You'll Be There": [
+    "Say Youll Be There"
+   ],
+   "If U Can't Dance": [
+    "If U Cant Dance"
+   ],
+   "Say You'll Be There (Junior's X-beats)": [
+    "Say Youll Be There"
+   ],
+   "Ain't No Stopping Us Now": [
+    "Aint No Stopping Us Now"
+   ],
+   "2 Become 1": [
+    "two become one"
+   ]
+  },
+  "bm-scorpions": {
+   "We'll Burn the Sky": [
+    "Well Burn the Sky"
+   ],
+   "Can’t Live Without You": [
+    "Cant Live Without You"
+   ],
+   "I'm Leaving You": [
+    "Im Leaving You"
+   ],
+   "Don't Stop at the Top": [
+    "Dont Stop at the Top"
+   ],
+   "Don't Believe Her": [
+    "Dont Believe Her"
+   ],
+   "Can't Get Enough": [
+    "Cant Get Enough"
+   ],
+   "Speedy's Coming": [
+    "Speedys Coming"
+   ],
+   "He's a Woman – She's a Man": [
+    "Hes a Woman – Shes a Man"
+   ],
+   "Let's Rock!": [
+    "Lets Rock!"
+   ],
+   "Life's Like a River": [
+    "Lifes Like a River"
+   ]
+  },
+  "bm-oasis": {
+   "Don't Look Back in Anger": [
+    "Dont Look Back in Anger"
+   ],
+   "She's Electric": [
+    "Shes Electric"
+   ],
+   "Don't Go Away": [
+    "Dont Go Away"
+   ],
+   "Cigarettes & Alcohol": [
+    "Cigarettes and Alcohol"
+   ],
+   "D'You Know What I Mean?": [
+    "DYou Know What I Mean?"
+   ],
+   "Digsy's Dinner": [
+    "Digsys Dinner"
+   ],
+   "I'm Outta Time": [
+    "Im Outta Time"
+   ],
+   "D'Yer Wanna Be a Spaceman?": [
+    "DYer Wanna Be a Spaceman?"
+   ],
+   "Don't Stop…": [
+    "Dont Stop…"
+   ],
+   "Idler's Dream": [
+    "Idlers Dream"
+   ],
+   "Guess God Thinks I'm Abel": [
+    "Guess God Thinks Im Abel"
+   ],
+   "Ain't Got Nothin'": [
+    "Aint Got Nothin"
+   ],
+   "It's Gettin' Better (Man!!)": [
+    "Its Gettin Better"
+   ],
+   "It's Better People": [
+    "Its Better People"
+   ],
+   "Bonehead's Bank Holiday": [
+    "Boneheads Bank Holiday"
+   ]
+  },
+  "bm-modern-talking": {
+   "You're My Heart, You're My Soul": [
+    "Youre My Heart, Youre My Soul"
+   ],
+   "Geronimo's Cadillac": [
+    "Geronimos Cadillac"
+   ],
+   "Angie's Heart": [
+    "Angies Heart"
+   ],
+   "Let's Talk About Love": [
+    "Lets Talk About Love"
+   ],
+   "There's Too Much Blue In Missing You": [
+    "Theres Too Much Blue In Missing You"
+   ],
+   "Don't Play With My Heart (New Hit '98)": [
+    "Dont Play With My Heart"
+   ],
+   "Don't Let Me Go": [
+    "Dont Let Me Go"
+   ],
+   "You're My Heart, You're My Soul '98": [
+    "Youre My Heart, Youre My Soul 98"
+   ],
+   "Don't Give Up": [
+    "Dont Give Up"
+   ],
+   "You're the Lady of My Heart": [
+    "Youre the Lady of My Heart"
+   ],
+   "Don't Take Away My Heart": [
+    "Dont Take Away My Heart"
+   ],
+   "Don't Worry": [
+    "Dont Worry"
+   ],
+   "Can't Get Enough": [
+    "Cant Get Enough"
+   ],
+   "Love Don't Live Here Anymore": [
+    "Love Dont Live Here Anymore"
+   ],
+   "Save Me - Don't Break Me": [
+    "Save Me - Dont Break Me"
+   ],
+   "Don't Lose My Number": [
+    "Dont Lose My Number"
+   ],
+   "It's Christmas": [
+    "Its Christmas"
+   ],
+   "Your'e My Heart, Your'e My Soul": [
+    "Youre My Heart, Youre My Soul"
+   ]
+  },
+  "bm-chris-brown": {
+   "Don't Check On Me": [
+    "Dont Check On Me"
+   ],
+   "Don't Wake Me Up": [
+    "Dont Wake Me Up"
+   ],
+   "Don't Judge Me": [
+    "Dont Judge Me"
+   ],
+   "Don't Think They Know": [
+    "Dont Think They Know"
+   ],
+   "She Ain't You": [
+    "She Aint You"
+   ],
+   "Should've Kissed You": [
+    "Shouldve Kissed You"
+   ],
+   "It's Giving Christmas": [
+    "Its Giving Christmas"
+   ],
+   "It's Not You It's Me": [
+    "Its Not You Its Me"
+   ],
+   "If You're Down": [
+    "If Youre Down"
+   ],
+   "Won't Keep You Waiting": [
+    "Wont Keep You Waiting"
+   ],
+   "Don't Be Gone Too Long": [
+    "Dont Be Gone Too Long"
+   ],
+   "Won't Let Me Leave": [
+    "Wont Let Me Leave"
+   ],
+   "Ain't No Way (You Won't Love Me)": [
+    "Aint No Way"
+   ],
+   "Pills & Automobiles": [
+    "Pills and Automobiles"
+   ],
+   "I'll Call Ya": [
+    "Ill Call Ya"
+   ],
+   "It's Yo Shit": [
+    "Its Yo Shit"
+   ]
+  },
+  "bm-maroon-5": {
+   "Don't Wanna Know": [
+    "Dont Wanna Know"
+   ],
+   "Won't Go Home Without You": [
+    "Wont Go Home Without You"
+   ],
+   "Nobody's Love": [
+    "Nobodys Love"
+   ],
+   "Don't Know Nothing": [
+    "Dont Know Nothing"
+   ],
+   "Can't Leave You Alone": [
+    "Cant Leave You Alone"
+   ],
+   "I Can't Lie": [
+    "I Cant Lie"
+   ],
+   "If I Ain't Got You": [
+    "If I Aint Got You"
+   ],
+   "Can't Stop": [
+    "Cant Stop"
+   ],
+   "Let’s Stay Together": [
+    "Lets Stay Together"
+   ],
+   "This Summer's Gonna Hurt Like a MotherF****r": [
+    "This Summers Gonna Hurt Like a MotherF****r"
+   ]
+  },
+  "bm-maneskin": {
+   "L'altra dimensione": [
+    "Laltra dimensione"
+   ],
+   "VENT'ANNI": [
+    "VENTANNI"
+   ],
+   "Let's Get It Started": [
+    "Lets Get It Started"
+   ],
+   "DON'T WANNA SLEEP": [
+    "DONT WANNA SLEEP"
+   ],
+   "You Need Me, I Don't Need You": [
+    "You Need Me, I Dont Need You"
+   ]
+  },
+  "bm-backstreet-boys": {
+   "Don't Want You Back": [
+    "Dont Want You Back"
+   ],
+   "We've Got It Goin' On": [
+    "Weve Got It Goin On"
+   ],
+   "Don't Go Breaking My Heart": [
+    "Dont Go Breaking My Heart"
+   ],
+   "I'll Never Break Your Heart": [
+    "Ill Never Break Your Heart"
+   ],
+   "It's Gotta Be You": [
+    "Its Gotta Be You"
+   ],
+   "Don't Wanna Lose You Now": [
+    "Dont Wanna Lose You Now"
+   ],
+   "That's the Way I Like It": [
+    "Thats the Way I Like It"
+   ],
+   "If I Don't Have You": [
+    "If I Dont Have You"
+   ],
+   "I'll Be Home for Christmas": [
+    "Ill Be Home for Christmas"
+   ],
+   "That's What She Said": [
+    "Thats What She Said"
+   ],
+   "It's True": [
+    "Its True"
+   ],
+   "Let's Have a Party": [
+    "Lets Have a Party"
+   ],
+   "She's a Dream": [
+    "Shes a Dream"
+   ],
+   "Everybody": [
+    "backstreets back",
+    "everybody backstreets back"
+   ],
+   "Show Me the Meaning of Being Lonely": [
+    "show me the meaning"
+   ]
+  },
+  "bm-slipknot": {
+   "A Liar's Funeral": [
+    "A Liars Funeral"
+   ],
+   "What's Next": [
+    "Whats Next"
+   ],
+   "Don't Get Close": [
+    "Dont Get Close"
+   ],
+   "Tattered & Torn": [
+    "Tattered and Torn"
+   ],
+   "Butcher's Hook": [
+    "Butchers Hook"
+   ],
+   "People = Shit": [
+    "people equals shit"
+   ]
+  },
+  "bm-black-eyed-peas": {
+   "Don't Phunk With My Heart": [
+    "Dont Phunk With My Heart"
+   ],
+   "Just Can’t Get Enough": [
+    "Just Cant Get Enough"
+   ],
+   "Let's Get It Started": [
+    "Lets Get It Started"
+   ],
+   "DON'T YOU WORRY": [
+    "DONT YOU WORRY"
+   ],
+   "Don’t Stop the Party": [
+    "Dont Stop the Party"
+   ],
+   "Don't Lie": [
+    "Dont Lie"
+   ],
+   "They Don't Want Music": [
+    "They Dont Want Music"
+   ],
+   "Don't Bring Me Down": [
+    "Dont Bring Me Down"
+   ],
+   "Let's Get Re-Started": [
+    "Lets Get Re-Started"
+   ],
+   "Don't Phunk Around": [
+    "Dont Phunk Around"
+   ]
+  },
+  "bm-evanescence": {
+   "Everybody's Fool": [
+    "Everybodys Fool"
+   ],
+   "Call Me When You're Sober": [
+    "Call Me When Youre Sober"
+   ],
+   "All That I'm Living For": [
+    "All That Im Living For"
+   ],
+   "Tell Me When You've Had Enough": [
+    "Tell Me When Youve Had Enough"
+   ],
+   "The Last Song I'm Wasting On You": [
+    "The Last Song Im Wasting On You"
+   ],
+   "If You Don't Mind": [
+    "If You Dont Mind"
+   ]
+  },
+  "bm-the-weeknd": {
+   "Can't Feel My Face": [
+    "Cant Feel My Face"
+   ],
+   "Don’t Break My Heart": [
+    "Dont Break My Heart"
+   ]
+  },
+  "bm-bee-gees": {
+   "If I Can't Have You": [
+    "If I Cant Have You"
+   ],
+   "(Our Love) Don't Throw It All Away": [
+    "Dont Throw It All Away"
+   ],
+   "I've Gotta Get a Message to You": [
+    "Ive Gotta Get a Message to You"
+   ],
+   "Don't Forget to Remember": [
+    "Dont Forget to Remember"
+   ],
+   "My Lover's Prayer": [
+    "My Lovers Prayer"
+   ],
+   "I'm Satisfied": [
+    "Im Satisfied"
+   ],
+   "I Can't See Nobody": [
+    "I Cant See Nobody"
+   ],
+   "You Wouldn't Know": [
+    "You Wouldnt Know"
+   ],
+   "Mr. Wallor's Wailing Wall": [
+    "Mr. Wallors Wailing Wall"
+   ],
+   "Nobody's Someone": [
+    "Nobodys Someone"
+   ],
+   "He's A Liar": [
+    "Hes A Liar"
+   ]
+  },
+  "bm-shawn-mendes": {
+   "There's Nothing Holdin' Me Back": [
+    "Theres Nothing Holdin Me Back"
+   ],
+   "If I Can't Have You": [
+    "If I Cant Have You"
+   ],
+   "When You're Gone": [
+    "When Youre Gone"
+   ],
+   "It'll Be Okay": [
+    "Itll Be Okay"
+   ],
+   "When You're Ready": [
+    "When Youre Ready"
+   ],
+   "Don't Be a Fool": [
+    "Dont Be a Fool"
+   ],
+   "I Don't Even Know Your Name": [
+    "I Dont Even Know Your Name"
+   ],
+   "Isn’t That Enough": [
+    "Isnt That Enough"
+   ],
+   "That’s The Dream": [
+    "Thats The Dream"
+   ],
+   "That’ll Be The Day": [
+    "Thatll Be The Day"
+   ],
+   "Can't Imagine": [
+    "Cant Imagine"
+   ],
+   "Can't Take My Eyes Off You": [
+    "Cant Take My Eyes Off You"
+   ]
+  },
+  "bm-blink-182": {
+   "Adam's Song": [
+    "Adams Song"
+   ],
+   "She's Out Of Her Mind": [
+    "Shes Out Of Her Mind"
+   ],
+   "What's My Age Again?": [
+    "Whats My Age Again?"
+   ],
+   "Don't Leave Me": [
+    "Dont Leave Me"
+   ],
+   "YOU DON'T KNOW WHAT YOU'VE GOT": [
+    "YOU DONT KNOW WHAT YOUVE GOT"
+   ],
+   "M+M's": [
+    "M+Ms"
+   ],
+   "Heart's All Gone": [
+    "Hearts All Gone"
+   ],
+   "I'm Lost Without You": [
+    "Im Lost Without You"
+   ],
+   "Don't Mean Anything": [
+    "Dont Mean Anything"
+   ],
+   "Hey I'm Sorry": [
+    "Hey Im Sorry"
+   ],
+   "I Won't Be Home for Christmas": [
+    "I Wont Be Home for Christmas"
+   ],
+   "CAN'T GO BACK": [
+    "CANT GO BACK"
+   ],
+   "Can't Get You More Pregnant": [
+    "Cant Get You More Pregnant"
+   ],
+   "Don't Tell Me It's Over": [
+    "Dont Tell Me Its Over"
+   ],
+   "Mother's Day": [
+    "Mothers Day"
+   ],
+   "M & M's": [
+    "M & Ms",
+    "M and M's",
+    "M and Ms"
+   ]
+  },
+  "bm-james-blunt": {
+   "Don't Give Me Those Eyes": [
+    "Dont Give Me Those Eyes"
+   ],
+   "I'll Be Your Man": [
+    "Ill Be Your Man"
+   ],
+   "I'll Take Everything": [
+    "Ill Take Everything"
+   ],
+   "Courtney's Song": [
+    "Courtneys Song"
+   ],
+   "I Can't Hear the Music": [
+    "I Cant Hear the Music"
+   ],
+   "I Won’t Die With You": [
+    "I Wont Die With You"
+   ],
+   "When You’re Gone": [
+    "When Youre Gone"
+   ],
+   "You’re Beautiful": [
+    "Youre Beautiful"
+   ]
+  },
+  "bm-eros-ramazzotti": {
+   "L'aurora": [
+    "Laurora"
+   ],
+   "Un'emozione Per Sempre": [
+    "Unemozione Per Sempre"
+   ],
+   "Un'altra Te": [
+    "Unaltra Te"
+   ],
+   "Dove C'è Musica": [
+    "Dove Cè Musica"
+   ],
+   "Vita ce n'è": [
+    "Vita ce nè"
+   ],
+   "L'ombra Del Gigante": [
+    "Lombra Del Gigante"
+   ],
+   "Fino all'estasi": [
+    "Fino allestasi"
+   ],
+   "Un'Altra Estate": [
+    "UnAltra Estate"
+   ],
+   "Tra Vent'Anni": [
+    "Tra VentAnni"
+   ],
+   "L'Amore E' Un Modo Di Vivere": [
+    "LAmore E Un Modo Di Vivere"
+   ],
+   "Dall'altra parte dell'infinito": [
+    "Dallaltra parte dellinfinito"
+   ],
+   "L'uragano Meri": [
+    "Luragano Meri"
+   ],
+   "Un'ancora Nel Vento": [
+    "Unancora Nel Vento"
+   ],
+   "L'uomo Che Guardava Le Nuvole": [
+    "Luomo Che Guardava Le Nuvole"
+   ],
+   "C'e Una Melodia": [
+    "Ce Una Melodia"
+   ],
+   "Amarti e' l'immenso per me (con Antonella Bucci)": [
+    "Amarti e limmenso per me"
+   ],
+   "L'ultimo Metrò": [
+    "Lultimo Metrò"
+   ],
+   "Quando L'amore": [
+    "Quando Lamore"
+   ],
+   "L'Ultima Rivoluzione": [
+    "LUltima Rivoluzione"
+   ],
+   "Non C'è Più Fantasia": [
+    "Non Cè Più Fantasia"
+   ]
+  },
+  "bm-daft-punk-pharrell-williams-j": {
+   "Rollin' & Scratchin'": [
+    "Rollin' and Scratchin'",
+    "Rollin and Scratchin"
+   ],
+   "Rock'n Roll": [
+    "Rockn Roll"
+   ]
+  },
+  "bm-the-killers": {
+   "All These Things That I've Done": [
+    "All These Things That Ive Done"
+   ],
+   "My Own Soul's Warning": [
+    "My Own Souls Warning"
+   ],
+   "Glamorous Indie Rock & Roll": [
+    "Glamorous Indie Rock and Roll"
+   ],
+   "Andy, You're a Star": [
+    "Andy, Youre a Star"
+   ],
+   "Sam's Town": [
+    "Sams Town"
+   ],
+   "Don't Shoot Me Santa": [
+    "Dont Shoot Me Santa"
+   ],
+   "I'll Be Home for Christmas": [
+    "Ill Be Home for Christmas"
+   ],
+   "C'est La Vie": [
+    "Cest La Vie"
+   ],
+   "I Can't Stay": [
+    "I Cant Stay"
+   ]
+  },
+  "bm-arctic-monkeys": {
+   "Why'd You Only Call Me When You're High?": [
+    "Whyd You Only Call Me When Youre High?",
+    "why d you only call me when youre high"
+   ],
+   "There’d Better Be A Mirrorball": [
+    "Thered Better Be A Mirrorball"
+   ],
+   "Don't Sit Down 'Cause I've Moved Your Chair": [
+    "Dont Sit Down Cause Ive Moved Your Chair"
+   ],
+   "You Probably Couldn't See for the Lights but You Were Staring Straight At Me": [
+    "You Probably Couldnt See for the Lights but You Were Staring Straight At Me"
+   ],
+   "I Ain’t Quite Where I Think I Am": [
+    "I Aint Quite Where I Think I Am"
+   ],
+   "She's Thunderstorms": [
+    "Shes Thunderstorms"
+   ],
+   "Baby I'm Yours": [
+    "Baby Im Yours"
+   ],
+   "The Jeweller's Hands": [
+    "The Jewellers Hands"
+   ],
+   "That's Where You're Wrong": [
+    "Thats Where Youre Wrong"
+   ],
+   "You're So Dark": [
+    "Youre So Dark"
+   ],
+   "I Haven't Got My Strange": [
+    "I Havent Got My Strange"
+   ],
+   "The Afternoon's Hat": [
+    "The Afternoons Hat"
+   ],
+   "Don't Forget Whose Legs You're On": [
+    "Dont Forget Whose Legs Youre On"
+   ],
+   "Tranquility Base Hotel & Casino": [
+    "Tranquility Base Hotel and Casino"
+   ],
+   "Chun Li's Spinning Bird Kick": [
+    "Chun Lis Spinning Bird Kick"
+   ],
+   "If You Found This It's Probably Too Late": [
+    "If You Found This Its Probably Too Late"
+   ],
+   "The World's First Ever Monster Truck Front Flip": [
+    "The Worlds First Ever Monster Truck Front Flip"
+   ]
+  },
+  "bm-calvin-harris": {
+   "I'm Not Alone": [
+    "Im Not Alone"
+   ],
+   "We'll Be Coming Back": [
+    "Well Be Coming Back"
+   ],
+   "Let's Go": [
+    "Lets Go"
+   ]
+  },
+  "bm-zara-larsson": {
+   "Can't Tame Her": [
+    "Cant Tame Her"
+   ],
+   "Ain't My Fault": [
+    "Aint My Fault"
+   ],
+   "Don't Worry Bout Me": [
+    "Dont Worry Bout Me"
+   ],
+   "Don't Let Me Be Yours": [
+    "Dont Let Me Be Yours"
+   ],
+   "Girl's Girl": [
+    "Girls Girl"
+   ],
+   "Look What You've Done": [
+    "Look What Youve Done"
+   ],
+   "Saturn's Return": [
+    "Saturns Return"
+   ],
+   "She's Not Me, Pt. 1 & 2": [
+    "Shes Not Me, Pt. 1 & 2",
+    "She's Not Me, Pt. 1 and 2",
+    "Shes Not Me, Pt. 1 and 2"
+   ],
+   "Hot & Sexy": [
+    "Hot and Sexy"
+   ],
+   "I Can't Fall in Love Without You": [
+    "I Cant Fall in Love Without You"
+   ]
+  },
+  "bm-charli-xcx": {
+   "I’m Afraid": [
+    "Im Afraid"
+   ],
+   "I might say something stupid featuring the 1975 & jon hopkins": [
+    "I might say something stupid featuring the 1975 and jon hopkins"
+   ],
+   "I Don't Wanna Know": [
+    "I Dont Wanna Know"
+   ],
+   "You're the One": [
+    "Youre the One"
+   ]
+  },
+  "bm-alan-walker": {
+   "I Don't Wanna Go": [
+    "I Dont Wanna Go"
+   ],
+   "Don't You Hold Me Down": [
+    "Dont You Hold Me Down"
+   ]
+  },
+  "bm-sam-smith": {
+   "I'm Not the Only One": [
+    "Im Not the Only One"
+   ],
+   "Writing's On the Wall": [
+    "Writings On the Wall"
+   ],
+   "I'm Ready": [
+    "Im Ready"
+   ],
+   "I'm Not Here To Make Friends": [
+    "Im Not Here To Make Friends"
+   ],
+   "I've Told You Now": [
+    "Ive Told You Now"
+   ],
+   "When He’s Gone": [
+    "When Hes Gone"
+   ]
+  },
+  "bm-doja-cat": {
+   "Won't Bite": [
+    "Wont Bite"
+   ],
+   "I Don't Do Drugs": [
+    "I Dont Do Drugs"
+   ],
+   "Can't Wait": [
+    "Cant Wait"
+   ],
+   "Ain't Shit": [
+    "Aint Shit"
+   ]
+  },
+  "bm-limp-bizkit": {
+   "Don't Change": [
+    "Dont Change"
+   ],
+   "Don't Go Off Wandering": [
+    "Dont Go Off Wandering"
+   ],
+   "It'll Be OK": [
+    "Itll Be OK"
+   ],
+   "I'm Broke": [
+    "Im Broke"
+   ]
+  },
+  "bm-nickelback": {
+   "I'd Come for You": [
+    "Id Come for You"
+   ],
+   "Every Time We're Together": [
+    "Every Time Were Together"
+   ],
+   "Don't Ever Let It End": [
+    "Dont Ever Let It End"
+   ],
+   "The Hammer's Coming Down": [
+    "The Hammers Coming Down"
+   ],
+   "Someone That You're With": [
+    "Someone That Youre With"
+   ],
+   "Does Heaven Even Know You're Missing?": [
+    "Does Heaven Even Know Youre Missing?"
+   ],
+   "Should've Listened": [
+    "Shouldve Listened"
+   ],
+   "Saturday Night's Alright (For Fighting)": [
+    "Saturday Nights Alright"
+   ],
+   "I Don't Have": [
+    "I Dont Have"
+   ],
+   "Heart I Didn't Break": [
+    "Heart I Didnt Break"
+   ]
+  },
+  "bm-foo-fighters": {
+   "I'll Stick Around": [
+    "Ill Stick Around"
+   ],
+   "Back & Forth": [
+    "Back and Forth"
+   ],
+   "Summer's End": [
+    "Summers End"
+   ],
+   "Today's Song": [
+    "Todays Song"
+   ],
+   "Ain't It the Life": [
+    "Aint It the Life"
+   ]
+  },
+  "bm-teddy-swims": {
+   "It Ain't Easy": [
+    "It Aint Easy"
+   ],
+   "You’re Still the One": [
+    "Youre Still the One"
+   ],
+   "Some Things I'll Never Know": [
+    "Some Things Ill Never Know"
+   ],
+   "I Can't Make You Love Me": [
+    "I Cant Make You Love Me"
+   ],
+   "Don’t Stop Believin’": [
+    "Dont Stop Believin"
+   ],
+   "Black & White": [
+    "Black and White"
+   ],
+   "You've Got Another Thing Coming": [
+    "Youve Got Another Thing Coming"
+   ],
+   "What's Going On": [
+    "Whats Going On"
+   ],
+   "Goodbye's Been Good to You": [
+    "Goodbyes Been Good to You"
+   ]
+  },
+  "albumit-eppu-normaali": {
+   "Maximum Jee&Jee": [
+    "Maximum JeeandJee"
+   ],
+   "Rupisia Riimejä Karmeita Tarinoita": [
+    "rupisia riimejä"
+   ]
+  },
+  "biisit-sanni": {
+   "Prinsessoja & Astronautteja": [
+    "Prinsessoja and Astronautteja"
+   ],
+   "Kiitos & Anteeksi": [
+    "Kiitos and Anteeksi"
+   ]
+  },
+  "biisit-robin-packalen": {
+   "I'll Be With You": [
+    "Ill Be With You"
+   ],
+   "I’m Not Cool": [
+    "Im Not Cool"
+   ]
+  },
+  "biisit-jenni-vartiainen": {
+   "Luotan sydämen ääneen - Let me sing": [
+    "Luotan sydämen ääneen"
+   ],
+   "Olet valveilla - Abendlob": [
+    "Olet valveilla"
+   ]
+  },
+  "biisit-vesa-matti-loiri": {
+   "Naurava kulkuri - Gambler's guitar": [
+    "Naurava kulkuri - Gamblers guitar"
+   ],
+   "Aikuinen nainen - Maledetta primavera": [
+    "Aikuinen nainen"
+   ],
+   "Carnavalito & el Condor Pasa": [
+    "Carnavalito and el Condor Pasa"
+   ],
+   "Meni Hermot - Cuore Matto": [
+    "Meni Hermot"
+   ]
+  },
+  "biisit-elastinen": {
+   "Naurava kulkuri - Gambler's guitar": [
+    "Naurava kulkuri - Gamblers guitar",
+    "Naurava kulkuri"
+   ],
+   "Epäröimättä hetkeekään": [
+    "epäröimättä hetkeäkään"
+   ]
+  },
+  "biisit-juha-tapio": {
+   "Roope & Iina": [
+    "Roope and Iina"
+   ],
+   "Lainaa vain - Child of Mine": [
+    "Lainaa vain"
+   ]
+  },
+  "biisit-isac-elliot": {
+   "Just Can't Let Her Go": [
+    "Just Cant Let Her Go"
+   ],
+   "Let's Lie": [
+    "Lets Lie"
+   ],
+   "Can't Give Up On Love": [
+    "Cant Give Up On Love"
+   ]
+  },
+  "biisit-children-of-bodom": {
+   "Angels Don't Kill": [
+    "Angels Dont Kill"
+   ],
+   "Hecate's Nightmare": [
+    "Hecates Nightmare"
+   ],
+   "Dead Man's Hand on You": [
+    "Dead Mans Hand on You"
+   ],
+   "Don't Stop At the Top": [
+    "Dont Stop At the Top"
+   ],
+   "Latvala - Guitar Solo": [
+    "Latvala"
+   ],
+   "We're Not Gonna Fall": [
+    "Were Not Gonna Fall"
+   ],
+   "You're Better Off Dead": [
+    "Youre Better Off Dead"
+   ]
+  },
+  "biisit-teflon-brothers": {
+   "Minttu & Ville": [
+    "Minttu and Ville"
+   ],
+   "Pidä Itsesti Miehenä": [
+    "pidä itsestäsi miehenä"
+   ]
+  },
+  "biisit-apocalyptica": {
+   "I Don't Care": [
+    "I Dont Care"
+   ],
+   "I'm Not Jesus": [
+    "Im Not Jesus"
+   ],
+   "What We're up Against": [
+    "What Were up Against"
+   ],
+   "I'll Get Through It": [
+    "Ill Get Through It"
+   ],
+   "Fire & Ice": [
+    "Fire and Ice"
+   ],
+   "Dead Man's Eyes": [
+    "Dead Mans Eyes"
+   ],
+   "Mikko's Psalm 555 / 382": [
+    "Mikkos Psalm 555 / 382"
+   ]
+  },
+  "biisit-stratovarius": {
+   "Alpha & Omega": [
+    "Alpha and Omega"
+   ],
+   "I'm Still Alive": [
+    "Im Still Alive"
+   ],
+   "Season of Faith's Perfection": [
+    "Season of Faiths Perfection"
+   ],
+   "It's a Mystery": [
+    "Its a Mystery"
+   ],
+   "S.O.S.": [
+    "sos"
+   ]
+  },
+  "biisit-kirka": {
+   "Pääsi rinnallein painuu - Put Your Head on My Shoulder": [
+    "Pääsi rinnallein painuu"
+   ],
+   "Silta yli synkän virran - Bridge over Troubled Water": [
+    "Silta yli synkän virran"
+   ],
+   "I'll Be Yours": [
+    "Ill Be Yours"
+   ],
+   "School's Out": [
+    "Schools Out"
+   ],
+   "I Don't Wanna Fight": [
+    "I Dont Wanna Fight"
+   ],
+   "Kesällä kaikki on toisin - 10 O'clock Postman": [
+    "Kesällä kaikki on toisin - 10 Oclock Postman",
+    "Kesällä kaikki on toisin"
+   ],
+   "Don't Steal My Heart": [
+    "Dont Steal My Heart"
+   ],
+   "I'm Sailing Away": [
+    "Im Sailing Away"
+   ],
+   "Luulitko kaiken menneen - Fool If You Think It's Over": [
+    "Luulitko kaiken menneen - Fool If You Think Its Over",
+    "Luulitko kaiken menneen"
+   ],
+   "Jos vain voit luottaa - Be Mine": [
+    "Jos vain voit luottaa"
+   ],
+   "Yksinäisyys kolkuttaa - Happy": [
+    "Yksinäisyys kolkuttaa"
+   ],
+   "I Can't Stop Loving You": [
+    "I Cant Stop Loving You"
+   ],
+   "Voin haaveesi täyttää - Answer Is Love": [
+    "Voin haaveesi täyttää"
+   ],
+   "Pelin henki - Simple Game": [
+    "Pelin henki"
+   ],
+   "Häikäisy oot vaan - Good Bye T'Jane": [
+    "Häikäisy oot vaan - Good Bye TJane",
+    "Häikäisy oot vaan"
+   ],
+   "Elämys kirkas oot - Vado Via": [
+    "Elämys kirkas oot"
+   ],
+   "Kun Alkaa Rock'n Roll": [
+    "Kun Alkaa Rockn Roll"
+   ],
+   "I'll Never Fall In Love Again": [
+    "Ill Never Fall In Love Again"
+   ],
+   "It's a Man's Man's Man's World": [
+    "Its a Mans Mans Mans World"
+   ],
+   "I'll Go Crazy": [
+    "Ill Go Crazy"
+   ],
+   "Hold On I'm Coming": [
+    "Hold On Im Coming"
+   ],
+   "Kaksin rannalla yksinäiset": [
+    "kaksin rannalla"
+   ]
+  },
+  "biisit-sonata-arctica": {
+   "Don't Say a Word": [
+    "Dont Say a Word"
+   ],
+   "Victoria's Secret": [
+    "Victorias Secret"
+   ],
+   "Wolf & Raven": [
+    "Wolf and Raven"
+   ],
+   "Till Death's Done Us Apart": [
+    "Till Deaths Done Us Apart"
+   ],
+   "White Pearl, Black Oceans, Pt. II - \"By the Grace of the Ocean\"": [
+    "White Pearl, Black Oceans, Pt. II"
+   ],
+   "Ain't Your Fairytale": [
+    "Aint Your Fairytale"
+   ],
+   "It Won't Fade": [
+    "It Wont Fade"
+   ],
+   "Demon's Cage": [
+    "Demons Cage"
+   ],
+   "Ismo's Got Good Reactors": [
+    "Ismos Got Good Reactors"
+   ],
+   "My Dream's but a Drop of Fuel for a Nightmare": [
+    "My Dreams but a Drop of Fuel for a Nightmare"
+   ],
+   "As If the World Wasn't Ending": [
+    "As If the World Wasnt Ending"
+   ],
+   "I Can't Dance": [
+    "I Cant Dance"
+   ],
+   "Wildfire, Pt. III - Wildfire, Town, Population: 0": [
+    "Wildfire, Pt. III"
+   ],
+   "Don't Be Mean": [
+    "Dont Be Mean"
+   ],
+   "A Monster Only You Can't See": [
+    "A Monster Only You Cant See"
+   ]
+  },
+  "biisit-hanoi-rocks": {
+   "Don't You Ever Leave Me": [
+    "Dont You Ever Leave Me"
+   ],
+   "I Can't Get It": [
+    "I Cant Get It"
+   ],
+   "Love's an Injection": [
+    "Loves an Injection"
+   ],
+   "Don't Never Leave Me": [
+    "Dont Never Leave Me"
+   ],
+   "Don't Follow Me": [
+    "Dont Follow Me"
+   ],
+   "This One's for Rock'n'roll": [
+    "This Ones for Rocknroll"
+   ]
+  },
+  "biisit-kaarija": {
+   "People’s Champion": [
+    "Peoples Champion"
+   ],
+   "It's Crazy It's Party": [
+    "Its Crazy Its Party"
+   ]
+  },
+  "biisit-korpiklaani": {
+   "Let's Drink": [
+    "Lets Drink"
+   ],
+   "Cottages & Saunas": [
+    "Cottages and Saunas"
+   ],
+   "Ieva'S Polka": [
+    "IevaS Polka"
+   ],
+   "Predator's Saliva": [
+    "Predators Saliva"
+   ]
+  },
+  "biisit-turisti": {
+   "I’m The Man": [
+    "Im The Man"
+   ]
+  },
+  "biisit-hector": {
+   "Takataan roos - Yakety Yak": [
+    "Takataan roos"
+   ],
+   "Amsterdam - Dans Le Port D'Amsterdam": [
+    "Amsterdam - Dans Le Port DAmsterdam",
+    "Amsterdam"
+   ],
+   "Näkemiin - Kuulemiin": [
+    "Näkemiin"
+   ],
+   "Laura - Tell Laura I Love Her": [
+    "Laura"
+   ],
+   "Nostalgia osa 1": [
+    "nostalgia"
+   ]
+  },
+  "biisit-paula-koivuniemi": {
+   "Kas kas - Niin niin - You've Got To Move": [
+    "Kas kas - Niin niin - Youve Got To Move",
+    "Kas kas"
+   ],
+   "Ollut en rakkaudestas osaton - In This Life": [
+    "Ollut en rakkaudestas osaton"
+   ]
+  },
+  "biisit-rauli-badding-somerjoki": {
+   "Näin Käy Rock & Roll": [
+    "Näin Käy Rock and Roll"
+   ]
+  },
+  "biisit-ares": {
+   "C'est la vie": [
+    "Cest la vie"
+   ],
+   "Next up Scandinavia - S1 - E3": [
+    "Next up Scandinavia"
+   ],
+   "Pablo & Gustavo": [
+    "Pablo and Gustavo"
+   ]
+  },
+  "biisit-amorphis": {
+   "Winter's Sleep": [
+    "Winters Sleep"
+   ],
+   "Moon and Sun, Pt. 2: North's Son": [
+    "Moon and Sun, Pt. 2: Norths Son"
+   ],
+   "To Father's Cabin": [
+    "To Fathers Cabin"
+   ],
+   "Summer's End": [
+    "Summers End"
+   ],
+   "Heart's Song": [
+    "Hearts Song"
+   ],
+   "Grail's Mysteries": [
+    "Grails Mysteries"
+   ],
+   "Nightbird's Song": [
+    "Nightbirds Song"
+   ],
+   "Moon and Sun Part II: North's Son": [
+    "Moon and Sun Part II: Norths Son"
+   ],
+   "Dead Man's Dream": [
+    "Dead Mans Dream"
+   ]
+  },
+  "biisit-jari-sillanpaa": {
+   "Rakkauden aamu - Quieres Ser Mi Amante": [
+    "Rakkauden aamu"
+   ],
+   "Eilen kun mä tiennyt en - Yesterday When I Was Young": [
+    "Eilen kun mä tiennyt en"
+   ],
+   "Unta en saa - Love Me Tonight": [
+    "Unta en saa"
+   ],
+   "Puhu hiljaa rakkaudesta - Speak Softly Love": [
+    "Puhu hiljaa rakkaudesta"
+   ],
+   "Jäljet hiekassa - La Playa": [
+    "Jäljet hiekassa"
+   ],
+   "En milloinkaan, en koskaan - Grande Grande Grande": [
+    "En milloinkaan, en koskaan"
+   ],
+   "Olet mulle maailman - How Deep Is Your Love": [
+    "Olet mulle maailman"
+   ],
+   "I'll Never Fall In Love Again": [
+    "Ill Never Fall In Love Again"
+   ],
+   "It's Not Unusual": [
+    "Its Not Unusual"
+   ]
+  },
+  "biisit-frederik": {
+   "Meksikon pikajuna - Orient Express": [
+    "Meksikon pikajuna"
+   ],
+   "Rakkauden aika - A-Ba-Ni-Bi": [
+    "Rakkauden aika"
+   ],
+   "Nyt Tai Ei Koskaan - Innamorato": [
+    "Nyt Tai Ei Koskaan"
+   ],
+   "Rion tumma tyttö - Rio de Janeiro": [
+    "Rion tumma tyttö"
+   ],
+   "Maria taikka Leena - Maria Madalena": [
+    "Maria taikka Leena"
+   ],
+   "Torren yö - I Want to Go to Brazil": [
+    "Torren yö"
+   ],
+   "Pako-Pako - Paco-Paco": [
+    "Pako-Pako"
+   ],
+   "Tsingis khan on rautaa - Jos jotain yrittää": [
+    "Tsingis khan on rautaa"
+   ],
+   "Voi pienoinen - Hey Little Girl": [
+    "Voi pienoinen"
+   ],
+   "Nosta lippu salkoon - Tie a Yellow Ribbon Round the Old Oak Tree": [
+    "Nosta lippu salkoon"
+   ],
+   "Hyvä nainen - Mean Woman Blues": [
+    "Hyvä nainen"
+   ],
+   "Sanna Sanna sata suukkoo mulle anna - Bella Bella": [
+    "Sanna Sanna sata suukkoo mulle anna"
+   ]
+  },
+  "biisit-erika-vikman": {
+   "Adam & Steve": [
+    "Adam and Steve"
+   ]
+  },
+  "biisit-abreu": {
+   "You Don't Get Me": [
+    "You Dont Get Me"
+   ],
+   "Kings & Queens": [
+    "Kings and Queens"
+   ],
+   "High & Dry": [
+    "High and Dry"
+   ],
+   "Smoke & Blood": [
+    "Smoke and Blood"
+   ],
+   "Fumaca & Sangue": [
+    "Fumaca and Sangue"
+   ],
+   "The Gunslinger’s Road": [
+    "The Gunslingers Road"
+   ]
+  },
+  "biisit-ensiferum": {
+   "Don't You Say": [
+    "Dont You Say"
+   ],
+   "Seafarer's Dream": [
+    "Seafarers Dream"
+   ],
+   "Warrior's Quest": [
+    "Warriors Quest"
+   ],
+   "Goblin's Dance": [
+    "Goblins Dance"
+   ]
+  },
+  "biisit-sunrise-avenue": {
+   "Kiss'n'run": [
+    "Kissnrun"
+   ],
+   "It Ain't the Way": [
+    "It Aint the Way"
+   ]
+  },
+  "biisit-chisu": {
+   "I Just Don't Know What to Do With Myself": [
+    "I Just Dont Know What to Do With Myself"
+   ]
+  },
+  "biisit-blind-channel": {
+   "What's Wrong": [
+    "Whats Wrong"
+   ],
+   "Don't": [
+    "Dont"
+   ],
+   "Can't Hold Us": [
+    "Cant Hold Us"
+   ],
+   "Don't Fix Me": [
+    "Dont Fix Me"
+   ],
+   "WHERE'S THE EXIT": [
+    "WHERES THE EXIT"
+   ]
+  },
+  "biisit-tapani-kansa": {
+   "Hän mennyt on - Why Can't I Cry": [
+    "Hän mennyt on - Why Cant I Cry"
+   ],
+   "Näin syntyy kyyneleet - Although You're Gone": [
+    "Näin syntyy kyyneleet - Although Youre Gone"
+   ],
+   "R-a-k-a-s": [
+    "rakas"
+   ],
+   "Yksinäinen Aalto": [
+    "yksinäinen"
+   ]
+  },
+  "biisit-virve-rosti": {
+   "Miksi rakkaudella leikit - L'amour est bleu": [
+    "Miksi rakkaudella leikit - Lamour est bleu",
+    "Miksi rakkaudella leikit"
+   ],
+   "Näinkö aina meille täällä käy - Ain't That Just the Way": [
+    "Näinkö aina meille täällä käy - Aint That Just the Way",
+    "Näinkö aina meille täällä käy"
+   ],
+   "I'm Gonna Roll": [
+    "Im Gonna Roll"
+   ],
+   "Rahaa, rahaa, rahaa! - Money, Money. Money": [
+    "Rahaa, rahaa, rahaa!"
+   ],
+   "Kun nuori on - At Seventeen": [
+    "Kun nuori on"
+   ],
+   "Tunnen sen täysillä taas - Total Eclipse of the Heart": [
+    "Tunnen sen täysillä taas"
+   ],
+   "No mitä pidit - You FCKN Did It": [
+    "No mitä pidit"
+   ],
+   "Ei oo helppoo olla nainen - Stand by Your Man": [
+    "Ei oo helppoo olla nainen"
+   ],
+   "Viimeinkin - This Is It": [
+    "Viimeinkin"
+   ],
+   "Mikä sun on, beibi -What's a Matter Baby": [
+    "Mikä sun on, beibi -Whats a Matter Baby"
+   ],
+   "Koputa puuta - Knock on Wood": [
+    "Koputa puuta"
+   ],
+   "Krokotiilirock - Crocodile Rock": [
+    "Krokotiilirock"
+   ],
+   "Soita kelloain - Ring My Bell": [
+    "Soita kelloain"
+   ],
+   "Veivaan vartaloo - I Love Rock n' Roll": [
+    "Veivaan vartaloo"
+   ],
+   "Rakkauden jälkeen - Was ich dir sagen will": [
+    "Rakkauden jälkeen"
+   ],
+   "Saisinpa vain - I Love to Love": [
+    "Saisinpa vain"
+   ],
+   "Sorry jos oon lady - Sorry, I'm a Lady": [
+    "Sorry jos oon lady - Sorry, Im a Lady",
+    "Sorry jos oon lady"
+   ],
+   "Salapoliisin tytär - Son of a Preacherman": [
+    "Salapoliisin tytär"
+   ],
+   "Sain yön - Love Hurts": [
+    "Sain yön"
+   ],
+   "Tahdon - Hot Stuff": [
+    "Tahdon"
+   ],
+   "Antaudun - Giving Up, Giving In": [
+    "Antaudun"
+   ],
+   "C'mon Everybody": [
+    "Cmon Everybody"
+   ],
+   "Tee mulle niin - Make Love to Me": [
+    "Tee mulle niin"
+   ],
+   "Seis mies - Stop Thief": [
+    "Seis mies"
+   ],
+   "Sun mä aina oon - Casanova Brown": [
+    "Sun mä aina oon"
+   ],
+   "Apinoiden planeetta - On the Planet of the Apes": [
+    "Apinoiden planeetta"
+   ],
+   "Varjossa vain - Standing in the Shadows of Love": [
+    "Varjossa vain"
+   ],
+   "On aika - mä meen": [
+    "On aika"
+   ],
+   "Jorkan lähtö - The Killing of Georgie": [
+    "Jorkan lähtö"
+   ],
+   "Niin paljon, niin kauan - Back in Love Again": [
+    "Niin paljon, niin kauan"
+   ],
+   "Mustaa vain - Black Is Black": [
+    "Mustaa vain"
+   ],
+   "Älä kysy kuka on sylissäin - The Angel in Your Arms": [
+    "Älä kysy kuka on sylissäin"
+   ],
+   "Kaipaan sinua vaan - Somebody to Love": [
+    "Kaipaan sinua vaan"
+   ],
+   "Pistin pennit jonoon - The Wall Street Shuffle": [
+    "Pistin pennit jonoon"
+   ],
+   "Taas tahdon huutaa sulle hei - Shout": [
+    "Taas tahdon huutaa sulle hei"
+   ],
+   "Sua en voi unohtaa - I Can't Stop Lovin' You": [
+    "Sua en voi unohtaa - I Cant Stop Lovin You"
+   ],
+   "Soitto soikoon vaikka aamuun - Don't Let Them Stop the Music": [
+    "Soitto soikoon vaikka aamuun - Dont Let Them Stop the Music"
+   ],
+   "Luokses viimein jään - I'm Still Yours": [
+    "Luokses viimein jään - Im Still Yours"
+   ],
+   "Kaatumaan ei laiva jouda - Rock the Boat": [
+    "Kaatumaan ei laiva jouda"
+   ],
+   "On ja ei - Can the Can": [
+    "On ja ei"
+   ],
+   "Kaksin vaan - It Takes Two": [
+    "Kaksin vaan"
+   ],
+   "Kun oot 52 - 48 Crash": [
+    "Kun oot 52"
+   ],
+   "Kaikki nyt ohi on - It's All Over Now": [
+    "Kaikki nyt ohi on - Its All Over Now",
+    "Kaikki nyt ohi on"
+   ],
+   "Tuulissa maan - Dust in the Wind": [
+    "Tuulissa maan"
+   ],
+   "Ei kai ihan vielä - Nutbush City Limits": [
+    "Ei kai ihan vielä"
+   ],
+   "Oot ilmaa vaan - Out of Time": [
+    "Oot ilmaa vaan"
+   ],
+   "Menolippu (One Way Ticket to the Blues)": [
+    "one way ticket"
+   ]
+  },
+  "biisit-poets-of-the-fall": {
+   "Illusion & Dream": [
+    "Illusion and Dream"
+   ],
+   "Fool's Paradise": [
+    "Fools Paradise"
+   ],
+   "Don't Mess with Me": [
+    "Dont Mess with Me"
+   ],
+   "You're Still Here": [
+    "Youre Still Here"
+   ]
+  },
+  "biisit-anna-puu": {
+   "C'est la vie": [
+    "Cest la vie"
+   ]
+  },
+  "biisit-ibe": {
+   "ONLINE - OFFLINE": [
+    "ONLINE"
+   ]
+  },
+  "biisit-lauri-tahka": {
+   "Jouluyö juhlayö - Stille Nacht heilige Nacht": [
+    "Jouluyö juhlayö"
+   ]
+  },
+  "biisit-tapio-rautavaara": {
+   "Sokeripala - Felednelek": [
+    "Sokeripala"
+   ],
+   "Rakastan sinua, elämä - Ja ljublju tebja, zhizn": [
+    "Rakastan sinua, elämä"
+   ],
+   "Aina Tukkipoika Tunnetaan - the Sunset Trail": [
+    "Aina Tukkipoika Tunnetaan"
+   ]
+  },
+  "biisit-jukka-kuoppamaki": {
+   "Kortti Tuo - Kortti Vie": [
+    "Kortti Tuo"
+   ],
+   "Nyt Riittää Jo Rock'n'Roll": [
+    "Nyt Riittää Jo RocknRoll"
+   ]
+  },
+  "biisit-jukka-poika": {
+   "Sukuvika - Suksi Ei Luista": [
+    "Sukuvika"
+   ]
+  },
+  "biisit-happoradio": {
+   "Sinä & Hän": [
+    "Sinä and Hän"
+   ]
+  },
+  "biisit-maija-vilkkumaa": {
+   "Bonnie & Clyde": [
+    "Bonnie and Clyde"
+   ]
+  },
+  "biisit-nylon-beat": {
+   "Don't Disappoint Me": [
+    "Dont Disappoint Me"
+   ],
+   "Rakastuin mä looseriin": [
+    "looseriin"
+   ]
+  },
+  "biisit-erin": {
+   "It's You": [
+    "Its You"
+   ]
+  },
+  "biisit-lauri-haav": {
+   "People's Champion": [
+    "Peoples Champion"
+   ]
+  },
+  "biisit-kikka": {
+   "Keskiyön aikaan - I'll Meet You At Midnight": [
+    "Keskiyön aikaan - Ill Meet You At Midnight"
+   ],
+   "Näinkö aina meille käy - Ain't That Just the Way That Life Goes Down": [
+    "Näinkö aina meille käy - Aint That Just the Way That Life Goes Down",
+    "Näinkö aina meille käy"
+   ],
+   "Vastarakastunut - Love's Gotta Hold On Me": [
+    "Vastarakastunut - Loves Gotta Hold On Me",
+    "Vastarakastunut"
+   ],
+   "Geisha mä olen sun": [
+    "geisha"
+   ],
+   "Mä haluun viihdyttää": [
+    "mä haluun"
+   ]
+  },
+  "biisit-olavi-virta": {
+   "Poika varjoiselta kujalta - Guaglione": [
+    "Poika varjoiselta kujalta"
+   ],
+   "Sateinen ilta - Soir de pluie": [
+    "Sateinen ilta"
+   ],
+   "Punaisen hiekan maa - The shifting whispering sands": [
+    "Punaisen hiekan maa"
+   ]
+  },
+  "biisit-matti-ja-teppo": {
+   "Suuret setelit - Greenback Dollar": [
+    "Suuret setelit"
+   ],
+   "Erehdyin kerran - Nessuno mi puo'dicare": [
+    "Erehdyin kerran - Nessuno mi puodicare",
+    "Erehdyin kerran"
+   ],
+   "Säästä Suukkosi Vain - Save Your Kisses for Me": [
+    "Säästä Suukkosi Vain"
+   ],
+   "Paljon sain - paljon näin - Freedom Come, Freedom Go": [
+    "Paljon sain"
+   ],
+   "Olet kaikki - You're My World": [
+    "Olet kaikki - Youre My World"
+   ],
+   "Pieni on mun maailmain - My Little World": [
+    "Pieni on mun maailmain"
+   ],
+   "Hiljaisuuden äänet - Sounds Of Silence": [
+    "Hiljaisuuden äänet"
+   ],
+   "Laula kanssain - Sing My Love Song": [
+    "Laula kanssain"
+   ],
+   "Judy, Judy - Judy & Cie": [
+    "Judy, Judy - Judy and Cie",
+    "Judy, Judy"
+   ],
+   "Sydän yhtyi sydämeen - Con viento a tu favor": [
+    "Sydän yhtyi sydämeen"
+   ],
+   "Sait mitä hait - My Russian Love": [
+    "Sait mitä hait"
+   ],
+   "Sinut kerran kun näin - Spanish Nights": [
+    "Sinut kerran kun näin"
+   ]
+  },
+  "biisit-marion-rung": {
+   "Haaremin ruusu - The Harem": [
+    "Haaremin ruusu"
+   ],
+   "Laitoin peliin panoksen - Für Elise": [
+    "Laitoin peliin panoksen"
+   ],
+   "Kaiken saan - That's The Way": [
+    "Kaiken saan - Thats The Way"
+   ],
+   "Ei enää milloinkaan - Never In a Million Year": [
+    "Ei enää milloinkaan"
+   ],
+   "Jätä minut jo rauhaan - Pick Up the Pieces": [
+    "Jätä minut jo rauhaan"
+   ]
+  },
+  "biisit-the-69-eyes": {
+   "Dance d'amour": [
+    "Dance damour"
+   ],
+   "27 & Done": [
+    "27 and Done"
+   ],
+   "Death & Desire": [
+    "Death and Desire"
+   ],
+   "Don't Turn Your Back On Fear": [
+    "Dont Turn Your Back On Fear"
+   ],
+   "Wings & Hearts": [
+    "Wings and Hearts"
+   ],
+   "I'm Ready": [
+    "Im Ready"
+   ],
+   "Stiv & Johnny": [
+    "Stiv and Johnny"
+   ],
+   "Dawn's Highway": [
+    "Dawns Highway"
+   ],
+   "The Good, The Bad & the Undead": [
+    "The Good, The Bad and the Undead"
+   ],
+   "You're Lost Little Girl": [
+    "Youre Lost Little Girl"
+   ],
+   "Devil's Rose": [
+    "Devils Rose"
+   ],
+   "You Ain't the Reason": [
+    "You Aint the Reason"
+   ],
+   "Dracula's Castle": [
+    "Draculas Castle"
+   ],
+   "Who's Gonna Pay the Bail?": [
+    "Whos Gonna Pay the Bail?"
+   ],
+   "Only Fools Don't Fall Once More": [
+    "Only Fools Dont Fall Once More"
+   ]
+  },
+  "biisit-saara-aalto": {
+   "Dance Like Nobody's Watching": [
+    "Dance Like Nobodys Watching"
+   ],
+   "Don't Deny Our Love": [
+    "Dont Deny Our Love"
+   ],
+   "Dance Like Nobody's Watching (Pride in London - Official Song)": [
+    "Dance Like Nobodys Watching"
+   ],
+   "10 O'clock": [
+    "10 Oclock"
+   ]
+  },
+  "biisit-samuli-edelmann": {
+   "Kuuleeko yö - Come vorrei": [
+    "Kuuleeko yö"
+   ]
+  },
+  "biisit-juha-vainio": {
+   "Suomi - Ruotsi": [
+    "Suomi"
+   ],
+   "Ei Mitään Pintaliitoa Vaan Kaukokiitoa - Missi Ja Miljonääri": [
+    "Ei Mitään Pintaliitoa Vaan Kaukokiitoa"
+   ]
+  },
+  "biisit-michael-monroe": {
+   "Everybody's Nobody": [
+    "Everybodys Nobody"
+   ],
+   "Young Drunks & Old Alcoholics": [
+    "Young Drunks and Old Alcoholics"
+   ],
+   "Can't Stop Falling Apart": [
+    "Cant Stop Falling Apart"
+   ],
+   "She's No Angel": [
+    "Shes No Angel"
+   ],
+   "Can't Go Home Again": [
+    "Cant Go Home Again"
+   ],
+   "Glitter & Dust": [
+    "Glitter and Dust"
+   ],
+   "You Can't Put Your Arm Around a Memory": [
+    "You Cant Put Your Arm Around a Memory"
+   ],
+   "It's a Lie": [
+    "Its a Lie"
+   ],
+   "Later Won't Wait": [
+    "Later Wont Wait"
+   ],
+   "You're Next": [
+    "Youre Next"
+   ],
+   "Old King's Road": [
+    "Old Kings Road"
+   ],
+   "Don't Block the Sun": [
+    "Dont Block the Sun"
+   ],
+   "This Ain't No Love Song": [
+    "This Aint No Love Song"
+   ],
+   "The Bastard's Bash": [
+    "The Bastards Bash"
+   ],
+   "You've Got a Friend": [
+    "Youve Got a Friend"
+   ]
+  },
+  "biisit-hurriganes": {
+   "Let's Go Rocking Tonight": [
+    "Lets Go Rocking Tonight"
+   ],
+   "I Can't Get the Feeling": [
+    "I Cant Get the Feeling"
+   ],
+   "Elephant's Boogie": [
+    "Elephants Boogie"
+   ],
+   "Tripper's Story": [
+    "Trippers Story"
+   ],
+   "It Ain't What You Do": [
+    "It Aint What You Do"
+   ],
+   "It's Outa You": [
+    "Its Outa You"
+   ],
+   "Everybody's Making It Big": [
+    "Everybodys Making It Big"
+   ],
+   "I Won't Go": [
+    "I Wont Go"
+   ],
+   "Let's Go Roking Tonight": [
+    "Lets Go Roking Tonight"
+   ],
+   "Honey I'm Leaving": [
+    "Honey Im Leaving"
+   ],
+   "Night'n Day": [
+    "Nightn Day"
+   ],
+   "Let's Have a Party": [
+    "Lets Have a Party"
+   ],
+   "Can't Come Home": [
+    "Cant Come Home"
+   ],
+   "I'm Ready": [
+    "Im Ready"
+   ],
+   "You Don't Know": [
+    "You Dont Know"
+   ],
+   "Rock'n' Roll Fever": [
+    "Rockn Roll Fever"
+   ],
+   "Round'n Around": [
+    "Roundn Around"
+   ],
+   "Let's Drink Today": [
+    "Lets Drink Today"
+   ],
+   "Don't Cry": [
+    "Dont Cry"
+   ],
+   "Helge's Dream": [
+    "Helges Dream"
+   ],
+   "Daddy's Boy": [
+    "Daddys Boy"
+   ],
+   "Oowwee - Oohla": [
+    "Oowwee"
+   ],
+   "Don't Say Goodbye": [
+    "Dont Say Goodbye"
+   ],
+   "It's You Babe": [
+    "Its You Babe"
+   ]
+  },
+  "biisit-anna-eriksson": {
+   "Anna meille rauha - Hijo de la Luna": [
+    "Anna meille rauha"
+   ],
+   "Mad Girl’s Love Song": [
+    "Mad Girls Love Song"
+   ],
+   "It's a Sin": [
+    "Its a Sin"
+   ],
+   "Entre le boeuf et l'âne Gris - Heinillä härkien": [
+    "Entre le boeuf et lâne Gris - Heinillä härkien",
+    "Entre le boeuf et l'âne Gris"
+   ]
+  },
+  "biisit-mikko-alatalo": {
+   "Levi’s-kesä": [
+    "Levis-kesä"
+   ],
+   "Vesilasi, vessanavain, heiniä paali": [
+    "vesilasi vessanavain"
+   ]
+  },
+  "biisit-miljoonasade": {
+   "Askeleet kahdelle - Pas de deux": [
+    "Askeleet kahdelle"
+   ]
+  },
+  "biisit-jonna-tervomaa": {
+   "Kaupungin lapset - Kids In America": [
+    "Kaupungin lapset"
+   ],
+   "Sadepisaroita - People Say It's In the Air": [
+    "Sadepisaroita - People Say Its In the Air"
+   ]
+  },
+  "biisit-pate-mustajarvi": {
+   "Häkki heilahtaa - Folsom Prison Blues": [
+    "Häkki heilahtaa"
+   ],
+   "Köyhän miehen Peace & Love": [
+    "Köyhän miehen Peace and Love"
+   ],
+   "Rock'n'Roll itsemurha - Rock'n'Roll Suicide": [
+    "RocknRoll itsemurha - RocknRoll Suicide",
+    "Rock'n'Roll itsemurha"
+   ],
+   "Meidän äiti imppaa - Mother's Little Helper": [
+    "Meidän äiti imppaa - Mothers Little Helper"
+   ],
+   "Meni niin, meni näin - She Does It Right": [
+    "Meni niin, meni näin"
+   ],
+   "Pitkän tien pää - Spinning Wheel": [
+    "Pitkän tien pää"
+   ],
+   "Donna Maria - Spanish Caravan": [
+    "Donna Maria"
+   ],
+   "Komee Jaska - Fat Jack": [
+    "Komee Jaska"
+   ],
+   "Taas iskee yö - Here Comes The Night": [
+    "Taas iskee yö"
+   ],
+   "Helvetistä taivaaseen (ja takaisin...) - Please Don't Touch": [
+    "Helvetistä taivaaseen - Please Dont Touch",
+    "Helvetistä taivaaseen"
+   ],
+   "Laulu kuolleille - Song For The Dead": [
+    "Laulu kuolleille"
+   ],
+   "Minä olen Pauli - Boris the Spider": [
+    "Minä olen Pauli"
+   ],
+   "Joutavat tunteet - Is Your Love In Vain": [
+    "Joutavat tunteet"
+   ]
+  },
+  "biisit-hanna-pakarinen": {
+   "It's About Time": [
+    "Its About Time"
+   ],
+   "Love's Run Over Me": [
+    "Loves Run Over Me"
+   ],
+   "Maybe It's a Good Thing": [
+    "Maybe Its a Good Thing"
+   ],
+   "It Ain't Me": [
+    "It Aint Me"
+   ],
+   "We Don't Speak": [
+    "We Dont Speak"
+   ],
+   "You Don't Even Know My Name": [
+    "You Dont Even Know My Name"
+   ],
+   "It Ain't Gonna Happen": [
+    "It Aint Gonna Happen"
+   ],
+   "Don't Hang Up": [
+    "Dont Hang Up"
+   ]
+  },
+  "biisit-nelja-ruusua": {
+   "B&C": [
+    "BandC"
+   ],
+   "Soudat - Huopaat": [
+    "Soudat"
+   ],
+   "Peace & Love": [
+    "Peace and Love"
+   ]
+  },
+  "biisit-kolmas-nainen": {
+   "Iso Tyttö & Pikkutyttö": [
+    "Iso Tyttö and Pikkutyttö"
+   ]
+  },
+  "biisit-pete-parkkonen": {
+   "I'm an Accident": [
+    "Im an Accident"
+   ]
+  },
+  "biisit-stig": {
+   "Jari ja mari - Johnny and mary": [
+    "Jari ja mari"
+   ]
+  },
+  "biisit-turmion-katilot": {
+   "To Be Contiuned 4 Je T'aime": [
+    "To Be Contiuned 4 Je Taime"
+   ]
+  },
+  "biisit-meiju-suvas": {
+   "Levi's-kesä": [
+    "Levis-kesä"
+   ],
+   "Diggy loo - diggi ley": [
+    "Diggy loo"
+   ],
+   "Pommi oon - Dynamite": [
+    "Pommi oon"
+   ],
+   "Ota kii - You're My Heart, You're My Soul": [
+    "Ota kii - Youre My Heart, Youre My Soul"
+   ],
+   "Odota en - Quando vedrai la mia ragazza": [
+    "Odota en"
+   ],
+   "Johnny - ootko sellainen - Johnny Are Queer": [
+    "Johnny"
+   ],
+   "Sua suutelen - Nel mio verde paradiso": [
+    "Sua suutelen"
+   ],
+   "Sulle - Il etait une fois nous deux": [
+    "Sulle"
+   ],
+   "Viime yö - Qui, je l'adore": [
+    "Viime yö - Qui, je ladore",
+    "Viime yö"
+   ],
+   "Pommi oon Remix - Dynamite": [
+    "Pommi oon Remix"
+   ],
+   "Sorry vaan - I'm so Sorry": [
+    "Sorry vaan - Im so Sorry",
+    "Sorry vaan"
+   ],
+   "Kun saapuu yö - Tonight's the Night": [
+    "Kun saapuu yö - Tonights the Night",
+    "Kun saapuu yö"
+   ],
+   "Nähdään taas - C'est la vie": [
+    "Nähdään taas - Cest la vie",
+    "Nähdään taas"
+   ],
+   "C'est la vie": [
+    "Cest la vie"
+   ]
+  },
+  "biisit-pave-maijanen": {
+   "(Tžstž On) Niin Turhaa Kirjoittaa - About Not Worth Writin Home About": [
+    "Niin Turhaa Kirjoittaa"
+   ],
+   "Nuo Miehet - All the Fine Young Men": [
+    "Nuo Miehet"
+   ]
+  },
+  "biisit-kotiteollisuus": {
+   "Trilogia bassolle, rummuille, kitaralle ja laululle - Poliisivaltio-Elämä-Kaljaa kioskeihin": [
+    "Trilogia bassolle, rummuille, kitaralle ja laululle"
+   ]
+  },
+  "biisit-danny": {
+   "Pelkkää tulta - I'm On Fire": [
+    "Pelkkää tulta - Im On Fire",
+    "Pelkkää tulta"
+   ],
+   "Ei saa häiritä leijonaa - The Lion Sleeps Tonight": [
+    "Ei saa häiritä leijonaa"
+   ],
+   "Noita - The Witch Queen Of New Orleans": [
+    "Noita"
+   ],
+   "Ristiin rastiin - Never Been To Spain": [
+    "Ristiin rastiin"
+   ],
+   "Kuinka rakkaus alkoi - Adam And Eve": [
+    "Kuinka rakkaus alkoi"
+   ],
+   "Kuningaskobra - Snake Charmer": [
+    "Kuningaskobra"
+   ],
+   "Piru valepuvussa - You're The Devil In Disguise": [
+    "Piru valepuvussa - Youre The Devil In Disguise",
+    "Piru valepuvussa"
+   ],
+   "Synti - Hot Love": [
+    "Synti"
+   ],
+   "Taivas on kadonnut - Heaven On Their Minds": [
+    "Taivas on kadonnut"
+   ],
+   "Itsesi näät, et enempää - Look At Yourself": [
+    "Itsesi näät, et enempää"
+   ],
+   "Mies kun lämpiää - Treat Me Nice": [
+    "Mies kun lämpiää"
+   ],
+   "Kaunis nainen - Pretty Woman": [
+    "Kaunis nainen"
+   ],
+   "Yksin kuljen sateeseen - Crying In The Rain": [
+    "Yksin kuljen sateeseen"
+   ],
+   "Tuollainen tyttö - A Girl Like You": [
+    "Tuollainen tyttö"
+   ],
+   "Let's Twist Again": [
+    "Lets Twist Again"
+   ],
+   "Jäit mulle uniin - Dream Lover": [
+    "Jäit mulle uniin"
+   ],
+   "Mitä maailma on - World Without Love": [
+    "Mitä maailma on"
+   ],
+   "Hymyillen - Sunshine Day": [
+    "Hymyillen"
+   ],
+   "Vielä vaan - That's The Way I Like It": [
+    "Vielä vaan - Thats The Way I Like It",
+    "Vielä vaan"
+   ],
+   "Reggae - Soul ja Rock'n Roll": [
+    "Reggae - Soul ja Rockn Roll",
+    "Reggae"
+   ],
+   "Sä mulle olet vain - Letting Go": [
+    "Sä mulle olet vain"
+   ],
+   "Nina, pikku ballerina - Nina, Pretty Ballerina": [
+    "Nina, pikku ballerina"
+   ],
+   "Teot ihmisten - A Toi": [
+    "Teot ihmisten"
+   ],
+   "Aikoinaan - Bye Bye Man": [
+    "Aikoinaan"
+   ],
+   "Tää on mun elämää vaan - My Kinda Life": [
+    "Tää on mun elämää vaan"
+   ],
+   "Sydämen puutarha - Now Is The Time": [
+    "Sydämen puutarha"
+   ],
+   "Voin viipyä myöhään - Tell Laura I Love Her": [
+    "Voin viipyä myöhään"
+   ],
+   "Ei aikaa enempää - I Ain't Got Time Anymore": [
+    "Ei aikaa enempää - I Aint Got Time Anymore",
+    "Ei aikaa enempää"
+   ],
+   "Totuuteen voit johdattaa - Questions": [
+    "Totuuteen voit johdattaa"
+   ],
+   "Ei mitään uutta - Nothing Rhymed": [
+    "Ei mitään uutta"
+   ],
+   "Armoton kaupunki - Town Without Pity": [
+    "Armoton kaupunki"
+   ],
+   "Yksinäinen mies - Melancholy Man": [
+    "Yksinäinen mies"
+   ],
+   "Elän hetken - Any Day Now": [
+    "Elän hetken"
+   ],
+   "Vaaroista voimani saan - Born To Be Wild": [
+    "Vaaroista voimani saan"
+   ],
+   "Mä huoli huolia en - The 32nd Of May": [
+    "Mä huoli huolia en"
+   ],
+   "Kasvot hämärässä - Sway": [
+    "Kasvot hämärässä"
+   ],
+   "Mä muistan hymyn vain - The Shadow Of Your Smile": [
+    "Mä muistan hymyn vain"
+   ],
+   "Yksin - Green Is The Grass": [
+    "Yksin"
+   ],
+   "Kaikki rakkauteni - All My Loving": [
+    "Kaikki rakkauteni"
+   ],
+   "Piilopaikka - You've Got Troubles": [
+    "Piilopaikka - Youve Got Troubles",
+    "Piilopaikka"
+   ],
+   "Hiljainen kitara - Gringo's Guitar": [
+    "Hiljainen kitara - Gringos Guitar"
+   ],
+   "Kadonnut rakkain - Lost Girl": [
+    "Kadonnut rakkain"
+   ],
+   "Olen yksinäinen - I'm The Lonely One": [
+    "Olen yksinäinen - Im The Lonely One"
+   ],
+   "Jo katsot tyhjää pöytää - Like An Old Time Movie": [
+    "Jo katsot tyhjää pöytää"
+   ],
+   "Myöhä on - Close Your Eyes": [
+    "Myöhä on"
+   ]
+  },
+  "biisit-fredi": {
+   "Varjoon - suojaan": [
+    "Varjoon"
+   ],
+   "Se outoa on - Magic Fly": [
+    "Se outoa on"
+   ],
+   "Isä kulje hitaammin - Daddy Don't You Walk So Fast": [
+    "Isä kulje hitaammin - Daddy Dont You Walk So Fast"
+   ],
+   "Kun Chicago kuoli - The Night Chicago Died": [
+    "Kun Chicago kuoli"
+   ],
+   "Sataa - Have You Ever Seen The Rain": [
+    "Sataa"
+   ],
+   "Ruusutarha - Rosegarden": [
+    "Ruusutarha"
+   ],
+   "Rakkauden satu - Historia de un amor": [
+    "Rakkauden satu"
+   ],
+   "Filmi päästä päähän suukotellaan - Kissin' in the Back Row of the Movies": [
+    "Filmi päästä päähän suukotellaan"
+   ],
+   "Jokaiselle joku on kai rakkain - Everybody Loves Somebody Sometimes": [
+    "Jokaiselle joku on kai rakkain"
+   ],
+   "Kortit - Solitaire": [
+    "Kortit"
+   ],
+   "Kun hämärtää - Twilight Time": [
+    "Kun hämärtää"
+   ],
+   "Valkea joulu - White Christmas": [
+    "Valkea joulu"
+   ],
+   "Tänään huipulla - Top of the World": [
+    "Tänään huipulla"
+   ],
+   "Päivät kuin unta - Le Moribond": [
+    "Päivät kuin unta"
+   ],
+   "Rakkaus syttyy - rakkaus sammuu": [
+    "Rakkaus syttyy"
+   ],
+   "Voinko luottaa - Can I Reach You": [
+    "Voinko luottaa"
+   ],
+   "Vähän enemmän - A Little Bit More": [
+    "Vähän enemmän"
+   ],
+   "O'le - Get Down": [
+    "Ole - Get Down"
+   ],
+   "Minut helposti sait - Lovin' You Ain't Easy": [
+    "Minut helposti sait - Lovin You Aint Easy",
+    "Minut helposti sait"
+   ],
+   "Maalaismaisema - Country Comfort": [
+    "Maalaismaisema"
+   ]
+  },
+  "biisit-viikate": {
+   "Viina, Terva & Hauta": [
+    "Viina, Terva and Hauta"
+   ],
+   "Musta, Metalli & Taivas": [
+    "Musta, Metalli and Taivas"
+   ]
+  },
+  "biisit-agents": {
+   "Je t'aime (Moi non plus)": [
+    "Je taime"
+   ],
+   "Moskovanvalot - Moskovskie Okna": [
+    "Moskovanvalot"
+   ],
+   "Olen Syytön -Its's Allright": [
+    "Olen Syytön -Itss Allright"
+   ],
+   "Don't Go": [
+    "Dont Go"
+   ],
+   "You Can't Judge a Book By Looking At the Cover": [
+    "You Cant Judge a Book By Looking At the Cover"
+   ],
+   "Don't Be Cruel": [
+    "Dont Be Cruel"
+   ]
+  },
+  "biisit-leningrad-cowboys": {
+   "Where's the Moon": [
+    "Wheres the Moon"
+   ],
+   "Knockin' On Heaven's Door": [
+    "Knockin On Heavens Door"
+   ],
+   "It's Only Rock'n'roll": [
+    "Its Only Rocknroll"
+   ],
+   "You're My Heart You're My Soul": [
+    "Youre My Heart Youre My Soul"
+   ],
+   "Let's Work Together": [
+    "Lets Work Together"
+   ],
+   "I'm Gonna Roll": [
+    "Im Gonna Roll"
+   ],
+   "Ilja Limanow - Show": [
+    "Ilja Limanow"
+   ],
+   "Der Lachende Vagabund -Gambler's Guitar": [
+    "Der Lachende Vagabund -Gamblers Guitar"
+   ],
+   "I'm Not an a*****e": [
+    "Im Not an a*****e"
+   ]
+  },
+  "biisit-irina": {
+   "I Don't Dance": [
+    "I Dont Dance"
+   ]
+  },
+  "biisit-sielun-veljet": {
+   "L'Amour": [
+    "LAmour"
+   ],
+   "Rock'n'roll": [
+    "Rocknroll"
+   ]
+  },
+  "biisit-movetron": {
+   "Romeo & Julia": [
+    "Romeo and Julia"
+   ],
+   "Movetron - Missä On Diileri?": [
+    "Movetron"
+   ],
+   "Romeo & Juliet": [
+    "Romeo and Juliet"
+   ],
+   "You've Got to Hold On": [
+    "Youve Got to Hold On"
+   ],
+   "I'll Be Your Baby": [
+    "Ill Be Your Baby"
+   ]
+  },
+  "biisit-reijo-taipale": {
+   "Muistojen polku - Caminito": [
+    "Muistojen polku"
+   ]
+  },
+  "biisit-mamba": {
+   "Rekiretki - Sleigh Ride": [
+    "Rekiretki"
+   ],
+   "Talven Ihmemaa - Winter Wonderland": [
+    "Talven Ihmemaa"
+   ],
+   "Jollei Jouluna Ole Lunta - If It Doed Not Snow On Christmas": [
+    "Jollei Jouluna Ole Lunta"
+   ],
+   "Joululaulu - The Christmas Song": [
+    "Joululaulu"
+   ],
+   "Tero & Oravat": [
+    "Tero and Oravat"
+   ]
+  },
+  "biisit-arja-koriseva": {
+   "Kuningaskobra - Snake Charmer": [
+    "Kuningaskobra"
+   ],
+   "Kun minuun kosketat - Sometimes When We Touch": [
+    "Kun minuun kosketat"
+   ],
+   "Hymyhuulet - Lucky Lips": [
+    "Hymyhuulet"
+   ],
+   "Tuttu juttu - Stupido Cupid": [
+    "Tuttu juttu"
+   ],
+   "Harhakuva - We Pretend": [
+    "Harhakuva"
+   ],
+   "Taakse taivaan rannan - Le ragazze al mare": [
+    "Taakse taivaan rannan"
+   ],
+   "Sun tahtoisin tietävän sen - Everybody's Somebody's Fool": [
+    "Sun tahtoisin tietävän sen - Everybodys Somebodys Fool",
+    "Sun tahtoisin tietävän sen"
+   ],
+   "Taittuu multakin rock'n roll": [
+    "Taittuu multakin rockn roll"
+   ],
+   "Ei toinen sua saa - Pour en arriver la": [
+    "Ei toinen sua saa"
+   ],
+   "Lähde pois - Pardon Me": [
+    "Lähde pois"
+   ],
+   "Me kaksi vain - We're All Alone": [
+    "Me kaksi vain - Were All Alone"
+   ]
+  },
+  "biisit-eino-gron": {
+   "Myrskyluodon maija - Stormskärs maja": [
+    "Myrskyluodon maija"
+   ],
+   "Tango d'amore": [
+    "Tango damore"
+   ],
+   "Kuoleman paikka - Por una cabeza": [
+    "Kuoleman paikka"
+   ],
+   "Kyyneleet - La crime": [
+    "Kyyneleet"
+   ],
+   "Viimeisestä illasta - Olet kaunis Margerita": [
+    "Viimeisestä illasta"
+   ],
+   "Juuri Tänään - Cominciamo Ad Amarci": [
+    "Juuri Tänään"
+   ],
+   "Solvikin rannalla - Afton på Solvik": [
+    "Solvikin rannalla"
+   ],
+   "Minun tieni - My Way": [
+    "Minun tieni"
+   ],
+   "Pariisin taivaan alla - Sous le ciel de Paris": [
+    "Pariisin taivaan alla"
+   ],
+   "Olkoon tää päiväsi parhain - May Each Day": [
+    "Olkoon tää päiväsi parhain"
+   ],
+   "Rakkahin - Be My Love": [
+    "Rakkahin"
+   ],
+   "Valentino - The Valentino Tango": [
+    "Valentino"
+   ],
+   "Sata kelloa - Cento Campane": [
+    "Sata kelloa"
+   ],
+   "Sinipukuinen Neito - A Beautiful Lade In Blue": [
+    "Sinipukuinen Neito"
+   ],
+   "Synnyinsaarelleni - Laulu Reposaarelle": [
+    "Synnyinsaarelleni"
+   ],
+   "Keskiyön aurinko - The Midnite Sun Will Never Set": [
+    "Keskiyön aurinko"
+   ],
+   "Yksinäinen tähti - the Love of Gypsy": [
+    "Yksinäinen tähti"
+   ],
+   "Unohtumaton ilta - Podmoskovnye vetehera": [
+    "Unohtumaton ilta"
+   ],
+   "Mustalaisen soitto - Zigeuner, du hast mein Herz gestohlen": [
+    "Mustalaisen soitto"
+   ],
+   "Saavuthan Jälleen Roomann - Arrivederci Roma": [
+    "Saavuthan Jälleen Roomann"
+   ],
+   "St. Paulin lyhtyjen alla - Unter der roten Laterne von St. Pauli": [
+    "St. Paulin lyhtyjen alla"
+   ],
+   "Soittoniekka - en Spelman": [
+    "Soittoniekka"
+   ],
+   "Viimeinen tango Pariisissa - Last Tango in Paris": [
+    "Viimeinen tango Pariisissa"
+   ]
+  },
+  "biisit-kwan": {
+   "U&I": [
+    "UandI"
+   ]
+  },
+  "biisit-benjamin": {
+   "I'm on fire": [
+    "Im on fire"
+   ]
+  },
+  "biisit-ari-koivunen": {
+   "Don't Try to Break Me": [
+    "Dont Try to Break Me"
+   ],
+   "Hero's Gold": [
+    "Heros Gold"
+   ],
+   "Hetki Lyö -Beat the Clock": [
+    "hetki lyö"
+   ]
+  },
+  "biisit-markku-aro": {
+   "Keskiyön aikaan - I'll Meet You at Midnight": [
+    "Keskiyön aikaan - Ill Meet You at Midnight"
+   ],
+   "Hyvännäköinen - You're Such a Good Looking Woman": [
+    "Hyvännäköinen - Youre Such a Good Looking Woman"
+   ],
+   "Pois sun vien - Reach out I'll Be There": [
+    "Pois sun vien - Reach out Ill Be There"
+   ],
+   "Unen erämaa - Caravan": [
+    "Unen erämaa"
+   ],
+   "Se Jokin Sinulla On -You've Got What I Like": [
+    "Se Jokin Sinulla On -Youve Got What I Like"
+   ],
+   "Tuulensuojaan - Yellow River": [
+    "Tuulensuojaan"
+   ],
+   "Kuuraparta - Frosty the Snowman": [
+    "Kuuraparta"
+   ],
+   "Sua en saa puhumaan - We Don't Talk Anymore": [
+    "Sua en saa puhumaan - We Dont Talk Anymore"
+   ],
+   "Muuttumaan sua ei saa - Still the Same": [
+    "Muuttumaan sua ei saa"
+   ],
+   "Niinkuin silloin - Hearts on Fire": [
+    "Niinkuin silloin"
+   ],
+   "Sua ilman laulaa en voi - Can't Smile Without You": [
+    "Sua ilman laulaa en voi - Cant Smile Without You",
+    "Sua ilman laulaa en voi"
+   ],
+   "Ei pääty kaikki näin - Making up Again": [
+    "Ei pääty kaikki näin"
+   ],
+   "Muokkaa, muovaa - Bend Me, Shape Me": [
+    "Muokkaa, muovaa"
+   ],
+   "Täysi nainen sä oot - More Than a Woman": [
+    "Täysi nainen sä oot"
+   ],
+   "Ja rakkautta suo - Leonie": [
+    "Ja rakkautta suo"
+   ],
+   "Sua tarvinnut oon - Love of My Life": [
+    "Sua tarvinnut oon"
+   ],
+   "Ennusta mustalainen - Sister Mary": [
+    "Ennusta mustalainen"
+   ]
+  },
+  "biisit-don-huonot": {
+   "Verta, Pornoa & Propagandaa": [
+    "Verta, Pornoa and Propagandaa"
+   ]
+  },
+  "biisit-lapinlahden-linnut": {
+   "Ilha Dourada - Kultainen Saari": [
+    "Ilha Dourada"
+   ]
+  },
+  "biisit-tommi-lantinen": {
+   "Rock'n'roll'n'blues'n'jazz": [
+    "Rocknrollnbluesnjazz"
+   ],
+   "Rööperin kuu": [
+    "rööperiin"
+   ]
+  },
+  "biisit-costee": {
+   "Kotiviinii & Concertaa": [
+    "Kotiviinii and Concertaa"
+   ],
+   "Lohikäärmeit & legendoi": [
+    "Lohikäärmeit and legendoi"
+   ]
+  },
+  "biisit-joel-hallikainen": {
+   "Joulupukki matkaan jo käy - Santa Claus Is Coming to Town": [
+    "Joulupukki matkaan jo käy"
+   ],
+   "Talven ihmemaa - Winter Wonderland": [
+    "Talven ihmemaa"
+   ],
+   "En etsi valtaa loistoa - Giv mig ej glans, ej guld, ej prakt": [
+    "En etsi valtaa loistoa"
+   ],
+   "Helkkää pienet tiu'ut": [
+    "Helkkää pienet tiuut"
+   ],
+   "Sotalapsen laulu - Niin sen muistan": [
+    "Sotalapsen laulu"
+   ]
+  },
+  "tutut-imagine-dragons": {
+   "It's Time": [
+    "Its Time"
+   ],
+   "I'm So Sorry": [
+    "Im So Sorry"
+   ],
+   "I Don't Know Why": [
+    "I Dont Know Why"
+   ],
+   "I'll Make It Up to You": [
+    "Ill Make It Up to You"
+   ],
+   "I Don't Like Myself": [
+    "I Dont Like Myself"
+   ],
+   "Don't Forget Me": [
+    "Dont Forget Me"
+   ],
+   "Gods Don't Pray": [
+    "Gods Dont Pray"
+   ],
+   "It's Ok": [
+    "Its Ok"
+   ],
+   "I'm Happy": [
+    "Im Happy"
+   ],
+   "They Don't Know You Like I Do": [
+    "They Dont Know You Like I Do"
+   ],
+   "I Don't Mind": [
+    "I Dont Mind"
+   ],
+   "Don't Forget Where You Came From": [
+    "Dont Forget Where You Came From"
+   ],
+   "Look How Far We've Come": [
+    "Look How Far Weve Come"
+   ]
+  },
+  "tutut-roxette": {
+   "You Don't Understand Me": [
+    "You Dont Understand Me"
+   ],
+   "She's Got Nothing on": [
+    "Shes Got Nothing on"
+   ],
+   "Why Don'tcha?": [
+    "Why Dontcha?"
+   ],
+   "Why Don't You Bring Me Flowers?": [
+    "Why Dont You Bring Me Flowers?"
+   ],
+   "I Don't Want To Get Hurt": [
+    "I Dont Want To Get Hurt"
+   ],
+   "You Can't Do This to Me Anymore": [
+    "You Cant Do This to Me Anymore"
+   ],
+   "What's She Like?": [
+    "Whats She Like?"
+   ],
+   "She Doesn't Live Here Anymore": [
+    "She Doesnt Live Here Anymore"
+   ],
+   "Me & You & Terry & Julie": [
+    "Me and You and Terry and Julie"
+   ],
+   "It's Possible": [
+    "Its Possible"
+   ],
+   "You Can't Put Your Arms Around What's Already Gone": [
+    "You Cant Put Your Arms Around Whats Already Gone"
+   ],
+   "I Don't Care If It Rains": [
+    "I Dont Care If It Rains"
+   ]
+  },
+  "tutut-onerepublic": {
+   "I Ain't Worried": [
+    "I Aint Worried"
+   ],
+   "Didn't I": [
+    "Didnt I"
+   ],
+   "Let's Hurt Tonight": [
+    "Lets Hurt Tonight"
+   ],
+   "Can't Stop": [
+    "Cant Stop"
+   ],
+   "Something's Gotta Give": [
+    "Somethings Gotta Give"
+   ],
+   "Don't Look Down": [
+    "Dont Look Down"
+   ],
+   "I Don't Wanna Wait": [
+    "I Dont Wanna Wait"
+   ],
+   "Something's Not Right Here": [
+    "Somethings Not Right Here"
+   ],
+   "Won't Stop": [
+    "Wont Stop"
+   ],
+   "Missing Persons 1 & 2": [
+    "Missing Persons 1 and 2"
+   ],
+   "Entr'acte": [
+    "Entracte"
+   ],
+   "It's a Shame": [
+    "Its a Shame"
+   ]
+  },
+  "tutut-post-malone": {
+   "Hollywood's Bleeding": [
+    "Hollywoods Bleeding"
+   ],
+   "What Don't Belong To Me": [
+    "What Dont Belong To Me"
+   ],
+   "When I'm Alone": [
+    "When Im Alone"
+   ],
+   "Devil I've Been": [
+    "Devil Ive Been"
+   ],
+   "Ain't How It Ends": [
+    "Aint How It Ends"
+   ],
+   "Don't Understand": [
+    "Dont Understand"
+   ],
+   "I'm Gonna Be": [
+    "Im Gonna Be"
+   ],
+   "I Ain't Comin' Back": [
+    "I Aint Comin Back"
+   ],
+   "I Don't Know How To Say Goodbye (Bang Bang Boom Boom)": [
+    "I Dont Know How To Say Goodbye"
+   ],
+   "Rich & Sad": [
+    "Rich and Sad"
+   ],
+   "LEVII'S JEANS": [
+    "LEVIIS JEANS"
+   ],
+   "Life's a Mess II": [
+    "Lifes a Mess II"
+   ],
+   "What's Up": [
+    "Whats Up"
+   ],
+   "That's It": [
+    "Thats It"
+   ]
+  },
+  "tutut-kygo": {
+   "It Ain't Me": [
+    "It Aint Me"
+   ],
+   "What's Love Got to Do with It": [
+    "Whats Love Got to Do with It"
+   ],
+   "I'll Wait": [
+    "Ill Wait"
+   ],
+   "I'm in Love": [
+    "Im in Love"
+   ],
+   "That's When You Know": [
+    "Thats When You Know"
+   ],
+   "Don't Give Up on Love": [
+    "Dont Give Up on Love"
+   ],
+   "Can't Do It On My Own": [
+    "Cant Do It On My Own"
+   ],
+   "For What It's Worth": [
+    "For What Its Worth"
+   ],
+   "Can't Get Enough": [
+    "Cant Get Enough"
+   ],
+   "You're the Best Thing About Me (U2 vs. Kygo)": [
+    "Youre the Best Thing About Me"
+   ],
+   "You're the Best Thing About Me": [
+    "Youre the Best Thing About Me"
+   ]
+  },
+  "tutut-the-chainsmokers": {
+   "Don't Let Me Down": [
+    "Dont Let Me Down"
+   ],
+   "Don't Lie": [
+    "Dont Lie"
+   ],
+   "It Won't Kill Ya": [
+    "It Wont Kill Ya"
+   ],
+   "Don't Say": [
+    "Dont Say"
+   ],
+   "White Wine & Adderall": [
+    "White Wine and Adderall"
+   ],
+   "Up & Down": [
+    "Up and Down"
+   ],
+   "Why Can't You Wait": [
+    "Why Cant You Wait"
+   ],
+   "If You're Serious": [
+    "If Youre Serious"
+   ],
+   "P.S. I Hope You're Happy": [
+    "P.S. I Hope Youre Happy"
+   ],
+   "Don't Let Me Down [Gammer Flip]": [
+    "Dont Let Me Down"
+   ]
+  },
+  "tutut-marshmello": {
+   "No Man's Land": [
+    "No Mans Land"
+   ],
+   "You & Me": [
+    "You and Me"
+   ],
+   "Let's Get Down": [
+    "Lets Get Down"
+   ],
+   "Don't Speak": [
+    "Dont Speak"
+   ],
+   "Just Can't Stop": [
+    "Just Cant Stop"
+   ],
+   "Come & Go": [
+    "Come and Go"
+   ],
+   "We Don't Get Along": [
+    "We Dont Get Along"
+   ],
+   "Don't Save Me": [
+    "Dont Save Me"
+   ]
+  },
+  "tutut-martin-garrix": {
+   "Don't Look Down": [
+    "Dont Look Down"
+   ],
+   "Now That I've Found You": [
+    "Now That Ive Found You"
+   ],
+   "Won't Let You Go": [
+    "Wont Let You Go"
+   ],
+   "Hold On & Believe": [
+    "Hold On and Believe"
+   ],
+   "If We'll Ever Be Remembered": [
+    "If Well Ever Be Remembered"
+   ],
+   "Ain't Letting You Down": [
+    "Aint Letting You Down"
+   ]
+  },
+  "tutut-pitbull": {
+   "Don't Stop the Party": [
+    "Dont Stop the Party"
+   ],
+   "Echa Pa'lla (Manos Pa'rriba)": [
+    "Echa Palla"
+   ],
+   "Can't Stop Us Now": [
+    "Cant Stop Us Now"
+   ],
+   "Can't Have": [
+    "Cant Have"
+   ],
+   "Party Ain't Over": [
+    "Party Aint Over"
+   ],
+   "Daddy's Little Girl": [
+    "Daddys Little Girl"
+   ],
+   "Can't Stop Me Now": [
+    "Cant Stop Me Now"
+   ],
+   "I'm Off That": [
+    "Im Off That"
+   ],
+   "I Don't See 'Em": [
+    "I Dont See Em"
+   ],
+   "Ying & the Yang": [
+    "Ying and the Yang"
+   ],
+   "Que Tu Sabes D'eso": [
+    "Que Tu Sabes Deso"
+   ],
+   "She's Freaky": [
+    "Shes Freaky"
+   ],
+   "We Don't Care Bout Ya": [
+    "We Dont Care Bout Ya"
+   ],
+   "That's Nasty": [
+    "Thats Nasty"
+   ],
+   "Hustler's Withdrawal": [
+    "Hustlers Withdrawal"
+   ],
+   "Thank God & Jimmy Buffett": [
+    "Thank God and Jimmy Buffett"
+   ],
+   "She's Hotter": [
+    "Shes Hotter"
+   ]
+  },
+  "tutut-flo-rida": {
+   "Club Can't Handle Me": [
+    "Club Cant Handle Me"
+   ],
+   "I Don't Like It, I Love It": [
+    "I Dont Like It, I Love It"
+   ],
+   "Can't Believe It": [
+    "Cant Believe It"
+   ],
+   "That's What I Like": [
+    "Thats What I Like"
+   ],
+   "Who's with Me": [
+    "Whos with Me"
+   ],
+   "Summer's Not Ready": [
+    "Summers Not Ready"
+   ]
+  },
+  "tutut-charlie-puth": {
+   "We Don't Talk Anymore": [
+    "We Dont Talk Anymore"
+   ],
+   "I Don't Think That I Like Her": [
+    "I Dont Think That I Like Her"
+   ],
+   "That's Not How This Works": [
+    "Thats Not How This Works"
+   ],
+   "Then There's You": [
+    "Then Theres You"
+   ],
+   "There's A First Time For Everything": [
+    "Theres A First Time For Everything"
+   ],
+   "When You're Sad I'm Sad": [
+    "When Youre Sad Im Sad"
+   ],
+   "I Won't Tell a Soul": [
+    "I Wont Tell a Soul"
+   ],
+   "Don't Meet Your Heroes": [
+    "Dont Meet Your Heroes"
+   ],
+   "That's Hilarious": [
+    "Thats Hilarious"
+   ]
+  },
+  "tutut-meghan-trainor": {
+   "Better When I'm Dancin'": [
+    "Better When Im Dancin"
+   ],
+   "Like I'm Gonna Lose You": [
+    "Like Im Gonna Lose You"
+   ],
+   "I'm a Lady": [
+    "Im a Lady"
+   ],
+   "I'll Be Home": [
+    "Ill Be Home"
+   ],
+   "CAN'T DANCE": [
+    "CANT DANCE"
+   ],
+   "I Won't Let You Down": [
+    "I Wont Let You Down"
+   ],
+   "I'll Be There for You": [
+    "Ill Be There for You"
+   ],
+   "You Don't Know Me": [
+    "You Dont Know Me"
+   ],
+   "While You're Young": [
+    "While Youre Young"
+   ],
+   "Don't I Make It Look Easy": [
+    "Dont I Make It Look Easy"
+   ],
+   "Still Don't Care": [
+    "Still Dont Care"
+   ],
+   "It's Beginning To Look A Lot Like Christmas": [
+    "Its Beginning To Look A Lot Like Christmas"
+   ],
+   "Chef's Kiss": [
+    "Chefs Kiss"
+   ],
+   "Men's Tears": [
+    "Mens Tears"
+   ],
+   "I Don't Do Maybe": [
+    "I Dont Do Maybe"
+   ],
+   "I'm Down": [
+    "Im Down"
+   ],
+   "Don't Stop": [
+    "Dont Stop"
+   ],
+   "Can't Help Falling in Love": [
+    "Cant Help Falling in Love"
+   ]
+  },
+  "tutut-lewis-capaldi": {
+   "Haven't You Ever Been In Love Before?": [
+    "Havent You Ever Been In Love Before?"
+   ],
+   "Don't Get Me Wrong": [
+    "Dont Get Me Wrong"
+   ],
+   "when the party's over": [
+    "when the partys over"
+   ],
+   "How I'm Feeling Now": [
+    "How Im Feeling Now"
+   ]
+  },
+  "tutut-justin-timberlake": {
+   "CAN'T STOP THE FEELING!": [
+    "CANT STOP THE FEELING!"
+   ],
+   "Don't Hold the Wall": [
+    "Dont Hold the Wall"
+   ],
+   "Let's Take a Ride": [
+    "Lets Take a Ride"
+   ],
+   "Love & War": [
+    "Love and War"
+   ],
+   "BroZone's Back": [
+    "BroZones Back"
+   ],
+   "Suit & Tie": [
+    "Suit and Tie",
+    "suit and tie"
+   ],
+   "Let's Get Married": [
+    "Lets Get Married"
+   ],
+   "I'm Lovin' It": [
+    "Im Lovin It"
+   ],
+   "Love Don't Love Me": [
+    "Love Dont Love Me"
+   ],
+   "Don't Slack": [
+    "Dont Slack"
+   ],
+   "Gimme What I Don't Know (I Want)": [
+    "Gimme What I Dont Know"
+   ],
+   "It's Just Its Nature": [
+    "Its Just Its Nature"
+   ],
+   "I'm Sorry": [
+    "Im Sorry"
+   ],
+   "It's a Raft": [
+    "Its a Raft"
+   ],
+   "We'll Make It": [
+    "Well Make It"
+   ],
+   "It's Just Our Story": [
+    "Its Just Our Story"
+   ]
+  },
+  "tutut-the-pussycat-dolls": {
+   "Don't Cha": [
+    "Dont Cha"
+   ],
+   "I Don't Need A Man": [
+    "I Dont Need A Man"
+   ],
+   "Who's Gonna Love You": [
+    "Whos Gonna Love You"
+   ],
+   "I'm Done": [
+    "Im Done"
+   ],
+   "Don't Wanna Fall in Love (Introducing Kimberly Wyatt)": [
+    "Dont Wanna Fall in Love"
+   ],
+   "Don't Cha (DJ Dan's Sqweegee Dub)": [
+    "Dont Cha"
+   ]
+  },
+  "tutut-destiny-s-child": {
+   "Where'd You Go": [
+    "Whered You Go"
+   ],
+   "Destiny's Child - Jumpin' Jumpin'": [
+    "Destinys Child - Jumpin Jumpin"
+   ],
+   "She Can't Love You": [
+    "She Cant Love You"
+   ],
+   "Now That She's Gone": [
+    "Now That Shes Gone"
+   ],
+   "You're the Only One": [
+    "Youre the Only One"
+   ],
+   "Got's My Own": [
+    "Gots My Own"
+   ],
+   "Say It Ain't So": [
+    "Say It Aint So"
+   ],
+   "Independent Women, Pt. 1": [
+    "independent women"
+   ]
+  },
+  "tutut-twenty-one-pilots": {
+   "We Don't Believe What's on TV": [
+    "We Dont Believe Whats on TV"
+   ]
+  },
+  "tutut-volbeat": {
+   "A Warrior's Call": [
+    "A Warriors Call"
+   ],
+   "The Devil's Bleeding Crown": [
+    "The Devils Bleeding Crown"
+   ],
+   "By a Monster's Hand": [
+    "By a Monsters Hand"
+   ],
+   "Guitar Gangsters & Cadillac Blood": [
+    "Guitar Gangsters and Cadillac Blood"
+   ],
+   "Mary Ann's Place": [
+    "Mary Anns Place"
+   ],
+   "The Loa's Crossroad": [
+    "The Loas Crossroad"
+   ],
+   "Don't Tread On Me": [
+    "Dont Tread On Me"
+   ],
+   "In the Barn of the Goat Giving Birth to Satan's Spawn in a Dying World of Doom": [
+    "In the Barn of the Goat Giving Birth to Satans Spawn in a Dying World of Doom"
+   ],
+   "The Hangman's Body Count": [
+    "The Hangmans Body Count"
+   ],
+   "The Garden's Tale": [
+    "The Gardens Tale"
+   ],
+   "Sad Man's Tongue": [
+    "Sad Mans Tongue"
+   ],
+   "Lasse's Birgitta": [
+    "Lasses Birgitta"
+   ],
+   "Heaven's Descent": [
+    "Heavens Descent"
+   ],
+   "I'm So Lonesome I Could Cry": [
+    "Im So Lonesome I Could Cry"
+   ],
+   "Devil Or The Cat's Song": [
+    "Devil Or The Cats Song"
+   ],
+   "Mr. & Mrs. Ness": [
+    "Mr. and Mrs. Ness"
+   ],
+   "Let's Shake Some Dust": [
+    "Lets Shake Some Dust"
+   ],
+   "Everything's Still Fine": [
+    "Everythings Still Fine"
+   ],
+   "Danny & Lucy (11PM)": [
+    "Danny and Lucy"
+   ]
+  },
+  "tutut-sabaton": {
+   "Rorke's Drift": [
+    "Rorkes Drift"
+   ],
+   "The Carolean's Prayer": [
+    "The Caroleans Prayer"
+   ],
+   "Dead Soldier's Waltz": [
+    "Dead Soldiers Waltz"
+   ]
+  },
+  "tutut-gorillaz": {
+   "She's My Collar": [
+    "Shes My Collar"
+   ],
+   "Fire Coming out of the Monkey's Head": [
+    "Fire Coming out of the Monkeys Head"
+   ],
+   "Don't Get Lost in Heaven": [
+    "Dont Get Lost in Heaven"
+   ],
+   "Pirate's Progress": [
+    "Pirates Progress"
+   ]
+  },
+  "tutut-nsync": {
+   "It's Gonna Be Me": [
+    "Its Gonna Be Me"
+   ],
+   "I'll Never Stop": [
+    "Ill Never Stop"
+   ],
+   "If I'm Not the One": [
+    "If Im Not the One"
+   ],
+   "That's When I'll Stop Loving You": [
+    "Thats When Ill Stop Loving You"
+   ],
+   "Just Don't Tell Me That": [
+    "Just Dont Tell Me That"
+   ],
+   "I'll Be Good For You": [
+    "Ill Be Good For You"
+   ],
+   "I Don't Wanna Spend One More Christmas Without You": [
+    "I Dont Wanna Spend One More Christmas Without You"
+   ],
+   "Love's In Our Hearts On Christmas Day": [
+    "Loves In Our Hearts On Christmas Day"
+   ],
+   "I Guess It's Christmas Time": [
+    "I Guess Its Christmas Time"
+   ],
+   "It's Christmas": [
+    "Its Christmas"
+   ],
+   "If Only in Heaven's Eyes": [
+    "If Only in Heavens Eyes"
+   ],
+   "You Don't Have to Be Alone": [
+    "You Dont Have to Be Alone"
+   ]
+  },
+  "tutut-boney-m": {
+   "Hooray! Hooray! It's a Holi-Holiday": [
+    "Hooray! Hooray! Its a Holi-Holiday"
+   ],
+   "Still I'm Sad": [
+    "Still Im Sad"
+   ],
+   "I'm Born Again": [
+    "Im Born Again"
+   ],
+   "Hold On I'm Coming": [
+    "Hold On Im Coming"
+   ],
+   "Zion's Daughter": [
+    "Zions Daughter"
+   ],
+   "I'll Be Home for Christmas": [
+    "Ill Be Home for Christmas"
+   ],
+   "Mary's Boy Child/Oh My Lord": [
+    "Marys Boy Child/Oh My Lord"
+   ],
+   "Mary's Boy Child": [
+    "Marys Boy Child"
+   ],
+   "That's Boonoonoonoos": [
+    "Thats Boonoonoonoos"
+   ],
+   "Now It's Christmas Time": [
+    "Now Its Christmas Time"
+   ]
+  },
+  "tutut-smokie": {
+   "I'll Meet You at Midnight": [
+    "Ill Meet You at Midnight"
+   ],
+   "Don't Play Your Rock 'N' Roll to Me": [
+    "Dont Play Your Rock N Roll to Me"
+   ],
+   "Something's Been Making Me Blue": [
+    "Somethings Been Making Me Blue"
+   ],
+   "It's Your Life": [
+    "Its Your Life"
+   ],
+   "Baby It's You": [
+    "Baby Its You"
+   ],
+   "I Can't Stay Here Tonight": [
+    "I Cant Stay Here Tonight"
+   ],
+   "You're so Different Tonight": [
+    "Youre so Different Tonight"
+   ],
+   "Can't Cry Hard Enough": [
+    "Cant Cry Hard Enough"
+   ],
+   "Don't Play That Game with Me": [
+    "Dont Play That Game with Me"
+   ],
+   "Sally's Song (The Legacy Goes On)": [
+    "Sallys Song"
+   ],
+   "Who'll Stop the Rain": [
+    "Wholl Stop the Rain"
+   ],
+   "You're so Vain": [
+    "Youre so Vain"
+   ],
+   "I Won't Back Down": [
+    "I Wont Back Down"
+   ],
+   "I'm in Love with You": [
+    "Im in Love with You"
+   ],
+   "You Don't Care": [
+    "You Dont Care"
+   ],
+   "Babe It's Up to You": [
+    "Babe Its Up to You"
+   ],
+   "Couldn't": [
+    "Couldnt"
+   ],
+   "Ain't It Funny How It Works": [
+    "Aint It Funny How It Works"
+   ],
+   "Romeo & Juliet": [
+    "Romeo and Juliet"
+   ],
+   "When It's the Right Time": [
+    "When Its the Right Time"
+   ],
+   "Don't Turn Out Your Light": [
+    "Dont Turn Out Your Light"
+   ],
+   "It Ain't Easy": [
+    "It Aint Easy"
+   ],
+   "Yesterday's Dreams": [
+    "Yesterdays Dreams"
+   ],
+   "Don't Take Your Love Away This Time": [
+    "Dont Take Your Love Away This Time"
+   ],
+   "My Woman Don't Like Rock 'n' Roll": [
+    "My Woman Dont Like Rock n Roll"
+   ],
+   "I Can't Stop Loving You": [
+    "I Cant Stop Loving You"
+   ],
+   "You're a Lady": [
+    "Youre a Lady"
+   ],
+   "We're Flyin' High": [
+    "Were Flyin High"
+   ],
+   "It's Natural": [
+    "Its Natural"
+   ],
+   "Rock'n Roll Woman": [
+    "Rockn Roll Woman"
+   ],
+   "Where Sorry's Not Enough": [
+    "Where Sorrys Not Enough"
+   ],
+   "Petesey's Song": [
+    "Peteseys Song"
+   ],
+   "The Girl Can't Help It": [
+    "The Girl Cant Help It"
+   ],
+   "Goodbye Yesterday's Heartache": [
+    "Goodbye Yesterdays Heartache"
+   ],
+   "Can't This Be Love": [
+    "Cant This Be Love"
+   ],
+   "Love's a Riot": [
+    "Loves a Riot"
+   ],
+   "Maybe I Just Don't Know": [
+    "Maybe I Just Dont Know"
+   ],
+   "Look What You're Doin'": [
+    "Look What Youre Doin"
+   ],
+   "Don't Throw It Away": [
+    "Dont Throw It Away"
+   ],
+   "Who the Fuck Is Alice": [
+    "whos the fuck is alice"
+   ]
+  },
+  "tutut-creedence-clearwater-revival": {
+   "Who'll Stop the Rain": [
+    "Wholl Stop the Rain"
+   ],
+   "Don't Look Now": [
+    "Dont Look Now"
+   ],
+   "It's Just a Thought": [
+    "Its Just a Thought"
+   ],
+   "Sailor's Lament": [
+    "Sailors Lament"
+   ],
+   "Who'll stop the rain Williamson)": [
+    "Wholl stop the rain Williamson)"
+   ]
+  },
+  "tutut-the-police": {
+   "Can't Stand Losing You": [
+    "Cant Stand Losing You"
+   ],
+   "Don't Stand So Close to Me": [
+    "Dont Stand So Close to Me"
+   ],
+   "When the World Is Running Down, You Make the Best of What's Still Around": [
+    "When the World Is Running Down, You Make the Best of Whats Still Around"
+   ],
+   "The Bed's Too Big Without You": [
+    "The Beds Too Big Without You"
+   ],
+   "It's Alright For You": [
+    "Its Alright For You"
+   ],
+   "Born In The 50's": [
+    "Born In The 50s"
+   ],
+   "I'm Blind": [
+    "Im Blind"
+   ],
+   "De Do Do Do, De Da Da Da": [
+    "de do do do"
+   ]
+  },
+  "tutut-pet-shop-boys": {
+   "It's a Sin": [
+    "Its a Sin"
+   ],
+   "I Don't Know What You Want But I Can't Give It Anymore": [
+    "I Dont Know What You Want But I Cant Give It Anymore"
+   ],
+   "It's Alright": [
+    "Its Alright"
+   ],
+   "I Wouldn't Normally Do This Kind of Thing": [
+    "I Wouldnt Normally Do This Kind of Thing"
+   ],
+   "You Only Tell Me You Love Me When You're Drunk": [
+    "You Only Tell Me You Love Me When Youre Drunk"
+   ],
+   "King's Cross": [
+    "Kings Cross"
+   ],
+   "It Couldn't Happen Here": [
+    "It Couldnt Happen Here"
+   ],
+   "I don't wanna": [
+    "I dont wanna"
+   ],
+   "I don't know what you want but I can't give it any more": [
+    "I dont know what you want but I cant give it any more"
+   ],
+   "We're the Pet Shop Boys": [
+    "Were the Pet Shop Boys"
+   ],
+   "I'm Not Scared": [
+    "Im Not Scared"
+   ],
+   "She's Madonna": [
+    "Shes Madonna"
+   ],
+   "It Doesn't Often Snow at Christmas": [
+    "It Doesnt Often Snow at Christmas"
+   ],
+   "I'm In Love With a German Film Star": [
+    "Im In Love With a German Film Star"
+   ],
+   "I'm With Stupid": [
+    "Im With Stupid"
+   ],
+   "I've got plans (involving you)": [
+    "Ive got plans"
+   ],
+   "That's My Impression": [
+    "Thats My Impression"
+   ],
+   "It's not a crime": [
+    "Its not a crime"
+   ],
+   "Girls Don't Cry": [
+    "Girls Dont Cry"
+   ],
+   "Why Don't We Live Together?": [
+    "Why Dont We Live Together?"
+   ],
+   "The Boy Who Couldn't Keep His Clothes On": [
+    "The Boy Who Couldnt Keep His Clothes On"
+   ],
+   "I Didn't Get Where I Am Today": [
+    "I Didnt Get Where I Am Today"
+   ]
+  },
+  "tutut-a-ha": {
+   "I've Been Losing You": [
+    "Ive Been Losing You"
+   ],
+   "I'm In": [
+    "Im In"
+   ],
+   "Living a Boy's Adventure Tale": [
+    "Living a Boys Adventure Tale"
+   ],
+   "There's Never a Forever Thing": [
+    "Theres Never a Forever Thing"
+   ],
+   "Don't Do Me Any Favours": [
+    "Dont Do Me Any Favours"
+   ],
+   "You'll Never Get Over Me": [
+    "Youll Never Get Over Me"
+   ],
+   "We're Looking for the Whales": [
+    "Were Looking for the Whales"
+   ],
+   "She's Humming a Tune": [
+    "Shes Humming a Tune"
+   ],
+   "What's That You're Doing to Yourself": [
+    "Whats That Youre Doing to Yourself"
+   ],
+   "You'll End Up Crying": [
+    "Youll End Up Crying"
+   ],
+   "I'll Never Find Streetful City": [
+    "Ill Never Find Streetful City"
+   ],
+   "I've Been Losing You (Dub)": [
+    "Ive Been Losing You"
+   ],
+   "There's a Reason for It": [
+    "Theres a Reason for It"
+   ],
+   "There's a Reason for It (A Break in the Clouds)": [
+    "Theres a Reason for It"
+   ],
+   "What's That You're Doing To Yourself In the Pouring Rain": [
+    "Whats That Youre Doing To Yourself In the Pouring Rain"
+   ],
+   "I Won't Forget Her": [
+    "I Wont Forget Her"
+   ],
+   "Life's Not Fair": [
+    "Lifes Not Fair"
+   ]
+  },
+  "tutut-europe": {
+   "I'll Cry for You": [
+    "Ill Cry for You"
+   ],
+   "Tower's Callin'": [
+    "Towers Callin"
+   ],
+   "The Devil's Back": [
+    "The Devils Back"
+   ],
+   "Yesterday's News": [
+    "Yesterdays News"
+   ],
+   "Whenever You're Ready": [
+    "Whenever Youre Ready"
+   ],
+   "A Mother's Son": [
+    "A Mothers Son"
+   ]
+  },
+  "tutut-tom-jones": {
+   "She's a Lady": [
+    "Shes a Lady"
+   ],
+   "It's Not Unusual": [
+    "Its Not Unusual"
+   ],
+   "What's New Pussycat?": [
+    "Whats New Pussycat?"
+   ],
+   "Baby It's Cold Outside": [
+    "Baby Its Cold Outside"
+   ],
+   "(It Looks Like) I'll Never Fall In Love Again": [
+    "Ill Never Fall In Love Again"
+   ],
+   "I'm Coming Home": [
+    "Im Coming Home"
+   ],
+   "You're My World": [
+    "Youre My World"
+   ],
+   "You're My World (Il Mio Mondo)": [
+    "Youre My World"
+   ],
+   "I Won't Crumble With You If You Fall": [
+    "I Wont Crumble With You If You Fall"
+   ],
+   "I'm Left, You're Right, She's Gone": [
+    "Im Left, Youre Right, Shes Gone"
+   ],
+   "I'm Alive": [
+    "Im Alive"
+   ],
+   "Ain't No Sunshine When She's Gone": [
+    "Aint No Sunshine When Shes Gone"
+   ],
+   "Can't Stop Loving You": [
+    "Cant Stop Loving You"
+   ],
+   "Why Can't I Cry?": [
+    "Why Cant I Cry?"
+   ],
+   "I Can't Turn You Loose": [
+    "I Cant Turn You Loose"
+   ],
+   "Why Don't You Love Me Like You Used To Do?": [
+    "Why Dont You Love Me Like You Used To Do?"
+   ],
+   "Ain't That a Lot of Love": [
+    "Aint That a Lot of Love"
+   ],
+   "Life's Too Short": [
+    "Lifes Too Short"
+   ],
+   "Nobody's Fault But Mine": [
+    "Nobodys Fault But Mine"
+   ],
+   "Didn't It Rain": [
+    "Didnt It Rain"
+   ],
+   "Couldn't Say Goodbye": [
+    "Couldnt Say Goodbye"
+   ],
+   "(If Loving You Is Wrong) I Don't Want to Be Right": [
+    "I Dont Want to Be Right"
+   ],
+   "It'll Be Me": [
+    "Itll Be Me"
+   ],
+   "Ain't No Grave": [
+    "Aint No Grave"
+   ],
+   "It's A Man's Man's Man's World": [
+    "Its A Mans Mans Mans World"
+   ],
+   "She's a Lady (Funkstar De Luxe vs. Tom Jones)": [
+    "Shes a Lady"
+   ],
+   "What's New Pussycat? (Main Title)": [
+    "Whats New Pussycat?"
+   ],
+   "I've Got a Heart": [
+    "Ive Got a Heart"
+   ],
+   "I Don't Think So": [
+    "I Dont Think So"
+   ],
+   "You're So Good For Me": [
+    "Youre So Good For Me"
+   ],
+   "I'm Growing Old": [
+    "Im Growing Old"
+   ],
+   "You've Got a Friend": [
+    "Youve Got a Friend"
+   ],
+   "Don't Knock": [
+    "Dont Knock"
+   ],
+   "I Don't Want To Know You That Well": [
+    "I Dont Want To Know You That Well"
+   ],
+   "I'm too Far Gone to Turn Around": [
+    "Im too Far Gone to Turn Around"
+   ],
+   "You've Lost That Lovin' Feelin'": [
+    "Youve Lost That Lovin Feelin"
+   ],
+   "In a Woman's Eyes": [
+    "In a Womans Eyes"
+   ],
+   "That's All Any Man Can Say": [
+    "Thats All Any Man Can Say"
+   ],
+   "It's Just a Matter of Time": [
+    "Its Just a Matter of Time"
+   ],
+   "He'll Have to Go": [
+    "Hell Have to Go"
+   ],
+   "I Can't Stop Loving You": [
+    "I Cant Stop Loving You"
+   ],
+   "I'll Share My World With You": [
+    "Ill Share My World With You"
+   ],
+   "Memories Don't Leave Like People Do": [
+    "Memories Dont Leave Like People Do"
+   ],
+   "I'm Not Feeling It Any More": [
+    "Im Not Feeling It Any More"
+   ],
+   "Sexbomb": [
+    "sex bomb"
+   ]
+  },
+  "tutut-scooter": {
+   "I'm Raving": [
+    "Im Raving"
+   ],
+   "Rave & Shout": [
+    "Rave and Shout"
+   ],
+   "It's A Biz (Ain't Nobody)": [
+    "Its A Biz"
+   ],
+   "I'm Lonely": [
+    "Im Lonely"
+   ],
+   "Let's Do It Again": [
+    "Lets Do It Again"
+   ],
+   "C'est bleu": [
+    "Cest bleu"
+   ],
+   "When I'm Raving": [
+    "When Im Raving"
+   ],
+   "Devil's Symphony": [
+    "Devils Symphony"
+   ],
+   "David Doesn't Eat": [
+    "David Doesnt Eat"
+   ],
+   "She's The Sun": [
+    "Shes The Sun"
+   ],
+   "I'm Your Pusher": [
+    "Im Your Pusher"
+   ],
+   "Wand'rin' Star": [
+    "Wandrin Star"
+   ],
+   "I'm a Raver, Baby": [
+    "Im a Raver, Baby"
+   ],
+   "J'adore Hardcore": [
+    "Jadore Hardcore"
+   ],
+   "The Avenger's Back": [
+    "The Avengers Back"
+   ],
+   "What You're Waiting For": [
+    "What Youre Waiting For"
+   ],
+   "Can't Stop The Hardcore": [
+    "Cant Stop The Hardcore"
+   ],
+   "Don't Break The Silence": [
+    "Dont Break The Silence"
+   ],
+   "Don't Stop": [
+    "Dont Stop"
+   ],
+   "Everything's Borrowed": [
+    "Everythings Borrowed"
+   ],
+   "The Logical Song": [
+    "ramp",
+    "ramp the logical song"
+   ]
+  },
+  "tutut-macklemore": {
+   "Can't Hold Us": [
+    "Cant Hold Us"
+   ],
+   "Ain't Gonna Die Tonight": [
+    "Aint Gonna Die Tonight"
+   ],
+   "It's Christmas Time": [
+    "Its Christmas Time"
+   ],
+   "Where's our love": [
+    "Wheres our love"
+   ],
+   "City Don't Sleep": [
+    "City Dont Sleep"
+   ],
+   "GOD'S WILL": [
+    "GODS WILL"
+   ],
+   "HIND'S HALL": [
+    "HINDS HALL"
+   ],
+   "HIND'S HALL 2": [
+    "HINDS HALL 2"
+   ],
+   "I Don't Belong in This Club": [
+    "I Dont Belong in This Club"
+   ]
+  },
+  "tutut-tiesto": {
+   "I Can't Wait": [
+    "I Cant Wait"
+   ],
+   "Won't Be Possible": [
+    "Wont Be Possible"
+   ],
+   "C'Mon (Catch 'Em by Surprise)": [
+    "CMon"
+   ],
+   "Let's Go": [
+    "Lets Go"
+   ],
+   "Don't Lose Your Head": [
+    "Dont Lose Your Head"
+   ],
+   "I'll Take You High": [
+    "Ill Take You High"
+   ],
+   "Don't Be Shy": [
+    "Dont Be Shy"
+   ],
+   "C'mon": [
+    "Cmon"
+   ],
+   "Don't Ditch": [
+    "Dont Ditch"
+   ],
+   "He's a Pirate": [
+    "Hes a Pirate"
+   ],
+   "Don't Hide Your Light": [
+    "Dont Hide Your Light"
+   ],
+   "Can't Forget": [
+    "Cant Forget"
+   ],
+   "It's Not the Things You Say": [
+    "Its Not the Things You Say"
+   ],
+   "Bend It Like You Don't Care": [
+    "Bend It Like You Dont Care"
+   ],
+   "C'Mon (Tiësto vs. Diplo)": [
+    "CMon"
+   ]
+  },
+  "tutut-swedish-house-mafia": {
+   "Don't You Worry Child": [
+    "Dont You Worry Child"
+   ],
+   "Don't Go Mad": [
+    "Dont Go Mad"
+   ],
+   "Jacob's Note": [
+    "Jacobs Note"
+   ]
+  },
+  "tutut-michael-buble": {
+   "It's a Beautiful Day": [
+    "Its a Beautiful Day"
+   ],
+   "Haven't Met You Yet": [
+    "Havent Met You Yet"
+   ],
+   "It's Beginning to Look a Lot like Christmas": [
+    "Its Beginning to Look a Lot like Christmas"
+   ],
+   "I'll Never Not Love You": [
+    "Ill Never Not Love You"
+   ],
+   "You Don't Know Me": [
+    "You Dont Know Me"
+   ],
+   "When You're Not Here": [
+    "When Youre Not Here"
+   ],
+   "When You're Smiling": [
+    "When Youre Smiling"
+   ],
+   "Who's Lovin' You": [
+    "Whos Lovin You"
+   ],
+   "Today Is Yesterday's Tomorrow": [
+    "Today Is Yesterdays Tomorrow"
+   ],
+   "You've Got a Friend In Me": [
+    "Youve Got a Friend In Me"
+   ],
+   "Can't Buy Me Love": [
+    "Cant Buy Me Love"
+   ],
+   "You'll Never Find Another Love Like Mine": [
+    "Youll Never Find Another Love Like Mine"
+   ],
+   "Baby I'll Wait": [
+    "Baby Ill Wait"
+   ],
+   "I'll Be Home For Christmas": [
+    "Ill Be Home For Christmas"
+   ],
+   "I've Got You Under My Skin": [
+    "Ive Got You Under My Skin"
+   ],
+   "That's All": [
+    "Thats All"
+   ],
+   "You're My First, My Last, My Everything": [
+    "Youre My First, My Last, My Everything"
+   ],
+   "Can't Help Falling In Love": [
+    "Cant Help Falling In Love"
+   ],
+   "I'm Your Man": [
+    "Im Your Man"
+   ],
+   "That's Life": [
+    "Thats Life"
+   ],
+   "I've Got the World On a String": [
+    "Ive Got the World On a String"
+   ],
+   "You'll Never Know": [
+    "Youll Never Know"
+   ],
+   "Don't Blame It On Me": [
+    "Dont Blame It On Me"
+   ],
+   "Haven't Met You Yet (Cutmore Club)": [
+    "Havent Met You Yet"
+   ],
+   "You're Nobody Till Somebody Loves You": [
+    "Youre Nobody Till Somebody Loves You"
+   ],
+   "Don't Get Around Much Anymore": [
+    "Dont Get Around Much Anymore"
+   ],
+   "Don't Take Your Love From Me": [
+    "Dont Take Your Love From Me"
+   ],
+   "I'm Beginning to See the Light": [
+    "Im Beginning to See the Light"
+   ],
+   "That's How It Goes": [
+    "Thats How It Goes"
+   ],
+   "Me & Mrs. You": [
+    "Me and Mrs. You"
+   ],
+   "Guess I'm Falling 4 U": [
+    "Guess Im Falling 4 U"
+   ],
+   "Tell Him He's Yours": [
+    "Tell Him Hes Yours"
+   ],
+   "I'll Be Seeing You": [
+    "Ill Be Seeing You"
+   ],
+   "It's All in the Game": [
+    "Its All in the Game"
+   ]
+  },
+  "tutut-robyn": {
+   "Because It's in the Music": [
+    "Because Its in the Music"
+   ],
+   "Who's That Girl?": [
+    "Whos That Girl?"
+   ],
+   "It Don't Mean A Thing": [
+    "It Dont Mean A Thing"
+   ],
+   "Don't Stop the Music": [
+    "Dont Stop the Music"
+   ],
+   "You've Got That Somethin'": [
+    "Youve Got That Somethin"
+   ],
+   "Don't Fucking Tell Me What to Do": [
+    "Dont Fucking Tell Me What to Do"
+   ],
+   "Don't Want You Back": [
+    "Dont Want You Back"
+   ],
+   "Ain't No Thing": [
+    "Aint No Thing"
+   ]
+  },
+  "tutut-benson-boone": {
+   "Sorry I'm Here for Someone Else": [
+    "Sorry Im Here for Someone Else"
+   ]
+  },
+  "tutut-ace-of-base": {
+   "Never Gonna Say I'm Sorry": [
+    "Never Gonna Say Im Sorry"
+   ],
+   "Don't Turn Around": [
+    "Dont Turn Around"
+   ],
+   "Whenever You're Near Me": [
+    "Whenever Youre Near Me"
+   ],
+   "C'est la Vie (Always 21)": [
+    "Cest la Vie"
+   ],
+   "Don't Go Away": [
+    "Dont Go Away"
+   ],
+   "Don't Stop": [
+    "Dont Stop"
+   ],
+   "L'amour": [
+    "Lamour"
+   ],
+   "What's the Name of the Game": [
+    "Whats the Name of the Game"
+   ],
+   "C'est La Vie (Always 21) [Skeewiff's Full Biffter]": [
+    "Cest La Vie"
+   ],
+   "Don't Turn Around (Turned Out Eurodub)": [
+    "Dont Turn Around"
+   ],
+   "Never Gonna Say I'm Sorry (Turbine Dub)": [
+    "Never Gonna Say Im Sorry"
+   ],
+   "Couldn't Care Less": [
+    "Couldnt Care Less"
+   ]
+  },
+  "tutut-aqua": {
+   "Back To the 80's": [
+    "Back To the 80s"
+   ],
+   "Happy Boys & Girls": [
+    "Happy Boys and Girls"
+   ],
+   "If The World Didn't Suck (We Would All Fall Off)": [
+    "If The World Didnt Suck"
+   ],
+   "Didn't I": [
+    "Didnt I"
+   ]
+  },
+  "tutut-bomfunk-mc-s": {
+   "Other Emcee's": [
+    "Other Emcees"
+   ],
+   "B-Boys & Fly Girls": [
+    "B-Boys and Fly Girls",
+    "b boys and fly girls"
+   ],
+   "Sky's the Limit": [
+    "Skys the Limit"
+   ],
+   "Where's the Party At": [
+    "Wheres the Party At"
+   ],
+   "It's All In Your Mind": [
+    "Its All In Your Mind"
+   ],
+   "Ladies & Fellas": [
+    "Ladies and Fellas"
+   ]
+  },
+  "tutut-jaakko-teppo": {
+   "Pers'aukisten piiritarkastaja": [
+    "Persaukisten piiritarkastaja"
+   ],
+   "I Love Rock'n'Roll": [
+    "I Love RocknRoll"
+   ]
+  },
+  "tutut-tarja-turunen": {
+   "I Don't Care": [
+    "I Dont Care"
+   ],
+   "Ciarán's Well": [
+    "Ciaráns Well"
+   ]
+  },
+  "biisit-antti-tuisku": {
+   "Pyydä multa anteeks kunnolla": [
+    "pyydä multa anteeks"
+   ],
+   "Mä hiihdän": [
+    "hiihdän"
+   ]
+  },
+  "biisit-cheek": {
+   "Jippikayjei": [
+    "jippikayee",
+    "jippikayei"
+   ]
+  },
+  "biisit-leevi-and-the-leavings": {
+   "Laura Jenna Ellinoora Alexandra Camilla Jurvanen": [
+    "laura jenna ellinoora",
+    "laura jenna"
+   ],
+   "Mitä kuuluu, Marja-Leena?": [
+    "mitä kuuluu"
+   ]
+  },
+  "biisit-popeda": {
+   "Kakskytä Centtiä": [
+    "kakskyt centtiä",
+    "20 centtiä"
+   ]
+  },
+  "alb-queen": {
+   "Queen II": [
+    "queen 2"
+   ],
+   "A Night at the Opera": [
+    "night at the opera"
+   ],
+   "A Day at the Races": [
+    "day at the races"
+   ]
+  },
+  "alb-metallica": {
+   "…And Justice for All": [
+    "justice for all"
+   ],
+   "Hardwired… to Self‐Destruct": [
+    "hardwired",
+    "hardwired to self destruct"
+   ]
+  },
+  "biisit-raptori": {
+   "Oi Beibi": [
+    "beibi"
+   ]
+  },
+  "alb-him": {
+   "Greatest Lovesongs Vol. 666": [
+    "greatest love songs vol 666",
+    "greatest lovesongs"
+   ]
+  },
+  "biisit-klamydia": {
+   "Pää kiinni painajainen": [
+    "pää kiinni"
+   ]
+  },
+  "biisit-ellinoora": {
+   "Bäng Bäng typerä sydän": [
+    "bäng bäng"
+   ]
+  },
+  "biisit-portion-boys": {
+   "Samaa taivasta katsotaan": [
+    "samaa taivasta"
+   ]
+  },
+  "biisit-gasellit": {
+   "Pakko relaa ennen kun mä delaan": [
+    "pakko relaa"
+   ]
+  },
+  "biisit-kaj": {
+   "Jåo nåo e ja jåo yolo ja nåo": [
+    "jåo nåo e ja jåo"
+   ]
+  },
+  "biisit-maustetytot": {
+   "Jos mulla ei ois sua, mulla ei ois mitään": [
+    "jos mulla ei ois sua"
+   ],
+   "Syntynyt suruun ja puettu pettymyksin": [
+    "syntynyt suruun"
+   ]
+  },
+  "biisit-mikael-gabriel": {
+   "Mimmit fiilaa": [
+    "mimmit"
+   ]
+  }
+ },
+ "pois": {
+  "bm-snoop-dogg": [
+   "Snoop Dogg"
+  ],
+  "bm-shakira": [
+   "Waka Waka (This Time for Africa) Song]"
+  ]
+ },
+ "suosio": {
+  "biisit-abba": {
+   "Dancing Queen": 0.32,
+   "Mamma Mia": 0.296,
+   "Waterloo": 0.272,
+   "Money, Money, Money": 0.248,
+   "Gimme! Gimme! Gimme! (A Man After Midnight)": 0.224,
+   "The Winner Takes It All": 0.2
+  },
+  "bm-taylor-swift": {
+   "Shake It Off": 320,
+   "Blank Space": 296,
+   "Love Story": 272,
+   "Anti-Hero": 248,
+   "Cruel Summer": 224,
+   "False God": 15,
+   "Patient Zero": 10
+  },
+  "bm-scorpions": {
+   "Wind of Change": 320,
+   "Still Loving You": 296,
+   "Rock You Like a Hurricane": 272,
+   "But The Best For You": 20
+  },
+  "bm-james-blunt": {
+   "1973": 272,
+   "You’re Beautiful": 320,
+   "Goodbye My Lover": 296,
+   "Another Year": 20
+  },
+  "bm-lady-gaga": {
+   "Poker Face": 320,
+   "Bad Romance": 296,
+   "Shallow": 272,
+   "Just Dance": 248,
+   "Alejandro": 224
+  },
+  "bm-sabrina-carpenter": {
+   "Espresso": 320,
+   "Please Please Please": 296,
+   "Taste": 272
+  },
+  "bm-olivia-rodrigo": {
+   "drivers license": 320,
+   "good 4 u": 296,
+   "vampire": 272
+  },
+  "bm-dua-lipa": {
+   "Levitating": 320,
+   "New Rules": 296,
+   "Don't Start Now": 272,
+   "Houdini": 248
+  },
+  "bm-ozzy-osbourne": {
+   "Crazy Train": 320,
+   "No More Tears": 296,
+   "Dreamer": 272,
+   "Mama, I'm Coming Home": 248
+  },
+  "bm-one-direction": {
+   "What Makes You Beautiful": 320,
+   "Story of My Life": 296,
+   "Night Changes": 272
+  },
+  "bm-the-weeknd": {
+   "Blinding Lights": 320,
+   "Starboy": 296,
+   "Save Your Tears": 272,
+   "The Hills": 248
+  },
+  "bm-bts": {
+   "Dynamite": 320,
+   "Butter": 296,
+   "Boy With Luv": 272
+  },
+  "bm-ariana-grande": {
+   "thank u, next": 320,
+   "7 rings": 296,
+   "One Last Time": 272,
+   "Problem": 248
+  },
+  "bm-kanye-west": {
+   "Stronger": 320,
+   "Gold Digger": 296,
+   "Heartless": 272
+  },
+  "bm-guns-n-roses": {
+   "Sweet Child O' Mine": 320,
+   "November Rain": 296,
+   "Paradise City": 272,
+   "Welcome To The Jungle": 248,
+   "Knockin' On Heaven's Door": 224
+  },
+  "tutut-meghan-trainor": {
+   "All About That Bass": 320,
+   "Lips Are Movin": 296,
+   "Made You Look": 272
+  },
+  "tutut-swedish-house-mafia": {
+   "Don't You Worry Child": 320,
+   "Save The World": 296
+  },
+  "tutut-boney-m": {
+   "Rasputin": 320,
+   "Daddy Cool": 296,
+   "Sunny": 272,
+   "Rivers of Babylon": 248
+  },
+  "biisit-nightwish": {
+   "Nemo": 612.6,
+   "Wish I Had an Angel": 566.7,
+   "Amaranth": 520.7
+  },
+  "bm-sia": {
+   "Chandelier": 320,
+   "Cheap Thrills": 296,
+   "Unstoppable": 272
+  },
+  "bm-harry-styles": {
+   "As It Was": 320,
+   "Watermelon Sugar": 296,
+   "Sign of the Times": 272
+  },
+  "bm-lana-del-rey": {
+   "Summertime Sadness": 320,
+   "Video Games": 296,
+   "Born to Die": 272
+  },
+  "bm-amy-winehouse": {
+   "Rehab": 320,
+   "Back To Black": 296,
+   "Valerie": 272,
+   "You Know I'm No Good": 248
+  },
+  "bm-eminem": {
+   "Lose Yourself": 320,
+   "The Real Slim Shady": 296,
+   "Without Me": 272,
+   "Stan": 248,
+   "Mockingbird": 224
+  },
+  "bm-adele": {
+   "Hello": 320,
+   "Someone Like You": 296,
+   "Rolling In the Deep": 272,
+   "Skyfall": 248,
+   "Set Fire to the Rain": 224
+  },
+  "bm-george-michael": {
+   "Careless Whisper": 320,
+   "Faith": 272,
+   "Last Christmas": 296
+  },
+  "bm-the-rolling-stones": {
+   "(I Can't Get No) Satisfaction": 320,
+   "Paint It, Black": 296,
+   "Start Me Up": 272,
+   "Angie": 248
+  },
+  "bm-celine-dion": {
+   "My Heart Will Go On": 320,
+   "The Power of Love": 296,
+   "All By Myself": 272
+  },
+  "bm-50-cent": {
+   "In da Club": 320,
+   "Candy Shop": 296,
+   "P.I.M.P.": 272
+  },
+  "bm-avicii": {
+   "Wake Me Up": 320,
+   "Levels": 296,
+   "Hey Brother": 272
+  },
+  "bm-rihanna": {
+   "Umbrella": 320,
+   "Diamonds": 296,
+   "We Found Love": 272,
+   "Don't Stop the Music": 248
+  },
+  "bm-katy-perry": {
+   "Firework": 320,
+   "Roar": 296,
+   "I Kissed a Girl": 272,
+   "Hot 'n' Cold": 248
+  },
+  "bm-miley-cyrus": {
+   "Flowers": 320,
+   "Wrecking Ball": 296,
+   "Party In the U.S.A.": 272
+  },
+  "bm-justin-bieber": {
+   "Baby": 320,
+   "Sorry": 296,
+   "Love Yourself": 272
+  },
+  "bm-maroon-5": {
+   "Sugar": 320,
+   "Moves Like Jagger": 296,
+   "She Will Be Loved": 272,
+   "This Love": 248
+  },
+  "alb-the-beatles": {
+   "Abbey Road": 121,
+   "Sgt. Pepper’s Lonely Hearts Club Band": 111.9,
+   "Revolver": 102.8
+  },
+  "alb-metallica": {
+   "Metallica": 129.6,
+   "Master of Puppets": 119.9,
+   "Ride the Lightning": 110.2
+  }
+ },
+ "kysymys_pois": [
+  "bm-bad-bunny",
+  "bm-blackpink",
+  "bm-bts",
+  "bm-charli-xcx",
+  "bm-teddy-swims",
+  "bm-doja-cat",
+  "bm-chris-brown",
+  "bm-eros-ramazzotti",
+  "tutut-benson-boone",
+  "tutut-martin-garrix",
+  "tutut-marshmello",
+  "tutut-kygo",
+  "tutut-swedish-house-mafia",
+  "tutut-volbeat",
+  "tutut-twenty-one-pilots",
+  "tutut-charlie-puth"
+ ]
+}

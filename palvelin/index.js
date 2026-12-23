@@ -64,7 +64,9 @@ function harvinainenTeksti(t) {
   return t.replace(/[\u0000-\u001f\u007f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 60);
 }
 
-/* Tiedostot luetaan kerran Workerin elinaikana ja pidetään muistissa. */
+/* Viimeksi käytetyt tiedostot pidetään muistissa. Raja, koska Workerilla on
+ * muistia 128 Mt ja koko aineisto on suurempi. */
+const HARV_MUISTISSA = 60;
 const harvTiedostot = new Map();
 async function harvTiedosto(env, polku) {
   if (!harvTiedostot.has(polku)) {
@@ -72,6 +74,10 @@ async function harvTiedosto(env, polku) {
       const r = await env.HARV.fetch(new Request("https://harvinainen/" + polku));
       return r.ok ? r.json() : null;
     })());
+    for (const vanha of harvTiedostot.keys()) {
+      if (harvTiedostot.size <= HARV_MUISTISSA) break;
+      if (vanha !== "kysymykset.json" && vanha !== polku) harvTiedostot.delete(vanha);
+    }
   }
   return harvTiedostot.get(polku);
 }
@@ -80,7 +86,7 @@ async function harvPaivan(env, p) {
   const { kysymykset } = await harvTiedosto(env, "kysymykset.json");
   return H.paivanKysymykset(kysymykset, p);
 }
-const harvJaetut = async (env) => (await harvTiedosto(env, "kysymykset.json")).jaetut || [];
+const harvJaetut = async (env) => (await harvTiedosto(env, "kysymykset.json")).jaetut || {};
 
 /* Kaverihaasteen tulos. Koodi samassa muodossa kuin pelin haastelinkissä
  * (siemen-kierrokset-vuosikymmenet[-versio], base36). Pisteiden yläraja
@@ -572,7 +578,9 @@ export default {
       const sana = harvinainenTeksti(k.t);
       if (!sana) return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
       const norm = H.normalize(sana).replace(/^the /, "");
-      const pala = norm ? await harvTiedosto(env, H.listaTiedosto(kysymys.l, await harvJaetut(env), norm)) : null;
+      const jaetut = await harvJaetut(env);
+      const tiedosto = norm ? await harvTiedosto(env, H.listaTiedosto(kysymys.l, jaetut, norm)) : null;
+      const pala = tiedosto && H.palanRivit(tiedosto, kysymys.l, jaetut, norm);
       const osuma = pala ? H.tunnista(pala, sana, kysymys.e) : null;
 
       if (!osuma) {

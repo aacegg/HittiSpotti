@@ -27,10 +27,15 @@ export const PAIVASSA = 7;
 export const K = 30;
 const ALKU = Date.UTC(2026, 11, 22);   // päivä 0
 
+/* Vertailumuoto: sama kuin scripts/harvinainen/nimet.py:n nrm(). Heittomerkit
+ * pois (don't = dont), y.m.c.a. = ymca ja and = & = 'n' = ja. */
 export function normalize(s) {
   return String(s).toLowerCase()
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-    .replace(/&/g, " ja ").replace(/[^a-z0-9]+/g, " ").trim();
+    .replace(/['’‘`´ʼ]n['’‘`´ʼ]/g, " n ").replace(/['’‘`´ʼ]/g, "")
+    .replace(/&/g, " ja ").replace(/[^a-z0-9]+/g, " ").trim()
+    .replace(/(?<![a-z0-9])[a-z](?: [a-z])+(?![a-z0-9])/g, (m) => m.replace(/ /g, ""))
+    .split(" ").map((x) => (x === "and" || x === "n" ? "ja" : x)).join(" ");
 }
 const ilmanThe = (s) => s.replace(/^the /, "");
 
@@ -41,9 +46,18 @@ export function pala(alias) {
 }
 
 /* Tiedosto, josta vastaus etsitään: pala isoille listoille, koko lista
- * pienille. jaetut: kysymykset.json:n lista pilkotuista listoista. */
+ * pienille. jaetut: kysymykset.json:n { lista: tiedostojen määrä }. Samaan
+ * tiedostoon osuu monta palaa, jotta tiedostoja ei tule tuhansia. */
 export function listaTiedosto(lista, jaetut, normalisoitu) {
-  return jaetut.includes(lista) ? `${lista}/${pala(normalisoitu)}.json` : `${lista}.json`;
+  const n = jaetut[lista];
+  return n ? `${lista}/${hashString(pala(normalisoitu)) % n}.json` : `${lista}.json`;
+}
+
+/* Ison listan tiedostosta vain vastauksen oman palan rivit. */
+export function palanRivit(rivit, lista, jaetut, normalisoitu) {
+  if (!jaetut[lista]) return rivit;
+  const p = pala(normalisoitu);
+  return rivit.filter((r) => pala(r[0]) === p);
 }
 
 function hashString(str) {

@@ -76,11 +76,11 @@ vaita("huominen kelpaa (aikavyöhyke), ylihuominen ei", (await paiva(huominen)).
 
 // Kysymys, johon on helppo keksiä oikea ja sopimaton vastaus
 const { kysymykset: kaikki, jaetut } = JSON.parse(fs.readFileSync("palvelin/harvinainen/kysymykset.json", "utf8"));
-const listanRivit = (l) => (jaetut.includes(l)
+const listanRivit = (l) => (jaetut[l]
   ? fs.readdirSync(`palvelin/harvinainen/${l}`).flatMap((f) => JSON.parse(fs.readFileSync(`palvelin/harvinainen/${l}/${f}`, "utf8")))
   : JSON.parse(fs.readFileSync(`palvelin/harvinainen/${l}.json`, "utf8")));
 const paivan = H.paivanKysymykset(kaikki, p);
-const k = paivan.find((x) => x.p === "biisit" && !jaetut.includes(x.l)) || paivan.find((x) => x.p === "biisit") || paivan[0];
+const k = paivan.find((x) => x.p === "biisit" && !jaetut[x.l]) || paivan.find((x) => x.p === "biisit") || paivan[0];
 const kRivit = listanRivit(k.l).filter((r) => H.taytyy({ nimi: r[2], tagit: r[4] }, k.e));
 const jarj = [...new Map(kRivit.map((r) => [r[1], r])).values()].sort((a, b) => b[3] - a[3]);
 const ylin = [jarj[0][1], jarj[0][2]];

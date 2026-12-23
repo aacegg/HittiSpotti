@@ -29,9 +29,10 @@ Vastauksen tunniste lasketaan listan nimestä ja Wikidata-id:stä (tai
 nimestä), kysymyksen tunniste on kirjoitettu alle käsin. Kumpaakaan ei saa
 muuttaa julkaisun jälkeen: palvelimen vastausmäärät ovat niiden alla.
 """
-import functools
+import functools, gc, hashlib, pickle
+gc.disable()      # miljoonia pieniä olioita, ei syklejä: roskankeruu vain hidastaisi
 import json, os, re, sys, unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 HAK = Path(__file__).resolve().parent
@@ -39,17 +40,12 @@ JUURI = HAK.parent.parent
 DATA = HAK / "data"
 ULOS = JUURI / "palvelin" / "harvinainen"
 sys.path.insert(0, str(HAK))
+sys.path.insert(0, str(JUURI / "scripts" / "harvinainen"))
 os.chdir(DATA)          # koonti.py:n välimuisti data/-hakemistoon
 import koonti
+from nimet import nrm, slug
 
 KARKI = 0.2
-
-
-@functools.lru_cache(maxsize=None)
-def nrm(s):
-    s = unicodedata.normalize("NFD", str(s).lower().replace("&", " ja "))
-    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
-    return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
 def tunniste(teksti):
@@ -101,6 +97,8 @@ LISTAT = {}          # lista -> [ {id, nimi, pop, al, tagit} ]
 
 def lisaa_lista(lid, rivit):
     nahty, out = set(), []
+    for r in rivit:
+        r["al"] = list({nrm(a) for a in r["al"]} - {""})
     for r in sorted(rivit, key=lambda r: -r["pop"]):
         k = nrm(r["nimi"])
         if not k or k in nahty:
@@ -317,8 +315,19 @@ KERAYS_POIS = {"klassinen-ooppera-fr", "klassinen-ooppera-de", "klassinen-oopper
                "arki-disneylaulu",  # laulut-elo-disney on sama laajempana
                "ihmiset-yli80", "ihmiset-puoliso", "ihmiset-laulaja-yhtyeessa"}
 KERAYS_SUOSIO = {("klassinen-teokset-mozart", "Land der Berge"): 1, ("klassinen-teokset-mozart", "Land am Strome"): 1}
+KOODI = (HAK / "nimet.py").read_bytes() + re.search(rb"def tunniste.*?# -{5,} Listat.*?LISTAT\[lid\] = out", (HAK / "tee_peli.py").read_bytes(), re.S)[0]
 for polku in sorted((DATA / "kerays").glob("*.json")):
-    d = json.loads(polku.read_text())
+    raaka = polku.read_bytes()
+    d = json.loads(raaka)
+    # Valmiiksi normalisoidut listat välimuistista, avaimena tiedoston sisältö
+    # ja rakennuskoodi. Rakennus lyhenee yli puoleen.
+    muisti = HAK / "valimuisti" / f"listat-{polku.stem}.pickle"
+    avain = hashlib.sha1(raaka + KOODI).hexdigest()
+    valmiit, uutta = {}, False
+    if muisti.exists():
+        tallessa = pickle.loads(muisti.read_bytes())
+        if tallessa[0] == avain:
+            valmiit = tallessa[1]
     d["kysymykset"] = [q for q in d["kysymykset"] if q["id"] not in KERAYS_POIS]
     for lid, rivit in d["listat"].items():
         for r in rivit:
@@ -333,9 +342,17 @@ for polku in sorted((DATA / "kerays").glob("*.json")):
             print("VAROITUS: lista kahdesti, jälkimmäinen ohitetaan:", lid, polku.name)
             continue
         # Keruun biisilista korvaa vanhan pankki.py:n listan (laajempi).
+        if lid in valmiit:
+            LISTAT[lid] = valmiit[lid]
+            continue
         lisaa_lista(lid, [{"id": tunniste(f"{lid}:{nrm(r['n'])}"), "nimi": r["n"], "pop": float(r["s"]),
                            "al": aliakset(r["n"], r.get("a", [])), "tagit": list(r.get("t", []))}
                           for r in rivit if nrm(r.get("n", "")) and r.get("s", 0) > 0])
+        valmiit[lid] = LISTAT[lid]
+        uutta = True
+    if uutta:
+        muisti.parent.mkdir(exist_ok=True)
+        muisti.write_bytes(pickle.dumps((avain, valmiit), protocol=5))
     ennen = {q["id"] for q in K}
     for q in d["kysymykset"]:
         if q["id"] in ennen:
@@ -516,8 +533,11 @@ print("karsittu liian erikoisia:", ennen_karsintaa - len(K))
 
 
 def tayttaa(r, e):
-    if any(not set(ryhma) & set(r["tagit"]) for ryhma in e.get("t", [])):
+    tagit = r["tagit"]
+    if any(not any(t in tagit for t in ryhma) for ryhma in e.get("t", [])):
         return False
+    if not e.get("a") and not e.get("s"):
+        return True
     n = nrm(r["nimi"])
     if e.get("a") and not re.sub(r"^the ", "", n).startswith(e["a"]):
         return False
@@ -528,10 +548,12 @@ def tayttaa(r, e):
 
 def alfa(pop):
     ala, yla = 0.05, 4.0
-    for _ in range(50):
+    maarat = Counter(pop)       # samat arvot kerralla: häntä on tasapisteissä
+    karki = max(pop)
+    for _ in range(30):
         a = (ala + yla) / 2
-        s = sum(p ** a for p in pop)
-        if max(pop) ** a / s > KARKI:
+        s = sum(n * p ** a for p, n in maarat.items())
+        if karki ** a / s > KARKI:
             yla = a
         else:
             ala = a
@@ -558,7 +580,7 @@ for s in kat:
     if not nrm(nimi):
         continue
     for a in re.split(r"\s+(?:&|feat\.?|ft\.?|x)\s+|,\s+", s["artist"]):
-        for lid in (f"{alku}-{nrm(a).replace(' ', '-')}" for alku in ("biisit", "bm", "tutut")):
+        for lid in (f"{alku}-{slug(a)}" for alku in ("biisit", "bm", "tutut")):
             rivit = LISTAT.get(lid)
             if not rivit or any(nrm(nimi) == x for r in rivit for x in [nrm(r["nimi"]), *r["al"]]):
                 continue
@@ -620,8 +642,8 @@ if _vuodet.exists() and "hitit-biisit" in LISTAT:
     TUNNETTU = 300
     for maa, artistit in json.loads(_vuodet.read_text()).items():
         for artisti, biisit in artistit.items():
-            slug = artisti.replace(" ", "-")
-            lista = next((LISTAT[f"{alku}-{slug}"] for alku in ("biisit", "bm", "tutut") if f"{alku}-{slug}" in LISTAT), [])
+            artistin = artisti
+            lista = next((LISTAT[f"{alku}-{artistin}"] for alku in ("biisit", "bm", "tutut") if f"{alku}-{artistin}" in LISTAT), [])
             nimet = {a: (n, r) for n, r in enumerate(lista) for a in [nrm(r["nimi"]), *r["al"]]}
             paras = max((hitti[nrm(r["nimi"])]["pop"] for r in lista[:10] if nrm(r["nimi"]) in hitti), default=alaraja)
             for biisi, (alku, loppu) in biisit.items():
@@ -711,6 +733,7 @@ for lid, nimi, pop, tagit in [("laulut-joulu", "Tip-tap", 60, []), ("laulut-last
         malli = next((r for r in LISTAT[lid] if r["nimi"] == "Joulumaa"), None)
         LISTAT[lid].append({"id": tunniste(f"{lid}:{nrm(nimi)}"), "nimi": nimi, "pop": pop, "al": [],
                             "tagit": list(malli["tagit"]) if malli else tagit})
+LEMPINIMET = {nrm(a): n for a, n in LEMPINIMET.items()}
 for lid, rivit in LISTAT.items():
     # Robin Packalen oli osassa keruista sekoittunut edesmenneeseen Robiniin (Esa Simonen).
     if not lid.startswith("ihmiset-"):
@@ -754,7 +777,7 @@ for polku in sorted((DATA / "korjaukset").glob("*.json")):
     K[:] = [q for q in K if q["id"] not in set(d.get("kysymys_pois", []))]
     for q in K:
         q["k"] = d.get("teksti", {}).get(q["id"], q["k"])
-    for lid in {*d.get("lisaa", {}), *d.get("alias", {}), *d.get("pois", {}), *d.get("suosio", {})}:
+    for lid in {*d.get("lisaa", {}), *d.get("alias", {}), *d.get("pois", {}), *d.get("suosio", {}), *d.get("tagi_pois", {})}:
         if lid not in LISTAT:
             print("VAROITUS: korjauksen lista puuttuu:", polku.name, lid)
             continue
@@ -781,6 +804,10 @@ for polku in sorted((DATA / "korjaukset").glob("*.json")):
         for nimi, s in d.get("suosio", {}).get(lid, {}).items():
             if nrm(nimi) in nimella:
                 nimella[nrm(nimi)]["pop"] = float(s)
+        for nimi, tagit in d.get("tagi_pois", {}).get(lid, {}).items():
+            if nrm(nimi) in nimella:
+                r = nimella[nrm(nimi)]
+                r["tagit"] = [t for t in r["tagit"] if t not in tagit]
         pois = {nrm(n) for n in d.get("pois", {}).get(lid, [])}
         lisaa_lista(lid, [r for r in lista if nrm(r["nimi"]) not in pois])
 
@@ -792,12 +819,14 @@ for s in kat:
     n = nrm(re.sub(r"\s*[\(\[].*?[\)\]]", "", s["title"]))
     biisin_maine[n] = max(biisin_maine.get(n, 0), koonti.tunnettuus(tilastot.get(s["id"]), s.get("tier")))
 KAYTOSSA = {q["l"] for q in K}
+sopii = {}
 for lid in sorted(KAYTOSSA):
     rivit = LISTAT[lid]
     tasainen = False
     for q in K:
         if q["l"] == lid and not tasainen:
-            pop = [max(pyorista(r["pop"]), 1e-6) for r in rivit if tayttaa(r, q["e"])]
+            sopii[q["id"]] = [r for r in rivit if tayttaa(r, q["e"])]
+            pop = [max(pyorista(r["pop"]), 1e-6) for r in sopii[q["id"]]]
             if len(pop) >= 8:
                 karki = max(pop)
                 tasainen = sum((x / karki) ** 4 for x in pop) > 1 / (KARKI * 0.8)
@@ -810,7 +839,8 @@ for lid in sorted(KAYTOSSA):
 kaytetyt = set()
 ulos_k = []
 for q in K:
-    sopivat = [r for r in LISTAT[q["l"]] if tayttaa(r, q["e"])]
+    sopivat = sopii.get(q["id"]) or [r for r in LISTAT[q["l"]] if tayttaa(r, q["e"])]
+    sopivat.sort(key=lambda r: -r["pop"])
     # Albumikysymyksessä täydellinen studioalbumilista riittää (vähintään 8).
     if len(sopivat) < (8 if q.pop("albumi", 0) else 30):
         print("POIS, liian vähän vastauksia:", q["id"], len(sopivat))
@@ -822,29 +852,41 @@ for q in K:
     ulos_k.append(q)
     print(f"{q['p']} {q['id']:42} {len(sopivat):5}  " + ", ".join(r["nimi"] for r in sopivat[:4]))
 
-# Isot listat paloina: jokainen alias omalle rivilleen palaan, jonka nimi on
-# aliaksen kaksi ensimmäistä merkkiä (the-sana pois). Pienet listat yhtenä
-# tiedostona, koska Workerin tiedostomäärä on rajattu (20 000).
+# Isot listat paloina: jokainen alias omalle rivilleen. Palan avain on aliaksen
+# kaksi ensimmäistä merkkiä (the-sana pois), ja palat jaetaan avaimen tiivisteen
+# mukaan tiedostoihin, joissa on keskimäärin RIVIA_TIEDOSTOSSA riviä. Näin
+# tiedostoja on alle tuhat, kun Workerin raja on 20 000.
 # Rivi: [alias, id, nimi, suosio, tagit].
-JAA_YLI = 3000
+JAA_YLI = 1500
+RIVIA_TIEDOSTOSSA = 1200
 palat = 0
-jaetut = []
+jaetut = {}
+
+
+def tiiviste(teksti):
+    """Sama kuin palvelin/harvinainen.js:n hashString()."""
+    h = 2166136261
+    for m in teksti:
+        h = ((h ^ ord(m)) * 16777619) & 0xFFFFFFFF
+    return h
+
+
 for lid in sorted(kaytetyt):
     rivit_kaikki = []
     for r in LISTAT[lid]:
         for a in sorted({re.sub(r"^the ", "", x) for x in [nrm(r["nimi"]), *r["al"]]} - {""}):
             rivit_kaikki.append([a, r["id"], r["nimi"], pyorista(r["pop"]), " ".join(r["tagit"])])
-    if len(LISTAT[lid]) <= JAA_YLI:
+    if len(rivit_kaikki) <= JAA_YLI:
         (ULOS / f"{lid}.json").write_text(json.dumps(rivit_kaikki, ensure_ascii=False, separators=(",", ":")))
         palat += 1
         continue
-    jaetut.append(lid)
+    n = jaetut[lid] = -(-len(rivit_kaikki) // RIVIA_TIEDOSTOSSA)
     (ULOS / lid).mkdir()
-    jako = defaultdict(list)
+    jako = [[] for _ in range(n)]
     for r in rivit_kaikki:
-        jako[pala(r[0])].append(r)
-    for avain, rivit in jako.items():
-        (ULOS / lid / f"{avain}.json").write_text(json.dumps(rivit, ensure_ascii=False, separators=(",", ":")))
+        jako[tiiviste(pala(r[0])) % n].append(r)
+    for i, rivit in enumerate(jako):
+        (ULOS / lid / f"{i}.json").write_text(json.dumps(rivit, ensure_ascii=False, separators=(",", ":")))
         palat += 1
 (ULOS / "kysymykset.json").write_text(json.dumps({"kysymykset": ulos_k, "jaetut": jaetut}, ensure_ascii=False, separators=(",", ":")))
 koko = sum(p.stat().st_size for p in ULOS.rglob("*.json"))

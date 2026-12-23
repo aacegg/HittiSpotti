@@ -2,7 +2,9 @@
 
     python3 scripts/harvinainen/kerays/elokuvalaulut.py
 
-Lähteet: en.wikipedian elokuva-, soundtrack- ja musikaaliartikkelit
+Lähteet: MusicBrainz (soundtrack-julkaisujen raidat, suomenkieliset
+Disney-levyt), en.wikipedian James Bond music -artikkeli sekä elokuva-,
+soundtrack- ja musikaaliartikkelit
 (kappaleluettelot), Academy Award for Best Original Song -luettelo,
 Wikidata (sitelinks, suomenkieliset nimet).
 Suosio: Wikidatan sitelinks + käsin annettu kärki suomalaisen pelaajan mukaan.
@@ -378,6 +380,203 @@ def tee_rivit(rivit, tiedot, karki, tagi):
     return sorted(ulos, key=lambda x: -x["s"])
 
 
+# ---------------------------------------------------------------- MusicBrainz
+
+VAIN_VALIMUISTI = bool(os.environ.get("VAIN_VALIMUISTI"))
+
+
+def mb(polku, **q):
+    q["fmt"] = "json"
+    u = "https://musicbrainz.org/ws/2/" + polku + "?" + urllib.parse.urlencode(q)
+    p = os.path.join(wd.VM, hashlib.sha1(u.encode()).hexdigest() + ".json")
+    if os.path.exists(p):
+        return json.load(open(p))
+    if VAIN_VALIMUISTI:
+        return None
+    for i in range(5):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": wd.UA}), timeout=40) as r:
+                d = json.load(r)
+            json.dump(d, open(p, "w"))
+            time.sleep(1.1)
+            return d
+        except Exception:
+            time.sleep(2 + 2 * i)
+    return None
+
+
+# Lisää elokuvia (ja muutama sarja), joiden laulusoundtrack haetaan MusicBrainzista.
+LISAELOKUVAT = """Pulp Fiction|Trainspotting|Dirty Dancing|Forrest Gump|Top Gun|Grease|Footloose|Flashdance|Pretty Woman|The Bodyguard|Reservoir Dogs|Kill Bill|Django Unchained|Guardians of the Galaxy|Baby Driver|Suicide Squad|Shrek|Barbie|Bridget Jones|Love Actually|Notting Hill|Romeo + Juliet|The Big Lebowski|Forrest Gump|Goodfellas|The Boat That Rocked|Almost Famous|Garden State|Juno|Twilight|Fifty Shades of Grey|The Hunger Games|Black Panther|8 Mile|Purple Rain|Saturday Night Fever|Trolls|Sing|Despicable Me|Space Jam|Armageddon|City of Angels|Batman Forever|Godzilla|Wild Wild West|Men in Black|Dangerous Minds|The Crow|Judgment Night|Spawn|The Matrix|Mission: Impossible 2|American Pie|Coyote Ugly|Charlie's Angels|Lost Highway|Natural Born Killers|Singles|Reality Bites|Empire Records|Clueless|Cruel Intentions|The Wedding Singer|Boogie Nights|Jackie Brown|Death Proof|Inglourious Basterds|Once Upon a Time in Hollywood|Stranger Things|Peaky Blinders|The O.C.|Grey's Anatomy|Miami Vice|Friends|Sopranos|Euphoria|Glee|Nashville|Stand by Me|Back to the Future|The Breakfast Club|Pretty in Pink|Cocktail|Beverly Hills Cop|Top Gun: Maverick|Rocky IV|Over the Top|The Lost Boys|Good Morning, Vietnam|Apocalypse Now|Platoon|Full Metal Jacket|American Graffiti|The Big Chill|Easy Rider|The Graduate|Watchmen|Atomic Blonde|Cruella|Birds of Prey|Peacemaker|The Great Gatsby|Moulin Rouge|Eurovision Song Contest: The Story of Fire Saga|A Star Is Born|La La Land|The Greatest Showman|Mamma Mia|Across the Universe|High Fidelity|500 Days of Summer|Scott Pilgrim vs. the World|Drive|Deadpool|Captain Marvel|Thor: Love and Thunder|The Suicide Squad|Minions: The Rise of Gru|The Super Mario Bros. Movie|F1|Tron|Dirty Harry|Ghost|Mermaids|Sister Act|The Commitments|Blues Brothers|Hair|Tommy|Quadrophenia|Fame|Xanadu|Hearts of Fire|Days of Thunder|Young Guns II|Robin Hood: Prince of Thieves|The Three Musketeers|Last Action Hero|Sleepless in Seattle|You've Got Mail|My Best Friend's Wedding|Four Weddings and a Funeral|What Women Want|Mean Girls|13 Going on 30|Legally Blonde|Freaky Friday|The Devil Wears Prada|Sex and the City|The Holiday|Eat Pray Love|Magic Mike|Step Up|Pitch Perfect|Hangover|Project X|21 Jump Street|Spring Breakers|The Fast and the Furious|Tokyo Drift|Furious 7|Transformers|xXx|Gone in 60 Seconds|Vanilla Sky|I Am Sam|Elizabethtown|O Brother, Where Art Thou?|Walk the Line|Crazy Heart|Coyote|Fight Club|Snatch|Lock, Stock and Two Smoking Barrels|Human Traffic|Human Traffic|The Beach|Velvet Goldmine|Pleasantville|Austin Powers: The Spy Who Shagged Me|Austin Powers|Dumb and Dumber|The Mask|Ace Ventura|Wayne's World|Bill & Ted|Teenage Mutant Ninja Turtles|Ghostbusters II|Dick Tracy|Mo' Better Blues|Boomerang|Waiting to Exhale|Set It Off|Above the Rim|Juice|Friday|The Nutty Professor|Rush Hour|Shaft|Super Fly|Car Wash|Thank God It's Friday|FM|Urban Cowboy|Staying Alive|Nine to Five|An Officer and a Gentleman|The Woman in Red|White Nights|Mannequin|La Bamba|Innerspace|The Karate Kid|Karate Kid Part II|Teachers|Streets of Fire|Weird Science|Less Than Zero|Some Kind of Wonderful|Sixteen Candles|Risky Business|American Gigolo|Times Square|The Warriors"""
+
+
+def elokuvanimet():
+    ulos = []
+    for x in lista(MUSIKAALIELOKUVAT) + lista(MUUT) + lista(LISAELOKUVAT):
+        t = re.sub(r"\s*\([^)]*\)$", "", x)
+        t = re.sub(r"(?i)( original soundtrack( album)?|: the album|: the original.*| the album)$", "", t).strip()
+        if t not in ulos:
+            ulos.append(t)
+    return ulos
+
+
+def mb_soundtrackit():
+    """Elokuva -> raidat. Vain "Various Artists" -kokoelmat (laulut, ei taustamusiikki)."""
+    ulos = {}
+    for f in elokuvanimet():
+        d = mb("release", query='release:"%s" AND secondarytype:soundtrack AND status:official' % f.replace('"', ''), limit=60)
+        if not d:
+            continue
+        c = [r for r in d["releases"] if r["artist-credit"][0]["name"] == "Various Artists"
+             and avain(r["title"]).startswith(avain(f)) and 6 <= r.get("track-count", 0) <= 70]
+        if not c:
+            continue
+        c.sort(key=lambda r: (avain(r["title"]) != avain(f), -min(r["track-count"], 45)))
+        e = mb("release/" + c[0]["id"], inc="recordings+artist-credits")
+        if e:
+            ulos[f] = [t["title"] for m in e["media"] for t in m.get("tracks", [])]
+    return ulos
+
+
+# Suomenkieliset Disney-levyt MusicBrainzissa.
+SUOMILEVYT = """e3531386-3ed0-4eb6-b712-4e9eb7f73598 68b063f7-f708-4f88-b5ad-e670c538ce27
+99c77513-5789-4598-b476-3cc77773079c 5f36f27b-6984-4d00-9732-7ac8308d72a5 8e7a06a4-bef4-4455-9872-73688cc2d741
+1bec0e9c-3979-4401-bd71-f1d61180da52 d01fd688-a5f3-4726-b824-c9feaf0dd4f1 a5e96ace-1614-4856-8e09-0722efd96cf8""".split()
+
+# Suomenkielinen raita -> alkuperäisen laulun nimi (levyjen raitajärjestyksestä).
+SUOMI_DISNEY = """Elämän tie=Circle of Life|Elämän tie/Nants’ Ingonyama=Circle of Life|
+Kunhan kruunun saan kuninkaan=I Just Can't Wait to Be King|Vallan saan=Be Prepared|
+Tunnetko tään rakkauden=Can You Feel the Love Tonight|Viidakossa nukkuu Jellona=The Lion Sleeps Tonight|
+Aamuraportti=The Morning Report|Arabian yöt=Arabian Nights|Askelta edellä=One Jump Ahead|
+Ei kaveria parempaa=Friend Like Me|Prinssi Ali=Prince Ali|Se on kuin yö=A Whole New World|
+Hiljaa=Speechless|Perhe Madrigal=The Family Madrigal|Mä yksin ootan ihmettä=Waiting on a Miracle|
+Paine=Surface Pressure|Me ei mainita Brunoo=We Don't Talk About Bruno|Näin uutta mä teen=What Else Can I Do?|
+Jokainen=All of You|Kaksi maailmaa=Two Worlds|Sä oot sielussain=You'll Be in My Heart|Aikamies=Son of Man|
+Leirin hajoitus=Trashin' the Camp|Sano pois=Strangers Like Me|Hän on kulkuri=He's a Tramp|
+Ain laulaen työtäs tee=Whistle While You Work|Hei hei Mikki-Hiiri=Mickey Mouse March|Nallemme Puh=Winnie the Pooh|
+Silloin vain sä vislaat=Give a Little Whistle|Olla huoleton=The Bare Necessities|Chim chim sheree=Chim Chim Cher-ee|
+Ken nyt sutta pelkäisi=Who's Afraid of the Big Bad Wolf|Kissalaulu=The Siamese Cat Song|
+Thomas O’Malley katti=Thomas O'Malley Cat|Pennillä linnunsiemeniä=Feed the Birds|
+Sade huhtikuinen=Little April Shower|Balladi Robin Hoodista=Oo-De-Lally|Taakse jää=Let It Go|
+Meren alla=Under the Sea|Uusi maailma=A Whole New World|Rakennetaanko lumiukko=Do You Want to Build a Snowman?"""
+
+# Näillä levyillä jokainen suomenkielinen raita on laulu (muilla mukana myös taustamusiikkia).
+VAIN_LAULUJA = {"68b063f7-f708-4f88-b5ad-e670c538ce27": 7, "a5e96ace-1614-4856-8e09-0722efd96cf8": 40}
+
+
+def suomenkieliset(rivit_lista):
+    """Lisää suomenkieliset nimet aliaksiksi; laululevyn muut nimet omiksi riveiksi."""
+    rivi = {avain(r["n"]): r for r in rivit_lista}
+    parit = dict(p.split("=") for p in lista(SUOMI_DISNEY))
+    ehdokkaat = [(a, b) for a, b in parit.items()]
+    for rid in SUOMILEVYT:
+        d = mb("release/" + rid, inc="recordings+artist-credits+recording-level-rels+work-rels")
+        if not d:
+            continue
+        for m in d["media"]:
+            for i, t in enumerate(m.get("tracks", [])):
+                n = re.sub(r"\s*\((2019|[Rr]epr?iisi[^)]*|reprise|finaali|Finale|end title|full|instrumental|\d)\)", "", t["title"]).strip()
+                teos = [x["work"]["title"] for x in t["recording"].get("relations", []) if "work" in x]
+                if teos and avain(teos[0]) in rivi and avain(n) != avain(teos[0]):
+                    ehdokkaat.append((n, teos[0]))
+                elif rid in VAIN_LAULUJA and i < VAIN_LAULUJA[rid] and n not in parit and avain(n) not in rivi:
+                    r = {"n": n, "s": 1.5, "t": ["disney"]}
+                    rivi[avain(n)] = r
+                    rivit_lista.append(r)
+    osui = 0
+    for fi, en in ehdokkaat:
+        r = rivi.get(avain(en))
+        if not r:
+            r = rivi.get(avain(fi))
+            if not r:
+                r = {"n": fi, "s": 3, "t": ["disney"]}
+                rivi[avain(fi)] = r
+                rivit_lista.append(r)
+            continue
+        if avain(fi) != avain(r["n"]) and fi not in r.get("a", []):
+            r.setdefault("a", []).append(fi)
+            osui += 1
+        # Sama laulu ei saa jäädä lisäksi omaksi rivikseen.
+        o = rivi.get(avain(fi))
+        if o and o is not r and o in rivit_lista:
+            rivit_lista.remove(o)
+            rivi[avain(fi)] = r
+    print("suomenkielisiä aliaksia", osui)
+    rivit_lista.sort(key=lambda x: -x["s"])
+    return rivit_lista
+
+
+# ---------------------------------------------------------------- James Bond
+
+# Artikkelin osioista mainitut laulut (tunnuskappaleet ensin, suosiojärjestys käsin).
+BOND = """Skyfall|Goldfinger|GoldenEye|Live and Let Die|Die Another Day|A View to a Kill|No Time to Die|
+Nobody Does It Better|Writing's on the Wall|You Only Live Twice|Diamonds Are Forever|Tomorrow Never Dies|
+You Know My Name|The World Is Not Enough|James Bond Theme|From Russia with Love|For Your Eyes Only|Licence to Kill|
+Thunderball|The Living Daylights|Another Way to Die|We Have All the Time in the World|All Time High|Moonraker|
+The Man with the Golden Gun|On Her Majesty's Secret Service|The Look of Love|Never Say Never Again|Casino Royale|
+Surrender|Under the Mango Tree|If You Asked Me To|The Experience of Love|London Calling|Mr. Kiss Kiss Bang Bang|
+California Girls|Jump Up!|Jamaican Rock|Three Blind Mice|Kingston Calypso|Do You Know How Christmas Trees Are Grown?|
+Make It Last All Night|Where Has Everybody Gone?|If There Was a Man|Wedding Party|Dirty Love|Only Myself to Blame|
+Sweetest Coma Again|Une Chanson d'Amour|Dream on James, You're Winning|Spectre|Man of War|The Juvenile|
+Tomorrow Never Lies|Run James Run|Stand By Your Man|Boom Boom"""
+BOND_ALIAKSET = {"Nobody Does It Better": ["The Spy Who Loved Me"], "All Time High": ["Octopussy"],
+                 "You Know My Name": ["Casino Royale"], "Another Way to Die": ["Quantum of Solace"],
+                 "Writing's on the Wall": ["Writings on the Wall", "Spectre"], "Licence to Kill": ["License to Kill"],
+                 "GoldenEye": ["Golden Eye"], "We Have All the Time in the World": ["All the Time in the World"],
+                 "A View to a Kill": ["View to a Kill"], "James Bond Theme": ["James Bond tunnari", "007 Theme"]}
+
+
+def bond_rivit():
+    t = raaka("James Bond music") or ""
+    teksti = avain(puhdas(t[:t.find("==Video games==")]))
+    ulos = []
+    for i, n in enumerate(lista(BOND)):
+        if avain(n) not in teksti:
+            print("Bond: ei artikkelissa", n)
+            continue
+        r = {"n": n, "s": round(3000 / (i + 2), 1), "t": ["bond"]}
+        # "You Know My Name" -lisänimet eivät saa törmätä toisiin lauluihin.
+        al = [a for a in BOND_ALIAKSET.get(n, []) if avain(a) not in {avain(x) for x in lista(BOND)}]
+        if al:
+            r["a"] = al
+        ulos.append(r)
+    return ulos
+
+
+# Elokuvabiisien kärki edellisen lisäksi (suomalainen pelaaja, tärkein ensin).
+KARKI_LISA = """Goldfinger|Live and Let Die|Don't Stop Me Now|Bohemian Rhapsody|Kiss Me|Iris|Stand by Me|
+Twist and Shout|Johnny B. Goode|Bad Boys|Twisted Nerve|Son of a Preacher Man|You Never Can Tell|Old Time Rock and Roll|
+Everybody Needs Somebody to Love|I'm a Believer|Accidentally in Love|Can't Stop the Feeling!|Don't Stop Believin'|
+Come and Get Your Love|Immigrant Song|Sweet Dreams|Kung Fu Fighting|Where Is My Mind?|Born Slippy|Lust for Life|
+Bellbottoms|Raindrops Keep Fallin' on My Head|Moon River|As Time Goes By|What a Wonderful World|
+Love Is All Around|Nothing's Gonna Stop Us Now|Call Me|Maniac|Xanadu|Hopelessly Devoted to You|A Star Is Born|
+Always Remember Us This Way|City of Stars|Never Enough|Rewrite the Stars|Just Sing|Breaking Free|Cups|Everything Is Awesome|
+Uptown Funk|Heroes|Kiss from a Rose|Crazy for You|Young and Beautiful|Toxic|Decode|A Thousand Years|
+Love Me like You Do|Earned It|Sunflower|Men in Black|Wild Wild West|I Believe I Can Fly|Space Jam"""
+
+
+def pisteyta_elokuva(rivit, tiedot):
+    """Kärki 3000/(sija+2); muut sen alle sitelinks-, katalogi- ja lähdemäärän mukaan."""
+    karki = []
+    for x in lista(KARKI["elokuva"]) + lista(KARKI_LISA):
+        if avain(x) in rivit and avain(x) not in karki:
+            karki.append(avain(x))
+    kat = {}
+    for b in json.load(open(os.path.join(HAK, "..", "..", "..", "katalogi.json"))):
+        k = avain(b["title"])
+        kat[k] = min(kat.get(k, 9), b.get("tier", 3))
+    lista_ = tee_rivit(rivit, tiedot, KARKI["elokuva"], "elokuva")
+    pohja = 3000 / (len(karki) + 2)
+    for r in lista_:
+        k = avain(r["n"])
+        if k in karki:
+            r["s"] = round(3000 / (karki.index(k) + 2), 1)
+        else:
+            sl = min((r["s"] - 1) / 3, 80) / 80 if r["s"] < 500 else .5
+            x = .45 * sl + {1: .4, 2: .25, 3: .12}.get(kat.get(k), 0) + .01 * min(len(rivit[k]["lahde"]), 8)
+            r["s"] = round(max(x, .005) * pohja, 2)
+    return sorted(lista_, key=lambda x: -x["s"])
+
+
 def main():
     listat, kysymykset = {}, []
 
@@ -385,7 +584,8 @@ def main():
         json.dump({"aihe": "elokuvalaulut",
                    "lahteet": ["Wikidata SPARQL (sitelinks, suomenkieliset nimet)",
                                "en.wikipedia: elokuva- ja soundtrack-artikkelit (%d sivua)" % len(LAHTEET),
-                               "en.wikipedia: Academy Award for Best Original Song"],
+                               "en.wikipedia: Academy Award for Best Original Song", "en.wikipedia: James Bond music",
+                               "MusicBrainz: soundtrack-julkaisut ja suomenkieliset Disney-levyt"],
                    "listat": listat, "kysymykset": kysymykset},
                   open(ULOS, "w"), ensure_ascii=False, indent=1)
 
@@ -400,18 +600,35 @@ def main():
     disney = keraa(lista(DISNEY), soundtrackin_kappaleet)
     lisaa("laulut-elo-disney", disney, KARKI["disney"], "disney",
           "laulut-elo-disney", "Nimeä laulu Disney- tai Pixar-elokuvasta")
+    listat["laulut-elo-disney"] = suomenkieliset(listat["laulut-elo-disney"])
+    tallenna()
     musikaali = keraa(lista(MUSIKAALIT), musikaalin_kappaleet)
     lisaa("laulut-elo-musikaali", musikaali, KARKI["musikaali"], "musikaali",
           "laulut-elo-musikaali", "Nimeä musikaalin laulu")
+
+    listat["laulut-elo-bond"] = bond_rivit()
+    kysymykset.append({"id": "laulut-elo-bond", "k": "Nimeä James Bond -elokuvassa kuultu laulu",
+                       "l": "laulut-elo-bond", "p": "tapahtumat"})
+    tallenna()
+
     elo = keraa(lista(MUSIKAALIELOKUVAT) + lista(MUUT), soundtrackin_kappaleet)
     os_ = keraa(["Oscar"], lambda _: oscarit())
-    for lahde in (os_, disney):
+    levyt = mb_soundtrackit()
+    print("MusicBrainz-soundtrackeja", len(levyt))
+    mbr = keraa(list(levyt), lambda f: levyt[f])
+    bond = keraa(["Bond"], lambda _: [r["n"] for r in listat["laulut-elo-bond"]])
+    for lahde in (os_, disney, mbr, bond):
         for k, r in lahde.items():
             e = elo.setdefault(k, {"n": r["n"], "linkit": set(), "lahde": set()})
             e["linkit"] |= r["linkit"]
             e["lahde"] |= r["lahde"]
-    lisaa("laulut-elo-biisit", elo, KARKI["elokuva"], "elokuva",
-          "laulut-elo-biisi", "Nimeä biisi, joka on tuttu elokuvasta")
+    tiedot = wd_tiedot(list(elo.values()))
+    listat["laulut-elo-biisit"] = suomenkieliset(pisteyta_elokuva(elo, tiedot))
+    kysymykset.append({"id": "laulut-elo-biisi", "k": "Nimeä biisi, joka on tuttu elokuvasta",
+                       "l": "laulut-elo-biisit", "p": "tapahtumat", "vajaa": True})
+    tallenna()
+    print("elo", len(listat["laulut-elo-biisit"]), "bond", len(listat["laulut-elo-bond"]))
+    print("kärjestä puuttuu:", [x for x in lista(KARKI["elokuva"]) + lista(KARKI_LISA) if avain(x) not in elo])
 
 
 main()

@@ -32,11 +32,12 @@ vaita("kysymyksen tiedoissa lista, alfa ja z", kaikki.every((k) => (fs.existsSyn
 const listat = [...new Set(kaikki.map((k) => k.l))];
 const tiedostot = new Map();
 for (const l of listat) {
-  if (jaetut.includes(l)) for (const f of fs.readdirSync(`${HAK}/${l}`)) tiedostot.set(`${l}/${f}`, lue(`${l}/${f}`));
+  if (jaetut[l]) for (const f of fs.readdirSync(`${HAK}/${l}`)) tiedostot.set(`${l}/${f}`, lue(`${l}/${f}`));
   else tiedostot.set(`${l}.json`, lue(`${l}.json`));
 }
-vaita("palan nimi vastaa aliasta", [...tiedostot].filter(([polku]) => polku.includes("/"))
-  .every(([polku, rivit]) => rivit.every((r) => polku.endsWith(`/${H.pala(r[0])}.json`))));
+vaita("alias on siinä tiedostossa, josta palvelin sitä etsii", [...tiedostot].filter(([polku]) => polku.includes("/"))
+  .every(([polku, rivit]) => rivit.every((r) => H.listaTiedosto(polku.split("/")[0], jaetut, r[0]) === polku)));
+vaita("alias on valmiiksi vertailumuodossa", [...tiedostot.values()].every((rivit) => rivit.every((r) => H.normalize(r[0]) === r[0])));
 vaita("vastausten tunnisteet kelvollisia", [...tiedostot.values()].every((rivit) => rivit.every((r) => VAST.test(r[1]))));
 const nimiId = new Map();
 let ristiriita = 0;
@@ -47,13 +48,13 @@ for (const [polku, rivit] of tiedostot) for (const r of rivit) {
 }
 vaita("sama tunniste on aina sama vastaus", ristiriita === 0, `${ristiriita}`);
 const suurin = Math.max(...[...tiedostot.values()].map((r) => r.length));
-vaita("tiedostot pieniä (alle 6000 riviä)", suurin < 6000, `${suurin}`);
+vaita("tiedostot pieniä (alle 9000 riviä)", suurin < 9000, `${suurin}`);
 const tiedostoja = fs.readdirSync(HAK, { recursive: true }).length;
 vaita("tiedostoja Workerin rajan alla", tiedostoja < 19000, `${tiedostoja}`);
 
 const tunnista = (k, teksti) => {
   const n = H.normalize(teksti).replace(/^the /, "");
-  const rivit = tiedostot.get(H.listaTiedosto(k.l, jaetut, n));
+  const rivit = H.palanRivit(tiedostot.get(H.listaTiedosto(k.l, jaetut, n)) || [], k.l, jaetut, n);
   return rivit ? H.tunnista(rivit, teksti, k.e) : null;
 };
 const K = Object.fromEntries(kaikki.map((k) => [k.id, k]));

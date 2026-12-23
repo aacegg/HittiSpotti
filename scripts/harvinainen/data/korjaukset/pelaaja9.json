@@ -1,0 +1,1677 @@
+{
+"lisaa": {
+"arki-radiot": [
+{
+"n": "Sandels",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Rondo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Radio Rex",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Radio Kajaus",
+"a": [
+"kajaus"
+],
+"sijalle": 60
+}
+],
+"arki-soitinmerkit": [
+{
+"n": "Shure",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Vic Firth",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Gewa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Stentor",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "F-Musiikki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Dunlop",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Arturia",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pioneer DJ",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Technics",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Lee Oskar",
+"a": [],
+"sijalle": 60
+}
+],
+"arki-kitaramerkit": [
+{
+"n": "Sterling",
+"a": [
+"sterling by music man"
+],
+"sijalle": 60
+},
+{
+"n": "EVH",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "FGN",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Versoul",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Strandberg",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Crafter",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Cordoba",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Alhambra",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sire",
+"a": [],
+"sijalle": 60
+}
+],
+"arki-audiomerkit": [
+{
+"n": "Penaudio",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Aiwa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sharp",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Grundig",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Salora",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Jays",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Urbanears",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Grado",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Adam Audio",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "RCF",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "QSC",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "SteelSeries",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "HyperX",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Nokia",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Google",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Amazon",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sudio",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Happy Plugs",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Defunc",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sandberg",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Trust",
+"a": [],
+"sijalle": 60
+}
+],
+"arki-musiikkielokuvat": [
+{
+"n": "Spinal Tap",
+"a": [
+"this is spinal tap"
+],
+"sijalle": 60
+},
+{
+"n": "Rokkikoulu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Kulkurin valssi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Tie pohjoiseen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Olavi Virta",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Vares",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Nousukausi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Leijat Helsingin yllä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Napapiirin sankarit",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Popstar",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Wild Rose",
+"a": [],
+"sijalle": 60
+}
+],
+"arki-musikaalielokuvat": [
+{
+"n": "Pieni kauhukauppa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Rokka",
+"a": [],
+"sijalle": 60
+}
+],
+"arki-artistielokuvat": [
+{
+"n": "Notorious",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Whitney",
+"a": [
+"whitney can i be me"
+],
+"sijalle": 60
+},
+{
+"n": "Cadillac Records",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Great Balls of Fire",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Get On Up",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "I Saw the Light",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "All Eyez on Me",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Nina",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "England Is Mine",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Weird",
+"a": [
+"weird al"
+],
+"sijalle": 60
+},
+{
+"n": "Kirka",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Irwin Goodman",
+"a": [
+"rentun ruusu"
+],
+"sijalle": 60
+},
+{
+"n": "Spice World",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "A Hard Day's Night",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Help!",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sielun veljet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Some Kind of Monster",
+"a": [],
+"sijalle": 60
+}
+],
+"arki-tanssielokuvat": [
+{
+"n": "Dance Academy",
+"a": [
+"The Movie: dance academy"
+],
+"sijalle": 60
+},
+{
+"n": "Musta joutsen",
+"a": [
+"black swan"
+],
+"sijalle": 60
+},
+{
+"n": "Stomp the Yard",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Make Your Move",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "West Side Story",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Hairspray",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Staying Alive",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Breakin'",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Havana Nights",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Singin' in the Rain",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "White Nights",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "The Tango Lesson",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Mad Hot Ballroom",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Suspiria",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Urban Cowboy",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Xanadu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Work It",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Another Cinderella Story",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Coyote Ugly",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Burlesque",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Battle of the Year",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Born to Dance",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Cuban Fury",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Step Up 2",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Step Up All In",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "The Greatest Showman",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Chicago",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "High School Musical",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Bring It On",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Step Up 3D",
+"a": [],
+"sijalle": 60
+}
+],
+"arki-tvohjelmat": [
+{
+"n": "Iltatähti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Aikamme lauluja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Hurjan hyvä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Love Me Do",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Fame Factory",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Haluatko tähdeksi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Levyautomaatti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sävellahja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Toivekonsertti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Nuorten sävellahja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Hitparade",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "MTV",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "The Voice Senior",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Tähtitehdas",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Allsång på Skansen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "The Four",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Suomi laulaa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sointu",
+"a": [],
+"sijalle": 60
+}
+],
+"arki-musiikkipelit": [
+{
+"n": "Buzz",
+"a": [
+"buzz the music quiz"
+],
+"sijalle": 60
+},
+{
+"n": "SingStar Suomihitit",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Theatrhythm",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Hatsune Miku",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Robeats",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Hitster",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "HittiSpotti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Heardle",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Bändle",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Lumines",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Electronauts",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Audica",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Ragnarock",
+"a": [],
+"sijalle": 60
+}
+],
+"arki-sovellukset": [
+{
+"n": "GuitarTuna",
+"a": [
+"guitar tuna"
+],
+"sijalle": 60
+},
+{
+"n": "Audible",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Karafun",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "VLC",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Ultimate Guitar",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Flowkey",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Radioplayer",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Radio.fi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Last.fm",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Discogs",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Songkick",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "BandLab",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Cubase",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Logic Pro",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pro Tools",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Soundcorset",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Storytel",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Jamendo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Beatport",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Resso",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sonos",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Plex",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Poweramp",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Musicolet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Suno",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Udio",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Moises",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Chordify",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Songsterr",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Perfect Piano",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "StarMaker",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "WeSing",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Discord",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Metronomi",
+"a": [
+"metronome"
+],
+"sijalle": 60
+}
+],
+"kisat-ammatti": [
+{
+"n": "kuvaaja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ohjaaja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "järjestysmies",
+"a": [
+"järjestyksenvalvoja",
+"portsari"
+],
+"sijalle": 60
+},
+{
+"n": "festarijärjestäjä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ohjelmatoimittaja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "levyttäjä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "bändin kuski",
+"a": [
+"keikkabussin kuski",
+"kuljettaja"
+],
+"sijalle": 60
+},
+{
+"n": "markkinoija",
+"a": [
+"markkinointi"
+],
+"sijalle": 60
+},
+{
+"n": "tiedottaja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "nuottien tekijä",
+"a": [
+"nuotintaja"
+],
+"sijalle": 60
+},
+{
+"n": "artistin avustaja",
+"a": [
+"assari",
+"avustaja"
+],
+"sijalle": 60
+}
+],
+"kisat-musiikkitermi": [
+{
+"n": "biitti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "nuottiavain",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tarttuva koukku",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sointukulku",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kokoaskel",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hiljenee",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kolmimuunteinen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "swing",
+"a": [],
+"sijalle": 60
+}
+],
+"kisat-musiikkilaite": [
+{
+"n": "kasettimankka",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "vastamelukuulokkeet",
+"a": [
+"vastakuulokkeet"
+],
+"sijalle": 60
+},
+{
+"n": "bluetooth-kuulokkeet",
+"a": [
+"langattomat kuulokkeet",
+"airpodit",
+"korvanapit"
+],
+"sijalle": 60
+},
+{
+"n": "dj pöytä",
+"a": [
+"levylautanen",
+"dj laitteet"
+],
+"sijalle": 60
+},
+{
+"n": "kuulolaite",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "iso kaiutin",
+"a": [
+"jbl",
+"sonos"
+],
+"sijalle": 60
+},
+{
+"n": "vanha levysoitin",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kannettava soitin",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "puhelimen kaiutin",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tietokoneen kaiuttimet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "nettiradio",
+"a": [
+"netti radio",
+"autossa radio"
+],
+"sijalle": 60
+}
+],
+"kisat-keikkakalusto": [
+{
+"n": "koskettimet",
+"a": [
+"syna"
+],
+"sijalle": 60
+},
+{
+"n": "sähkö",
+"a": [
+"sähköä",
+"virtaa"
+],
+"sijalle": 60
+},
+{
+"n": "auto",
+"a": [
+"pakettiauto"
+],
+"sijalle": 60
+},
+{
+"n": "vesi",
+"a": [
+"vettä"
+],
+"sijalle": 60
+},
+{
+"n": "esiintymisvaatteet",
+"a": [
+"keikkavaatteet",
+"oma bändipaita"
+],
+"sijalle": 60
+},
+{
+"n": "banderolli",
+"a": [
+"taustalakana"
+],
+"sijalle": 60
+},
+{
+"n": "jesari",
+"a": [
+"jesariteippi"
+],
+"sijalle": 60
+},
+{
+"n": "varakitara",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "paristot",
+"a": [
+"patterit"
+],
+"sijalle": 60
+},
+{
+"n": "lisäkaiuttimet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "vahvistinkaappi",
+"a": [
+"kaappi"
+],
+"sijalle": 60
+},
+{
+"n": "kitarapiuha",
+"a": [
+"kitaran kaapeli",
+"mikkijohto"
+],
+"sijalle": 60
+},
+{
+"n": "soittimet",
+"a": [
+"soitin",
+"instrumentit"
+],
+"sijalle": 60
+}
+],
+"kisat-festarit-asia": [
+{
+"n": "portsari",
+"a": [
+"poke",
+"järkkäri"
+],
+"sijalle": 60
+},
+{
+"n": "humalaiset",
+"a": [
+"kännisiä ihmisiä",
+"juopuneet",
+"kännisiä",
+"känniläiset"
+],
+"sijalle": 60
+},
+{
+"n": "pyrotekniikka",
+"a": [
+"tulishow"
+],
+"sijalle": 60
+},
+{
+"n": "kova musiikki",
+"a": [
+"musiikki"
+],
+"sijalle": 60
+},
+{
+"n": "crowdsurffaus",
+"a": [
+"crowd surfing"
+],
+"sijalle": 60
+},
+{
+"n": "fanipaita",
+"a": [
+"merch myynti",
+"merch",
+"oheistuotteet"
+],
+"sijalle": 60
+},
+{
+"n": "hyvä fiilis",
+"a": [
+"fiilis",
+"tunnelma"
+],
+"sijalle": 60
+},
+{
+"n": "ystäviä",
+"a": [
+"ystävät",
+"kaverit"
+],
+"sijalle": 60
+},
+{
+"n": "tungos",
+"a": [
+"väkijoukko",
+"ruuhka"
+],
+"sijalle": 60
+},
+{
+"n": "roskia",
+"a": [
+"roskat"
+],
+"sijalle": 60
+},
+{
+"n": "hattara",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "isot näytöt",
+"a": [
+"screenit"
+],
+"sijalle": 60
+},
+{
+"n": "lavasteet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tanssiminen",
+"a": [
+"tanssi"
+],
+"sijalle": 60
+},
+{
+"n": "laulaminen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "väsymys",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "rakkaus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "yhteisöllisyys",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kesä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sivulava",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pissakoppi",
+"a": [
+"pissapaikka",
+"kusipaikka"
+],
+"sijalle": 60
+},
+{
+"n": "pitkät jonot",
+"a": [
+"jonot"
+],
+"sijalle": 60
+},
+{
+"n": "kalliit juomat",
+"a": [
+"kalliit hinnat"
+],
+"sijalle": 60
+},
+{
+"n": "humppa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kukkaseppele",
+"a": [],
+"sijalle": 60
+}
+],
+"kisat-k-sana": [
+{
+"n": "kapakkalaulu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kitaransoitto",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kalimba",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kuultava",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kansanlaulu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Karjala",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "käsirummut",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kongat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kuulokuva",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kaseikko",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kulttuuritalo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "karnevaali",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "klaveeri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "koskettimisto",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "korkea c",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kuubalainen musiikki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Kalevala",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kitarasoolo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kappeliurut",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "keyboard",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kuuntelu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kerho",
+"a": [],
+"sijalle": 60
+}
+]
+},
+"alias": {
+"arki-radiot": {
+"SuomiRock": [
+"suomi rock"
+],
+"Yle Radio 1": [
+"yle ykkönen"
+],
+"HitMix": [
+"hit mix"
+],
+"Radio Nova": [
+"novaa",
+"radio novan"
+],
+"Yle Sámi Radio": [
+"yle sami",
+"sami radio"
+],
+"Yle Radio Suomi": [
+"radiosuomi"
+],
+"Metro Helsinki": [
+"retro fm"
+],
+"Groove FM": [
+"groovefm"
+],
+"Iskelmä": [
+"iskelmä radio"
+],
+"Radio Pooki": []
+},
+"arki-soitinmerkit": {
+"Fender": [
+"fenderin kitara"
+],
+"Yamaha": [
+"yamahan piano"
+],
+"Fazer": [
+"fazerin piano"
+],
+"Music Man": [
+"musicman"
+]
+},
+"arki-kitaramerkit": {
+"Fender": [
+"fenderi",
+"fender strat"
+],
+"Gibson": [
+"gibsonin",
+"gibson les paul",
+"les paul",
+"les pauli",
+"flying v",
+"sg"
+],
+"Aria": [
+"aria pro",
+"aria pro ii"
+]
+},
+"arki-audiomerkit": {
+"Sony": [
+"sonyn"
+],
+"Beats": [
+"beatsit"
+],
+"JBL": [
+"jbln"
+],
+"Bose": [
+"bosen kuulokkeet"
+],
+"Apple": [
+"airpodsit"
+]
+},
+"arki-musiikkielokuvat": {
+"Hysteria – The Def Leppard Story": [
+"hysteria"
+]
+},
+"arki-musikaalielokuvat": {
+"Jali ja suklaatehdas": [
+"willy wonka"
+]
+},
+"arki-artistielokuvat": {
+"Freddie Mercury - The Final Act": [
+"freddie mercury"
+],
+"Selena y Los Dinos": [
+"selena"
+],
+"Olavi Virta": []
+},
+"arki-tanssielokuvat": {
+"Flashdance": [
+"flash dance"
+],
+"Dirty Dancing": [
+"dirtydancing",
+"dirty dancing 2"
+],
+"Center Stage": [
+"center stage 2"
+]
+},
+"arki-tvohjelmat": {
+"Britain’s Got Talent": [
+"britain got talent"
+],
+"Euroviisut": [
+"eurovision",
+"euroviisu karsinta"
+],
+"Hittimittari": [
+"hittimittarit"
+],
+"Tartu mikkiin": [
+"tartu mikkiin suomi"
+],
+"Bumtsibum": []
+},
+"arki-musiikkipelit": {
+"Electroplankton": [
+"elektroplankton"
+],
+"Rock Band": [
+"rockband"
+],
+"Just Dance": [
+"justdance"
+],
+"Crypt of the NecroDancer": [
+"necrodancer"
+]
+},
+"arki-sovellukset": {
+"Spotify": [
+"spoti",
+"spotifyi",
+"spotify premium"
+],
+"Apple Music": [
+"apple musiikki"
+],
+"Youtube Music": [
+"youtubemusic",
+"youtube musiikki"
+]
+},
+"kisat-ammatti": {
+"roudari": [
+"lava mies",
+"lavamies",
+"lavamestari"
+],
+"kiertuemanageri": [
+"tour manageri",
+"tour manager"
+]
+},
+"kisat-musiikkitermi": {
+"bassolinja": [
+"basso linja"
+]
+},
+"kisat-musiikkilaite": {
+"CD-soitin": [
+"md soitin"
+],
+"autoradio": [
+"auton radio",
+"auton stereot"
+],
+"älykaiutin": [
+"googlen kaiutin"
+]
+},
+"kisat-keikkakalusto": {
+"plektra": [
+"pleku"
+],
+"kielet": [
+"kitaran kielet",
+"varakielet"
+],
+"efektipedaali": [
+"efektipedaalit"
+],
+"monitorit": [
+"lavamonitorit"
+],
+"lautaset": [
+"symbaalit",
+"pellit"
+],
+"kitaralaukku": [
+"flightcase",
+"laukku"
+]
+},
+"kisat-festarit-asia": {
+"bändi": [
+"bändit",
+"esiintyjät",
+"artistit"
+],
+"teltta": [
+"telttoja"
+],
+"ruokakoju": [
+"ruokaa",
+"ruoka"
+]
+},
+"kisat-k-sana": {
+"konserttitalo": [
+"konserttisali"
+]
+}
+}
+}

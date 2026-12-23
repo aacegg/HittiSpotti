@@ -42,7 +42,24 @@
   "nimet-hyvasti": "Nimeä biisi, jonka nimessä sanotaan hyvästi tai heippa",
   "nimet-tervehdys": "Nimeä biisi, jonka nimessä tervehditään (esim. hei)",
   "euroviisut-voittaja": "Nimeä artisti, joka on voittanut Euroviisut",
-  "hitit-usa-listaykkonen": "Nimeä biisi, joka on ollut Yhdysvaltain listaykkönen"
+  "hitit-usa-listaykkonen": "Nimeä biisi, joka on ollut Yhdysvaltain listaykkönen",
+  "uudet-fi-kaksi-sanaa": "Nimeä suomalainen biisi, jonka nimessä on kaksi sanaa",
+  "uudet-ulk-kaksi-sanaa": "Nimeä ulkomainen biisi, jonka nimessä on kaksi sanaa",
+  "uudet-fi-biisi-ennen-1970": "Nimeä suomalainen biisi ajalta ennen 1970-lukua",
+  "uudet-ulk-biisi-ennen-1970": "Nimeä ulkomainen biisi ajalta ennen 1970-lukua",
+  "uudet-artisti-1980": "Nimeä ulkomainen 1980-luvun artisti tai yhtye",
+  "uudet-artisti-1990": "Nimeä ulkomainen 1990-luvun artisti tai yhtye",
+  "uudet-artisti-2000": "Nimeä ulkomainen 2000-luvun artisti tai yhtye",
+  "uudet-artisti-2010": "Nimeä ulkomainen 2010-luvun artisti tai yhtye",
+  "uudet-artisti-titteli": "Nimeä artisti, jonka nimessä on titteli (esim. Lady)",
+  "uudet-artisti-lyhenne": "Nimeä artisti tai yhtye, jonka nimi on lyhenne",
+  "uudet-etunimi-antti": "Nimeä suomalainen muusikko, jonka etunimi on Antti",
+  "uudet-etunimi-jari-jani": "Nimeä suomalainen muusikko, jonka etunimi on Jari tai Jani",
+  "uudet-etunimi-matti-mikko": "Nimeä suomalainen muusikko, jonka etunimi on Matti tai Mikko",
+  "uudet-etunimi-anna-anne": "Nimeä suomalainen laulaja, jonka etunimi on Anna, Anne tai Anni",
+  "uudet-etunimi-juha-jukka": "Nimeä suomalainen muusikko, jonka etunimi on Juha tai Jukka",
+  "uudet-laulaja-piano": "Nimeä laulaja, joka soittaa myös pianoa",
+  "uudet-laulukisa": "Nimeä suomalainen laulaja, joka on ollut laulukilpailussa"
  },
  "lisaa": {
   "laulut-joulu": [
@@ -196,7 +213,12 @@
   "suomalainen-rumpali",
   "suomalaiset-alku-v",
   "suomi-yhtye-alku-j",
-  "ulkom-kpop-biisi"
+  "ulkom-kpop-biisi",
+  "uudet-biisi-italia",
+  "uudet-biisi-ranska",
+  "uudet-fi-biisi-2024",
+  "uudet-ulk-biisi-2024",
+  "uudet-yhtye-loppuu-s"
  ],
  "suosio": {
   "tyylit-artistit-hiphop": {

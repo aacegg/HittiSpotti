@@ -123,6 +123,7 @@ const SAMAT = [
   ["biisin nimessä", (k) => /^nimet-/.test(k.id) || /biisin nimessä$/.test(k.k)],
   ["suomalainen artisti", (k) => /^Nimeä .*(suomalai|helsinkiläi|tamperelai|turkulai|oululai|lahtelai|porilai|kuopiolai|lappilai|savolai|karjalai|pohjanmaa).*(artisti|yhtye|bändi|laulaja|duo)/i.test(k.k) && !/biisi|albumi/.test(k.k)],
   ["soitin", (k) => /soitin|soitti|soittime/.test(k.k)],
+  ["sanakysymys", (k) => /^sanat2?-/.test(k.id)],
   ["joulu", (k) => /joulu/i.test(k.k)],
   ["festarit", (k) => /festar|festivaal/i.test(k.k)],
   ["musiikkityyli", (k) => /tyyli|alalaji/i.test(k.k)],

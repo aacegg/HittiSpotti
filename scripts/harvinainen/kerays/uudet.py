@@ -87,8 +87,20 @@ for d, lista in ((fi, "perinne-biisit-fi"), (ulk, "perinne-biisit-ulk")):
     for r in perinne[lista]:
         lisaa(d, r["n"], r.get("a", []), r["s"])
 suomiartistit = {tiivis(r["n"]) for r in lue("suomi")["suomi-artistit"]}
+maaulk = {tiivis(r["n"]) for r in lue("maat")["maat-artistit"] if "ulk" in r["t"]} - suomiartistit
+
+
+def puoli_kat(b):
+    osat = [tiivis(x) for x in [b["artist"]] + re.split(r",|&| feat\.? | ft\.? | x ", b["artist"])]
+    if any(o in suomiartistit for o in osat):
+        return fi
+    return ulk if any(o in maaulk for o in osat) else None
+
+
 for b in katalogi:
-    lisaa(fi if tiivis(b["artist"]) in suomiartistit else ulk, b["title"], [], {1: 200, 2: 60}.get(b["tier"], 20), False)
+    d = puoli_kat(b)
+    if d is not None:
+        lisaa(d, b["title"], [], {1: 200, 2: 60}.get(b["tier"], 20), False)
 for r in lue("hitit")["hitit-biisit"]:
     lisaa(fi if "suomi" in r.get("t", []) else ulk, r["n"], r.get("a", []), 20, False)
 for lid, rr in lue("ulkom").items():
@@ -96,7 +108,9 @@ for lid, rr in lue("ulkom").items():
         for r in rr:
             if nrm(r["n"]) not in fi:
                 lisaa(ulk, r["n"], r.get("a", []), min(r["s"] / 100, 15), False)
-
+for k in list(ulk):
+    if k in fi and re.search("[äöÄÖ]", ulk[k][0]):
+        del ulk[k]
 
 # ---- alkukirjain
 KIRJAIMET = "skmtphal"
@@ -133,6 +147,12 @@ for b in katalogi:
         if nrm(b["title"]) in d and b.get("year"):
             k = nrm(b["title"])
             vuodet[puoli][k] = min(b["year"], vuodet[puoli].get(k, 9999))
+kaikkiv = {"suomi": defaultdict(list), "ulko": defaultdict(list)}
+for puoli in kaikkiv:
+    for a, ss in bv[puoli].items():
+        for t, y in ss.items():
+            kaikkiv[puoli][t].append(y[0])
+mediaani = {p: {t: sorted(v)[(len(v) - 1) // 2] for t, v in d.items()} for p, d in kaikkiv.items()}
 katv = {"suomi": {}, "ulko": {}}
 for b in katalogi:
     if b.get("year"):
@@ -184,7 +204,14 @@ for puoli, d, sana, tunnus in (("suomi", fi, "suomalainen", "fi"), ("ulko", ulk,
             paino = v[2] * (100 if ky else 1) * (3 if h else 1)
             vanha_p = uudet.get(k, (0, 0, 0))[2]
             uudet[k] = (v[0], v[1], max(paino, vanha_p), [])
-        if ((y and y < 1970) or (h is not None and h < 1970) or (ky and ky < 1970)) and not (ky and ky >= 1970):
+        m = mediaani[puoli].get(k) or mediaani[puoli].get(nrm(v[0].replace("'", "").replace("’", "")))
+        if h is not None:
+            vanha = h < 1970
+        elif ky:
+            vanha = ky < 1970
+        else:
+            vanha = bool(m and m < 1970)
+        if vanha:
             paino = v[2] * (20 if ky else 3 if h else 1)
             vanhat.append((v[0], v[1], paino, []))
     listat[f"uudet-tuore-{tunnus}"] = rivit(list(uudet.values()))
@@ -194,6 +221,18 @@ for puoli, d, sana, tunnus in (("suomi", fi, "suomalainen", "fi"), ("ulko", ulk,
         for n in ("Satumaa", "Säkkijärven polkka", "Kulkurin valssi", "Kotkan ruusu"):
             if not any(nrm(x[0]) == nrm(n) for x in vanhat):
                 vanhat.append((n, set(), 2000, []))
+    if puoli == "ulko":
+        klassikot = ("Yesterday;Hey Jude;(I Can't Get No) Satisfaction;Jailhouse Rock;My Way;What a Wonderful World;Rock Around the Clock;"
+                     "Help!;Love Me Tender;Can't Help Falling In Love;Twist and Shout;Delilah;Respect;Johnny B. Goode;I Want to Hold Your Hand;"
+                     "Stand by Me;White Christmas;Paint It, Black;Good Vibrations;It's Now or Never;Suspicious Minds;Here Comes the Sun;"
+                     "Sweet Caroline;Yellow Submarine;Blue Suede Shoes;Hound Dog").split(";")
+        for i, n in enumerate(klassikot):
+            vanha_r = [x for x in vanhat if nrm(x[0]) == nrm(n)]
+            aliakset = set(vanha_r[0][1]) if vanha_r else set()
+            if "Satisfaction" in n:
+                aliakset.add("Satisfaction")
+            vanhat = [x for x in vanhat if nrm(x[0]) != nrm(n)]
+            vanhat.append((n, aliakset, 10 ** 7 - i, []))
     listat[f"uudet-vanha-{tunnus}"] = rivit(vanhat)
     kysy(f"{tunnus}-biisi-ennen-1970", f"Nimeä {sana} biisi, joka on julkaistu ennen vuotta 1970",
          f"uudet-vanha-{tunnus}", "biisit", vajaa=True)
@@ -215,6 +254,16 @@ for a, s in bv["ulko"].items():
 for b in katalogi:
     if b.get("year") and tiivis(b["artist"]) not in bv_avaimet:
         dek[tiivis(b["artist"])][b["year"] // 10 * 10] += 1
+KASIN_DEK = {
+    1980: "Michael Jackson;Madonna;Queen;Modern Talking;a-ha;Europe;Bon Jovi;Prince;Whitney Houston;Roxette;Wham!;"
+          "Cyndi Lauper;Duran Duran;Depeche Mode;U2;Phil Collins;Tina Turner;Guns N' Roses;Bryan Adams;AC/DC;Scorpions;Toto;Kiss",
+    1990: "Spice Girls;Backstreet Boys;Nirvana;Britney Spears;Aqua;Ace of Base;Eminem;Oasis;Céline Dion;Mariah Carey;Scooter;"
+          "Dr. Alban;Haddaway;2 Unlimited;Green Day;Metallica;Robbie Williams;Take That;NSYNC;Shania Twain;Ricky Martin",
+    2000: "Eminem;Rihanna;Britney Spears;Beyoncé;Lady Gaga;Linkin Park;Coldplay;Shakira;Avril Lavigne;Black Eyed Peas;Katy Perry;"
+          "Amy Winehouse;Justin Timberlake;Pink;Nickelback;Evanescence;50 Cent;Christina Aguilera;Green Day;Kanye West",
+    2010: "Ed Sheeran;Justin Bieber;Taylor Swift;Adele;Bruno Mars;Ariana Grande;The Weeknd;Avicii;One Direction;Billie Eilish;"
+          "Dua Lipa;Sia;Drake;Imagine Dragons;David Guetta;Pitbull;Lorde;Miley Cyrus;Selena Gomez;Alan Walker",
+}
 for v in (1980, 1990, 2000, 2010):
     out = []
     for k, r in ulkoart.items():
@@ -224,6 +273,14 @@ for v in (1980, 1990, 2000, 2010):
             aikaisempi = any(t.startswith("v-") and int(t[2:]) < v - 10 for t in r["t"])
             paino = r["s"] * (1.5 if alku else 0.5 if aikaisempi else 1) * (0.5 + min(n, 10) / 10)
             out.append((r["n"], set(r.get("a", [])), paino, []))
+    for i, x in enumerate(KASIN_DEK[v].split(";")):
+        osumat = [o for o in out if tiivis(o[0]) == tiivis(x) or (x == "Pink" and o[0] == "P!nk")]
+        if osumat:
+            o = osumat[0]
+            out.remove(o)
+            out.append((o[0], o[1] | ({"Pink"} if x == "Pink" else set()), 100000 - i, []))
+        else:
+            out.append((x, {"Pink"} if x == "Pink" else set(), 100000 - i, []))
     listat[f"uudet-art-{v}"] = rivit(out)
     luku = f"{v}-luvulla"
     kysy(f"artisti-{v}", f"Nimeä ulkomainen artisti tai yhtye, joka teki musiikkia {luku}",
@@ -315,7 +372,7 @@ for nimi, lista, paino in (("tapahtumat", "tapahtumat-idols", 2), ("kisat", "kis
         if k not in kisa or kisa[k][2] < s:
             kisa[k] = (r["n"], set(r.get("a", [])), s, [])
 listat["uudet-laulukisa"] = rivit(list(kisa.values()))
-kysy("laulukisa", "Nimeä suomalainen laulaja, joka on ollut Idolsissa, The Voicessa tai tangolaulukilpailussa",
+kysy("laulukisa", "Nimeä suomalainen laulaja, joka on ollut Idolsissa, tangokisassa tai The Voicessa (myös valmentajana)",
      "uudet-laulukisa", "suomi", vajaa=True)
 tallenna()
 

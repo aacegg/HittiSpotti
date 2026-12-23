@@ -198,10 +198,8 @@
     const nimet = tasot.map((x, ti) => `<g class="h-tasonimi h-t${x.t}" data-ti="${ti}"><rect x="${HY.x - 3}" y="${lautaY(ti) - 0.6}" width="${x.nimi.length * 4.3 + 8}" height="9.4" rx="2"/><text x="${HY.x + 1}" y="${lautaY(ti) + 6.6}">${x.nimi}</text></g>`).join("");
     return `<svg id="h-kauppa" viewBox="0 0 ${KW} ${KH}" preserveAspectRatio="xMidYMax slice">
       <defs><pattern id="h-seina" width="14" height="20" patternUnits="userSpaceOnUse"><rect width="14" height="20" fill="#241c16"/><rect width="6" height="20" fill="#2a211a"/></pattern>
-      <pattern id="h-lattia" width="40" height="13" patternUnits="userSpaceOnUse" y="650"><rect width="40" height="13" fill="#2a1c12"/><rect width="40" height="1.5" fill="#22170f"/></pattern>
-      <filter id="h-rae" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4"/><feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -0.8"/></filter></defs>
-      <g id="h-kamera"><g transform="translate(0 ${OFS})">${o.join("")}${himm}${nimet}<g id="h-levy"></g></g></g>
-      <rect width="${KW}" height="${KH}" filter="url(#h-rae)" opacity=".45"/></svg>`;
+      <pattern id="h-lattia" width="40" height="13" patternUnits="userSpaceOnUse" y="650"><rect width="40" height="13" fill="#2a1c12"/><rect width="40" height="1.5" fill="#22170f"/></pattern></defs>
+      <g id="h-kamera"><g transform="translate(0 ${OFS})">${o.join("")}${himm}${nimet}<g id="h-levy"></g></g></g></svg>`;
   }
 
   const kamera = { k: 1, x: 0, y: 0 };

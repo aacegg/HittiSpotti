@@ -400,11 +400,34 @@ SALLITUT = [
 ]
 SALLITUT_RE = re.compile("|".join(f"(?:{s})" for s in SALLITUT))
 ennen_karsintaa = len(K)
-# Biiseissä vain tunnetuimmat artistit (sija r), albumeissa vielä tiukemmin.
+# Biiseissä vain tunnetuimmat artistit. Ulkomaisten keruun järjestys on
+# maailmanlaajuinen (Wikipedia), joten ulkomaisille käsin valittu lista
+# artisteista, jotka suomalainen pelaaja tuntee. Albumeita vain kärjestä.
+TUTUT_ULKOMAISET = set("""michael-jackson elvis-presley shakira the-beatles madonna lady-gaga taylor-swift abba
+metallica celine-dion the-rolling-stones queen miley-cyrus whitney-houston amy-winehouse britney-spears rihanna
+beyonce jennifer-lopez lana-del-rey avril-lavigne adele justin-bieber selena-gomez eminem bob-marley ariana-grande
+katy-perry pink-floyd billie-eilish mariah-carey bts kylie-minogue led-zeppelin elton-john linkin-park dua-lipa u2
+nirvana tina-turner blackpink prince iron-maiden bruno-mars ozzy-osbourne george-michael red-hot-chili-peppers
+coldplay ac-dc one-direction ed-sheeran enrique-iglesias guns-n-roses rammstein green-day bryan-adams
+robbie-williams pink phil-collins avicii drake olivia-rodrigo sabrina-carpenter bon-jovi kiss aerosmith
+harry-styles sia spice-girls oasis maroon-5 maneskin backstreet-boys evanescence the-weeknd bee-gees
+shawn-mendes blink-182 james-blunt eros-ramazzotti calvin-harris zara-larsson alan-walker sam-smith doja-cat
+foo-fighters nickelback limp-bizkit snoop-dogg david-bowie frank-sinatra elvis 50-cent black-eyed-peas
+basshunter scorpions modern-talking slipknot daft-punk-pharrell-williams-j arctic-monkeys the-killers
+bad-bunny charli-xcx teddy-swims chris-brown kanye-west""".split())
+ALBUMIT_TUTUT = ("Queenin", "The Beatlesin", "Metallican", "ABBA:n", "Madonnan", "Eppu Normaalin", "J. Karjalaisen",
+                 "Popedan", "Leevi and the Leavingsin", "Nightwishin", "Apulannan", "Cheekin", "HIMin")
 def tuttu_biisi(q):
+    if "albumi" in q["k"]:
+        return any(f"Nimeä {n} " in q["k"] for n in ALBUMIT_TUTUT)
+    if q["l"].startswith("bm-"):
+        return q["l"][3:] in TUTUT_ULKOMAISET and ("albumi" not in q["k"] or q.get("r", 9999) <= 60)
     r = q.get("r", 9999)
-    return r <= (150 if "albumi" in q["k"] else 250)
+    return r <= 120
 K[:] = [q for q in K if (tuttu_biisi(q) if q["p"] == "biisit" else bool(SALLITUT_RE.search(q["k"])))]
+# Sama artisti sekä "albumi" että "studioalbumi": vain jälkimmäinen.
+_studio = {q["k"].replace(" studioalbumi", " albumi") for q in K if q["k"].endswith(" studioalbumi")}
+K[:] = [q for q in K if not (q["k"].endswith(" albumi") and q["k"] in _studio)]
 print("karsittu liian erikoisia:", ennen_karsintaa - len(K))
 
 

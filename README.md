@@ -321,6 +321,11 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   päivitys ei vaihda kysymyksiä kesken päivän. Tänään ja huominen eivät
   muutu, myöhemmät päivät tehdään uusiksi. Ennen julkaisua tiedostoa ei ole,
   ja päivät tulevat suoraan pankin järjestyksestä.
+- **Vapaa peli**: arvottuja seitsemän kysymyksen kierroksia niin monta kuin
+  haluaa (`POST /harvinainen/vapaa`). Mukana eivät ole kysymykset, jotka
+  tulevat päivän peliin seuraavan 60 päivän aikana. Selain muistaa nähdyt
+  kysymykset ja oman ennätyksen. Vastaukset kertyvät samoihin määriin kuin
+  päivän pelissä, mutta tulos ei mene päivän vertailuun.
 - **Vastaukset eivät näy selaimelle.** Kysymykset ja vastauslistat ovat
   tilastopalvelimen omina tiedostoina (`palvelin/harvinainen/`, Workerin
   `[assets]` ja `run_worker_first`), eivät sivustolla. Selain saa vain

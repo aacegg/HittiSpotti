@@ -188,6 +188,50 @@ export function paivanKysymykset(kysymykset, pvm, paivat = null) {
   return ids.slice(n * PAIVASSA, n * PAIVASSA + PAIVASSA).map((id) => kaikki.get(id));
 }
 
+/* Vapaa peli: kysymykset, jotka eivät ole päivän pelissä eilisestä lähiviikkoihin.
+ * Näin vapaa peli ei paljasta tulevia päiviä. Vastauksen tarkistus käyttää
+ * lyhyempää varausta, jotta kesken oleva kierros kelpaa keskiyön yli. */
+export const VARAUS_PV = 60;
+const vapaaMuisti = new Map();
+export function vapaatKysymykset(kysymykset, tanaan, paivat = null, varaus = VARAUS_PV) {
+  const avain = `${tanaan}:${varaus}`;
+  const muisti = vapaaMuisti.get(avain);
+  if (muisti && muisti.kysymykset === kysymykset) return muisti.vapaat;
+  const varatut = new Set();
+  for (let i = -1; i <= varaus; i++) {
+    const p = new Date(Date.parse(tanaan + "T00:00:00Z") + i * 86400000).toISOString().slice(0, 10);
+    for (const k of paivanKysymykset(kysymykset, p, paivat)) varatut.add(k.id);
+  }
+  const vapaat = kysymykset.filter((k) => !varatut.has(k.id));
+  if (vapaaMuisti.size > 6) vapaaMuisti.clear();
+  vapaaMuisti.set(avain, { kysymykset, vapaat });
+  return vapaat;
+}
+
+/* Arpoo kierroksen: ei jo nähtyjä, ei kahta samantapaista eikä yli kolmea
+ * artistin biisiä. Kun uudet loppuvat, vanhat palaavat (alusta: true). */
+export function arvoKierros(vapaat, nahdyt = new Set(), arpa = Math.random) {
+  const uudet = vapaat.filter((k) => !nahdyt.has(k.id));
+  const alusta = uudet.length < PAIVASSA;
+  const pakka = (alusta ? vapaat : uudet).slice();
+  for (let i = pakka.length - 1; i > 0; i--) {
+    const j = Math.floor(arpa() * (i + 1));
+    [pakka[i], pakka[j]] = [pakka[j], pakka[i]];
+  }
+  const kierros = [];
+  const kaytetyt = new Set();
+  let biiseja = 0;
+  for (const k of pakka) {
+    if (kierros.length === PAIVASSA) break;
+    if (ryhmat(k).some((r) => kaytetyt.has(r))) continue;
+    if (ARTISTIN_BIISI.test(k.id) && ++biiseja > 3) continue;
+    ryhmat(k).forEach((r) => kaytetyt.add(r));
+    kierros.push(k);
+  }
+  for (const k of pakka) if (kierros.length < PAIVASSA && !kierros.includes(k)) kierros.push(k);
+  return { kierros, alusta };
+}
+
 /* Editointietäisyys (vierekkäinen vaihto lasketaan yhdeksi virheeksi). */
 export function etaisyys(a, b, raja) {
   if (Math.abs(a.length - b.length) > raja) return raja + 1;

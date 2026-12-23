@@ -95,6 +95,31 @@ for (let i = 0; i < 3; i++) await vastaa({ p, k: k.id, t: ylin[1] });
 const rivi = db.prepare("SELECT n FROM harv_vastaukset WHERE kysymys = ? AND nimi = ?").get(k.id, ylin[1]);
 vaita("määrät kertyvät", rivi && rivi.n === 4, JSON.stringify(rivi));
 
+// Vapaa peli
+{
+  const vapaa = async (n) => { const r = await palvelin.fetch(new Request("https://x/harvinainen/vapaa", { method: "POST", headers: { origin: PELI }, body: JSON.stringify({ n }) }), env, ctx); return { status: r.status, data: await r.json() }; };
+  const tulevat = new Set();
+  for (let i = -1; i <= 60; i++) for (const x of H.paivanKysymykset(kaikki, new Date(Date.now() + i * 86400000).toISOString().slice(0, 10))) tulevat.add(x.id);
+  const nahdyt = [];
+  let ok = true, toisto = false;
+  for (let i = 0; i < 20; i++) {
+    const { data } = await vapaa(nahdyt);
+    ok = ok && data.kysymykset.length === 7 && data.kysymykset.every((x) => !tulevat.has(x.id) && Object.keys(x).join() === "id,k");
+    toisto = toisto || data.kysymykset.some((x) => nahdyt.includes(x.id));
+    nahdyt.push(...data.kysymykset.map((x) => x.id));
+  }
+  vaita("vapaa peli ei paljasta tulevia päiviä", ok);
+  vaita("vapaassa pelissä kysymykset eivät toistu", !toisto && new Set(nahdyt).size === 140);
+  const { data } = await vapaa(kaikki.map((x) => x.id));
+  vaita("kun kaikki on nähty, alkaa alusta", data.alusta === true && data.kysymykset.length === 7);
+  const vk = kaikki.find((x) => x.id === nahdyt[0]);
+  const paras = [...listanRivit(vk.l)].filter((r) => H.taytyy({ nimi: r[2], tagit: r[4] }, vk.e)).sort((a, b) => b[3] - a[3])[0];
+  const v2 = await vastaa({ p: "vapaa", k: vk.id, t: paras[2] });
+  vaita("vapaan pelin vastaus tarkistetaan", v2.data.tila === "ok" && v2.data.pisteet >= 10, JSON.stringify(v2.data));
+  const huominen2 = H.paivanKysymykset(kaikki, new Date(Date.now() + 3 * 86400000).toISOString().slice(0, 10))[0];
+  vaita("tulevan päivän kysymykseen ei voi vastata vapaassa pelissä", (await vastaa({ p: "vapaa", k: huominen2.id, t: "a" })).status === 400);
+}
+
 // Kirjoitusvirhe ja tunnistamaton
 const pitka = jarj.map((r) => [r[1], r[2]]).find((x) => H.normalize(x[1]).length >= 12 && !x[1].includes("("));
 if (pitka) {

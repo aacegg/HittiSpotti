@@ -86,6 +86,11 @@ async function harvPaivan(env, p) {
   const { kysymykset } = await harvTiedosto(env, "kysymykset.json");
   return H.paivanKysymykset(kysymykset, p, await harvTiedosto(env, "paivat.json"));
 }
+/* Vapaan pelin kysymykset tänään. */
+async function harvVapaat(env, varaus) {
+  const { kysymykset } = await harvTiedosto(env, "kysymykset.json");
+  return H.vapaatKysymykset(kysymykset, new Date().toISOString().slice(0, 10), await harvTiedosto(env, "paivat.json"), varaus);
+}
 const harvJaetut = async (env) => (await harvTiedosto(env, "kysymykset.json")).jaetut || {};
 
 /* Kaverihaasteen tulos. Koodi samassa muodossa kuin pelin haastelinkissä
@@ -559,6 +564,20 @@ export default {
       return vast;
     }
 
+    /* Levyjahdin vapaa peli: seitsemän arvottua kysymystä. { n: [nähtyjen
+     * tunnisteet] }, jotta sama kysymys ei toistu. Päivän pelin lähiviikkojen
+     * kysymykset eivät ole mukana. */
+    if (req.method === "POST" && url.pathname === "/harvinainen/vapaa") {
+      if (!origin) return vastaus('{"virhe":"ei sallittu"}', 403, origin);
+      const teksti = await req.text();
+      if (teksti.length > 60000) return vastaus('{"virhe":"liian iso"}', 413, origin);
+      let k;
+      try { k = JSON.parse(teksti); } catch { return vastaus('{"virhe":"ei JSONia"}', 400, origin); }
+      const nahdyt = new Set(k && Array.isArray(k.n) ? k.n.filter((x) => typeof x === "string") : []);
+      const { kierros, alusta } = H.arvoKierros(await harvVapaat(env, H.VARAUS_PV), nahdyt);
+      return vastaus(JSON.stringify({ kysymykset: kierros.map((x) => ({ id: x.id, k: x.k })), alusta }), 200, origin);
+    }
+
     /* Harvinaisin: vastauksen tarkistus. { p, k, t, v }. Jos teksti tunnistui
      * vain kirjoitusvirheen tai alun perusteella, palautetaan ensin ehdotus
      * eikä mitään tallenneta; pelaaja vahvistaa sen (v: 1). Hyväksytty vastaus
@@ -571,8 +590,9 @@ export default {
       if (teksti.length > 500) return vastaus('{"virhe":"liian iso"}', 413, origin);
       let k;
       try { k = JSON.parse(teksti); } catch { return vastaus('{"virhe":"ei JSONia"}', 400, origin); }
-      if (!k || !harvPaivaOk(k.p, origin) || typeof k.k !== "string") return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
-      const kysymys = (await harvPaivan(env, k.p)).find((x) => x.id === k.k);
+      const vapaa = Boolean(k) && k.p === "vapaa";
+      if (!k || !(vapaa || harvPaivaOk(k.p, origin)) || typeof k.k !== "string") return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+      const kysymys = (vapaa ? await harvVapaat(env, H.VARAUS_PV - 5) : await harvPaivan(env, k.p)).find((x) => x.id === k.k);
       if (!kysymys) return vastaus('{"virhe":"ei päivän kysymys"}', 400, origin);
       const avain = (origin === TESTISIVU ? "testi:" : "") + kysymys.id;
       const sana = harvinainenTeksti(k.t);
@@ -587,7 +607,7 @@ export default {
         await env.DB.prepare(`
           INSERT INTO harv_tuntematon (kysymys, teksti, paiva, n) VALUES (?1, ?2, ?3, 1)
           ON CONFLICT(kysymys, teksti) DO UPDATE SET n = harv_tuntematon.n + 1, paiva = excluded.paiva`)
-          .bind(avain, sana.toLowerCase(), k.p).run();
+          .bind(avain, sana.toLowerCase(), vapaa ? new Date().toISOString().slice(0, 10) : k.p).run();
         return vastaus('{"tila":"tuntematon"}', 200, origin);
       }
       if (osuma.tapa !== "suora" && osuma.sopii && k.v !== 1) {

@@ -7,6 +7,7 @@
  * ja pisteytys ovat palvelimella (palvelin/harvinainen.js), jotta
  * vastauksia ja tulevia kysymyksiä ei näe selaimesta etukäteen:
  *   GET  /harvinainen/paiva?p=   päivän kysymysten tekstit
+ *   POST /harvinainen/vapaa      { n } -> vapaan pelin kierros, n = jo nähdyt
  *   POST /harvinainen/vastaa     { p, k, t } -> ok / eisovi / tuntematon
  * Muiden vastauksia ei näytetä koskaan, vain oma vastaus, sen taso ja pisteet.
  *
@@ -44,8 +45,8 @@
   };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-  const tila = { pvm: paivaAvain(), kysymykset: [], peli: null, nyt: 0, ajastin: 0, alkaa: 0, loppuu: 0, odottaa: false };
-  const tallenna = () => store.set(tila.pvm, tila.peli);
+  const tila = { pvm: paivaAvain(), kysymykset: [], peli: null, nyt: 0, ajastin: 0, alkaa: 0, loppuu: 0, odottaa: false, vapaa: false };
+  const tallenna = () => store.set(tila.vapaa ? "vapaa" : tila.pvm, tila.peli);
   const yhteensa = () => tila.peli.vastaukset.reduce((a, v) => a + ((v && v.pisteet) || 0), 0);
 
   async function palvelin(polku, runko) {
@@ -397,7 +398,7 @@
     try {
       // Toinen Enter ehdotuksen päälle vahvistaa sen.
       const vahvista = pakota || (tila.ehdotus !== null && teksti === tila.ehdotus);
-      v = await palvelin("/harvinainen/vastaa", { p: tila.pvm, k: k.id, t: teksti, ...(vahvista ? { v: 1 } : {}) });
+      v = await palvelin("/harvinainen/vastaa", { p: tila.vapaa ? "vapaa" : tila.pvm, k: k.id, t: teksti, ...(vahvista ? { v: 1 } : {}) });
     } catch {
       $("h-viesti").textContent = "Yhteys palvelimeen katkesi. Yritä uudestaan.";
       if (Date.now() >= tila.loppuu) setTimeout(ohita, 0);
@@ -520,7 +521,60 @@
       return `<li class="h-t${x.t}"><span class="h-alku-selat" aria-hidden="true">${selat}</span><b>${x.nimi}</b><span>${x.min}–${yla} p</span></li>`;
     }).join("");
     const n = tila.peli.vastaukset.length;
-    $("h-aloita").textContent = n ? `Jatka levyjahtia, kysymys ${n + 1}/${tila.kysymykset.length}` : "Aloita levyjahti";
+    $("h-aloita").textContent = n ? `Jatka, kysymys ${n + 1}/${tila.kysymykset.length}` : "Aloita levyjahti";
+  }
+
+  /* Vapaa peli: arvottuja kierroksia niin monta kuin jaksaa. Selain muistaa
+   * nähdyt kysymykset, joten ne eivät toistu ennen kuin kaikki on pelattu.
+   * Kesken jäänyt kierros jatkuu samana päivänä. */
+  function muistaNahdyt(kysymykset) {
+    const nahdyt = store.get("nahdyt", []);
+    const uudet = kysymykset.map((k) => k.id).filter((id) => !nahdyt.includes(id));
+    if (uudet.length) store.set("nahdyt", [...nahdyt, ...uudet].slice(-1500));
+  }
+
+  async function pelaaVapaata() {
+    const napit = [$("h-vapaa"), $("h-uusi")];
+    if (napit.some((n) => n.disabled)) return;
+    napit.forEach((n) => { n.disabled = true; });
+    try {
+      let peli = store.get("vapaa", null);
+      const kesken = peli && peli.pvm === paivaAvain() && peli.vastaukset.length < peli.kysymykset.length;
+      if (!kesken) {
+        const v = await palvelin("/harvinainen/vapaa", { n: store.get("nahdyt", []) });
+        if (v.alusta) store.set("nahdyt", []);
+        muistaNahdyt(v.kysymykset);
+        peli = { pvm: paivaAvain(), kysymykset: v.kysymykset, vastaukset: [] };
+      }
+      tila.vapaa = true;
+      tila.kysymykset = peli.kysymykset;
+      tila.peli = peli;
+      tallenna();
+      tila.nyt = peli.vastaukset.length;
+      aloitaKysymys();
+    } catch (e) {
+      console.error(e);
+      $("h-vapaa-viesti").textContent = $("h-vertailu").textContent = "Vapaa peli ei lähtenyt käyntiin. Yritä uudestaan.";
+    } finally {
+      napit.forEach((n) => { n.disabled = false; });
+    }
+  }
+
+  /* Vapaan pelin ennätys tässä selaimessa. */
+  function vapaaTulos(yht) {
+    const e = store.get("vapaaennatys", { paras: 0, kierroksia: 0 });
+    let uusi = false;
+    if (!tila.peli.kirjattu) {
+      uusi = e.kierroksia > 0 && yht > e.paras;
+      e.kierroksia++;
+      e.paras = Math.max(e.paras, yht);
+      store.set("vapaaennatys", e);
+      tila.peli.kirjattu = true;
+      tallenna();
+    }
+    $("h-vertailu").textContent = uusi ? "Uusi ennätyksesi!"
+      : e.kierroksia === 1 ? "Ensimmäinen vapaa kierroksesi. Tästä tuli ennätyksesi."
+        : `Ennätyksesi on ${e.paras} pistettä, kierroksia ${e.kierroksia}.`;
   }
 
   // Tulos
@@ -529,6 +583,14 @@
     clearInterval(tila.ajastin);
     nayta("tulos");
     const yht = yhteensa();
+    $("h-tulos-otsikko").textContent = tila.vapaa ? "Vapaa levyjahti" : "Päivän levyjahti";
+    $("h-uusi").textContent = tila.vapaa ? "Uusi kierros" : "Pelaa vapaata peliä";
+    $("h-uusi").classList.toggle("h-nappi-paa", tila.vapaa);
+    $("h-jaa").classList.toggle("h-nappi-paa", !tila.vapaa);
+    $("h-napit").classList.toggle("h-napit-vapaa", tila.vapaa);
+    $("h-jaa").textContent = "Jaa tulos";
+    $("h-tarkentuu").textContent = tila.vapaa ? "Pisteet lukittuvat vastatessa. Päivän levyjahti vaihtuu keskiyöllä."
+      : "Pisteet lukittuvat vastatessa. Uudet kysymykset huomenna.";
     $("h-pisteet").textContent = `${yht}`;
     $("h-maksimi").textContent = `/ ${tila.kysymykset.length * 100} pistettä`;
     const levyt = tila.kysymykset.map((k, i) => {
@@ -551,6 +613,8 @@
     $("h-tasot").innerHTML = TASOT.map((x, i) => `<li class="h-t${x.t}"><b>${x.nimi}</b> <span>${x.min}${i ? `–${TASOT[i - 1].min - 1}` : "–100"} p.</span> ${x.kuvaus}</li>`).join("");
     $("h-vertailu").textContent = "";
     $("h-kayra").innerHTML = "";
+    $("h-kayra").style.display = tila.vapaa ? "none" : "";
+    if (tila.vapaa) { vapaaTulos(yht); return; }
     let jakauma = null;
     try {
       if (!tila.peli.tulosLahetetty) {
@@ -586,7 +650,7 @@
   async function jaa() {
     const [, kk, pp] = tila.pvm.split("-").map(Number);
     const rivit = tila.peli.vastaukset.map((v) => (!v || v.ohi ? "⬛" : taso(v.pisteet).merkki));
-    const teksti = [`Levyjahti ${pp}.${kk}.`, rivit.join(""), `${yhteensa()} / ${tila.kysymykset.length * 100} p`,
+    const teksti = [tila.vapaa ? "Levyjahti, vapaa peli" : `Levyjahti ${pp}.${kk}.`, rivit.join(""), `${yhteensa()} / ${tila.kysymykset.length * 100} p`,
       "https://hittispotti.fi/harvinainen"].join("\n");
     if (navigator.share) { try { await navigator.share({ text: teksti }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
     try { await navigator.clipboard.writeText(teksti); $("h-jaa").textContent = "Kopioitu"; } catch { /* ei leikepöytää */ }
@@ -600,7 +664,7 @@
       $("h-lataus").textContent = "Peli tarvitsee palvelimen: kokeile testisivulla.";
       return;
     }
-    // Testisivulla ?p=VVVV-KK-PP pelaa minkä tahansa päivän (Uusi kierros -nappi).
+    // Testisivulla ?p=VVVV-KK-PP pelaa minkä tahansa päivän.
     const testiPaiva = new URLSearchParams(location.search).get("p");
     if ((TESTISIVU || PAIKALLINEN) && /^20\d\d-\d\d-\d\d$/.test(testiPaiva || "")) tila.pvm = testiPaiva;
     tila.kysymykset = (await palvelin(`/harvinainen/paiva?p=${tila.pvm}`)).kysymykset;
@@ -608,6 +672,7 @@
     const tallennettu = store.get(tila.pvm, null);
     tila.peli = tallennettu && tallennettu.idt === idt ? tallennettu : { idt, vastaukset: [] };
     $("h-lataus").hidden = true;
+    muistaNahdyt(tila.kysymykset);
     if (tila.peli.vastaukset.length >= tila.kysymykset.length) { naytaTulos(); return; }
     piirraAlku();
     nayta("alku");
@@ -627,15 +692,12 @@
     $("h-lomake").addEventListener("submit", (e) => { e.preventDefault(); yrita(); });
     $("h-seuraava").addEventListener("click", seuraava);
     $("h-jaa").addEventListener("click", jaa);
-    if (TESTISIVU || PAIKALLINEN) {
-      $("h-uusi").hidden = false;
-      $("h-uusi").addEventListener("click", () => {
-        const d = new Date(Date.UTC(2027, 0, 1) + Math.floor(Math.random() * 3650) * 86400000);
-        const q = new URLSearchParams(location.search);
-        q.set("p", d.toISOString().slice(0, 10));
-        location.search = q.toString();
-      });
-    }
+    $("h-vapaa").addEventListener("click", pelaaVapaata);
+    $("h-uusi").addEventListener("click", pelaaVapaata);
+    // Vapaasta pelistä nuoli vie Levyjahdin alkuun, päivän pelistä etusivulle.
+    document.querySelector(".h-takaisin").addEventListener("click", (e) => {
+      if (tila.vapaa) { e.preventDefault(); location.reload(); }
+    });
     kaynnista().catch((e) => { console.error(e); $("h-lataus").textContent = "Lataus ei onnistunut. Päivitä sivu."; });
   });
 })();

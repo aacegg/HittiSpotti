@@ -298,8 +298,18 @@ for q in K:
 # painavat enemmän kuin ulkomaiset. Albumikysymykset vain tunnetuimmille.
 SIJAKERROIN = {"biisit-suomi.json": 1.0, "biisit-maailma.json": 1.6}
 ALBUMIT_ENINTAAN = 40
+# Keruiden käsin tarkistetut korjaukset: virheelliset kysymykset pois ja
+# kärkipään oudot vastaukset alas (lista, nimi) -> suosio.
+KERAYS_POIS = {"klassinen-ooppera-fr", "klassinen-ooppera-de", "klassinen-ooppera-uk", "klassinen-ooppera-us",
+               "klassinen-ooppera-cz", "klassinen-kapellimestari-nainen", "klassinen-sav-belgialainen"}
+KERAYS_SUOSIO = {("klassinen-teokset-mozart", "Land der Berge"): 1, ("klassinen-teokset-mozart", "Land am Strome"): 1}
 for polku in sorted((DATA / "kerays").glob("*.json")):
     d = json.loads(polku.read_text())
+    d["kysymykset"] = [q for q in d["kysymykset"] if q["id"] not in KERAYS_POIS]
+    for lid, rivit in d["listat"].items():
+        for r in rivit:
+            if (lid, r.get("n")) in KERAYS_SUOSIO:
+                r["s"] = KERAYS_SUOSIO[(lid, r["n"])]
     for lid, rivit in d["listat"].items():
         if lid in LISTAT and not lid.startswith("biisit-"):
             print("VAROITUS: lista kahdesti, jälkimmäinen ohitetaan:", lid, polku.name)

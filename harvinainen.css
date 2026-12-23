@@ -71,7 +71,7 @@ body.h-alussa .s-yla { position: relative; z-index: 2; background: var(--bg); }
 .h-nappi-paa { background: var(--t3); border-color: var(--t3); color: var(--ink); }
 /* Alkuruudun napit rinnakkain, jotta molemmat näkyvät puhelimella ilman vieritystä. */
 .h-alku-napit { display: grid; grid-template-columns: 1.7fr 1fr; gap: 0 10px; margin-top: 4px; }
-.h-alku-napit .h-nappi { margin-top: 0; padding-left: 8px; padding-right: 8px; }
+.h-alku-napit .h-nappi { margin-top: 0; padding-left: 4px; padding-right: 4px; white-space: nowrap; }
 .h-vapaa-viesti { grid-column: 1 / -1; margin: 8px 0 0; color: var(--t4); font-size: 14px; }
 .h-vapaa-viesti:empty { display: none; }
 .h-nappi:disabled { opacity: .6; }

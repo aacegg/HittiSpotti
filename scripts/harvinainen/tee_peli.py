@@ -314,6 +314,7 @@ ALBUMIT_ENINTAAN = 40
 KERAYS_POIS = {"klassinen-ooppera-fr", "klassinen-ooppera-de", "klassinen-ooppera-uk", "klassinen-ooppera-us",
                "klassinen-ooppera-cz", "tapahtumat-vainelamaa", "klassinen-kapellimestari-nainen", "klassinen-sav-belgialainen",
                # iät vanhenevat ja puolisoita ei tiedä kukaan
+               "arki-disneylaulu",  # laulut-elo-disney on sama laajempana
                "ihmiset-yli80", "ihmiset-puoliso", "ihmiset-laulaja-yhtyeessa"}
 KERAYS_SUOSIO = {("klassinen-teokset-mozart", "Land der Berge"): 1, ("klassinen-teokset-mozart", "Land am Strome"): 1}
 for polku in sorted((DATA / "kerays").glob("*.json")):
@@ -582,7 +583,7 @@ LEMPINIMET = {
     "lana": "Lana Del Rey", "dua": "Dua Lipa", "freddie": "Freddie Mercury", "mercury": "Freddie Mercury",
     "jimi": "Jimi Hendrix", "hendrix": "Jimi Hendrix", "cobain": "Kurt Cobain", "kurt": "Kurt Cobain",
     "amy": "Amy Winehouse", "winehouse": "Amy Winehouse", "springsteen": "Bruce Springsteen", "bruce": "Bruce Springsteen",
-    "manson": "Marilyn Manson", "tupac": "2Pac", "2 pac": "2Pac", "biggie": "The Notorious B.I.G.", "floyd": "Pink Floyd",
+    "manson": "Marilyn Manson", "tupac": "Tupac Shakur", "2pac": "Tupac Shakur", "jennie": "Jennie Kim", "carola": "Carola Häggkvist", "2 pac": "Tupac Shakur", "biggie": "The Notorious B.I.G.", "floyd": "Pink Floyd",
     "zeppelin": "Led Zeppelin", "led zeppelin": "Led Zeppelin", "maiden": "Iron Maiden", "sabbath": "Black Sabbath",
     "chili peppers": "Red Hot Chili Peppers", "rhcp": "Red Hot Chili Peppers", "weeknd": "The Weeknd",
     "depeche": "Depeche Mode", "spaissarit": "Spice Girls", "bakkarit": "Backstreet Boys", "biitlesit": "The Beatles",
@@ -666,6 +667,37 @@ if _vuodet.exists() and "hitit-biisit" in LISTAT:
             q["e"] = {"t": [[f"{m[1]}-{m[2]}"]]}
     lisaa_lista("hitit-biisit", hitit)
     print("vuosikymmenlistaan lisätty:", uusia)
+
+# Artistit, jotka puuttuivat perusluetteloista. Wikidatan ensisijainen ammatti
+# voi olla näyttelijä (Justin Timberlake), jolloin laulajahaku ohitti heidät.
+MAA_KASIN = [("Justin Timberlake", 180, "Q30", "mies", "v-2000"), ("Teddy Swims", 60, "Q30", "mies", "v-2020"),
+             ("James Arthur", 50, "Q145", "mies", "v-2010"), ("Dermot Kennedy", 30, "Q27", "mies", "v-2010"),
+             ("Gene Simmons", 40, "Q30", "mies", "v-1970"), ("John Coltrane", 30, "Q30", "mies", "v-1950"),
+             ("Conan Gray", 11, "Q30", "mies", "v-2010"), ("Liza Minnelli", 25, "Q30", "nainen", "v-1960"),
+             ("Laufey", 25, "Q189", "nainen", "v-2020"), ("Feist", 20, "Q16", "nainen", "v-2000")]
+
+
+def lisaa_puuttuvat(lid, rivit):
+    lista = LISTAT.get(lid)
+    if not lista:
+        return
+    tunnetut = {re.sub("^the ", "", a) for r in lista for a in [nrm(r["nimi"]), *r["al"]]}
+    for nimi, pop, al, tagit in rivit:
+        if re.sub("^the ", "", nrm(nimi)) not in tunnetut:
+            tunnetut.add(re.sub("^the ", "", nrm(nimi)))
+            lista.append({"id": tunniste(f"{lid}:{nrm(nimi)}"), "nimi": nimi, "pop": pop, "al": aliakset(nimi, al), "tagit": tagit})
+    lisaa_lista(lid, lista)
+
+
+lisaa_puuttuvat("maat-artistit", [(n, s, [], [q, sp, "ulk", v]) for n, s, q, sp, v in MAA_KASIN])
+for lid, ulkomaiset in (("ulkomaiset", True), ("artnimi-artistit", False)):
+    lisaa_puuttuvat(lid, [(n, s, [], [sp]) for n, s, q, sp, v in MAA_KASIN])
+    lisaa_puuttuvat(lid, [(r["nimi"], min(r["pop"], 15), r["al"], [t for t in r["tagit"] if t in ("mies", "nainen")])
+                          for l in ("ihmiset-kuolleet", "ihmiset-idat", "ihmiset-nayttelijat", "ihmiset-yhtyelaiset")
+                          for r in LISTAT.get(l, []) if "laulaja" in r["tagit"] and ("ulk" in r["tagit"] or not ulkomaiset)])
+# Kappaleluettelon jokainen artisti kelpaa artistiksi.
+lisaa_puuttuvat("artnimi-artistit", [(a, 5, [], []) for s in kat
+                                     for a in re.split(r"\s+(?:&|feat\.?|ft\.?|x)\s+|,\s+", s["artist"]) if nrm(a)])
 
 # Laulu tunnetaan alkusanoistaan tai puuttui keruusta kokonaan.
 ALKUSANAT = {"satumaa": ["aavan meren tuolla puolen"], "maamme": ["oi maamme suomi", "maamme laulu"]}

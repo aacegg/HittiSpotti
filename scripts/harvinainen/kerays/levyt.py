@@ -489,37 +489,72 @@ When We All Fall Asleep, Where Do We Go?
 """
 
 
+def tagit(artisti, r):
+    """Yhden (artisti, levy) -tietueen tagit."""
+    t = set()
+    fi = r["fi"]
+    if fi is None and artisti in ULA:
+        fi = False
+    if fi:
+        t.add("suomi")
+        if r["y"]:
+            t.add("suomiyhtye")
+    elif fi is False:
+        t.add("ulko")
+    if r["v"] and 1950 <= r["v"] <= 2029:
+        d = r["v"] // 10 * 10
+        t.add(f"v-{d}")
+        if fi:
+            t.add(f"suomi-{d}")
+    for tyyppi in r["t"]:
+        if tyyppi:
+            t.add(tyyppi)
+            if tyyppi == "metalli" and fi:
+                t.add("suomimetalli")
+    if artisti and anrm(r["n"]) == artisti:
+        t.add("nimikko")
+    return t
+
+
+# Näin tunnetun levyn (kieliversioita vähintään tämän verran) samannimiset muut levyt
+# ja uusintajulkaisut eivät anna riville vuosikymmentä, maata eivätkä lajia.
+TUNNETTU = 8
+
+
 def koonti(wd_albumit, wd_es, genret, ykkoset):
     kerää(wd_albumit, wd_es, genret, ykkoset)
+    nimet = collections.defaultdict(list)
+    for (artisti, k), r in A.items():
+        nimet[k].append((artisti, r))
+    kasin = {}
+    for lista, siirto, fi in ((KARKI_FI, 0.0, True), (KARKI_U, 0.4, False)):
+        for i, rivi in enumerate(lista.strip().split("\n")):
+            nimi, *al = rivi.split("|")
+            k = next((nrm(c) for c in [nimi] + al if nrm(c) in nimet), None)
+            if k is None:
+                kasin.setdefault(None, []).append(nimi)
+            else:
+                kasin.setdefault(k, (nimi, al, 3000 / (i + siirto + 2), fi))
     rivit = {}
-    for (artisti, k), r in sorted(A.items(), key=lambda x: -x[1]["s"]):
-        x = rivit.setdefault(k, {"n": r["n"], "a": {}, "s": 0.0, "t": set()})
-        t = x["t"]
-        fi = r["fi"]
-        if fi is None and artisti in ULA:
-            fi = False
-        if fi:
-            t.add("suomi")
-            if r["y"]:
-                t.add("suomiyhtye")
-        elif fi is False:
-            t.add("ulko")
-        if r["v"] and 1950 <= r["v"] <= 2029:
-            d = r["v"] // 10 * 10
-            t.add(f"v-{d}")
-            if fi:
-                t.add(f"suomi-{d}")
-        for tyyppi in r["t"]:
-            if tyyppi:
-                t.add(tyyppi)
-                if tyyppi == "metalli" and fi:
-                    t.add("suomimetalli")
-        if artisti and anrm(r["n"]) == artisti:
-            t.add("nimikko")
-        x["s"] = max(x["s"], r["s"])
-        for a in sorted(r["a"]) + [r["n"]]:
-            if nrm(a) and nrm(a) != nrm(x["n"]):
-                x["a"].setdefault(nrm(a), a)
+    for k, tietueet in nimet.items():
+        raaka = lambda x: x[1]["s"] / (6 if x[1]["fi"] and x[1]["l"] == 0 else 1)
+        ehdokkaat = tietueet
+        if k in kasin:
+            fi = kasin[k][3]
+            omat = [x for x in tietueet if bool(x[1]["fi"]) == fi and x[0]]
+            ehdokkaat = omat or tietueet
+        paa_ = max(ehdokkaat, key=raaka)
+        tunnettu = k in kasin or raaka(paa_) >= TUNNETTU
+        x = rivit[k] = {"n": paa_[1]["n"], "a": {}, "s": 0.0, "t": set()}
+        for artisti, r in tietueet:
+            if tunnettu and artisti != paa_[0]:
+                x["t"] |= {"ykkonen"} & r["t"]
+            else:
+                x["t"] |= tagit(artisti, r)
+            x["s"] = max(x["s"], r["s"])
+            for a in sorted(r["a"]) + [r["n"]]:
+                if nrm(a) and nrm(a) != nrm(x["n"]):
+                    x["a"].setdefault(nrm(a), a)
     for k, x in rivit.items():
         n, t = x["n"], x["t"]
         pelkka = re.sub(r"\s*[\(\[].*?[\)\]]\s*", " ", n).strip() or n
@@ -541,30 +576,156 @@ def koonti(wd_albumit, wd_es, genret, ykkoset):
         if OST.search(n):
             t.add("soundtrack")
         x["s"] = round(1 + 25 * x["s"] / (x["s"] + 60), 3)
-    puuttuu = []
-    for lista, siirto, fi in ((KARKI_FI, 0.0, True), (KARKI_U, 0.4, False)):
-        for i, rivi in enumerate(lista.strip().split("\n")):
-            nimi, *al = rivi.split("|")
-            x = next((rivit[nrm(c)] for c in [nimi] + al if nrm(c) in rivit), None)
-            if x is None:
-                puuttuu.append(nimi)
-                continue
-            x["n"] = nimi
-            x["s"] = round(3000 / (i + siirto + 2), 2)
+    for k, x in rivit.items():
+        if k in kasin:
+            nimi, al, piste, fi = kasin[k]
+            x["n"], x["s"] = nimi, round(piste, 2)
             for a in al:
                 x["a"].setdefault(nrm(a), a)
             if fi:
+                x["t"].discard("ulko")
                 x["t"].add("suomi")
-                x["t"] |= {f"suomi-{v[2:]}" for v in x["t"] if v.startswith("v-")} if "ulko" not in x["t"] else set()
-    print("kärjestä puuttuu:", puuttuu)
+                x["t"] |= {f"suomi-{v[2:]}" for v in x["t"] if v.startswith("v-")}
+    print("kärjestä puuttuu:", kasin.get(None))
+    return rivit
+
+
+def rivilista(rivit):
     out = []
-    for k, x in sorted(rivit.items(), key=lambda r: -r[1]["s"]):
+    for k, x in sorted(rivit.items(), key=lambda r: (-r[1]["s"], r[0])):
         o = {"n": x["n"], "s": x["s"], "t": sorted(x["t"])}
         al = [a for n2, a in x["a"].items() if n2 != nrm(x["n"])]
         if al:
             o["a"] = al[:8]
         out.append(o)
     return out
+
+
+def tyyppilista(rivit, tyyppi):
+    """Oma lista ja oma kärkijärjestys live-, kokoelma- ja soundtrack-levyille."""
+    osa = {k: {**x, "a": dict(x["a"]), "t": set(x["t"])} for k, x in rivit.items() if tyyppi in x["t"]}
+    for x in osa.values():
+        x["s"] = min(x["s"], 25.0)
+    puuttuu = []
+    for i, rivi in enumerate(KARJET[tyyppi].strip().split("\n")):
+        nimi, *al = rivi.split("|")
+        k = next((nrm(c) for c in [nimi] + al if nrm(c) in rivit), None)
+        if k is None:
+            puuttuu.append(nimi)
+            continue
+        x = osa.setdefault(k, {**rivit[k], "a": dict(rivit[k]["a"]), "t": set(rivit[k]["t"])})
+        x["n"], x["s"] = nimi, round(3000 / (i + 2), 2)
+        x["t"].add(tyyppi)
+        for a in al:
+            x["a"].setdefault(nrm(a), a)
+    print(tyyppi, "kärjestä puuttuu:", puuttuu)
+    return rivilista(osa)
+
+
+# Käsin tarkistetut tunnetuimmat: levy on varmasti tätä lajia.
+KARJET = {
+"live": """
+MTV Unplugged in New York|Unplugged in New York|Nirvana Unplugged
+Live at Wembley '86|Live at Wembley|Queen Live at Wembley
+Unplugged|MTV Unplugged
+Made in Japan
+Live at Pompeii
+Alive!
+Live After Death
+S&M
+Frampton Comes Alive!|Frampton Comes Alive
+At Folsom Prison
+Live at Leeds
+Live Killers
+Alchemy|Alchemy: Dire Straits Live
+Pulse
+Live 1975–85|Live 1975-85
+The Song Remains the Same
+How the West Was Won
+Live in Texas
+Live at Donington
+Live
+Aloha from Hawaii via Satellite|Aloha from Hawaii
+Stop Making Sense
+If You Want Blood You've Got It|If You Want Blood
+Alive III
+Get Yer Ya-Ya's Out!|Get Yer Ya-Ya's Out
+At San Quentin
+Under a Blood Red Sky
+Delirium Cordia
+From Wishes to Eternity
+End of an Era
+Showtime, Storytime
+Keikalla
+""",
+"soundtrack": """
+Grease
+Dirty Dancing
+Saturday Night Fever
+The Bodyguard|Bodyguard
+Titanic
+Purple Rain
+The Lion King|Leijonakuningas
+Frozen
+Pulp Fiction
+Mamma Mia!|Mamma Mia
+Footloose
+Flashdance
+Top Gun
+Bohemian Rhapsody
+A Star Is Born
+The Greatest Showman
+Barbie|Barbie the Album
+Trainspotting
+8 Mile
+The Blues Brothers|Blues Brothers
+Rocky
+Star Wars
+Armageddon
+Moulin Rouge!|Moulin Rouge
+High School Musical
+Help!
+A Hard Day's Night
+Yellow Submarine
+The Sound of Music
+Black Panther
+Space Jam
+Guardians of the Galaxy: Awesome Mix Vol. 1|Guardians of the Galaxy|Awesome Mix Vol. 1
+Romeo + Juliet|Romeo and Juliet
+Gladiator
+Interstellar
+Fifty Shades of Grey
+Twilight
+Shrek
+The Crow
+Queen of the Damned
+""",
+"kokoelma": """
+Greatest Hits
+Gold|ABBA Gold|Gold: Greatest Hits
+1|The Beatles 1|One
+Legend
+The Immaculate Collection|Immaculate Collection
+Number Ones
+Greatest Hits II|Greatest Hits 2
+1962–1966|Red Album|The Red Album|Punainen albumi
+1967–1970|Blue Album|The Blue Album|Sininen albumi
+Forty Licks
+The Essential Michael Jackson|The Essential
+Curtain Call: The Hits|Curtain Call
+Repullinen hittejä
+Their Greatest Hits (1971–1975)|Their Greatest Hits
+ELV1S: 30 No. 1 Hits|Elvis 30 #1 Hits
+Singles
+The Singles Collection
+Best of Bowie
+Changesonebowie
+History: Past, Present and Future, Book I|HIStory
+The Very Best Of
+20 suosikkia
+Celebration
+""",
+}
 
 
 KYSYMYKSET = [
@@ -619,15 +780,18 @@ def paa(wd_tiedosto, ykkos_tiedosto):
     kys = []
     for i, k, t in KYSYMYKSET:
         q_ = {"id": f"levyt-{i}", "k": k, "l": "levyt-albumit", "p": "tapahtumat"}
-        if t:
+        if t in KARJET:
+            q_["l"] = f"levyt-{t}"
+        elif t:
             q_["e"] = {"t": [[t]]}
-        if "metalli" in i or i in ("soundtrack", "ykkonen"):
+        if "metalli" in i or i in ("soundtrack", "ykkonen", "live", "kokoelma"):
             q_["vajaa"] = True
         kys.append(q_)
     json.dump({"aihe": "levyt", "lahteet": ["Wikidata SPARQL (albumit)", "MusicBrainz (Suomen julkaisut)",
                                             "iTunes-välimuisti", "en.wikipedia: List of number-one albums (Finland)",
                                             "valmiit albumilistat"],
-               "listat": {"levyt-albumit": rivit}, "kysymykset": kys},
+               "listat": {"levyt-albumit": rivilista(rivit), **{f"levyt-{t}": tyyppilista(rivit, t) for t in KARJET}},
+               "kysymykset": kys},
               open(os.path.join(P, "levyt.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     print(len(rivit))
 

@@ -133,7 +133,7 @@ body:has(.h-vastattu) .h-tausta::after { opacity: .75; }
 @keyframes h-esiin { from { opacity: 0; } }
 
 .h-hylly { position: relative; height: 310px; margin: 0 -16px; background: #1a120c; }
-.h-oma-hylly { height: 260px; margin-bottom: 20px; }
+.h-oma-hylly { height: 260px; margin-bottom: 20px; overflow: hidden; }
 .h-hyllytaso { position: relative; height: 20%; }
 .h-selat {
   position: absolute; left: 0; right: 0; bottom: 13px; height: 84%; padding: 0 10px;

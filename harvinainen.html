@@ -13,8 +13,8 @@
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sivut.css?v=4">
-  <link rel="stylesheet" href="harvinainen.css?v=30">
-  <script src="harvinainen.js?v=36" defer></script>
+  <link rel="stylesheet" href="harvinainen.css?v=32">
+  <script src="harvinainen.js?v=37" defer></script>
 </head>
 <body>
   <div class="h-tausta" id="h-tausta" aria-hidden="true"></div>
@@ -29,14 +29,17 @@
     <p id="h-tulossa" class="h-lataus" hidden>Tulossa pian.</p>
 
     <section id="h-alku" hidden>
-      <h1 class="h-nimi">Harvinaisin</h1>
-      <p class="h-ingressi">Päivän levyjahti: seitsemän musiikkikysymystä. Oikea vastaus ei riitä: mitä harvempi muu keksii saman, sitä syvemmältä levyhyllystä se löytyy ja sitä enemmän pisteitä saat.</p>
-      <ol class="h-saannot">
-        <li><b>Kirjoita yksi vastaus.</b> Pienet kirjoitusvirheet eivät haittaa, ja jos vastaus ei kelpaa, voit yrittää uudestaan.</li>
-        <li><b>Aikaa on 25 sekuntia.</b> Kello lähtee, kun olet ehtinyt lukea kysymyksen.</li>
-        <li><b>Yleisin vastaus antaa 10 pistettä,</b> keräilykappale 100.</li>
-      </ol>
-      <button type="button" class="h-nappi h-nappi-paa" id="h-aloita">Aloita levyjahti</button>
+      <div class="h-alku-kortti">
+        <p class="h-alku-paiva" id="h-alku-paiva">Päivän levyjahti</p>
+        <h1 class="h-nimi">Harvinaisin</h1>
+        <p class="h-ingressi">Seitsemän musiikkikysymystä. Oikea vastaus ei riitä: mitä harvempi muu keksii saman, sitä syvemmältä levyhyllystä se löytyy.</p>
+        <ul class="h-alku-hylly" id="h-alku-hylly" aria-label="Levyhyllyn tasot"></ul>
+        <ol class="h-saannot">
+          <li><b>Yksi vastaus, 25 sekuntia.</b> Kello lähtee, kun olet lukenut kysymyksen.</li>
+          <li><b>Kirjoitusvirheet eivät haittaa.</b> Jos vastaus ei kelpaa, voit yrittää uudestaan.</li>
+        </ol>
+        <button type="button" class="h-nappi h-nappi-paa" id="h-aloita">Aloita levyjahti</button>
+      </div>
     </section>
 
     <section id="h-kysymys" class="h-kysymys" hidden>

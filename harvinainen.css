@@ -13,9 +13,38 @@ body { background: var(--bg); color: var(--text); }
 .h-t1 { --tc: var(--t1); } .h-t2 { --tc: var(--t2); } .h-t3 { --tc: var(--t3); } .h-t4 { --tc: var(--t4); } .h-t5 { --tc: var(--t5); }
 
 /* Alku */
-.h-nimi { font-family: var(--display); font-size: clamp(44px, 12vw, 64px); line-height: 1; margin: 20px 0 14px; letter-spacing: -0.02em; }
-.h-ingressi { font-size: 19px; line-height: 1.45; margin: 0 0 28px; text-wrap: pretty; }
-.h-saannot { margin: 0 0 32px; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 14px; }
+.h-nimi { font-family: var(--display); font-size: clamp(44px, 12vw, 64px); line-height: 1; margin: 2px 0 12px; letter-spacing: -0.02em; }
+/* Alkuruutu: kortti levykaupan päällä, pienoishylly näyttää tasot. */
+body.h-alussa .s-yla { position: relative; z-index: 2; background: var(--bg); }
+#h-alku:not([hidden]) { min-height: calc(100dvh - 120px); display: grid; align-items: center; }
+.h-alku-kortti {
+  position: relative; z-index: 1; padding: 24px 22px 22px; border-radius: 18px;
+  background: rgb(14 11 9 / .86); border: 1px solid rgb(242 235 223 / .08);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 24px 60px rgb(0 0 0 / .5);
+}
+.h-alku-paiva { margin: 0; color: var(--t3); font-weight: 700; }
+.h-alku-hylly { list-style: none; margin: 0 0 22px; padding: 6px 10px 0; border-radius: 6px; background: #1a120c; }
+.h-alku-hylly li {
+  display: grid; grid-template-columns: auto 1fr auto; align-items: end; gap: 12px;
+  padding: 8px 0 6px; border-bottom: 5px solid #6a4426;
+}
+.h-alku-hylly li:last-child { margin-bottom: 0; }
+.h-alku-selat { display: flex; align-items: flex-end; gap: 2px; height: 26px; }
+.h-alku-selat i { display: block; width: 5px; border-radius: 1px; background: var(--tc); }
+.h-alku-hylly b { font-weight: 700; font-size: 15px; }
+.h-alku-hylly span { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+@media (max-width: 520px) {
+  #h-alku:not([hidden]) { min-height: 0; }
+  .h-alku-kortti { padding: 18px 16px 16px; margin: -8px -4px 0; }
+  .h-alku-kortti .h-nimi { font-size: 42px; margin-bottom: 8px; }
+  .h-alku-kortti .h-ingressi { font-size: 16px; margin-bottom: 14px; }
+  .h-alku-hylly { margin-bottom: 16px; }
+  .h-alku-hylly li { padding: 5px 0 3px; border-bottom-width: 4px; }
+  .h-alku-selat { height: 18px; }
+  .h-alku-kortti .h-saannot { font-size: 14px; gap: 6px; margin-bottom: 14px; }
+}
+.h-ingressi { font-size: 18px; line-height: 1.45; margin: 0 0 18px; text-wrap: pretty; }
+.h-saannot { margin: 0 0 20px; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 10px; font-size: 15px; }
 .h-saannot li { counter-increment: s; position: relative; padding-left: 32px; color: var(--muted); text-wrap: pretty; }
 .h-saannot li::before { content: counter(s); position: absolute; left: 0; top: -1px; font-family: var(--display); font-weight: 800; font-size: 20px; color: var(--text); }
 .h-saannot b { color: var(--text); font-weight: 600; }
@@ -85,7 +114,7 @@ html:has(body.h-pelissa), body.h-pelissa { overflow: hidden; overscroll-behavior
 /* Levykauppa koko näytön taustana pelin aikana.
    Yläreunan liukuväri pitää kysymyksen luettavana. */
 .h-tausta { display: none; position: fixed; z-index: 0; inset: 0; overflow: hidden; }
-body.h-pelissa .h-tausta { display: block; }
+body.h-pelissa .h-tausta, body.h-alussa .h-tausta { display: block; }
 /* Pelinäkymä koko ruudun kokoisena. Kun näppäimistö aukeaa, iPhone siirtää
    koko näkymää ylös: vastausrivi näppäimistön päälle ja kauppa sen yläpuolelle. */
 body.h-pelissa .h-sivu {

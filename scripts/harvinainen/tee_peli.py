@@ -212,7 +212,8 @@ varatut = {nrm(a) for v in LISA_ALIAKSET.values() for a in v}
 genret = [r for r in genret if nrm(r["nimi"]) not in varatut or nrm(r["nimi"]) in TUTUT_TYYLIT_N]
 lisaa_lista("genret", genret)
 lisaa_lista("saveltajat", wd_lista("saveltajat", "saveltajat", suodin=lambda e: e["s"] > 2 or e.get("w", 0) > 0, henkilot=True,
-                                   tagit=lambda e: e.get("m", []), pop=lambda e: musiikki(e, 30)))
+                                   tagit=lambda e: e.get("m", []) + ([] if "Q33" in e.get("m", []) else ["ulk"]),
+                                   pop=lambda e: musiikki(e, 30)))
 
 # Pienet listat pankki.py:ltä (euroviisut, Vain elämää, artistien biisit).
 PIENET = {"euroviisut": "euroviisut", "vainelamaa": "vainelamaa"}
@@ -280,6 +281,7 @@ kirjain("genret", 5, "musiikkityyli", "bfps")
 # 6 säveltäjät
 kys(6, "saveltaja", "Nimeä säveltäjä", "saveltajat")
 kys(6, "suomalainen-saveltaja", "Nimeä suomalainen säveltäjä", "saveltajat", [["Q33"]])
+kys(6, "ulkomainen-saveltaja", "Nimeä ulkomainen säveltäjä", "saveltajat", [["ulk"]])
 for maa in ("saksalainen", "italialainen", "ranskalainen", "venäläinen", "itävaltalainen"):
     kys(6, f"{maa.replace('ä', 'a')}-saveltaja", f"Nimeä {maa} säveltäjä", "saveltajat", [[MAAT[maa]]])
 # 7 kirjaimet sekaisin
@@ -377,7 +379,7 @@ SALLITUT = [
     r"^Nimeä (suomen|ruotsin)kielinen euroviisukappale$", r"^Nimeä (Suomen|Ruotsin) euroviisu",
     r"^Nimeä elokuvasäveltäjä$", r"^Nimeä Oscar-palkittu elokuvalaulu$", r"^Nimeä musikaali$",
     # klassinen
-    r"^Nimeä (suomalainen )?säveltäjä$", r"^Nimeä barokin säveltäjä$", r"^Nimeä (ooppera|baletti)$",
+    r"^Nimeä (suomalainen |ulkomainen )?säveltäjä$", r"^Nimeä (ooppera|baletti)$",
     r"^Nimeä (Sibeliuksen|Beethovenin|Mozartin) teos$", r"^Nimeä (suomalainen )?oopperalaulaja$",
     r"^Nimeä suomalainen kapellimestari$",
     # maailma

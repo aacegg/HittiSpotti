@@ -501,6 +501,21 @@
     }
   }
 
+  /* Alkuruutu: päivämäärä, pienoishylly tasoista ja jatkonappi. */
+  function piirraAlku() {
+    const [v, kk, pp] = tila.pvm.split("-").map(Number);
+    $("h-alku-paiva").textContent = `Päivän levyjahti ${pp}.${kk}.`;
+    $("h-alku-hylly").innerHTML = TASOT.slice().reverse().map((x, i) => {
+      const yla = i < TASOT.length - 1 ? TASOT[TASOT.length - 2 - i].min - 1 : 100;
+      const selat = [22, 26, 19, 24, 21, 25, 18, 23].map((h, j) =>
+        `<i style="height:${h}px;opacity:${1 - (j % 3) * 0.18}"></i>`).join("");
+      return `<li class="h-t${x.t}"><span class="h-alku-selat" aria-hidden="true">${selat}</span><b>${x.nimi}</b><span>${x.min}–${yla} p</span></li>`;
+    }).join("");
+    const n = tila.peli.vastaukset.length;
+    $("h-aloita").textContent = n ? `Jatka levyjahtia, kysymys ${n + 1}/${tila.kysymykset.length}` : "Aloita levyjahti";
+    void v;
+  }
+
   // Tulos
 
   async function naytaTulos() {
@@ -587,6 +602,7 @@
     tila.peli = tallennettu && tallennettu.idt === idt ? tallennettu : { idt, vastaukset: [] };
     $("h-lataus").hidden = true;
     if (tila.peli.vastaukset.length >= tila.kysymykset.length) { naytaTulos(); return; }
+    piirraAlku();
     nayta("alku");
   }
 

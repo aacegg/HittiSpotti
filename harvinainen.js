@@ -346,7 +346,8 @@
     $("h-kysymys").classList.remove("h-vastattu");
     $("h-kysymys").classList.add("h-lukee");
     nayta("kysymys");
-    $("h-kentta").focus();
+    // Puhelimella näppäimistö aukeaa vasta, kun pelaaja napauttaa kenttää.
+    if (matchMedia("(pointer: fine)").matches) $("h-kentta").focus();
     clearInterval(tila.ajastin);
     tila.alkaa = Date.now() + LUKUAIKA * 1000;
     tila.loppuu = tila.alkaa + AIKA * 1000;

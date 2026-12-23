@@ -745,6 +745,8 @@ for lid, nimi, pop, tagit in [("laulut-joulu", "Tip-tap", 60, []), ("laulut-last
         LISTAT[lid].append({"id": tunniste(f"{lid}:{nrm(nimi)}"), "nimi": nimi, "pop": pop, "al": [],
                             "tagit": list(malli["tagit"]) if malli else tagit})
 LEMPINIMET = {nrm(a): n for a, n in LEMPINIMET.items()}
+# Yksisanaiset maailmantähdet: "björk" ei ole Mikko Björk eikä "drake" Nick Drake.
+TAHDET = {nrm(r["nimi"]) for r in sorted(LISTAT["ulkomaiset"], key=lambda r: -r["pop"])[:600] if " " not in nrm(r["nimi"])}
 for lid, rivit in LISTAT.items():
     # Robin Packalen oli osassa keruista sekoittunut edesmenneeseen Robiniin (Esa Simonen).
     if not lid.startswith("ihmiset-"):
@@ -764,6 +766,9 @@ for lid, rivit in LISTAT.items():
     kohde = {alias: nimella.get(nrm(nimi)) for alias, nimi in LEMPINIMET.items()}
     if not any(kohde.values()):
         continue
+    for r in rivit:
+        if TAHDET & set(r["al"]) and " " in nrm(r["nimi"]):
+            r["al"] = [a for a in r["al"] if a not in TAHDET]
     pois = set()
     for r in rivit:
         oma = re.sub("^the ", "", nrm(r["nimi"]))

@@ -151,6 +151,7 @@ kysyy("suomalainen-artisti", "kari", "Kari Tapio");
 kysyy("suomalainen-miesartisti", "virtanen", "Veltto Virtanen");
 vaita("koko nimi ja yksiselitteinen sukunimi kelpaavat kysymättä", [["suomalainen-artisti", "Mikko Harju"], ["suomalainen-artisti", "alatalo"], ["saveltaja", "beethoven"], ["suomalainen-artisti", "Cheek"]]
   .every(([id, t]) => { const o = tunnista(K[id], t); return o && o.sopii && o.tapa === "suora"; }));
+vaita("ulkomainen tähti ei ole suomalaisen sukunimi", ["Björk", "One Direction", "Coldplay", "Drake"].every((t) => { const o = tunnista(K["suomalainen-artisti"], t); return !o || !o.sopii; }));
 vaita("hylättyä ehdotusta ei toisteta", tunnista(K["suomalainen-artisti"], "mikko", { tarkka: true }) === null
   && tunnista(K["suomalainen-artisti"], "Mikko Harju", { tarkka: true }).rivi.nimi === "Mikko Harju");
 

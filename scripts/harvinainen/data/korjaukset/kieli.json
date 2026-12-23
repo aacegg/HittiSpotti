@@ -1,0 +1,26 @@
+{
+ "kysymys_pois": [
+  "alb-j-karjalainen",
+  "alb-leevi-and-the-leavings",
+  "biisit-sonata-arctica",
+  "biisit-ensiferum",
+  "biisit-mokoma",
+  "biisit-ahti",
+  "biisit-turmion-katilot",
+  "biisit-meiju-suvas",
+  "biisit-viikate",
+  "biisit-samuli-putro",
+  "biisit-stam1na",
+  "biisit-ari-koivunen",
+  "biisit-lord-est",
+  "biisit-markku-aro",
+  "biisit-vesterinen-yhtyeineen"
+ ],
+ "teksti": {
+  "biisit-bess": "Nimeä Bessin biisi",
+  "biisit-alma": "Nimeä Alman biisi",
+  "tutut-a-ha": "Nimeä a-han biisi",
+  "yhtye-nimi-suomi": "Nimeä suomalainen yhtye, jolla on suomenkielinen nimi",
+  "yhtye-nimi-englanti": "Nimeä suomalainen yhtye, jolla on englanninkielinen nimi"
+ }
+}

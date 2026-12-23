@@ -1,6 +1,6 @@
 {
  "teksti": {
-  "suomi-ykkossingle-ulkomainen": "Nimeä ulkomainen artisti, joka on noussut Suomen singlelistan ykköseksi",
+  "suomi-ykkossingle-ulkomainen": "Nimeä ulkomainen artisti, joka on ollut Suomen singlelistan ykkönen",
   "suomi-ykkossingle-suomalainen": "Nimeä suomalainen artisti, joka on noussut singlelistan ykköseksi",
   "suomi-ykkosalbumi-suomalainen": "Nimeä suomalainen artisti, joka on noussut albumilistan ykköseksi",
   "kisat-voice": "Nimeä The Voice of Finlandin valmentaja tai finaaliin päässyt laulaja",
@@ -59,7 +59,8 @@
   "uudet-etunimi-anna-anne": "Nimeä suomalainen laulaja, jonka etunimi on Anna, Anne tai Anni",
   "uudet-etunimi-juha-jukka": "Nimeä suomalainen muusikko, jonka etunimi on Juha tai Jukka",
   "uudet-laulaja-piano": "Nimeä laulaja, joka soittaa myös pianoa",
-  "uudet-laulukisa": "Nimeä suomalainen laulaja, joka on ollut laulukilpailussa"
+  "uudet-laulukisa": "Nimeä suomalainen laulaja, joka on ollut laulukilpailussa",
+  "sanat-lava-ihminen": "Nimeä tehtävä, jota joku hoitaa keikalla lavalla tai lavan takana"
  },
  "lisaa": {
   "laulut-joulu": [

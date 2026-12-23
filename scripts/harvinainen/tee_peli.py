@@ -846,6 +846,9 @@ for lid in sorted(KAYTOSSA):
         print("tasainen kärki, suosio sijasta:", lid)
 kaytetyt = set()
 ulos_k = []
+# Vaikeus 1-5 (data/vaikeus.json, arvio siitä montako vastausta tavallinen
+# pelaaja keksii). Päivässä on enintään yksi vaikea (4) kysymys.
+VAIKEUS = json.loads((DATA / "vaikeus.json").read_text())
 for q in K:
     sopivat = sopii.get(q["id"]) or [r for r in LISTAT[q["l"]] if tayttaa(r, q["e"])]
     sopivat.sort(key=lambda r: -r["pop"])
@@ -856,6 +859,8 @@ for q in K:
     pop = [max(pyorista(r["pop"]), 1e-6) for r in sopivat]
     q["al"] = alfa(pop)
     q["z"] = sum(p ** q["al"] for p in pop)
+    if VAIKEUS.get(q["id"], 0) >= 4:
+        q["v"] = 4
     kaytetyt.add(q["l"])
     ulos_k.append(q)
     print(f"{q['p']} {q['id']:42} {len(sopivat):5}  " + ", ".join(r["nimi"] for r in sopivat[:4]))

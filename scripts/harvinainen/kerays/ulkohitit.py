@@ -7,7 +7,8 @@ Wikidata (singlet ja laulut; suosio = kieliversioiden määrä). Kärki (12) on
 käsin järjestetty (ulkohitit_karki.txt).
 Tulos: data/korjaukset/biisit3.json
 """
-import json, os, re, sys, unicodedata, urllib.parse
+import hashlib, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 HAK = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HAK))
@@ -38,35 +39,36 @@ for rivi in (Path(__file__).with_name("ulkohitit_karki.txt")).read_text().splitl
         o = rivi.split("|")
         ART.append((o[0], o[1], o[2], o[3], o[4].split(";"), o[5].split(";") if len(o) > 5 else []))
 
-def api(**p):
-    p.update(format="json", formatversion="2")
-    return wd.hae("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(p), odota=0.3)
+def vie(otsikot):
+    """Special:Export: monta sivua yhdellä pyynnöllä (rajapinta rajoittaa 429:llä)."""
+    nimi = os.path.join(wd.VM, "vie-" + hashlib.sha1("\n".join(otsikot).encode()).hexdigest() + ".xml")
+    if not os.path.exists(nimi):
+        data = urllib.parse.urlencode({"pages": "\n".join(otsikot), "curonly": "1", "title": "Special:Export", "wpDownload": "1"}).encode()
+        for yritys in range(30):
+            try:
+                req = urllib.request.Request("https://en.wikipedia.org/w/index.php?title=Special:Export", data=data, headers={"User-Agent": wd.UA})
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    b = r.read()
+                open(nimi, "wb").write(b)
+                time.sleep(3)
+                break
+            except Exception as e:
+                print("vienti", yritys, e, flush=True); time.sleep(6)
+        else:
+            return {}
+    ns = "{*}"
+    return {p.findtext(ns + "title"): p.findtext(f"{ns}revision/{ns}text") or "" for p in ET.parse(nimi).getroot().iter() if p.tag.endswith("}page")}
 
 def sivut(otsikot):
-    """otsikko -> wikiteksti (uudelleenohjaukset seurattu)."""
-    out = {}
-    for i in range(0, len(otsikot), 20):
-        jono = otsikot[i:i+20]
-        jatko = {}
-        ohj, teksti = {}, {}
-        while True:
-            d = api(action="query", prop="revisions", rvprop="content", rvslots="main", redirects=1, titles="|".join(jono), **jatko)
-            q = d.get("query", {})
-            for r in q.get("normalized", []) + q.get("redirects", []):
-                ohj[r["from"]] = r["to"]
-            for s in q.get("pages", []):
-                if s.get("revisions"):
-                    teksti[s["title"]] = s["revisions"][0]["slots"]["main"]["content"]
-            if "continue" not in d:
-                break
-            jatko = d["continue"]
-        for t in jono:
-            k = t
-            for _ in range(3):
-                k = ohj.get(k, k)
-            if k in teksti:
-                out[t] = teksti[k]
-    return out
+    """otsikko -> wikiteksti, uudelleenohjaukset seurattu."""
+    raaka = {}
+    for i in range(0, len(otsikot), 40):
+        raaka.update(vie(otsikot[i:i+40]))
+    ohj = {t: m.group(1).split("#")[0].strip() for t, x in raaka.items() if (m := re.match(r"\s*#REDIRECT\s*\[\[([^\]|]+)", x, re.I))}
+    puuttuu = [o for o in set(ohj.values()) if o not in raaka]
+    for i in range(0, len(puuttuu), 40):
+        raaka.update(vie(puuttuu[i:i+40]))
+    return {t: raaka[ohj.get(t, t)] for t in otsikot if ohj.get(t, t) in raaka}
 
 def singlet(teksti):
     """[(nimi, vuosi)] taulukoiden riviotsikoista, joissa nimi on lainausmerkeissä."""
@@ -95,18 +97,13 @@ otsikot = [t for a in ART for t in (f"{a[1]} singles discography", f"{a[1]} disc
 S = sivut(otsikot)
 print("diskografiasivuja", len(S), flush=True)
 
-qid = {}
-for i in range(0, len(ART), 40):
-    d = api(action="query", prop="pageprops", ppprop="wikibase_item", redirects=1, titles="|".join(a[1] for a in ART[i:i+40]))["query"]
-    ohj = {r["from"]: r["to"] for r in d.get("normalized", []) + d.get("redirects", [])}
-    q = {s["title"]: s.get("pageprops", {}).get("wikibase_item") for s in d["pages"]}
-    for a in ART[i:i+40]:
-        k = a[1]
-        for _ in range(3):
-            k = ohj.get(k, k)
-        qid[a[1]] = q.get(k)
+arvot = " ".join("<https://en.wikipedia.org/wiki/%s>" % urllib.parse.quote(a[1].replace(" ", "_"), safe="(),'!-.*:/") for a in ART)
+qid = {urllib.parse.unquote(x["en"].rsplit("/wiki/", 1)[1]).replace("_", " "): x["x"].rsplit("/", 1)[1]
+       for x in wd.sparql("SELECT ?en ?x WHERE { VALUES ?en {%s} ?en schema:about ?x }" % arvot)}
+print("qid", len(qid), [a[1] for a in ART if a[1] not in qid], flush=True)
 
 def wikidata(q):
+    time.sleep(1)
     r = wd.sparql("""SELECT ?s ?l ?n (MIN(YEAR(?d)) AS ?v) (COUNT(DISTINCT ?p) AS ?pn) WHERE {
       ?s wdt:P175 wd:%s; wdt:P31 ?t; wikibase:sitelinks ?n; rdfs:label ?l. FILTER(LANG(?l)="en")
       VALUES ?t {wd:Q134556 wd:Q7366 wd:Q105543609}

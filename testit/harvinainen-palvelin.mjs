@@ -20,10 +20,12 @@ db.exec(fs.readFileSync("palvelin/migraatio-harvinainen.sql", "utf8"));   // toi
 db.exec(fs.readFileSync("palvelin/migraatio-joulu.sql", "utf8"));
 const D1 = {
   prepare(sql) {
+    // ?1 voi esiintyä kyselyssä monta kertaa: arvot järjestykseen numeron mukaan.
+    const numerot = [...sql.matchAll(/\?(\d+)/g)].map((m) => Number(m[1]) - 1);
     const s = db.prepare(sql.replace(/\?(\d+)/g, "?"));
     let arvot = [];
     const lause = {
-      bind(...a) { arvot = a; return lause; },
+      bind(...a) { arvot = numerot.map((i) => a[i]); return lause; },
       async first() { return s.get(...arvot) || null; },
       async all() { return { results: s.all(...arvot) }; },
       async run() { s.run(...arvot); return {}; },
@@ -89,10 +91,13 @@ vaita(`yleisin vastaus hyväksytään (${k.id}: ${ylin[1]})`, v.data && v.data.t
 vaita("yleisin vastaus antaa vähän pisteitä", v.data.pisteet <= 15, `${v.data.pisteet}`);
 vaita("muiden vastauksia ei kerrota", Object.keys(v.data).sort().join() === "nimi,osuus,pisteet,tila");
 const harvinainen = [jarj[Math.min(60, jarj.length - 1)][1], jarj[Math.min(60, jarj.length - 1)][2]];
+const ennenIltaa = (await vastaa({ p, k: k.id, t: harvinainen[1] })).data.pisteet;
+for (let i = 0; i < 25; i++) await vastaa({ p, k: k.id, t: harvinainen[1] });
 v = await vastaa({ p, k: k.id, t: harvinainen[1] });
+vaita("samasta vastauksesta samat pisteet koko päivän", v.data.pisteet === ennenIltaa, `${ennenIltaa} -> ${v.data.pisteet}`);
 vaita("harvinaisempi antaa enemmän", v.data.tila === "ok" && v.data.pisteet > 15, `${harvinainen[1]} ${v.data.pisteet}`);
 for (let i = 0; i < 3; i++) await vastaa({ p, k: k.id, t: ylin[1] });
-const rivi = db.prepare("SELECT n FROM harv_vastaukset WHERE kysymys = ? AND nimi = ?").get(k.id, ylin[1]);
+const rivi = db.prepare("SELECT n FROM harv_paiva WHERE kysymys = ? AND nimi = ?").get(k.id, ylin[1]);
 vaita("määrät kertyvät", rivi && rivi.n === 4, JSON.stringify(rivi));
 
 // Vapaa peli
@@ -128,10 +133,10 @@ if (pitka) {
   let i = 4;
   while (i < n.length - 2 && (n[i] === n[i + 1] || n[i] === " " || n[i + 1] === " ")) i++;
   const virhe = n.slice(0, i) + n[i + 1] + n[i] + n.slice(i + 2);
-  const ennen = db.prepare("SELECT SUM(n) s FROM harv_vastaukset").get().s;
+  const ennen = db.prepare("SELECT SUM(n) s FROM harv_paiva").get().s;
   v = await vastaa({ p, k: k.id, t: virhe });
   vaita(`kirjoitusvirheestä ehdotus ("${virhe}")`, v.data.tila === "ehdotus" && v.data.nimi === pitka[1], JSON.stringify(v.data).slice(0, 80));
-  vaita("ehdotus ei tallennu", db.prepare("SELECT SUM(n) s FROM harv_vastaukset").get().s === ennen);
+  vaita("ehdotus ei tallennu", db.prepare("SELECT SUM(n) s FROM harv_paiva").get().s === ennen);
   const tuntemattomia = db.prepare("SELECT COUNT(*) AS n FROM harv_tuntematon").get().n;
   v = await vastaa({ p, k: k.id, t: virhe, e: 1 });
   vaita("hylätty ehdotus pyytää koko nimen eikä tallennu", v.data.tila === "tarkenna" && db.prepare("SELECT COUNT(*) AS n FROM harv_tuntematon").get().n === tuntemattomia);
@@ -153,7 +158,7 @@ vaita("ohitus ei kerro mitään", v.status === 400);
 
 // Testisivu ja kelvottomat
 await vastaa({ p, k: k.id, t: ylin[1] }, TESTI);
-vaita("testisivun vastaukset erillään", db.prepare("SELECT n FROM harv_vastaukset WHERE kysymys = ?").get("testi:" + k.id).n === 1);
+vaita("testisivun vastaukset erillään", db.prepare("SELECT n FROM harv_paiva WHERE kysymys = ?").get("testi:" + k.id).n === 1);
 vaita("vieras osoite hylätään", (await vastaa({ p, k: k.id, t: "x" }, "https://huijari.example")).status === 403);
 const eiPaivan = kaikki.find((x) => !paivan.some((y) => y.id === x.id) && !H.paivanKysymykset(kaikki, huominen).some((y) => y.id === x.id));
 vaita("muun päivän kysymys hylätään", (await vastaa({ p, k: eiPaivan.id, t: "x" })).status === 400);
@@ -188,6 +193,24 @@ vaita("liikaa pisteitä hylätään", (await tulos({ p, pisteet: 701 })).status 
 await tulos({ p, pisteet: 300 }, TESTI);
 const tg = await palvelin.fetch(new Request(`https://x/harvinainen/tulos?p=${p}`, { headers: { origin: TESTI } }), env, ctx);
 vaita("testisivun tulokset erillään", (await tg.json()).n === 1);
+
+// Eiliset vastaukset vaikuttavat tänään, ja yöajo ei muuta pisteitä.
+{
+  const eilen = new Date(Date.now() - 86400000).toISOString().slice(0, 10), vanha = new Date(Date.now() - 5 * 86400000).toISOString().slice(0, 10);
+  const pisteet = async () => (await vastaa({ p, k: k.id, t: harvinainen[1] })).data.pisteet;
+  const e = H.ennuste(k, jarj[Math.min(60, jarj.length - 1)][3]);
+  const lisaa = db.prepare("INSERT INTO harv_paiva VALUES (?,?,?,?,?,?)");
+  lisaa.run(k.id, eilen, harvinainen[0], harvinainen[1], e, 40);
+  const jalkeen = await pisteet();
+  vaita("eilisen vastaukset laskevat pisteitä", jalkeen < ennenIltaa, `${ennenIltaa} -> ${jalkeen}`);
+  lisaa.run(k.id, vanha, harvinainen[0], harvinainen[1], e, 7);
+  const ennenYota = await pisteet(), summa = () => db.prepare("SELECT (SELECT SUM(n) FROM harv_paiva) + COALESCE((SELECT SUM(n) FROM harv_vastaukset), 0) AS s").get().s;
+  const s0 = summa();
+  await palvelin.scheduled({}, env); await palvelin.scheduled({}, env);
+  vaita("yöajo siirtää vanhat päivät kerran", summa() === s0 && db.prepare("SELECT n FROM harv_vastaukset").all().map((r) => r.n).join() === "7"
+    && db.prepare("SELECT COUNT(*) AS n FROM harv_paiva WHERE paiva = ?").get(vanha).n === 0);
+  vaita("yöajo ei muuta pisteitä", await pisteet() === ennenYota, `${ennenYota}`);
+}
 
 const oikeaNyt = Date.now;
 Date.now = () => oikeaNyt() + 40 * 86400000;

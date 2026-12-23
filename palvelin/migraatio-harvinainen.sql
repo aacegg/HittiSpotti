@@ -33,6 +33,18 @@ CREATE TABLE IF NOT EXISTS harv_tuntematon (
   n        INTEGER NOT NULL,
   PRIMARY KEY (kysymys, teksti)
 );
+-- harv_paiva: viime päivien hyväksytyt vastaukset päivittäin. Pisteisiin
+-- lasketaan vain pelattavaa päivää aiemmat, jotta samasta vastauksesta saa
+-- koko päivän samat pisteet. Yöajo siirtää vanhat tauluun harv_vastaukset.
+CREATE TABLE IF NOT EXISTS harv_paiva (
+  kysymys  TEXT NOT NULL,
+  paiva    TEXT NOT NULL,
+  vastaus  TEXT NOT NULL,
+  nimi     TEXT NOT NULL,
+  e        REAL NOT NULL,
+  n        INTEGER NOT NULL,
+  PRIMARY KEY (kysymys, paiva, vastaus)
+);
 -- harv_ilmoitus: hylätyt vastaukset, jotka pelaaja ilmoitti tulossivulla
 -- oikeiksi. n = montako ilmoitusta. Ei pelaajatietoja. Rivit poistetaan 90
 -- päivän jälkeen viimeisestä ilmoituksesta.

@@ -12,7 +12,7 @@
  *   POST /harvinainen/vastaa     { p, k, t } -> ok / eisovi / tuntematon
  * Muiden vastauksia ei näytetä koskaan, vain oma vastaus, sen taso ja pisteet.
  *
- * Pisteet lukittuvat vastaushetkellä ja tallentuvat selaimeen, joten sivun
+ * Samasta vastauksesta saa koko päivän samat pisteet. Pisteet lukittuvat ja tallentuvat selaimeen, joten sivun
  * voi sulkea kesken ja jatkaa samana päivänä. Myös putki ja omat tilastot
  * ovat vain selaimessa (historia), ja niihin lasketaan vain päivän peli.
  */
@@ -713,8 +713,8 @@
     $("h-jaa").classList.toggle("h-nappi-paa", !tila.vapaa);
     $("h-napit").classList.toggle("h-napit-vapaa", tila.vapaa);
     $("h-jaa").textContent = "Jaa tulos";
-    $("h-tarkentuu").textContent = tila.vapaa ? "Pisteet lukittuvat vastatessa. Päivän levyjahti vaihtuu keskiyöllä."
-      : "Pisteet lukittuvat vastatessa. Uudet kysymykset huomenna.";
+    $("h-tarkentuu").textContent = tila.vapaa ? "Samasta vastauksesta saavat kaikki tänään samat pisteet."
+      : "Samasta vastauksesta saavat kaikki tänään samat pisteet. Uudet kysymykset huomenna.";
     $("h-pisteet").textContent = `${yht}`;
     $("h-maksimi").textContent = `/ ${tila.kysymykset.length * 100} pistettä`;
     const levyt = tila.kysymykset.map((k, i) => {

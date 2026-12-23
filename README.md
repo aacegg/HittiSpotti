@@ -355,6 +355,10 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   korvaavat ennusteen vähitellen: yleisen vastauksen nopeasti, harvinaisen
   hitaasti, jottei yksi sattuma romahduta pisteitä (`harvinaisuus`).
   Määrät ovat kysymyskohtaisia kaikkien päivien yli (taulu `harv_vastaukset`).
+- **Samat pisteet koko päivän**: päivän vastaukset kertyvät tauluun
+  `harv_paiva`, ja pisteisiin lasketaan vain aiemmat päivät. Muuten aamulla
+  pelannut saisi samasta vastauksesta enemmän kuin illalla pelannut. Yöajo
+  siirtää vanhat päivät tauluun `harv_vastaukset`.
 - **Pisteet** lukittuvat vastaushetkellä. Ne kertovat, kuinka moni keksii
   harvinaisemman vastauksen kuin pelaaja, joten hyllytasot jakautuvat joka
   kysymyksessä samalla tavalla: Keräilykappale on harvinaisin noin 0,5 %

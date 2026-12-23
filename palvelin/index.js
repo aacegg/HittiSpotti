@@ -583,7 +583,7 @@ export default {
      * tunnistui vain kirjoitusvirheen tai nimen osan perusteella, palautetaan
      * ensin ehdotus eikä mitään tallenneta; pelaaja vahvistaa sen (v: 1) tai
      * hylkää, jolloin samaa ei enää ehdoteta (e: 1). Hyväksytty vastaus
-     * lasketaan heti mukaan, tunnistamaton teksti tallentuu ylläpitäjän
+     * vaikuttaa pisteisiin vasta seuraavasta päivästä alkaen, tunnistamaton teksti tallentuu ylläpitäjän
      * luettavaksi. Muiden vastauksia ei kerrota koskaan, ei edes kysymyksen
      * jälkeen: vain oma vastaus, sen osuus ja pisteet. */
     if (req.method === "POST" && url.pathname === "/harvinainen/vastaa") {
@@ -620,13 +620,20 @@ export default {
       if (!osuma.sopii) {
         return vastaus(JSON.stringify({ tila: "eisovi", nimi: osuma.rivi.nimi, syy: H.syy(osuma.rivi, kysymys.e) }), 200, origin);
       }
-      const m = (await env.DB.prepare(
-        "SELECT vastaus, e, n FROM harv_vastaukset WHERE kysymys = ?1").bind(avain).all()).results || [];
+      // Vain aiempien päivien vastaukset: samasta vastauksesta saa koko päivän
+      // samat pisteet, pelasi aamulla tai illalla.
+      const tanaan = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Helsinki" });
+      const pvm = !vapaa && H.paivaKelpaa(k.p) ? k.p : tanaan;
+      const m = (await env.DB.prepare(`
+        SELECT vastaus, MAX(e) AS e, SUM(n) AS n FROM (
+          SELECT vastaus, e, n FROM harv_vastaukset WHERE kysymys = ?1
+          UNION ALL SELECT vastaus, e, n FROM harv_paiva WHERE kysymys = ?1 AND paiva < ?2
+        ) GROUP BY vastaus`).bind(avain, pvm).all()).results || [];
       const h = H.harvinaisuus(kysymys, osuma.rivi.pop, osuma.rivi.id, m);
       await env.DB.prepare(`
-        INSERT INTO harv_vastaukset (kysymys, vastaus, nimi, e, n) VALUES (?1, ?2, ?3, ?4, 1)
-        ON CONFLICT(kysymys, vastaus) DO UPDATE SET n = harv_vastaukset.n + 1, e = excluded.e`)
-        .bind(avain, osuma.rivi.id, osuma.rivi.nimi, h.e).run();
+        INSERT INTO harv_paiva (kysymys, paiva, vastaus, nimi, e, n) VALUES (?1, ?2, ?3, ?4, ?5, 1)
+        ON CONFLICT(kysymys, paiva, vastaus) DO UPDATE SET n = harv_paiva.n + 1, e = excluded.e`)
+        .bind(avain, pvm, osuma.rivi.id, osuma.rivi.nimi, h.e).run();
       return vastaus(JSON.stringify({
         tila: "ok", nimi: osuma.rivi.nimi, osuus: Math.round(h.osuus * 10000) / 10000, pisteet: H.pisteet(h),
       }), 200, origin);
@@ -822,7 +829,15 @@ export default {
   async scheduled(event, env) {
     // Harvinaisimman tunnistamattomat vastaukset pois kuukauden jälkeen.
     const raja = new Date(Date.now() - HARV_SAILYTYS_PV * 86400000).toISOString().slice(0, 10);
+    // Vanhat päivät yhteismääriin. Vanhin päivä, jota voi vielä pelata, on
+    // kahden päivän takaa, joten siirto ei muuta kenenkään pisteitä.
+    const siirto = new Date(Date.now() - 2 * 86400000).toISOString().slice(0, 10);
     await env.DB.batch([
+      env.DB.prepare(`
+        INSERT INTO harv_vastaukset (kysymys, vastaus, nimi, e, n)
+        SELECT kysymys, vastaus, MAX(nimi), MAX(e), SUM(n) FROM harv_paiva WHERE paiva < ?1 GROUP BY kysymys, vastaus
+        ON CONFLICT(kysymys, vastaus) DO UPDATE SET n = harv_vastaukset.n + excluded.n, e = excluded.e`).bind(siirto),
+      env.DB.prepare("DELETE FROM harv_paiva WHERE paiva < ?1").bind(siirto),
       env.DB.prepare("DELETE FROM harv_tuntematon WHERE paiva < ?1").bind(raja),
       env.DB.prepare("DELETE FROM harv_ilmoitus WHERE paiva < ?1")
         .bind(new Date(Date.now() - 90 * 86400000).toISOString().slice(0, 10)),

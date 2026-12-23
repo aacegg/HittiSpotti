@@ -141,9 +141,9 @@ body:has(.h-vastattu) .h-tausta::after { opacity: .3; }
 /* Hyllynäkymässä yläpalkille tumma tausta, ettei seinän kirjavuus sotke sitä. */
 .h-tila { position: relative; z-index: 1; }
 .h-tila::before {
-  content: ""; position: absolute; z-index: -1; inset: -40px 0 -22px; pointer-events: none;
-  /* Reunasta reunaan border-imagella: leveä laatikko antaisi näkymän vieriä sivusuunnassa. */
-  border-image: linear-gradient(var(--bg) 60%, rgb(10 9 8 / 0)) 0 fill / 0 / 0 100vw;
+  /* fixed: koko ruudun levyinen, eikä kasvata näkymän vieritysaluetta. */
+  content: ""; position: fixed; z-index: -1; top: 0; left: 0; right: 0; height: calc(64px + env(safe-area-inset-top)); pointer-events: none;
+  background: linear-gradient(var(--bg) 60%, rgb(10 9 8 / 0));
   opacity: 0; transition: opacity .4s;
 }
 .h-vastattu .h-tila::before { opacity: 1; }

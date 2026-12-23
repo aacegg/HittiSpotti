@@ -673,7 +673,7 @@ LISAT = {
               "Rosvo-Roope|Meripojan valssi|Vanhan myllyn taru|Muistojeni valssi|Delilah|Tennessee Waltz|Edelweiss|The Last Waltz|"
               "What a Wonderful World|Vaasan valssi|Saimaan valssi|Kesäinen valssi",
     "humppa": "Juokse sinä humma|Jätkän humppa|Humppa|Polkka|Ievan polkka|Orpopojan valssi|Humppa ei kuole",
-    "virsi": "Sun haltuus, rakas Isäni|Kuule, Isä taivaan|Ylistetty Herraa|Jeesus, sinuun turvaan|Hoosianna|Herra siunaa|"
+    "hengellinen": "Sun haltuus, rakas Isäni|Kuule, Isä taivaan|Ylistetty Herraa|Jeesus, sinuun turvaan|Hoosianna|Herra siunaa|"
              "Herran siunaus|Oi Jumalan Karitsa|Siunaa ja varjele meitä|Lapsen usko|Jumalan kämmenellä|Evankeliumi|Kun on turva Jumalassa",
     "juoma": "Viinaa|Kossu|Koskenkorva|Krapula|Olutta|Nyt ryypätään|Kännissä|Whiskey in the Jar|Tequila|Red Red Wine|"
              "Juodaan viinaa|Beer|Tubthumping|Friends in Low Places",

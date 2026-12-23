@@ -1,0 +1,356 @@
+{
+ "lisaa": {
+  "laulut-lasten": [
+   {
+    "n": "Porsaita äidin oomme kaikki",
+    "sijalle": 40,
+    "a": [
+     "porsaat äidin"
+    ]
+   },
+   {
+    "n": "Mansikka on punainen marja",
+    "sijalle": 40
+   },
+   {
+    "n": "Ram sam sam",
+    "sijalle": 40,
+    "a": [
+     "a ram sam sam"
+    ]
+   },
+   {
+    "n": "Vanha holvikirkko",
+    "sijalle": 40
+   },
+   {
+    "n": "Taivas on sininen ja valkoinen",
+    "sijalle": 40
+   },
+   {
+    "n": "Puff, lohikäärme",
+    "sijalle": 300,
+    "a": [
+     "puff lohikäärme",
+     "puff the magic dragon"
+    ]
+   },
+   {
+    "n": "Maan korvessa kulkevi lapsosen tie",
+    "sijalle": 300,
+    "a": [
+     "maan korvessa kulkevi"
+    ]
+   },
+   {
+    "n": "Rosvo-Roope",
+    "sijalle": 300
+   },
+   {
+    "n": "Kymmenen pientä intiaania",
+    "sijalle": 300
+   },
+   {
+    "n": "Pai, pai paitaressu",
+    "sijalle": 300
+   },
+   {
+    "n": "Pium paum",
+    "sijalle": 300,
+    "a": [
+     "pium paum kehto heilahtaa"
+    ]
+   },
+   {
+    "n": "Karhu nukkuu",
+    "sijalle": 60
+   },
+   {
+    "n": "Hauki on kala",
+    "sijalle": 60
+   },
+   {
+    "n": "Tein minä pillin pajupuusta",
+    "sijalle": 60,
+    "a": [
+     "tein minä pillin"
+    ]
+   }
+  ],
+  "laulut-kansan": [
+   {
+    "n": "Tuu tuu tupakkarulla",
+    "sijalle": 40
+   },
+   {
+    "n": "Harakka huttua keittää",
+    "sijalle": 40
+   },
+   {
+    "n": "Iitin Tiltu",
+    "sijalle": 60
+   },
+   {
+    "n": "Joensuun Elli",
+    "sijalle": 60
+   },
+   {
+    "n": "Lampaan polska",
+    "sijalle": 60,
+    "a": [
+     "lampaanpolska"
+    ]
+   },
+   {
+    "n": "Mun kanteleeni kauniimmin soipi",
+    "sijalle": 60,
+    "a": [
+     "mun kanteleeni kauniimmin",
+     "mun kanteleeni",
+     "kanteleeni"
+    ]
+   },
+   {
+    "n": "Orpopojan valssi",
+    "sijalle": 60
+   },
+   {
+    "n": "Körö körö kirkkoon",
+    "sijalle": 60
+   },
+   {
+    "n": "Pai, pai paitaressu",
+    "sijalle": 60
+   }
+  ],
+  "laulut-isanmaa": [
+   {
+    "n": "Olen suomalainen",
+    "sijalle": 25
+   },
+   {
+    "n": "Karjalan jääkärien marssi",
+    "sijalle": 50,
+    "a": [
+     "karjalan jääkärit"
+    ]
+   },
+   {
+    "n": "Suojeluskuntain marssi",
+    "sijalle": 50,
+    "a": [
+     "suojeluskunnan marssi"
+    ]
+   },
+   {
+    "n": "Hakkapeliittain marssi",
+    "sijalle": 50,
+    "a": [
+     "hakkapeliitta marssi"
+    ]
+   }
+  ],
+  "suomart-huumori": [
+   {
+    "n": "M. A. Numminen",
+    "sijalle": 6,
+    "a": [
+     "ma numminen",
+     "numminen"
+    ]
+   },
+   {
+    "n": "Jaakko Teppo",
+    "sijalle": 6,
+    "a": [
+     "teppo"
+    ]
+   },
+   {
+    "n": "Kummeli",
+    "sijalle": 12
+   },
+   {
+    "n": "Veikko Lavi",
+    "sijalle": 12,
+    "a": [
+     "lavi"
+    ]
+   },
+   {
+    "n": "Freud Marx Engels & Jung",
+    "sijalle": 12,
+    "a": [
+     "freud marx engels jung",
+     "fmej"
+    ]
+   },
+   {
+    "n": "Pulttibois",
+    "sijalle": 12
+   },
+   {
+    "n": "Justimus",
+    "sijalle": 30
+   },
+   {
+    "n": "Sami Hedberg",
+    "sijalle": 30
+   },
+   {
+    "n": "Turo's Hevi Gee",
+    "sijalle": 30,
+    "a": [
+     "turos hevi gee",
+     "hevi gee"
+    ]
+   },
+   {
+    "n": "J. Alfred Tanner",
+    "sijalle": 30,
+    "a": [
+     "tanner"
+    ]
+   },
+   {
+    "n": "Tatu Pekkarinen",
+    "sijalle": 30
+   },
+   {
+    "n": "Kake Singers",
+    "sijalle": 30
+   }
+  ],
+  "ihmiset-idat": [
+   {
+    "n": "Joalin",
+    "sijalle": 60,
+    "a": [
+     "joalin loukamaa"
+    ],
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "nainen",
+     "suomi"
+    ]
+   }
+  ]
+ },
+ "alias": {
+  "laulut-lasten": {
+   "Pienen pieni veturi": [
+    "pieni veturi"
+   ],
+   "Leipuri Hiiva": [
+    "leipuri hiivan laulu"
+   ],
+   "Hämä-hämä-häkki": [
+    "hämä hämä häkki kiipes langalle",
+    "hämähäkki kiipes langalle"
+   ],
+   "Satu meni saunaan": [
+    "satu meni saunaan pani laukun naulaan"
+   ],
+   "Pieni ankanpoikanen": [
+    "minä olen pieni ankanpoika",
+    "pieni ankanpoika",
+    "ankanpoikanen"
+   ],
+   "Elefanttimarssi": [
+    "yksi elefantti marssi näin",
+    "pieni elefantti marssi"
+   ],
+   "Teddykarhujen huviretki": [
+    "jos metsään haluat mennä nyt"
+   ],
+   "Maijan karitsa": [
+    "liisalla oli lammas",
+    "maijalla oli karitsa"
+   ],
+   "Mörkö se lähti piiriin": [
+    "mörkö",
+    "mörkölaulu"
+   ],
+   "Tässä tulee Rölli": [
+    "röllin laulu",
+    "rölli",
+    "rölli peikko"
+   ],
+   "Sairas karhunpoika": [
+    "pikku karhunpoika"
+   ],
+   "Mirri sairastaa": [
+    "kissani mirri"
+   ]
+  },
+  "laulut-kansan": {
+   "Isontalon Antti ja Rannanjärvi": [
+    "isontalon antti",
+    "anssin jukka ja isontalon antti"
+   ],
+   "En voi sua unhoittaa poies": [
+    "en voi sua unhoittaa",
+    "en voi sua unohtaa"
+   ],
+   "Heilani kammarin ikkunan alla": [
+    "heilani"
+   ],
+   "Tula tullalla": [
+    "tula tuulan",
+    "tula tuulan tuli tei",
+    "tuulan tei"
+   ],
+   "Sinisiä, punasia ruusunkukkia": [
+    "sinisiä punaisia ruususia",
+    "sinisiä punaisia"
+   ],
+   "Niin minä neitonen sinulle laulan": [
+    "niin minä neitonen"
+   ]
+  },
+  "laulut-isanmaa": {
+   "Vala": [
+    "kuullos pyhä vala"
+   ],
+   "Veteraanin iltahuuto": [
+    "kaunis veteraanin iltahuuto"
+   ]
+  },
+  "laulut-joulu": {
+   "Sydämeeni joulun teen": [
+    "näin sydämeeni joulun teen"
+   ],
+   "Joulu on taas": [
+    "joulu on taas riemuitkaa nyt"
+   ],
+   "Oi kuusipuu": [
+    "kuusipuu"
+   ]
+  },
+  "perinne-iskelma": {
+   "Anna mulle tähtitaivas": [
+    "anna minulle tähtitaivas"
+   ]
+  }
+ },
+ "pois": {
+  "laulut-kansan": [
+   "Karjalan kumbuzil",
+   "Annukka, suaren neido",
+   "Taiganaizet",
+   "Muamoni minuo tsakkai",
+   "L'uul'i l'uul'i",
+   "Karjalani rahvas soittaa",
+   "Darja, kesriäjä",
+   "Kullervo, Kallervon poigu",
+   "Ukskiza",
+   "Kokko lensi koillisesta",
+   "Pitkä oli tämä päivä"
+  ],
+  "suomart-huumori": [
+   "Tuomari Nurmio"
+  ]
+ }
+}

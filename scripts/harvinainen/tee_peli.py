@@ -312,7 +312,7 @@ ALBUMIT_ENINTAAN = 40
 KERAYS_POIS = {"klassinen-ooppera-fr", "klassinen-ooppera-de", "klassinen-ooppera-uk", "klassinen-ooppera-us",
                "klassinen-ooppera-cz", "tapahtumat-vainelamaa", "klassinen-kapellimestari-nainen", "klassinen-sav-belgialainen",
                # iät vanhenevat ja puolisoita ei tiedä kukaan
-               "kisat-juontaja", "ulkom-yhden-hitin-ihme", "arki-disneylaulu",  # laulut-elo-disney on sama laajempana
+               "kisat-juontaja", "teema-voimaballadi", "teema-diskobiisi", "teema-haabiisi", "ulkom-yhden-hitin-ihme", "arki-disneylaulu",  # laulut-elo-disney on sama laajempana
                "ihmiset-yli80", "ihmiset-puoliso", "ihmiset-laulaja-yhtyeessa"}
 KERAYS_SUOSIO = {("klassinen-teokset-mozart", "Land der Berge"): 1, ("klassinen-teokset-mozart", "Land am Strome"): 1}
 KOODI = (HAK / "nimet.py").read_bytes() + re.search(rb"def tunniste.*?# -{5,} Listat.*?LISTAT\[lid\] = out", (HAK / "tee_peli.py").read_bytes(), re.S)[0]
@@ -718,6 +718,16 @@ for lid, ulkomaiset in (("ulkomaiset", True), ("artnimi-artistit", False)):
 # Kappaleluettelon jokainen artisti kelpaa artistiksi.
 lisaa_puuttuvat("artnimi-artistit", [(a, 5, [], []) for s in kat
                                      for a in re.split(r"\s+(?:&|feat\.?|ft\.?|x)\s+|,\s+", s["artist"]) if nrm(a)])
+
+# Makuasiat: mikä tahansa tunnettu hitti kelpaa rakkauslauluksi, bilebiisiksi
+# ja karaokebiisiksi, mutta teemakokoelmien biisit ovat edellä.
+for q in K:
+    if q["id"] in ("teema-rakkauslaulu", "teema-bilebiisi", "teema-karaokebiisi"):
+        _lista = LISTAT[q["l"]]
+        _pohja = _lista[len(_lista) * 9 // 10]["pop"]
+        _tagit = [ryhma[0] for ryhma in q["e"].get("t", [])]
+        lisaa_puuttuvat(q["l"], [(re.sub(r"\s*[\(\[].*?[\)\]]", "", s["title"]).strip(), _pohja, [], _tagit) for s in kat]
+                        + [(r["nimi"], _pohja, r["al"], _tagit) for r in LISTAT["hitit-biisit"] if r["pop"] >= 300])
 
 # Laulu tunnetaan alkusanoistaan tai puuttui keruusta kokonaan.
 ALKUSANAT = {"satumaa": ["aavan meren tuolla puolen"], "maamme": ["oi maamme suomi", "maamme laulu"]}

@@ -323,6 +323,15 @@ for polku in sorted((DATA / "kerays").glob("*.json")):
         if q["id"] in ennen:
             print("VAROITUS: kysymys kahdesti, jälkimmäinen ohitetaan:", q["id"], polku.name)
             continue
+        # Sama kysymysteksti kuin vanhassa: keruun lista on kattavampi, se korvaa.
+        # Paitsi suomalaiset: vanhassa listassa ovat myös HittiSpotin artistit.
+        if any(x["k"] == q["k"] and x["p"] == "suomi" for x in K):
+            continue
+        vanha = [x for x in K if x["k"] == q["k"] and x["p"] != "biisit"]
+        for x in vanha:
+            K.remove(x)
+            ennen.discard(x["id"])
+            print("korvattu:", x["id"], "->", q["id"])
         e = dict(q.get("e", {}))
         if e.get("s"):
             e["s"] = nrm(e["s"])

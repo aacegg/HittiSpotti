@@ -84,7 +84,7 @@ html:has(body.h-pelissa), body.h-pelissa { overflow: hidden; overscroll-behavior
 
 /* Levykauppa koko näytön taustana pelin aikana.
    Yläreunan liukuväri pitää kysymyksen luettavana. */
-.h-tausta { display: none; position: fixed; z-index: 0; inset: 0; max-width: 560px; margin: 0 auto; overflow: hidden; }
+.h-tausta { display: none; position: fixed; z-index: 0; inset: 0; overflow: hidden; }
 body.h-pelissa .h-tausta { display: block; top: var(--vvy, 0px); bottom: auto; height: var(--vvh, 100dvh); }
 /* Pelinäkymä seuraa näkyvää aluetta (visualViewport): kun iPhonen
    näppäimistö aukeaa ja selain vierittää, kysymys pysyy ylhäällä ja
@@ -98,6 +98,12 @@ body.h-pelissa .h-sivu {
   background: linear-gradient(var(--bg) 0, rgb(10 9 8 / .9) 30%, rgb(10 9 8 / 0) 48%);
 }
 body:has(.h-vastattu) .h-tausta::after { opacity: .75; }
+/* Alalaidan häivytys koko ruudun levyisenä vastausrivin ja paljastuksen alle. */
+.h-tausta::before {
+  content: ""; position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; height: 22%; pointer-events: none;
+  background: linear-gradient(rgb(10 9 8 / 0), rgb(10 9 8 / .9) 50%, var(--bg)); transition: height .5s;
+}
+body:has(.h-vastattu) .h-tausta::before { height: 40%; }
 #h-kauppa { display: block; width: 100%; height: 100%; }
 .h-sivu { position: relative; z-index: 1; }
 #h-kauppa .h-himmennys { opacity: 0; transition: opacity .5s; }
@@ -117,7 +123,6 @@ body:has(.h-vastattu) .h-tausta::after { opacity: .75; }
 #h-lomake {
   position: absolute; z-index: 2; left: 0; right: 0; bottom: 0;
   display: flex; flex-direction: column; padding: 40px 16px calc(10px + env(safe-area-inset-bottom));
-  background: linear-gradient(rgb(10 9 8 / 0), rgb(10 9 8 / .9) 38%, var(--bg));
   transition: opacity .25s;
 }
 #h-lomake .h-viesti { order: -1; margin: 0 0 8px; min-height: 1.4em; }
@@ -189,7 +194,6 @@ body:has(.h-vastattu) .h-tausta::after { opacity: .75; }
 #h-paljastus {
   position: absolute; z-index: 2; left: 0; right: 0; bottom: 0;
   padding: 56px 16px calc(20px + env(safe-area-inset-bottom));
-  background: linear-gradient(rgb(10 9 8 / 0), rgb(10 9 8 / .88) 34%, var(--bg));
 }
 .h-taso { margin: 0; font-family: var(--display); font-weight: 800; font-size: 30px; line-height: 1.1; color: var(--tc, var(--muted)); }
 .h-paljastus[data-t="1"] { --tc: var(--t1); } .h-paljastus[data-t="2"] { --tc: var(--t2); } .h-paljastus[data-t="3"] { --tc: var(--t3); }

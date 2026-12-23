@@ -204,7 +204,7 @@
     });
   }
   /* Lepoasento: koko kauppa ruudun alaosassa, yläosa jää kysymykselle. */
-  const kokoAsento = () => sovita({ x: 0, y: OFS + 240, w: KW, h: 520 }, 0.46, 1);
+  const kokoAsento = () => sovita({ x: 0, y: OFS + 240, w: KW, h: 520 }, 0.4, 0.84);
   const hyllyAsento = () => sovita({ x: HY.x - 8, y: OFS + HY.y - 10, w: HY.w + 16, h: HY.t * 5 + 14 }, 0.2, 0.7);
   const tasoAsento = (ti) => sovita({ x: HY.x - 4, y: OFS + tasonYla(ti) - 14, w: 150, h: HY.t + 22 }, 0.24, 0.66);
 
@@ -501,6 +501,13 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     $("h-tausta").innerHTML = kauppaSvg();
+    // Näppäimistön korkeus, jotta alalaidan vastausrivi nousee sen päälle (iOS).
+    const vv = window.visualViewport;
+    if (vv) {
+      const nappis = () => document.documentElement.style.setProperty("--nappis", `${Math.max(0, innerHeight - vv.height - vv.offsetTop)}px`);
+      vv.addEventListener("resize", nappis);
+      vv.addEventListener("scroll", nappis);
+    }
     addEventListener("resize", () => {
       if (!$("h-kysymys").classList.contains("h-vastattu")) { const a = kokoAsento(); asetaKamera(a.k, a.x, a.y); }
     });

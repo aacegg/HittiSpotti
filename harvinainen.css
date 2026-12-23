@@ -105,7 +105,16 @@ body:has(.h-vastattu) .h-tausta::after { opacity: .75; }
 #h-kauppa .h-levykansi .h-levy-pisteet { font-size: 6.2px; text-anchor: middle; }
 .h-takaisin { font-size: 22px; line-height: 1; color: var(--muted); text-decoration: none; }
 
-#h-lomake { transition: opacity .25s; }
+/* Vastausrivi ruudun alalaidassa; näppäimistön auetessa se nousee sen
+   yläpuolelle (--nappis, ks. harvinainen.js). Viesti rivin yläpuolella. */
+#h-lomake {
+  position: fixed; z-index: 2; left: 0; right: 0; bottom: var(--nappis, 0px); max-width: 560px; margin: 0 auto;
+  display: flex; flex-direction: column; padding: 40px 16px calc(10px + env(safe-area-inset-bottom));
+  background: linear-gradient(rgb(10 9 8 / 0), rgb(10 9 8 / .9) 38%, var(--bg));
+  transition: opacity .25s;
+}
+#h-lomake .h-viesti { order: -1; margin: 0 0 8px; min-height: 1.4em; }
+#h-lomake .h-linkki { margin: 6px auto 0; padding: 4px 8px; }
 #h-lomake.h-pois { opacity: 0; pointer-events: none; }
 
 /* Paljastus: koko levyinen levyhylly, löytö sen alla */

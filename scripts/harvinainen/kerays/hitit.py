@@ -229,6 +229,16 @@ KASIN = [
 ]
 
 
+# käsin korjattu suosio: nämä suomalainen pelaaja keksii ensimmäisten joukossa
+TUNNETUT = """Yesterday|Hey Jude|(I Can't Get No) Satisfaction|I Want to Hold Your Hand|My Way|What a Wonderful World|Oh, Pretty Woman|Delilah|Puhelinlangat laulaa|Letkis|Satumaa|
+Bohemian Rhapsody|Hotel California|Imagine|Dancing Queen|Mamma Mia|Waterloo|Stairway to Heaven|Smoke on the Water|We Will Rock You|Highway to Hell|Stayin' Alive|I Will Survive|Paratiisi|Vasten auringon siltaa|
+The Final Countdown|I Want to Break Free|Billie Jean|Thriller|Take On Me|Like a Virgin|Eye of the Tiger|Careless Whisper|Last Christmas|Wake Me Up Before You Go-Go|Tahroja paperilla|Vuonna '85|Levoton tuhkimo|Hengaillaan|Sata salamaa|
+Smells Like Teen Spirit|Wonderwall|...Baby One More Time|Wannabe|Barbie Girl|Macarena|My Heart Will Go On|Zombie|Nothing Else Matters|Freestyler|Sandstorm|
+Hard Rock Hallelujah|Poker Face|Umbrella|Toxic|Lose Yourself|In the End|I Gotta Feeling|In the Shadows|Levikset repee|
+Despacito|Shape of You|Uptown Funk|Gangnam Style|Call Me Maybe|Happy|Let It Go|Missä muruseni on|
+Blinding Lights|Dance Monkey|As It Was|Flowers|Cha Cha Cha|Ich komme"""
+
+
 class Rivit:
     def __init__(self):
         self.r = {}
@@ -350,7 +360,10 @@ def main():
                 if onko_duetto(at, linkit):
                     tagit.append("duetto")
                 vanha = x["s"] if x else 0
-                rivit.lisaa(nimi, max(vanha, 0) + bonus if vanha else bonus + (200 if fi else 40), tagit)
+                lisays = 0 if x and bonus in x["lkm"] else bonus
+                rivit.lisaa(nimi, vanha + lisays if vanha else bonus + (200 if fi else 40), tagit)
+                if k in rivit.r:
+                    rivit.r[k]["lkm"].add(bonus)
 
     for y in range(1959, 2026):
         kaavio(f"Billboard Year-End Hot 100 singles of {y}", y, [], 25)
@@ -378,6 +391,11 @@ def main():
         tagit = [vt(y) for y in vuodet] + ["suomi" if fi else "ulko"]
         rivit.lisaa(nimi, x["s"] if x else (500 if fi else 300), tagit)
     lahteet.append("käsin lisätyt ilmeiset hitit ja vuosikymmenet (KASIN, ei lähteistä tarkistettu)")
+
+    for i, nimi in enumerate(x.strip() for x in TUNNETUT.split("|")):
+        x = rivit.r.get(nrm(nimi))
+        if x:
+            x["s"] = max(x["s"], 2000)
 
     lista = []
     for k, x in rivit.r.items():

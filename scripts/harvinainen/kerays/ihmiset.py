@@ -306,7 +306,7 @@ KARKI = {
         "Ozzy Osbourne": 180, "Vesa-Matti Loiri": 200, "Juice Leskinen": 190, "Irwin Goodman": 180,
         "Kari Tapio": 170, "Olavi Virta": 160, "Tapio Rautavaara": 140, "Rauli Badding Somerjoki": 130,
         "Kirka": 130, "Juha Vainio": 110, "Olli Lindholm": 120, "Topi Sorsakoski": 90, "Jean Sibelius": 90,
-        "Gene Simmons": 90, "Laila Kinnunen": 70, "Aki Sirkesalo": 70, "Pave Maijanen": 70, "Robin": 3, "Marilyn Monroe": 60,
+        "Gene Simmons": 90, "Laila Kinnunen": 70, "Aki Sirkesalo": 70, "Pave Maijanen": 70, "Robin": 3, "Marilyn Monroe": 60, "Ludwig van Beethoven": 60, "Antonio Vivaldi": 40,
     },
     "idat": {
         "Paul McCartney": 300, "Mick Jagger": 270, "Elton John": 260, "Bob Dylan": 200, "Cher": 190,
@@ -314,11 +314,11 @@ KARKI = {
         "Danny": 130, "Paula Koivuniemi": 130, "Frederik": 100,
         "Billie Eilish": 250, "Olivia Rodrigo": 110, "Shawn Mendes": 100, "Zara Larsson": 130,
         "Robin Packalen": 200, "Turisti": 120, "Averagekidluke": 80, "Lauri Haav": 80,
-        "Pepe Willberg": 50, "Eino Grön": 50, "Pirkka-Pekka Petelius": 30,
+        "Pepe Willberg": 50, "Sylvester Stallone": 20, "Eino Grön": 50, "Pirkka-Pekka Petelius": 30,
     },
     "nayttelijat": {
         "Vesa-Matti Loiri": 220, "Samuli Edelmann": 170, "Jennifer Lopez": 220, "Elvis Presley": 250,
-        "Cher": 220, "Lady Gaga": 250, "Will Smith": 180, "Justin Timberlake": 180,
+        "Cher": 220, "Lady Gaga": 250, "Volodymyr Zelenskyi": 5, "Will Smith": 180, "Justin Timberlake": 180,
     },
     "yhtyelaiset": {
         "Freddie Mercury": 340, "John Lennon": 300, "Paul McCartney": 300, "Ozzy Osbourne": 230,

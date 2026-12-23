@@ -598,6 +598,75 @@ LEMPINIMET = {
     "pavarotti": "Luciano Pavarotti", "bocelli": "Andrea Bocelli", "sibelius": "Jean Sibelius", "vivaldi": "Antonio Vivaldi",
     "tsaikovski": "Pjotr Tšaikovski", "hammarberg": "Irwin Goodman",
 }
+# Vuosikymmenlistaan kaikki artistien biisit, joiden vuosi tiedetään
+# (kerays/biisivuodet.py). Suosio artistin oman biisilistan mukaan.
+_vuodet = DATA / "biisivuodet.json"
+if _vuodet.exists() and "hitit-biisit" in LISTAT:
+    hitit = LISTAT["hitit-biisit"]
+    hitti = {}
+    for r in hitit:
+        for a in [nrm(r["nimi"]), *r["al"]]:
+            hitti.setdefault(a, r)
+    alaraja = sorted(r["pop"] for r in hitit)[len(hitit) // 2]
+    uusia = 0
+    # Maa ja vuosikymmen yhdessä ("suomi-1980"), ettei ulkomaisen hitin
+    # suomalainen cover tee siitä suomalaista 1970-luvun biisiä.
+    pari = lambda maa, vv: {f"{maa}-{v}" for v in vv}
+    for r in hitit:
+        vv = [t[2:] for t in r["tagit"] if t.startswith("v-")]
+        r["tagit"] = sorted({*r["tagit"], *(p for m in ("suomi", "ulko") if m in r["tagit"] for p in pari(m, vv))})
+    alkup = defaultdict(set)     # tunnettu biisi -> parit, joissa se on esittäjänsä kärkibiisi
+    TUNNETTU = 300
+    for maa, artistit in json.loads(_vuodet.read_text()).items():
+        for artisti, biisit in artistit.items():
+            slug = artisti.replace(" ", "-")
+            lista = next((LISTAT[f"{alku}-{slug}"] for alku in ("biisit", "bm", "tutut") if f"{alku}-{slug}" in LISTAT), [])
+            nimet = {a: (n, r) for n, r in enumerate(lista) for a in [nrm(r["nimi"]), *r["al"]]}
+            paras = max((hitti[nrm(r["nimi"])]["pop"] for r in lista[:10] if nrm(r["nimi"]) in hitti), default=alaraja)
+            for biisi, (alku, loppu) in biisit.items():
+                if biisi not in nimet:
+                    continue
+                sija, oma = nimet[biisi]
+                vv = range(alku // 10 * 10, loppu + 1, 10)
+                r = hitti.get(nrm(oma["nimi"]))
+                if r and r["pop"] >= TUNNETTU:
+                    if sija < 12:
+                        alkup[r["id"]] |= pari(maa, vv)
+                    continue
+                if r:
+                    r["tagit"] = sorted({*r["tagit"], maa, *(f"v-{v}" for v in vv), *pari(maa, vv)})
+                    continue
+                r = {"id": tunniste(f"hitit-biisit:{nrm(oma['nimi'])}"), "nimi": oma["nimi"], "al": [],
+                     "tagit": [maa, *(f"v-{v}" for v in vv), *sorted(pari(maa, vv))],
+                     "pop": min(TUNNETTU - 1, max(0.5, 0.5 * paras / (1 + sija)))}
+                hitti[nrm(oma["nimi"])] = r
+                hitit.append(r)
+                uusia += 1
+    # Tunnetuille hiteille vain esittäjänsä kärkibiisien vuosikymmenet; coverien
+    # ja uusintajulkaisujen vuodet pois, muuten Yesterday olisi 2010-luvun hitti.
+    for r in hitit:
+        parit = alkup.get(r["id"])
+        if parit:
+            vv = {p.split("-")[1] for p in parit}
+            muut = [t for t in r["tagit"] if t in ("us1", "fi1", "duetto")]
+            r["tagit"] = sorted({*muut, *parit, *(f"v-{v}" for v in vv), *(p.split("-")[0] for p in parit)})
+    # Kappaleluettelon vuodet on tarkistettu käsin, joten ne kelpaavat aina.
+    suomalaisia = {x for lid in ("suomi-artistit", "suomalaiset") for r in LISTAT.get(lid, []) for x in [nrm(r["nimi"]), *r["al"]]}
+    for s in kat:
+        nimi = re.sub(r"\s*[\(\[].*?[\)\]]", "", s["title"]).strip()
+        r = hitti.get(nrm(nimi)) or hitti.get(nrm(s["title"]))
+        if not r or not s.get("year"):
+            continue
+        tekijat = [nrm(a) for a in re.split(r"\s+(?:&|feat\.?|ft\.?|x)\s+|,\s+", s["artist"])] + [nrm(s["artist"])]
+        maa, v = "suomi" if any(t in suomalaisia for t in tekijat) else "ulko", s["year"] // 10 * 10
+        r["tagit"] = sorted({*r["tagit"], maa, f"v-{v}", f"{maa}-{v}"})
+    for q in K:
+        m = re.match(r"^hitit-(suomi|ulko)-(\d{4})$", q["id"])
+        if m:
+            q["e"] = {"t": [[f"{m[1]}-{m[2]}"]]}
+    lisaa_lista("hitit-biisit", hitit)
+    print("vuosikymmenlistaan lisätty:", uusia)
+
 # Laulu tunnetaan alkusanoistaan tai puuttui keruusta kokonaan.
 ALKUSANAT = {"satumaa": ["aavan meren tuolla puolen"], "maamme": ["oi maamme suomi", "maamme laulu"]}
 for rivit in LISTAT.values():

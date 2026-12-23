@@ -72,7 +72,7 @@ def tarkista(polku):
             virheet.append(f"{qid}: lista {q.get('l')!r} puuttuu")
             continue
         sopivat = [r for r in d["listat"][q["l"]] if nrm(r.get("n", "")) and tayttaa(r, q.get("e", {}))]
-        if len(sopivat) < 30:
+        if len(sopivat) < (8 if q.get("albumi") else 30):
             virheet.append(f"{qid}: vain {len(sopivat)} sopivaa vastausta")
         q["_n"] = len(sopivat)
         q["_kärki"] = [r["n"] for r in sorted(sopivat, key=lambda r: -r.get("s", 0))[:5]]

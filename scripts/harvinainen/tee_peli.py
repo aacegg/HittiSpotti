@@ -160,8 +160,20 @@ print("suomalaiset", len(LISTAT["suomalaiset"]), "joista katalogista lisätty", 
 
 # Pitkä häntä pois: tuskin kukaan kirjoittaa henkilöä, jolla on kaksi
 # kieliversiota eikä yhtään levytystä, ja lista on joka päivä ladattavana.
-lisaa_lista("ulkomaiset", wd_lista("ulkomaiset", "ulkomaiset", suodin=lambda e: e["s"] > 2 or e.get("w", 0) > 0, henkilot=True,
-                                   tagit=lambda e: [e["t"], *e.get("m", [])]))
+# Käsin korjattu kärki: Suomessa tutuimmat ulkomaiset yhtyeet, joita
+# kieliversiomäärä aliarvioi (ABBA jäi B-puoleksi), ja muutama yliarvioitu.
+ULK_KASIN = {"abba": 260, "queen": 255, "the beatles": 250, "metallica": 215, "the rolling stones": 205,
+             "ac/dc": 200, "nirvana": 190, "u2": 190, "coldplay": 190, "pink floyd": 185, "led zeppelin": 180,
+             "kiss": 175, "rammstein": 175, "iron maiden": 175, "guns n' roses": 175, "bon jovi": 170,
+             "linkin park": 170, "roxette": 165, "imagine dragons": 160, "red hot chili peppers": 160,
+             "green day": 155, "europe": 150, "carpenters": 100, "paramore": 95, "motorhead": 110}
+ULK_KASIN = {nrm(k): v for k, v in ULK_KASIN.items()}
+ulk = wd_lista("ulkomaiset", "ulkomaiset", suodin=lambda e: e["s"] > 2 or e.get("w", 0) > 0, henkilot=True,
+               tagit=lambda e: [e["t"], *e.get("m", [])])
+for r in ulk:
+    if "yhtye" in r["tagit"] and nrm(r["nimi"]) in ULK_KASIN:
+        r["pop"] = ULK_KASIN[nrm(r["nimi"])]
+lisaa_lista("ulkomaiset", ulk)
 lisaa_lista("soittimet", wd_lista("soittimet", "soittimet", suodin=lambda e: not SOITIN_POIS.search(e["n"]),
                                   tagit=lambda e: e.get("laji", [])))
 # Musiikkityylit: Wikidatan kieliversiomäärä painottaa maailmalla tunnettuja
@@ -305,13 +317,16 @@ for polku in sorted((DATA / "kerays").glob("*.json")):
         if e.get("s"):
             e["s"] = nrm(e["s"])
         sija = None
-        if polku.name in SIJAKERROIN:
+        if polku.name == "albumit.json":
+            # Albumikeruu tunnetuimmasta artistista alkaen: harvemmin kuin biisit.
+            sija = round(d["kysymykset"].index(q) * 2 + 60, 1)
+        elif polku.name in SIJAKERROIN:
             sija = round(d["kysymykset"].index(q) * SIJAKERROIN[polku.name], 1)
             if "albumi" in q["k"]:
                 if sija > ALBUMIT_ENINTAAN:
                     continue
                 sija = round(sija * 3 + 60, 1)    # albumit biisejä vaikeampia: harvemmin
-        K.append({"id": q["id"], "k": q["k"], "l": q["l"], "p": q["p"], "e": e, **({"v": 1} if q.get("vajaa") else {}),
+        K.append({"id": q["id"], "k": q["k"], "l": q["l"], "p": q["p"], "e": e, **({"v": 1} if q.get("vajaa") else {}), **({"albumi": 1} if q.get("albumi") else {}),
                   **({"r": sija} if sija is not None else {})})
         ennen.add(q["id"])
     print("keruu", polku.name, len(d["listat"]), "listaa", len(d["kysymykset"]), "kysymystä")
@@ -357,7 +372,8 @@ kaytetyt = set()
 ulos_k = []
 for q in K:
     sopivat = [r for r in LISTAT[q["l"]] if tayttaa(r, q["e"])]
-    if len(sopivat) < 30:
+    # Albumikysymyksessä täydellinen studioalbumilista riittää (vähintään 8).
+    if len(sopivat) < (8 if q.pop("albumi", 0) else 30):
         print("POIS, liian vähän vastauksia:", q["id"], len(sopivat))
         continue
     pop = [max(pyorista(r["pop"]), 1e-6) for r in sopivat]

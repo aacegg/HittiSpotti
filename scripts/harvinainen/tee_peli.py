@@ -460,7 +460,7 @@ ALBUMIT_TUTUT = ("Queenin", "The Beatlesin", "Metallican", "ABBA:n", "Madonnan",
                  "Popedan", "Leevi and the Leavingsin", "Nightwishin", "Apulannan", "Cheekin", "HIMin")
 # Helppouden mukaan kerätyt keruut (laulut, biisinimet, arki, tutut artistit)
 # menevät sellaisinaan; niiden agentit ohjeistettiin tekemään vain helppoja.
-HELPOT = ("laulut-", "nimet-", "arki-", "tutut-", "hitit-", "artnimi-", "ihmiset-", "perinne-", "suomart-", "teema-", "levyt-", "kisat-", "ulkom-", "sanat-", "yhtye-", "paikat-")
+HELPOT = ("laulut-", "nimet-", "arki-", "tutut-", "hitit-", "artnimi-", "ihmiset-", "perinne-", "suomart-", "teema-", "levyt-", "kisat-", "ulkom-", "sanat-", "yhtye-", "paikat-", "sanat2-", "uudet-", "tilanne-")
 # Tutut-keruusta pois artistit, joita harva suomalainen tuntee.
 TUTUT_POIS = ("Three Days Gracen", "Skilletin", "Powerwolfin", "Noah Kahanin", "Gracie Abramsin", "Bring Me the Horizonin",
               "Snow Patrolin", "Journeyn", "Whitesnaken", "Def Leppardin", "Status Quon", "Cliff Richardin", "Neil Diamondin",

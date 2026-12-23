@@ -1,0 +1,12762 @@
+{
+ "aihe": "elokuvalaulut",
+ "lahteet": [
+  "Wikidata SPARQL (sitelinks, suomenkieliset nimet)",
+  "en.wikipedia: elokuva- ja soundtrack-artikkelit (149 sivua)",
+  "en.wikipedia: Academy Award for Best Original Song"
+ ],
+ "listat": {
+  "laulut-elo-disney": [
+   {
+    "n": "Let It Go",
+    "s": 1000,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Taakse jää"
+    ]
+   },
+   {
+    "n": "Hakuna Matata",
+    "s": 992,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Under the Sea",
+    "s": 984,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Meren alla"
+    ]
+   },
+   {
+    "n": "Can You Feel the Love Tonight",
+    "s": 968,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Whole New World",
+    "s": 960,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Aivan uusi maailma"
+    ]
+   },
+   {
+    "n": "The Bare Necessities",
+    "s": 952,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Bare Necessities"
+    ]
+   },
+   {
+    "n": "Beauty and the Beast",
+    "s": 944,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Supercalifragilisticexpialidocious",
+    "s": 936,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Supercalifragilistic",
+     "Superkalifragilistikekspialidoosis",
+     "superoptihupilystivekkuloistokainen"
+    ]
+   },
+   {
+    "n": "I Just Can't Wait to Be King",
+    "s": 928,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "How Far I'll Go",
+    "s": 920,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You're Welcome",
+    "s": 912,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You've Got a Friend in Me",
+    "s": 904,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Friend in Me"
+    ]
+   },
+   {
+    "n": "Do You Want to Build a Snowman?",
+    "s": 896,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Rakennetaanko lumiukko",
+     "Tehdäänkö lumiukko"
+    ]
+   },
+   {
+    "n": "Colors of the Wind",
+    "s": 888,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We Don't Talk About Bruno",
+    "s": 880,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Part of Your World",
+    "s": 872,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Into the Unknown",
+    "s": 864,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Tuntemattomaan"
+    ]
+   },
+   {
+    "n": "When You Wish Upon a Star",
+    "s": 856,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Friend Like Me",
+    "s": 848,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reflection",
+    "s": 840,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You'll Be in My Heart",
+    "s": 832,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Heigh-Ho",
+    "s": 824,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I See the Light",
+    "s": 816,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Wanna Be Like You",
+    "s": 808,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kiss the Girl",
+    "s": 800,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "For the First Time in Forever",
+    "s": 792,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Love Is an Open Door",
+    "s": 784,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Spoonful of Sugar",
+    "s": 776,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Go the Distance",
+    "s": 760,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I'll Make a Man Out of You",
+    "s": 752,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Be Our Guest",
+    "s": 744,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Be Prepared",
+    "s": 736,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Arabian Nights",
+    "s": 728,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Shiny",
+    "s": 720,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Surface Pressure",
+    "s": 712,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Remember Me",
+    "s": 704,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We Are the Champions",
+    "s": 162,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bésame Mucho (Inspirado en",
+    "s": 138,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Bésame Mucho"
+    ]
+   },
+   {
+    "n": "You Are Not Alone",
+    "s": 111,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La Vie en rose",
+    "s": 108,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Umbrella",
+    "s": 93,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wannabe",
+    "s": 81,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Lion Sleeps Tonight",
+    "s": 78,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Wimoweh"
+    ]
+   },
+   {
+    "n": "Mbube",
+    "s": 78,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Wimoweh"
+    ]
+   },
+   {
+    "n": "Shut Up and Drive",
+    "s": 75,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Octopus's Garden",
+    "s": 75,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Imperial March",
+    "s": 60,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Imperiumin marssi"
+    ]
+   },
+   {
+    "n": "Exile",
+    "s": 60,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Circle of Life/Nants' Ingonyama",
+    "s": 60,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Circle of Life"
+    ]
+   },
+   {
+    "n": "Ain't No Mountain High Enough",
+    "s": 57,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Don't Go Breaking My Heart",
+    "s": 57,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Celebration",
+    "s": 54,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "So Long, Marianne",
+    "s": 54,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It's the End of the World as We Know It (And I Feel Fine)",
+    "s": 48,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "It's the End of the World as We Know It"
+    ]
+   },
+   {
+    "n": "Try Everything",
+    "s": 48,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Someday My Prince Will Come",
+    "s": 47,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La Llorona",
+    "s": 42,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Chim Chim Cher-ee",
+    "s": 41,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Dream Is a Wish Your Heart Makes",
+    "s": 39,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bibbidi-Bobbidi-Boo",
+    "s": 39,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "For He's a Jolly Good Fellow",
+    "s": 39,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Down to Earth",
+    "s": 39,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kite Takes Off (quotes",
+    "s": 39,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "That's Amore",
+    "s": 36,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We Belong Together",
+    "s": 36,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Welcome to the Family",
+    "s": 33,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Zoo",
+    "s": 33,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sugar Rush",
+    "s": 33,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Spirit",
+    "s": 33,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Once Upon a Dream",
+    "s": 30,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Shake a Tail Feather",
+    "s": 30,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "That's How You Know",
+    "s": 30,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Siitä Sen Rakkauden Tietää"
+    ]
+   },
+   {
+    "n": "Zero",
+    "s": 30,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "This Is Halloween",
+    "s": 30,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ride Like the Wind",
+    "s": 30,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Iko Iko",
+    "s": 30,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The U.S. Air Force",
+    "s": 27,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Show Yourself",
+    "s": 27,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "When Can I See You Again?",
+    "s": 27,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Thought I Lost You",
+    "s": 27,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "If I Didn't Have You",
+    "s": 27,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sh-Boom",
+    "s": 27,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mary Poppins Arrives (quotes",
+    "s": 27,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Wan'na Be Like You (The Monkey Song)",
+    "s": 24,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "I Wan'na Be Like You"
+    ]
+   },
+   {
+    "n": "Silence Is Golden",
+    "s": 24,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "In Summer",
+    "s": 24,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dos Oruguitas",
+    "s": 24,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Two Oruguitas",
+    "s": 24,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Immortals",
+    "s": 24,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "When She Loved Me",
+    "s": 24,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Life Is a Highway",
+    "s": 24,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Family",
+    "s": 23,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Belle",
+    "s": 21,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "My Funny Friend and Me",
+    "s": 21,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wind",
+    "s": 21,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Real Gone",
+    "s": 21,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You Can't Catch Me",
+    "s": 21,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Takedown",
+    "s": 21,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Coconut",
+    "s": 21,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Whistle While You Work",
+    "s": 20,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reindeer(s) Are Better Than People",
+    "s": 20,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Reindeer Are Better Than People",
+     "Reindeers Are Better Than People"
+    ]
+   },
+   {
+    "n": "He Lives in You",
+    "s": 20,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bella Notte",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Love",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fanfare",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Poor Unfortunate Souls",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bedtime",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Heaven's Light/Hellfire",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Won't Say (I'm in Love)",
+    "s": 18,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "I Won't Say"
+    ]
+   },
+   {
+    "n": "True to Your Heart",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Happy Working Song",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "So Close",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "All Is Found",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Next Right Thing",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reboot",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Ballad of the Lonesome Cowboy",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Our Town",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Steal the Show",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Find the Way",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Loyal Brave True",
+    "s": 18,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Perfect Nanny",
+    "s": 17,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "With a Smile and a Song",
+    "s": 15,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Magic Key",
+    "s": 15,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Feed the Birds (Tuppence a Bag)",
+    "s": 15,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Feed the Birds"
+    ]
+   },
+   {
+    "n": "Strangers Like Me",
+    "s": 15,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Look Through My Eyes",
+    "s": 15,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Frozen Heart",
+    "s": 15,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fixer Upper",
+    "s": 15,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Family Madrigal",
+    "s": 15,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You Got Lucky",
+    "s": 15,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I've Been Everywhere",
+    "s": 15,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Prince Ali",
+    "s": 15,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "(Underneath the) Lovely London Sky (quotes",
+    "s": 15,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Lovely London Sky (quotes"
+    ]
+   },
+   {
+    "n": "Off to Topsy's (quotes",
+    "s": 15,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Silly Song",
+    "s": 14,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "True Love's Kiss",
+    "s": 14,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Down in New Orleans",
+    "s": 14,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Silly Song (The Dwarfs' Yodel Song)",
+    "s": 12,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "The Silly Song"
+    ]
+   },
+   {
+    "n": "Pinocchio (Danger)",
+    "s": 12,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Pinocchio"
+    ]
+   },
+   {
+    "n": "Give A Little Whistle",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I've Got No Strings",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sister Suffragette",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Stay Awake",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Something There",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Human Again",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Someday",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Leventiá! (Λεβεντιά!) (I'll Make a Man Out of You)",
+    "s": 12,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Leventiá!"
+    ]
+   },
+   {
+    "n": "No Way Out (Theme from Brother Bear)",
+    "s": 12,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "No Way Out"
+    ]
+   },
+   {
+    "n": "Stir It Up",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ever Ever After",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Almost There",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Un Poco Loco",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nobody Like U",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "How Does a Moment Last Forever (Music Box)",
+    "s": 12,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "How Does a Moment Last Forever"
+    ]
+   },
+   {
+    "n": "How Does a Moment Last Forever",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Candle on the Water",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Prince",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Limbo Rock",
+    "s": 12,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Life I Lead",
+    "s": 11,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fidelity Fiduciary Bank",
+    "s": 11,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Let's Go Fly a Kite",
+    "s": 11,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Baby Mine",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "So This Is Love",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Alice in Wonderland",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Sailor's Hornpipe",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "What Made the Red Man Red?",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Never Smile at a Crocodile",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Love to Laugh",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Step in Time",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Man Has Dreams",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Age of Not Believing",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fathoms Below",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gaston",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Mob Song",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Virginia Company",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Savages",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "If I Never Knew You",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Want",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Bells of Notre Dame",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "God Help the Outcasts",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Girl Worth Fighting For",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Two Worlds",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Son of Man",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Little Wonders",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Never Knew I Needed",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Friends on the Other Side",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I've Got a Dream",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lost in the Woods",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Know Who You Are",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "So Much More",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Making Christmas",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Road Trip",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La Bikina (Inspirado en",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "One Jump Ahead",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Evermore",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nowhere to Go But Up (quotes",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Magic Papers (quotes",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We Are One",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Love Will Find a Way",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Witch",
+    "s": 9,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Winnie the Pooh",
+    "s": 8,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Wonderful Thing About Tiggers",
+    "s": 8,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Tiikerin pomppulaulu"
+    ]
+   },
+   {
+    "n": "One Song",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hi-Diddle-Dee-Dee",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Tramp",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sleeping Beauty",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jolly Holiday",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Trust in Me",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Colonel Hathi's March",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "That's What Friends Are For (The Vulture Song)",
+    "s": 6,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "That's What Friends Are For"
+    ]
+   },
+   {
+    "n": "My Own Home",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Abba Dabba Honeymoon",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "That's What Friends Are For",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "What'cha Wanna Do",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Not in Nottingham",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rumbly in My Tumbly",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Little Black Rain Cloud",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Rather Blustery Day",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Heffalumps and Woozles",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hip Hip Pooh-Ray!",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "With a Flair",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Step in the Right Direction",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Portobello Road",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Beautiful Briny",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Substitutiary Locomotion",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nobody's Problems",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Eglantine",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Les Poissons",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Just Around the Riverbend",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Out There",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Topsy Turvy",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Guy Like You",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Speak of the Devil",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Honor to Us All",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "All I Know",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Give Me the Simple Life",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "There's a Great Big Beautiful Tomorrow",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "When We're Human",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "When Will My Life Begin?",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mother Knows Best",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sisters",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cavern",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Heartache",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fire in the Sky",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Stronger Together",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lead the Way",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Into the Light",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Overnight Sensation",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Desperate Measures",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Breaking Up",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kidnap the Sandy Claws",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Use Your Head",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "My Heart Would Know",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "My Old Yellow Car",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "U Know What's Up",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Telescope",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Elemental",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hot Air Balloon",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Aria",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Days in the Sun",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We Go Together",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Something Wild",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Forget About Love",
+    "s": 6,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet the Family",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Stampede!",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Second Star to the Right",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Carriage Ride",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Rescue",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Transformation",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Star Is Born",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "So Long",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Home",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tulou Tagaloa",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We Know the Way",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Games",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fate and Destiny",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ancestors",
+    "s": 5,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I'm Wishing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bluddle-Uddle-Um-Dum (The Dwarfs' Washing Song)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Bluddle-Uddle-Um-Dum"
+    ]
+   },
+   {
+    "n": "Music in Your Soup",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You're Never Too Old to Be Young",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dig-a-Dig Dig / Heigh Ho",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I'm Wishing / One Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dwarfs' Yodel Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Some Day My Prince Will Come",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Magic Mirror",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Queen Theme",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Far into the Forest",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Animal Friends/ With a Smile and a Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Just Like a Doll's House",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Let's See What's Upstairs",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "There's Trouble a-Brewin'",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It's a Girl",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hooray! She Stays",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I've Been Tricked",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Dwarfs' Yodel Song (The Silly Song)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "The Dwarfs' Yodel Song"
+    ]
+   },
+   {
+    "n": "Pleasant Dreams",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Special Sort of Death",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Why Grumpy, You Do Care",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Makin' Pies",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Have a Bite",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Chorale for Snow White",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pinocchio",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pinocchio Story",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Little Wooden Head",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I'm a Happy Go Lucky Fellow",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jiminy Cricket",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Honest John",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "As I Was Saying to the Duchess",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Three Cheers for Anything",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Monstro the Whale",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Turn on the Old Music Box",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cricket Theme",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Blue Fairy Arrives",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pinocchio Goes To School",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hi-Diddle-Dee-Dee (An Actor's Life for Me)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Hi-Diddle-Dee-Dee"
+    ]
+   },
+   {
+    "n": "The Whale Chase",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Logos / Intro",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Train's a Comin'",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Homecoming",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dumbo's Theme",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Clowns 1",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Vandevere's Arrival",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dumbo Soars",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Happy Days",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Goodbye Mrs. Jumbo",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Photographs / First Flight",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Colosseum",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pink Elephants on Parade",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Colette's Theme",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "First Rehearsal",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Clowns 2",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nightmare Island",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dumbo in Hell",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Holt in Action",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Searching for Milly",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Breakout",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rescuing the Farriers",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Final Confrontation",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Medici Circus / Miracles Can Happen",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Carnival Music",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Casey Junior",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Look Out for Mr. Stork",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Song of the Roustabouts",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Clown Song (A.K.A. We're Gonna Hit the Big Boss for a Raise)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "The Clown Song"
+    ]
+   },
+   {
+    "n": "When I See an Elephant Fly",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Love Is a Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Little April Shower",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Let's Sing a Gay Little Spring Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Looking for Romance (I Bring You a Song)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Looking for Romance"
+    ]
+   },
+   {
+    "n": "Cinderella",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "O, Cinderella",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Oh, Sing Sweet Nightingale",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Work Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "In a World of My Own",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I'm Late",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Caucus Race",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "How Do You Do and Shake Hands?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Walrus and the Carpenter",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Old Father William",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We'll Smoke the Blighter Out",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "All in the Golden Afternoon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A-E-I-O-U (The Caterpillar Song)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "A-E-I-O-U"
+    ]
+   },
+   {
+    "n": "Twas Brillig",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Unbirthday Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Very Good Advice",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Painting the Roses Red",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Who's Been Painting My Roses Red?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Beyond the Laughing Sky",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dream Caravan",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A-E-I-O-U",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Everything Has a Useness",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I'm Odd",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "So They Say",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "When the Wind is in the East",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gavotte of the Cards",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Entrance of the Executioner",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Beware the Jabberwock",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "If You'll Believe in Me",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Beautiful Soup",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Lobster Quadrille (Will You Join the Dance?)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "The Lobster Quadrille"
+    ]
+   },
+   {
+    "n": "Speak Roughly to Your Little Boy",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Humpty Dumpty",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You Can Fly!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Pirate's Life",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Following the Leader",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Your Mother and Mine",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Elegant Captain Hook",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Boatswain's Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Another Perfect Day (La La Lu)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Another Perfect Day"
+    ]
+   },
+   {
+    "n": "Busting Peg and Bull",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tramp Comes to Town",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La La Lu",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Baby Moves In",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Auntie Arrives",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "What a Shame",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Muzzled",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Scenic Route",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Getting on the Boat",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tony and Joe",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Home",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Left Behind",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dog Catcher Chase",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lady at Pound",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "He's a Tramp",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The One Way Door",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "They Came Back",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lady Meets Lulu",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Howling at the Moon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Missed You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rat",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Caught",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Carriage Chase",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "He Has a Home",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Peace on Earth",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "That's Enough",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rocket",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "What Is a Baby",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Siamese Cat Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hail to the Princess Aurora",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Gifts of Beauty and Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Wonder",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Skumps",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Beautiful Spring Day",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "What's All the Hurry? / A Perfect Situation / Stir Things Up",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cruella De Vil",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ol' Thunder Always Wins",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kanine Krunchies",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bedtime / An Evening Constitutional / A Job To Do / They're Gone!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dognapped! / Anita Darling / What'll We Do?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "All Dog Alert",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sergeant Tibb's Recon / Cat Casserole",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pulling a Snitch / Big Hullabaloo / Battling the Baduns",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "My Darlings / 99 / Better Be Off / Fire One / All Clear",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Through the Snow / Shelter",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I'm Hungry / Get Some Rest / Back on the Road / Spotted!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Puppies Everywhere",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Legend of the Sword in the Stone",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Higitus Figitus",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "That's What Makes the World Go Round",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Most Befuddling Thing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mad Madam Mim",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Blue Oak Tree",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Sand of Time",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pavement Artist",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A British Bank (The Life I Lead)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "A British Bank"
+    ]
+   },
+   {
+    "n": "Civilization",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Baby",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Colonel Hathi's March (Elephant Song)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Colonel Hathi's March"
+    ]
+   },
+   {
+    "n": "Monkey Chase",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tell Him",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jungle Beat",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Trust in Me (Python's Song)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Trust in Me"
+    ]
+   },
+   {
+    "n": "That's What Friends Are For (Vulture Song)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "That's What Friends Are For"
+    ]
+   },
+   {
+    "n": "Tiger Fight",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Poor Bear",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "My Own Home (Jungle Book Theme)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "My Own Home"
+    ]
+   },
+   {
+    "n": "Interview with the Sherman Brothers",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Baloo's Blues",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It's a Kick",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Brother's All",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Song of the Seeonee",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Aristocats",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Scales and Arpeggios",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Thomas O'Malley Cat",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ev'rybody Wants to Be a Cat",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "She Never Felt Alone",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Whistle Stop",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Oo-De-Lally",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Phony King of England",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Up, Down, Touch the Ground",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mind Over Matter",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Rain, Rain, Rain, Came Down, Down, Down",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Portebello Street Dance",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reprises: Eglantine/Portebello Road",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Solid Citizen",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Fundamental Element",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Don't Let Me Down",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Songs from Walt Disney Productions’ Bedknobs and Broomsticks",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "second cast",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Old Home Guard",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bedknobs And Broomsticks",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Journey",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rescue Aid Society",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tomorrow is Another Day",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Someone's Waiting for You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Faith is a Bluebird",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "For Penny's a Jolly Good Fellow",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Best of Friends",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lack of Education",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Huntin' Man",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Goodbye May Seem Forever",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Appreciate the Lady",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Once Upon a Time in New York City",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Why Should I Worry?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sykes",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bedtime Story",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Streets of Gold",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Perfect Isn't Easy",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Good Company",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pursuit Through the Subway",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Buscando Guayaba",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Daughters of Triton",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fireworks",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jig",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Storm",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Destruction of the Grotto",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Flotsam and Jetsam",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tour of the Kingdom",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wedding Announcement",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Eric to the Rescue",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Happy Ending",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sebastian and Triton",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Part of Your World/Happy Ending",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Making of",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Intro Ariel",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Intro Ursula",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Triton Reprimands",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sebastian's Dilemma",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Part of Your World / Ursula Plots",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ariel in Love",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Destroying the Grotto",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ursula's Lair",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "She's Got Legs",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sebastian Relents",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "On Land",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Miss Manners",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Crab On a Plate / Bedtime",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ariel Left Behind",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Truth",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Interrupting the Wedding / Ursula's Defeat",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fathoms Below (Work Tape)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Fathoms Below"
+    ]
+   },
+   {
+    "n": "Daughters of Triton (Synth Demo)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Daughters of Triton"
+    ]
+   },
+   {
+    "n": "Part of Your World (Synth Demo)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Part of Your World"
+    ]
+   },
+   {
+    "n": "Under the Sea (Synth Demo)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Under the Sea"
+    ]
+   },
+   {
+    "n": "Poor Unfortunate Souls (Basic Synth Demo)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Poor Unfortunate Souls"
+    ]
+   },
+   {
+    "n": "Poor Unfortunate Souls (Final Synth Mockup)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Poor Unfortunate Souls"
+    ]
+   },
+   {
+    "n": "Les Poissons (Work Tape Demo)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Les Poissons"
+    ]
+   },
+   {
+    "n": "Les Poissons (Synth Demo)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Les Poissons"
+    ]
+   },
+   {
+    "n": "Kiss the Girl (Synth Demo B)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Kiss the Girl"
+    ]
+   },
+   {
+    "n": "The Beauty and the Beast",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Les entretiens de la belle et de la bête",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Conversation of Beauty and the Beast",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "To the Fair",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "West Wing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Beast Lets Belle Go",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Battle on the Tower",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Death of the Beast",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Aladdin",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Steady as the Beating Drum",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Listen With Your Heart I",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mine, Mine, Mine",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Listen with Your Heart II",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Humiliation",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Bell Tower",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Paris Burning",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Court of Miracles",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sanctuary!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "And He Shall Smite the Wicked",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Into the Sunlight",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Long Ago",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Gospel Truth II",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Gospel Truth III",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Oh Mighty Zeus",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "One Last Hope",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Zero to Hero",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Big Olive",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Prophecy",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Destruction of the Agora",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Phil's Island",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rodeo",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Hydra Battle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meg's Garden",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hercules' Villa",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "All Time Chump",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cutting the Thread",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Attack at the Wall",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mulan's Decision",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Blossoms",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Huns Attack",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Burned-Out Village",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pour notre honneur à tous",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reflet",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Je ferai de vous des hommes avant tout!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La fille de nos rêves",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Attaque au pied de la muraille",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La décision de Mulan",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La jeune fille en fleurs",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Les Huns attaquent",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Le village en cendres",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kamári ólon mas, esý (Honor to Us All)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Kamári ólon mas, esý"
+    ]
+   },
+   {
+    "n": "Poiá eímai? (Ποιά είμαι?) (Reflection)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Poiá eímai?"
+    ]
+   },
+   {
+    "n": "Konta Mallia (Κοντά μαλλιά) (Short Hair)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Konta Mallia"
+    ]
+   },
+   {
+    "n": "Epithesi Sto Tihos (Επίθεση στο τείχος) (Attack at the Wall)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Epithesi Sto Tihos"
+    ]
+   },
+   {
+    "n": "I Apofasi Tis Mulan (Η απόφαση της Μουλάν) (Mulan's Decision)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "I Apofasi Tis Mulan"
+    ]
+   },
+   {
+    "n": "Ta Anthi (Τα άνθη) (Blossoms)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Ta Anthi"
+    ]
+   },
+   {
+    "n": "I Epithesi Ton Ounon (Η επίθεση των Ούνων) (The Huns Attack)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "I Epithesi Ton Ounon"
+    ]
+   },
+   {
+    "n": "To Kameno Horio (Το καμένο χωριό) (The Burned-Out Village)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "To Kameno Horio"
+    ]
+   },
+   {
+    "n": "Lustro / Mirror",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Zaszczyt nam przyniesie to / The honor will bring us to",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Zrobię z was mężczyzn / I will make of you men",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ta, za którą walczyć chcesz / This, for which you want to fight",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Postrzyżyny",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Suita z Mulan",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Atak",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Decyzja",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pąki",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Natarcie Hunów",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Spalona wioska",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nos vas a Brindar Honor / You're going to Provide us Honor",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reflejo / Reflection",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hombres de Acción Serán Hoy / Men of Action You'll Be Today",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mi Chica es la Razón / My Girl is the Reason",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tu corazón / Your heart",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ataque en la Muralla",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Capullos",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Atacan los hunos",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La aldea quemada",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reflejo",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Molto onore ci darai / Much honor you give us",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Riflesso / Reflection",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Farò di te un uomo / I'll make a man out of you",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Per lei mi batterò / I'll fight for her",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Taglio di capelli / Haircut",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Attacco alla muraglia / Assault on wall",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La decisione di Mulan / Mulan's decision",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Germogli in fiore / Buds in bloom",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "L'attacco degli unni / The Huns attack",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Il villaggio in fiamme / The burning village",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Riflesso (pop version)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Riflesso"
+    ]
+   },
+   {
+    "n": "Trashin' the Camp",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Wondrous Place",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Moves Like an Ape, Looks Like a Man",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Gorillas",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "One Family",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Someone Like Me",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Whoop-De-Dooper Bounce",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pooh's Lullabee",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Round My Family Tree",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "How to Be a Tigger",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Your Heart Will Lead You Home",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "a song about the picture, as opposed to songs of the picture",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Perfect World",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Snuff Out the Light (Yzma's Song)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Snuff Out the Light"
+    ]
+   },
+   {
+    "n": "Walk the Llama Llama",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Run, Llama, Run",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "One Day She'll Love Me",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A New Hope",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Beware the Groove",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Jungle Rescue",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pacha's Homecoming/The Blue Plate Special",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Great Battle/Friends Forever",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Un Amigo Como Tú",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Un Amico Come Te",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Baby You Belong",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Great Spirits",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Welcome",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "On My Way",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Three Brothers",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Awakes as a Bear",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wilderness of Danger and Beauty",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "(You Ain't) Home On The Range",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Home On The Range"
+    ]
+   },
+   {
+    "n": "Little Patch of Heaven",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Yodel-Adle-Eedle-Idle-Oo",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Will the Sun Ever Shine Again",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wherever the Trail May Lead",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Anytime You Need A Friend",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "One Little Slip",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Sky is Falling",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Big Game",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dad Apologizes",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Chase to Cornfield",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dodgeball",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Driving with Dad",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Another Believer",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Future Has Arrived",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Where Is Your Heart At?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Motion Waltz (Emotional Commotion)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "The Motion Waltz"
+    ]
+   },
+   {
+    "n": "To the Future!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meeting the Robinsons",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Science Fair",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Goob's Story",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Family United",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pop Quiz and the Time Machine Montage",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Evil Plan",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Doris Has Her Day",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Setting Things Right",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kids of the Future",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Andalasia",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Into the Well",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Robert Says Goodbye",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nathaniel and Pip",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Prince Edward's Search",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Girls Go Shopping",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Narissa Arrives",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Storybook Ending",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gonna Take You There",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ma Belle Evangeline",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dig a Little Deeper",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fairy Tale/Going Home",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Know This Story",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Frog Hunters/Gator Down",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tiana's Bad Dream",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ray Laid Low",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ray/Mama Odie",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "This Is Gonna Be Good",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Healing Incantation",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Flynn Wanted",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Horse with No Rider",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Escape Route",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Campfire",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kingdom Dance",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Waiting For the Lights",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Return to Mother",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Realization and Escape",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Tear Heals",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kingdom Celebration",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Something That I Want",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Tummy Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Very Important Thing to Do",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Backson Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It's Gonna Be Great",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Everything Is Honey",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pooh Greets the Day",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Get You Tiggerized!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Woods and Words / Backson Tracks",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Eeyore Needs His Tail / The Winner Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Picnic and Beehive Chase",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hundred Acre Spy Game",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Stuck in the Pit/Balloon Chase",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Honey Happy Ending",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Vuelie",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Elsa and Anna",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Trolls",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Coronation Day",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Heimr Àrnadalr",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Winter's Waltz",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sorcery",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Royal Pursuit",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Onward and Upward",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wolves",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The North Mountain",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We Were So Close",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Marshmallow Attack!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Conceal, Don't Feel",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Only an Act of True Love",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Summit Siege",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Return to Arendelle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Treason",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Some People Are Worth Melting For",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Whiteout",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We Know Better",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Spring Pageant",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "More Than Just the Spare",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You're You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Life's Too Short",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reindeer(s) Remix",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Reindeer Remix",
+     "Reindeers Remix"
+    ]
+   },
+   {
+    "n": "The Ballad of Olaf & Sven",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Queen Elsa of Arendelle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hans",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It Had to Be Snow",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet Olaf",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hands for Hans",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Oaken's Sauna",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Thin Air",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cliff Diving",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Love Experts",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Elsa Imprisoned",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hans' Kiss",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Eman",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Some Things Never Change",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "When I Am Older",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Seek the Truth",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Unmeltable Me",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Get This Right",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Introduction",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Northuldra",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Exodus",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Mist",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Iduna's Scarf",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fire and Ice",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Earth Giants",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Ship",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "River Slide",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dark Sea",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ghosts of Arendelle Past",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gone Too Far",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rude Awakening",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Flood",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reindeer Circle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reunion",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "An Innocent Warrior",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Where You Are",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Logo Te Pate",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Am Moana (Song of the Ancestors)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "I Am Moana"
+    ]
+   },
+   {
+    "n": "How Far I'll Go (Alessia Cara version)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "How Far I'll Go"
+    ]
+   },
+   {
+    "n": "He Was You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Village Crazy Lady",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Ocean Chose You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Hook",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tala's Deathbed",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Battle of Wills",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kakamora",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wayfinding",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Climbing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tamatoa's Lair",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Great Escape",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "If I Were the Ocean",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Te Ka Attacks",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Maui Leaves",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tala Returns",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sails to Te Fiti",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Shiny Heart",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Te Fiti Restored",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hand of a God",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Voyager Tagaloa",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Toe Feiloa'i",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Navigating Home",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Return to Voyaging",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Unstoppable",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "More",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Warrior Face",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kakamora (Ocean Creatures)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Kakamora"
+    ]
+   },
+   {
+    "n": "It's Called Wayfinding",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Maui Battles",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sea Monsters",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We're Back",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tuputupu",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Beyond",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "My Wish for You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Finding the Way",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "What Could Be Better Than This?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Get Lost",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Can I Get a Chee Hoo?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mana Vavau",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nuku O Kaiga",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Motufetu",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "An Easy Hop",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Wayfinder of Motunui",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Missed Connections",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It's Me Maui",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sacred Title",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Assembling the Crew",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Run and You'll Live",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Out to Sea",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hei Hei Saves the Day",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Plan for the Clam",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It's Go Time",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Clam Chow",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Maui Breaks Free",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet Matangi",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Pearly Gate",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Between Realms",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Welcome to Pouli",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sea Snake Attack",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Safe-ish for Now",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gotta Chee Hoo It",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nalo",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Waves Like Mountains",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Change of Course",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "There's Another Way",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Just a Little Different",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wayfinders",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "What Else Can I Do?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Waiting on a Miracle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "All of You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "¡Hola Casita!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Colombia, Mi Encanto",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Abre Los Ojos",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet La Familia",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Need You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Antonio's Voice",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "El Baile Madrigal",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Cracks Emerge",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tenacious Mirabel",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Breakfast Questions",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bruno's Tower",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mirabel's Discovery",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Dysfunctional Tango",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Chasing the Past",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Family Allies",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Ultimate Vision",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Isabela La Perfecta",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Las Hermanas Pelean",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The House Knows",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La Candela",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "El Río",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It Was Me",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "El Camino De Mirabel",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mirabel's Cumbia",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Rat's Lair",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tío Bruno",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Impresiones Del Encanto",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La Cumbia De Mirabel",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Encanto",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Shakira-esque",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "need to be perfect",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Abuela",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "the first breakout hit of 2022",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Frozen-style phenomenon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Welcome to Rosas",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "At All Costs",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "This Wish",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I'm a Star",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "This Is the Thanks I Get?!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Knowing What I Know Now",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Wish Worth Making",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Kingdom of Rosas",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Countdown to Interview",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet the Teens",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet Magnifico",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Wishes of Rosas",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sabino's Wish",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Disappointing Truth",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wish Granting Ceremony",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Magnifico's Rejection",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dinner Table",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Everything the Light Touches",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Guide Away!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Consulting the Spellbook",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Asha Sneaks In with Star",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hiding Something",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Teens Meet Star",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Promise and a Decision",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Stalling a King",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The King Descends",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Wish Returns",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Journey Calls",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Corruption of a King",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sir Simon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Teens' Question",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Warning and a Plan",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Plan in Action",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Leap, a Look and a Lesson",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Magnifico's Rise",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We Did It!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mirror, Mirror/Rosas Celebration",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Happy Chicken Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Young Raya and Namaari",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Betrayed",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Search for the Last Dragon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Into the Shipwreck",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Enter the Dragon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fleeing from Tail",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Captain Boun",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Journey to Talon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sisu Swims",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dragon Graveyard",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Escape from Talon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Noi and the Ongis",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Being People Is Hard",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Spine Showdown",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Running on Raindrops",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Plans of Attack",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Brothers and Sisters",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Meeting",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Storming Fang",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Druun Close In",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Return",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The New World",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Stage Fright",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Grey's Uh-Mad at Me",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ticket to Write",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Foxy Fakeout",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jumbo Pop Hustle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Walk and Stalk",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Not a Real Cop",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hopps Goes (After) the Weasel",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Hopps Goes the Weasel"
+    ]
+   },
+   {
+    "n": "The Naturalist",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Work Slowly and Carry a Big Shtick",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mr. Big",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Case of the Manchas",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Nick of Time",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "World's Worst Animal Shelter",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Some of My Best Friends Are Predators",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Bunny Can Go Savage",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Weasel Shakedown",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ramifications",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ewe Fell for It",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Three-Toe Bandito",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Zootopening",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Old Zoo Review",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hot Fursuit",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Commuted Relationship",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Journey to the Journal",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Snake Away Pt. 1",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Snake Away Pt. 2",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Big Into Fashion",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Marsh Market",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Snaking the Journal",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Das Goats",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Get Out of Lodge",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wilde Caught",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cover Story",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wall of Judy",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Weak Lynx",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gary a Twain Shall Meet",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bunny and Overshare",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "World's Worst Detention",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Our Differences Don't Make Any Difference",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lizard Lounge",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Flash from the Past",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hiro Hamada",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nerd School",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Microbots",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tadashi",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Inflatable Friend",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Huggable Detective",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Masked Man",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "One of the Family",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Upgrades",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Streets of San Fransokyo",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "To the Manor Born",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "First Flight",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Silent Sparrow",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Family Reunion",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Big Hero 6",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Am Satisfied with My Care",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Signs of Life",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Story",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wreck-It, Wreck-It Ralph",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bug Hunt (Noisia Remix)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Bug Hunt"
+    ]
+   },
+   {
+    "n": "Wreck-It Ralph",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Life in the Arcade",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jumping Ship",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rocket Fiasco",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Vanellope von Schweetz",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Royal Raceway",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cupcake Breakout",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Candy Vandals",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Turbo Flashback",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Laffy Taffies",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "One Minute to Win It",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Vanellope's Hideout",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Messing with the Program",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "King Candy",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Broken-Karted",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Out of the Penthouse, Off to the Race",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sugar Rush Showdown",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You're My Hero",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fix-It Felix",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Different Worlds",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bureaucratic Dressing Down",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ralph at the Door Sting",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cake Remonstration",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lost and Found",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Markowski Panics",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reporting for Duty",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Beacon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gameplay Gone Wrong",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Where's Ralph?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rocket to Sugar Rush",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cybug Explanation",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pay to Play",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Glitch",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bad Guys Don't Win Medals",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Discriminating Racers",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jawbreaker",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Disagreeable Pact",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "NesQuik Sand",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bakery Skulking",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bake-A-Kart",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Trombone Fiasco",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Emotional Biscuits",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Build a Racetrack",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Top Shelf",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gubbin Tampering",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "One Dynamite Gal",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The King's Deceit",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You Really Are a Bad Guy",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Alone",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Saccharine Conspiracy",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fungeon and Fanfare",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mario Karnage",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Turbo vs Glitch",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cybug Invasion",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "No One I'd Rather Be",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Finish Line Transformation",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Princess Vanellope",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wrap-Up",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ralph Spaccatutto",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Vita In Sala Giochi",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Abbandonare La Nave",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pista Regale",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fuga Dal Bigne'",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Vandali Canditi",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lacci Gommosi",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Un Minuto Per Vincere",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La Tana / Il Covo Di Vanellope",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Manomissione Del Programma",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Re Candito",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rompi-Kart",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fuori Dal Superattico, Giu' In Pista",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sei Il Mio Eroe",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ralph La Casse",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "La Vie De L'Arcade",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Le Vaisseau Sauteur",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lancement Raté",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Circuit Royal",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sortie de Brioche",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Casser Du Sucre",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lianes Qui Rient",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Une Minute Pour Gagner",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Le Repaire De Vanellope",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jouer Avec Le Programme",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sa Sucrerie",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kart Brisé",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Du Loft Au Circuit",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sugar Rush, L'Epreuve",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tu Es Mon Héros",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "J.T",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kool",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Place Called Slaughter Race",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "In This Place",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Best Friends",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Circuit Breaker",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pulling the Plug",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "On the Rooftop",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Big Idea",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Internet",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "KnowsMore & Spamley",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Site Seeing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Check Out Fiasco",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Get Rich Quick",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Shank",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hanging Out",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "BuzzzTube",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Separate Ways",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Vanellope's March",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Don't Read the Comments",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Growing Pains",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Double Dan",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Scanning for Insecurities",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Replicate-It Ralph",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Operation Pied Piper",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kling Kong",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Meaning of Friendship",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Big Strong Man in Need of Rescuing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Letting Go",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Comfort Zone",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Worlds Apart",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Great Thaw",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Vuelle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Avalanche",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Barking at the Moon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet Bolt",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bolt Transforms",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Scooter Chase",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "New York",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet Mittens",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The RV Park",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Fast Train",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Where Were You On St. Rhino's Day?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sing-Along Rhino",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Saving Mittens",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "House On Wheels",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Las Vegas",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Friend In Need",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rescuing Penny",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Real Life Superbark",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Unbelievable TV",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Home At Last / Barking At the Moon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Opening",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jack's Lament",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "What's This?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Town Meeting Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jack's Obsession",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Oogie Boogie's Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sally's Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Poor Jack",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Closing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "My Name Is James",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "That's the Life",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Eating the Peach",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Good News",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Strange Things",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Will Go Sailing No More",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Andy's Birthday",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Soldier's Mission",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Presents",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Buzz",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sid",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Woody and Buzz",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mutants",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Woody's Gone",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Big One",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hang Together",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "On the Move",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Infinity and Beyond",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Woody's Roundup",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Zurg's Planet",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wheezy and the Yard Sale",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Woody's Been Stolen",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Chicken Man",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Woody's Dream",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jessie and the Roundup Gang",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Woody's a Star",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Let's Save Woody",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Off to the Museum",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Talk to Jessie",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Cleaner",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Al's Toy Barn",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Emperor Zurg Vs. Buzz",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jessie's in Trouble",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cowboy!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Garbage?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sunnyside",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Woody Bails",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Come to Papa",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Go See Lotso",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bad Buzz",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Spanish Buzz",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "What About Daisy?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "To the Dump",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Claw",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Going Home",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Zu-Zu",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Can't Let You Throw Yourself Away",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Operation Pull Toy",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Woody's Closet of Neglect",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "School Daze",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Trash Can Chronicles",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Road to Antiques",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Spork in the Road",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rubber Baby Buggy Butlers",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Buzz's Flight & A Maiden",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ducky, Bunny, & Tea",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Moving at the Speed of Skunk",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bo Peep's Panorama for Two",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Three Sheeps to the Wind",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sneaking and Antiquing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Recruiting Duke Caboom",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Prepping the Jump",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Let's Caboom!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cowboy Sacrifice",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Operation Harmony",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Duke's Best Crash Ever",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gabby Gabby's Most Noble Thing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Parting Gifts & New Horizons",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Plush Rush!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ya tvoy horoshiy drug",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ty ne vzdumai",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hay un amigo en mí",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "No dejaré que te eches a perder",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Yo Soy Tu Amigo Fiel",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "No Acepto",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hai un amico in me",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Non permetto",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Amigo Estou Aqui",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Seu Destino",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Chỉ Có Tôi Là Bạn Thân",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Không Thể Xa Rời",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ballada odinokogo Kovboya",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Druha we mnie masz",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ja ci nie dam tak zmarnować się",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Monsters, Inc",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "School",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Walk to Work",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sulley and Mike",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Randall Appears",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Enter the Heroes",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Scare Floor",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Oh, Celia!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Boo's Adventures in Monstropolis",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Boo's Tired",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Putting Boo Back",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Boo Escapes",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Celia's Mad",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Boo Is a Cube",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mike's in Trouble",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Scream Extractor",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sulley Scares Boo",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Randall's Attack",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Ride of the Doors",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Waternoose is Waiting",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Boo's Going Home",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kitty",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Route 66",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Behind the Clouds",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Find Yourself",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Opening Race",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "McQueen's Lost",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bessie",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dirt Is Different",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "New Road",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tractor Tipping",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "McQueen & Sally",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Goodbye",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pre-Race Pageantry",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Piston Cup",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Big Race",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "My Wonderful Car",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Black and White Thunderbird",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rocking Little Roadster",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "On the Road Again",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hot Rod Hybrid",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Got a New Car",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pick Up Truck",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "My Old Car",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Le Festin",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Welcome to Gusteau's",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "This Is Me",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Granny Get Your Gun",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "100 Rat Dash",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wall Rat",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cast of Cooks",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Real Gourmet Kitchen",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Souped Up",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Is It Soup Yet?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A New Deal",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Remy Drives a Linguini",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Colette Shows Him le Ropes",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Special Order",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kiss & Vinegar",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Losing Control",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Heist to See You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Paper Chase",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Remy's Revenge",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Abandoning Ship",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dinner Rush",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Anyone Can Cook",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "End Creditouilles",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ratatouille Main Theme",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Put on Your Sunday Clothes",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "2815 A.D",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "WALL-E",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Spaceship",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "EVE",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Thrust",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bubble Wrap",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Eye Surgery",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Worry Wait",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "First Date",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "EVE Retrieve",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Axiom",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "BNL",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Foreign Contaminant",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Repair Ward",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "72 Degrees and Sunny",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Typing Bot",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Septuacentennial",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gopher",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "WALL-E's Pod Adventure",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Define Dancing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "No Splashing No Diving",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "All That Love's About",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "M-O",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Directive A-113",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mutiny!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fixing WALL-E",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rogue Robots",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "March of the Gels",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tilt",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Holo-Detector",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hyperjump",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Desperate EVE",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Static",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It Only Takes a Moment",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Horizon 12.2",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Up with Titles",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We're in the Club Now",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Married Life",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Carl Goes Up",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "52 Chachki Pickup",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Paradise Found",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Walkin' the House",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Three Dog Dash",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kevin Beak'n",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Canine Conundrum",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Nickel Tour",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Explorer Motel",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Escape from Muntz Mountain",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Giving Muntz the Bird",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Stuff We Did",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Memories Can Weigh You Down",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Small Mailman Returns",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "He's Got the Bird",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Seizing the Spirit of Adventure",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It's Just a House",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Ellie Badge",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Spirit of Adventure",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Carl's Maiden Voyage",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Muntz's Dark Reverie",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet Kevin in the Jungle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Touch the Sky",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Into the Open Air",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Learn Me Right",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Am Merida",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Remember to Smile",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Merida Rides Away",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Witch's Cottage",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Song of Mor'du",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Through the Castle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Legends Are Lessons",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Show Us the Way",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mum Goes Wild",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "In Her Heart",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Noble Maiden Fair (A Mhaighdean Bhan Uasal)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Noble Maiden Fair"
+    ]
+   },
+   {
+    "n": "Not Now!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Get the Key",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We've Both Changed",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Merida's Home",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Much Needed Advice",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Everyone Knows Juanita",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jálale",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The World Es Mi Familia",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Remember Me (Lullaby)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Remember Me"
+    ]
+   },
+   {
+    "n": "Remember Me (Reunion)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Remember Me"
+    ]
+   },
+   {
+    "n": "Proud Corazón",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Remember Me (Dúo)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Remember Me"
+    ]
+   },
+   {
+    "n": "Will He Shoemaker!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Shickering and Dash",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Miguel's Got an Axe to Find",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Strum of Destiny",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It's All Relative",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Crossing the Marigold Bridge",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dept. of Family Reunions",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Skeleton Key to Escape",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Newbie Skeleton Walk",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Adiós Chicharrón",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Plaza de la Cruz",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Family Doubtings",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Taking Sides",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fiesta Espectacular",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fiesta con de la Cruz",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Have a Great-Great-Grandson",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Blessing and a Fessing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cave Dwelling on the Past",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Somos Familia",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reunión Familiar de Rivera",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Family Dysfunction",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Grabbing a Photo Opportunity",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Show Must Go On",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "For Whom the Bell Tolls",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Run for the Ages",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "One Year Later?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Coco",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Recuérdame (Interpretada por Ernesto De la Cruz)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Recuérdame"
+    ]
+   },
+   {
+    "n": "Dueto a Través del Tiempo",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Juanita",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "El Mundo es mi Familia",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Recuérdame (Arrullo)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Recuérdame"
+    ]
+   },
+   {
+    "n": "Recuérdame (Reencuentro)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Recuérdame"
+    ]
+   },
+   {
+    "n": "El Latido de mi Corazón",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Recuérdame",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "El corrido de Miguel Rivera (Inspirado en",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Un mundo raro (Inspirado en",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Recuérdame (Solo) (Inspirado en",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Recuérdame (Inspirado en"
+    ]
+   },
+   {
+    "n": "Shrine and Dash",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lembra-te de Mim (Ernesto de la Cruz)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Lembra-te de Mim"
+    ]
+   },
+   {
+    "n": "Conselho Muito Necessário",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Quem Não Conhece a Juanita?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "O Mundo es Mi Família",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lembra-te de Mim (Canção de Embalar)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Lembra-te de Mim"
+    ]
+   },
+   {
+    "n": "Lembra-te de Mim (Reunião)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Lembra-te de Mim"
+    ]
+   },
+   {
+    "n": "Pulsar do Meu Corazón",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "1 True Love",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Turning Red",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meilin Lee",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Temple Duties",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jin's Family Dinner",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Drawing Love",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Never Again Dream",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Turning Panda",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Panda-monium",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Inconvenient Genetics",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tyler's Deal",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Aunties",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Grandma's Warning",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Keeping the Panda",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dad Talk",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Red Moon Ritual",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I'm Keeping It",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Making It Right",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Unleashing the Panda",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Stadium Ritual",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Pandas Unite / Nobody Like You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Real Ming",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "No Going Back",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Let Your Inner Panda Out",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet Luca",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Did You Hide?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Curious Fish",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You Forgot Your Harpoon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Phantom Tail",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Walking Is Just like Swimming",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Vespa è libertà",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You Hold the Ramp",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Silenzio Bruno",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "That's the Dream",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Bottom of the Ocean",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Take Me, Gravity",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Portorosso",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Signor Vespa",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "This Isn't Any Old Race",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Buonanotte, Boys",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Land Monsters Everywhere",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Buongiorno Massimo",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Out of Town Weirdo Tax",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rules Are for Rule People",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "How Humans Swim",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Not Our Kid",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Beyond the Solar System",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We Don't Need Anybody",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Sea Monster",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Wish I Could Take It Back",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Portorosso Cup",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "How to Find the Good Ones",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Go Find Out for Me",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Across the Ocean",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Sháshà r íshà",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Stop Wade!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bubble Date",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Headphones",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fern Grouchwood",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Beach Glass",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Cloud Puff Fireball",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Clod",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Blue Flame",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet the Ripples",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Love Scooter",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Crying Games",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Grand Re-Opening",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tìshôk' (Embrace The Light)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Tìshôk'"
+    ]
+   },
+   {
+    "n": "Pipe Blows",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Run for Your Life",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kol-Nuts",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Red Dot Sale",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "1000mph",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Smoke Reading",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rusty Hint of Motor Oil",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mineral Lake",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lucky",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Garden Central Station",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Full Purple",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Vivisteria",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Firish",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Lonely Man Awash in Sadness",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Firetown Flood",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You Were the Dream",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Make Connection",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bà Ksô (The Big Bow)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Bà Ksô"
+    ]
+   },
+   {
+    "n": "Grand Redux",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Speechless",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Speechless (Full Version)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Speechless"
+    ]
+   },
+   {
+    "n": "The Big Ship",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Agrabah Marketplace",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Aladdin's Hideout",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jasmine Meets Prince Anders",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Breaking In",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Returning the Bracelet",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Dunes",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Simple Oil Lamp",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Cave of Wonders",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Basics",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Escape from the Cave",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Prince Ali's Outfit",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Until Tomorrow",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Aladdin's Second Wish",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Never Called a Master Friend",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Harvest Dance",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jafar Becomes Sultan",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hakim's Loyalty Tested",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Most Powerful Sorcerer",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Carpet Chase",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jafar Summons the Storm",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jafar's Final Wish",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Genie Set Free",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Wedding",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Speechless (Full)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Speechless"
+    ]
+   },
+   {
+    "n": "How Does a Moment Last Forever (Montmartre)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "How Does a Moment Last Forever"
+    ]
+   },
+   {
+    "n": "Belle Meets Gaston",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Your Mother",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Laverie",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wolf Chase",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Entering the Castle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A White Rose",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Beast",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Meet the Staff",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Home (extended mix)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Home"
+    ]
+   },
+   {
+    "n": "Madame de Garderobe",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "There's a Beast",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Petal Drops",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Bracing Cup of Tea",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The West Wing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wolves Attack Belle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Library",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Colonnade Chat",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Plague",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Maurice Accuses Gaston",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Beast Takes a Bath",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Dress",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You Must Go to Him",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Belle Stops the Wagon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Castle Under Attack",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Turret Pursuit",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "You Came Back",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Transformations",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Life's Not Fair",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rafiki's Fireflies",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Elephant Graveyard",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Scar Takes the Throne",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Simba Is Alive!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reflections of Mufasa",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Battle for Pride Rock",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Remember",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Never Too Late",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ngomso",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Milele",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Always Wanted a Brother",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bye Bye",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tell Me It's You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Brother Betrayed",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Destiny Reigns",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Kuqondile",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Listen to My Voice",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Race",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Burden of Pride",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "My Love",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bathroom Break",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Run Mufasa!",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "And So It's Time",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "All That Was Lost",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jamaa",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Follow the Fireflies",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Smell a Duck",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Elephant Stampede",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Beneath the Scars",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The King Within",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We Made It",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Clash of Kings",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Blood for Blood",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Earth Will Shake",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The King of Milele",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Story of a Great King",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Triton's Kingdom",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Wild Uncharted Waters",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "For the First Time",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Scuttlebutt",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Eric's Decision",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Vanessa's Trick",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Eric's Ship",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Shipwreck Graveyard",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Shark Attack",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Dinglehopper",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ursula's Reveal",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ariel's Grotto",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Shipwreck",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Triton's Fury",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Journey to Ursula",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Eric's Library",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Marketplace",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ursula's Potion",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ariel Regains Her Voice",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Sun Sets",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ursula Battle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Metamorphosis",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Kiss",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Ariel's Goodbye",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Conversation",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Can You Imagine That?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Royal Doulton Music Hall",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Introducing Mary Poppins",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Cover is Not the Book",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Place Where Lost Things Go",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Turning Turtle",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Trip a Little Light Fantastic",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Theme from Mary Poppins Returns",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Banks in the Bank (quotes",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Into the Royal Doulton Bowl",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Rescuing Georgie",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Chase Through the Bank",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lost in a Fog",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Goodbye Old Friend",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Race to Big Ben",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Good Things Grow",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Waiting on a Wish",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "All Is Fair",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Princess Problems",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "A Hand Meets a Hand",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Snow White Returns",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Remember",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mirror Mirror",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Once Upon a Time",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Queen's Table",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Orchard",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Animal Friends",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Don't Be Afraid",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Fairest Lives",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Food Fight",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Whistling Lesson",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Unfair Fight",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Faith in Each Other",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Jonathan Captured",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fearless, Fair, Brave, True",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Apple",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Requiem",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Dungeon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "We're Not Afraid",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Time to Restore Our Kingdom",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Waiting on a Wish (Main on Ends Version)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Waiting on a Wish"
+    ]
+   },
+   {
+    "n": "I 2 I",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "After Today",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Stand Out",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "On the Open Road",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Lester's Possum Park",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nobody Else But You",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Opening Fanfare/Max's Dream",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Deep Sludge",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bigfoot",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hi Dad Soup",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Runaway Car",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Junction",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Waterfall!/The Truth",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Dragon Song",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nobody Knows",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Something on Your Mind",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gina Anne",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "An Adventure",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Are You Gonna Eat Me?",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Brown Bunny",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Reverie",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tree Fort",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "North Star",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bedtime Compass",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Timber",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Breathe",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Gavin Knows What He's Doing",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Elliot Gets Lost",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It'll Be Just Like It Used to Be",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Follow That Dragon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Elliot at the Bridge",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Abyss",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Go North",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Saying Goodbye",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Bravest Boy I've Ever Met",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Dragon Song Revisited",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Happiest Home in These Hills",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Boo Bop Bop Bop Bop (I Love You, Too)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Boo Bop Bop Bop Bop"
+    ]
+   },
+   {
+    "n": "I Saw a Dragon",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "It's Not Easy",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Passamashloddy",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "There's Room for Everyone",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Every Little Piece",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Brazzle Dazzle Day",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Bill of Sale",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I'm Looking Out for Me",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Nothing in the World (Quite Like a Friend)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Nothing in the World"
+    ]
+   },
+   {
+    "n": "You're Only Second Rate",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "My Lullaby",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Upendi",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "One of Us",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Down to the Sea",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tip and Dash",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "For a Moment",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Give a Little Love",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Hot, Hot, Hot",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Here on the Land and Sea",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Tulou Courtyard (Extended)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Tulou Courtyard"
+    ]
+   },
+   {
+    "n": "The Desert Garrison",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Böri Khan & Xianniang",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Lesson of the Phoenix",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Matchmaker",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mulan Leaves Home",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Four Ounces Can Move a Thousand Pounds",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mulan Rides into Battle (Extended)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Mulan Rides into Battle"
+    ]
+   },
+   {
+    "n": "Honghui (Extended)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Honghui"
+    ]
+   },
+   {
+    "n": "Training the Men",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mulan & Honghui Fight",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Oath of the Warrior",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "I Believe Hua Mulan",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Charge",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Imperial City",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Chasing the Hawk",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Fight for the Kingdom",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Mulan & the Emperor",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "Return to the Village",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   },
+   {
+    "n": "The Fourth Virtue (Extended)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "The Fourth Virtue"
+    ]
+   },
+   {
+    "n": "Reflection (Mandarin)",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Reflection"
+    ]
+   },
+   {
+    "n": "El Mejor Guerrero",
+    "s": 3,
+    "t": [
+     "disney"
+    ]
+   }
+  ]
+ },
+ "kysymykset": [
+  {
+   "id": "laulut-elo-disney",
+   "k": "Nimeä laulu Disney- tai Pixar-elokuvasta",
+   "l": "laulut-elo-disney",
+   "p": "tapahtumat",
+   "vajaa": true
+  }
+ ]
+}

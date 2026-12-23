@@ -550,6 +550,22 @@ import shutil
 if ULOS.exists():
     shutil.rmtree(ULOS)
 ULOS.mkdir(parents=True)
+# HittiSpotin oman kappaleluettelon biisit kelpaavat aina artistinsa biisiksi.
+_lisatty = 0
+for s in kat:
+    nimi = re.sub(r"\s*[\(\[].*?[\)\]]", "", s["title"]).strip()
+    if not nrm(nimi):
+        continue
+    for a in re.split(r"\s+(?:&|feat\.?|ft\.?|x)\s+|,\s+", s["artist"]):
+        for lid in (f"{alku}-{nrm(a).replace(' ', '-')}" for alku in ("biisit", "bm", "tutut")):
+            rivit = LISTAT.get(lid)
+            if not rivit or any(nrm(nimi) == x for r in rivit for x in [nrm(r["nimi"]), *r["al"]]):
+                continue
+            rivit.append({"id": tunniste(f"{lid}:{nrm(nimi)}"), "nimi": nimi, "al": [], "tagit": [],
+                          "pop": sorted(r["pop"] for r in rivit)[len(rivit) // 2]})
+            _lisatty += 1
+print("kappaleluettelosta lisätty:", _lisatty)
+
 # Tutut lempinimet ja pelkät etu- tai sukunimet menevät aina sille, jota
 # suomalainen pelaaja tarkoittaa: "elvis" ei ole Roméo Elvis eikä "irwin"
 # Bill Irwin. Muilta sama alias poistetaan.

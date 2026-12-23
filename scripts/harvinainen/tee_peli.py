@@ -744,6 +744,46 @@ for lid, rivit in LISTAT.items():
         if oikea and alias not in oikea["al"] and nrm(oikea["nimi"]) != alias:
             oikea["al"] = [*oikea["al"], alias]
     LISTAT[lid] = sorted((r for r in rivit if id(r) not in pois), key=lambda r: -r["pop"])
+# Koepelaajien korjaukset: data/korjaukset/*.json.
+#   {"lisaa": {lista: [{"n", "s", "a", "t"}]}, "alias": {lista: {nimi: [...]}},
+#    "pois": {lista: [nimi]}, "suosio": {lista: {nimi: s}},
+#    "kysymys_pois": [id], "teksti": {id: "uusi kysymysteksti"}}
+# "sijalle": lisättävä vastaus saa saman suosion kuin nykyinen vastaus sillä sijalla.
+for polku in sorted((DATA / "korjaukset").glob("*.json")):
+    d = json.loads(polku.read_text())
+    K[:] = [q for q in K if q["id"] not in set(d.get("kysymys_pois", []))]
+    for q in K:
+        q["k"] = d.get("teksti", {}).get(q["id"], q["k"])
+    for lid in {*d.get("lisaa", {}), *d.get("alias", {}), *d.get("pois", {}), *d.get("suosio", {})}:
+        if lid not in LISTAT:
+            print("VAROITUS: korjauksen lista puuttuu:", polku.name, lid)
+            continue
+        lista = LISTAT[lid]
+        nimella = {nrm(r["nimi"]): r for r in lista}
+        jarjestys = [r["pop"] for r in lista]
+        for x in d.get("lisaa", {}).get(lid, []):
+            r = nimella.get(nrm(x["n"]))
+            if not nrm(x["n"]):
+                continue
+            if r:       # on jo listalla: tagit ja aliakset täydentyvät
+                r["tagit"] = sorted({*r["tagit"], *x.get("t", [])})
+                r["al"] = sorted({*r["al"], *aliakset(x["n"], x.get("a", []))})
+                continue
+            pop = x.get("s") or jarjestys[min(x.get("sijalle", len(jarjestys) // 2), len(jarjestys) - 1)]
+            r = {"id": tunniste(f"{lid}:{nrm(x['n'])}"), "nimi": x["n"], "pop": float(pop),
+                 "al": aliakset(x["n"], x.get("a", [])), "tagit": list(x.get("t", []))}
+            lista.append(r)
+            nimella[nrm(x["n"])] = r
+        for nimi, uudet in d.get("alias", {}).get(lid, {}).items():
+            if nrm(nimi) in nimella:
+                r = nimella[nrm(nimi)]
+                r["al"] = sorted({*r["al"], *(nrm(a) for a in uudet)} - {""})
+        for nimi, s in d.get("suosio", {}).get(lid, {}).items():
+            if nrm(nimi) in nimella:
+                nimella[nrm(nimi)]["pop"] = float(s)
+        pois = {nrm(n) for n in d.get("pois", {}).get(lid, [])}
+        lisaa_lista(lid, [r for r in lista if nrm(r["nimi"]) not in pois])
+
 # Tasainen kärki: jos moni vastaus on yhtä suosittu, ilmeisinkin antaisi paljon
 # pisteitä ("Spotify" 56 p). Silloin suosio lasketaan sijasta (1/sija).
 # Tasatilanteet ratkaisee biisin tunnettuus HittiSpotissa, sitten keruun järjestys.

@@ -349,11 +349,18 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   sekoitus. Ennuste tulee Wikipedia-kieliversioiden määrästä kerrottuna
   sillä, kuinka paljon henkilön nimissä on Wikidatassa levytyksiä tai
   sävellyksiä (muuten Marilyn Monroe olisi yleisin naisartisti),
-  suomalaisille lisäksi HittiSpotin tunnistustilastoista. Ennuste painaa
-  30 pelaajan verran, joten oikeat vastaukset ottavat vallan nopeasti.
+  suomalaisille lisäksi HittiSpotin tunnistustilastoista. Suosiosta
+  käytetään vain järjestystä: ennuste lasketaan vastauksen sijasta
+  kysymyksen sopivien joukossa (`sija`, `hanta`). Ennuste painaa vähintään
+  100 vastauksen verran, ja oikeat vastaukset korvaavat sen vähitellen.
   Määrät ovat kysymyskohtaisia kaikkien päivien yli (taulu `harv_vastaukset`).
-- **Pisteet** lukittuvat vastaushetkellä: joka viidennen keksimä vastaus
-  antaa 10 p, yhden sadasta noin 70 p ja yhden viidestäsadasta 100 p.
+- **Pisteet** lukittuvat vastaushetkellä. Ne kertovat, kuinka moni keksii
+  harvinaisemman vastauksen kuin pelaaja, joten hyllytasot jakautuvat joka
+  kysymyksessä samalla tavalla: Keräilykappale on harvinaisin noin 2 %
+  vastauksista, Levyhyllyn pohjalta seuraavat 10 %, B-puoli 23 %,
+  Soittolistalla 30 % ja loput Radiohitteja (`ASTEIKKO`). Aiemmin pisteet
+  tulivat pelkästä osuudesta, ja isoissa kysymyksissä jo 40. tunnetuin
+  vastaus (Chisu, Super Trouper) oli Keräilykappale.
   Vastaus putoaa levyhyllyyn
   sitä syvemmälle, mitä harvinaisempi se on: Radiohitti (10–24 p),
   Soittolistalla, B-puoli, Levyhyllyn pohjalta ja Keräilykappale (95–100 p).

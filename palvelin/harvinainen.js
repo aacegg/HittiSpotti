@@ -13,10 +13,10 @@
  * jää siksi tunnistamatta; muualla sallitaan 1-2 virhettä, kun nimessä on
  * vähintään seitsemän merkkiä.
  *
- * Harvinaisuus = (oikeat vastaukset + K * ennuste) / (kaikki + K), missä
- * ennuste = suosio^alfa / z (alfa ja z kysymyksessä valmiina). Pelaajan oma
- * vastaus ei ole laskussa mukana: pisteet kertovat, kuinka moni muu keksi
- * saman.
+ * Pisteet kertovat, kuinka moni keksii harvinaisemman vastauksen kuin
+ * pelaaja. Aluksi se arvioidaan vastauksen sijasta suosiojärjestyksessä, ja
+ * oikeat vastaukset korvaavat arviota sitä mukaa kuin niitä kertyy.
+ * Pelaajan oma vastaus ei ole laskussa mukana.
  */
 
 /* Päivän seitsemän kysymystä tulevat näistä paikoista, yksi kustakin. */
@@ -24,7 +24,7 @@
 // valinta ei käytä sitä: ei kategorioita.
 export const PAIKAT = ["suomi", "maailma", "biisit", "lajit", "klassinen", "tapahtumat", "kirjain"];
 export const PAIVASSA = 7;
-export const K = 30;
+export const K = 100;      // ennusteen paino vastauksina, vähintään
 const ALKU = Date.UTC(2026, 11, 22);   // päivä 0
 
 /* Vertailumuoto: sama kuin scripts/harvinainen/nimet.py:n nrm(). Heittomerkit
@@ -393,20 +393,81 @@ export function tunnista(rivit, teksti, e = {}, { taivuta = false, nimi = false,
   return null;
 }
 
-export const ennuste = (kysymys, pop) => Math.pow(Math.max(pop, 1e-6), kysymys.al) / kysymys.z;
-
-export function osuus(n, kaikki, ennusteOsuus) {
-  return (n + K * ennusteOsuus) / (kaikki + K);
+/* Harvinaisuus. Ennen oikeita vastauksia arvio tulee sijasta: kysymyksen
+ * sopivat vastaukset ovat suosiojärjestyksessä, ja vastaukset jakautuvat
+ * sijoille kuin sanojen luettelemisessa yleensä (muutama kärkivastaus, pitkä
+ * häntä). Kysymyksen n = sopivia vastauksia, s = [[sijat], [suosiot]]. */
+export function sija(kysymys, pop) {
+  const [sijat, arvot] = kysymys.s;
+  if (pop >= arvot[0]) return sijat[0];
+  for (let i = 1; i < arvot.length; i++) {
+    if (pop < arvot[i]) continue;
+    const osa = Math.log(arvot[i - 1] / pop) / Math.log(arvot[i - 1] / arvot[i]);
+    return sijat[i - 1] * Math.pow(sijat[i] / sijat[i - 1], osa);
+  }
+  return sijat[sijat.length - 1];
 }
 
-/* Oikea vastaus antaa aina vähintään 10 p: sen saa vastaus, jonka joka viides
- * keksii. Jokainen puolitus tuo noin 14 p lisää: 5 % = 37 p, 1 % = 69 p ja
- * yksi viidestäsadasta 100 p. Loivempi kuin ensimmäinen asteikko, jossa jo 20.
- * suosituin vastaus antoi täydet pisteet. */
-const YLEINEN = 0.2, HARVINAINEN = 0.002;
-export function pisteet(o) {
-  const p = 10 + 90 * Math.log(YLEINEN / o) / Math.log(YLEINEN / HARVINAINEN);
-  return Math.max(10, Math.min(100, Math.round(p)));
+/* Osuus vastauksista, jotka ovat sijaa r harvinaisempia (r = 0.5 -> 1). */
+const JYRKKYYS = 0.8;
+function hanta(r, n) {
+  const b = Math.min(12, n / 10);
+  const t = (x) => Math.pow((x + b) / (0.5 + b), -JYRKKYYS);
+  const loppu = t(n + 0.5);
+  return Math.min(1, Math.max(0, (t(r) - loppu) / (1 - loppu)));
+}
+const sijanOsuus = (r, n) => hanta(r - 0.5, n) - hanta(r + 0.5, n);
+export const ennuste = (kysymys, pop) => sijanOsuus(sija(kysymys, pop), kysymys.n);
+
+/* Pelaajien vastaukset (rivit: { vastaus, e, n }) ja ennuste yhdessä. Ennuste
+ * painaa vähintään K vastauksen verran, ja enemmän silloin, kun kysymykseen
+ * tulee koko ajan uusia vastauksia (Good-Turing: kerran annettujen määrä
+ * kertoo, kuinka usein seuraavakin on uusi). Muuten avoimissa kysymyksissä
+ * jokainen uusi vastaus olisi Keräilykappale. Palauttaa osuuden (kuinka moni antaa saman
+ * vastauksen) ja harvemmat (kuinka moni antaa harvinaisemman). */
+export function harvinaisuus(kysymys, pop, vastaus = null, rivit = []) {
+  const r = sija(kysymys, pop), e = sijanOsuus(r, kysymys.n);
+  const kaikki = rivit.reduce((a, x) => a + x.n, 0);
+  const oma = rivit.find((x) => x.vastaus === vastaus);
+  const kerran = rivit.filter((x) => x.n === 1).length;
+  const uutta = Math.max(0.02, 1 - rivit.reduce((a, x) => a + x.e, 0));
+  const paino = Math.max(K, Math.min(kerran / uutta, 3 * kaikki));
+  const c = (oma ? oma.n : 0) + paino * e;
+  // Sija, jolla ennuste yksinään antaisi saman määrän kuin tällä vastauksella nyt on.
+  let raja = r;
+  if (oma) {
+    let ala = 0.5, yla = kysymys.n;
+    for (let i = 0; i < 40; i++) {
+      const m = (ala + yla) / 2;
+      if (sijanOsuus(Math.max(1, m), kysymys.n) * paino > c) ala = m; else yla = m;
+    }
+    raja = ala <= 0.6 ? 0 : ala;
+  }
+  let harvemmat = paino * (raja ? hanta(raja + 0.5, kysymys.n) : 1);
+  for (const x of rivit) {
+    if (paino * x.e < c) harvemmat -= paino * x.e;         // siirtyy ennusteesta oikeisiin
+    if (x === oma) continue;
+    const cx = x.n + paino * x.e;
+    if (cx < c) harvemmat += cx; else if (cx === c) harvemmat += cx / 2;
+  }
+  return { osuus: c / (kaikki + paino), harvemmat: Math.min(1, Math.max(0, harvemmat / (kaikki + paino))), e };
+}
+
+/* Pisteet sen mukaan, kuinka moni keksii harvinaisemman vastauksen. Näin
+ * hyllytasot jakautuvat joka kysymyksessä samalla tavalla, oli vastauksia
+ * kymmenen tai tuhansia: Keräilykappale on harvinaisin 2 %, Levyhyllyn
+ * pohjalta seuraavat 10 %, B-puoli 23 %, Soittolistalla 30 %, loput
+ * Radiohitteja. Lisäksi yleinen vastaus ei voi olla harvinainen: joka
+ * viidennen keksimä antaa 10 p, ja yli 95 p vaatii alle 0,7 % osuuden. */
+const ASTEIKKO = [[0, 100], [0.02, 95], [0.12, 75], [0.35, 50], [0.65, 25], [0.9, 10], [1, 10]];
+export function pisteet({ osuus, harvemmat }) {
+  let p = 10;
+  for (let i = 1; i < ASTEIKKO.length; i++) {
+    const [a, x] = ASTEIKKO[i - 1], [b, y] = ASTEIKKO[i];
+    if (harvemmat <= b) { p = x + (y - x) * (harvemmat - a) / (b - a); break; }
+  }
+  const katto = 10 + 90 * Math.log(0.2 / osuus) / Math.log(40);
+  return Math.max(10, Math.min(100, Math.round(Math.min(p, katto))));
 }
 
 /* Päivän tulosten jakauma: pisteet kymmenen pisteen koreissa 0-70. */

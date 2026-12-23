@@ -45,7 +45,7 @@ for (const k of kysymykset) {
   const tiedostot = jaetut[k.l] ? Array.from({ length: jaetut[k.l] }, (_, i) => `${k.l}/${i}.json`) : [`${k.l}.json`];
   let ylin = 0;
   for (const t of tiedostot) for (const r of lue(t)) if (r[3] > ylin && H.taytyy({ nimi: r[2], tagit: r[4] }, k.e)) ylin = r[3];
-  const p = H.pisteet(H.ennuste(k, ylin));
+  const p = H.pisteet(H.harvinaisuus(k, ylin));
   if (p > 25) liikaa.push(`${k.id} ${p}`);
 }
 vaita("ilmeisin vastaus antaa korkeintaan 25 pistettä", !liikaa.length, liikaa.slice(0, 15).join("; "));

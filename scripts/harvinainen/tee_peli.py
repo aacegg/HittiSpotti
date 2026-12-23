@@ -6,7 +6,7 @@
 
 TULOS (Workerin omat tiedostot, eivät sivustolla, ks. palvelin/harvinainen.js)
   kysymykset.json        kaikki kysymykset: teksti, lista, ehto, paikka
-                         (päivän seitsemästä), alfa, z ja ennusteen kärki
+                         (päivän seitsemästä), n ja sijataulukko s
   <lista>/<pala>.json    hyväksytyt vastaukset paloina aliaksen kahden
                          ensimmäisen merkin mukaan:
                          [alias, tunniste, nimi, suosio, "tagit"]
@@ -18,8 +18,9 @@ koko listasta, joten peli osaa sanoa "Cheek ei ala K:lla" eikä vain "emme
 tunnista".
 
 ENNUSTE
-Vastauksen ennuste on suosio^alfa / summa ehdon täyttävistä. Alfa haetaan
-kysymyskohtaisesti niin, että yleisin vastaus saa KARKI-osuuden. Suosio:
+Vastauksen ennuste lasketaan palvelimella sen sijasta kysymyksen sopivien
+joukossa (palvelin/harvinainen.js, harvinaisuus). Tänne tallennetaan vain
+taulukko suosiosta sijaksi. Suosio:
 Wikipedia-kieliversioiden määrä (Wikidata), suomalaisille artisteille
 lisäksi HittiSpotin tunnistustilastot, artistien biiseille iTunesin
 hakujärjestys.
@@ -549,18 +550,20 @@ def tayttaa(r, e):
     return True
 
 
-def alfa(pop):
-    ala, yla = 0.05, 4.0
-    maarat = Counter(pop)       # samat arvot kerralla: häntä on tasapisteissä
-    karki = max(pop)
-    for _ in range(30):
-        a = (ala + yla) / 2
-        s = sum(n * p ** a for p, n in maarat.items())
-        if karki ** a / s > KARKI:
-            yla = a
-        else:
-            ala = a
-    return round(a, 4)
+def sijataulukko(pop):
+    """Suosio -> sija kysymyksen sopivien joukossa: [[sijat], [suosiot]].
+    Tasoissa olevat saavat sijojensa geometrisen keskiarvon, koska vastaukset
+    painottuvat ryhmän alkupäähän. Noin 25 pistettä riittää, väli
+    arvataan palvelimella (palvelin/harvinainen.js, sija)."""
+    maarat = sorted(Counter(pop).items(), reverse=True)
+    sijat, arvot, ohi = [], [], 0
+    for i, (p, n) in enumerate(maarat):
+        s = ((ohi + 1) * (ohi + n)) ** 0.5
+        ohi += n
+        if not sijat or s <= 5 or s >= sijat[-1] * 1.3 or i == len(maarat) - 1:
+            sijat.append(round(s, 1) if s % 1 else int(s))
+            arvot.append(p)
+    return [sijat, arvot]
 
 
 def pyorista(p):
@@ -857,8 +860,8 @@ for q in K:
         print("POIS, liian vähän vastauksia:", q["id"], len(sopivat))
         continue
     pop = [max(pyorista(r["pop"]), 1e-6) for r in sopivat]
-    q["al"] = alfa(pop)
-    q["z"] = sum(p ** q["al"] for p in pop)
+    q["n"] = len(pop)
+    q["s"] = sijataulukko(pop)
     if VAIKEUS.get(q["id"], 0) >= 4:
         q["v"] = 4
     kaytetyt.add(q["l"])

@@ -26,7 +26,7 @@ vaita("kysymysten tunnisteet kelvollisia ja eri", kaikki.every((k) => KYS.test(k
 vaita("jokainen kysymys jollakin päivän paikalla", kaikki.every((k) => H.PAIKAT.includes(k.p)));
 const paikat = H.PAIKAT.map((p) => kaikki.filter((k) => k.p === p).length);
 vaita(`joka paikalla vähintään 2 kysymystä`, paikat.every((n) => n >= 2), H.PAIKAT.map((p, i) => `${p} ${paikat[i]}`).join(", "));
-vaita("kysymyksen tiedoissa lista, alfa ja z", kaikki.every((k) => (fs.existsSync(`${HAK}/${k.l}.json`) || fs.existsSync(`${HAK}/${k.l}`)) && k.al > 0 && k.z > 0));
+vaita("kysymyksen tiedoissa lista ja sijataulukko", kaikki.every((k) => (fs.existsSync(`${HAK}/${k.l}.json`) || fs.existsSync(`${HAK}/${k.l}`)) && k.n > 0 && k.s[0].length === k.s[1].length && k.s[1].every((x, i, a) => x > 0 && (i === 0 || x < a[i - 1]))));
 
 // 2. Listat ja palat
 const listat = [...new Set(kaikki.map((k) => k.l))];
@@ -155,11 +155,38 @@ vaita("hylättyä ehdotusta ei toisteta", tunnista(K["suomalainen-artisti"], "mi
   && tunnista(K["suomalainen-artisti"], "Mikko Harju", { tarkka: true }).rivi.nimi === "Mikko Harju");
 
 // 5. Pisteet
-vaita("oikea vastaus antaa aina vähintään 10", H.pisteet(1) === 10);
-vaita("yksi sadasta antaa noin 70, yksi viidestäsadasta 100", H.pisteet(0.01) >= 60 && H.pisteet(0.01) <= 75 && H.pisteet(0.002) === 100 && H.pisteet(0.2) === 10);
-vaita("pisteet kasvavat harvinaisuuden mukana", [0.5, 0.3, 0.1, 0.03, 0.01, 0.001].map(H.pisteet).every((p, i, a) => i === 0 || p >= a[i - 1]));
-vaita("oikeat vastaukset ohittavat ennusteen",
-  H.pisteet(H.osuus(1000, 1000, 0.001)) === 10 && H.pisteet(H.osuus(0, 5000, 0.2)) === 100);
+const pist = (id, teksti, rivit = []) => { const o = tunnista(K[id], teksti); return H.pisteet(H.harvinaisuus(K[id], o.rivi.pop, o.rivi.id, rivit)); };
+const valilla = (id, teksti, a, b) => { const p = pist(id, teksti); vaita(`${id}: ${teksti} antaa ${a}-${b} p`, p >= a && p <= b, `${p}`); };
+valilla("suomalainen-artisti", "Cheek", 10, 15);
+valilla("suomalainen-artisti", "Chisu", 10, 60);
+valilla("suomalainen-artisti", "Mikko Björk", 95, 100);
+valilla("ulkomainen-yhtye", "Oasis", 40, 74);
+valilla("ulkomainen-yhtye", "One Direction", 25, 60);
+valilla("reggae-artisti", "Jukka Poika", 25, 74);
+valilla("biisit-abba", "Super Trouper", 25, 55);
+valilla("ulkomainen-miesartisti", "Michael Bublé", 50, 94);
+{
+  // Ennusteen mukaan harvinaisin 2 % vastauksista on Keräilykappaleita, joka kysymyksessä.
+  const osuudet = kaikki.map((k) => {
+    const suosiot = new Map(kaikkiRivit(k.l).filter((r) => H.taytyy({ nimi: r[2], tagit: r[4] }, k.e)).map((r) => [r[1], r[3]]));
+    let kera = 0, summa = 0, radio = 0;
+    for (const pop of suosiot.values()) {
+      const h = H.harvinaisuus(k, pop), p = H.pisteet(h);
+      summa += h.osuus; if (p >= 95) kera += h.osuus; if (p < 25) radio += h.osuus;
+    }
+    return { id: k.id, kera: kera / summa, radio: radio / summa };
+  });
+  const yli = osuudet.filter((x) => x.kera > 0.05);
+  vaita("Keräilykappaleita korkeintaan 5 % vastauksista joka kysymyksessä", !yli.length, yli.slice(0, 6).map((x) => `${x.id} ${x.kera.toFixed(3)}`).join(", "));
+}
+{
+  // Oikeat vastaukset ohittavat ennusteen: kun harvinaista vastaavat kaikki, se on radiohitti.
+  const k = K["suomalainen-artisti"], o = tunnista(k, "Mikko Björk").rivi, e = H.ennuste(k, o.pop);
+  vaita("suosittu vastaus menettää harvinaisuutensa", H.pisteet(H.harvinaisuus(k, o.pop, o.id, [{ vastaus: o.id, e, n: 5000 }])) === 10);
+  const cheek = tunnista(k, "Cheek").rivi;
+  const muut = Array.from({ length: 200 }, (_, i) => ({ vastaus: `x${i}`, e: 1e-5, n: 50 }));
+  vaita("vastaus, jota kukaan ei anna, on harvinainen", H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut)) >= 85, `${H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut))}`);
+}
 
 console.log(ok ? "\nKaikki kunnossa." : "\nVIRHEITÄ.");
 process.exit(ok ? 0 : 1);

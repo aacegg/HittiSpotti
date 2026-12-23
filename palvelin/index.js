@@ -621,17 +621,14 @@ export default {
         return vastaus(JSON.stringify({ tila: "eisovi", nimi: osuma.rivi.nimi, syy: H.syy(osuma.rivi, kysymys.e) }), 200, origin);
       }
       const m = (await env.DB.prepare(
-        "SELECT vastaus, n FROM harv_vastaukset WHERE kysymys = ?1").bind(avain).all()).results || [];
-      const kaikki = m.reduce((a, r) => a + r.n, 0);
-      const oma = m.find((r) => r.vastaus === osuma.rivi.id);
-      const e = H.ennuste(kysymys, osuma.rivi.pop);
-      const o = H.osuus(oma ? oma.n : 0, kaikki, e);
+        "SELECT vastaus, e, n FROM harv_vastaukset WHERE kysymys = ?1").bind(avain).all()).results || [];
+      const h = H.harvinaisuus(kysymys, osuma.rivi.pop, osuma.rivi.id, m);
       await env.DB.prepare(`
         INSERT INTO harv_vastaukset (kysymys, vastaus, nimi, e, n) VALUES (?1, ?2, ?3, ?4, 1)
-        ON CONFLICT(kysymys, vastaus) DO UPDATE SET n = harv_vastaukset.n + 1`)
-        .bind(avain, osuma.rivi.id, osuma.rivi.nimi, e).run();
+        ON CONFLICT(kysymys, vastaus) DO UPDATE SET n = harv_vastaukset.n + 1, e = excluded.e`)
+        .bind(avain, osuma.rivi.id, osuma.rivi.nimi, h.e).run();
       return vastaus(JSON.stringify({
-        tila: "ok", nimi: osuma.rivi.nimi, osuus: Math.round(o * 10000) / 10000, pisteet: H.pisteet(o),
+        tila: "ok", nimi: osuma.rivi.nimi, osuus: Math.round(h.osuus * 10000) / 10000, pisteet: H.pisteet(h),
       }), 200, origin);
     }
 

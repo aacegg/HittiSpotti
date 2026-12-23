@@ -85,6 +85,19 @@ vaita("päivässä ei kahta kysymystä samasta listasta eikä kahta alkukirjaink
   sarjat.every((s) => { const r = s.flatMap((id) => H.ryhmat(rivi.get(id))); return new Set(r).size === r.length; }));
 const biiseja = sarjat.map((s) => s.filter((id) => rivi.get(id).p === "biisit").length);
 vaita("biisikysymykset jakautuvat tasaisesti", Math.max(...biiseja) - Math.min(...biiseja) <= 1);
+// Kiinnitys: pankin muutos ei vaihda tätä päivää eikä huomista, ja uudet kysymykset pääsevät mukaan.
+{
+  const { kiinnita } = await import("../scripts/harvinainen/kiinnita.mjs");
+  const pieni = kaikki.slice(0, kaikki.length - 40);
+  const eka = kiinnita(pieni, {}, "2027-01-10", 120).paivat;
+  const toka = kiinnita(kaikki, eka, "2027-02-01", 120).paivat;
+  const samat = Object.keys(eka).filter((p) => p <= "2027-02-02").every((p) => JSON.stringify(eka[p]) === JSON.stringify(toka[p]));
+  vaita("kiinnitetty päivä ei muutu, kun pankki kasvaa", samat && Object.keys(toka).length === 142, `${Object.keys(toka).length}`);
+  const alku = Object.keys(toka).sort().slice(0, 100).flatMap((p) => toka[p]);
+  vaita("kiinnitetyissä päivissä ei toistoja 100 päivään", new Set(alku).size === alku.length);
+  vaita("palvelin käyttää kiinnitettyä päivää", JSON.stringify(H.paivanKysymykset(kaikki, "2027-02-02", toka).map((k) => k.id)) === JSON.stringify(eka["2027-02-02"]));
+  vaita("poistettu kysymys huomataan", kiinnita(kaikki.filter((k) => k.id !== eka["2027-01-10"][0]), eka, "2027-01-10", 10).puuttuu.length === 1);
+}
 vaita("sama päivä antaa saman sarjan", JSON.stringify(H.paivanKysymykset(kaikki, "2027-03-01").map((k) => k.id))
   === JSON.stringify(H.paivanKysymykset([...kaikki].reverse(), "2027-03-01").map((k) => k.id)));
 let lyhin = Infinity;

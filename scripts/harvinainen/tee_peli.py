@@ -887,6 +887,14 @@ for lid in sorted(kaytetyt):
         (ULOS / lid / f"{i}.json").write_text(json.dumps(rivit, ensure_ascii=False, separators=(",", ":")))
         palat += 1
 (ULOS / "kysymykset.json").write_text(json.dumps({"kysymykset": ulos_k, "jaetut": jaetut}, ensure_ascii=False, separators=(",", ":")))
+# Kiinnitetyt päivät (kiinnita.mjs) kulkevat mukana sellaisinaan.
+if (DATA / "paivat.json").exists():
+    shutil.copy(DATA / "paivat.json", ULOS / "paivat.json")
+    _tunnisteet = {q["id"] for q in ulos_k}
+    _tanaan = str(__import__("datetime").date.today())
+    for _pvm, _ids in json.loads((DATA / "paivat.json").read_text()).items():
+        if _pvm >= _tanaan and not set(_ids) <= _tunnisteet:
+            print("VAROITUS: kiinnitetyn päivän kysymys puuttuu, aja kiinnita.mjs:", _pvm, set(_ids) - _tunnisteet)
 koko = sum(p.stat().st_size for p in ULOS.rglob("*.json"))
 maarat = {p: sum(1 for q in ulos_k if q["p"] == p) for p in PAIKAT}
 print(len(ulos_k), "kysymystä,", len(kaytetyt), "listaa,", palat, "tiedostoa,", koko // 1024, "kt;", maarat)

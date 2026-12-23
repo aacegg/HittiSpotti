@@ -76,7 +76,7 @@ async function harvTiedosto(env, polku) {
     })());
     for (const vanha of harvTiedostot.keys()) {
       if (harvTiedostot.size <= HARV_MUISTISSA) break;
-      if (vanha !== "kysymykset.json" && vanha !== polku) harvTiedostot.delete(vanha);
+      if (vanha !== "kysymykset.json" && vanha !== "paivat.json" && vanha !== polku) harvTiedostot.delete(vanha);
     }
   }
   return harvTiedostot.get(polku);
@@ -84,7 +84,7 @@ async function harvTiedosto(env, polku) {
 
 async function harvPaivan(env, p) {
   const { kysymykset } = await harvTiedosto(env, "kysymykset.json");
-  return H.paivanKysymykset(kysymykset, p);
+  return H.paivanKysymykset(kysymykset, p, await harvTiedosto(env, "paivat.json"));
 }
 const harvJaetut = async (env) => (await harvTiedosto(env, "kysymykset.json")).jaetut || {};
 

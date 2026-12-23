@@ -121,7 +121,7 @@ export function ryhmat(k) {
   return [SAMA_LISTA[k.l] || k.l, ...(k.e && k.e.a ? ["alkukirjain"] : [])];
 }
 
-function pankinJarjestys(kysymykset) {
+export function pankinJarjestys(kysymykset) {
   if (jarjestysMuisti.has(kysymykset)) return jarjestysMuisti.get(kysymykset);
   const kaikki = new Map(kysymykset.map((k) => [k.id, k]));
   const ids = sekoita([...kaikki.keys()].sort(), hashString("levyjahti:kaikki"));
@@ -159,7 +159,14 @@ function pankinJarjestys(kysymykset) {
   return tulos;
 }
 
-export function paivanKysymykset(kysymykset, pvm) {
+/* paivat: { "2027-01-10": [7 tunnistetta] } on kiinnitetty lista
+ * (scripts/harvinainen/kiinnita.mjs). Sen päivät eivät muutu, vaikka pankki
+ * kasvaisi. Muut päivät tulevat pankin järjestyksestä. */
+export function paivanKysymykset(kysymykset, pvm, paivat = null) {
+  if (paivat && paivat[pvm]) {
+    const kiinni = paivat[pvm].map((id) => kysymykset.find((k) => k.id === id));
+    if (kiinni.length === PAIVASSA && kiinni.every(Boolean)) return kiinni;
+  }
   const ids = pankinJarjestys(kysymykset);
   const paketteja = Math.max(1, Math.floor(ids.length / PAIVASSA));
   const n = ((paivaNumero(pvm) % paketteja) + paketteja) % paketteja;

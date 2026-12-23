@@ -106,3 +106,10 @@ selvät virheet kärkipäässä.
 - Älä tee git-committeja äläkä muokkaa muita kuin omia tiedostojasi.
 - Älä keksi faktoja: data tulee lähteistä. Käsin saa korjata suosiota ja
   lisätä ilmeisiä kirjoitusasuja.
+
+## Ei mielipidekysymyksiä
+
+Kysymykseen pitää olla vastaus, jonka voi tarkistaa. "Nimeä yhteislaulu,
+jonka kaikki osaavat", "Nimeä bilebiisi" tai "Nimeä syy lähteä keikalta"
+ovat makuasioita: pelaaja ei voi tietää, mikä kelpaa. "Nimeä tuutulaulu",
+"Nimeä virsi" ja "Nimeä kitaran osa" ovat hyviä.

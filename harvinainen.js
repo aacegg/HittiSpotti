@@ -399,7 +399,15 @@
       // Toinen Enter ehdotuksen päälle vahvistaa sen.
       const vahvista = pakota || (tila.ehdotus !== null && teksti === tila.ehdotus);
       v = await palvelin("/harvinainen/vastaa", { p: tila.vapaa ? "vapaa" : tila.pvm, k: k.id, t: teksti, ...(vahvista ? { v: 1 } : {}) });
-    } catch {
+    } catch (e) {
+      // 400: palvelimen kysymykset päivittyivät kesken pelin. Haetaan uudet.
+      if (/ 400$/.test(e && e.message)) {
+        clearInterval(tila.ajastin);
+        $("h-viesti").textContent = "Kysymykset päivittyivät juuri. Ladataan uudet.";
+        store.set(tila.vapaa ? "vapaa" : tila.pvm, null);
+        setTimeout(() => location.reload(), 1500);
+        return;
+      }
       $("h-viesti").textContent = "Yhteys palvelimeen katkesi. Yritä uudestaan.";
       if (Date.now() >= tila.loppuu) setTimeout(ohita, 0);
       return;

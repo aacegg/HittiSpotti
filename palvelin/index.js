@@ -560,7 +560,8 @@ export default {
       if (!harvPaivaOk(p, origin)) return vastaus('{"virhe":"kelpaamaton päivä"}', 400, origin);
       const kysymykset = (await harvPaivan(env, p)).map((k) => ({ id: k.id, k: k.k }));
       const vast = vastaus(JSON.stringify({ kysymykset }), 200, origin);
-      vast.headers.set("cache-control", "public, max-age=3600");
+      // Testisivulla pankki vaihtuu usein, joten siellä ei välimuistia.
+      vast.headers.set("cache-control", origin === TESTISIVU ? "no-store" : "public, max-age=600");
       return vast;
     }
 

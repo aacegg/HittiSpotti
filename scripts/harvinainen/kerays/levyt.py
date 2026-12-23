@@ -182,6 +182,8 @@ KOKOELMA = re.compile(r"\bgreatest hits\b|\bbest of\b|\bvery best\b|\bparhaat\b|
                       r"\bcollection\b|\bsuosikit\b|\bkaikki hitit\b|\bsingles\b|20 suosikkia|\bhitit\b|\bgold\b", re.I)
 LIVE = re.compile(r"\blive\b|\bunplugged\b|\bin concert\b|\bkonsertti", re.I)
 OST = re.compile(r"soundtrack|original motion picture|music from the (motion|film)|elokuvan musiikki", re.I)
+OSTHANTA = re.compile(r"\s*(:|\(|\[| [-–—] )[^:\(\[]*(soundtrack|sound track|motion picture|music from|original score)"
+                      r".*$|\s+(original )?(motion picture )?soundtrack$", re.I)
 ROSKA = re.compile(r"\bkaraoke\b|\btribute to\b|\b(single|ep)$|ringtone", re.I)
 
 
@@ -212,7 +214,13 @@ METALLI = set()  # metalliartistit
 
 
 def lisaa(artisti, nimi, vuosi=None, lahde=0, suomi=None, yhtye=None, tyyppi=(), alias=(), suosio=0.0):
-    nimi = siisti(nimi)
+    nimi = siisti({"÷": "Divide", "×": "Multiply", "+": "Plus", "=": "Equals"}.get(nimi, nimi))
+    pitka = None
+    m = OSTHANTA.search(nimi)
+    if m and nrm(nimi[:m.start()]):
+        pitka, nimi = nimi, nimi[:m.start()].strip()
+        tyyppi = set(tyyppi) | {"soundtrack"}
+        alias = set(alias) | {pitka}
     k = (anrm(artisti or ""), nrm(nimi))
     if not k[1] or len(nimi) > 90 or ROSKA.search(nimi) or re.fullmatch(r"Q\d+", nimi):
         return
@@ -457,7 +465,7 @@ The Fame
 Legend
 Gold|Gold: Greatest Hits|ABBA Gold
 Greatest Hits
-Nevermind the Bollocks, Here's the Sex Pistols|Never Mind the Bollocks
+Never Mind the Bollocks, Here's the Sex Pistols|Never Mind the Bollocks|Nevermind the Bollocks
 Ten
 Dookie
 Off the Wall
@@ -483,7 +491,7 @@ Random Access Memories
 Discovery
 Use Your Illusion I
 Toxicity
-Divide|÷
+Divide
 Future Nostalgia
 When We All Fall Asleep, Where Do We Go?
 """

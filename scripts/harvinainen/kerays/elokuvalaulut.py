@@ -228,10 +228,14 @@ def lista(s):
     return [x.strip() for x in s.replace("\n", "").split("|") if x.strip()]
 
 
+# Soundtrack-artikkelit, joiden nimeä ei voi päätellä elokuvan nimestä.
+LISASIVUT = {"The Lion King": ["The Lion King (1994 soundtrack)"]}
+
+
 def soundtrackin_kappaleet(elokuva):
     perus = re.sub(r"\s*\([^)]*film\)$", "", elokuva)
     ulos, nahty = [], set()
-    sivut = [perus + " (soundtrack)", elokuva]
+    sivut = [perus + " (soundtrack)", elokuva] + LISASIVUT.get(elokuva, [])
     if elokuva != perus:
         sivut.insert(1, elokuva.replace(" film)", " soundtrack)"))
     for s in sivut:
@@ -505,6 +509,39 @@ def suomenkieliset(rivit_lista):
     return rivit_lista
 
 
+# Kirjoitusasut ja tunnetut laulut, jotka artikkelin luettelosta jäävät poimimatta.
+KORJAUKSET = {"Ev'rybody Wants to Be a Cat": ["Everybody Wants to Be a Cat"], "Time Warp": ["The Time Warp"],
+              "The Time Warp": ["Time Warp"], "Circle of Life": ["Circle of Life/Nants' Ingonyama"]}
+
+
+def korjaa(rivit, lisarivit=()):
+    """Yhdistää vain the-sanalla tai korjausluettelolla eroavat rivit."""
+    nimet = {avain(r["n"]) for r in rivit}
+    for n, al, tagi in lisarivit:
+        if avain(n) not in nimet:
+            rivit.append({"n": n, "a": al, "s": 40 if tagi == "musikaali" else 20, "t": [tagi]})
+    yhd = {}
+    kanoninen = {avain(a): avain(k) for k, v in KORJAUKSET.items() for a in v if k != "The Time Warp"}
+    ulos = []
+    for r in sorted(rivit, key=lambda x: -x["s"]):
+        k = avain(r["n"])
+        k = re.sub(r"^the ", "", kanoninen.get(k, k))
+        al = KORJAUKSET.get(r["n"], [])
+        if k in yhd:
+            yhd[k]["a"] = yhd[k].get("a", []) + [r["n"]] + r.get("a", [])
+        else:
+            yhd[k] = r
+            ulos.append(r)
+        if al:
+            yhd[k]["a"] = yhd[k].get("a", []) + al
+    for r in ulos:
+        if "a" in r:
+            r["a"] = sorted({a for a in r["a"] if avain(a) != avain(r["n"])})
+            if not r["a"]:
+                del r["a"]
+    return ulos
+
+
 # ---------------------------------------------------------------- James Bond
 
 # Artikkelin osioista mainitut laulut (tunnuskappaleet ensin, suosiojärjestys käsin).
@@ -600,18 +637,21 @@ def main():
     disney = keraa(lista(DISNEY), soundtrackin_kappaleet)
     lisaa("laulut-elo-disney", disney, KARKI["disney"], "disney",
           "laulut-elo-disney", "Nimeä laulu Disney- tai Pixar-elokuvasta")
-    listat["laulut-elo-disney"] = suomenkieliset(listat["laulut-elo-disney"])
+    listat["laulut-elo-disney"] = korjaa(suomenkieliset(listat["laulut-elo-disney"]))
     tallenna()
     musikaali = keraa(lista(MUSIKAALIT), musikaalin_kappaleet)
     lisaa("laulut-elo-musikaali", musikaali, KARKI["musikaali"], "musikaali",
           "laulut-elo-musikaali", "Nimeä musikaalin laulu")
+    listat["laulut-elo-musikaali"] = korjaa(listat["laulut-elo-musikaali"],
+                                            [("Let the Sunshine In", ["Let the Sunshine", "The Flesh Failures"], "musikaali")])
 
     listat["laulut-elo-bond"] = bond_rivit()
     kysymykset.append({"id": "laulut-elo-bond", "k": "Nimeä James Bond -elokuvassa kuultu laulu",
                        "l": "laulut-elo-bond", "p": "tapahtumat"})
     tallenna()
 
-    elo = keraa(lista(MUSIKAALIELOKUVAT) + lista(MUUT), soundtrackin_kappaleet)
+    elo = keraa(lista(MUSIKAALIELOKUVAT) + lista(MUUT) +
+                [f for f in lista(LISAELOKUVAT) if f not in lista(MUUT)], soundtrackin_kappaleet)
     os_ = keraa(["Oscar"], lambda _: oscarit())
     levyt = mb_soundtrackit()
     print("MusicBrainz-soundtrackeja", len(levyt))
@@ -623,7 +663,7 @@ def main():
             e["linkit"] |= r["linkit"]
             e["lahde"] |= r["lahde"]
     tiedot = wd_tiedot(list(elo.values()))
-    listat["laulut-elo-biisit"] = suomenkieliset(pisteyta_elokuva(elo, tiedot))
+    listat["laulut-elo-biisit"] = korjaa(suomenkieliset(pisteyta_elokuva(elo, tiedot)))
     kysymykset.append({"id": "laulut-elo-biisi", "k": "Nimeä biisi, joka on tuttu elokuvasta",
                        "l": "laulut-elo-biisit", "p": "tapahtumat", "vajaa": True})
     tallenna()

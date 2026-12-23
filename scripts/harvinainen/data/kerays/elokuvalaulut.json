@@ -2,7 +2,7 @@
  "aihe": "elokuvalaulut",
  "lahteet": [
   "Wikidata SPARQL (sitelinks, suomenkieliset nimet)",
-  "en.wikipedia: elokuva- ja soundtrack-artikkelit (260 sivua)",
+  "en.wikipedia: elokuva- ja soundtrack-artikkelit (261 sivua)",
   "en.wikipedia: Academy Award for Best Original Song",
   "en.wikipedia: James Bond music",
   "MusicBrainz: soundtrack-julkaisut ja suomenkieliset Disney-levyt"
@@ -37,14 +37,27 @@
     ]
    },
    {
+    "n": "Circle of Life",
+    "s": 976,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Circle of Life (remix)",
+     "Circle of Life/Nants' Ingonyama",
+     "Elämän tie",
+     "Elämän tie/Nants’ Ingonyama"
+    ]
+   },
+   {
     "n": "Can You Feel the Love Tonight",
     "s": 968,
     "t": [
      "disney"
     ],
     "a": [
-     "Tunnetko tään rakkauden",
-     "Can You Feel the Love Tonight (remix)"
+     "Can You Feel the Love Tonight (remix)",
+     "Tunnetko tään rakkauden"
     ]
    },
    {
@@ -75,6 +88,9 @@
     "s": 944,
     "t": [
      "disney"
+    ],
+    "a": [
+     "The Beauty and the Beast"
     ]
    },
    {
@@ -358,8 +374,8 @@
      "disney"
     ],
     "a": [
-     "Wimoweh",
-     "Viidakossa nukkuu Jellona"
+     "Viidakossa nukkuu Jellona",
+     "Wimoweh"
     ]
    },
    {
@@ -401,16 +417,6 @@
     "s": 60,
     "t": [
      "disney"
-    ]
-   },
-   {
-    "n": "Circle of Life/Nants' Ingonyama",
-    "s": 60,
-    "t": [
-     "disney"
-    ],
-    "a": [
-     "Circle of Life"
     ]
    },
    {
@@ -1313,6 +1319,16 @@
     "s": 9,
     "t": [
      "disney"
+    ]
+   },
+   {
+    "n": "This Land",
+    "s": 9,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Tämä maa"
     ]
    },
    {
@@ -3468,6 +3484,9 @@
     "s": 3,
     "t": [
      "disney"
+    ],
+    "a": [
+     "Everybody Wants to Be a Cat"
     ]
    },
    {
@@ -4019,13 +4038,6 @@
     ]
    },
    {
-    "n": "The Beauty and the Beast",
-    "s": 3,
-    "t": [
-     "disney"
-    ]
-   },
-   {
     "n": "Les entretiens de la belle et de la bête",
     "s": 3,
     "t": [
@@ -4051,6 +4063,9 @@
     "s": 3,
     "t": [
      "disney"
+    ],
+    "a": [
+     "The West Wing"
     ]
    },
    {
@@ -4079,6 +4094,36 @@
     "s": 3,
     "t": [
      "disney"
+    ]
+   },
+   {
+    "n": "To Die For",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Kuolettavan hyvä"
+    ]
+   },
+   {
+    "n": "Under the Stars",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Tähtien alla"
+    ]
+   },
+   {
+    "n": "King of Pride Rock",
+    "s": 3,
+    "t": [
+     "disney"
+    ],
+    "a": [
+     "Jylhäkallion kuningas"
     ]
    },
    {
@@ -11219,13 +11264,6 @@
     ]
    },
    {
-    "n": "The West Wing",
-    "s": 3,
-    "t": [
-     "disney"
-    ]
-   },
-   {
     "n": "Wolves Attack Belle",
     "s": 3,
     "t": [
@@ -12629,20 +12667,6 @@
     ]
    },
    {
-    "n": "Elämän tie",
-    "s": 3,
-    "t": [
-     "disney"
-    ]
-   },
-   {
-    "n": "Elämän tie/Nants’ Ingonyama",
-    "s": 3,
-    "t": [
-     "disney"
-    ]
-   },
-   {
     "n": "Aamuraportti",
     "s": 3,
     "t": [
@@ -12666,13 +12690,6 @@
    {
     "n": "Pennillä linnunsiemeniä",
     "s": 3,
-    "t": [
-     "disney"
-    ]
-   },
-   {
-    "n": "Tämä maa",
-    "s": 1.5,
     "t": [
      "disney"
     ]
@@ -13149,6 +13166,9 @@
     "s": 680,
     "t": [
      "musikaali"
+    ],
+    "a": [
+     "Circle of Life/Nants' Ingonyama"
     ]
    },
    {
@@ -14495,6 +14515,17 @@
     ]
    },
    {
+    "n": "Let the Sunshine In",
+    "a": [
+     "Let the Sunshine",
+     "The Flesh Failures"
+    ],
+    "s": 40,
+    "t": [
+     "musikaali"
+    ]
+   },
+   {
     "n": "Somewhere",
     "s": 39,
     "t": [
@@ -14907,6 +14938,9 @@
     "s": 27,
     "t": [
      "musikaali"
+    ],
+    "a": [
+     "The Time Warp"
     ]
    },
    {
@@ -17927,6 +17961,9 @@
     "s": 5,
     "t": [
      "musikaali"
+    ],
+    "a": [
+     "The Press Conference"
     ]
    },
    {
@@ -18198,6 +18235,9 @@
     "s": 3,
     "t": [
      "musikaali"
+    ],
+    "a": [
+     "The Confrontation"
     ]
    },
    {
@@ -20556,13 +20596,6 @@
     ]
    },
    {
-    "n": "The Confrontation",
-    "s": 3,
-    "t": [
-     "musikaali"
-    ]
-   },
-   {
     "n": "Paper Dragons",
     "s": 3,
     "t": [
@@ -21763,6 +21796,9 @@
     "s": 3,
     "t": [
      "musikaali"
+    ],
+    "a": [
+     "Final Scene"
     ]
    },
    {
@@ -23348,13 +23384,6 @@
    },
    {
     "n": "The Judge's Return",
-    "s": 3,
-    "t": [
-     "musikaali"
-    ]
-   },
-   {
-    "n": "Final Scene",
     "s": 3,
     "t": [
      "musikaali"
@@ -27226,6 +27255,9 @@
     "s": 3,
     "t": [
      "musikaali"
+    ],
+    "a": [
+     "Phantom Confronts Christine"
     ]
    },
    {
@@ -27317,13 +27349,6 @@
    },
    {
     "n": "Ten Long Years Of Yearning",
-    "s": 3,
-    "t": [
-     "musikaali"
-    ]
-   },
-   {
-    "n": "Phantom Confronts Christine",
     "s": 3,
     "t": [
      "musikaali"
@@ -27732,13 +27757,6 @@
    },
    {
     "n": "Everything to Win",
-    "s": 3,
-    "t": [
-     "musikaali"
-    ]
-   },
-   {
-    "n": "The Press Conference",
     "s": 3,
     "t": [
      "musikaali"

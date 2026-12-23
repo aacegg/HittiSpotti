@@ -312,7 +312,7 @@ ALBUMIT_ENINTAAN = 40
 KERAYS_POIS = {"klassinen-ooppera-fr", "klassinen-ooppera-de", "klassinen-ooppera-uk", "klassinen-ooppera-us",
                "klassinen-ooppera-cz", "tapahtumat-vainelamaa", "klassinen-kapellimestari-nainen", "klassinen-sav-belgialainen",
                # iät vanhenevat ja puolisoita ei tiedä kukaan
-               "kisat-juontaja", "teema-voimaballadi", "teema-diskobiisi", "teema-haabiisi", "ulkom-yhden-hitin-ihme", "arki-disneylaulu",  # laulut-elo-disney on sama laajempana
+               "kisat-juontaja", "teema-voimaballadi", "teema-urheilubiisi", "teema-diskobiisi", "teema-haabiisi", "ulkom-yhden-hitin-ihme", "arki-disneylaulu",  # laulut-elo-disney on sama laajempana
                "ihmiset-yli80", "ihmiset-puoliso", "ihmiset-laulaja-yhtyeessa"}
 KERAYS_SUOSIO = {("klassinen-teokset-mozart", "Land der Berge"): 1, ("klassinen-teokset-mozart", "Land am Strome"): 1}
 KOODI = (HAK / "nimet.py").read_bytes() + re.search(rb"def tunniste.*?# -{5,} Listat.*?LISTAT\[lid\] = out", (HAK / "tee_peli.py").read_bytes(), re.S)[0]

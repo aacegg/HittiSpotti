@@ -157,7 +157,13 @@ Ystävän laulu
 Sateenkaaren tuolla puolen|Somewhere Over the Rainbow
 Goodbye My Lover
 Veteraanin iltahuuto
-Narvan marssi"""
+Narvan marssi
+Knockin' on Heaven's Door
+Who Wants to Live Forever
+See You Again
+Stairway to Heaven
+Enkeli
+Wind of Change"""
 KARKI["haat"] = """Häävalssi
 Häämarssi|Wedding March
 Akselin ja Elinan häävalssi|Akseli ja Elina
@@ -189,7 +195,16 @@ Sugar
 Sinun omasi
 Pieni sydän
 All You Need Is Love
-White Wedding"""
+White Wedding
+Happy
+Shut Up and Dance
+Mamma Mia
+At Last
+Yellow
+Love on Top
+Signed Sealed Delivered|Signed, Sealed, Delivered I'm Yours
+Better Together
+Uptown Funk"""
 KARKI["nuotio"] = """Kalliolle kukkulalle
 Kulkurin valssi
 Säkkijärven polkka
@@ -219,7 +234,9 @@ Juokse sinä humma
 Kesäyö
 Hotel California
 Tuulee
-Autiotalo"""
+Autiotalo
+Imagine
+Riders on the Storm"""
 KARKI["kiekko"] = """Den glider in|Den glider in (Ja se on siinä)
 Löikö mörkö sisään|Mörkö
 Taivas varjele
@@ -249,7 +266,11 @@ Olé Olé Olé
 Hockey Night
 Enter Sandman
 Narvan marssi
-Porilaisten marssi"""
+Porilaisten marssi
+Highway to Hell
+You'll Never Walk Alone
+Wavin' Flag
+The Cup of Life"""
 KARKI["vappu"] = """Ikuinen vappu
 Vappumarssi
 Porilaisten marssi
@@ -339,7 +360,13 @@ Oravan pesä
 Lennä, lennä leppäkerttu
 Somewhere Over the Rainbow
 Enter Sandman
-Jo ilta on"""
+Jo ilta on
+Pieni nukkumatti
+Nukkumatti
+Sininen unimaa
+Oi mutsi mutsi
+Ilta on
+Uinu"""
 KARKI["marssi"] = """Porilaisten marssi
 Jääkärimarssi|Jääkärien marssi
 Sillanpään marssilaulu
@@ -369,7 +396,17 @@ Vanhojen toverien marssi|Alte Kameraden
 Stars and Stripes Forever
 Pohjolan miehet
 Sotaveteraanin iltahuuto|Veteraanin iltahuuto
-Armeijan leivissä"""
+Armeijan leivissä
+Kansainvälinen|Internationaali
+Turkkilainen marssi|Turkish March|Rondo alla turca
+Surumarssi|Funeral March
+Vappumarssi
+Triumfimarssi|Triumphal March
+Colonel Bogey|Colonel Bogey March|Kwai-joen marssi
+Akselin ja Elinan häävalssi
+Washington Post|The Washington Post
+Björneborgarnas marsch
+Marseljeesi|La Marseillaise"""
 KARKI["aiti"] = """Äidin sydän
 Äidille
 Mama|Mamma
@@ -397,7 +434,8 @@ Mutsi
 Dear Mama
 Slipping Through My Fingers
 Tie äidin luo
-Äiti"""
+Äiti
+Because of You"""
 KARKI["ajo"] = """Life Is a Highway
 Highway to Hell
 Born to Be Wild
@@ -427,7 +465,12 @@ Holiday
 500 Miles|I'm Gonna Be (500 Miles)
 Driving Home for Christmas
 Leaving on a Jet Plane
-Junat eivät kulje"""
+Junat eivät kulje
+Roadhouse Blues
+Cars
+Wind of Change
+Bohemian Rhapsody
+Take It Easy"""
 KARKI["ero"] = """Someone Like You
 Nothing Compares 2 U
 I Will Survive
@@ -457,7 +500,10 @@ Eron hetki on kaunis
 Se ei kuulu mulle
 I Want to Break Free
 Wrecking Ball
-The Winner Takes It All"""
+The Winner Takes It All
+Unbreak My Heart|Un-Break My Heart
+Love Yourself
+All by Myself"""
 KARKI["kasari"] = """Billie Jean
 Take On Me
 The Final Countdown
@@ -487,7 +533,16 @@ Sata salamaa
 Big in Japan
 Forever Young
 99 Luftballons
-Tainted Love"""
+Tainted Love
+Flashdance
+Material Girl
+Gimme! Gimme! Gimme!
+Africa
+Beat It
+Don't You Want Me
+Relax
+Physical
+Jump"""
 KARKI["ysari"] = """Freestyler
 Macarena
 Barbie Girl
@@ -547,7 +602,15 @@ Evacuate the Dancefloor
 Satisfaction
 Freestyler
 Cooler Than Me
-Hot n Cold"""
+Hot n Cold
+Get Low
+Waka Waka|Waka Waka (This Time for Africa)
+TiK ToK
+Low
+Womanizer
+Disturbia
+Stereo Love
+Mr. Brightside"""
 KARKI["balladi"] = """Myrskyn jälkeen
 Sinä ansaitset kultaa
 Kuka keksi rakkauden
@@ -577,7 +640,9 @@ Kahdestaan
 Sinun vuorosi loistaa
 Jos vielä oot vapaa
 Rakastuin mä looseriin
-Ei mittään"""
+Ei mittään
+Nelisen
+Rakas"""
 
 
 def pohja(nimi):
@@ -599,8 +664,7 @@ def pohja(nimi):
         return (rivitk(l["laulut-kansan"]) + rivitk(p["perinne-iskelma"], 600) + katalogi(suomi) + rivitk(t["teema-karaokebiisi"], 800)
                 + rivitk(l["laulut-lasten"], 100))
     if nimi == "kiekko":
-        urh = [(n, a) for n, a in rivitk(t["teema-urheilubiisi"]) if "Olympia" not in n]
-        return urh + rivitk(t["teema-bilebiisi"], 600) + rivitk(t["teema-eurodance-biisi"], 100) + katalogi()
+        return rivitk(t["teema-bilebiisi"], 600) + rivitk(t["teema-eurodance-biisi"], 100) + katalogi()
     if nimi == "vappu":
         return (rivitk(t["teema-juomalaulu"], 120) + rivitk(t["teema-bilebiisi"], 500) + rivitk(t["teema-kesabiisi"], 100)
                 + katalogi(lambda x: x["tier"] <= 2))
@@ -611,7 +675,7 @@ def pohja(nimi):
     if nimi == "marssi":
         return [(T.NIMI[k], []) for k in T.sanalla(r"marssi\b|marssilaulu|\bmarsch\b|marcia\b|jääkär|sotilas|soldier")]
     if nimi == "aiti":
-        return [(T.NIMI[k], []) for k in T.sanalla(r"\bäi[td]i|\bmam[ma]a?\b|\bmother|\bmom(ma|my)?\b|\bmum(my)?\b|mutsi|\bmammy|\bmutter\b|\bmadre\b")]
+        return [(T.NIMI[k], []) for k in T.sanalla(r"\bäi[td]i|\bmam[ma]a?\b|\bmother(?!f)|\bmom(ma|my)?\b|\bmum(my)?\b|mutsi|\bmammy|\bmutter\b|\bmadre\b")]
     if nimi == "ajo":
         sanat = [(T.NIMI[k], []) for k in T.sanalla(r"\bdriv(e|in)|\broad\b|highway|moottoritie|valtatie|maantie|\bautolla\b|\bauto\b|\brekka|\bcar\b|\bride\b|\bmatka|\btravel|\bjourney|\bjuna|\btrain\b")]
         return sanat + katalogi()
@@ -620,7 +684,8 @@ def pohja(nimi):
         return sanat + rivitk(t["teema-rakkauslaulu"], 1000) + katalogi()
     if nimi in ("kasari", "ysari", "millen"):
         v = {"kasari": 1980, "ysari": 1990, "millen": 2000}[nimi]
-        return (hitit(lambda s: f"v-{v}" in s, 1500) + katalogi(lambda x: v <= (x.get("year") or 0) < v + 10))
+        # vanhemman laulun uusintaversio ei tee siitä vuosikymmenen biisiä
+        return (hitit(lambda s: min((x for x in s if x.startswith("v-")), default="") == f"v-{v}", 1500) + katalogi(lambda x: v <= (x.get("year") or 0) < v + 10))
     if nimi == "balladi":
         kat = katalogi(suomi)
         return kat + rivitk(p["perinne-iskelma"], 1200) + rivitk(p["perinne-tangot"], 150)

@@ -125,6 +125,7 @@ const SAMAT = [
   ["soitin", (k) => /soitin|soitti|soittime/.test(k.k)],
   ["vaikea", (k) => k.v >= 4],
   ["sanakysymys", (k) => /^sanat2?-/.test(k.id)],
+  ["tilanne", (k) => /^(tilanne|teema)-/.test(k.id)],
   ["joulu", (k) => /joulu/i.test(k.k)],
   ["festarit", (k) => /festar|festivaal/i.test(k.k)],
   ["musiikkityyli", (k) => /tyyli|alalaji/i.test(k.k)],

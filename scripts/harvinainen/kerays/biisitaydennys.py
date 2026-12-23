@@ -1,7 +1,7 @@
 """Suomalaisten artistien biisilistojen aukot (koepelaajien palaute).
 
     python3 scripts/harvinainen/kerays/biisitaydennys.py hae <pelin-tila> <työkansio>
-    python3 scripts/harvinainen/kerays/biisitaydennys.py kirjoita <pelin-tila> <työkansio> <valinnat.py>
+    python3 scripts/harvinainen/kerays/biisitaydennys.py kirjoita <pelin-tila> <työkansio>
 
 hae: iTunesin (country=fi) kaikki artistin biisit (haku, albumit, raidat, featuringit)
 ja niistä ne, joita pelin listalla ei ole -> <työkansio>/ehdokkaat.json.
@@ -141,6 +141,121 @@ def hae_kaikki(tila, tyo):
         json.dump(tulos, open(polku, "w"), ensure_ascii=False)
 
 
+# ---------------------------------------------------------------- käsin karsinta
+
+# Kaimat ja äänikirjat: artistin nimellä mutta ei hänen (esittäjäkentän osa).
+VIERAS = {
+    "vesa-matti-loiri": ["Kusela", "Rag Paananen", "Silvasti"],
+    "frederik": ["Nina &", "Pako &", "Fætr"],
+    "mirella": ["Frank &", "CJ Stone", "LENNO", "Scotty", "Yo Fresh"],
+    "hanoi-rocks": ["Fallen Angels"],
+    "him": ["She & Him"],
+    "dingo": ["Quoxx"],
+    "hector": ["Tito", "Lundell", "ASH", "Folley"],
+    "danny": ["Bharath", "Funkatomic", "Daniel, Danny", "RosvoSektori", "Q-Samo"],
+    "ares": ["Larrisa", "Pusula", "Bvcovia", "Liviu", "Oscar", "LEWI"],
+    "irina": ["Romel", "WUno", "Bleiz", "Cobra", "Nick L.A", "LARA", "Invisible", "DJ Runo", "Spetyusz", "Jerry Spoon"],
+    "erin": ["bnkr44", "Aric", "Karno"],
+    "benjamin": ["Sawano", "Saida", "Tess"],
+    "stig": ["Jimi Python", "Hilltop", "Kapitány", "Duntastic", "Enkáel", "V-Slim", "AIVOT"],
+    "kasmir": ["tyDi", "KAŠMIR", "Heavyweight", "View"],
+    "sanni": ["Reetta", "Drescher"],
+    "poets-of-the-fall": ["Ollie T"],
+    "pyhimys": ["HUGEL", "Critical"],
+    "ibe": ["Chris Faust", "DIME", "AfroSelecta", "Teemax", "Don Luca"],
+    "michael-monroe": ["Corky", "Kinetik", "Hundred Million", "Black Eyed Sons", "Elliot's Crazy", "New Life",
+                       "Three Decades", "Andrea Brosio", "Full Moon", "Mount Mary", "Humane", "Rock-Criminals"],
+}
+# Vain nämä yhteistyöt ovat varmasti oikean artistin.
+VAIN = {"evelina": ["JVG", "Brädi", "Abreu", "Robin Packalen", "Radio Suomipop", "Mikael Laurent", "Sonia",
+                    "Sara Siipola", "David Zaid", "Ellinoora"]}
+EI_NIMI = {
+    "ares": ["Baby", "Umblator", "Lovv", "De Piatra", "Rockxana", "Sezonul Meu", "Frica", "Gloante", "The NANA Song",
+             "Cand Ma Vede", "Am Plecat"],
+    "kikka": ["S.O.S.", "Glowing", "Bit By Bit", "Somebody To Love", "Somebody To Love (135 BPM)", "Take My Breath Away",
+              "Take My Breath Away (132 BPM)", "Devil Gate Drive", "Singing In the Rain", "Take Me Home", "In The Sun"],
+    "robin-packalen": ["Kun pojat tuloo takaasin", "Rakkahin", "Muuta ei tarvita", "Gadis Malaysia", "Tanda Cinta",
+                       "Teman", "Regnbuen"],
+    "dingo": ["Tear the Roof Off", "Synth Ack Ack Attack"],
+    "erin": ["Ngamen 3", "Ngamen 7"],
+}
+
+# Tunnetut hitit: (lista, nimi) -> (sija artistin listalla, julkaisuvuosikymmen, esittäjien tagit).
+HITIT = {
+    ("erika-vikman", "Ruoska"): (3, 2020, "duo mies nainen g-pop pop"),
+    ("kaarija", "Ruoska"): None,
+    ("robin-packalen", "Miten eskimot suutelee?"): (15, 2010, "mies nainen g-pop pop"),
+    ("sanni", "Miten eskimot suutelee?"): (12, 2010, "mies nainen g-pop pop"),
+    ("sanni", "Flexaa"): (10, None, ""),
+    ("robin-packalen", "Boom Kah"): None,
+    ("mikael-gabriel", "Boom Kah"): (8, 2010, "mies g-pop g-rap pop rap"),
+    ("anna-puu", "Lupaatko"): (10, None, ""),
+    ("vesala", "Tule lähemmäs Beibi 2018"): (20, None, ""),
+    ("jvg", "Miami"): (25, None, ""),
+    ("jvg", "Swäg"): (30, None, ""),
+    ("jvg", "Me ollaan ne, Pt. 2"): (20, None, ""),
+    ("cheek", "Ku Kanye Kanyee"): (30, None, ""),
+    ("kasmir", "Milloin nään sut uudestaan?"): (12, None, ""),
+}
+
+
+def nimilla(lid, n):
+    return next((v for (l, m), v in HITIT.items() if "biisit-" + l == lid and avain(m) == avain(n)), None)
+
+
+def valitut(tyo):
+    """(lista, nimi, esittäjäkenttä, vuosi)."""
+    e = json.load(open(os.path.join(tyo, "ehdokkaat.json")))
+    for lid, x in e.items():
+        a = lid[7:]
+        for u in x["uudet"]:
+            n, art = u["n"], u["art"]
+            if len(n) > 55 or (art.count(",") > 3 and len(art) > 90) or " / " in n:
+                continue
+            if re.match(r"(Kullervo|Chapter|Luku )", n) or re.search(r"\b(Act|Op\.|BWV|Kappale \d|Jakso|BPM)\b", n):
+                continue
+            if any(v.lower() in art.lower() for v in VIERAS.get(a, [])):
+                continue
+            if a in VAIN and not any(v.lower() in art.lower() for v in VAIN[a]):
+                continue
+            if avain(n) in {avain(y) for y in EI_NIMI.get(a, [])}:
+                continue
+            yield lid, n, art, u["v"]
+
+
+def kirjoita(tila, tyo):
+    lisaa = collections.defaultdict(list)
+    pituus = {}
+    for lid, n, art, v in valitut(tyo):
+        if lid not in pituus:
+            pituus[lid] = len({r[1] for r in pelin_lista(tila, lid)})
+        h = nimilla(lid, n)
+        rivi = {"n": n, "sijalle": h[0] if h else int(pituus[lid] * 0.6)}
+        al = bs.aliakset(n)
+        if al:
+            rivi["a"] = al
+        lisaa[lid].append(rivi)
+
+    def rivit(hak):
+        return [r for f in glob.glob(os.path.join(tila, hak, "*.json")) for r in json.load(open(f))]
+    perinne = {r[0] for r in rivit("perinne-biisit-fi")}
+    hitit = {r[0]: r for r in rivit("hitit-biisit")}
+    for (a, n), h in HITIT.items():
+        if not h or not h[1]:
+            continue
+        kieli = "suomeksi"
+        if bs.nrm(n) not in perinne:
+            lisaa["perinne-biisit-fi"].append({"n": n, "t": ["suomalainen", kieli, *h[2].split()], "sijalle": 400})
+        if not any(x["n"] == n for x in lisaa["hitit-biisit"]) and bs.nrm(n) not in hitit:
+            t = ["suomi", f"v-{h[1]}", f"suomi-{h[1]}", "duetto"]
+            lisaa["hitit-biisit"].append({"n": n, "t": t, "sijalle": 1500})
+    ulos = os.path.join(HAK, "data", "korjaukset", "biisit2.json")
+    json.dump({"lisaa": lisaa}, open(ulos, "w"), ensure_ascii=False, indent=1)
+    print(len(lisaa), "listaa,", sum(map(len, lisaa.values())), "lisäystä")
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "hae":
         hae_kaikki(sys.argv[2], sys.argv[3])
+    else:
+        kirjoita(sys.argv[2], sys.argv[3])

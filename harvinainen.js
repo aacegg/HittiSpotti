@@ -12,7 +12,8 @@
  * Muiden vastauksia ei näytetä koskaan, vain oma vastaus, sen taso ja pisteet.
  *
  * Pisteet lukittuvat vastaushetkellä ja tallentuvat selaimeen, joten sivun
- * voi sulkea kesken ja jatkaa samana päivänä.
+ * voi sulkea kesken ja jatkaa samana päivänä. Myös putki ja omat tilastot
+ * ovat vain selaimessa (historia), ja niihin lasketaan vain päivän peli.
  */
 (() => {
   "use strict";
@@ -45,7 +46,7 @@
   };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-  const tila = { pvm: paivaAvain(), kysymykset: [], peli: null, nyt: 0, ajastin: 0, alkaa: 0, loppuu: 0, odottaa: false, vapaa: false };
+  const tila = { pvm: paivaAvain(), kysymykset: [], peli: null, nyt: 0, ajastin: 0, alkaa: 0, loppuu: 0, odottaa: false, vapaa: false, testiPaiva: false };
   const tallenna = () => store.set(tila.vapaa ? "vapaa" : tila.pvm, tila.peli);
   const yhteensa = () => tila.peli.vastaukset.reduce((a, v) => a + ((v && v.pisteet) || 0), 0);
 
@@ -528,6 +529,7 @@
         `<i style="height:${h}px;opacity:${1 - (j % 3) * 0.18}"></i>`).join("");
       return `<li class="h-t${x.t}"><span class="h-alku-selat" aria-hidden="true">${selat}</span><b>${x.nimi}</b><span>${x.min}–${yla} p</span></li>`;
     }).join("");
+    $("h-alku-putki").textContent = tila.testiPaiva ? "" : putkiTeksti(levytilastot(store.get("historia", {}), tila.pvm).putki);
     const n = tila.peli.vastaukset.length;
     $("h-aloita").textContent = n ? `Jatka, kysymys ${n + 1}/${tila.kysymykset.length}` : "Aloita levyjahti";
   }
@@ -566,6 +568,67 @@
     } finally {
       napit.forEach((n) => { n.disabled = false; });
     }
+  }
+
+  /* Putki ja tilastot pelattujen päivien historiasta:
+   * { "2026-12-23": { p: pisteet, t: "1204315", h: [nimi, pisteet] } }
+   * t = kunkin vastauksen hyllytaso (0 = ei vastausta), h = päivän
+   * harvinaisin vastaus. Putki on voimassa, jos viimeisin peli on tältä tai
+   * eiliseltä päivältä. Testi: testit/harvinainen-tilastot.mjs. */
+  function levytilastot(historia, tanaan) {
+    const nro = (p) => Date.parse(`${p}T00:00:00Z`) / 864e5;
+    const s = { paivia: 0, putki: 0, pisin: 0, paras: 0, keskiarvo: 0, vastattu: 0, tasot: [0, 0, 0, 0, 0, 0], harvinaisin: null };
+    let jakso = 0, edellinen = null, summa = 0;
+    for (const p of Object.keys(historia).sort()) {
+      const x = historia[p];
+      jakso = edellinen !== null && nro(p) === edellinen + 1 ? jakso + 1 : 1;
+      edellinen = nro(p);
+      s.paivia++;
+      s.pisin = Math.max(s.pisin, jakso);
+      s.paras = Math.max(s.paras, x.p);
+      summa += x.p;
+      for (const t of x.t) s.tasot[Number(t)]++;
+      if (x.h && (!s.harvinaisin || x.h[1] > s.harvinaisin[1])) s.harvinaisin = x.h;
+    }
+    if (!s.paivia) return s;
+    if (nro(tanaan) - edellinen <= 1) s.putki = jakso;
+    s.keskiarvo = Math.round(summa / s.paivia);
+    const kaikki = s.tasot.reduce((a, n) => a + n, 0);
+    s.vastattu = kaikki ? Math.round(((kaikki - s.tasot[0]) / kaikki) * 100) : 0;
+    return s;
+  }
+
+  const putkiTeksti = (n) => (n ? `${n} päivän putki` : "");
+
+  /* Pelattu päivä historiaan kerran. Testisivun ?p=-päivät eivät kuulu siihen. */
+  function kirjaaPaiva(yht) {
+    const historia = store.get("historia", {});
+    if (!historia[tila.pvm] && !tila.testiPaiva) {
+      const v = tila.peli.vastaukset;
+      const paras = v.filter((x) => x && !x.ohi).sort((a, b) => b.pisteet - a.pisteet)[0];
+      historia[tila.pvm] = { p: yht, t: v.map((x) => (x && !x.ohi ? taso(x.pisteet).t : 0)).join(""), h: paras ? [paras.nimi, paras.pisteet] : null };
+      store.set("historia", historia);
+    }
+    return historia;
+  }
+
+  function piirraTilastot(historia, yht) {
+    const s = levytilastot(historia, tila.pvm);
+    $("h-tulos-putki").textContent = putkiTeksti(s.putki);
+    const muut = Object.keys(historia).filter((p) => p !== tila.pvm).map((p) => historia[p].p);
+    $("h-ennatys").hidden = tila.testiPaiva || !muut.length || yht <= Math.max(...muut);
+    $("h-tilasto").hidden = !s.paivia;
+    if (!s.paivia) return;
+    const luvut = [[s.paivia, s.paivia === 1 ? "pelattu päivä" : "pelattua päivää"], [s.putki, "putki nyt"], [s.pisin, "pisin putki"],
+      [s.paras, "paras tulos"], [s.keskiarvo, "keskiarvo"], [`${s.vastattu} %`, "vastattu"]];
+    // Yksi levy vastausta kohti, kunnes hylly (20 levyä) tulee täyteen.
+    const max = Math.max(20, ...s.tasot.slice(1));
+    const levyja = (n) => (n ? Math.max(1, Math.round((n / max) * 20)) : 0);
+    $("h-tilasto").innerHTML = `<h2 class="h-tasot-otsikko">Omat tilastot</h2>
+      <dl class="h-luvut">${luvut.map(([n, nimi]) => `<div><dt>${nimi}</dt><dd>${n}</dd></div>`).join("")}</dl>
+      <h3 class="h-loydot-otsikko">Löytösi hyllyittäin</h3>
+      <ul class="h-loydot">${TASOT.slice().reverse().map((x) => `<li class="h-t${x.t}"><span>${x.nimi}</span><i style="--n:${levyja(s.tasot[x.t])}"></i><b>${s.tasot[x.t]}</b></li>`).join("")}</ul>
+      ${s.harvinaisin ? `<p class="h-harvinaisin">Harvinaisin löytösi on <b>${esc(s.harvinaisin[0])}</b>, ${s.harvinaisin[1]} pistettä.</p>` : ""}`;
   }
 
   /* Vapaan pelin ennätys tässä selaimessa. */
@@ -622,7 +685,10 @@
     $("h-vertailu").textContent = "";
     $("h-kayra").innerHTML = "";
     $("h-kayra").style.display = tila.vapaa ? "none" : "";
+    $("h-tilasto").hidden = $("h-ennatys").hidden = true;
+    $("h-tulos-putki").textContent = "";
     if (tila.vapaa) { vapaaTulos(yht); return; }
+    piirraTilastot(kirjaaPaiva(yht), yht);
     let jakauma = null;
     try {
       if (!tila.peli.tulosLahetetty) {
@@ -674,7 +740,7 @@
     }
     // Testisivulla ?p=VVVV-KK-PP pelaa minkä tahansa päivän.
     const testiPaiva = new URLSearchParams(location.search).get("p");
-    if ((TESTISIVU || PAIKALLINEN) && /^20\d\d-\d\d-\d\d$/.test(testiPaiva || "")) tila.pvm = testiPaiva;
+    if ((TESTISIVU || PAIKALLINEN) && /^20\d\d-\d\d-\d\d$/.test(testiPaiva || "") && testiPaiva !== tila.pvm) { tila.pvm = testiPaiva; tila.testiPaiva = true; }
     tila.kysymykset = (await palvelin(`/harvinainen/paiva?p=${tila.pvm}`)).kysymykset;
     const idt = tila.kysymykset.map((k) => k.id).join();
     const tallennettu = store.get(tila.pvm, null);

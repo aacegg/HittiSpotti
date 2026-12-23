@@ -113,3 +113,7 @@ Kysymykseen pitää olla vastaus, jonka voi tarkistaa. "Nimeä yhteislaulu,
 jonka kaikki osaavat", "Nimeä bilebiisi" tai "Nimeä syy lähteä keikalta"
 ovat makuasioita: pelaaja ei voi tietää, mikä kelpaa. "Nimeä tuutulaulu",
 "Nimeä virsi" ja "Nimeä kitaran osa" ovat hyviä.
+
+Sama koskee epämääräisiä "Nimeä asia, joka liittyy ..." -kysymyksiä: niissä
+melkein mikä vain käy. Kysy mieluummin jotain rajattua ("asia, joka on
+äänitysstudiossa").

@@ -326,6 +326,9 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   tulevat päivän peliin seuraavan 60 päivän aikana. Selain muistaa nähdyt
   kysymykset ja oman ennätyksen. Vastaukset kertyvät samoihin määriin kuin
   päivän pelissä, mutta tulos ei mene päivän vertailuun.
+- **Putki ja omat tilastot** ovat vain selaimessa (`historia`) ja laskevat
+  vain päivän pelin. Testisivun `?p=`-päivät ja vapaa peli eivät kuulu
+  niihin. Testi: `node testit/harvinainen-tilastot.mjs`.
 - **Vastaukset eivät näy selaimelle.** Kysymykset ja vastauslistat ovat
   tilastopalvelimen omina tiedostoina (`palvelin/harvinainen/`, Workerin
   `[assets]` ja `run_worker_first`), eivät sivustolla. Selain saa vain

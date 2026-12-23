@@ -13,8 +13,8 @@
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sivut.css?v=4">
-  <link rel="stylesheet" href="harvinainen.css?v=42">
-  <script src="harvinainen.js?v=45" defer></script>
+  <link rel="stylesheet" href="harvinainen.css?v=43">
+  <script src="harvinainen.js?v=46" defer></script>
 </head>
 <body>
   <div class="h-tausta" id="h-tausta" aria-hidden="true"></div>
@@ -30,7 +30,7 @@
 
     <section id="h-alku" hidden>
       <div class="h-alku-kortti">
-        <p class="h-alku-paiva" id="h-alku-paiva"></p>
+        <p class="h-alku-paiva"><span id="h-alku-paiva"></span><span class="h-putki" id="h-alku-putki"></span></p>
         <h1 class="h-nimi">Levyjahti</h1>
         <p class="h-ingressi">Seitsemän musiikkikysymystä. Mitä harvempi muu keksii saman vastauksen, sitä enemmän saat pisteitä.</p>
         <ul class="h-alku-hylly" id="h-alku-hylly" aria-label="Levyhyllyn tasot"></ul>
@@ -77,8 +77,9 @@
     </section>
 
     <section id="h-tulos" hidden>
-      <p class="h-tulos-otsikko" id="h-tulos-otsikko">Päivän levyjahti</p>
+      <p class="h-tulos-otsikko"><span id="h-tulos-otsikko">Päivän levyjahti</span><span class="h-putki" id="h-tulos-putki"></span></p>
       <p class="h-pisteet"><span id="h-pisteet"></span> <small id="h-maksimi"></small></p>
+      <p class="h-ennatys" id="h-ennatys" hidden>Paras tuloksesi tähän asti!</p>
       <p class="h-vertailu" id="h-vertailu"></p>
       <svg class="h-kayra" id="h-kayra" viewBox="0 0 320 90" preserveAspectRatio="none" aria-hidden="true"></svg>
       <div class="h-hylly h-oma-hylly" id="h-loki" aria-label="Vastauksesi levyhyllyssä"></div>
@@ -87,6 +88,7 @@
         <button type="button" class="h-nappi" id="h-uusi">Pelaa vapaata peliä</button>
       </div>
       <ol class="h-rivit" id="h-rivit"></ol>
+      <div class="h-tilasto" id="h-tilasto" hidden></div>
       <h2 class="h-tasot-otsikko">Levyhyllyn tasot</h2>
       <ul class="h-tasot" id="h-tasot"></ul>
       <p class="h-tarkentuu" id="h-tarkentuu">Pisteet lukittuvat vastatessa. Uudet kysymykset huomenna.</p>

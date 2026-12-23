@@ -16,7 +16,7 @@ let virheita = 0;
 const vaita = (nimi, ehto, lisa = "") => { console.log(`${ehto ? "OK" : "EI"} ${nimi}`, ehto ? "" : lisa); if (!ehto) virheita++; };
 const kelpaa = (k, teksti) => {
   const n = H.normalize(teksti).replace(/^the /, "");
-  const t = H.tunnista(H.palanRivit(lue(H.listaTiedosto(k.l, jaetut, n)), k.l, jaetut, n), teksti, k.e);
+  const t = H.tunnista(H.palanRivit(lue(H.listaTiedosto(k.l, jaetut, n)), k.l, jaetut, n), teksti, k.e, H.tunnistustapa(k));
   return Boolean(t && t.sopii);
 };
 

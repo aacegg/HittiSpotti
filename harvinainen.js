@@ -343,7 +343,8 @@
     $("h-iso").textContent = k.k;
     $("h-kentta").value = "";
     $("h-viesti").textContent = "";
-    tila.ehdotus = null;
+    tila.hylatty = null;
+    piilotaEhdotus();
     tila.lahetaAlussa = false;
     $("h-lomake").hidden = false;
     $("h-lomake").classList.remove("h-pois");
@@ -386,6 +387,29 @@
     if ($("h-kentta").value.trim()) yrita(true); else ohita();
   }
 
+  /* "Tarkoititko tätä?": Kyllä ja En tulevat kentän paikalle. Kenttä jää
+   * kohdistetuksi, jotta näppäimistö pysyy auki ja Enter on Kyllä. Kello käy
+   * koko ajan; jos aika loppuu, ehdotus hyväksytään. */
+  function naytaEhdotus(nimi) {
+    tila.ehdotus = nimi;
+    $("h-viesti").innerHTML = `Tarkoititko <b>${esc(nimi)}</b>?`;
+    $("h-valinta").hidden = false;
+    $("h-lomake").classList.add("h-ehdottaa");
+  }
+  function piilotaEhdotus() {
+    tila.ehdotus = null;
+    $("h-valinta").hidden = true;
+    $("h-lomake").classList.remove("h-ehdottaa");
+  }
+  function hylkaaEhdotus() {
+    if (tila.odottaa || !tila.ehdotus) return;
+    tila.hylatty = $("h-kentta").value.trim();
+    piilotaEhdotus();
+    $("h-viesti").textContent = "Kirjoita tarkemmin tai keksi toinen.";
+    $("h-kentta").focus();
+    $("h-kentta").select();
+  }
+
   async function yrita(pakota = false) {
     const teksti = $("h-kentta").value.trim();
     if (!teksti || tila.odottaa || $("h-lomake").hidden || $("h-lomake").classList.contains("h-pois")) return;
@@ -397,9 +421,9 @@
     $("h-lomake").classList.add("h-odottaa");
     let v;
     try {
-      // Toinen Enter ehdotuksen päälle vahvistaa sen.
-      const vahvista = pakota || (tila.ehdotus !== null && teksti === tila.ehdotus);
-      v = await palvelin("/harvinainen/vastaa", { p: tila.vapaa ? "vapaa" : tila.pvm, k: k.id, t: teksti, ...(vahvista ? { v: 1 } : {}) });
+      const vahvista = pakota || tila.ehdotus !== null;
+      v = await palvelin("/harvinainen/vastaa", { p: tila.vapaa ? "vapaa" : tila.pvm, k: k.id, t: teksti,
+        ...(vahvista ? { v: 1 } : {}), ...(teksti === tila.hylatty ? { e: 1 } : {}) });
     } catch (e) {
       // 400: palvelimen kysymykset päivittyivät kesken pelin. Haetaan uudet.
       if (/ 400$/.test(e && e.message)) {
@@ -418,15 +442,13 @@
     }
     if (v.tila === "ok") { lukitse({ nimi: v.nimi, osuus: v.osuus, pisteet: v.pisteet }); return; }
     if (v.tila === "ehdotus") {
-      tila.ehdotus = v.nimi;
-      $("h-kentta").value = v.nimi;
-      $("h-viesti").textContent = "Tarkoititko tätä? Vahvista painamalla Enter.";
-      $("h-kentta").focus();
-      if (Date.now() >= tila.loppuu) ohita();
+      naytaEhdotus(v.nimi);
+      if (Date.now() >= tila.loppuu) setTimeout(() => yrita(true), 0);
       return;
     }
-    $("h-viesti").textContent = v.tila === "eisovi"
-      ? `${v.nimi} ${v.syy}. Keksi toinen.`
+    piilotaEhdotus();
+    $("h-viesti").textContent = v.tila === "tarkenna" ? "Kirjoita tarkemmin tai keksi toinen."
+      : v.tila === "eisovi" ? `${v.nimi} ${v.syy}. Keksi toinen.`
       : `Ei löydy hyllystä: "${teksti}". Kokeile toista.`;
     $("h-lomake").classList.remove("h-ravistus");
     void $("h-lomake").offsetWidth;
@@ -764,6 +786,11 @@
     });
     $("h-aloita").addEventListener("click", () => { tila.nyt = tila.peli.vastaukset.length; aloitaKysymys(); });
     $("h-lomake").addEventListener("submit", (e) => { e.preventDefault(); yrita(); });
+    $("h-en").addEventListener("click", hylkaaEhdotus);
+    // Napit eivät vie kohdistusta kentästä, joten näppäimistö ei sulkeudu.
+    $("h-valinta").addEventListener("pointerdown", (e) => e.preventDefault());
+    // Kirjoittamisen jatkaminen on sama kuin En.
+    $("h-kentta").addEventListener("input", () => { if (tila.ehdotus) { piilotaEhdotus(); $("h-viesti").textContent = ""; } });
     $("h-seuraava").addEventListener("click", seuraava);
     $("h-jaa").addEventListener("click", jaa);
     $("h-vapaa").addEventListener("click", pelaaVapaata);

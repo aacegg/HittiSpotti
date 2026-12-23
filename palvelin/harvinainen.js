@@ -292,14 +292,22 @@ export function vartalot(n) {
 }
 /* Kysymykset, joissa vastaus on tavallinen sana eikä nimi. */
 export const SANAKYSYMYS = /^(sanat2?|kisat|arki|paikat)-/;
+/* Kysymykset, joissa vastaus on ihmisen tai yhtyeen nimi eikä teoksen. */
+const TEOS = /biisi|laulu(?!ja)|kappale|albumi|levy|teos|ooppera(?!laulaja)|elokuva|(iskelmä|valssi|tango|polkka|musikaali|virsi)(?![a-zäö])/i;
+export const tunnistustapa = (k) => ({ taivuta: SANAKYSYMYS.test(k.id), nimi: !SANAKYSYMYS.test(k.id) && !TEOS.test(k.k) });
 
 /* Etsii vastauksen palan riveistä: [alias, id, nimi, suosio, tagit].
  * Palauttaa { rivi, sopii } tai null. Järjestys: täsmälleen sama,
  * kirjoitusvirhe, alku ("kaikki häipyy" = "Kaikki häipyy, on vain nyt") kun
  * alku sopii vain yhteen vastaukseen. Samanarvoisista voittaa ehdon
  * täyttävä, sitten se jonka oma nimi on kirjoitettu ("basso" on basso eikä
- * bassokitara, jonka aliaksia basso myös on), sitten tunnetumpi. */
-export function tunnista(rivit, teksti, e = {}, taivuta = false) {
+ * bassokitara, jonka aliaksia basso myös on), sitten tunnetumpi.
+ *
+ * Pelkkä osa nimestä ("mikko", "virtanen") tarkoittaa aina tunnetuinta
+ * sopivaa, ja koska vaihtoehtoja on monta, tapa on "alku" eli peli kysyy
+ * ensin. Asetukset: taivuta = sanakysymys, nimi = vastaus on nimi (jo kolme
+ * kirjainta riittää), tarkka = pelaaja hylkäsi ehdotuksen, vain oma nimi käy. */
+export function tunnista(rivit, teksti, e = {}, { taivuta = false, nimi = false, tarkka = false } = {}) {
   const t = ilmanThe(normalize(teksti));
   if (!t) return null;
   const olio = (r) => ({ alias: r[0], id: r[1], nimi: r[2], pop: r[3], tagit: r[4] });
@@ -307,10 +315,31 @@ export function tunnista(rivit, teksti, e = {}, taivuta = false) {
   const paras = (ehdokkaat, tapa) => {
     const o = ehdokkaat.map(olio).map((r) => ({ rivi: r, sopii: taytyy(r, e), oma: ilmanThe(normalize(r.nimi)) === r.alias }));
     o.sort((a, b) => (b.sopii - a.sopii) || (b.oma - a.oma) || (b.rivi.pop - a.rivi.pop));
-    return { rivi: o[0].rivi, sopii: o[0].sopii, tapa };
+    return { rivi: o[0].rivi, sopii: o[0].sopii, oma: o[0].oma, tapa };
   };
   const suora = rivit.filter((r) => r[0] === t);
-  if (suora.length) return paras(suora, "suora");
+  const s = suora.length ? paras(suora, "suora") : null;
+  if (tarkka) return s && s.oma ? s : null;
+  // Sopivat vastaukset, joiden nimessä teksti on kokonaisina sanoina.
+  const osat = new Map();
+  if (t.length >= (nimi ? 3 : 5)) {
+    for (const r of rivit) {
+      if (r[0] !== t && !r[0].startsWith(t + " ")) continue;
+      const n = ilmanThe(normalize(r[2]));
+      if (n !== t && ` ${n} `.includes(` ${t} `) && taytyy(olio(r), e)) osat.set(r[1], r);
+    }
+  }
+  const tunnetuin = [...osat.values()].sort((a, b) => b[3] - a[3])[0];
+  const osa = tunnetuin ? { rivi: olio(tunnetuin), sopii: true, oma: false, tapa: "alku" } : null;
+  if (s) {
+    if (!osa) return s;
+    // Oma nimi kelpaa sellaisenaan, paitsi jos samanniminen on paljon tunnetumpi.
+    // Jos oma nimi ei sovi kysymykseen ("pink" yhtyeeksi), tunnetumpi riittää.
+    if (s.oma) return nimi && osa.rivi.pop >= (s.sopii ? 10 : 1) * s.rivi.pop ? osa : s;
+    if (!s.sopii || osa.rivi.pop > s.rivi.pop) return osa;
+    const muita = [...osat.values()].some((r) => r[1] !== s.rivi.id && r[3] >= s.rivi.pop / 10);
+    return muita ? { ...s, tapa: "alku" } : s;
+  }
   if (taivuta) {
     const omat = vartalot(t);
     let samat = [], ero = Infinity;
@@ -334,7 +363,11 @@ export function tunnista(rivit, teksti, e = {}, taivuta = false) {
     if (d < lahinD) { lahin = []; lahinD = d; }
     lahin.push(r);
   }
-  if (lahin.length) return paras(lahin, "lahin");
+  if (lahin.length) {
+    const l = paras(lahin, "lahin");
+    return osa && (!l.sopii || osa.rivi.pop >= l.rivi.pop) ? osa : l;
+  }
+  if (osa) return osa;
   // Ei löytynyt kirjoitusasulla: sama ääntämisen mukaan (varmistetaan pelaajalta).
   const ta = aanne(t);
   if (ta.length >= 3) {

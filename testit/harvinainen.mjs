@@ -52,10 +52,10 @@ vaita("tiedostot pieniä (alle 9000 riviä)", suurin < 9000, `${suurin}`);
 const tiedostoja = fs.readdirSync(HAK, { recursive: true }).length;
 vaita("tiedostoja Workerin rajan alla", tiedostoja < 19000, `${tiedostoja}`);
 
-const tunnista = (k, teksti) => {
+const tunnista = (k, teksti, asetus = {}) => {
   const n = H.normalize(teksti).replace(/^the /, "");
   const rivit = H.palanRivit(tiedostot.get(H.listaTiedosto(k.l, jaetut, n)) || [], k.l, jaetut, n);
-  return rivit ? H.tunnista(rivit, teksti, k.e) : null;
+  return rivit ? H.tunnista(rivit, teksti, k.e, { ...H.tunnistustapa(k), ...asetus }) : null;
 };
 const K = Object.fromEntries(kaikki.map((k) => [k.id, k]));
 // Jokaisen kysymyksen kymmenen suosituinta sopivaa vastausta tunnistetaan omalla nimellään.
@@ -136,6 +136,23 @@ tunnistaa("kielisoitin", "trumpetti", "trumpetti", false);
 tunnistaa("metal-tyyli", "black metal", "black metal");
 tunnistaa("saveltaja", "Mozart", "Wolfgang Amadeus Mozart");
 tunnistaa("suomalainen-saveltaja", "Sibelius", "Jean Sibelius");
+
+// Pelkkä osa nimestä: tunnetuin sopiva, ja peli kysyy ensin (tapa alku).
+const kysyy = (id, teksti, odotus) => {
+  const o = tunnista(K[id], teksti);
+  vaita(`${id}: "${teksti}" -> tarkoititko ${odotus}`, o && o.rivi.nimi === odotus && o.sopii && o.tapa === "alku", o ? `${o.rivi.nimi} ${o.tapa}` : "");
+};
+kysyy("suomalainen-artisti", "mikko", "Mikko Alatalo");
+kysyy("suomalainen-artisti", "Kaija", "Kaija Koo");
+kysyy("suomalainen-artisti", "anna", "Anna Puu");
+kysyy("suomalainen-artisti", "juha", "Juha Tapio");
+kysyy("ulkomainen-yhtye", "pink", "Pink Floyd");
+kysyy("suomalainen-artisti", "kari", "Kari Tapio");
+kysyy("suomalainen-miesartisti", "virtanen", "Veltto Virtanen");
+vaita("koko nimi ja yksiselitteinen sukunimi kelpaavat kysymättä", [["suomalainen-artisti", "Mikko Harju"], ["suomalainen-artisti", "alatalo"], ["saveltaja", "beethoven"], ["suomalainen-artisti", "Cheek"]]
+  .every(([id, t]) => { const o = tunnista(K[id], t); return o && o.sopii && o.tapa === "suora"; }));
+vaita("hylättyä ehdotusta ei toisteta", tunnista(K["suomalainen-artisti"], "mikko", { tarkka: true }) === null
+  && tunnista(K["suomalainen-artisti"], "Mikko Harju", { tarkka: true }).rivi.nimi === "Mikko Harju");
 
 // 5. Pisteet
 vaita("oikea vastaus antaa aina vähintään 10", H.pisteet(1) === 10);

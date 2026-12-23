@@ -132,6 +132,9 @@ if (pitka) {
   v = await vastaa({ p, k: k.id, t: virhe });
   vaita(`kirjoitusvirheestä ehdotus ("${virhe}")`, v.data.tila === "ehdotus" && v.data.nimi === pitka[1], JSON.stringify(v.data).slice(0, 80));
   vaita("ehdotus ei tallennu", db.prepare("SELECT SUM(n) s FROM harv_vastaukset").get().s === ennen);
+  const tuntemattomia = db.prepare("SELECT COUNT(*) AS n FROM harv_tuntematon").get().n;
+  v = await vastaa({ p, k: k.id, t: virhe, e: 1 });
+  vaita("hylätty ehdotus pyytää koko nimen eikä tallennu", v.data.tila === "tarkenna" && db.prepare("SELECT COUNT(*) AS n FROM harv_tuntematon").get().n === tuntemattomia);
   v = await vastaa({ p, k: k.id, t: virhe, v: 1 });
   vaita("vahvistettu ehdotus hyväksytään", v.data.tila === "ok" && v.data.nimi === pitka[1], JSON.stringify(v.data).slice(0, 80));
 }

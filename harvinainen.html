@@ -13,8 +13,8 @@
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sivut.css?v=5">
-  <link rel="stylesheet" href="harvinainen.css?v=44">
-  <script src="harvinainen.js?v=46" defer></script>
+  <link rel="stylesheet" href="harvinainen.css?v=45">
+  <script src="harvinainen.js?v=47" defer></script>
 </head>
 <body>
   <div class="h-tausta" id="h-tausta" aria-hidden="true"></div>
@@ -63,6 +63,11 @@
           <input type="text" id="h-kentta" class="h-kentta" placeholder="Kirjoita vastaus" aria-label="Vastaus"
             autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" maxlength="60">
           <button type="submit" class="h-vastaa">Vastaa</button>
+          <!-- Ehdotus: napit tulevat kentän ja Vastaa-napin paikalle. -->
+          <div class="h-valinta" id="h-valinta" hidden>
+            <button type="submit" class="h-vastaa" id="h-kylla">Kyllä</button>
+            <button type="button" class="h-vastaa h-en" id="h-en">En</button>
+          </div>
         </div>
         <p class="h-viesti" id="h-viesti" role="status" aria-live="polite"></p>
       </form>

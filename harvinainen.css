@@ -127,6 +127,14 @@ body.h-alussa .s-yla { position: relative; z-index: 2; background: var(--bg); }
   font: 700 17px var(--sans); cursor: pointer; transition: transform .08s ease, opacity .2s;
 }
 .h-lukee .h-vastaa { opacity: .4; }
+/* Tarkoititko-kysymys: Kyllä ja En täsmälleen kentän ja Vastaa-napin alalla. */
+.h-rivi { position: relative; }
+.h-valinta { position: absolute; inset: 0 0 0 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.h-valinta[hidden] { display: none; }
+.h-valinta .h-vastaa { height: 100%; }
+.h-en { background: var(--line); color: var(--text); }
+.h-ehdottaa .h-kentta, .h-ehdottaa .h-rivi > .h-vastaa { opacity: 0; }
+.h-ehdottaa .h-viesti { color: var(--text); }
 .h-odottaa { opacity: .6; pointer-events: none; }
 .h-viesti { min-height: 1.5em; margin: 12px 0 0; color: var(--t4); text-wrap: pretty; }
 .h-lukee .h-viesti { color: var(--muted); }

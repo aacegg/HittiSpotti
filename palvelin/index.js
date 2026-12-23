@@ -579,9 +579,10 @@ export default {
       return vastaus(JSON.stringify({ kysymykset: kierros.map((x) => ({ id: x.id, k: x.k })), alusta }), 200, origin);
     }
 
-    /* Harvinaisin: vastauksen tarkistus. { p, k, t, v }. Jos teksti tunnistui
-     * vain kirjoitusvirheen tai alun perusteella, palautetaan ensin ehdotus
-     * eikä mitään tallenneta; pelaaja vahvistaa sen (v: 1). Hyväksytty vastaus
+    /* Harvinaisin: vastauksen tarkistus. { p, k, t, v, e }. Jos teksti
+     * tunnistui vain kirjoitusvirheen tai nimen osan perusteella, palautetaan
+     * ensin ehdotus eikä mitään tallenneta; pelaaja vahvistaa sen (v: 1) tai
+     * hylkää, jolloin samaa ei enää ehdoteta (e: 1). Hyväksytty vastaus
      * lasketaan heti mukaan, tunnistamaton teksti tallentuu ylläpitäjän
      * luettavaksi. Muiden vastauksia ei kerrota koskaan, ei edes kysymyksen
      * jälkeen: vain oma vastaus, sen osuus ja pisteet. */
@@ -602,8 +603,10 @@ export default {
       const jaetut = await harvJaetut(env);
       const tiedosto = norm ? await harvTiedosto(env, H.listaTiedosto(kysymys.l, jaetut, norm)) : null;
       const pala = tiedosto && H.palanRivit(tiedosto, kysymys.l, jaetut, norm);
-      const osuma = pala ? H.tunnista(pala, sana, kysymys.e, H.SANAKYSYMYS.test(kysymys.id)) : null;
+      const osuma = pala ? H.tunnista(pala, sana, kysymys.e, { ...H.tunnistustapa(kysymys), tarkka: k.e === 1 }) : null;
 
+      // Ehdotus hylättiin ja sama teksti tuli uudestaan: pyydetään koko nimi.
+      if (!osuma && k.e === 1) return vastaus('{"tila":"tarkenna"}', 200, origin);
       if (!osuma) {
         await env.DB.prepare(`
           INSERT INTO harv_tuntematon (kysymys, teksti, paiva, n) VALUES (?1, ?2, ?3, 1)

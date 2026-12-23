@@ -3649,7 +3649,7 @@
     try {
       await navigator.share({
         title: "HittiSpotti-kaverihaaste",
-        text: "Haastan sinut HittiSpottiin! Samat biisit meille molemmille, kumpi tunnistaa nopeammin?",
+        text: "Haastan sinut HittiSpottiin! Samat biisit meille molemmille, kumpi saa enemmän pisteitä?",
         url: el.kutsuLinkki.value,
       });
     } catch (e) {

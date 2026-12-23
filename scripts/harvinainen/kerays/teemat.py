@@ -8,17 +8,17 @@ tuttuus), valmiiden keruiden biisilistat (perinne, hitit, biisit), biisivuodet.j
     python3 scripts/harvinainen/kerays/teemat.py          (hakee MusicBrainzista)
     python3 scripts/harvinainen/kerays/teemat.py --ei-mb  (vain välimuisti ja muut lähteet)
 """
-import collections, glob, hashlib, json, os, re, sys, unicodedata, urllib.parse
+import collections, hashlib, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 
 TAMA = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(TAMA))
-from wd import VM, hae  # noqa: E402
+from wd import UA, VM  # noqa: E402
 
 DATA = os.path.join(os.path.dirname(TAMA), "data")
 ULOS = os.path.join(DATA, "kerays", "teemat.json")
 JUURI = os.path.dirname(os.path.dirname(os.path.dirname(TAMA)))
 EI_MB = "--ei-mb" in sys.argv
-LEVYJA = 50
+LEVYJA = 36
 
 
 def avain(x):
@@ -33,7 +33,7 @@ def siisti(x):
     return x
 
 
-ROSKA = re.compile(r"potpuri|sikerm|medley|megamix|\bintro\b|\boutro\b|\s/\s|^track \d|^\[|karaoke version|^raita ", re.I)
+ROSKA = re.compile(r"potpuri|sikerm|medley|megamix|\bintro\b|\boutro\b|\s/\s|^track \d|^\[|karaoke version|bonus track|^interview|^raita ", re.I)
 
 # ---------------------------------------------------------------- MusicBrainz
 
@@ -60,15 +60,29 @@ HAUT = {
 }
 
 
+TAKARAJA = time.time() + float(os.environ.get("TEEMAT_SEKUNNIT", "3600"))
+
+
 def mb(u):
+    """Kuten wd.hae (sama välimuisti), mutta luovuttaa nopeasti, jos MusicBrainz on ruuhkassa."""
     url = "https://musicbrainz.org/ws/2/" + u
-    if EI_MB and not os.path.exists(os.path.join(VM, hashlib.sha1(url.encode()).hexdigest() + ".json")):
+    p = os.path.join(VM, hashlib.sha1(url.encode()).hexdigest() + ".json")
+    if os.path.exists(p):
+        return json.load(open(p))
+    if EI_MB or time.time() > TAKARAJA:
         return {}
-    try:
-        return hae(url, odota=1.3)
-    except SystemExit:
-        print("ohitettu:", u[:70], flush=True)
-        return {}
+    for yritys in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                tulos = json.load(r)
+            json.dump(tulos, open(p, "w"))
+            time.sleep(1.1)
+            return tulos
+        except Exception:
+            time.sleep(1.5 * (yritys + 1))
+    print("ohitettu:", u[:70], flush=True)
+    return {}
 
 
 def laske(aihe):
@@ -178,7 +192,7 @@ def sanalla(regex):
 
 # ---------------------------------------------------------------- lista
 
-def rivit(karki, maarat, muut=()):
+def rivit(karki, maarat, muut=(), lisat=""):
     """karki: 'Nimi|alias' riveinä, ilmeisin ensin. maarat: avain -> (nimi, n)."""
     haku, tulos = {}, []
 
@@ -197,6 +211,10 @@ def rivit(karki, maarat, muut=()):
     for i, rivi in enumerate(x for x in karki.strip().split("\n") if x.strip()):
         n, *a = [x.strip() for x in rivi.split("|")]
         lisaa(n, a + ALIAKSET.get(avain(n), []), round(3000 / (i + 2), 2))
+    for i, n in enumerate(x for x in lisat.split("|") if x):
+        lisaa(NIMI.get(avain(n), n), [n] + ALIAKSET.get(avain(n), []), round(90 - i, 2))
+    maarat = {k: v for k, v in maarat.items() if not ROSKA.search(v[0]) and not ROSKA.search(NIMI.get(k, v[0]))}
+    muut = [k for k in muut if not ROSKA.search(NIMI[k])]
     for k, (n, m) in sorted(maarat.items(), key=lambda x: (-x[1][1], -BOOSTI.get(x[0], 0))):
         lisaa(NIMI.get(k, n), ALIAKSET.get(k, []), min(8 * (m - 1), 56) + BOOSTI.get(k, 0) + 2)
     for k in muut:
@@ -642,6 +660,28 @@ Step by Step
 MMMBop
 """
 
+# Tuttuja biisejä, joita kokoelmat ja nimihaut eivät välttämättä tavoita.
+LISAT = {
+    "kesa": "Lähtisitkö|Aurinko|Sunshine Reggae|Here Comes the Sun|Tämä taivas tämä maa|Kesätuuli|Heinäkuun kesäyö|Nousuvesi|"
+            "Club Tropicana|Hot Summer|Mansikkamäki|Kesän hitti|Rantabileet|Sunny|Mambo No. 5|Kesäpoika",
+    "rakkaus": "Nuoruustango|Olet puolisoni nyt|Shallow|Angels|Iris|Amazed|True Colors|Kiss from a Rose|Sinun vuorosi|Tässä on kaikki|"
+               "Jos mä annan sulle kaiken|Make You Feel My Love|How Deep Is Your Love|Creep|Sinun omasi|Pieni sydän|Just the Way You Are",
+    "bile": "Timber|Levels|Don't Stop Believin'|Mr. Brightside|Wannabe|Ikuinen vappu|Jutataan|Tubthumping|Boom Boom Pow|Bilebändi|"
+            "Lose Yourself|Poker Face|Don't Stop the Music|Wake Me Up|Titanium|Danza Kuduro",
+    "valssi": "Muistatko Monrepos'n|Hopeinen kuu|Vaalea valssi|Tampereen valssi|Satumaan valssi|Ruususen valssi|Kirje sieltä jostakin|"
+              "Orpopojan valssi|Äidin valssi|Kotkan ruusu|Sininen ja valkoinen|Kaksi vanhaa puuta|Sylvian joululaulu|Kodin kynttilät|"
+              "Rosvo-Roope|Meripojan valssi|Vanhan myllyn taru|Muistojeni valssi|Delilah|Tennessee Waltz|Edelweiss|The Last Waltz|"
+              "What a Wonderful World|Vaasan valssi|Saimaan valssi|Kesäinen valssi",
+    "humppa": "Juokse sinä humma|Jätkän humppa|Humppa|Polkka|Ievan polkka|Orpopojan valssi|Humppa ei kuole",
+    "virsi": "Sun haltuus, rakas Isäni|Kuule, Isä taivaan|Ylistetty Herraa|Jeesus, sinuun turvaan|Hoosianna|Herra siunaa|"
+             "Herran siunaus|Oi Jumalan Karitsa|Siunaa ja varjele meitä|Lapsen usko|Jumalan kämmenellä|Evankeliumi|Kun on turva Jumalassa",
+    "juoma": "Viinaa|Kossu|Koskenkorva|Krapula|Olutta|Nyt ryypätään|Kännissä|Whiskey in the Jar|Tequila|Red Red Wine|"
+             "Juodaan viinaa|Beer|Tubthumping|Friends in Low Places",
+    "haat": "Just the Way You Are|Sinun omasi|Pieni sydän|Onnenpäivä|Siskoni|All You Need Is Love|A Whole New World|Make You Feel My Love|"
+            "Ensimmäinen suudelma|Sinä olet kaunis",
+}
+
+
 EURODANCE = """2 Unlimited|Aqua|Haddaway|Snap!|Culture Beat|Ace of Base|Dr. Alban|E-Type|La Bouche|Corona|Masterboy|Maxx|Cappella|
 Fun Factory|Mr. President|Captain Jack|Vengaboys|Eiffel 65|Scooter|Real McCoy|DJ BoBo|Solid Base|Rednex|Whigfield|Alexia|Gala|
 Sash!|Alice Deejay|Darude|Bomfunk MC's|Aikakone|Movetron|Taikapeili|Pandora|Basic Element|Leila K|Twenty 4 Seven|Activate|
@@ -682,13 +722,13 @@ def teema(nimi):
         muut = sanalla(r"humppa|jenkka|polkka")
         maarat = yhdista(maarat, artistien_biisit(["Eläkeläiset", "Humppa-Veikot"]))
     elif nimi == "hengellinen":
-        muut = sanalla(r"virsi|jumal|jeesus|halleluja|\bgospel|taivaan isä")
+        muut = sanalla(r"virsi\b|jeesus|\bgospel|taivaan isä")
     elif nimi == "juoma":
         muut = sanalla(r"viina|kalja|olut|oluen|känni|ryyp|snapsi|\bsnaps|humala|juoma|juopp|\bbeer\b|whisk[ey]|tequila")
     elif nimi == "haat":
         muut = sanalla(r"häävalssi|häämarssi|\bhäät|\bhää|wedding|morsia|marry") + [k for k in map(avain, KARJET["rakkaus"].split("\n")) if k in NIMI]
     elif nimi == "urheilu":
-        muut = sanalla(r"leijon|kiekko|mörkö|champion|\bgoal\b|futis|jalkapall|hockey|olympi")
+        muut = sanalla(r"leijonat\b|kiekko|champions\b|\bgoal\b|futis|jalkapall|hockey|olympi")
     elif nimi == "disko":
         maarat = yhdista(maarat, artistien_biisit(DISKO, (1970, 1985)))
         muut = sanalla(r"disko|\bdisco")
@@ -702,39 +742,43 @@ def teema(nimi):
             for lid in avaimet:
                 for i, r in enumerate(tiedosto.get(lid, [])):
                     maarat.setdefault(avain(r["n"]), [r["n"], 4 if i < 8 else 2 if i < 30 else 1])
-    return rivit(KARJET[nimi], maarat, muut)
+    return rivit(KARJET[nimi], maarat, muut, LISAT.get(nimi, ""))
 
 
-# (teema, id, kysymys, vajaa)  -- järjestys = hakujärjestys
+# (teema, id, kysymys, vajaa)  -- tärkeimmät ensin (haetaan tässä järjestyksessä)
 KYSYMYKSET = [
-    ("poika", "poikabandin-biisi", "Nimeä poikabändin biisi", True),
-    ("eurodance", "eurodance-biisi", "Nimeä eurodance-biisi", True),
-    ("disko", "diskobiisi", "Nimeä diskobiisi", True),
-    ("rakkaus", "rakkauslaulu", "Nimeä rakkauslaulu tai balladi", True),
+    ("karaoke", "karaokebiisi", "Nimeä karaokebiisi", True),
     ("kesa", "kesabiisi", "Nimeä kesäbiisi", True),
+    ("rakkaus", "rakkauslaulu", "Nimeä rakkauslaulu tai balladi", True),
     ("bile", "bilebiisi", "Nimeä bilebiisi", True),
     ("valssi", "valssi", "Nimeä valssi", True),
+    ("humppa", "humppa", "Nimeä humppa, jenkka tai polkka", True),
     ("hengellinen", "virsi", "Nimeä virsi tai hengellinen laulu", True),
+    ("juoma", "juomalaulu", "Nimeä juomalaulu tai biisi ryyppäämisestä", True),
     ("haat", "haabiisi", "Nimeä biisi, joka sopii häihin", True),
     ("urheilu", "urheilubiisi", "Nimeä biisi, joka raikaa urheilukatsomossa tai liittyy urheiluun", True),
     ("voima", "voimaballadi", "Nimeä rockballadi", True),
-    ("humppa", "humppa", "Nimeä humppa, jenkka tai polkka", True),
-    ("juoma", "juomalaulu", "Nimeä juomalaulu tai biisi ryyppäämisestä", True),
-    ("karaoke", "karaokebiisi", "Nimeä karaokebiisi", True),
+    ("disko", "diskobiisi", "Nimeä diskobiisi", True),
+    ("eurodance", "eurodance-biisi", "Nimeä eurodance-biisi", True),
+    ("poika", "poikabandin-biisi", "Nimeä poikabändin biisi", True),
 ]
 
 
 def main():
-    listat, kysymykset = {}, []
+    listat, kysymykset = {}, {}
+    if os.path.exists(ULOS):
+        d = json.load(open(ULOS))
+        listat, kysymykset = d["listat"], {q["id"]: q for q in d["kysymykset"]}
     for t, tunnus, teksti, vajaa in KYSYMYKSET:
         lid = "teema-" + tunnus
         listat[lid] = teema(t)
-        kysymykset.append({"id": lid, "k": teksti, "l": lid, "p": "tapahtumat", **({"vajaa": True} if vajaa else {})})
+        kysymykset[lid] = {"id": lid, "k": teksti, "l": lid, "p": "tapahtumat", **({"vajaa": True} if vajaa else {})}
         d = {"aihe": "teemat",
              "lahteet": ["MusicBrainz (teemakokoelmalevyt)", "scripts/harvinainen/data/kerays (perinne, hitit, biisit, tutut)",
                          "scripts/harvinainen/data/biisivuodet.json", "katalogi.json"],
-             "listat": listat, "kysymykset": kysymykset}
-        json.dump(d, open(ULOS, "w"), ensure_ascii=False, separators=(",", ":"))
+             "listat": listat, "kysymykset": list(kysymykset.values())}
+        json.dump(d, open(ULOS + ".tmp", "w"), ensure_ascii=False, separators=(",", ":"))
+        os.replace(ULOS + ".tmp", ULOS)
         print("valmis", lid, len(listat[lid]), flush=True)
 
 

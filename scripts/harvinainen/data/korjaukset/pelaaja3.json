@@ -1,0 +1,3844 @@
+{
+ "lisaa": {
+  "ulkom-popbiisi": [
+   {
+    "n": "Coco Jamboo",
+    "a": [
+     "Coco Jambo"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "Price Tag",
+    "sijalle": 50
+   },
+   {
+    "n": "Axel F",
+    "a": [
+     "Crazy Frog",
+     "Crazy Frog Axel F"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "Don't Stop the Music",
+    "sijalle": 50
+   },
+   {
+    "n": "Hot Hot Hot",
+    "sijalle": 150
+   },
+   {
+    "n": "Maniac",
+    "sijalle": 80
+   },
+   {
+    "n": "What Does the Fox Say?",
+    "a": [
+     "The Fox",
+     "What Does the Fox Say"
+    ],
+    "sijalle": 4
+   },
+   {
+    "n": "Maniac 2000",
+    "sijalle": 80
+   },
+   {
+    "n": "Mambo No. 5",
+    "a": [
+     "Mambo Number Five"
+    ],
+    "sijalle": 60
+   }
+  ],
+  "ulkom-tanssibiisi": [
+   {
+    "n": "Coco Jamboo",
+    "a": [
+     "Coco Jambo"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "Axel F",
+    "a": [
+     "Crazy Frog",
+     "Crazy Frog Axel F"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "Don't Stop the Music",
+    "sijalle": 50
+   },
+   {
+    "n": "Hot Hot Hot",
+    "sijalle": 150
+   },
+   {
+    "n": "Maniac",
+    "sijalle": 80
+   },
+   {
+    "n": "Maniac 2000",
+    "sijalle": 80
+   },
+   {
+    "n": "The Launch",
+    "sijalle": 150
+   },
+   {
+    "n": "Samba de Janeiro",
+    "sijalle": 150
+   },
+   {
+    "n": "Macarena",
+    "sijalle": 50
+   },
+   {
+    "n": "The Ketchup Song",
+    "a": [
+     "Aserejé",
+     "Asereje"
+    ],
+    "sijalle": 50
+   },
+   {
+    "n": "Infinity 2008",
+    "a": [
+     "Infinity"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "L'amour toujours",
+    "a": [
+     "L amour toujours"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Freestyler",
+    "sijalle": 80
+   }
+  ],
+  "ulkom-saksa-biisi": [
+   {
+    "n": "Coco Jamboo",
+    "a": [
+     "Coco Jambo"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "Mambo No. 5",
+    "a": [
+     "Mambo Number Five"
+    ],
+    "sijalle": 60
+   }
+  ],
+  "teema-eurodance-biisi": [
+   {
+    "n": "Coco Jamboo",
+    "a": [
+     "Coco Jambo"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "Axel F",
+    "a": [
+     "Crazy Frog",
+     "Crazy Frog Axel F"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "Get Ready for This",
+    "sijalle": 40
+   },
+   {
+    "n": "Kernkraft 400",
+    "sijalle": 60
+   },
+   {
+    "n": "9 PM (Till I Come)",
+    "a": [
+     "9 PM",
+     "Till I Come"
+    ]
+   }
+  ],
+  "ulkom-brittibiisi": [
+   {
+    "n": "Price Tag",
+    "sijalle": 50
+   },
+   {
+    "n": "Mr. Brightside",
+    "sijalle": 40
+   }
+  ],
+  "ulkom-usa-biisi": [
+   {
+    "n": "Maniac",
+    "sijalle": 80
+   },
+   {
+    "n": "Mr. Brightside",
+    "sijalle": 40
+   }
+  ],
+  "ulkom-diskobiisi": [
+   {
+    "n": "Maniac",
+    "sijalle": 80
+   },
+   {
+    "n": "Knock on Wood",
+    "sijalle": 60
+   }
+  ],
+  "ulkom-norja-biisi": [
+   {
+    "n": "What Does the Fox Say?",
+    "a": [
+     "The Fox",
+     "What Does the Fox Say"
+    ],
+    "sijalle": 4
+   }
+  ],
+  "ulkom-irlanti-biisi": [
+   {
+    "n": "Maniac 2000",
+    "sijalle": 80
+   },
+   {
+    "n": "Moondance",
+    "sijalle": 30
+   },
+   {
+    "n": "Brown Eyed Girl",
+    "sijalle": 20
+   },
+   {
+    "n": "Molly Malone",
+    "a": [
+     "Cockles and Mussels"
+    ],
+    "sijalle": 25
+   }
+  ],
+  "ulkom-rockbiisi": [
+   {
+    "n": "Mr. Brightside",
+    "sijalle": 40
+   }
+  ],
+  "ulkom-australia-biisi": [
+   {
+    "n": "Love Is in the Air",
+    "sijalle": 20
+   },
+   {
+    "n": "Waltzing Matilda",
+    "sijalle": 15
+   }
+  ],
+  "ulkom-italia-biisi": [
+   {
+    "n": "Bella Ciao",
+    "sijalle": 10
+   },
+   {
+    "n": "Cuore matto",
+    "sijalle": 40
+   },
+   {
+    "n": "L'italiano",
+    "a": [
+     "Lasciatemi cantare"
+    ]
+   }
+  ],
+  "ulkom-punkbiisi": [
+   {
+    "n": "Linoleum",
+    "sijalle": 80
+   }
+  ],
+  "ulkom-kpop-biisi": [
+   {
+    "n": "Queencard",
+    "sijalle": 40
+   },
+   {
+    "n": "S-Class",
+    "a": [
+     "S Class"
+    ],
+    "sijalle": 50
+   }
+  ],
+  "ulkom-reggaebiisi": [
+   {
+    "n": "Tease Me",
+    "sijalle": 40
+   },
+   {
+    "n": "Dreadlock Holiday",
+    "sijalle": 30
+   },
+   {
+    "n": "Baby, I Love Your Way",
+    "a": [
+     "Baby I Love Your Way"
+    ],
+    "sijalle": 25
+   }
+  ],
+  "ulkom-kantribiisi": [
+   {
+    "n": "Mammas Don't Let Your Babies Grow Up to Be Cowboys",
+    "a": [
+     "Mamas dont let your babies",
+     "Mammas dont let your babies"
+    ],
+    "sijalle": 50
+   },
+   {
+    "n": "Beer Never Broke My Heart",
+    "sijalle": 60
+   }
+  ],
+  "ulkom-espanjankielinen": [
+   {
+    "n": "Vivir mi vida",
+    "sijalle": 30
+   },
+   {
+    "n": "Propuesta indecente",
+    "sijalle": 35
+   },
+   {
+    "n": "Mayores",
+    "sijalle": 40
+   }
+  ],
+  "ulkom-soulbiisi": [
+   {
+    "n": "Adorn",
+    "sijalle": 60
+   }
+  ],
+  "ulkom-tyttobandibiisi": [
+   {
+    "n": "We Got the Beat",
+    "sijalle": 40
+   }
+  ],
+  "ulkom-rockhall": [
+   {
+    "n": "Judas Priest",
+    "sijalle": 60
+   }
+  ],
+  "perinne-biisit-ulk": [
+   {
+    "n": "Cotton-Eyed Joe",
+    "a": [
+     "Cotton Eye Joe"
+    ],
+    "t": [
+     "ruotsi"
+    ]
+   }
+  ],
+  "ihmiset-kuolleet": [
+   {
+    "n": "Reijo Kallio",
+    "t": [
+     "kuollut",
+     "mies",
+     "suomi",
+     "k-2010",
+     "laulaja"
+    ],
+    "sijalle": 400
+   },
+   {
+    "n": "Kari Kuuva",
+    "t": [
+     "kuollut",
+     "mies",
+     "suomi",
+     "k-2010",
+     "laulaja"
+    ],
+    "sijalle": 400
+   },
+   {
+    "n": "Antti Hyvärinen",
+    "t": [
+     "kuollut",
+     "mies",
+     "suomi",
+     "k-2020"
+    ],
+    "sijalle": 400
+   },
+   {
+    "n": "Pedro Hietanen",
+    "t": [
+     "kuollut",
+     "mies",
+     "suomi",
+     "k-2020"
+    ],
+    "sijalle": 400
+   },
+   {
+    "n": "Tapani Kansa",
+    "t": [
+     "kuollut",
+     "mies",
+     "suomi",
+     "k-2020",
+     "laulaja"
+    ],
+    "sijalle": 100
+   },
+   {
+    "n": "Junnu Vainio",
+    "t": [
+     "kuollut",
+     "mies",
+     "suomi",
+     "k-1990",
+     "laulaja"
+    ],
+    "sijalle": 400
+   }
+  ],
+  "ihmiset-idat": [
+   {
+    "n": "Jukka Kuoppamäki",
+    "t": [
+     "elossa",
+     "suomi",
+     "yli70",
+     "laulaja",
+     "mies"
+    ],
+    "sijalle": 200
+   },
+   {
+    "n": "Anita Hirvonen",
+    "t": [
+     "elossa",
+     "suomi",
+     "yli70",
+     "laulaja",
+     "nainen"
+    ],
+    "sijalle": 200
+   },
+   {
+    "n": "Matti Ruohonen",
+    "t": [
+     "elossa",
+     "suomi",
+     "yli70",
+     "laulaja",
+     "mies"
+    ],
+    "sijalle": 200
+   },
+   {
+    "n": "Teppo Ruohonen",
+    "t": [
+     "elossa",
+     "suomi",
+     "yli70",
+     "laulaja",
+     "mies"
+    ],
+    "sijalle": 200
+   },
+   {
+    "n": "Jukka Orma",
+    "t": [
+     "elossa",
+     "suomi",
+     "yli70",
+     "laulaja",
+     "mies"
+    ],
+    "sijalle": 200
+   },
+   {
+    "n": "Gigi Perez",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "nainen",
+     "ulk"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Myles Smith",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "mies",
+     "ulk"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Mirella",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "nainen",
+     "suomi"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Sara Siipola",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "nainen",
+     "suomi"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Lauri Haav",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "mies",
+     "suomi"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Turisti",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "mies",
+     "suomi"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Pehmoaino",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "nainen",
+     "suomi"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Sexmane",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "mies",
+     "suomi"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Ares",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "mies",
+     "suomi"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Cledos",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "mies",
+     "suomi"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Olga",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "nainen",
+     "suomi"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Viivi",
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "nainen",
+     "suomi"
+    ],
+    "sijalle": 150
+   },
+   {
+    "n": "Robin Packalen",
+    "a": [
+     "Robin"
+    ],
+    "t": [
+     "alle30",
+     "elossa",
+     "laulaja",
+     "mies",
+     "suomi"
+    ],
+    "sijalle": 150
+   }
+  ],
+  "ihmiset-yhtyelaiset": [
+   {
+    "n": "Ville Malja",
+    "t": [
+     "elossa",
+     "mies",
+     "suomi",
+     "yhtyeessa",
+     "laulaja"
+    ],
+    "sijalle": 300
+   }
+  ],
+  "artnimi-artistit": [
+   {
+    "n": "Eagles",
+    "t": [
+     "n-the"
+    ]
+   },
+   {
+    "n": "Ramones",
+    "t": [
+     "n-the"
+    ]
+   },
+   {
+    "n": "Carpenters",
+    "t": [
+     "n-the"
+    ]
+   },
+   {
+    "n": "Steppenwolf",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Atomirotta",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Goldfrapp",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "OneRepublic",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "Tupac Shakur",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "Bay City Rollers",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Cass Elliot",
+    "t": [
+     "n-suku"
+    ]
+   },
+   {
+    "n": "Mouhous",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Electric Light Orchestra",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Dave Grohl",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "Dave Gahan",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "Candy Dulfer",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Carolina Gaitán",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Carolina Eyck",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Carolina Márquez",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Carolina Deslandes",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Cameron Dallas",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Cat Deeley",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Carleton Carpenter",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Carolina la O",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Carolina Molina",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Carolina Nissen",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Carolina Soto",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Carolina Sabino",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Carolina Sandgren",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Carolina Ferni",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Carolina Östberg",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Pet Shop Boys",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Shy'm",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Shifty Shellshock",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Shoo",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Sheridan Smith",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Persia White",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Big Boi",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "A",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Andy Allo",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Andrew Bird",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Andrew Gold",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Annette Peacock",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Annaleigh Ashford",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "ug8gui",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "V",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "King Krule",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Sienna Spiro",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Sinn Sisamouth",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "SinB",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Kim Kyu-jong",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Sibyl Sanderson",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Kira Kosarin",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Kimberly Kane",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Georgia King",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "King Kong",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Steve Strange",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Dakota Staton",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Asia Argento",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Arin",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Stefano Secco",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Stuff Smith",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Armi",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Arib al-Ma'muniyya",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Stephanie Sheh",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Steak Number Eight",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Satomi Satō",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Sadie Stanley",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Saki Shimizu",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Sara Bee",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Sabrina Setlur",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Sanam Saeed",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Sara Strömmer",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Willy William",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Phai Phongsathon",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Semjon Slepakow",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Israel Kantor",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Paris Hilton",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Israel Kamakawiwo'ole",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Tefta Tashko-Koço",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Tea",
+    "t": [
+     "n-lyhyt",
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Hitomi Harada",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Tessa Violet",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Hitomi Honda",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "D",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Zyri",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "HK119",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "China Anne McClain",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Estíbaliz Espinosa",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Virginia McKenna",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Neljäs Sektori",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "New Orleans Rhythm Kings",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Nell Tiger Free",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Azam Ali",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Paris Jackson",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Kahi",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Panda Bear",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Nost3",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "Pahat Sudet",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Paris",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Paris Paloma",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Paul Petersen",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Parviz Parastui",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Norma Crane",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Päkä",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Geneviève Grad",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Ecco2k",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "Kyle",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Georgia Gibbs",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Sydne Rome",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Georges Guétary",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Kyōko Koizumi",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Mia Martini",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Mark Mothersbaugh",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Mariam Mamadashvili",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Marcus Mumford",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Maria Muldaur",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Marcella Detroit",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Marcel Mouloudji",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Marianna Martines",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Maxim Munsuk",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Mark McGrath",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Marc Martel",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Gwen Guthrie",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Marius Müller-Westernhagen",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Marques Houston",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Maggie Blue O’Hara",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Mathilda May",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Madeleine Martin",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Mark Moseley",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Marie McDonald",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Mark McKenna",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Matthew Marsden",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Giovanni Battista Martini",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Hot Water Music",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Idir",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Fish Leong",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Ida",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Vanessa Villela",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Israel Yinon",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "f",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Tupe.",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "SoKo",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Sornphet Sornsuphan",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Koirat",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "JXO",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Sōma Saitō",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Kool Keith",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Yang Yo-seob",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Song Seung-heon",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Soiva Siili",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Heather Headley",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Helsinki Philharmonic Orchestra",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Heather Hunter",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Dimitri Vegas & Like Mike",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Project Pat",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Mustat Lasit",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Jharrel Jerome",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Nalle Österman",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Virginia Mukwesha",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Bun B",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Bump of Chicken",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Virginia E. Johnson",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Onyeka Onwenu",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Virginia Gibson",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Virginia Bruce",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Virginia Zeani",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Vivian Vance",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Burcu Biricik",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Jeon Jong-seo",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Jeremy Jackson",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Virginia Luque",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Ville Viljanen",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Drafi Deutscher",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Black Sherif",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Blue Ivy Carter",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Zhu Zhu",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Barbara Blomberg",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Rain Phoenix",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Rachel G. Fox",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Bat",
+    "t": [
+     "n-elain",
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "baka®",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "London MC",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Baro",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Rachel Crow",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Twin Shadow",
+    "t": [
+     "n-suku"
+    ]
+   },
+   {
+    "n": "Graham Gouldman",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Greg Ginn",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Vepu",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Mr. Vegas",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Vera Valtonen",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Holly Humberstone",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Israel Houghton",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Glennis Grace",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Olivia O'Brien",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Olivia Ong",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Gloria Guida",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Fear, and Loathing in Las Vegas",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Fereydun Farrochsad",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "W",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Dorothy Dell",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Dobie Gray",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Donna Douglas",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Djvi",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "YooA",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "JVKE",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Yoo Yeon-jung",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Yolande Fox",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "La Lupe",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Vgr",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "VG+",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "S4RA",
+    "t": [
+     "n-lyhyt",
+     "n-numero"
+    ]
+   },
+   {
+    "n": "Evangelina Elizondo",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Luda",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Lu Leonard",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Lucy Gray",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Denise Darcel",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Dead in the Water",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Lisa Hartman Black",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Lilli Lehmann",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Lil B",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Spencer Fox",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Lil Loaded",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Live Aid Uusi Lastensairaala 2017",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "Linda Martini",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Linda Lavin",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Li Lihua",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Li Lili",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Spaghetti Western Orchestra",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Amee",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Tracey Thorn",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Travis Tritt",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Ambra Angiolini",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Yui Yokoyama",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Amber An",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Israel Romero",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Israel Brandmann",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Isoveli",
+    "t": [
+     "n-suku"
+    ]
+   },
+   {
+    "n": "Tampa Red",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "I",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Françoise Fabian",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Scott Storch",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "David Sutch",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "Itziar Ituño",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "NC.A",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "D1 DANI",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "LeToya Luckett",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Lene Lovich",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Duo",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "LE",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Nalle Lehtonen",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Benjamin Biolay",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Julio Jaramillo",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Jun. K",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Renato Zero",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "Red West",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Jung Jin-young",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Red Foley",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Julie Brown",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Julie Caitlin Brown",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Jung Jin-woon",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Ben Becker",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Jimmy Carl Black",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Bibi",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Dw",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Bimba Bosé",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Big Boss",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Birmingham 6",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Emma Eames",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Umji",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Vlad A4",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "Brandy",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Jo Jung-suk",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Charley Chase",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Christina Calderón",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Tia Texada",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Charles Brown",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Chad Gray",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Chuu",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "China Forbes",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Jaakko Kulta",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Jaafar Jackson",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Elaine Brown",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Giorgio Gaber",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Gita Gutawa",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Gillian Gilbert",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Brendan Benson",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Mohamed Mounir",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Bryshere Y. Gray",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "M//O",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Monica Mayhem",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Gilda Gray",
+    "t": [
+     "n-alliteraatio",
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Monet Mazur",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Miss Monique",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Mónica Miguel",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Miss Molly",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Moon Cakes",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Nicky Jam",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Niki",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Nive Nielsen",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Nito.",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Ni-Ki",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Ni Ni",
+    "t": [
+     "n-alliteraatio",
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Asia Nitollano",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Kei",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Sushma Shrestha",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Suzy Solidor",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Ken",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Aki Aleong",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "David Kaufman",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "Hulk Hogan",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "David Ellefson",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "Dakota Fanning",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Danny Brown",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "David Sylvian",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "Dave Dave",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Dave",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "David Hess",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "David Marks",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "David Burns",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "J&J",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "J-Ax",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "David Clayton-Thomas",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "David Thomas",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "Dawn",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "David Soul",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "David Zepeda",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "David Glen Eisley",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "David Charvet",
+    "t": [
+     "n-etu-david"
+    ]
+   },
+   {
+    "n": "Ryan Paris",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Ryyd",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Axel Kala",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Creepy Nuts",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Fabri Fibra",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Father John Misty",
+    "t": [
+     "n-suku"
+    ]
+   },
+   {
+    "n": "Cro",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Exy",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Farrah Franklin",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Portishead",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Nada",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Poju",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Nadya Nozharova",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Adam Arkin",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Gohar Gasparyan",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Michael Paré",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Mindy McCready",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Michel Brown",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Michael Wright",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Michael Feinstein",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Michael Wong",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Miwa",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Miyu Matsuki",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Michael Damian",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Michael Penn",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Michael Hedges",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Michael Henderson",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Michael Gira",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Mike Moran",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Michael Paget",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Milo Manheim",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Michael Copon",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Michael Malarkey",
+    "t": [
+     "n-alliteraatio",
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Michael Ball",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Michael Arden",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Michael Seater",
+    "t": [
+     "n-etu-michael"
+    ]
+   },
+   {
+    "n": "Minami Minegishi",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Conan Gray",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Constantinos Christophorou",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Cornélie Falcon",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Cécile Cassel",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "AB",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "X",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Tony Rice",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Toni Tones",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Diomedes Díaz",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "India",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "The Dingoes",
+    "t": [
+     "n-elain"
+    ]
+   },
+   {
+    "n": "Aimi",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Aino Aro",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Clifton Chenier",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Claudia Ciesla",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Clémentine Célarié",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Cissy Houston",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Thelma Houston",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Haruomi Hosono",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Han Hye-ri",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Au/Ra",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Meek Mill",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Memphis Minnie",
+    "t": [
+     "n-alliteraatio",
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Melba Moore",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "HRVY",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Meral Menderes",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Megan Moroney",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "1980",
+    "t": [
+     "n-numero"
+    ]
+   },
+   {
+    "n": "L.V.",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "EunB",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Melba Montgomery",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Mehrdad Minavand",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Meredith Monk",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "John Martyn",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "Joyce Jonathan",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Rocky Gray",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Ebi",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "John Patrick Amedori",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John Koukouzeles",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "Roy Brown",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "John Stafford Smith",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John P. Hammond",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "Johnnie Johnson",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "John Bennett Perry",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "Lage",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Joe L",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "Lahti United",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "John Doe",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John Parr",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John Grant",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "Jocelyn Brown",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Lââm",
+    "t": [
+     "n-lyhyt"
+    ]
+   },
+   {
+    "n": "John Feldmann",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John Rzeznik",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "Rob Rock",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "The Last Vegas",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Bobbi Kristina Brown",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "John Gallagher, Jr.",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John Trudell",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John Tartaglia",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John Cullum",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John Lloyd Young",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John Leyton",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "John Schuck",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "Aleksandr Amfiteatrov",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Alberta Adams",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Alaska Thunderfuck 5000",
+    "t": [
+     "n-numero",
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Alexander Armstrong",
+    "t": [
+     "n-alliteraatio"
+    ]
+   },
+   {
+    "n": "Alex Aiono",
+    "t": [
+     "n-alliteraatio"
+    ]
+   }
+  ],
+  "nimet-biisit": [
+   {
+    "n": "Rock Lobster",
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Blackbird",
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Barracuda",
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Kesäsade",
+    "t": [
+     "sade"
+    ]
+   },
+   {
+    "n": "Heaven Is a Place on Earth",
+    "t": [
+     "taivas"
+    ]
+   },
+   {
+    "n": "Rakkaus ei katso aikaa",
+    "t": [
+     "rakkaus"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Rakkaus on ikuista",
+    "t": [
+     "rakkaus"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Rakastaa ei rakasta",
+    "t": [
+     "rakkaus"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Kesärakkaus",
+    "t": [
+     "rakkaus",
+     "kesa"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Hiljainen yö",
+    "t": [
+     "yo"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Pimeä yö",
+    "t": [
+     "yo"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Sydän",
+    "t": [
+     "sydan"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Puusydän",
+    "t": [
+     "sydan"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Tyhjä sydän",
+    "t": [
+     "sydan"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Levoton sydän",
+    "t": [
+     "sydan"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Sydäntalvi",
+    "t": [
+     "sydan"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Sydän jäässä",
+    "t": [
+     "sydan"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Kesäpäivä Kangasalla",
+    "t": [
+     "kesa"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Kesäinen päivä",
+    "t": [
+     "kesa"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Kesämies",
+    "t": [
+     "kesa"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Kesäinen yö",
+    "t": [
+     "kesa",
+     "yo"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Suvivirsi",
+    "t": [
+     "kesa"
+    ],
+    "sijalle": 200
+   },
+   {
+    "n": "Kesä tulee",
+    "t": [
+     "kesa"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Tanssiva karhu",
+    "t": [
+     "tanssi",
+     "elain"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Shall We Dance",
+    "t": [
+     "tanssi"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Tanssit mulle",
+    "t": [
+     "tanssi"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Turku",
+    "t": [
+     "kaupunki"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Finlandia",
+    "t": [
+     "maa"
+    ],
+    "sijalle": 200
+   },
+   {
+    "n": "Streets of Philadelphia",
+    "t": [
+     "kaupunki"
+    ],
+    "sijalle": 200
+   },
+   {
+    "n": "Do You Know the Way to San Jose",
+    "t": [
+     "kaupunki"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Sk8er Boi",
+    "t": [
+     "poika"
+    ],
+    "sijalle": 200
+   },
+   {
+    "n": "Homeward Bound",
+    "t": [
+     "koti"
+    ],
+    "sijalle": 200
+   },
+   {
+    "n": "It's a Man's Man's Man's World",
+    "a": [
+     "Its a mans world"
+    ],
+    "t": [
+     "maailma"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Valkoinen joulu",
+    "t": [
+     "vari"
+    ],
+    "sijalle": 1500
+   },
+   {
+    "n": "Run the World (Girls)",
+    "a": [
+     "Girls Run the World"
+    ],
+    "t": [
+     "maailma",
+     "tytto"
+    ],
+    "sijalle": 200
+   }
+  ],
+  "tapahtumat-idols": [
+   {
+    "n": "Martti Saarinen",
+    "sijalle": 8
+   },
+   {
+    "n": "Ali Elkharam",
+    "sijalle": 8
+   },
+   {
+    "n": "Hennariikka Syvänne",
+    "sijalle": 8
+   },
+   {
+    "n": "Ilpo Kaikkonen",
+    "sijalle": 8
+   },
+   {
+    "n": "Stina Girs",
+    "sijalle": 8
+   },
+   {
+    "n": "Lotta Sandholm",
+    "sijalle": 8
+   },
+   {
+    "n": "Susanna Erkinheimo",
+    "sijalle": 8
+   },
+   {
+    "n": "Torsten Borg",
+    "sijalle": 8
+   },
+   {
+    "n": "Heikki Tuomi",
+    "sijalle": 8
+   },
+   {
+    "n": "Arttu Kettunen",
+    "sijalle": 8
+   },
+   {
+    "n": "Tiina Puska",
+    "sijalle": 8
+   },
+   {
+    "n": "Niina Kähönen",
+    "sijalle": 8
+   },
+   {
+    "n": "Sini Tuominen",
+    "sijalle": 8
+   },
+   {
+    "n": "Ina Forsman",
+    "sijalle": 8
+   },
+   {
+    "n": "Petri Piippo",
+    "sijalle": 8
+   },
+   {
+    "n": "Mitra Kaislaranta",
+    "sijalle": 8
+   },
+   {
+    "n": "Joseph Miettinen",
+    "sijalle": 8
+   },
+   {
+    "n": "Nomi Enckell",
+    "sijalle": 8
+   },
+   {
+    "n": "Sara Kurkola",
+    "sijalle": 8
+   },
+   {
+    "n": "Alma Miettinen",
+    "a": [
+     "Alma"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "Catharina Zühlke",
+    "sijalle": 8
+   },
+   {
+    "n": "Erika Vikman",
+    "sijalle": 8
+   },
+   {
+    "n": "Niko Brotkin",
+    "sijalle": 8
+   },
+   {
+    "n": "Nicola Tiainen",
+    "sijalle": 8
+   },
+   {
+    "n": "Niko Helenius",
+    "sijalle": 8
+   },
+   {
+    "n": "Ville Niskanen",
+    "sijalle": 8
+   },
+   {
+    "n": "Niño Vasquez",
+    "sijalle": 8
+   },
+   {
+    "n": "Anniina Timonen",
+    "sijalle": 8
+   },
+   {
+    "n": "Julia Rautio",
+    "sijalle": 8
+   },
+   {
+    "n": "Jose Kärkkäinen",
+    "sijalle": 8
+   },
+   {
+    "n": "Tiia Laakso",
+    "sijalle": 8
+   },
+   {
+    "n": "Leevi Salonen",
+    "sijalle": 8
+   },
+   {
+    "n": "Kevin Sarinko",
+    "sijalle": 8
+   },
+   {
+    "n": "Anni Lahe",
+    "sijalle": 8
+   },
+   {
+    "n": "Roope Myllymäki",
+    "sijalle": 8
+   },
+   {
+    "n": "Samuli Pesonen",
+    "sijalle": 8
+   },
+   {
+    "n": "Lotta-Maria Heinonen",
+    "sijalle": 8
+   },
+   {
+    "n": "Linda Mikkonen",
+    "sijalle": 8
+   },
+   {
+    "n": "Mike Lanki",
+    "sijalle": 8
+   },
+   {
+    "n": "Patrik Blomberg",
+    "sijalle": 8
+   },
+   {
+    "n": "Jere Övermark",
+    "sijalle": 8
+   },
+   {
+    "n": "Noora Mäkinen",
+    "sijalle": 8
+   },
+   {
+    "n": "Nader Sherifi",
+    "sijalle": 8
+   },
+   {
+    "n": "Sara Heusala",
+    "sijalle": 8
+   },
+   {
+    "n": "Emma Piitulainen",
+    "sijalle": 8
+   },
+   {
+    "n": "Johanna Lappalainen",
+    "sijalle": 8
+   },
+   {
+    "n": "Atte Berisha",
+    "sijalle": 8
+   },
+   {
+    "n": "Leo Pakarinen",
+    "sijalle": 8
+   },
+   {
+    "n": "Santa Sallinen",
+    "sijalle": 8
+   }
+  ],
+  "kisat-masked-hahmo": [
+   {
+    "n": "Autopesu",
+    "sijalle": 110
+   },
+   {
+    "n": "Hyasintti",
+    "sijalle": 110
+   },
+   {
+    "n": "Joulukuusi",
+    "sijalle": 110
+   },
+   {
+    "n": "Joulupallo",
+    "sijalle": 110
+   },
+   {
+    "n": "Joulupukki",
+    "sijalle": 110
+   },
+   {
+    "n": "Kruuna ja Klaava",
+    "sijalle": 110
+   },
+   {
+    "n": "Kynttilä",
+    "sijalle": 110
+   },
+   {
+    "n": "Lahjasäkki",
+    "sijalle": 110
+   },
+   {
+    "n": "Lumiukko",
+    "sijalle": 110
+   },
+   {
+    "n": "Pellet",
+    "sijalle": 110
+   },
+   {
+    "n": "Pipari",
+    "sijalle": 110
+   },
+   {
+    "n": "Poro",
+    "sijalle": 110
+   },
+   {
+    "n": "Suihkuverho",
+    "sijalle": 110
+   }
+  ]
+ },
+ "alias": {
+  "ulkom-saksa-biisi": {
+   "Atemlos durch die Nacht": [
+    "Atemlos"
+   ]
+  },
+  "ulkom-reggaebiisi": {
+   "Boombastic": [
+    "Mr Boombastic",
+    "Mr. Boombastic"
+   ]
+  },
+  "ulkom-brittibiisi": {
+   "Bitter Sweet Symphony": [
+    "Bittersweet Symphony"
+   ]
+  },
+  "tapahtumat-idols": {
+   "Kristiina Brask": [
+    "Kristiina Wheeler"
+   ],
+   "Anna Puustjärvi": [
+    "Anna Puu"
+   ]
+  },
+  "tapahtumat-masked": {
+   "Juuso \"Köpi\" Kallio": [
+    "Köpi Kallio",
+    "Köpi"
+   ],
+   "Gogi Mavromichalis": [
+    "Gogi",
+    "Constantinos Mavromichalis"
+   ]
+  },
+  "kisat-masked-hahmo": {
+   "Korppi": [
+    "Corppi"
+   ]
+  }
+ },
+ "pois": {
+  "ulkom-norja-biisi": [
+   "Se Soi",
+   "Täydelliset"
+  ],
+  "ulkom-rockbiisi": [
+   "Se Soi",
+   "Täydelliset",
+   "Suomi",
+   "KOTIK"
+  ],
+  "ulkom-popbiisi": [
+   "Se Soi",
+   "Täydelliset"
+  ],
+  "ulkom-tanssibiisi": [
+   "Se Soi",
+   "Täydelliset"
+  ],
+  "ulkom-punkbiisi": [
+   "Se Soi",
+   "Täydelliset"
+  ],
+  "ulkom-kantribiisi": [
+   "Suomi",
+   "KOTIK"
+  ]
+ },
+ "suosio": {
+  "perinne-biisit-ulk": {
+   "Always On My Mind": 8,
+   "Suspicious Minds": 8,
+   "In the Ghetto": 8,
+   "For Whom the Bell Tolls": 8,
+   "Holiday": 8,
+   "One": 8,
+   "Cotton-Eyed Joe": 150
+  }
+ }
+}

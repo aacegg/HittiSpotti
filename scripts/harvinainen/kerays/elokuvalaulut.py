@@ -510,7 +510,9 @@ def suomenkieliset(rivit_lista):
 
 
 # Kirjoitusasut ja tunnetut laulut, jotka artikkelin luettelosta jäävät poimimatta.
-KORJAUKSET = {"Ev'rybody Wants to Be a Cat": ["Everybody Wants to Be a Cat"], "Time Warp": ["The Time Warp"],
+KORJAUKSET = {"Oh, Pretty Woman": ["Pretty Woman"], "Born Slippy Nuxx": ["Born Slippy"],
+              "Chim Chim Cher-ee": ["Chim Chim Cheree"], "Beauty and the Beast": ["Kaunotar ja hirviö"],
+              "Ev'rybody Wants to Be a Cat": ["Everybody Wants to Be a Cat"], "Time Warp": ["The Time Warp"],
               "The Time Warp": ["Time Warp"], "Circle of Life": ["Circle of Life/Nants' Ingonyama"]}
 
 
@@ -580,6 +582,10 @@ def bond_rivit():
 
 
 # Elokuvabiisien kärki edellisen lisäksi (suomalainen pelaaja, tärkein ensin).
+# Tunnetut elokuvabiisit, jotka luetteloista puuttuvat: (laulu, en.wikipedian artikkeli, joka mainitsee sen).
+MAINITUT = [("Where Is My Mind?", "Fight Club"), ("Bad Boys", "Bad Boys (1995 film)"),
+            ("Sweet Dreams", "X-Men: Apocalypse")]
+
 KARKI_LISA = """Goldfinger|Live and Let Die|Don't Stop Me Now|Bohemian Rhapsody|Kiss Me|Iris|Stand by Me|
 Twist and Shout|Johnny B. Goode|Bad Boys|Twisted Nerve|Son of a Preacher Man|You Never Can Tell|Old Time Rock and Roll|
 Everybody Needs Somebody to Love|I'm a Believer|Accidentally in Love|Can't Stop the Feeling!|Don't Stop Believin'|
@@ -662,6 +668,11 @@ def main():
             e = elo.setdefault(k, {"n": r["n"], "linkit": set(), "lahde": set()})
             e["linkit"] |= r["linkit"]
             e["lahde"] |= r["lahde"]
+    for n, sivu in MAINITUT:
+        if avain(n) in avain(puhdas(raaka(sivu) or "")):
+            elo.setdefault(avain(n), {"n": n, "linkit": set(), "lahde": {sivu}})
+        else:
+            print("ei mainintaa:", n, sivu)
     tiedot = wd_tiedot(list(elo.values()))
     listat["laulut-elo-biisit"] = korjaa(suomenkieliset(pisteyta_elokuva(elo, tiedot)))
     kysymykset.append({"id": "laulut-elo-biisi", "k": "Nimeä biisi, joka on tuttu elokuvasta",

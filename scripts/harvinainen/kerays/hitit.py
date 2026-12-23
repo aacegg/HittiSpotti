@@ -120,13 +120,23 @@ def listarivit(sivu):
         print("puuttuu", sivu)
         return
     for ruudukko in taulukot(t):
+        jarj = 1
+        for r in ruudukko[:3]:
+            o = [teksti_(x.split("|")[-1] if "[[" not in x else x).lower() for x in r]
+            ai = next((i for i, x in enumerate(o) if "rtist" in x), None)
+            ti = next((i for i, x in enumerate(o) if re.search("itle|ong|ingle", x)), None)
+            if ai is not None and ti is not None:
+                jarj = 1 if ai > ti else -1
+                break
         for r in ruudukko:
-            for i, c in enumerate(r[:-1]):
+            for i, c in enumerate(r):
+                if not 0 <= i + jarj < len(r):
+                    continue
                 p = teksti_(c)
                 if not re.match(r'^["“].+["”]', p):
                     continue
                 nimet = re.findall(r'["“]([^"“”]+)["”]', p)
-                a = r[i + 1]
+                a = r[i + jarj]
                 at = teksti_(a)
                 if not nimet or not at or at.startswith(('"', "“")):
                     continue
@@ -164,3 +174,193 @@ def nimet_haku(qt, lisa="", sel=""):
         for x in r:
             x["q"] = x["x"].rsplit("/", 1)[1]
             yield x
+
+
+# ---------------------------------------------------------------- kokoaminen
+
+YHTYEET = {nrm(x) for x in ["Freud Marx Engels & Jung", "Florence and the Machine", "Earth, Wind & Fire",
+    "Kingi Enzio & Röyhkeät Ritarit", "Bogart Co.", "Hall & Oates", "Simon & Garfunkel", "KC and the Sunshine Band",
+    "Kool & the Gang", "Huey Lewis and the News", "Tom Petty and the Heartbreakers", "Sly and the Family Stone",
+    "Gladys Knight & the Pips", "Bill Haley & His Comets", "Martha and the Vandellas", "Blood, Sweat & Tears",
+    "Peter, Paul and Mary", "Crosby, Stills, Nash & Young", "Derek and the Dominos", "Joan Jett & the Blackhearts"]}
+
+
+class Rivit:
+    def __init__(self):
+        self.r = {}
+
+    def lisaa(self, nimi, s, tagit, aliakset=()):
+        nimi = re.sub(r"\s+", " ", re.sub(r"\s*\((?:[^()]*\b(?:song|single|laulu|kappale|biisi|From|Remaster\w*|"
+                      r"feat\.?|version|versio)\b[^()]*)\)", "", nimi, flags=re.I)).strip()
+        k = nrm(nimi)
+        if not k or re.match(r"^Q\d+$", nimi):
+            return
+        x = self.r.get(k)
+        if not x:
+            x = self.r[k] = {"n": nimi, "s": 0, "t": set(), "a": set(), "paras": 0, "lkm": set()}
+        if s > x["paras"]:
+            x["paras"], x["n"] = s, nimi
+        x["s"] = max(x["s"], s)
+        x["t"] |= set(tagit)
+        ilman = re.sub(r"\s*[\(\[][^)\]]*[\)\]]", "", nimi).strip()
+        for a in list(aliakset) + [ilman, nimi]:
+            if a and nrm(a):
+                x["a"].add(a)
+
+
+def vt(y):
+    return f"v-{y // 10 * 10}" if 1900 <= y <= 2026 else None
+
+
+def onko_duetto(teksti, linkit=()):
+    if nrm(teksti) in YHTYEET:
+        return False
+    if re.search(r"\b(featuring|feat\.?|ft\.|duet with)\b", teksti, re.I):
+        return True
+    return len({l.split("#")[0] for l in linkit}) >= 2 and not any(y in nrm(teksti) for y in YHTYEET)
+
+
+def suomalaisnimet():
+    nimet = set()
+    for r in json.load(open(os.path.join(H, "data", "wd-suomalaiset.json"))):
+        nimet |= {nrm(a) for a in [r["n"]] + r.get("a", [])}
+    for r in json.load(open(os.path.join(JUURI, "katalogi.json"))):
+        nimet.add(nrm(r["artist"]))
+    # katalogissa on muutama ulkomainen vierailija
+    return nimet - {nrm(x) for x in ["Danny Ocean", "French Montana", "Alan Walker", "felix jaehn", "Robin Schulz", ""]}
+
+
+def suomalainen(teksti, linkit, fin):
+    ehdokkaat = [teksti] + [re.sub(r" \(.*\)$", "", l) for l in linkit]
+    ehdokkaat.append(re.split(r"\s+(?:featuring|feat\.?|&|and|ja|x|with)\s+|\s*[,(]\s*", teksti)[0])
+    return any(nrm(e) in fin for e in ehdokkaat)
+
+
+def wikidata(rivit):
+    haut = vuosihaut()
+    kohteet = {}
+    for q, s, y, p, t in haut:
+        k = kohteet.setdefault(q, {"s": s, "y": y, "p": set(), "t": set()})
+        k["y"] = min(k["y"], y)
+        k["t"].add(t)
+        if p.startswith("Q"):
+            k["p"].add(p)
+    # sävellykset ilman esittäjää ovat pääosin klassista
+    kohteet = {q: k for q, k in kohteet.items() if k["p"] or k["t"] - {"Q105543609"}}
+    print("Wikidata-kohteita", len(kohteet), flush=True)
+    esit = sorted({p for k in kohteet.values() for p in k["p"]})
+    maat = defaultdict(set)
+    for i in range(0, len(esit), 300):
+        for x in wd.sparql("SELECT ?x ?m WHERE { VALUES ?x { %s } ?x wdt:P27|wdt:P495 ?m }" % arvot(esit[i:i + 300])):
+            maat[x["x"].rsplit("/", 1)[1]].add(x["m"].rsplit("/", 1)[1])
+    print("esittäjät", len(esit), flush=True)
+    nimet = {x["q"]: x for x in nimet_haku(kohteet)}
+    for q, k in kohteet.items():
+        x = nimet.get(q)
+        if not x:
+            continue
+        fi_maa = any("Q33" in maat[p] for p in k["p"])
+        fiw = x.get("fiw")
+        en = x.get("en") or x.get("mul")
+        nimi = (x.get("fi") or en) if fi_maa else (en or x.get("fi"))
+        if not nimi:
+            continue
+        tagit = [vt(k["y"]), "suomi" if fi_maa else "ulko"]
+        if "Q134556" in k["t"] and len(k["p"]) == 2:
+            tagit.append("duetto")
+        s = 5 + k["s"] * 7 + (120 + k["s"] * 3 if fiw else 0) + (150 if fi_maa else 0)
+        ali = [a for a in (x.get("fi"), en, fiw) if a]
+        rivit.lisaa(nimi, s, [t for t in tagit if t], ali)
+
+
+def main():
+    rivit = Rivit()
+    fin = suomalaisnimet()
+    lahteet = ["katalogi.json"]
+
+    if not os.environ.get("OHITA_WD"):
+        wikidata(rivit)
+        lahteet.append("Wikidata SPARQL: singlet, laulut ja sävellykset (P577, P175, sitelinks)")
+    wd_vuodet = {k: {int(t[2:]) for t in x["t"] if t.startswith("v-")} for k, x in rivit.r.items()}
+
+    for r in json.load(open(os.path.join(JUURI, "katalogi.json"))):
+        a = r["artist"]
+        tagit = [vt(r["year"]), "suomi" if suomalainen(a, [], fin) else "ulko"]
+        if re.search(r" & |, | ja |\bfeat", a) and nrm(a) not in YHTYEET and not re.search(r"\b(Kuoro|Lapset)\b", a):
+            tagit.append("duetto")
+        s = {1: 1000, 2: 650, 3: 420, 4: 260, 5: 160}.get(r["tier"], 160) + (60 if r.get("h") else 0)
+        rivit.lisaa(r["title"], s, [t for t in tagit if t])
+
+    def kaavio(sivu, vuosi, lisa, bonus):
+        for nimet, _, at, linkit in listarivit(sivu):
+            fi = suomalainen(at, linkit, fin)
+            for nimi in nimet:
+                k = nrm(nimi)
+                tagit = list(lisa) + ["suomi" if fi else "ulko"]
+                # jos julkaisuvuosi on Wikidatassa listavuotta edeltävä, se voittaa
+                aiemmat = {vuosi // 10 * 10, (vuosi - 2) // 10 * 10}
+                x = rivit.r.get(k)
+                if not (x and wd_vuodet.get(k, set()) & aiemmat):
+                    tagit.append(vt(vuosi))
+                if onko_duetto(at, linkit):
+                    tagit.append("duetto")
+                vanha = x["s"] if x else 0
+                rivit.lisaa(nimi, max(vanha, 0) + bonus if vanha else bonus + (200 if fi else 40), tagit)
+
+    for y in range(1959, 2026):
+        kaavio(f"Billboard Year-End Hot 100 singles of {y}", y, [], 25)
+    for y in range(1958, 2027):
+        p = f"List of Billboard Hot 100 number-one singles of {y}"
+        if not raaka(p):
+            p = f"List of Billboard Hot 100 number ones of {y}"
+        kaavio(p, y, ["us1"], 50)
+    for y in range(1988, 2027):
+        kaavio(f"List of number-one singles of {y} (Finland)", y, ["fi1"], 90)
+    lahteet += ["en.wikipedia: Billboard Year-End Hot 100 singles 1959-2025",
+                "en.wikipedia: Billboard Hot 100 number-one singles 1958-2026",
+                "en.wikipedia: List of number-one singles (Finland) 1988-2026"]
+
+    euro = os.path.join(H, "data", "kerays", "euroviisut.json")
+    if os.path.exists(euro):
+        for r in json.load(open(euro))["listat"]["euroviisut-kappaleet"]:
+            fi = "Q33" in r["t"]
+            tagit = [t for t in r["t"] if re.match(r"v-(19|20)\d0$", t)][:1] + ["suomi" if fi else "ulko"]
+            rivit.lisaa(r["n"], min(900, 20 + r["s"] * (1 if fi else 0.4)), tagit, r.get("a", []))
+        lahteet.append("euroviisut.json (en.wikipedia: Eurovision entries)")
+
+    lista = []
+    for k, x in rivit.r.items():
+        e = {"n": x["n"]}
+        a = sorted({a for a in x["a"] if nrm(a) != k})
+        if a:
+            e["a"] = a
+        e["s"] = round(x["s"], 1)
+        e["t"] = sorted(x["t"])
+        lista.append(e)
+    lista.sort(key=lambda r: (-r["s"], r["n"]))
+
+    kys = []
+
+    def q(i, k, tagit, vajaa=True):
+        d = {"id": "hitit-" + i, "k": k, "l": "hitit-biisit", "p": "biisit", "e": {"t": [[t] for t in tagit]}}
+        if vajaa:
+            d["vajaa"] = True
+        if sum(1 for r in lista if all(t in r["t"] for t in tagit)) >= 30:
+            kys.append(d)
+
+    for v in range(1960, 2030, 10):
+        q(f"{v}", f"Nimeä {v}-luvun biisi", [f"v-{v}"])
+    for v in range(1970, 2030, 10):
+        q(f"suomi-{v}", f"Nimeä suomalainen {v}-luvun biisi", ["suomi", f"v-{v}"])
+        q(f"ulko-{v}", f"Nimeä ulkomainen {v}-luvun biisi", ["ulko", f"v-{v}"])
+    q("suomi-listaykkonen", "Nimeä biisi, joka on ollut Suomen listaykkönen", ["fi1"])
+    q("usa-listaykkonen", "Nimeä biisi, joka on ollut Yhdysvaltain (Billboard) listaykkönen", ["us1"], False)
+    q("duetto", "Nimeä duetto tai biisi, jolla on kaksi esittäjää", ["duetto"])
+
+    json.dump({"aihe": "hitit", "lahteet": lahteet, "listat": {"hitit-biisit": lista}, "kysymykset": kys},
+              open(ULOS, "w"), ensure_ascii=False, indent=0)
+    print(len(lista), "biisiä", len(kys), "kysymystä")
+
+
+if __name__ == "__main__":
+    main()

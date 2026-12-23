@@ -72,6 +72,13 @@ def main():
         p = q_(r["p"])
         D[q_(r["x"])][p].add(r["v"] if p in ("P569", "P570") else q_(r["v"]))
 
+    # Kaikki ammatit (myös normaaliarvoiset): wdt: antaa vain ensisijaisen, jolloin
+    # esim. Justin Timberlake olisi pelkkä näyttelijä.
+    print("ammatit", flush=True)
+    for r in erissa(henkilot, """SELECT ?x ?v WHERE { {v} ?x p:P106 ?st. ?st ps:P106 ?v.
+            FILTER NOT EXISTS { ?st wikibase:rank wikibase:DeprecatedRank } }"""):
+        L[q_(r["x"])]["o"].add(q_(r["v"]))
+
     print("yhtyeet", flush=True)
     kohteet = {g for d in D.values() for g in d.get("P463", ())}
     ryhmat = {q_(r["x"]) for r in erissa([g for g in kohteet if g.startswith("Q")],
@@ -86,9 +93,10 @@ def main():
     jasenet = [q for q in henkilot if jasenyys.get(q)]
 
     print("soololevytykset", len(jasenet), flush=True)
-    soolo = {q_(r["x"]) for r in erissa(jasenet, """SELECT DISTINCT ?x WHERE { {v}
-            { ?w wdt:P175 ?x; wdt:P31 ?t. VALUES ?t { wd:Q482994 wd:Q208569 wd:Q134556 wd:Q169930 wd:Q7366 wd:Q105543609 } }
-            UNION { ?x wdt:P358 ?disko } }""", 200)}
+    TYYPIT = {"Q482994", "Q208569", "Q134556", "Q169930", "Q7366", "Q105543609"}
+    soolo = {q_(r["x"]) for r in erissa(jasenet, "SELECT DISTINCT ?x ?t WHERE { {v} ?w wdt:P175 ?x. ?w wdt:P31 ?t }", 200)
+             if q_(r["t"]) in TYYPIT}
+    soolo |= {q_(r["x"]) for r in erissa(jasenet, "SELECT ?x WHERE { {v} ?x wdt:P358 ?disko }", 400)}
 
     # ------------------------------------------------ nimet ja suosio
     mrivit = json.loads((HAK / "data" / "kerays" / "maat.json").read_text())["listat"]["maat-artistit"]
@@ -136,7 +144,10 @@ def main():
                 s, a = r["s"], r["a"]
                 sp = "nainen" if "nainen" in r["t"] else "mies" if "mies" in r["t"] else None
             else:
-                s, a, sp = max(paino(q), 1) * 0.3, sorted(L.get(q, {}).get("en", set())), suku
+                s = max(paino(q), 1) * (0.8 if paino(q) >= 50 else 0.3)
+                a, sp = sorted(L.get(q, {}).get("en", set())), suku
+            if q == "Q16990155":   # iskelmälaulaja Robin: maat.json antaa hänelle Packalenin suosion
+                s, a = 3, ["Esa Simonen"]
             tiedot[q] = (nimet[q], a, s, sp)
 
     # ------------------------------------------------ tagit
@@ -175,7 +186,7 @@ def main():
                 t.add("soolo")
         if set(d.get("P26", ())) & musat:
             t.add("puoliso")
-        rivit[q] = {"n": n, "a": [x for x in a if maat.latina(x)], "s": round(s * KORJAUS.get(n, 1), 1), "t": sorted(t)}
+        rivit[q] = {"n": n, "a": [x for x in a if maat.latina(x)], "s": round(s, 1), "t": sorted(t)}
 
     def lista(ehto):
         v = sorted((r for r in rivit.values() if ehto(set(r["t"]))), key=lambda r: (-r["s"], r["n"]))
@@ -194,6 +205,12 @@ def main():
         "ihmiset-yhtyelaiset": lista(lambda t: "yhtyeessa" in t),
         "ihmiset-puolisot": lista(lambda t: "puoliso" in t),
     }
+
+    for lid, korjaukset in KARKI.items():
+        for r in listat["ihmiset-" + lid]:
+            if r["n"] in korjaukset:
+                r["s"] = korjaukset[r["n"]]
+        listat["ihmiset-" + lid].sort(key=lambda r: (-r["s"], r["n"]))
 
     K = []
     def k(id_, teksti, l, *tagit, paikka="maailma", vajaa=False):
@@ -218,7 +235,7 @@ def main():
     k("nayttelija-suomi", "Nimeä suomalainen laulaja, joka on myös näyttelijä", "nayttelijat", "suomi", paikka="suomi")
     k("soolo", "Nimeä yhtyeen jäsen, joka on tehnyt myös soolouran", "yhtyelaiset", "soolo", vajaa=True)
     k("laulaja-yhtyeessa", "Nimeä laulaja, joka on ollut yhtyeessä", "yhtyelaiset", "laulaja", vajaa=True)
-    k("yhtyeessa-suomi", "Nimeä suomalaisen yhtyeen jäsen tai entinen jäsen", "yhtyelaiset", "suomi", paikka="suomi", vajaa=True)
+    k("yhtyeessa-suomi", "Nimeä suomalainen muusikko, joka soittaa tai on soittanut yhtyeessä", "yhtyelaiset", "suomi", paikka="suomi", vajaa=True)
     k("puoliso", "Nimeä muusikko, jonka puoliso tai entinen puoliso on myös muusikko", "puolisot", vajaa=True)
 
     tulos = {"aihe": "ihmiset",
@@ -229,8 +246,37 @@ def main():
     print("kirjoitettu", ULOS, {a: len(b) for a, b in listat.items()})
 
 
-# Käsin korjattu suosio (kerroin): kärjen selvät virheet.
-KORJAUS = {}
+# Käsin korjattu suosio listoittain (mitä suomalainen keksii ensimmäisenä).
+KARKI = {
+    "kuolleet": {
+        "Freddie Mercury": 300, "John Lennon": 280, "Whitney Houston": 230, "Prince": 200, "David Bowie": 230,
+        "Amy Winehouse": 220, "George Michael": 190, "Kurt Cobain": 230, "Tina Turner": 180,
+        "Ozzy Osbourne": 180, "Vesa-Matti Loiri": 200, "Juice Leskinen": 190, "Irwin Goodman": 180,
+        "Kari Tapio": 170, "Olavi Virta": 160, "Tapio Rautavaara": 140, "Rauli Badding Somerjoki": 130,
+        "Kirka": 130, "Juha Vainio": 110, "Olli Lindholm": 120, "Topi Sorsakoski": 90, "Jean Sibelius": 90,
+        "Laila Kinnunen": 70, "Aki Sirkesalo": 70, "Pave Maijanen": 70, "Robin": 3, "Marilyn Monroe": 60,
+    },
+    "idat": {
+        "Paul McCartney": 300, "Mick Jagger": 270, "Elton John": 260, "Bob Dylan": 200, "Cher": 190,
+        "Ringo Starr": 180, "Bruce Springsteen": 170, "Katri Helena": 170, "Stevie Wonder": 140,
+        "Danny": 130, "Paula Koivuniemi": 130, "Frederik": 100,
+        "Billie Eilish": 250, "Olivia Rodrigo": 110, "Shawn Mendes": 100, "Zara Larsson": 130,
+        "Robin Packalen": 200, "Turisti": 120, "Averagekidluke": 80, "Lauri Haav": 80,
+        "Pepe Willberg": 50, "Eino Grön": 50, "Pirkka-Pekka Petelius": 30,
+    },
+    "nayttelijat": {
+        "Vesa-Matti Loiri": 220, "Samuli Edelmann": 170, "Jennifer Lopez": 220, "Elvis Presley": 250,
+        "Cher": 220, "Lady Gaga": 250, "Will Smith": 180, "Justin Timberlake": 180,
+    },
+    "yhtyelaiset": {
+        "Freddie Mercury": 340, "John Lennon": 300, "Paul McCartney": 300, "Ozzy Osbourne": 230,
+        "Phil Collins": 200, "Sting": 200, "Harry Styles": 220, "Beyoncé": 230, "Robbie Williams": 200,
+        "Tarja Turunen": 160, "Ville Valo": 150, "Lauri Ylönen": 130, "Toni Wirtanen": 120,
+        "Jonne Aaron": 90, "Olli Lindholm": 100, "Elvis Presley": 60, "Madonna": 100, "Britney Spears": 30,
+        "Katri Helena": 30, "Louis Armstrong": 40,
+    },
+    "puolisot": {},
+}
 
 if __name__ == "__main__":
     main()

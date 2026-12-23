@@ -107,8 +107,15 @@ def lisaa_lista(lid, rivit):
             continue
         nahty.add(k)
         out.append(r)
-    idt = [r["id"] for r in out]
-    assert len(idt) == len(set(idt)), lid
+    # Tunniste on 32-bittinen, joten kymmenien tuhansien rivien listassa kaksi
+    # nimeä voi saada saman. Vähemmän tunnettu saa silloin uuden.
+    idt = set()
+    for r in out:
+        n = 0
+        while r["id"] in idt:
+            n += 1
+            r["id"] = tunniste(f"{lid}:{nrm(r['nimi'])}:{n}")
+        idt.add(r["id"])
     LISTAT[lid] = out
 
 
@@ -305,13 +312,19 @@ ALBUMIT_ENINTAAN = 40
 # Keruiden käsin tarkistetut korjaukset: virheelliset kysymykset pois ja
 # kärkipään oudot vastaukset alas (lista, nimi) -> suosio.
 KERAYS_POIS = {"klassinen-ooppera-fr", "klassinen-ooppera-de", "klassinen-ooppera-uk", "klassinen-ooppera-us",
-               "klassinen-ooppera-cz", "tapahtumat-vainelamaa", "klassinen-kapellimestari-nainen", "klassinen-sav-belgialainen"}
+               "klassinen-ooppera-cz", "tapahtumat-vainelamaa", "klassinen-kapellimestari-nainen", "klassinen-sav-belgialainen",
+               # iät vanhenevat ja puolisoita ei tiedä kukaan
+               "ihmiset-yli80", "ihmiset-puoliso", "ihmiset-laulaja-yhtyeessa"}
 KERAYS_SUOSIO = {("klassinen-teokset-mozart", "Land der Berge"): 1, ("klassinen-teokset-mozart", "Land am Strome"): 1}
 for polku in sorted((DATA / "kerays").glob("*.json")):
     d = json.loads(polku.read_text())
     d["kysymykset"] = [q for q in d["kysymykset"] if q["id"] not in KERAYS_POIS]
     for lid, rivit in d["listat"].items():
         for r in rivit:
+            # Edesmennyt Robin on Esa Simonen, ei Robin Packalen.
+            if r["n"] == "Robin" and "Esa Simonen" in r.get("a", []):
+                r["n"], r["s"] = "Robin (Esa Simonen)", 8
+                r["a"] = [*r["a"], "Robin"]
             if (lid, r.get("n")) in KERAYS_SUOSIO:
                 r["s"] = KERAYS_SUOSIO[(lid, r["n"])]
     for lid, rivit in d["listat"].items():
@@ -556,7 +569,7 @@ for q in K:
 # aliaksen kaksi ensimmäistä merkkiä (the-sana pois). Pienet listat yhtenä
 # tiedostona, koska Workerin tiedostomäärä on rajattu (20 000).
 # Rivi: [alias, id, nimi, suosio, tagit].
-JAA_YLI = 1500
+JAA_YLI = 3000
 palat = 0
 jaetut = []
 for lid in sorted(kaytetyt):

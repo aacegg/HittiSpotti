@@ -1,4 +1,4 @@
-/* Harvinaisin: Krillionin tapainen musiikkipeli. Seitsemän kysymystä
+/* Levyjahti (tiedostoissa harvinainen): Krillionin tapainen musiikkipeli. Seitsemän kysymystä
  * päivässä, 25 sekuntia kysymystä kohti. Pelaaja kirjoittaa vastauksen
  * itse, ja pisteet tulevat siitä, kuinka harva muu keksii saman: yleisin
  * oikea vastaus 10 p, harvinaisin 100 p.
@@ -504,7 +504,8 @@
   /* Alkuruutu: päivämäärä, pienoishylly tasoista ja jatkonappi. */
   function piirraAlku() {
     const [v, kk, pp] = tila.pvm.split("-").map(Number);
-    $("h-alku-paiva").textContent = `Päivän levyjahti ${pp}.${kk}.`;
+    const vk = ["Sunnuntai", "Maanantai", "Tiistai", "Keskiviikko", "Torstai", "Perjantai", "Lauantai"][new Date(v, kk - 1, pp).getDay()];
+    $("h-alku-paiva").textContent = `${vk} ${pp}.${kk}.`;
     $("h-alku-hylly").innerHTML = TASOT.slice().reverse().map((x, i) => {
       const yla = i < TASOT.length - 1 ? TASOT[TASOT.length - 2 - i].min - 1 : 100;
       const selat = [22, 26, 19, 24, 21, 25, 18, 23].map((h, j) =>
@@ -513,7 +514,6 @@
     }).join("");
     const n = tila.peli.vastaukset.length;
     $("h-aloita").textContent = n ? `Jatka levyjahtia, kysymys ${n + 1}/${tila.kysymykset.length}` : "Aloita levyjahti";
-    void v;
   }
 
   // Tulos
@@ -579,7 +579,7 @@
   async function jaa() {
     const [, kk, pp] = tila.pvm.split("-").map(Number);
     const rivit = tila.peli.vastaukset.map((v) => (!v || v.ohi ? "⬛" : taso(v.pisteet).merkki));
-    const teksti = [`Harvinaisin: levyjahti ${pp}.${kk}.`, rivit.join(""), `${yhteensa()} / ${tila.kysymykset.length * 100} p`,
+    const teksti = [`Levyjahti ${pp}.${kk}.`, rivit.join(""), `${yhteensa()} / ${tila.kysymykset.length * 100} p`,
       "https://hittispotti.fi/harvinainen"].join("\n");
     if (navigator.share) { try { await navigator.share({ text: teksti }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
     try { await navigator.clipboard.writeText(teksti); $("h-jaa").textContent = "Kopioitu"; } catch { /* ei leikepöytää */ }

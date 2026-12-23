@@ -13,7 +13,7 @@ body { background: var(--bg); color: var(--text); }
 .h-t1 { --tc: var(--t1); } .h-t2 { --tc: var(--t2); } .h-t3 { --tc: var(--t3); } .h-t4 { --tc: var(--t4); } .h-t5 { --tc: var(--t5); }
 
 /* Alku */
-.h-nimi { font-family: var(--display); font-size: clamp(44px, 12vw, 64px); line-height: 1; margin: 2px 0 12px; letter-spacing: -0.02em; }
+.h-nimi { font-family: var(--display); font-size: clamp(34px, 9vw, 46px); line-height: 1; margin: 2px 0 12px; letter-spacing: -0.02em; }
 /* Alkuruutu: kortti levykaupan päällä, pienoishylly näyttää tasot. */
 body.h-alussa .s-yla { position: relative; z-index: 2; background: var(--bg); }
 #h-alku:not([hidden]) { min-height: calc(100dvh - 120px); display: grid; align-items: center; }
@@ -48,7 +48,7 @@ body.h-alussa .s-yla { position: relative; z-index: 2; background: var(--bg); }
 @media (max-width: 520px) {
   #h-alku:not([hidden]) { min-height: 0; }
   .h-alku-kortti { padding: 18px 16px 16px; margin: -8px -4px 0; }
-  .h-alku-kortti .h-nimi { font-size: 42px; margin-bottom: 8px; }
+  .h-alku-kortti .h-nimi { font-size: 34px; margin-bottom: 8px; }
   .h-alku-kortti .h-ingressi { font-size: 16px; margin-bottom: 14px; }
   .h-alku-hylly { margin-bottom: 16px; }
   .h-alku-hylly li { padding: 5px 0 3px; border-bottom-width: 4px; }

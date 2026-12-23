@@ -303,7 +303,7 @@ scripts/tee_aanet.py      katalogin jako julkaistaviin osiin
 
 `katalogi.json` ja `aanet/` ovat koneen kirjoittamia. Älä muokkaa niitä käsin: seuraava `tee_aanet.py`-ajo ylikirjoittaa ne. Kaikki muutokset tehdään `songs.json`-tiedostoon.
 
-## Harvinaisin (kehitteillä)
+## Levyjahti (kehitteillä, tiedostoissa harvinainen)
 
 Krillionin kaltainen peli musiikista: seitsemän kysymystä päivässä,
 25 sekuntia kysymystä kohti. Pelaaja kirjoittaa vastauksen itse, ja

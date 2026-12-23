@@ -1,0 +1,347 @@
+# Artisti;tyyppi(m/n/y/d);tyylit(r=rock p=pop i=iskelmä h=rap k=metalli);: Biisi vuosi[!+][e][&]
+# ! = lähes kaikki tuntevat, + = hyvin tuttu, e = englanniksi, & = duetto tai kaksi esittäjää
+Lordi;y;rk: Hard Rock Hallelujah 2006!e, Would You Love a Monsterman? 2002e, Blood Red Sandman 2004e, Devil Is a Loser 2002e
+Darude;m;: Sandstorm 1999!e, Feel the Beat 2000e
+Bomfunk MC's;y;h: Freestyler 1999!e, B-Boys & Flygirls 1999e
+Käärijä;m;hp: Cha Cha Cha 2023!, Häärijä 2023, Paidaton riehuja 2022, Autiotalossa 2022, Välikuolema 2021, Mic Mac 2020, Ruoska 2023+&, It's Crazy It's Party 2023e&
+Erika Vikman;n;p: Ich komme 2025!, Cicciolina 2020+, Syntisten pöytä 2020
+KAJ;y;p: Bara bada bastu 2025+
+Windows95man;m;p: No Rules! 2024+e
+Blind Channel;y;rk: Dark Side 2021+e, Flatline 2023e
+Saara Aalto;n;p: Monsters 2018e
+Lauri Tähkä;m;pi: Pauhaava sydän 2009+, Palavaa vettä 2011+, Polte 2011, Suojelusenkeli 2011+, Hetken tie on kevyt 2011, Morsian 2011, Tuu mun vierehen 2005
+The Rasmus;y;rp: In the Shadows 2003!e, First Day of My Life 2003+e, Guilty 2003e, Livin' in a World Without You 2008e, No Fear 2005e, Sail Away 2005e, F-F-F-Falling 2001+e, Chill 2001e, Bullet 2001e, Liquid 1998e, Jezebel 2022e
+HIM;y;rk: Join Me in Death 1999!e, Wicked Game 1996e, Right Here in My Arms 1999e, Gone with the Sin 1999e, Heartache Every Moment 2001e, The Funeral of Hearts 2003+e, Pretending 2001e, Wings of a Butterfly 2005e, Buried Alive by Love 2003e, When Love and Death Embrace 1997e, Poison Girl 1999e
+Nightwish;y;k: Nemo 2004!e, Amaranth 2007+e, Wish I Had an Angel 2004+e, Over the Hills and Far Away 2001e, Sleeping Sun 1999+e, Élan 2015e, Storytime 2011e, Bye Bye Beautiful 2007e, Ever Dream 2002e, Wishmaster 2000e, Ghost Love Score 2004e, Kuolema tekee taiteilijan 2004, Erämaan viimeinen 2007, The Phantom of the Opera 2002e, Noise 2020e
+Children of Bodom;y;k: Are You Dead Yet? 2005e, Hate Me! 2000e, Downfall 1999e, Everytime I Die 2000e
+Apocalyptica;y;k: I'm Not Jesus 2007e, Path 2000e
+Sunrise Avenue;y;pr: Fairytale Gone Bad 2006!e, Hollywood Hills 2011!e, Forever Yours 2006e, Heal Me 2006e, I Don't Dance 2011e, Lifesaver 2013e, The Whole Story 2009e, Welcome to My Life 2009e
+Poets of the Fall;y;r: Carnival of Rust 2006+e, Late Goodbye 2004e, Lift 2004e, Sleep 2005e, Daze 2014e
+Negative;y;r: The Moment of Our Love 2003e, Won't Let Go 2008e
+Lovex;y;r: Guardian Angel 2005e
+Stratovarius;y;k: Hunting High and Low 2000e, Black Diamond 1997e
+Sonata Arctica;y;k: Fullmoon 1999e, Tallulah 2001e
+The 69 Eyes;y;r: Brandon Lee 2000e, Lost Boys 2004e, Gothic Girl 1999e
+Leningrad Cowboys;y;r: Those Were the Days 1992e, These Boots 1992e, Leningrad 1989e
+Hanoi Rocks;y;r: Up Around the Bend 1984+e, Don't You Ever Leave Me 1984e, Malibu Beach Nightmare 1983e, Tragedy 1981e
+Michael Monroe;m;r: Dead, Jail or Rock 'n' Roll 1989e, Man with No Eyes 1987e
+Hurriganes;y;r: Get On 1974!e, Roadrunner 1974+e, I Will Stay 1974e, Bourbon Street 1975+e, Hot Wheels 1976e, Mister X 1974e
+Teräsbetoni;y;kr: Taivas lyö tulta 2005!, Missä miehet ratsastaa 2008+, Metallisydän 2006, Voittamaton 2005, Orjatar 2005, Vahva kuin metalli 2005
+Stam1na;y;k: Kadonneet kolme sanaa 2006, Likainen parketti 2006, Edessäni 2005
+Mokoma;y;k: Takatalvi 2004, Nujerra ihminen 2004, Kuollut, kuolleempi, kuollein 2007, Hei hei heinäkuu 2004
+Kotiteollisuus;y;k: Helvetistä itään 2003+, Rakastaa/ei rakasta 2003+, Tuonen orjat 2005, Minä olen 2003, Vieläkö soitan banjoa? 2005, Satu peikoista 2003, Kädessäni 2000, Jos sanon 2000
+Viikate;y;kr: Pohjoista viljaa 2005+, Ei ole ketään kelle soittaa 2005, Leimu 2003, Viina, terva ja hauta 2005
+Diablo;y;k: Mimic47 2006e, Icaros 2008e
+Turmion Kätilöt;y;k: Teurastaja 2004, Tirehtööri 2010, Pirun nyrkki 2005
+Timo Rautiainen & Trio Niskalaukaus;y;k: Rajaportti 2000, Surupuku 2001, Lumessakahlaajat 2000, Nyt on mies! 1999
+Amorphis;y;k: House of Sleep 2006e, Silver Bride 2009e, My Kantele 1996e
+Haloo Helsinki!;y;pr: Beibi 2014!, Vapaus käteen jää 2011!, Huuda 2013+, Kiitos ei ole kirosana 2014!, Pulp Fiction 2017!, Maailman toisella puolen 2011+, Rakas 2017, Hulluuden Highway 2017+, Maailma on tehty meitä varten 2013!, Joka päivä ja joka ikinen yö 2020, Kuussa tuulee 2011, Jos mun pokka pettää 2013!, Hetki on kaunis 2013, Reiviluola 2019!, Texas 2017, Unelmia ja toimistohommia 2020, Älä pyydä mitään 2019+, Lady Domina 2020, Foliohattukauppa 2017, Haloo Helsinki! 2008, Tuntematon 2017
+PMMP;y;pr: Rusketusraidat 2003!, Matkalaulu 2006!, Joku raja 2006+, Kesäkaverit 2003+, Oo siellä jossain mun 2006+, Päiväkoti 2005, Pikkuveli 2005+, Viimeinen valitusvirsi 2009+, Lautturi 2009!, Kohkausrock 2006, Tytöt 2009, Heliumpallo 2012, Rakkaalleni 2012+, Jeesus ei tule oletko valmis 2009, Joutsenet 2009, Tulva 2012, Olkaa yksin ja juoskaa karkuun 2005, Koko show 2012, Niina 2003
+Egotrippi;y;p: Matkustaja 2003!, Älä koskaan ikinä 2003+, Mestaripiirros 2006+, Koivuniemen herra 2003+, Asfaltti polttaa 2005, Vilpitön hymy 2008, Pilvien alla 2015, Matkamies maan 2008, Uusi Aleksandria 2002, Vielä koittaa uusi aika 2006, Moni ei tahdo 2000
+Happoradio;y;pr: Hirsipuu 2006+, Pois kalpeat kädet 2008+, Che Guevara 2008!, Puhu äänellä jonka kuulen 2008!, Ahmat tulevat 2010, Olette kauniita 2005, Elefantti 2010, Tavallinen nainen 2006, Linnusta sammakoksi 2006, Maailma on yksinäisen 2006, Unelmia ja toimistohommia 2010
+Don Huonot;y;r: Hyvää yötä ja huomenta 1997!, Riidankylväjä 1997+, Suojelusenkeli 1997, Seireeni 1996+, Pyhimys 1997, Kerjäläisen valtakunta 1998, Lasisuudelma 1998, Tule sellaisena kuin olet 1997, Mannerheimintie 1998
+Apulanta;y;r: Mitä kuuluu 1997!, Anna mulle piiskaa 1997!, Teit meistä kauniin 1999!, Hallaa 2001+, Pahempi toistaan 2005+, Koneeseen kadonnut 2003+, Viivakoodit 2000+, Maanantai 1998, Mato 1997, Käännä se pois 2000+, Reunalla 2001, Armo 2005+, Vauriot 2007+, Zombeja! 2009, Ravistettava ennen käyttöä 2012, Jumala 2003, Odotus 2001, Liikaa 1998, Mitä vaan 1996, Tuttu temppu 1997, Aivan sama 2001, Valot pimeyksien reunoilla 2015, Poistui elävien kirjoista 2012, Teetkö sen uudestaan 1997, Pala siitä 2007, Jos sä pelkäät 2005, Torremolinos 1996, Kaatuneiden kirjat 2002
+Kolmas Nainen;y;pr: Tästä asti aikaa 1992!, Valehtelisin jos väittäisin 1992+, Elämän tarkoitus 1994+, Oi äiti 1990+, Matkalla Alabamaan 1987+, Hyvää ja kaunista 1994+, Kaikki muuttuu 1994, Paha minut iski 1990, Lapsuuden sankarille 1992, Onnellinen perhe 1994, Äiti pojastaan pappia toivoi 1990, Maksettu on 1992
+Neljä Ruusua;y;pr: Juppihippipunkkari 1989!, Sun täytyy 1995+, Popmuseo 1995+, Elän vain kerran 1995+, Uusi aika 1995, Hän tanssi kanssa enkeleiden 1997+, Luotsivene 1992, Poikkeava 1998, Nuku pommiin kanssani 1993, Hymypoika 1995, Kiiltää 1992, Tulta 2001
+Zen Café;y;pr: Todella kaunis 2001!, Piha ilman sadettajaa 2003!, Harri 2002+, Rakastele mua 2002+, Mies jonka ympäriltä tuolit viedään 1999+, Tapaturmainen fantastica 2003, Aamuisin 2002+, Eipä tiennyt tyttö 2005+, Talo 2002, Ihminen 1999, Ei koira muttei mieskään 2002, Todistaja 2001
+Ultra Bra;y;p: Sinä lähdit pois 1998!, Ken Saro-Wiwa on kuollut 1996+, Minä suojelen sinua kaikelta 1997!, Jäätelöauto 1997+, Kahdeksanvuotiaana 1999+, Tyttöjen välisestä ystävyydestä 1999+, Savanni nukahtaa 1997+, Moskova 1997, Haluaisin kai viipyä 2001, Lähetystyö 1996, Helsinki-Vantaa 1999, Ilmiöitä 1998, Vesireittejä 1999, Heikko valo 2000
+Eppu Normaali;y;r: Vuonna '85 1985!, Murheellisten laulujen maa 1982!, Kitara, taivas ja tähdet 1985!, Tahroja paperilla 1986!, Voi kuinka me sinua kaivataan 1984+, Tuhansien murheellisten laulujen maa 1985, Joka päivä ja joka ikinen yö 1985!, Baarikärpänen 1984+, Hipit rautaa 1986, Njet njet 1980+, Poliisi pamputtaa taas 1978!, Suomi-ilmiö 1980, Akun tehdas 1980+, Puhtoinen lähiöni 1980+, Näin kulutan aikaa 1984+, Puhtaat purjeet 1994, Balladi kaunottaresta 1990, Rääväsuita ei haluta Suomeen 1978, Jee jee 1979, Urheiluhullu 1986+, Rakkaus on pesti hulluuteen 1988, Lensin matalalla 1990, Kun olet poissa 1993!, Pimeyden tango 1984, Taivaassa perseet tervataan 1988+, Vihreän joen rannalla 1988+, Linnunradan laidalla 1988, Afrikka, sarvikuonojen maa 1986+, Suolaista sadetta 1986, Sankariteko 1984, Tuhat vuotta sitten 1984, Aivokuume 1982, Kun minä kuolen 1986
+Popeda;y;r: Matkalla Alabamaan 1983+, Kuuma kesä 1987!, Kersantti Karoliina 1985!, Pitkä kuuma kesä 1988, Pakko päästä pois 1985, Kaasua komisario Peppone 1984, Lihaa ja perunaa 1994+, Tahdotko mut tosiaan 1989+, Onnellinen mies 1994, Kakskytä centtiä 1994, Ukkometso 1991+, Elämä janottaa 2005, Repe ja Lissu 1984, Nyt mulle riittää 1985, Punaista ja makeaa 1986, Huilut suorina 1987, Delhin yöt 1983, Vaadimme metallia 1987, Joo joo mä rakastan sua 1989
+Yö;y;ri: Joutsenlaulu 1983!, Likaiset legendat 1985!, Rakkaus on lumivalkoinen 2003!, Ihmisen poika 2007!, Tie sydämeeni 2004+, Särkyvää 1985+, Varietee 1983+, Loisto 2010, Angelique 1985, Särkyneiden sydänten katu 1992, Kuin lensimme kerran 1985, Hän tanssi kanssa enkeleiden 1995, Tia-Maria 1984+, Vie mut minne vaan 1995, Dirlandaa 1985, Tuuliset tienoot 1984
+Dingo;y;pr: Autiotalo 1984!, Levoton tuhkimo 1984!, Sinä ja minä 1984!, Nahkatakkinen tyttö 1985!, Kerjäläisten valtakunta 1985!, Nimeni on Dingo 1984+, Juhannustanssit 1985+, Pyhä Klaana 1985, Valentino 1985, Hämähäkkimies 1984, Kirjoitan 1984+
+Leevi and the Leavings;y;pr: Pohjois-Karjala 1988!, Teuvo, maanteiden kuningas 1989!, Tuhannen markan seteli 1986, Rin Tin Tin 1989!, Amalia 1988+, Rakkauden työkalut 1988, Unelmia ja toimistohommia 1990!, Mitä kuuluu, Marja-Leena? 1978!, Sopivasti lihava 1993, Vasara ja nauloja 1987, Kyllikki 1986!, Laura Jenna Ellinoora Alexandra Camilla Jurvanen 1993!, En tahdo sinua enää 1988+, Poika nimeltä Päivi 1985!, Jyrki Boy 1993+, Itkisitkö onnesta 1991, Koko talvi kesämökillä 1991, Raparperitaivas 1991, Keskiviikko 2003, Onnelliset 1995+, Matkamuisto 1988, Turkmenialainen tyttöystävä 1995, Tuhat yötä 1985, Marjo-Riitta 1981, Poikkeus sääntöön 1998
+Juice Leskinen;m;r: Viidestoista yö 1980!, Syksyn sävel 1976!, Marilyn 1974+, Kaksoiselämää 1981+, Musta aurinko nousee 1988!, Marja-Leena 1973, Jeesuksen syntymä 1974+, Bluesia Pieksämäen asemalla 1978!, Eesti (on my mind) 1978+, Rakkauden ammattilainen 1980!, Ei elämästä selviä hengissä 1984!, Juankoski Here I Come 1974!, Heinolassa jyrää 1974, Pyhää savua 1983, Norjalainen villapaita 1987!, Kuopio tanssii ja soi 1983, Mies joka rakasti itseään 1984, Per Vers, runoilija 1980!, Myrkytyksen oireet 1984, Luonas kai olla saan 1976, Sika 1992!, Kauppaopiston naiset 1978+, Kun Suomi putos puusta 1973, Dokumentti 1983, Siniristiloppumme 1976, Lauta kuutisen pitkä 1974, En tahdo tehdä lasta 1973, Lepo soi ja lepo jytää 1976
+J. Karjalainen;m;r: Ankkurinappi 1990!, Telepatiaa 1991!, Hän 1991!, Mennyt mies 2013!, Missä se Väinö on? 1999!, Kolme cowboyta 1986!, Villejä lupiineja 1991!, Doris 1981!, Sinisiä rappuja ja punaisia hintalappuja 1984, Stockholm-Helsinki 2018, Sinulle, Sofia 2018, Tule minun luo 1990+, Sankarit 1994!, Marjaniemessä 1994, Väsyneet sankarit 1994, Me tarvitaan toisiamme 1996, Kun mies on mies ja nainen nainen 1996+, On kaikki niin kuin ennen 1998, Meripihkahuone 2013, Reppurin laulut 1992, Hän sanoo Joo-o 1998, Ooh, mä meen niin sekaisin 1996!, Kipinän hetki 1998
+Hassisen Kone;y;r: Rappiolla 1980!, Oikeus on voittanut taas 1980, Muoviruusuja omenapuissa 1980+, Tällä tiellä 1980+, Jurot nuorisojulkkikset 1981+, Harsoinen teräs 1982, Levottomat jalat 1982!, Rock-ehtoo hellaassa 1980, Viimeinen valssi 1982, Reippaina käymme rekkain alle 1980
+Sielun Veljet;y;r: Peltirumpu 1985!, On mulla unelma 1987!, Rakkaudesta 1986+, Aina nälkä 1986, Hei soturit 1984, Karjalan kunnailla 1983, Emil Zatopek 1983, Lammassusi 1986
+Ismo Alanko;m;r: Taiteilijaelämää 1995!, Kun Suomi putos puusta 1990!, Don Quijote 1990, Pornoa ja spektaakkeleita 1993, Kriisistä kriisiin 1998, Julkinen eläin 2000, Kuusilmä 1993
+CMX;y;r: Ruoste 1995!, Kultanaamio 1995+, Pelasta maailma 1996+, Ainomieli 1995!, Elokuun kruunu 1998+, Kappaleina 1997, Tähdet sylissään 1996, Vallat ja väet 1997, Jatkuu niinkuin sade 1998+, Melankolia 2003+, Minne paha haudattiin 2003, Pohjoista leveyttä 2000, Uusi ihmiskunta 2005, Linnunhammas 2010
+Miljoonasade;y;pr: Marraskuu 1987!, Olkinainen 1988!, Lapsuuden sankarille 1992!, Hyvää yötä Bangkok 1988, Rakastuin mä looseriin 1991!, 506 ikkunaa 1986, Lentolaivat 1986, Sumuisten vuorten taa 1986
+Hector;m;r: Lumi teki enkelin eteiseen 1973!, Olen nielaissut kuun 1973+, Mandoliinimies 1974!, Lapsuuden loppu 1975, Yhtenä iltana 1990!, Hanko 1975, Asfalttiprinssi 1976, Jos sä tahdot niin 1985, Juodaan viinaa 1972!, Jäähyväiset aseille 1980, Kissojen yö 1974, Tuulisina öinä 1976, Herra Mirandos 1973, Palkkasoturi 1966+, Kuinka voit väittää 1966, Ei selityksiä 1985, Eurooppa 1980
+Pelle Miljoona;m;r: Moottoritie on kuuma 1980!, Tahdon rakastella sinua 1980!, Olen kaunis 1978, Juokse villi lapsi 1979, Mulla menee lujaa 1978, Lanka palaa 1981, Pelko ja viha 1979, Väkivaltaa ja päihdeongelma 1978
+Tuomari Nurmio;m;r: Valo yössä 1979+, Tonnin stiflat 1980+, Oi mutsi mutsi 1980+, Lasten mehuhetki 1980, Huda huda 1980, Kurja matkamies maan 1979+, Ramona 1982
+Dave Lindholm;m;r: Pieni ja hento ote 1984!, Annan kitaran laulaa vaan 1972+, Vanha & uusi romanssi 1972, Sataa & paistaa 1983, Jos lähdet pois 1984
+Maarit;n;p: Jäätelökesä 1978!, Lainaa vain 1979+, Laakson lilja 1978+
+Pave Maijanen;m;pr: Jano 1983!, Lähtisitkö 1979!&, Elämän nälkä 1983!, Ikävä 1984!, Tule niin kuin oot 1986, Pidä huolta 1983!
+Rauli Badding Somerjoki;m;ri: Fiilaten ja höyläten 1973!, Paratiisi 1973!, Bensaa suonissa 1973!, Tähdet, tähdet 1985!, Valot 1982!, Ikkunaprinsessa 1983!, Laivat 1983!, Näin käy rock & roll 1971+, Syyspihlajan alla 1977, Täydellinen on uskoni 1982, Ja rokki soi 1975, Kuihtuu kesäinen maa 1971
+Agents;y;ri: Aamu toi, ilta vei 1992, Tähdet, tähdet 1983, Surun pyyhit silmistäni 1995
+Topi Sorsakoski;m;i: Olet kaikki 1987, Kaksi kitaraa 1986+, Surujen kitara 1986+, Hurmio 1985, Aja hiljaa isi 1987
+Jukka Kuoppamäki;m;i: Sininen ja valkoinen 1972!, Kultaa hiuksissa 1973!, Valkoiset lumpeenkukat 1970, Pieni mies 1970
+Kirka;m;ir: Varrella virran 1972!, Hengaillaan 1983!, Surun pyyhit silmistäni 1988!, Leijat 1967!, Hetki lyö 1967!, Anna käsi 1981, Tänään aion elää 1983, Sadan vuoden päästä 1985, Hei, me rokataan 1984, Daa-da daa-da 1983
+Danny;m;i: Kesäkatu 1966!, Seitsemän kertaa seitsemän 1968!, Tuuliviiri 1978, Vähän ennen kyyneleitä 1967+, Maantieltä taloon 1977, Kuusamo 1976!, Kauan 1966, Tahdon olla sulle hellä 1978!&, Kesän lapsi 1967!, Tuulensuojaan 1968
+Armi & Danny;d;i: Tahdon olla sulle hellä 1978!&, I Wanna Love You Tender 1978e&
+Katri Helena;n;i: Puhelinlangat laulaa 1964!, Katson sineen taivaan 1979!, Syysunelma 1975!, Vasten auringon siltaa 1976!, Anna mulle tähtitaivas 1992!, Joulumaa 1986!, Lintu ja lapsi 1977!, Kai laulaa saan 1983, Ei kauniimpaa 1964, Paikka auringossa 1973, Minne tuuli kuljettaa 1980, Vien sut kotiin 2008, Nyt on aika 1976, Joku joka rakastaa 1977+, Poikien kuvat 1965
+Paula Koivuniemi;n;i: Aikuinen nainen 1982!, Kuuleeko yö 1983!, Sua kohti herään 1987, Lady Sunshine ja Mister Moon 1986&, Perhonen 1966!, Tummat silmät, ruskea tukka 1975!, Luotan sydämen ääneen 1983+, Se kesäni mun 1987, Rakkaustarina 1987+, Aamuun on hetki aikaa 1982, Kotka 1990, Haavoitettu enkeli 1994, Mikä nainen on 2000
+Arja Koriseva;n;i: Kuningaskobra 1990!, Enkelin silmin 1990!, Me kaksi vain 1990, Kun joulupukki suukon sai 1990
+Laura Voutilainen;n;pi: Muuttanut oon maailmaa 1994, Kerran 1993!, Addicted to You 2002e, Särkyneen sydämen tango 1993, Miksi 2004, Palava sydän 2004, Tarviin vielä yhden yön aikaa 1996, Lasienkelit 1994
+Anna Eriksson;n;pi: Kun katsoit minuun 1997!, Kaikista kasvoista 2000!, Kaikista kaunein 1997, Oot voimani mun 2003, Mitä tänne jää 2008, Juliet, Juliet 2003, Leonard Cohen 2010, Ihmisten edessä 2008, Todistajan 1999
+Jari Sillanpää;m;ip: Satulinna 1996!, Bum bum bum 1996!, Takes 2 to Tango 2004e, Liljankukka 1996, Malagueña 1998, Sinä ansaitset kultaa 2014!, Paratiisin puu 1998, Valkeaa unelmaa 1998, Maa on niin kaunis 1998, Miljoona ruusua 1998
+Kari Tapio;m;i: Olen suomalainen 1983!, Juna kulkee 1976!, Myrskyn jälkeen 1989!, Paalupaikka 2007!, Laula kanssain 1976+, Viisitoista kesää 1977!, Kuin taivaisiin 1995!, En pyydä koskaan anteeksi 2001, Kaipuu 1977+, Nyt kun oot mun 2006, Suo anteeksi nuo kyyneleet 1986, Rekkakuski 1976, Tie sun luoksesi 1998, Meren kaipuu 1972
+Matti ja Teppo;d;i: Mä joka päivä töitä teen 1973!, Et tahdo tietää 1974, Näitä polkuja tallaan 1984!, Kaiken takana on nainen 1977!, Pettävällä jäällä 1979!, Kissankellot 1973, Tästä talosta 1983, Yksi päivä suruaikaa 1979
+Tapani Kansa;m;i: Delilah 1968!, R-A-K-A-S 1971!, Kalliolle kukkulalle 1967, Juokse sinä humma 1968, Eläköön elämä 1986!, En päivääkään vaihtaisi pois 1971+, Jääkukkia 1977, Paradise 1982
+Juha Vainio;m;i: Albatrossi 1981!, Vanhojapoikia viiksekkäitä 1982!, Kaunissaari 1983!, Matkarakastaja 1971+, Käyn ahon laitaa 1975!, Sellaista elämä on 1977, Kun mun kundit hautaa mut 1973, Mä uskon huomispäivään 1975, Kotkan poikii ilman siipii 1965+, Vanha salakuljettaja Laitinen 1980+, Paha noita-akka 1968, Aikamies poikanen 1978, Jos vain yhden päivän sais elää 1975
+Irwin Goodman;m;i: Ei tippa tapa 1966!, Työmiehen lauantai 1965!, Haistakaa paska koko valtiovalta 1976!, Rentun ruusu 1988!, St. Pauli ja Reeperbahn 1970!, Vain elämää 1988!, Ryysyranta 1965!, Las Palmas 1971!, Poing poing poing 1971!, Marja-Leena 1977, Kirjolohi 1970, Juhannuskeikka 1971, Viinamäen mies 1987!, Hurraa, me vedetään taas 1978, Keinu kanssani 1971, En kerro kuinka jouduin naimisiin 1966, Maailma on kaunis 1970, Manteli 1970, Tyttäreni sulhaset 1968, Inkeri-Orvokki 1971, Kolmatta linjaa takaisin 1970, Häirikkö 1975, Lonkalta 1972
+Frederik;m;i: Volga 1979!, Tsingis Khan 1979!, Kung Fu taistelee 1974!, Harva meistä on rautaa 1977!, Titanic 1981!, Sheikki Ali Hassan 1979!, Ramaya 1977!, Jos jotain yrittää 1974, Linda Linda 1970, Kapteeni 1982, Helga neiti 1978, Olen sekaisin 1978, Voitto on aina voitto 1978, Mandarina 1982
+Markku Aro;m;i: Jestas sentään 1971!, Käymme yhdessä ain 1972!, Oo - mikä nainen 1971!, Anna kaikkien kukkien kukkia 1973+, Etsin kunnes löydän sun 1971+, Mun suothan tulla vierees sun 1970, Tie uuteen päivään 1971
+Fredi;m;i: Kolmatta linjaa takaisin 1970!, Pump-pump 1976!, Jätkä 1968!, Kolme kitaraa 1973, Avaa sydämesi mulle 1976, Rakkauden sinfonia 1977, Varjoon jäänyt 1967, Puhu hiljaa rakkaudesta 1972
+Reijo Taipale;m;i: Satumaa 1962!, Yön kuningatar 1964!, Ruusu on punainen 1962!, Rakkauden satama 1978, Virran rannalla 1975, Unohtumaton ilta 1962, Muista minua 1963, Vanhan myllyn taru 1970
+Olavi Virta;m;i: Hopeinen kuu 1960!, Täysikuu 1953!, Tulisuudelma 1953, Sinitaivas 1957, Punatukkaiselle tytölleni 1954!, Hurmio 1954, La Cumparsita 1951, Poika varjoiselta kujalta 1961!, Ennen kuolemaa 1950, Mustasukkaisuutta 1956
+Tapio Rautavaara;m;i: Reissumies ja kissa 1951!, Isoisän olkihattu 1951!, Kulkuri ja joutsen 1950!, Juokse sinä humma 1953!, Rosvo-Roope 1949, Päivänsäde ja menninkäinen 1949!, Korttipakka 1963+, Tuopin jäljet 1963+, Anttilan keväthuumaus 1965, Kun mun kultani tulisi 1951, Lapin jenkka 1952!, Vain merimies voi tietää 1958, Sininen uni 1952!, Yölinjalla 1962
+Eino Grön;m;i: Sellaista elämä on 1962, Seinillä on korvat 1970, Merimies, kotimaasi on meri 1961, Sä kuulut päivään jokaiseen 1967!, Rannalla 1965+, Kotkan ruusu 1964
+Laila Kinnunen;n;i: Valoa ikkunassa 1961+, Lazzarella 1957, Tiikerihai 1961, Mandschurian beat 1964, Idän ja lännen tiet 1957, Pojat 1962, Muistojen bulevardi 1961
+Annikki Tähti;n;i: Muistatko Monrepos'n 1955!, Balladi Olavinlinnasta 1956, Kuningaskobra 1957
+Brita Koivunen;n;i: Suklaasydän 1956!, Sävel rakkauden 1956, Mamma, tuo mies tahtoo 1957
+Marion Rung;n;i: Tipi-tii 1962!, Tom Tom Tom 1973!e, El bimbo 1975!, Hyvännäköinen 1980+, Vannon sen 1973, Lemmenleikit 1965, Rakkaus on hellyyttä 1980, Shalom 1967, Uno, uno, uno 1979+
+Päivi Paunu;n;i: Oi niitä aikoja 1969!, Muistathan 1972+&, Uskon päivään kauniimpaan 1970
+Carola;n;i: Rakkauden jälkeen 1966, Penkki, puu ja puistotie 1965!, Hunajainen 1965, Kielletyt leikit 1962!, The Flame 1968e
+Ann Christine;n;i: Keinu kanssani 1969!, Metsän tuoksu 1970
+Lea Laven;n;i: Tänään tunnen voivani 1971, Ei oo, ei tuu 1976!, Mielenrauhaa 1974, Se oot sinä 1975
+Seija Simola;n;i: Tunteet 1970!, Anna rakkaudelle tilaisuus 1978, Rakkaustarina 1971
+Vicky Rosti;n;ip: Kun Chicago kuoli 1974!, Menolippu 1974!, Tuolta saapuu Charlie Brown 1975!, Sata salamaa 1987!, Oon voimissain 1992, Näinkö aina meille täällä käy 1975, Jolene 1974
+Mona Carita;n;ip: Soita mulle 1979!, Mikä fiilis 1981!, Mari 1982, Niin kaunis on hiljaisuus 1980
+Riki Sorsa;m;ip: Reggae OK 1981!, Haaveissa vainko oot mun 1985!, Silmät tummat kuin yö 1995!, Muistan sua Elaine 1992+, Kanssas tahtoisin olla 1993
+Meiju Suvas;n;ip: Pure mua 1987!, Tahdon sut 1983!, Viimeisen kerran 1989+, Aikaa 1984, Hyvä niin 1990
+Kikka;n;p: Mä haluun viihdyttää 1989!, Sukkula Venukseen 1989!, Apinamies 1990!, Tartu tiukasti hanuriin 1991!, Parhaat puoleni 1990, Heartbreaker 1989, Ookoo, beibi 1990
+Kake Randelin;m;i: Kun ikkunaan koputtaa yö 1981, Kielletyt leikit 1981!
+Finntrio;y;i: Köyhä laulaja 1964, Perjantai 1964
+Pepe Willberg;m;ip: Aamu 1969!, Elämältä kaiken sain 1970!, Rööperiin 1980!, Kivinen tie 1970, Saat miehen kyyneliin 1969, Sinut siinä nään 1977
+Muska;n;pr: Kirjoita postikorttiin 1971!, Krokotiilirock 1973, Minä ja hän 1971
+Freeman;m;p: Ajetaan tandemilla 1976!, Osuuskaupan Jane 1976!, Kakskytäviis 1978
+Jussi & The Boys;y;r: Metsämökin tonttu 1974, Rööperiin 1980
+Vesa-Matti Loiri;m;i: Naurava kulkuri 1977!, Lapin kesä 1978!, Saavuthan Kaanaan maahan 1970, Nocturne 1978!, Vielä on kesää jäljellä 1988!, Hyvää puuta 1994!, Lapin äidin kehtolaulu 2003, Tuuli tuo, tuuli vie 1971!, Väliaikainen 2006!, Täällä Pohjantähden alla 1988, Eino Leino 1978, Elegia 1980, Sydämeeni joulun teen 1988!
+Mikko Alatalo;m;i: Maalaispoika oon 1981!, Vicky Lee 1974+, Rokkilaulaja 1974, Ihmisen ikävä toisen luo 1983!, Känkkäränkkä 1981!, Jarrumiehet 1981, Ei tehdä tästä numeroo 1986, Ikuinen vappu 1978, Hasardi 1977
+Jope Ruonansuu;m;i: Enkeleitä onko heitä 2001!, Lentävä kalakukko 1999, Pitääkö olla huolissaan 2009, Veikko Nieminen 2003!, Jos olet pullea 2002, Banaanilaiva 2001, Sekaisin 2002, Taksikuski 2005
+Esa Pakarinen;m;i: Lentävä kalakukko 1953!, Säkkijärven polkka 1955, Rovaniemen markkinoilla 1951!
+Viljo Vesterinen;m;: Säkkijärven polkka 1939!, Metsäkukkia 1930!
+Severi Suhonen;m;i: Hummani hei 1992
+Kai Hyttinen;m;i: Dirlanda 1973!, Kun olet nuori 1971, Älä mene pois 1973
+Ossi Runne;m;: Letkis 1963!
+Yari;m;p: Rakkauslaulu 1995, Fantasiaa 1994
+Tauski;m;ip: Sinä vain 1998!, Sinun vuorosi loistaa 1995!, Pettää lupauksensa 1996, Aamun kuiskaus 1994
+Mamba;y;pi: Vielä on kesää jäljellä 1990!, Lauantaiyö 1990!, Mitä yhdestä särkyneestä sydämestä 1989!, Meidän vuosisata 1998, Kohti aurinkoa 1986
+Solistiyhtye Suomi;y;i: Rakkaudella merkityt 1996!, Ei tunteita tehdä voi 1994
+Taikapeili;y;pi: Jos sulla on toinen 1994!, Suuri salaisuus 1996!, Se on rakkautta 1994+
+Aikakone;y;p: Odota 1995!, Alla vaahterapuun 1996!, Tahdon 1995+, Keltainen 1996+, Aikavyöhyke 1995, Matka maailman ympäri 1996, Tuulikello 1996
+Movetron;y;p: Romeo ja Julia 1995!, Alla koivupuun 1997!, Kuutamolla 1996+, Erittäin hyvä (ellei täydellinen) 1998!, Tyttöni mun 1995, Cupido 1996
+Nylon Beat;d;p: Satasen laina 1996!, Rakastuin mä looseriin 1996!, Seksi vie ja taksi tuo 1997!, Viimeinen 1998!, Teflon Love 1997!, Kuumaa laavaa 1998, Syytön 1999!, Anna mulle 1997, Like a Fool 1998e, Liha on heikko 2000, Yhtenä iltana 2001, Umm Ah Ah 1996
+XL5;y;p: Romeo 1997!, Tuulet puhaltaa 1997
+Tiktak;y;pr: Lopeta 1999!, Heilutaan 2002!, Kyyneleet 2005!, Hetken tie on kevyt 2003!, Sinä päivänä 2001, Sankaritar 2001, Myrskyn edellä 2005, Missä oot? 2002, Mutsi 1999
+Tehosekoitin;y;r: C'mon baby yeah 1998!, Maailma on sun 1999!, Hetken tie on kevyt 1999!, Pillitä Elli pillitä 1998, Kaikki nuoret tyypit 2000!, Asfaltti polttaa 1999!, Hetkonen hetkonen 1997, Valoa päin 1999, Rakkauden työkalut 2001, Syntynyt köyhänä 1998
+Ne Luumäet;y;r: Onnellinen perhe 1990!, Musta pekka 1993, Saa jäädä 1993
+Klamydia;y;r: Pilke silmäkulmassa 1995!, Pohjanmaalla 1994, Ookko nä, ookko nä 1994, Perseeseen 1998, Suomi on sun 1991, Huipulla tuulee 1997, Seksi ja väkivalta 1996
+Eläkeläiset;y;i: Humppakäräjät 1994, Humppaleka 1999, Je t'aime... moi non plus 1997, Vägisin humpalle 1996
+Raptori;y;h: Oi beibi 1990!, Hiphop-musiikkia 1990!, Debi Gibson 1990, Tuhansien Raptorien maa 1991
+Pääkköset;y;h: Kuka tekis Pääkkösistä sellasen levyn 1989
+Nikke T;m;h: Jos haluat saada on pakko antaa 1990!
+Petri Nygård;m;h: Selvä päivä 2010!, Vitun suomirokkii 1999!, Märkää 2011!, Huora 2004, Sarvet esiin 2011
+Fintelligens;d;h: Voittamaton 2000!, Kellä kulta sillä onni 2008!, Kaikki peliin 2004!, Mikään ei muutu 2010+, Stockholm-Helsinki 2002, Sori 2005, Heruuks? 2001!, Kaikki peliin 2002, Pää pystyyn 2005
+Elastinen;m;h: Eteen ja ylös 2013!, Oota mua 2015!, Anna soida 2008!, Supervoimii 2015!, Epäröimättä hetkeekään 2016, Heräsin vielä kerran 2015&, Lempo 2017, Joka päivä koko päivä 2015, Ekaa kertaa 2016
+Cheek;m;h: Timantit on ikuisia 2013!, Jippikayjei 2012!&, Sokka irti 2013!, Liekeissä 2009!, Anna mä meen 2013!, Syypää sun hymyyn 2012!&, Avaimet mun kiesiin 2004!, Jossu 2009!&, Orjantappuroita 2009, Keinu 2018!, Äärirajoille 2014!, Alpha Omega 2015!, Kyyneleet 2012, Fresh! 2013!, Chekkonen 2013, Enkelit 2018!, Parempi mies 2013, Sillat 2015!&, Tuu mun maailmaan 2004, Huominen on huomenna 2012, Rakkaus on lumivalkoinen 2015, Sä huudat 2015, 0-0 2015, Vihollinen 2015, Valot sammuu 2018, Flexaa 2015!, Euforia 2018
+JVG;d;h: Häissä 2011!&, Ikuinen vappu 2017!, Tarkenee 2014!, Karjala takaisin 2011!, Kran Turismo 2012!, Hehkuu 2016!, Voitolla yöhön 2012!, Huominen on huomenna 2014!&, Paluu tulevaisuuteen 2016!&, Popkorni 2017!&, Rallikansa 2019!, Frisbee 2019, Verkkareis ja loaffereis 2014!, Hombre 2018, Tuulisii 2015!, Mist sä tuut? 2011!, Amatimies 2021!, Nettiin 2016, Reenaa 2011, Kaija Koo 2014, Kyläbaari 2024, Tupla-espresso 2016, Dii dii dii 2014
+Gettomasa;m;h: Silmät 2018, Jatkoille 2017, BLONDINA 2021!, 500 hevosta 2015, Romeo & Julia 2021, Kerosiini 2018, Ilmaa 2020, Kelaa sitä 2019
+Mikael Gabriel;m;h: Hengitä 2013, Syntynyt lähtemään 2016!, Mun maailma 2014, Pohjosen poika 2014, 24h 2015!, Loco 2015, Voulez-vous 2017, Älä pelkää elämää 2020&, Mimmit fiilaa 2012, Mustang 2013, Kipee 2012
+Uniikki;m;h: Pää pilvis 2013!, Vastustamaton 2013&, Mä meen 2012, Suolaista ja makeaa 2011, Raaka peli 2014
+Brädi;m;h: Särkyny peili 2010, Lätkäjätkä-Ville 2010!, Ei pullaa 2006
+Gasellit;y;h: Tälläsenä yönä 2014!, Shiinaa 2014, Ei mitään ongelmaa 2012!, Elokuun viimeinen 2017
+Teflon Brothers;y;h: Pämppää 2015!, Maradona (kesä '86) 2014!, Seksikkäin jäbä 2015, Hubba Bubba 2017&, I Love You 2021&, Ihanan kamala 2021&, Kesäfiilistelyy 2013, Juiciest 2018, Lähiöunelmii 2015!&, Juicy 2021
+Pyhimys;m;h: Kynnet, kynnet 2018!&, Jättiläinen 2018!&, Papat ja papatit 2018, Olisitko sittenkin halunnut palaa 2019, Tapa poika 2018
+Kasmir;m;p: Vadelmavene 2014!, Amen 2015!, Tequila 2014, Lento 2015, Rocky 2015
+Mariska;n;hp: Suloinen myrkynkeittäjä 2002!, Ihana mies 2002, Kukkurukuu 2010, Matkalla kotiin 2004
+Redrama;m;h: Street Music 2005e, Clouds 2014e&
+Tippa-T;m;h: Hehkuu 2013
+Ruudolf;m;h: Mammat riivaa 2009, Jesse rebel 2010, Sun luo 2010, Tulin, näin ja sekosin 2010
+Asa;m;h: Punainen tiili 2001!, Hyökyaalto 2005!, Leijonaa mä metsästän 2005, Loppuun asti 2010
+Avain;m;h: Punainen tiili 2001!, Hyökyaalto 2001!
+Pikku G;m;h: Romeo ja Julia 2003!, Me ei olla enää me 2003!, Räjähdysvaara 2003!, Shala lala 2003!, Kuuluuko? 2003, 100% 2004
+Tasis;m;h: Huominen on huomenna 2011
+Steen1;m;h: Varasta pomolta 2005
+Ezkimo;m;h: Marilyn 2001, Sinun 2004
+Kapasiteettiyksikkö;y;h: Susijengi 2005!, Mitä sul on mielessä 2004, Seis 2008, Siivet selkään 2006
+Kwan;y;hp: Padam 2001+e, Chillin' at the Grotto 2002e, Decadence of the Heart 2004e
+Antti Tuisku;m;p: Peto on irti 2015!, En kommentoi 2015!, Keinutaan 2015!&, Hyökyaalto 2010!, Blaablaa 2015!, Sata kesää, tuhat yötä 2019!&, Rahan takii 2017!, Hanuri 2017!, Mun koti ei oo täällä 2015!, Juntti 2008!, Hyppää kyytiin 2012, Ei aikuistuta 2009, En halunnut tietää 2004!, Tyhjä huone 2005, Kaunis kaaos 2014, Party (papiidipaadi) 2017!, Ota tai jätä 2008!, Valittu kansa 2020!, Mä hiihdän 2015!&, Treenaa 2020, Pyydä vain 2004!
+Hanna Pakarinen;n;p: Love's Run Over Me 2004!e, Leave Me Alone 2007!e, Fearless 2004e, Tee mulle niin 2009, Rakkaus päällemme sataa 2011, Shout It Out Loud 2010e, Lautalla 2009
+Jenni Vartiainen;n;p: Missä muruseni on 2010!, Ihmisten edessä 2007!, En haluu kuolla tänä yönä 2010!, Duran Duran 2010!, Toinen 2008!, Tunnoton 2007!, Suru on kunniavieras 2013!, Nettiin 2010!, Junat ja naiset 2013!, Mustaa kahvia 2007, Selvästi päihtynyt 2013, Eden 2010, Väärä nainen 2023!, Turvasana 2018, Kiittämätön 2010, Halutaan olla tääl 2010, Minä ja hän 2013
+Chisu;n;p: Baden-Baden 2009!, Mun koti ei oo täällä 2008!, Sabotage 2010!, Kohtalon oma 2011!, Sama nainen 2011!, Mun koti 2008, Yksinäisen keijun tarina 2009!, Muistutus 2008!, Vapaa ja yksin 2009, Ihana 2015!, Tähti 2015, Miehistä viis 2009, Kolmas pyörä 2011!, Polte 2015
+Anna Abreu;n;p: Hysteria 2013, Räjäytä mun pää 2016!, Teflon love 2015, Bandana 2015, End of Love 2007e, Vinegar 2008e, Ivory Tower 2007e, Music Everywhere 2009e, Hysteriaa 2011!, Sua kaipaan 2011
+Anna Puu;n;p: Melankolian riemut 2009, Kaunis päivä 2009!, C'est la vie 2009!, Riko minut 2010, Säännöt rakkaudelle 2012!&, Linnut 2015, Tanssin yksin 2018, Mestaripiirros 2012, Nyt on jo myöhäistä 2010, Me ollaan runo 2012
+Kaija Koo;n;pi: Tinakenkätyttö 1993!, Kuka keksi rakkauden 1993!, Vapaa 2012!, Kaunis rietas onnellinen 2014!, Supernaiset 2012!, Taivaan tuuliin 2019!, Kylmä ilman sua 1995!, Tuulten viemää 1993!, Niin kaunis on hiljaisuus 1995!, Siipeni sun 2013, Paa mut cooleriin 2017!, Minun tuulessa soi 1995!, Isojen poikien leikit 1997, Kauneimmat vuodet 1993, Tää on mun loppuelämä 2019, Rakkaus päällemme sataa 1999
+Maija Vilkkumaa;n;pr: Ei 2003!, Totuutta ja tehtävää 1999!, Ingalsin Laura 2003!, Mun elämä 2003, Hei tie 2005!, Suojatiellä 2008!, Satumaa-tango 1999!, Hiuksissa hiekkaa 2006!, Liian kauan 2008, Kesä 2005, Se ei käy 2001, Prinsessa Jää 2003, Kristiina 2005
+Jonna Tervomaa;n;pr: Suljettu sydän 1998!, Yhtenä iltana 1998, Rakkauden haudalla 2004!, Tyttö sinä olet tähti 1995, Minä rakastan sinua 1995, Myöhemmin 2004, Tyttöjen laulu 2002, Ei tästä mitään tuu 2007
+Laura Närhi;n;p: Hetken tie on kevyt 2012!&, Tämä on totta 2010!, Tuhlari 2012, Supersankari 2010
+Kemopetrol;y;p: Child Is My Name 1999!e, Saw It on TV 2002e, Goodbye 2002e, Slowed Down 2000e
+Anssi Kela;m;pr: Mikan faijan BMW 2001!, Nummela 2001!, 1972 2001!, Puistossa 2001!, Kaksi sisarta 2001!, Milla 2003!, Levoton tyttö 2013!, Suuria kuvioita 2003, Rakkaus on murhaa 2005, Petri Ruusunen 2018, Palava silta 2001, Tilhet, pajut ja muut 2013, Ilves 2018
+Irina;n;p: Vastaukset 2005!, Ei suomalaiset tanssi 2005!, Miten päätyivät he yöhön 2010!, Liiba laaba 2007!, 2080-luvulla 2005!, Älä riko kaavaa 2007!, Askel 2012, Pokka 2010!, Kymmenen kirosanaa 2005!, Hiljaisuus 2007
+Suvi Teräsniska;n;i: Hento kuiskaus 2008!, Särkyvää 2009!, Hän tanssi kanssa enkeleiden 2008!, Rakkaus päällemme sataa 2009!, Ihmisen poika 2011!, Jos menet pois 2011!, Joka hetki valmis 2016!, Pohjantuuli 2009, Täydellinen elämä 2010, Sinä olet kaunis 2018, Elämä on juhla 2015, Tulkoon rakkaus 2009
+Erin;n;p: Vanha nainen hunningolla 2011!, Ei taida tietää tyttö 2013!, On elämä laina 2011!, Popeda 2011, Mä annan sut pois 2011!, Ohikiitävää 2018, Hän ei tiedä mitään 2013!, Sirpaleet 2013, Seliseli 2016, Kiireinen nainen 2023!&, Me ollaan ne 2019!, Vanha nainen 2011
+Pariisin Kevät;y;pr: Tämän kylän poikii 2013, Kesäyö 2012, Meteoriitti 2010!, Astronautti 2010!, Odotus 2012, Kuume 2013, Saari 2013, Pikku huopalahti 2012
+Lapko;y;r: Killer Whales 2004e
+Disco Ensemble;y;r: We Might Fall Apart 2005!e, Black Euro 2005e, Drop Dead Casanova 2005e, White Flag for Peace 2008e
+Von Hertzen Brothers;y;r: Let Thy Will Be Done 2006e
+Jukka Poika;m;p: Silkkii 2011!, Tanssi 2012!, Kylmästä lämpimään 2010!, Älä tyri nyt 2008!, Pläski 2010, Laulu ihmisyydestä 2006, Potentiaali 2008!, Viestii 2008, Ihana arki 2013, Cool & Deadly 2010, Yhdestä puusta 2014, Taistelun arvoinen 2010
+Raappana;m;p: Kauas pois 2010!, Maapallo 2010!, Ei tänään huolia 2010, Tuuli tuo tuuli vie 2012
+Nopsajalka;m;p: Lupaan olla 2009!, Miljoonii värejä 2007, Joutomies 2012
+Samuli Edelmann;m;ip: Peggy 1991!, (Sinä olet) Aurinko 1990!, Ihanaa, Leijonat, ihanaa 1991, Ei mikään 1992, Pienestä kii 2007!, Ikävä 1991!, Tuhat yötä 2006!&, Ei mitään hätää 2009!, Enkelten kaupunki 2009!, Tyttö metsässä 2007, Sininen planeetta 1992, Mahdollisuus 2011, Taivas varjele! 1990!, Olen luonasi aina 2014
+Suurlähettiläät;y;p: Sun sydämes on kylmä kuin kivi 1995!, Hän tanssi kanssa enkeleiden 1993!, Kesäkuun bluesit 1994, Tahtoisin olla sun mies 1994!
+Jesse Kaikuranta;m;p: Vie mut kotiin 2012!, Järjetön rakkaus 2012!, Näytän sulle rannan 2012, Minun 2014, Miten eskimot suutelee 2022!, Alaska 2022, Turvassa 2015
+Juha Tapio;m;pi: Kaksi puuta 2003!, Mitä silmät ei nää 2006!, Sitkeä sydän 2013!, Kelpaat kelle vaan 2008!, Tykkään susta niin että halkeen 2008!, Hyvä voittaa 2011, Ohikiitävää 2006!, Sinun vuorosi loistaa 2015!, Lapislatsulia 2013, Meidän biisi 2018!, Lainaa 2017, Vettä kaivosta 2008, Anna pois itkuista puolet 2011
+Arttu Wiskari;m;ip: Mökkitie 2010!, Tuntematon potilas 2010!, Sirpa 2015!, Suomen muotoisen pilven alla 2020!&, Tässäkö tää oli? 2020!&, Kotitaloustapaturma 2011!, Meidän biisi 2015!, Ellun kaa 2019!&, Ikuisesti kahdestaan 2018, Riitta 2018, Syntynyt suomalaiseksi 2016, 20 vuotta 2022, Miljonääri 2016, Taulut 2022
+Ilta;n;p: Aamuyö 2020, Kelle mä soitan 2018, Sadetanssi 2020
+Vesala;n;p: Tytöt ei soita kitaraa 2016!, Ei pystyny hengittää 2016!, Älä droppaa mun tunnelmaa 2016!, Rakkaus ja maailmanloppu 2018, Muitaki ihmisii 2016!, Kaikkien bella ciao 2019, Uutta aikaa 2020, Kyynelten alttarit 2022
+Sanni;n;p: Että mitähän vittua 2016!, Prinsessoja ja astronautteja 2013!, 2080-luvulla 2015!, Jos mä oon oikee 2013!, Me ei olla enää me 2013!, Pojat 2016!, Vaaleanpunainen vesi 2016, Oo se kun oot 2017!, Sua varten 2017, Dementia 2013, Hakuna matata 2013, Lelu 2015, Sireenit 2015
+Ellinoora;n;p: Leijonakuningas 2017!, Carrie 2016!, Bäng bäng typerä sydän 2018, Elefantin paino 2016!, Vadelmaveneitä 2019, Dinosauruksii 2020
+Evelina;n;p: Sireenit 2017!, Honey 2016!, Tornado 2018, Vaatteet on mun aatteet 2018!, Kylmii väreitä 2017!, Seksikkäin 2016, Suosikki 2020
+Robin;m;p: Frontside Ollie 2012!, Boom Kah 2013!&, Kesärenkaat 2014!&, Tilttaamaan 2014!, Faija skitsoo 2012!, Hula Hula 2017!&, Puuttuva palanen 2012, Kipinän hetki 2014, Erilaiset 2013!, Milloin 2016, Parasta just nyt 2013!, Yhdessä 2015!, Onnellinen 2013!, Haluan sun palaavan 2013
+Isac Elliot;m;p: Baby I 2014!e, New Way Home 2013!e, First Kiss 2013e, Tired of Missing You 2014!e, No One Else 2016e, What About Me 2016e, 20min 2023!&, She 2018e, Lipstick 2015e
+Benjamin;m;p: Underdogs 2015e, Man on the Moon 2016e, Klik Klak 2019
+Alma;n;p: Chasing Highs 2017!e, Karma 2016!e, Dye My Hair 2016e, Phases 2017e
+Behm;n;p: Hei rakas 2019!, Tivolit 2020!, Frida 2020!, Lupaan 2020!, Tyyli 2021, Yhtäkkiä ahdistuu 2020, Draaman kaari viehättää 2020, Aaveet 2021, Sotatila 2022
+Bess;n;p: Ram pam pam 2022!, Peitto 2020, Frozen 2021, Taivas itkee 2021, Muodonmuutos 2020
+Maustetytöt;d;p: Tein kai lottorivini väärin 2019!, Jos mulla ei ois sua 2019!, Se oli Souvarit! 2019!, Syntynyt suruun ja puettu pettymyksin 2020!, Jos tuntisin valtameret 2020, Tuuleton paikka 2023
+Kuumaa;y;p: Ylivoimainen 2021!, Tulipalo 2021!, Ihan nietos 2019, Satama 2022, Jyrki 2020, Shampanjadieetillä 2023, Mä jään 2020
+Portion Boys;y;p: Samaa taivasta katsotaan 2023!, Vauhti kiihtyy 2022!, Kyläbaari 2021!, Karjala takas 2018, Ukkometso 2020, Voulez-vous 2019, Eteenpäin 2016
+Olavi Uusivirta;m;pr: Nuoruus 2010!, Me ei kuolla koskaan 2006!, Kauneus sekoittaa mun pään 2005!, On niin helppoo olla onnellinen 2006!, Tanssit vaikka et osaa 2017!&, Löytäjä saa pitää 2008, Minä olen hullu 2008, Lumi 2022, Raivo härkä 2005
+Pate Mustajärvi;m;ri: Ajan päivin, ajan öin 1988!, Moottoritie on kuuma 1988, Ukkometso 1991
+Yona;n;p: Vaarallinen nainen 2010
+Johanna Kurkela;n;pi: Rakkauslaulu 2010!, Prinsessalle 2010!, Sun särkyä anna mä en 2007!, Oothan tässä vielä huomenna 2010!, Ainutlaatuinen 2010, Olet uneni kaunein 2005!, Hetki hiljaa 2007, Tuulen värit 2005, Mä en elä en kuole 2012, Maailman laidalla 2007
+Jonne Aaron;m;p: Onnen vuodet 2014!, Taivaanrannan taa 2014, Tavallinen tarina 2014
+Aki Sirkesalo;m;p: Hiekka 1996!, Mielenrauhaa 1995!, Naispaholainen 1995!, Seksuaalista häirintää 1995!, Enkeleitä onko heitä 1996, Sydämenmuotoinen kyynel 1998!
+Antti Ketonen;m;i: Olisitpa sylissäni 2014!, Enemmän duoo kuin sooloo 2021, Lentäjän poika 2014!, Tuhat yötä 2014
+Lauri Haav;m;p: Mona Lisa 2023!, Heartbreaker 2023
+Mirella;n;p: Timanttei 2023!, Luotathan 2023!, Miljoona kyyneltä 2024, Merenneito 2024
+Turisti;m;h: Rehellisesti 2023!, Skyline 2023, Menestys on paras tapa kostaa 2023
+Ibe;m;h: Leima 2021, Makso mitä makso 2020!, Kesä yössä 2021, Tikittää 2020, Ilmaa 2020
+Sexmane;m;h: Drop Top 2020, Lähellä 2022, Todella kaunis 2023
+Ares;m;h: Käärmebootsit 2021
+View;m;h: Meni jo 2019
+Pajafella;m;h: Meneekö muilla niin 2021!, Vankilas 2022
+William;m;h: Penelope 2020!&, Häitä pidelly 2024
+Averagekidluke;m;h: Hei Supermario 2023!, Elämänpyörä 2024
+Costee;m;h: Kaikki sanoo 2019, Laulu elämästä 2018
+Etta;n;p: Mist sä tuut 2020, Prinsessa 2018
+Mouhous;y;h: Jumppalaulu 1992!, Ranu 1992
+Mikko Harju;m;p: Vain ystäviä 2018
+Lauri Tähkä & Elonkerjuu;y;pi: Pauhaava sydän 2009!, Pyyntö 2004, Pahan väreet 2006, Maailman ihanin 2009!, Punapaula 2006, Oi emäntä 2006
+Matti Johannes Koivu;m;p: Kovat piipussa 2006
+Samae Koskinen;m;p: Kuuluuko, kuuntelen 2010!
+Teleks;y;p: Elämää suurempaa 2005!
+Uusi Fantasia;y;p: Lintuni 2008
+Regina;y;p: Saanko jäädä yöksi 2009!
+Värttinä;y;p: Seelinnikoi 1991!, Marilaulu 1991, Aitara 1994
+Loituma;y;: Ievan polkka 1995!
+Rajaton;y;: Butterfly 2000!e, Venelaulu 2000
+Gimmel;y;p: Roviolla 2002!, Etsit muijaa seuraavaa 2002!, Kuka sen opettaa 2003
+Jenni Jaakkola;n;p: Kesä tuli 2010
+Annika Eklund;n;i: Shanghain valot 2004!, Tie huomiseen 2005, Punainen hetki 2005
+Kaija Kärkinen;n;i: Hullu yö 1991!, Tulennielijä 1992
+Anita Hirvonen;n;i: Boo, meistä tulee pari 1979!, Siks oon mä suruinen 1982
+Arja Saijonmaa;n;i: Ystävän laulu 1974!, Satumaa 1987, Jag vill tacka livet 1979
+Sonja Lumme;n;ip: Eläköön elämä 1985!, Kerjäläisten valtakunta 1986
+Kojo;m;ip: Nuku pommiin 1982!, Bam Bam Bam 1981e
+Fredi & Friends;y;i: Pump-pump 1976!
+CatCat;d;ip: Bye Bye Baby 1994!, Tahdonvoimaa 1998
+Edea;y;p: Aava 1998!
+Geir Rönning;m;p: Why? 2005e
+Krista Siegfrids;n;p: Marry Me 2013!e
+Softengine;y;pr: Something Better 2014!e
+Pertti Kurikan Nimipäivät;y;r: Aina mun pitää 2015!
+Paradise Oskar;m;p: Da Da Dam 2011!e
+Kuunkuiskaajat;d;p: Työlki ellää 2010!
+Pernilla Karlsson;n;p: När jag blundar 2012
+Santa Cruz;y;r: Nothing Compares to You 2011e
+Finlanders;y;i: Pieni polku 1990, Oravanpyörä 1995
+Kaseva;y;p: Tyhjää 1975!, Kun maailma elää 1974!, Vanha mies 1974, Striptease-tanssija 1975!
+Tabula Rasa;y;r: Gryf 1975, Miks' ette vastaa vanhat puut 1975
+Tasavallan Presidentti;y;r: Lambertland 1972e
+Wigwam;y;r: Freddie Are You Ready 1975!e, Grass for Blades 1975e
+Kontra;y;r: Jerry Cotton 1980!, Aja hiljaa isi 1981!
+Ratsia;y;r: Lontoon skidit 1979!, Ole hyvä nyt 1979!, Elämän syke 1980
+Juliet Jonesin Sydän;y;p: Tuhansien kyynelten maa 1985, Kerran vielä 1983
+Lapinlahden Linnut;y;p: Kellohame 1986!, Se on hyvää 1988, Tämä nainen on varattu 1988, Tuohinen 1990
+Sleepy Sleepers;y;r: Kuka mitä häh 1981!, Mitä kuuluu, Marja-Leena 1980, Anarkiaa Karjalassa 1977, On suuri sun rantas autius 1978
+Melrose;y;r: Rich Little Bitch 1986e
+Smack;y;r: Run Rabbit Run 1984e
+Bogart Co.;y;p: Princess 1985e, All the Best Girls 1985!e
+Boycott;y;r: Gotta Rock Tonight 1988e
+Peer Günt;y;r: Backseat 1986!e, Bad Girls Are Good 1987e, I Don't Wanna Be a Rock 'n' Roll Star 1986e
+Havana Black;y;r: Lone Wolf 1990e
+22-Pistepirkko;y;r: Birdy 1990!e, Frankenstein 1992e
+The Crash;y;p: Star 2001!e, Lauren Caught My Eye 2001!e, Still Alive 2003e, Sugared 1999!e
+Bomfunk;y;h: Uprocking Beats 1998e, Super Electric 2001e
+Waldo's People;y;p: U Drive Me Crazy 1998!e, Lose Control 2009!e, 1000 Ways 2000e
+Giant Robot;y;p: Helsinki Rock City 2000!e
+Pepe Deluxé;y;: Before You Leave 2003!e, Woman in Blue 2001e
+JS16;m;: Stomping System 1998e
+Jori Hulkkonen;m;: Enter 1996e
+Kristian Meurman;m;p: Lapin taivas 2009
+Ari Koivunen;m;rk: Hear My Call 2007!e, Fuel for the Fire 2007e, Tears Keep Falling 2008e
+Pete Parkkonen;m;p: Kohta sataa 2017!, Kaaos 2016, I Need a Hero 2009e
+Anna Järvinen;n;p: Porslin 2013
+Anni Rättyä;n;p: Tuulenviemää 2010
+Mira Luoti;n;p: Lasitalo 2015, Tunnelin päässä on valo 2015!
+Ida Paul & Kalle Lindroth;d;p: Hakaniemen tori 2016!, Kupla 2016!, Parvekkeella 2017
+Reino Nordin;m;p: Antaudun 2018!, Puhu mulle 2015
+Lukas Leon;m;h: Tuulen viemää 2020, Mitä sä teet 2018!
+Nelli Matula;n;p: Tummii ja valoja 2016
+Sini Sabotage;n;h: Levikset repee 2013!&, Ärsyttävää 2014!
+Roope Salminen & Koirat;y;h: Madafakin darra 2015!, Ei kiinnosta 2015
+Nikke Ankara;m;h: Se keikka 2015!&, Lätkäjätkä 2015, Eka kerta 2016
+Kaliffi;m;h: Helsinki-Shangri-La 2010
+Paleface;m;h: Helsinki – Shangri-La 2010!, Talonomistaja 2010, The Ultimate Jedi Mind Trick 2001e
+Notkea Rotta;y;h: Itä meidän 2005
+Ruger Hauer;y;h: Mustaa kahvii 2011
+Musta Barbaari;m;h: Salil eka salil vika 2013!, Yhtä suurta perhettä 2014
+VilleGalle;m;h: Lightskinboy 2013!, Itä-Suomi 2013
+Lord Est;m;h: Vuoristorataa 2010!, Reggaerekka 2010!&, Jäätelökesä 2016
+Tuure Boelius;m;p: Lätkäjätkä 2018!, Eti joku toinen 2018!, Hyönteisiä 2021
+Jannika B;n;p: Seuraavaan elämään 2012!, Viulunkieli 2013, Kylmästä lämpimään 2015
+Kristiina Brask;n;p: Punaiset kengät 2008!, Kunnes joku saapuu 2008!
+Katri Ylander;n;p: Valehdellaan 2006!, Kaikki nämä sanat 2006
+Agnes Pihlava;n;r: Danger in Love 2007e
+Kristiina Halkola;n;: Laulu 20 perheestä 1969!, Jos rakastat 1969
+Agit-Prop;y;: Kenen joukoissa seisot 1971!
+M.A. Numminen;m;: Naiseni kanssa eduskuntatalon puistossa 1968!, Minä soitan sulle illalla 1970!, Gommi ja Pommi 1973, Kummeli 1980
+Simo Salminen;m;i: Pornolaulu 1969!, Rotestilaulu 1968!, Pum pum pum 1970
+Kumikameli;y;r: Puukko 1993
+Freud Marx Engels & Jung;y;r: Laulu miehen velvollisuuksista 1988!, Älä pure paskaan kiinni 1990
+Tarharyhmä;y;r: Kaakelisatama 1992
+Kauko Röyhkä;m;r: Lauralle 1987!, Paska kaupunni 1986!, Talo meren rannalla 1987!, Steppaillen 1986
+Aknestik;y;r: Kesäyön uni 1996, Suomen neito 1995, Vain moottorikelkkani tähden 1994
+Sani;n;p: Milloin 2001, Jos mä oisin sä 2001!
+Jippu;n;p: En tiedä mitä teen 2008, Enkelit sulkee silmänsä 2008!&
+Johanna Iivanainen;n;p: Sun kanssas 1998
+Maria Lund;n;p: Pelastusrengas 2008
+Kim Lönnholm;m;i: Minä olen muistanut 1989!
+Kari Peitsamo;m;r: Kauppaopiston naiset 1977!, Vedestä nousee kasvi 1977!, Puinen koira 1978
+Heikki Hela;m;: Mustaa kahvia 1990
+Heikki Kuula;m;h: PLLP 2006
+Hausmylly;y;p: Yhtenä iltana 1998!, Rappiolla 1991, Se on sitä itseään 1991, Niinpä niin 1992
+Vesterinen yhtyeineen;y;p: Muistan kirkkaan päivän 2010, Hiljaa huojuu 2015, Kynnyksellä 2010
+Souvarit;y;i: Pohjanmaan kautta 1984!, Se kesäinen ilta 1990, Kulkukoirat 1986!
+Pekka Streng;m;: Sisältäni portin löysin 1972!, Puutarhassa 1972
+Edu Kettunen;m;p: Lentäjän poika 1987!, Tuuli 1987
+Ruusut;y;p: Glitchit 2018
+Litku Klemetti;n;p: Juna Kainuuseen 2017!, Mitä kuuluu 2016
+Vilma Alina;n;p: Tällanen mä oon 2016, Jumala 2018
+Sara Siipola;n;p: Paskana 2024!
+Jesse Markin;m;h: Blame 2019e
+Joel Hallikainen;m;i: Kuurankukka 1992!, Hän lähti jo 1994, Tekopelle 1993
+Kaj Chydenius;m;: Sinua sinua rakastan 1969!
+Hiski Salomaa;m;: Lännen lokari 1930!, Vapauden kaiho 1930
+Matti Jurva;m;: Väliaikainen 1939!, Savonmuan Hilma 1939, Viimeinen mohikaani 1938
+Georg Malmstén;m;: Mikki Hiiri merihädässä 1936!, Stadin kundi 1937!, Heili Karjalasta 1937, Kaksi vanhaa tukkijätkää 1951, Särkynyt onni 1930, Sä kasvoit neito kaunoinen 1939
+Harmony Sisters;y;: Sataman valot 1939, Kodin kynttilät 1942
+Henry Theel;m;i: Liljankukka 1945!, Syyspihlajan alla 1942!, Lili Marleen 1942
+Helena Siltala;n;i: Ranskalaiset korot 1959!, Etkö uskalla mua rakastaa 1960
+Vieno Kekkonen;n;i: Kun yö saapuu Roomaan 1960
+Tamara Lund;n;i: Sinun omasi 1964
+Laila Halme;n;i: Hiljainen kylätie 1964
+Four Cats;y;i: Suuret setelit 1964!, Hiljainen kylätie 1963
+The Sounds;y;: Emma 1963!, Mandschurian Beat 1963!
+Taisto Tammi;m;i: Tango merellä 1963!, Rantakoivun alla 1962
+Esko Rahkonen;m;i: Syyspihlajan alla 1977!, Tango pelargonia 1964!
+Eila Pienimäki;n;i: Tango Pelargonia 1964
+Kai Lind;m;i: Uralin pihlaja 1965
+Pasi Kaunisto;m;i: Koskaan et muuttua saa 1970!, Vaiti kuin yö 1969
+Jamppa Tuominen;m;i: Aamulla rakkaani näin 1978!, Raitis bussikuski 1980, Kaksi lensi yli käenpesän 1983!
+Erkki Junkkarinen;m;i: Ruusuja hopeamaljassa 1975!, Yksinäinen harmonikka 1953
+Mika Pohjonen;m;i: Isältä pojalle 2002!

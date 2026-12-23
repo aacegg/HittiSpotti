@@ -33,6 +33,18 @@ body.h-alussa .s-yla { position: relative; z-index: 2; background: var(--bg); }
 .h-alku-selat i { display: block; width: 5px; border-radius: 1px; background: var(--tc); }
 .h-alku-hylly b { font-weight: 700; font-size: 15px; }
 .h-alku-hylly span { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+/* Leveällä näytöllä kaksi palstaa: teksti ja nappi vasemmalla, hylly oikealla. */
+@media (min-width: 760px) {
+  .h-alku-kortti {
+    width: min(900px, calc(100vw - 48px)); margin-left: calc((100% - min(900px, calc(100vw - 48px))) / 2);
+    display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; align-items: start; padding: 28px 30px;
+    grid-template-areas: "paiva hylly" "nimi hylly" "ingressi hylly" "saannot hylly" "nappi hylly";
+  }
+  .h-alku-paiva { grid-area: paiva; } .h-alku-kortti .h-nimi { grid-area: nimi; }
+  .h-alku-kortti .h-ingressi { grid-area: ingressi; } .h-alku-kortti .h-saannot { grid-area: saannot; }
+  .h-alku-kortti .h-nappi { grid-area: nappi; margin-top: 4px; }
+  .h-alku-hylly { grid-area: hylly; margin: 0; align-self: center; }
+}
 @media (max-width: 520px) {
   #h-alku:not([hidden]) { min-height: 0; }
   .h-alku-kortti { padding: 18px 16px 16px; margin: -8px -4px 0; }

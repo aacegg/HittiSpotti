@@ -891,8 +891,12 @@ for lid in sorted(kaytetyt):
     n = jaetut[lid] = -(-len(rivit_kaikki) // RIVIA_TIEDOSTOSSA)
     (ULOS / lid).mkdir()
     jako = [[] for _ in range(n)]
+    paikka = {}         # palan avain -> tiedosto
     for r in rivit_kaikki:
-        jako[tiiviste(pala(r[0])) % n].append(r)
+        avain = pala(r[0])
+        if avain not in paikka:
+            paikka[avain] = tiiviste(avain) % n
+        jako[paikka[avain]].append(r)
     for i, rivit in enumerate(jako):
         (ULOS / lid / f"{i}.json").write_text(json.dumps(rivit, ensure_ascii=False, separators=(",", ":")))
         palat += 1

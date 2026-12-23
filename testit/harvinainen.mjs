@@ -83,7 +83,7 @@ vaita(`joka päivä ${H.PAIVASSA} eri kysymystä`, sarjat.every((s) => s.length 
 const rivi = new Map(kaikki.map((k) => [k.id, k]));
 vaita("päivässä ei kahta kysymystä samasta listasta eikä kahta alkukirjainkysymystä",
   sarjat.every((s) => { const r = s.flatMap((id) => H.ryhmat(rivi.get(id))); return new Set(r).size === r.length; }));
-const biiseja = sarjat.map((s) => s.filter((id) => rivi.get(id).p === "biisit").length);
+const biiseja = sarjat.map((s) => s.filter((id) => H.ARTISTIN_BIISI.test(id)).length);
 vaita("biisikysymykset jakautuvat tasaisesti", Math.max(...biiseja) - Math.min(...biiseja) <= 1);
 // Kiinnitys: pankin muutos ei vaihda tätä päivää eikä huomista, ja uudet kysymykset pääsevät mukaan.
 {

@@ -28,6 +28,7 @@ def aanne(n):
     return re.sub(r"([a-z])\1+", r"\1", n)
 
 
+@functools.lru_cache(maxsize=None)
 def pala(alias):
     """Ison listan palan avain: ääntämismuodon kaksi ensimmäistä merkkiä."""
     return (aanne(re.sub(r"^the ", "", alias)) + "__")[:2].replace(" ", "_")

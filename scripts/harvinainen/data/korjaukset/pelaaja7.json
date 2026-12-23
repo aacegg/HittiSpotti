@@ -102,7 +102,6 @@
  "kysymys_pois": [
   "biisit-lauri-haav",
   "biisit-reino-nordin",
-  "biisit-jope-ruonansuu",
   "biisit-joel-hallikainen",
   "biisit-uniikki",
   "biisit-costee",
@@ -110,23 +109,17 @@
   "biisit-ellinoora",
   "biisit-pete-parkkonen",
   "biisit-anna-hanski",
-  "biisit-arja-koriseva",
   "biisit-tommi-lantinen",
-  "biisit-lauri-tahka",
   "biisit-raappana",
-  "biisit-marion-rung",
   "biisit-kaj",
-  "biisit-laura-voutilainen",
   "biisit-the-69-eyes",
   "biisit-blind-channel",
   "biisit-korpiklaani",
   "biisit-amorphis",
-  "biisit-children-of-bodom",
   "biisit-stratovarius",
   "biisit-kwan",
   "biisit-pate-mustajarvi",
   "biisit-tuure-boelius",
-  "biisit-irina",
   "biisit-darude",
   "tutut-robyn",
   "tutut-tarja-turunen",
@@ -139,7 +132,7 @@
   "suomi-yhtye-alku-v"
  ],
  "teksti": {
-  "sanat-lava-ihminen": "Nimeä tehtävä tai ammatti, jota tehdään keikalla lavalla tai lavan takana",
+  "sanat-lava-ihminen": "Nimeä tehtävä, joka jollakulla on keikalla lavalla tai lavan takana",
   "nimet-ala": "Nimeä biisi, jonka nimessä on sana älä tai don't",
   "laulut-elo-musikaali": "Nimeä laulu jostakin musikaalista"
  }

@@ -127,6 +127,7 @@ const SAMAT = [
   ["festarit", (k) => /festar|festivaal/i.test(k.k)],
   ["musiikkityyli", (k) => /tyyli|alalaji/i.test(k.k)],
 ];
+export const ARTISTIN_BIISI = /^(biisit|bm|tutut)-/;
 const ryhmaMuisti = new WeakMap();
 export function ryhmat(k) {
   if (!ryhmaMuisti.has(k)) ryhmaMuisti.set(k, [`lista ${k.l}`, ...SAMAT.filter(([, kuuluu]) => kuuluu(k)).map(([nimi]) => nimi)]);
@@ -137,9 +138,9 @@ export function pankinJarjestys(kysymykset) {
   if (jarjestysMuisti.has(kysymykset)) return jarjestysMuisti.get(kysymykset);
   const kaikki = new Map(kysymykset.map((k) => [k.id, k]));
   const ids = sekoita([...kaikki.keys()].sort(), hashString("levyjahti:kaikki"));
-  // "Nimeä artistin biisi" -kysymyksiä on yli puolet pankista. Ne jaetaan
-  // tasaisesti, ettei mikään päivä ole pelkkiä biisejä.
-  const biisi = (id) => kaikki.get(id).p === "biisit";
+  // "Nimeä artistin biisi" -kysymyksiä on kolmannes pankista. Ne jaetaan
+  // tasaisesti, ettei mikään päivä ole pelkkiä niitä.
+  const biisi = (id) => ARTISTIN_BIISI.test(id);
   const jonot = [ids.filter(biisi), ids.filter((id) => !biisi(id))];
   const paivia = Math.max(1, Math.floor(ids.length / PAIVASSA));
   const perPaiva = (jonot[0].length / ids.length) * PAIVASSA;

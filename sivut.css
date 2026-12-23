@@ -44,15 +44,15 @@
 @media (prefers-color-scheme: light) {
   :root:not([data-teema="tumma"]) {
     color-scheme: light;
-    --bg: #faf7f2; --bg-lift: #f0ebe3; --line: #dcd4c8; --line-soft: #e9e3d9;
-    --text: #1c1814; --muted: #6b6155;
+    --bg: #ffffff; --bg-lift: #f2f3f2; --line: #d9dcda; --line-soft: #e8eae9;
+    --text: #141615; --muted: #5d6360;
     --t1: #1a9e62; --t2: #7a9a12; --t3: #c98a00; --t4: #e0621a; --t5: #e5485c;
   }
 }
 :root[data-teema="vaalea"] {
   color-scheme: light;
-  --bg: #faf7f2; --bg-lift: #f0ebe3; --line: #dcd4c8; --line-soft: #e9e3d9;
-  --text: #1c1814; --muted: #6b6155;
+  --bg: #ffffff; --bg-lift: #f2f3f2; --line: #d9dcda; --line-soft: #e8eae9;
+  --text: #141615; --muted: #5d6360;
   --t1: #1a9e62; --t2: #7a9a12; --t3: #c98a00; --t4: #e0621a; --t5: #e5485c;
 }
 

@@ -7,7 +7,7 @@
   <title>HittiSpotti – tunnista suomibiisi sekunnin kymmenyksestä</title>
   <meta name="description" content="Musiikkivisa suomalaisilla biiseillä. Kuuntele 0,1 sekunnin pätkä ja arvaa kappale. Mitä nopeammin tunnistat, sitä enemmän pisteitä.">
   <meta name="theme-color" content="#0a0908" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <!-- Valittu tila ennen ensimmäistä piirtoa, jottei sivu välähdä väärän
        värisenä. Sama avain kuin app.js:n store ("hittispotti:teema"). -->
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t}catch(e){}</script>
@@ -30,7 +30,7 @@
        Ilman tätä päivitetty kuva (scripts/tee_jakokuva.js) ei näkyisi
        jaetuissa linkeissä, vaan vanha luku jäisi elämään välimuisteihin.
        Numero kulkee muiden ?v=-merkintöjen mukana julkaisussa. -->
-  <meta property="og:image" content="https://hittispotti.fi/jakokuva.jpg?v=298">
+  <meta property="og:image" content="https://hittispotti.fi/jakokuva.jpg?v=299">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -41,17 +41,17 @@
        kuvakkeesta kiinni omassa välimuistissaan sitkeämmin kuin mistään
        muusta, eikä pelkkä uusi tiedostosisältö samassa osoitteessa riitä
        vaihtamaan sitä. -->
-  <link rel="icon" href="favicon.svg?v=298" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=299" type="image/svg+xml">
   <!-- iOS ei tue SVG:tä kotinäytön kuvakkeena: SVG:llä se otti sivusta
        ruudunkaappauksen kuvakkeen sijaan. 180 px on iPhonen koko. -->
-  <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=298">
-  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=298">
-  <link rel="manifest" href="manifest.webmanifest?v=298">
+  <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=299">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=299">
+  <link rel="manifest" href="manifest.webmanifest?v=299">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="HittiSpotti">
   <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=298">
+  <link rel="stylesheet" href="style.css?v=299">
 
   <script type="application/ld+json">
   {
@@ -300,59 +300,46 @@
          kohteisiin kuin valikko (data-go). -->
     <section id="view-koti" class="view view-koti" hidden>
       <p class="koti-pvm" id="koti-pvm"></p>
-      <div class="koti-kortit">
-        <button type="button" class="kortti kortti-joulu" data-go="joulu" id="koti-joulu" hidden>
-          <span class="kortti-kuva"><i class="ik ik-lahja" aria-hidden="true"></i></span>
-          <span class="kortti-teksti">
-            <span class="kortti-nimi">Joulukalenteri</span>
-            <span class="kortti-kuvaus" id="koti-joulu-kuvaus">Joka päivä uusi luukku ja viisi joulubiisiä.</span>
-            <span class="kortti-nappi">Avaa kalenteri</span>
-          </span>
+      <!-- Jokaisen pelin vieressä on pala itse pelistä eikä kuvaketta:
+           vaikeustasot, kalenterin luukut, ArtistiSpotin arvausrivi. Päivän
+           biisit on ylimpänä ja isoin. Palat ovat koristetta (aria-hidden),
+           ja tasot ja luukut piirretään oikeasta tilanteesta (renderKoti). -->
+      <div class="koti-pelit">
+        <button type="button" class="koti-peli koti-paa" data-go="daily">
+          <span class="koti-nimi">Päivän biisit</span>
+          <span class="koti-kuvaus" id="koti-daily">Viisi biisiä, uudet joka aamu.</span>
+          <span class="koti-pala pala-tasot" id="koti-tasot" aria-hidden="true"></span>
+          <span class="koti-nappi" id="koti-daily-nappi">Pelaa</span>
         </button>
-        <button type="button" class="kortti kortti-vuosi" data-go="vuosi" id="koti-vuosi" hidden>
-          <span class="kortti-kuva"><i class="ik ik-palkit" aria-hidden="true"></i></span>
-          <span class="kortti-teksti">
-            <span class="kortti-nimi">Sinun vuosi 2026</span>
-            <span class="kortti-kuvaus" id="koti-vuosi-kuvaus">Vuotesi HittiSpotissa koottuna yhteen.</span>
-            <span class="kortti-nappi">Katso kooste</span>
-          </span>
+        <button type="button" class="koti-peli" data-go="joulu" id="koti-joulu" hidden>
+          <span class="koti-nimi">Joulukalenteri</span>
+          <span class="koti-kuvaus" id="koti-joulu-kuvaus">Joka päivä uusi luukku.</span>
+          <span class="koti-pala pala-luukut" id="koti-luukut" aria-hidden="true"></span>
         </button>
-        <button type="button" class="kortti" data-go="daily">
-          <span class="kortti-kuva"><i class="ik ik-levy" aria-hidden="true"></i></span>
-          <span class="kortti-teksti">
-            <span class="kortti-nimi">Päivän biisit</span>
-            <span class="kortti-kuvaus" id="koti-daily">Viisi biisiä, sama sarja kaikille.</span>
-            <span class="kortti-nappi" id="koti-daily-nappi">Pelaa</span>
-          </span>
+        <button type="button" class="koti-peli" data-go="vuosi" id="koti-vuosi" hidden>
+          <span class="koti-nimi">Sinun vuosi 2026</span>
+          <span class="koti-kuvaus">Vuotesi koottuna yhteen.</span>
+          <span class="koti-pala pala-vuosi" aria-hidden="true"><b id="koti-vuosi-n"></b> päivää</span>
         </button>
-        <button type="button" class="kortti" data-go="free">
-          <span class="kortti-kuva"><i class="ik ik-noppa" aria-hidden="true"></i></span>
-          <span class="kortti-teksti">
-            <span class="kortti-nimi">Vapaa peli</span>
-            <span class="kortti-kuvaus">Arvottuja biisejä niin paljon kuin jaksat. Rajaa halutessasi vuosikymmenen tai tyylin mukaan.</span>
-            <span class="kortti-nappi">Pelaa</span>
-          </span>
+        <button type="button" class="koti-peli" data-go="artisti">
+          <span class="koti-nimi">ArtistiSpotti</span>
+          <span class="koti-kuvaus">Seitsemän arvausta päivän artistista.</span>
+          <span class="koti-pala pala-rivi" aria-hidden="true"><i></i><i class="osui"></i><i class="osui"></i><i class="lahella"></i><i class="lahella"></i></span>
         </button>
-        <button type="button" class="kortti" data-go="haaste">
-          <span class="kortti-kuva"><i class="ik ik-kaverit" aria-hidden="true"></i></span>
-          <span class="kortti-teksti">
-            <span class="kortti-nimi">Kaverihaaste</span>
-            <span class="kortti-kuvaus">Samat biisit kaverille. Kumpi tunnistaa nopeammin?</span>
-            <span class="kortti-nappi">Luo haaste</span>
-          </span>
+        <button type="button" class="koti-peli" data-go="free">
+          <span class="koti-nimi">Vapaa peli</span>
+          <span class="koti-kuvaus">Biisejä niin paljon kuin jaksat.</span>
+          <span class="koti-pala pala-vuodet" aria-hidden="true"><i>70</i><i>80</i><b>90</b><i>00</i><i>10</i></span>
         </button>
-        <button type="button" class="kortti" data-go="artisti">
-          <span class="kortti-kuva"><i class="ik ik-mikki" aria-hidden="true"></i></span>
-          <span class="kortti-teksti">
-            <span class="kortti-nimi">ArtistiSpotti</span>
-            <span class="kortti-kuvaus" id="koti-artisti">Arvaa päivän artisti seitsemällä yrityksellä.</span>
-            <span class="kortti-nappi">Pelaa</span>
-          </span>
+        <button type="button" class="koti-peli" data-go="haaste">
+          <span class="koti-nimi">Kaverihaaste</span>
+          <span class="koti-kuvaus">Samat biisit, kumpi on nopeampi?</span>
+          <span class="koti-pala pala-kisa" aria-hidden="true"><i>Sinä</i><b style="--w: 92%"></b><i>Kaveri</i><b class="kaveri" style="--w: 70%"></b></span>
         </button>
       </div>
-      <!-- Etusivun mainos korttien alla. Etusivulle tullaan kun päivän
-           biisit on pelattu, eli pelaaja ei ole kesken mitään. Korttien
-           Pelaa-napeista on reilu väli, jotteivät vahinkoklikkaukset
+      <!-- Etusivun mainos pelien alla. Etusivulle tullaan kun päivän
+           biisit on pelattu, eli pelaaja ei ole kesken mitään. Peleistä
+           on reilu väli, jotteivät vahinkoklikkaukset
            vaaranna tiliä. -->
       <aside class="mainos" id="mainos-koti" hidden>
         <p class="mainos-otsikko">Mainos</p>
@@ -1223,7 +1210,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=298"></script>
+  <script src="app.js?v=299"></script>
 
   <!-- Kävijälaskenta: ei evästeitä, ei henkilötietoja, ei seurantaa yli
        sivustorajojen – siksi tämä ei vaadi suostumusikkunaa. Ladataan

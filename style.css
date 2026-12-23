@@ -167,13 +167,13 @@
 @media (prefers-color-scheme: light) {
   :root:not([data-teema="tumma"]) {
     color-scheme: light;
-    --bg: #faf7f2;
-    --bg-lift: #f0ebe3;
-    --line: #dcd4c8;
-    --line-soft: #e9e3d9;
-    --text: #1c1814;
-    --muted: #6b6155;
-    --dim: #73695c;
+    --bg: #ffffff;
+    --bg-lift: #f2f3f2;
+    --line: #d9dcda;
+    --line-soft: #e8eae9;
+    --text: #141615;
+    --muted: #5d6360;
+    --dim: #666c69;
     --t1: #1a9e62;
     --t2: #7a9a12;
     --t3: #c98a00;
@@ -183,13 +183,13 @@
 }
 :root[data-teema="vaalea"] {
   color-scheme: light;
-  --bg: #faf7f2;
-  --bg-lift: #f0ebe3;
-  --line: #dcd4c8;
-  --line-soft: #e9e3d9;
-  --text: #1c1814;
-  --muted: #6b6155;
-  --dim: #73695c;
+  --bg: #ffffff;
+  --bg-lift: #f2f3f2;
+  --line: #d9dcda;
+  --line-soft: #e8eae9;
+  --text: #141615;
+  --muted: #5d6360;
+  --dim: #666c69;
   --t1: #1a9e62;
   --t2: #7a9a12;
   --t3: #c98a00;
@@ -2829,31 +2829,6 @@ main.wrap {
 
 /* Etusivu. */
 .koti-pvm { margin: var(--s3) 0 var(--s5); color: var(--muted); font-size: var(--f4); }
-.koti-kortit { display: grid; gap: var(--s4); }
-.kortti {
-  display: grid;
-  grid-template-columns: 104px 1fr;
-  min-height: 128px;
-  padding: 0;
-  overflow: hidden;
-  border: 0;
-  border-radius: 14px;
-  background: var(--bg-lift);
-  color: var(--text);
-  text-align: left;
-  cursor: pointer;
-  transition: transform .12s ease;
-}
-.kortti:active { transform: scale(.99); }
-.kortti:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
-.kortti-kuva {
-  --ik-pohja: var(--muoto, color-mix(in srgb, var(--text) 9%, var(--bg-lift)));
-  display: grid;
-  place-items: center;
-  background: var(--ik-pohja);
-  color: #fff;
-}
-
 /* Pelimuotojen omat värit. Valittu tasovärien (vihreä, keltainen,
    oranssi, punainen) ulkopuolelta: sininen, violetti, magenta ja
    turkoosi, jottei pelimuoto lue vaikeustasona. Valkoinen kuvake on
@@ -2861,40 +2836,67 @@ main.wrap {
 /* Pelimuodoilla ei omia värejä (palaute: liikaa värejä). Laatta on hillitty
    ja kuvake tekstin värinen. */
 [data-go] { --muoto: color-mix(in srgb, var(--text) 10%, var(--bg-lift)); }
-.navitem-kortti .ik, .kortti-kuva { color: var(--text) !important; }
-.kortti-kuva .ik { transform: scale(1.4); }
-.kortti-teksti { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s1); padding: var(--s4) var(--s5); }
-.kortti-nimi { font-family: var(--display); font-size: var(--f6); font-weight: 700; line-height: 1.15; }
-.kortti-kuvaus { color: var(--muted); font-size: var(--f3); line-height: 1.4; }
-/* Matala puhelin: kortit tiiviimmiksi, jotta etusivun mainos mahtuu
-   ruudulle korttien alle. Kuvaus jää pois, nimi ja nappi riittävät. */
-@media (max-width: 599px) and (max-height: 720px) {
+.navitem-kortti .ik { color: var(--text) !important; }
+
+/* Pelit isoina riveinä ilman laatikoita: nimi vasemmalla, pala pelistä
+   oikealla. Päivän biisit koko leveydellä ja omalla napilla. */
+.koti-peli {
+  display: grid;
+  grid-template-columns: 1fr clamp(110px, 38%, 170px);
+  column-gap: var(--s5);
+  align-items: center;
+  width: 100%;
+  padding: 18px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: none;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+.koti-peli[hidden] { display: none; }
+.koti-peli:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.koti-nimi { align-self: end; font-family: var(--display); font-size: clamp(20px, 6vw, 25px); font-weight: 700; line-height: 1.1; letter-spacing: -.02em; }
+.koti-kuvaus { align-self: start; margin-top: var(--s2); color: var(--muted); font-size: var(--f4); line-height: 1.35; }
+.koti-pala { min-width: 0; grid-column: 2; grid-row: 1 / span 2; }
+.koti-pala i { font-style: normal; }
+.koti-peli:active .koti-nimi { color: var(--muted); }
+
+.koti-paa { grid-template-columns: 1fr; padding-top: 0; padding-bottom: var(--s6); border-top: 0; }
+.koti-paa .koti-nimi { font-size: clamp(38px, 11vw, 48px); line-height: 1; }
+.koti-paa .koti-kuvaus { margin-top: var(--s3); font-size: 16px; }
+.koti-paa .koti-pala { grid-column: 1; grid-row: auto; margin: var(--s5) 0; }
+.koti-nappi { padding: 14px; border-radius: 10px; background: var(--text); color: var(--bg); font-size: 16px; font-weight: 700; text-align: center; }
+
+.pala-tasot { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.pala-tasot .tchip { min-width: 0; }
+.pala-luukut { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 4px; }
+.pala-luukut i { --ovi: var(--joulu); display: grid; place-items: center; aspect-ratio: 1; border-radius: 4px; background: var(--ovi); color: #fff; font-size: 9px; font-weight: 800; line-height: 1; }
+.pala-luukut i[data-vari="g"] { --ovi: #1f6e48; }
+.pala-luukut i[data-vari="k"] { --ovi: #d9a23a; color: #2a1c05; }
+.pala-luukut i:not(.nyt) { opacity: .55; }
+.pala-luukut i.nyt { transform: scale(1.2); }
+.pala-luukut i.kiinni { opacity: 1; background: none; box-shadow: inset 0 0 0 1.5px var(--line); }
+.pala-rivi { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+.pala-rivi i { aspect-ratio: 1; border-radius: 6px; background: var(--line); }
+.pala-rivi .osui { background: var(--t1); }
+.pala-rivi .lahella { background: var(--t3); }
+.pala-vuodet { display: flex; align-items: baseline; justify-content: space-between; color: var(--dim); font-family: var(--num); font-size: 14px; font-weight: 700; }
+.pala-vuodet b { color: var(--text); font-size: 24px; line-height: 1; }
+.pala-kisa { display: grid; grid-template-columns: auto 1fr; gap: 7px 8px; align-items: center; color: var(--muted); font-size: var(--f3); }
+.pala-kisa b { width: var(--w); height: 13px; border-radius: 3px; background: var(--text); }
+.pala-kisa .kaveri { background: var(--vapaa); }
+.pala-vuosi { justify-self: end; color: var(--muted); font-size: var(--f4); }
+.pala-vuosi b { color: var(--text); font-family: var(--num); font-size: 38px; font-weight: 800; line-height: 1; }
+
+/* Matala näyttö: tiiviimmin, jotta etusivun mainos nousee ruudulle. */
+@media (max-height: 720px) {
   .koti-pvm { margin: var(--s2) 0 var(--s3); }
-  .koti-kortit { gap: var(--s3); }
-  .kortti-teksti { padding: var(--s3) var(--s4); gap: var(--s2); }
-  .kortti-kuvaus { display: none; }
-  .kortti { grid-template-columns: 80px 1fr; min-height: 96px; }
-  .kortti-kuva .ik { transform: scale(1.15); }
+  .koti-peli { padding: var(--s4) 0; }
+  .koti-paa { padding: 0 0 var(--s5); }
+  .koti-paa .koti-nimi { font-size: 34px; }
+  .koti-paa .koti-pala { margin: var(--s4) 0; }
   #mainos-koti { margin-top: var(--s4); padding-top: var(--s3); }
-}
-.kortti-nappi {
-  margin-top: var(--s3);
-  padding: 6px 14px;
-  border-radius: 8px;
-  background: var(--text);
-  color: var(--bg);
-  font-size: var(--f3);
-  font-weight: 800;
-}
-@media (min-width: 600px) {
-  .koti-kortit { grid-template-columns: 1fr 1fr; }
-  .kortti { grid-template-columns: 1fr; grid-template-rows: 120px 1fr; }
-}
-/* Matala näyttö: värilaatta matalammaksi, jotta etusivun mainos nousee
-   enimmäkseen ruudulle (1280 x 800: 124 px näkyvissä, nyt yli puolet). */
-@media (min-width: 600px) and (max-height: 900px) {
-  .kortti { grid-template-rows: 84px 1fr; }
-  .koti-pvm { margin-bottom: var(--s4); }
 }
 
 /* Tumman ja vaalean tilan kytkin valikossa. Kumpikin asento on yhtä
@@ -3128,7 +3130,6 @@ body[data-mode="free"] .rajausrivi:hover { border-color: var(--text); }
    päivän luukussa, kalenterin kortin laatassa ja tonttulakissa. */
 :root { --joulu: #d63b46; --joulu-tumma: #a3242e; --lumi: #f6f1ea; }
 .ik-lahja { --ikoni: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3.7 7.6H11v3.9H2.5V8.8a1.2 1.2 0 0 1 1.2-1.2zM13 7.6h7.3a1.2 1.2 0 0 1 1.2 1.2v2.7H13zM4 12.7h7v8.8H5.2A1.2 1.2 0 0 1 4 20.3zM13 12.7h7v7.6a1.2 1.2 0 0 1-1.2 1.2H13z'/%3E%3Cpath d='M12 7.3C10.5 3.9 6.4 2.4 6.4 5.1c0 1.5 2.4 2.2 5.6 2.2zM12 7.3c1.5-3.4 5.6-4.9 5.6-2.2 0 1.5-2.4 2.2-5.6 2.2z'/%3E%3C/svg%3E"); }
-.kortti-joulu .kortti-kuva { background: var(--joulu); color: #fff !important; }
 .navitem-joulu .ik { background: var(--joulu); color: #fff !important; }
 
 .joulu-otsikko {

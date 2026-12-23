@@ -594,7 +594,7 @@
     navJoulu: $("#nav-joulu"),
     navJouluNote: $("#nav-joulu-note"),
     kotiVuosi: $("#koti-vuosi"),
-    kotiVuosiKuvaus: $("#koti-vuosi-kuvaus"),
+    kotiVuosiN: $("#koti-vuosi-n"),
     navVuosi: $("#nav-vuosi"),
     vuosiAlku: $("#vuosi-alku"),
     vuosiKortit: $("#vuosi-kortit"),
@@ -603,7 +603,8 @@
     jouluTila: $("#joulu-tila"),
     jouluSija: $("#joulu-sija"),
     kotiDailyNappi: $("#koti-daily-nappi"),
-    kotiArtisti: $("#koti-artisti"),
+    kotiTasot: $("#koti-tasot"),
+    kotiLuukut: $("#koti-luukut"),
     ladder: $("#ladder"),
     hint: $("#hint"),
     form: $("#guess-form"),
@@ -4398,12 +4399,15 @@
     const pv = jouluTanaan();
     const n = pv.slice(5, 7) === "12" && Number(pv.slice(8)) <= JOULU_LUUKKUJA ? Number(pv.slice(8)) : 0;
     const t = n ? store.get(luukkuAvain(n), null) : null;
+    el.kotiLuukut.innerHTML = Array.from({ length: JOULU_LUUKKUJA }, (_, i) => {
+      const cls = !luukkuAuki(i + 1) ? "kiinni" : i + 1 === n ? "nyt" : "";
+      return `<i class="${cls}" data-vari="${LUUKKU_VARIT[i]}">${i + 1 === n ? n : ""}</i>`;
+    }).join("");
     el.navJouluNote.textContent = n ? `luukku ${n} auki` : "luukut auki loppiaiseen";
-    el.kotiJouluKuvaus.textContent = !n ? "Kaikki luukut ovat auki loppiaiseen asti."
+    el.kotiJouluKuvaus.textContent = !n ? "Luukut ovat auki loppiaiseen."
       : t && t.valmis
-        ? `Luukku ${n} pelattu, ${fmt(t.score || 0)} pistettä.`
-          + (n < JOULU_LUUKKUJA ? " Seuraava aukeaa huomenna." : " Hyvää joulua!")
-        : `Luukku ${n} on auki. Viisi joulubiisiä, suomalaisia ja ulkomaisia.`;
+        ? `Luukku ${n} pelattu.` + (n < JOULU_LUUKKUJA ? "" : " Hyvää joulua!")
+        : `Luukku ${n} on auki.`;
   }
 
   function pickFreeSong(tier) {
@@ -4577,16 +4581,22 @@
     }
   }
 
-  /* Etusivun korttien tilanne: päivän biiseistä pisteet, jos jo pelattu,
-   * ja ArtistiSpotista onko päivän artisti ratkaistu. */
+  /* Etusivun tilanne: päivän biiseistä pisteet ja tasojen osumat, jos jo
+   * pelattu, ja joulukalenterin luukut. */
   function renderKoti() {
     const nyt = new Date();
     el.kotiPvm.textContent = nyt.toLocaleDateString("fi-FI", { weekday: "long", day: "numeric", month: "long" })
       .replace(/^./, (c) => c.toUpperCase());
     const done = store.get(AVAIN.biisi.tulos(todayKey()), null);
     el.kotiDaily.textContent = done
-      ? `Pelattu tänään, ${fmt(done.score)} pistettä. Uusi sarja huomenna.`
-      : "Viisi biisiä, sama sarja kaikille. Uusi joka aamu.";
+      ? `Pelattu, ${fmt(done.score)} pistettä. Uudet biisit huomenna.`
+      : "Viisi biisiä, uudet joka aamu.";
+    el.kotiTasot.innerHTML = [1, 2, 3, 4, 5].map((taso) => {
+      // Tulokset ovat tasojärjestyksessä. Pelattuna täysi väri = tunnistettu.
+      const r = done && (done.results || [])[taso - 1];
+      const cls = r ? (r.solved ? " is-on" : " is-miss") : !done && taso === 1 ? " is-on" : "";
+      return `<span class="tchip${cls}" data-tier="${taso}">${mittari(taso, "iso")}</span>`;
+    }).join("");
     el.kotiDailyNappi.textContent = done ? "Katso tulos" : "Pelaa";
     paivitaJouluNakyvyys();
     paivitaVuosiNakyvyys();
@@ -6565,7 +6575,7 @@
     const auki = n >= VUOSI_MINIMI;
     el.kotiVuosi.hidden = !auki;
     el.navVuosi.hidden = !auki;
-    if (auki) el.kotiVuosiKuvaus.textContent = `${n} pelattua päivää koottuna yhteen.`;
+    if (auki) el.kotiVuosiN.textContent = n;
   }
 
   function renderVuosi() {

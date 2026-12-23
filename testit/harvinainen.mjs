@@ -88,18 +88,18 @@ const tunnistaa = (id, teksti, odotus, sopii = true) => {
   vaita(`${id}: "${teksti}" -> ${odotus ? `${odotus}${sopii ? "" : " (ei sovi)"}` : "ei tunnisteta"}`,
     odotus ? o && H.normalize(o.rivi.nimi) === H.normalize(odotus) && o.sopii === sopii : !o, o ? `${o.rivi.nimi} ${o.sopii}` : "");
 };
-tunnistaa("euroviisut", "kaarija", "Käärijä");
-tunnistaa("euroviisut", "Erika Wikman", "Erika Vikman");
-tunnistaa("euroviisut", "rasmus", "The Rasmus");
-tunnistaa("euroviisut", "Cheek", null);
+tunnistaa("euroviisut-edustaja-finland", "kaarija", "Käärijä");
+tunnistaa("euroviisut-edustaja-finland", "Erika Wikman", "Erika Vikman");
+tunnistaa("euroviisut-edustaja-finland", "rasmus", "The Rasmus");
+tunnistaa("euroviisut-edustaja-finland", "Cheek", null);
 tunnistaa("biisit-eppu-normaali", "kaikki häipyy", "Kaikki Häipyy, On Vain Nyt");
 tunnistaa("biisit-queen", "bohemian rapsody", "Bohemian Rhapsody");
 tunnistaa("suomalainen-yhtye", "Haloo Helsinki", "Haloo Helsinki!");
 tunnistaa("suomalainen-yhtye", "Cheek", "Cheek", false);
 tunnistaa("suomalaiset-alku-k", "Kaija Koo", "Kaija Koo");
 tunnistaa("suomalaiset-alku-k", "Sanni", "Sanni", false);
-tunnistaa("brittilainen-yhtye", "beatles", "The Beatles");
-tunnistaa("brittilainen-yhtye", "Abba", "Abba", false);
+tunnistaa("maat-brittilainen-yhtye", "beatles", "The Beatles");
+tunnistaa("maat-brittilainen-yhtye", "Abba", "Abba", false);
 tunnistaa("soitin", "kitara", "kitara");
 tunnistaa("soitin", "mikrofoni", null);
 tunnistaa("kielisoitin", "kantele", "kantele");

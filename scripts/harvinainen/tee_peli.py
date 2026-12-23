@@ -360,6 +360,54 @@ if "lajit-tyylit" in LISTAT:
     del LISTAT["genret"]
 
 
+# Liian erikoiset kysymykset pois: tavallisen pelaajan pitää keksiä heti
+# useita vastauksia. Säännöt kysymystekstin mukaan (ei koske biisejä).
+TUTUT_MAAT = ("ruotsalainen|norjalainen|tanskalainen|islantilainen|brittiläinen|irlantilainen|yhdysvaltalainen|"
+              "saksalainen|ranskalainen|italialainen|espanjalainen|kanadalainen|australialainen|jamaikalainen|"
+              "eteläkorealainen")
+TUTUT_TYYLIT_K = ("metalliyhtye|heavy metal -yhtye|thrash metal -yhtye|räppäri|naisräppäri|hiphop-yhtye|jazzmuusikko|"
+                  "punkyhtye|kantriartisti|reggae-artisti|grunge-yhtye|K-pop-yhtye|bluesmuusikko|soul-artisti|"
+                  "disko-artisti|DJ|hard rock -yhtye|poikabändi|tyttöbändi|kitaristi|rumpali|laulaja-lauluntekijä|"
+                  "eurodance-artisti|rock and roll -artisti|EDM-artisti|R&B-artisti")
+SALLITUT = [
+    # tapahtumat
+    r"Vain elämää", r"^Nimeä Euroviisujen voittaja", r"^Nimeä euroviisujen voittajakappale$",
+    r"^Nimeä maa, joka on osallistunut Euroviisuihin$", r"^Nimeä euroviisu(kappale|esiintyjä)$",
+    r"Euroviisuissa kolmen parhaan", r"^Nimeä (19[89]0|20[0-2]0)-luvu(n euroviisukappale|lla Euroviisuissa)",
+    r"^Nimeä (suomen|ruotsin)kielinen euroviisukappale$", r"^Nimeä (Suomen|Ruotsin) euroviisu",
+    r"^Nimeä elokuvasäveltäjä$", r"^Nimeä Oscar-palkittu elokuvalaulu$", r"^Nimeä musikaali$",
+    # klassinen
+    r"^Nimeä (suomalainen )?säveltäjä$", r"^Nimeä barokin säveltäjä$", r"^Nimeä (ooppera|baletti)$",
+    r"^Nimeä (Sibeliuksen|Beethovenin|Mozartin) teos$", r"^Nimeä (suomalainen )?oopperalaulaja$",
+    r"^Nimeä suomalainen kapellimestari$",
+    # maailma
+    r"^Nimeä ulkomainen (yhtye|naisartisti|miesartisti)$",
+    r"^Nimeä (ruotsalainen|brittiläinen|yhdysvaltalainen) (artisti tai yhtye|yhtye|naisartisti|miesartisti)$",
+    r"^Nimeä (saksalainen|norjalainen) yhtye$", rf"^Nimeä ({TUTUT_MAAT}) artisti tai yhtye$",
+    r"^Nimeä ruotsalainen, norjalainen, tanskalainen tai islantilainen artisti tai yhtye$",
+    r"^Nimeä 19[6-9]0-luvulla aloittanut (brittiyhtye|yhdysvaltalainen yhtye)$",
+    rf"^Nimeä ({TUTUT_TYYLIT_K})$",
+    # suomi
+    r"^Nimeä suomalainen (artisti tai yhtye|yhtye|naisartisti|miesartisti)$",
+    r"^Nimeä suomalainen (metalliyhtye|räppäri|hiphop-yhtye|punkyhtye|DJ|iskelmälaulaja|kitaristi|"
+    r"laulaja-lauluntekijä|rumpali|duo)$",
+    r"^Nimeä (helsinkiläinen|tamperelainen|turkulainen|oululainen) (artisti tai yhtye|yhtye)$",
+    r"listaykkös", r"jonka nimi alkaa [A-ZÅÄÖ]-kirjaimella$",
+    # lajit
+    r"^Nimeä (kieli|puhallin|lyömä|kosketin|vaski)?soitin$", r"^Nimeä sinfoniaorkesterin soitin$",
+    r"^Nimeä musiikkityyli", r"^Nimeä (rockin|metallin) alalaji$", r"^Nimeä elektronisen musiikin tyyli$",
+    r"^Nimeä (pari)?tanssi$", r"^Nimeä lauluäänen tyyppi$", r"^Nimeä musiikin tempomerkintä$",
+]
+SALLITUT_RE = re.compile("|".join(f"(?:{s})" for s in SALLITUT))
+ennen_karsintaa = len(K)
+# Biiseissä vain tunnetuimmat artistit (sija r), albumeissa vielä tiukemmin.
+def tuttu_biisi(q):
+    r = q.get("r", 9999)
+    return r <= (150 if "albumi" in q["k"] else 250)
+K[:] = [q for q in K if (tuttu_biisi(q) if q["p"] == "biisit" else bool(SALLITUT_RE.search(q["k"])))]
+print("karsittu liian erikoisia:", ennen_karsintaa - len(K))
+
+
 def tayttaa(r, e):
     if any(not set(ryhma) & set(r["tagit"]) for ryhma in e.get("t", [])):
         return False

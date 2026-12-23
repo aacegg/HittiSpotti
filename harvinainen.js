@@ -618,7 +618,6 @@
     });
     $("h-aloita").addEventListener("click", () => { tila.nyt = tila.peli.vastaukset.length; aloitaKysymys(); });
     $("h-lomake").addEventListener("submit", (e) => { e.preventDefault(); yrita(); });
-    $("h-ohita").addEventListener("click", ohita);
     $("h-seuraava").addEventListener("click", seuraava);
     $("h-jaa").addEventListener("click", jaa);
     if (TESTISIVU || PAIKALLINEN) {

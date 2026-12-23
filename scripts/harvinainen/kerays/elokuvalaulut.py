@@ -83,7 +83,7 @@ def nimi_ja_linkki(raakanimi):
     n = re.sub(r"\s+[-–—]\s+.*$", "", n)
     n = re.sub(r"\s*[\(\[]reprise.*$", "", n, flags=re.I)
     n = n.strip(' "“”*.,:;')
-    if not n or len(n) > 70 or len(n) < 2 or ROSKA.search(n) or "|" in n or "=" in n or "{" in n or "[" in n:
+    if not n or n.count("(") != n.count(")") or re.search(r"(?i)inspirado|\(quotes", n) or len(n) > 70 or len(n) < 2 or ROSKA.search(n) or "|" in n or "=" in n or "{" in n or "[" in n:
         return None, None
     if re.match(r"(?i)^(act [ivx\d]+|disc \d|side \w+|title|song|no\.?|the company|ensemble)$", n):
         return None, None
@@ -93,6 +93,9 @@ def nimi_ja_linkki(raakanimi):
 def kappaleluettelot(t):
     """{{Track listing}} -mallit ja wikitaulukoiden lainausmerkkinimet."""
     t = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>|<!--.*?-->", "", t, flags=re.S)
+    # Pelkät taustamusiikkiluettelot (score) pois.
+    osat = re.split(r"(?m)^(?=={2,5}[^=]|\{\{\s*[Tt]rack ?list)", t)
+    t = "".join(o for o in osat if not re.search(r"(?i)^=+[^=\n]*score|headline\s*=[^\n]*score", o[:400]))
     ulos = []
     for m in re.finditer(r"(?m)^\s*\|\s*title\d+\s*=\s*(.+?)\s*(?=$|\|\s*[a-z_]+\d+\s*=)", t):
         ulos.append(m.group(1))
@@ -164,7 +167,10 @@ The Muppet Movie|Willy Wonka & the Chocolate Factory|Wonka (film)|Charlie and th
 Over the Rainbow|The Polar Express (film)|Chitty Chitty Bang Bang|Labyrinth (1986 film)|The Commitments (film)|
 School of Rock|Begin Again (film)|Once (film)|Sister Act|Sister Act 2: Back in the Habit"""
 
-MUUT = """Rocky|Rocky III|Rocky IV|Ghostbusters|Titanic (1997 film)|The Bodyguard|Pulp Fiction|Reservoir Dogs|
+MUUT = """Ghostbusters: Original Soundtrack Album|Men in Black: The Album|Armageddon: The Album|Godzilla: The Album|
+Kill Bill Vol. 1 Original Soundtrack|Kill Bill Vol. 2 Original Soundtrack|Bridget Jones's Diary (soundtrack)|Barbie the Album|
+Fight Club|Flashdance (soundtrack)|Footloose (1984 soundtrack)|Grease: The Original Soundtrack from the Motion Picture|
+Saturday Night Fever (soundtrack)|Dirty Dancing (soundtrack)|Top Gun (soundtrack)|Rocky|Rocky III|Rocky IV|Ghostbusters|Titanic (1997 film)|The Bodyguard|Pulp Fiction|Reservoir Dogs|
 Kill Bill: Volume 1|Kill Bill: Volume 2|Django Unchained|Guardians of the Galaxy (film)|Guardians of the Galaxy Vol. 2|
 Guardians of the Galaxy Vol. 3|Top Gun|Top Gun: Maverick|Pretty Woman|Trainspotting (film)|Forrest Gump|
 The Breakfast Club|Back to the Future|The Twilight Saga: New Moon|Twilight (2008 film)|The Twilight Saga: Eclipse|

@@ -480,7 +480,7 @@ K[:] = [q for q in K if _paras[q["k"]] is q]
 # Kirjainkysymyksiä olisi liikaa: "artisti alkaen A" riittää, eikä samaa
 # kysytä erikseen ulkomaisista, naisista ja miehistä. Muutama kysymys on
 # vaikea ilman alan harrastusta.
-LIIKAA = re.compile(r"^(ulkomaiset-alku-|suomi-(nainen|mies)-alku-|suomi-ykkos(single|albumi)(-yhtye|-nainen|-mies)?$|suomi-ykkosalbumi-ulkomainen$|thrash-yhtye$|suomalainen-kapellimestari$)")
+LIIKAA = re.compile(r"^(ulkomaiset-alku-|suomi-(nainen|mies)-alku-|suomi-ykkos(single|albumi)(-yhtye|-nainen|-mies)?$|suomi-ykkosalbumi-ulkomainen$|thrash-yhtye$|lajit-tempo$|suomalainen-kapellimestari$)")
 K[:] = [q for q in K if not LIIKAA.match(q["id"])]
 # Käsin tarkistetut taivutukset: keruu kiersi epävarmat muodolla "biisi, jonka
 # esittää X" ja taivutti osan monisanaisista nimistä väärin.

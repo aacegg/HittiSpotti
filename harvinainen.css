@@ -85,7 +85,14 @@ html:has(body.h-pelissa), body.h-pelissa { overflow: hidden; overscroll-behavior
 /* Levykauppa koko näytön taustana pelin aikana.
    Yläreunan liukuväri pitää kysymyksen luettavana. */
 .h-tausta { display: none; position: fixed; z-index: 0; inset: 0; max-width: 560px; margin: 0 auto; overflow: hidden; }
-body.h-pelissa .h-tausta { display: block; }
+body.h-pelissa .h-tausta { display: block; top: var(--vvy, 0px); bottom: auto; height: var(--vvh, 100dvh); }
+/* Pelinäkymä seuraa näkyvää aluetta (visualViewport): kun iPhonen
+   näppäimistö aukeaa ja selain vierittää, kysymys pysyy ylhäällä ja
+   vastausrivi näppäimistön päällä. */
+body.h-pelissa .h-sivu {
+  position: fixed; left: 0; right: 0; top: var(--vvy, 0px); height: var(--vvh, 100dvh);
+  overflow: hidden; padding-top: calc(16px + env(safe-area-inset-top));
+}
 .h-tausta::after {
   content: ""; position: absolute; inset: 0; pointer-events: none; transition: opacity .6s;
   background: linear-gradient(var(--bg) 0, rgb(10 9 8 / .9) 30%, rgb(10 9 8 / 0) 48%);
@@ -106,10 +113,9 @@ body:has(.h-vastattu) .h-tausta::after { opacity: .75; }
 #h-kauppa .h-levykansi .h-levy-pisteet { font-size: 6.2px; text-anchor: middle; }
 .h-takaisin { font-size: 22px; line-height: 1; color: var(--muted); text-decoration: none; }
 
-/* Vastausrivi ruudun alalaidassa; näppäimistön auetessa se nousee sen
-   yläpuolelle (--nappis, ks. harvinainen.js). Viesti rivin yläpuolella. */
+/* Vastausrivi pelinäkymän alalaidassa. Viesti rivin yläpuolella. */
 #h-lomake {
-  position: fixed; z-index: 2; left: 0; right: 0; bottom: var(--nappis, 0px); max-width: 560px; margin: 0 auto;
+  position: absolute; z-index: 2; left: 0; right: 0; bottom: 0;
   display: flex; flex-direction: column; padding: 40px 16px calc(10px + env(safe-area-inset-bottom));
   background: linear-gradient(rgb(10 9 8 / 0), rgb(10 9 8 / .9) 38%, var(--bg));
   transition: opacity .25s;
@@ -181,7 +187,7 @@ body:has(.h-vastattu) .h-tausta::after { opacity: .75; }
 .h-loyto { margin: 0 0 16px; }
 /* Paljastuksen tekstit ruudun alalaidassa kohtauksen päällä. */
 #h-paljastus {
-  position: fixed; z-index: 2; left: 0; right: 0; bottom: 0; max-width: 560px; margin: 0 auto;
+  position: absolute; z-index: 2; left: 0; right: 0; bottom: 0;
   padding: 56px 16px calc(20px + env(safe-area-inset-bottom));
   background: linear-gradient(rgb(10 9 8 / 0), rgb(10 9 8 / .88) 34%, var(--bg));
 }

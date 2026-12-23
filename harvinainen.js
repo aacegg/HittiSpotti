@@ -506,12 +506,24 @@
     document.addEventListener("touchmove", (e) => {
       if (document.body.classList.contains("h-pelissa")) e.preventDefault();
     }, { passive: false });
-    // Näppäimistön korkeus, jotta alalaidan vastausrivi nousee sen päälle (iOS).
+    // Näkyvän alueen paikka ja korkeus: pelinäkymä asettuu siihen, joten
+    // näppäimistön auetessa vastausrivi on sen päällä ja kysymys ylhäällä.
     const vv = window.visualViewport;
     if (vv) {
-      const nappis = () => document.documentElement.style.setProperty("--nappis", `${Math.max(0, innerHeight - vv.height - vv.offsetTop)}px`);
-      vv.addEventListener("resize", nappis);
-      vv.addEventListener("scroll", nappis);
+      let odottaa = false;
+      const nakyvaAlue = () => {
+        odottaa = false;
+        const s = document.documentElement.style;
+        s.setProperty("--vvy", `${vv.offsetTop}px`);
+        s.setProperty("--vvh", `${vv.height}px`);
+        if (document.body.classList.contains("h-pelissa") && !$("h-kysymys").classList.contains("h-vastattu")) {
+          const a = kokoAsento(); asetaKamera(a.k, a.x, a.y);
+        }
+      };
+      const ajasta = () => { if (!odottaa) { odottaa = true; requestAnimationFrame(nakyvaAlue); } };
+      vv.addEventListener("resize", ajasta);
+      vv.addEventListener("scroll", ajasta);
+      nakyvaAlue();
     }
     addEventListener("resize", () => {
       if (!$("h-kysymys").classList.contains("h-vastattu")) { const a = kokoAsento(); asetaKamera(a.k, a.x, a.y); }

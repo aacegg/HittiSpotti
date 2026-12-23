@@ -96,13 +96,22 @@ body.h-pelissa .h-sivu {
   content: ""; position: absolute; inset: 0; pointer-events: none; transition: opacity .6s;
   background: linear-gradient(var(--bg) 0, rgb(10 9 8 / .9) 30%, rgb(10 9 8 / 0) 48%);
 }
-body:has(.h-vastattu) .h-tausta::after { opacity: .25; }
+body:has(.h-vastattu) .h-tausta::after { opacity: .3; }
+/* Hyllynäkymässä yläpalkille tumma tausta, ettei seinän kirjavuus sotke sitä. */
+.h-tila { position: relative; z-index: 1; }
+.h-tila::before {
+  content: ""; position: absolute; z-index: -1; inset: -40px -100vw -22px; pointer-events: none;
+  background: linear-gradient(var(--bg) 60%, rgb(10 9 8 / 0)); opacity: 0; transition: opacity .4s;
+}
+.h-vastattu .h-tila::before { opacity: 1; }
+#h-kauppa .h-laari { transition: opacity .4s; }
+body:has(.h-vastattu) #h-kauppa .h-laari { opacity: 0; }
 /* Alalaidan häivytys koko ruudun levyisenä vastausrivin ja paljastuksen alle. */
 .h-tausta::before {
   content: ""; position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; height: 22%; pointer-events: none;
-  background: linear-gradient(rgb(10 9 8 / 0), rgb(10 9 8 / .9) 50%, var(--bg)); transition: height .5s;
+  background: linear-gradient(rgb(10 9 8 / 0), rgb(10 9 8 / .96) 22%, var(--bg)); transition: height .5s;
 }
-body:has(.h-vastattu) .h-tausta::before { height: 40%; }
+body:has(.h-vastattu) .h-tausta::before { height: 31%; }
 #h-kauppa { display: block; width: 100%; height: 100%; }
 /* Kaupan sivuosat vain leveällä näytöllä (sama raja kuin harvinainen.js:n kokoAsento). */
 @media (max-width: 699px) { #h-sivut { display: none; } }

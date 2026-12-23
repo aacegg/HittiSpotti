@@ -228,8 +228,10 @@
     // Lattia ja levylaari
     o.push(rec(-5000, 650, 10390, 3000, "url(#h-lattia)"));
     o.push(sivut(sat));
+    o.push('<g class="h-laari">');
     ["#5ecf9a", "#f5b32e", "#ff5f6d", "#f2ebdf"].forEach((c, i) => o.push(rec(170 + i * 8, 668 + i * 3, 60 - i * 4, 52 - i * 3, "#0a0908"), rec(172 + i * 8, 670 + i * 3, 56 - i * 4, 48 - i * 3, c)));
     o.push(`<circle cx="214" cy="700" r="10" fill="#0a0908"/><circle cx="214" cy="700" r="3" fill="#ff5f6d"/>`, rec(160, 708, 104, 44, "#4a301c"), rec(160, 708, 104, 5, "#5a3a22"));
+    o.push("</g>");
     // Tasojen himmennys ja nimet (paljastuksessa)
     const tasot = TASOT.slice().reverse();
     const himm = tasot.map((x, ti) => `<rect class="h-himmennys" data-ti="${ti}" x="${HY.x - 6}" y="${tasonYla(ti) - 2}" width="${HY.w + 12}" height="${HY.t}" fill="#0a0908"/>`).join("");
@@ -294,7 +296,7 @@
     // kutistu eikä hypi, kun näppäimistö aukeaa tai sulkeutuu.
     return sovita(leve ? { x: -340, y: OFS + 200, w: 1120, h: 520 } : { x: 6, y: OFS + 216, w: KW - 12, h: 560 }, 0.36, 0.86);
   };
-  const hyllyAsento = () => sovita({ x: HY.x - 8, y: OFS + HY.y - 10, w: HY.w + 16, h: HY.t * 5 + 14 }, 0.1, 0.71);
+  const hyllyAsento = () => sovita({ x: HY.x - 8, y: OFS + HY.y - 10, w: HY.w + 16, h: HY.t * 5 + 14 }, 0.1, 0.67);
   const tasoAsento = (ti) => sovita({ x: HY.x - 4, y: OFS + tasonYla(ti) - 14, w: 150, h: HY.t + 22 }, 0.24, 0.66);
 
   function nimiRiveiksi(nimi) {

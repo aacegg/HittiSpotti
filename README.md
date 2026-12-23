@@ -351,8 +351,9 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   sävellyksiä (muuten Marilyn Monroe olisi yleisin naisartisti),
   suomalaisille lisäksi HittiSpotin tunnistustilastoista. Suosiosta
   käytetään vain järjestystä: ennuste lasketaan vastauksen sijasta
-  kysymyksen sopivien joukossa (`sija`, `hanta`). Ennuste painaa vähintään
-  100 vastauksen verran, ja oikeat vastaukset korvaavat sen vähitellen.
+  kysymyksen sopivien joukossa (`sija`, `hanta`). Oikeat vastaukset
+  korvaavat ennusteen vähitellen: yleisen vastauksen nopeasti, harvinaisen
+  hitaasti, jottei yksi sattuma romahduta pisteitä (`harvinaisuus`).
   Määrät ovat kysymyskohtaisia kaikkien päivien yli (taulu `harv_vastaukset`).
 - **Pisteet** lukittuvat vastaushetkellä. Ne kertovat, kuinka moni keksii
   harvinaisemman vastauksen kuin pelaaja, joten hyllytasot jakautuvat joka

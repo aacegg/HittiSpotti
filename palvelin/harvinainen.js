@@ -24,7 +24,7 @@
 // valinta ei käytä sitä: ei kategorioita.
 export const PAIKAT = ["suomi", "maailma", "biisit", "lajit", "klassinen", "tapahtumat", "kirjain"];
 export const PAIVASSA = 7;
-export const K = 100;      // ennusteen paino vastauksina, vähintään
+const A = 0.5;             // ennusteen varmuus, ks. harvinaisuus()
 const ALKU = Date.UTC(2026, 11, 22);   // päivä 0
 
 /* Vertailumuoto: sama kuin scripts/harvinainen/nimet.py:n nrm(). Heittomerkit
@@ -419,39 +419,39 @@ function hanta(r, n) {
 const sijanOsuus = (r, n) => hanta(r - 0.5, n) - hanta(r + 0.5, n);
 export const ennuste = (kysymys, pop) => sijanOsuus(sija(kysymys, pop), kysymys.n);
 
-/* Pelaajien vastaukset (rivit: { vastaus, e, n }) ja ennuste yhdessä. Ennuste
- * painaa vähintään K vastauksen verran, ja enemmän silloin, kun kysymykseen
- * tulee koko ajan uusia vastauksia (Good-Turing: kerran annettujen määrä
- * kertoo, kuinka usein seuraavakin on uusi). Muuten avoimissa kysymyksissä
- * jokainen uusi vastaus olisi Keräilykappale. Palauttaa osuuden (kuinka moni antaa saman
- * vastauksen) ja harvemmat (kuinka moni antaa harvinaisemman). */
+/* Pelaajien vastaukset (rivit: { vastaus, e, n }) ja ennuste yhdessä.
+ * Vastauksen osuus = (A + n) / (A / e + kaikki): harvinaiseksi arvioidun
+ * vastauksen ennuste vaihtuu hitaasti ja yleisen nopeasti, joten yksi
+ * sattuma ei pudota harvinaista vastausta tavalliseksi. Palauttaa osuuden
+ * (kuinka moni antaa saman vastauksen), harvemmat (kuinka moni antaa
+ * harvinaisemman) ja pelkän ennusteen harvemmista. */
+const arvioituOsuus = (e, n, kaikki) => (A + n) / (A / Math.max(e, 1e-9) + kaikki);
 export function harvinaisuus(kysymys, pop, vastaus = null, rivit = []) {
-  const r = sija(kysymys, pop), e = sijanOsuus(r, kysymys.n);
+  const N = kysymys.n;
+  const r = sija(kysymys, pop), e = sijanOsuus(r, N);
   const kaikki = rivit.reduce((a, x) => a + x.n, 0);
   const oma = rivit.find((x) => x.vastaus === vastaus);
-  const kerran = rivit.filter((x) => x.n === 1).length;
-  const uutta = Math.max(0.02, 1 - rivit.reduce((a, x) => a + x.e, 0));
-  const paino = Math.max(K, Math.min(kerran / uutta, 3 * kaikki));
-  const c = (oma ? oma.n : 0) + paino * e;
-  // Sija, jolla ennuste yksinään antaisi saman määrän kuin tällä vastauksella nyt on.
-  let raja = r;
-  if (oma) {
-    let ala = 0.5, yla = kysymys.n;
-    for (let i = 0; i < 40; i++) {
-      const m = (ala + yla) / 2;
-      if (sijanOsuus(Math.max(1, m), kysymys.n) * paino > c) ala = m; else yla = m;
-    }
-    raja = ala <= 0.6 ? 0 : ala;
+  const osuus = arvioituOsuus(e, oma ? oma.n : 0, kaikki);
+  // Kaikki listan vastaukset ennusteen sijoilla, isot sijat könttinä.
+  let summa = 0, harvemmat = 0;
+  for (let ala = 1; ala <= N;) {
+    const yla = Math.min(N, Math.max(ala, Math.floor(ala * 1.08)));
+    const m = yla - ala + 1, keski = (ala + yla) / 2;
+    const o = m * arvioituOsuus(sijanOsuus(keski, N), 0, kaikki);
+    summa += o;
+    if (oma ? arvioituOsuus(sijanOsuus(keski, N), 0, kaikki) < osuus : ala > r) harvemmat += o;
+    else if (!oma && yla > r) harvemmat += o * (yla - r) / m;
+    ala = yla + 1;
   }
-  let harvemmat = paino * (raja ? hanta(raja + 0.5, kysymys.n) : 1);
+  // Annetut vastaukset siirtyvät ennusteen paikalta oikealle paikalleen.
   for (const x of rivit) {
-    if (paino * x.e < c) harvemmat -= paino * x.e;         // siirtyy ennusteesta oikeisiin
+    const ennen = arvioituOsuus(x.e, 0, kaikki), nyt = arvioituOsuus(x.e, x.n, kaikki);
+    summa += nyt - ennen;
+    if (ennen < osuus) harvemmat -= ennen;
     if (x === oma) continue;
-    const cx = x.n + paino * x.e;
-    if (cx < c) harvemmat += cx; else if (cx === c) harvemmat += cx / 2;
+    if (nyt < osuus) harvemmat += nyt; else if (nyt === osuus) harvemmat += nyt / 2;
   }
-  return { osuus: c / (kaikki + paino), harvemmat: Math.min(1, Math.max(0, harvemmat / (kaikki + paino))),
-    ennuste: hanta(r + 0.5, kysymys.n), e };
+  return { osuus: osuus / summa, harvemmat: Math.min(1, Math.max(0, harvemmat / summa)), ennuste: hanta(r + 0.5, N), e };
 }
 
 /* Pisteet sen mukaan, kuinka moni keksii harvinaisemman vastauksen. Näin

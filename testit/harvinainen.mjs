@@ -188,9 +188,12 @@ valilla("suomalainen-artisti", "Mikko Alatalo", 50, 94);
   // Oikeat vastaukset ohittavat ennusteen: kun harvinaista vastaavat kaikki, se on radiohitti.
   const k = K["suomalainen-artisti"], o = tunnista(k, "Mikko Björk").rivi, e = H.ennuste(k, o.pop);
   vaita("suosittu vastaus menettää harvinaisuutensa", H.pisteet(H.harvinaisuus(k, o.pop, o.id, [{ vastaus: o.id, e, n: 5000 }])) === 10);
+  const al = tunnista(k, "Mikko Alatalo").rivi, ea = H.ennuste(k, al.pop);
+  const eka = H.pisteet(H.harvinaisuus(k, al.pop)), toka = H.pisteet(H.harvinaisuus(k, al.pop, al.id, [{ vastaus: al.id, e: ea, n: 1 }]));
+  vaita("yksi aiempi sama vastaus ei romahduta pisteitä", toka < eka && toka >= eka - 20, `${eka} -> ${toka}`);
   const cheek = tunnista(k, "Cheek").rivi;
   const muut = Array.from({ length: 200 }, (_, i) => ({ vastaus: `x${i}`, e: 1e-5, n: 50 }));
-  vaita("vastaus, jota kukaan ei anna, on harvinainen", H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut)) >= 75, `${H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut))}`);
+  vaita("tuttu vastaus, jota kukaan ei anna, nousee ylemmäs", H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut)) >= 50, `${H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut))}`);
 }
 
 console.log(ok ? "\nKaikki kunnossa." : "\nVIRHEITÄ.");

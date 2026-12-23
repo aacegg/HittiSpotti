@@ -81,7 +81,13 @@ def biisikysymykset():
     return {nrm(q["id"][7:].replace("-", " ")): q for q in kaikki if q["id"].startswith("biisit-")}
 
 
+def raitahaku(nimi, **kw):
+    """Artistin nimellä löytyvät raidat. Osalta suosituimpien lista on Deezerissä tyhjä, mutta haku löytää biisit."""
+    return [t for i in (0, 100) for t in hae("search?" + urllib.parse.urlencode({"q": nimi, "limit": 100, "index": i}), **kw).get("data", [])]
+
+
 def nouda(r):
+    raitahaku(r["nimi"])
     for a in ehdokkaat(r["nimi"]):
         hae(f"artist/{a['id']}/top?limit=100")
         if nrm(r["nimi"]) in KYSYTYT:
@@ -142,7 +148,7 @@ if __name__ == "__main__" and "hae" in sys.argv:
 # ---------------------------------------------------------------- vertailu peliin
 
 ROSKA = re.compile(r"\b(intro|outro|skit|interlude|medley|karaoke|playback|instrumental|instrumentaali|potpuri|potpourri|"
-                   r"commentary|remix|megamix|mix|live|demo|radio edit|osa \d+|part \d+|pt|sikermä|trailer|äänitys|vip)\b|medley|Pt\.", re.I)
+                   r"commentary|remix|megamix|mix|live|demo|radio edit|osa \d+|part \d+|pt|trailer|äänitys|vip)\b|medley|sikermä|Pt\.", re.I)
 
 
 FI_MUOTO = re.compile(r"(ssa|lla|sta|lta|lle|ksi|nen|mme|tte|kaan|aan|een|iin|uun|inen|uus|ton|lee|vat|taa|kaa|jat|set)$|(.)\\2.*(.)\\3|uo|ie[ln]|yy|aa|uu")
@@ -160,12 +166,17 @@ def siisti(raita):
     return t[0].upper() + t[1:] if t.islower() else t
 
 
-def raidat(aid, albumeista):
+def raidat(aid, nimi, albumeista):
     """[(nimi, rank, sija, albumi)] artistin omista raidoista, suosituimmat ensin. Sija on None, jos biisi ei ole kärjessä."""
     ulos = {}
     top = hae(f"artist/{aid}/top?limit=100", vain_muisti=True).get("data", [])
     muut = [{**r, "album": a} for a in albumit(aid, vain_muisti=True)[:40]
             for r in hae(f"album/{a['id']}/tracks?limit=100", vain_muisti=True).get("data", [])] if albumeista else []
+    haetut = [r for r in raitahaku(nimi, vain_muisti=True) if r.get("artist", {}).get("id") == aid]
+    if len(top) < 20:       # lista vajaa: kärki hausta suosion mukaan
+        top = sorted(top + haetut, key=lambda r: -r.get("rank", 0))
+    else:
+        muut = haetut + muut
     for i, r in enumerate(top + muut):
         if i >= len(top) and r.get("artist", {}).get("id") != aid:
             continue
@@ -202,6 +213,10 @@ def tee():
     def kieli(n):
         if re.search(r"[^a-zåäöéü0-9 ',.!?&:-]", n.lower()):
             return []
+        w = nrm(n).split()
+        # Vähintään puolet sanoista pitää olla ennestään tuttua suomea.
+        if not re.search("[äö]", n) and sum(sanat["suomeksi"][x] > sanat["englanniksi"][x] for x in w) < len(w) / 2:
+            return ["englanniksi"] if all(sanat["englanniksi"][x] > sanat["suomeksi"][x] for x in w) else []
         p = sum(math.log((sanat["suomeksi"][w] + .5) / (sanat["englanniksi"][w] + .5) / 5) if sanat["suomeksi"][w] + sanat["englanniksi"][w]
                 else (0.6 if FI_MUOTO.search(w) else -0.8) for w in nrm(n).split()) + (2 if re.search("[äö]", n) else 0)
         return ["suomeksi"] if p > 0.5 else ["englanniksi"] if p < -1.5 else []
@@ -216,13 +231,19 @@ def tee():
         al = aliakset(lista) if q else None
         paras = None
         for e in ehdokkaat(a["nimi"], vain_muisti=True):
-            rt = raidat(e["id"], bool(q))
+            rt = raidat(e["id"], a["nimi"], bool(q))
             if q:
                 osuu = sum(nrm(n) in al for n, *_ in rt)
             else:
                 osuu = sum(nrm(n) in tutut_fi and ("suomeksi" in tutut_fi[nrm(n)]["tagit"] or " " in nrm(n)) and len(nrm(n)) > 5 for n, *_ in rt)
             if rt and (not paras or osuu > paras[0]):
                 paras = (osuu, rt, e)
+        # Pieni artisti, jonka biisejä pelissä ei vielä ole: riittää, että
+        # selvä enemmistö nimistä on suomea (samanniminen ulkomainen karsiutuu).
+        if not q and paras and paras[0] < 2 and len(paras[1]) >= 4 and \
+                sum(kieli(n) == ["suomeksi"] for n, *_ in paras[1]) >= 0.6 * len(paras[1]):
+            valitut.append((a, None, None, None, [(n, rk, i) for n, rk, i, _ in paras[1] if kieli(n) == ["suomeksi"]]))
+            continue
         if not paras or paras[0] < (4 if q else 2) or paras[0] < len(paras[1]) * 0.12:
             raportti.append((a["nimi"], "ei varmaa osumaa", bool(q)))
             continue
@@ -237,7 +258,7 @@ def tee():
             alb[x].append(tuttu(n) and (kieli(n) == ["suomeksi"] or not suomenkielinen))
         rt = [(n, rk, i) for n, rk, i, x in paras[1]
               if tuttu(n) or (suomenkielinen and kieli(n) == ["suomeksi"])
-              or (sum(alb[x]) >= 2 and sum(alb[x]) >= 0.3 * len(alb[x]) and (not suomenkielinen or sum(alb[x]) >= 0.5 * len(alb[x])))]
+              or (not suomenkielinen and kieli(n) and sum(alb[x]) >= 2 and sum(alb[x]) >= 0.3 * len(alb[x]))]
         valitut.append((a, q, lista, al, rt))
         parit += [(rk, tutut_fi[nrm(n)]["pop"]) for n, rk, _ in rt if nrm(n) in tutut_fi and rk]
     parit.sort()
@@ -273,10 +294,16 @@ def tee():
         al = aliakset(lista)
         maarat = collections.Counter()
         nimet = {}
+        etu = re.compile(r"^([^:]{3,25}?)\s*:\s*")      # "Merikanto : Aa tuuti lasta"
+        saveltajat = set()
         for x in teema_albumit(lid, vain_muisti=True):
             for r in hae(f"album/{x['id']}/tracks?limit=100", vain_muisti=True).get("data", []):
                 n = siisti(r)
-                if n and nrm(n) not in al:
+                e = etu.match(n or "")
+                if e:
+                    saveltajat |= {nrm(e[1]), nrm(e[1]).split()[0]}
+                    n = n[e.end():] if lid != "laulut-kansan" or nrm(e[1]) in ("trad", "kansanlaulu") else None
+                if n and nrm(n) and nrm(n) not in al:
                     maarat[nrm(n)] += 1
                     nimet.setdefault(nrm(n), n)
         if nimi_re:
@@ -285,13 +312,17 @@ def tee():
                     if re.search(nimi_re, n, re.I) and nrm(n) not in al:
                         maarat[nrm(n)] += 0
                         nimet.setdefault(nrm(n), n)
-        for k, m in maarat.items():      # usealla levyllä = tutumpi
+        for k, m in maarat.items():
+            if k in saveltajat:
+                continue
+            # usealla levyllä = tutumpi
             lisaa[lid][k] = {"n": nimet[k], "sijalle": int(len(lista) * (0.25 if m >= 4 else 0.45 if m >= 2 else 0.75))}
 
     ulos = {"lisaa": {lid: sorted(d.values(), key=lambda x: nrm(x["n"])) for lid, d in sorted(lisaa.items())}}
     (HAK / "data" / "korjaukset" / "deezer.json").write_text(json.dumps(ulos, ensure_ascii=False, indent=0) + "\n")
     print("artisteja", len(valitut), "ilman varmaa osumaa", len(raportti), "joista kysyttyjä", [r[0] for r in raportti if r[2]])
     print({lid: len(d) for lid, d in ulos["lisaa"].items() if not lid.startswith("biisit-")})
+    print("pieniä ilman osumaa:", [r[0] for r in raportti][:60])
     print("biisikysymyksiin", sum(uusia_q.values()), uusia_q.most_common(25))
     return ulos
 

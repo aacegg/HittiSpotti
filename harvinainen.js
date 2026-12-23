@@ -8,6 +8,7 @@
  * vastauksia ja tulevia kysymyksiä ei näe selaimesta etukäteen:
  *   GET  /harvinainen/paiva?p=   päivän kysymysten tekstit
  *   POST /harvinainen/vapaa      { n } -> vapaan pelin kierros, n = jo nähdyt
+ *   POST /harvinainen/ilmoita    { k, t } -> hylätty vastaus oli pelaajan mielestä oikein
  *   POST /harvinainen/vastaa     { p, k, t } -> ok / eisovi / tuntematon
  * Muiden vastauksia ei näytetä koskaan, vain oma vastaus, sen taso ja pisteet.
  *
@@ -447,6 +448,7 @@
       return;
     }
     piilotaEhdotus();
+    if (v.tila !== "tarkenna") muistaHylatty(teksti);
     $("h-viesti").textContent = v.tila === "tarkenna" ? "Kirjoita tarkemmin tai keksi toinen."
       : v.tila === "eisovi" ? `${v.nimi} ${v.syy}. Keksi toinen.`
       : `Ei löydy hyllystä: "${teksti}". Kokeile toista.`;
@@ -456,6 +458,35 @@
     $("h-kentta").select();
     // Aika voi loppua odotuksen aikana.
     if (Date.now() >= tila.loppuu) ohita();
+  }
+
+  /* Hylätyt tekstit kysymyksittäin talteen: tulossivulla pelaaja voi
+   * ilmoittaa, että vastaus oli oikein. Enintään viisi kysymystä kohti. */
+  function muistaHylatty(teksti) {
+    const h = (tila.peli.hylatyt = tila.peli.hylatyt || {});
+    const lista = (h[tila.nyt] = h[tila.nyt] || []);
+    if (lista.length >= 5 || lista.some((x) => x.t.toLowerCase() === teksti.toLowerCase())) return;
+    lista.push({ t: teksti });
+    tallenna();
+  }
+
+  const hylatytHtml = (i) => ((tila.peli.hylatyt || {})[i] || []).map((x, j) => `<p class="h-r-hylatty">
+        <span>Ei kelvannut: <b>${esc(x.t)}</b></span>
+        <button type="button" data-i="${i}" data-j="${j}"${x.ok ? " disabled" : ""} aria-label="Ilmoita, että ${esc(x.t)} oli oikein">${x.ok ? "Ilmoitettu" : "Oli oikein"}</button></p>`).join("");
+
+  async function ilmoitaOikeaksi(nappi) {
+    const { i, j } = nappi.dataset;
+    const x = tila.peli.hylatyt[i][j];
+    nappi.disabled = true;
+    try {
+      await palvelin("/harvinainen/ilmoita", { k: tila.kysymykset[i].id, t: x.t });
+      x.ok = 1;
+      tallenna();
+      nappi.textContent = "Ilmoitettu";
+    } catch {
+      nappi.disabled = false;
+      nappi.textContent = "Yritä uudestaan";
+    }
   }
 
   function ohita() {
@@ -701,6 +732,7 @@
         <p class="h-r-kysymys">${esc(k.k)}</p>
         <p class="h-r-vastaus"><span>${v.ohi ? "Ei vastausta" : esc(v.nimi)}</span><b>${v.pisteet} p</b></p>
         <p class="h-r-muut">${t ? t.nimi : "Aika loppui."}</p>
+        ${hylatytHtml(i)}
       </li>`;
     }).join("");
     $("h-tasot").innerHTML = TASOT.map((x, i) => `<li class="h-t${x.t}"><b>${x.nimi}</b> <span>${x.min}${i ? `–${TASOT[i - 1].min - 1}` : "–100"} p.</span> ${x.kuvaus}</li>`).join("");
@@ -792,6 +824,7 @@
     // Kirjoittamisen jatkaminen on sama kuin En.
     $("h-kentta").addEventListener("input", () => { if (tila.ehdotus) { piilotaEhdotus(); $("h-viesti").textContent = ""; } });
     $("h-seuraava").addEventListener("click", seuraava);
+    $("h-rivit").addEventListener("click", (e) => { const n = e.target.closest(".h-r-hylatty button"); if (n) ilmoitaOikeaksi(n); });
     $("h-jaa").addEventListener("click", jaa);
     $("h-vapaa").addEventListener("click", pelaaVapaata);
     $("h-uusi").addEventListener("click", pelaaVapaata);

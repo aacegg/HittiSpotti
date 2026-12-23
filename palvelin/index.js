@@ -635,6 +635,27 @@ export default {
       }), 200, origin);
     }
 
+    /* Levyjahti: pelaaja ilmoittaa tulossivulla, että hylätty vastaus oli
+     * oikein. { k, t }. Ilmoitus ei muuta pisteitä eikä hyväksy vastausta,
+     * vaan jää ylläpitäjän luettavaksi. Vastaus on sama, oli kysymystä tai
+     * ei, jotta tulevia kysymyksiä ei voi kokeilla tunnisteilla. */
+    if (req.method === "POST" && url.pathname === "/harvinainen/ilmoita") {
+      if (!origin) return vastaus('{"virhe":"ei sallittu"}', 403, origin);
+      const teksti = await req.text();
+      if (teksti.length > 500) return vastaus('{"virhe":"liian iso"}', 413, origin);
+      let k;
+      try { k = JSON.parse(teksti); } catch { return vastaus('{"virhe":"ei JSONia"}', 400, origin); }
+      const sana = k ? harvinainenTeksti(k.t) : "";
+      if (!sana || typeof k.k !== "string") return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+      if ((await harvTiedosto(env, "kysymykset.json")).kysymykset.some((x) => x.id === k.k)) {
+        await env.DB.prepare(`
+          INSERT INTO harv_ilmoitus (kysymys, teksti, paiva, n) VALUES (?1, ?2, ?3, 1)
+          ON CONFLICT(kysymys, teksti) DO UPDATE SET n = harv_ilmoitus.n + 1, paiva = excluded.paiva`)
+          .bind((origin === TESTISIVU ? "testi:" : "") + k.k, sana.toLowerCase(), new Date().toISOString().slice(0, 10)).run();
+      }
+      return vastaus('{"tila":"ok"}', 200, origin);
+    }
+
     /* Harvinaisin: päivän tulosten jakauma, jotta pelaaja näkee, miten
      * pärjäsi muihin verrattuna. Kymmenen pisteen korit, ei pelaajarivejä.
      * POST { p, pisteet } lisää oman tuloksen ja palauttaa jakauman, GET
@@ -806,6 +827,8 @@ export default {
     const raja = new Date(Date.now() - HARV_SAILYTYS_PV * 86400000).toISOString().slice(0, 10);
     await env.DB.batch([
       env.DB.prepare("DELETE FROM harv_tuntematon WHERE paiva < ?1").bind(raja),
+      env.DB.prepare("DELETE FROM harv_ilmoitus WHERE paiva < ?1")
+        .bind(new Date(Date.now() - 90 * 86400000).toISOString().slice(0, 10)),
       env.DB.prepare("DELETE FROM harv_tulos WHERE substr(paiva, -10) < ?1").bind(raja),
     ]);
     if (Date.now() < JOULU_POISTO) return;

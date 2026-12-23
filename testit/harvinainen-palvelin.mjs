@@ -160,6 +160,20 @@ vaita("muun päivän kysymys hylätään", (await vastaa({ p, k: eiPaivan.id, t:
 vaita("tuleva päivä hylätään", (await vastaa({ p: ylihuominen, k: k.id, t: "x" })).status === 400);
 vaita("tyhjä vastaus hylätään", (await vastaa({ p, k: k.id, t: "  " })).status === 400);
 
+// Hylätyn vastauksen ilmoitus oikeaksi
+async function ilmoita(runko, origin = PELI) {
+  const r = await palvelin.fetch(new Request("https://x/harvinainen/ilmoita", {
+    method: "POST", headers: origin ? { origin } : {}, body: JSON.stringify(runko) }), env, ctx);
+  return r.status;
+}
+await ilmoita({ k: k.id, t: "Uusi <b>Biisi" });
+await ilmoita({ k: k.id, t: "uusi bbiisi" });
+await ilmoita({ k: k.id, t: "uusi bbiisi" }, TESTI);
+vaita("ilmoitukset lasketaan yhteen, testisivu erillään", JSON.stringify(db.prepare("SELECT kysymys, teksti, n FROM harv_ilmoitus ORDER BY n DESC").all().map((r) => [r.kysymys, r.teksti, r.n]))
+  === JSON.stringify([[k.id, "uusi bbiisi", 2], ["testi:" + k.id, "uusi bbiisi", 1]]));
+vaita("tuntematon kysymys ei paljastu eikä tallennu", (await ilmoita({ k: "ei-ole", t: "x" })) === 200 && db.prepare("SELECT COUNT(*) AS n FROM harv_ilmoitus").get().n === 2);
+vaita("kelvoton ilmoitus hylätään", (await ilmoita({ k: k.id, t: " " })) === 400 && (await ilmoita({ k: k.id, t: "x" }, "https://huijari.example")) === 403);
+
 // Päivän tulosjakauma
 async function tulos(runko, origin = PELI) {
   const r = await palvelin.fetch(new Request("https://x/harvinainen/tulos", {
@@ -178,6 +192,7 @@ vaita("testisivun tulokset erillään", (await tg.json()).n === 1);
 const oikeaNyt = Date.now;
 Date.now = () => oikeaNyt() + 40 * 86400000;
 await palvelin.scheduled({}, env);
+vaita("ilmoitukset säilyvät 90 päivää", db.prepare("SELECT COUNT(*) AS n FROM harv_ilmoitus").get().n === 2);
 vaita("tunnistamattomat poistuvat kuukauden jälkeen", db.prepare("SELECT COUNT(*) AS n FROM harv_tuntematon").get().n === 0);
 vaita("vastausmäärät säilyvät", db.prepare("SELECT COUNT(*) AS n FROM harv_vastaukset").get().n > 0);
 vaita("tulosjakaumat poistuvat kuukauden jälkeen", db.prepare("SELECT COUNT(*) AS n FROM harv_tulos").get().n === 0);

@@ -364,6 +364,10 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   sopivaa vastausta, ja peli kysyy ensin "Tarkoititko Mikko Alatalo?". Jos
   pelaaja vastaa En, samaa ei ehdoteta uudestaan. Jos aika loppuu, ehdotus
   hyväksytään (`tunnista`, `naytaEhdotus`).
+- **Hylätyn vastauksen ilmoitus**: tulossivu näyttää kysymyksen hylätyt
+  vastaukset ja napin "Oli oikein" (`POST /harvinainen/ilmoita`). Ilmoitus
+  ei muuta pisteitä. Ne kertyvät tauluun `harv_ilmoitus` (n = montako
+  ilmoitusta, testisivulla `testi:`-alkuiset) ja poistuvat 90 päivässä.
 - **Kirjoitusvirheet** sallitaan (1-2 merkkiä nimen pituuden mukaan), samoin
   ääntämisen mukaan kirjoitettu nimi ("nirwana", "metalica"). Silloin peli
   kysyy ensin, tarkoittiko pelaaja tätä. Vertailumuoto on kahdessa paikassa,

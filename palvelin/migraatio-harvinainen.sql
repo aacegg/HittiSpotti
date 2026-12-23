@@ -33,6 +33,16 @@ CREATE TABLE IF NOT EXISTS harv_tuntematon (
   n        INTEGER NOT NULL,
   PRIMARY KEY (kysymys, teksti)
 );
+-- harv_ilmoitus: hylätyt vastaukset, jotka pelaaja ilmoitti tulossivulla
+-- oikeiksi. n = montako ilmoitusta. Ei pelaajatietoja. Rivit poistetaan 90
+-- päivän jälkeen viimeisestä ilmoituksesta.
+CREATE TABLE IF NOT EXISTS harv_ilmoitus (
+  kysymys  TEXT NOT NULL,
+  teksti   TEXT NOT NULL,
+  paiva    TEXT NOT NULL,
+  n        INTEGER NOT NULL,
+  PRIMARY KEY (kysymys, teksti)
+);
 -- harv_tulos: päivän kokonaispisteiden jakauma kymmenen pisteen koreissa,
 -- jotta pelaaja näkee, miten pärjäsi muihin verrattuna. Ei pelaajarivejä.
 -- Rivit poistetaan 30 päivän jälkeen.

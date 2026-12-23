@@ -252,17 +252,9 @@
   const kokoAsento = () => {
     // Tietokoneella mukaan myös kaupan sivut; puhelimella pelkkä kauppa.
     const leve = innerWidth >= 700;
-    // Kauppa kysymyksen ja vastausrivin väliin (näppäimistö voi pienentää tilaa).
-    let ala = 0.4, yla = 0.84;
-    const r = $("h-kauppa").getBoundingClientRect();
-    const iso = $("h-iso").getBoundingClientRect();
-    const rivi = $("h-lomake").querySelector(".h-rivi").getBoundingClientRect();
-    if (r.height > 0 && iso.height > 0 && rivi.height > 0) {
-      ala = (iso.bottom - r.top + 10) / r.height;
-      yla = (rivi.top - r.top - 34) / r.height;
-      if (yla - ala < 0.12) yla = ala + 0.12;
-    }
-    return sovita(leve ? { x: -340, y: OFS + 240, w: 1120, h: 520 } : { x: 0, y: OFS + 240, w: KW, h: 520 }, ala, yla);
+    // Kauppa on taustaa: sen paikka ei riipu näppäimistöstä, joten se ei
+    // kutistu eikä hypi, kun näppäimistö aukeaa tai sulkeutuu.
+    return sovita(leve ? { x: -340, y: OFS + 240, w: 1120, h: 520 } : { x: 0, y: OFS + 240, w: KW, h: 520 }, 0.4, 0.84);
   };
   const hyllyAsento = () => sovita({ x: HY.x - 8, y: OFS + HY.y - 10, w: HY.w + 16, h: HY.t * 5 + 14 }, 0.1, 0.71);
   const tasoAsento = (ti) => sovita({ x: HY.x - 4, y: OFS + tasonYla(ti) - 14, w: 150, h: HY.t + 22 }, 0.24, 0.66);
@@ -575,9 +567,6 @@
         const s = document.documentElement.style;
         s.setProperty("--vvy", `${vv.offsetTop}px`);
         s.setProperty("--vvh", `${vv.height}px`);
-        if (document.body.classList.contains("h-pelissa") && !$("h-kysymys").classList.contains("h-vastattu")) {
-          const a = kokoAsento(); asetaKamera(a.k, a.x, a.y);
-        }
       };
       const ajasta = () => { if (!odottaa) { odottaa = true; requestAnimationFrame(nakyvaAlue); } };
       vv.addEventListener("resize", ajasta);

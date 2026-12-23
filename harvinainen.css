@@ -85,7 +85,7 @@ html:has(body.h-pelissa), body.h-pelissa { overflow: hidden; overscroll-behavior
 /* Levykauppa koko näytön taustana pelin aikana.
    Yläreunan liukuväri pitää kysymyksen luettavana. */
 .h-tausta { display: none; position: fixed; z-index: 0; inset: 0; overflow: hidden; }
-body.h-pelissa .h-tausta { display: block; top: var(--vvy, 0px); bottom: auto; height: var(--vvh, 100dvh); }
+body.h-pelissa .h-tausta { display: block; }
 /* Pelinäkymä seuraa näkyvää aluetta (visualViewport): kun iPhonen
    näppäimistö aukeaa ja selain vierittää, kysymys pysyy ylhäällä ja
    vastausrivi näppäimistön päällä. */

@@ -1,0 +1,236 @@
+"""Harvinaisimman keruu: ihmiset (edesmenneet, iäkkäät, nuoret, näyttelijät, yhtyeiden jäsenet).
+
+    python3 scripts/harvinainen/kerays/ihmiset.py
+
+Lähteet: data/wd-ulkomaiset.json, data/wd-suomalaiset.json, maat.py:n
+Wikidata-haut (välimuistista; nimet, aliakset, ammatit), kerays/maat.json
+(suosio) ja Wikidata SPARQL (P569, P570, P26, P463, P527, P175, P358).
+Ikä lasketaan päivälle 2026-12-23. Kuolleeksi merkitään vain, jos
+Wikidatassa on P570; elossa = ei P570:tä ja syntynyt 1926 tai myöhemmin.
+"""
+import json, re, sys, time
+from collections import defaultdict
+from pathlib import Path
+
+HAK = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(HAK))
+sys.path.insert(0, str(HAK / "kerays"))
+import wd    # noqa: E402
+import maat  # noqa: E402
+
+ULOS = HAK / "data" / "kerays" / "ihmiset.json"
+TANAAN = (2026, 12, 23)
+nrm, q_ = maat.nrm, maat.q_
+
+
+def sparql(k):
+    ennen = time.time()
+    r = wd.sparql(k)
+    if time.time() - ennen > 0.5:
+        time.sleep(1.0)
+    return r
+
+
+def erissa(idt, runko, era=400):
+    out = []
+    idt = sorted(set(idt))
+    for i in range(0, len(idt), era):
+        v = "VALUES ?x { " + " ".join("wd:" + q for q in idt[i:i + era]) + " }"
+        out += sparql(runko.replace("{v}", v))
+        if i // era % 10 == 0:
+            print(f"  {i}/{len(idt)}", flush=True)
+    return out
+
+
+def alaluokat(*juuret):
+    out = set(juuret)
+    for j in juuret:
+        out |= {q_(r["o"]) for r in sparql(f"SELECT ?o WHERE {{ ?o wdt:P279+ wd:{j} }}")}
+    return out
+
+
+def pvm(v):
+    m = re.match(r"(\d{4})-(\d\d)-(\d\d)", v)
+    return tuple(map(int, m.groups())) if m else None
+
+
+def main():
+    U, S, T, L, M, AMMATIT = maat.hae_kaikki()
+    suomalaiset = {r["q"] for r in S}
+    perus = {r["q"]: r for r in U + S}
+    henkilot = [r["q"] for r in U + S if r["t"] != "yhtye"] + [q for q, v in T.items() if v[1]]
+    yhtyeet = {r["q"] for r in U + S if r["t"] == "yhtye"} | {q for q, v in T.items() if not v[1]}
+
+    LAULAJA = alaluokat("Q177220", "Q2252262")
+    NAYTTELIJA = alaluokat("Q33999")
+    MUUSIKKO = AMMATIT | LAULAJA
+
+    print("päivämäärät", flush=True)
+    D = defaultdict(lambda: defaultdict(set))
+    for r in erissa(henkilot, """SELECT ?x ?p ?v WHERE { {v}
+            VALUES ?p { wdt:P569 wdt:P570 wdt:P26 wdt:P463 } ?x ?p ?v }"""):
+        p = q_(r["p"])
+        D[q_(r["x"])][p].add(r["v"] if p in ("P569", "P570") else q_(r["v"]))
+
+    print("yhtyeet", flush=True)
+    kohteet = {g for d in D.values() for g in d.get("P463", ())}
+    ryhmat = {q_(r["x"]) for r in erissa([g for g in kohteet if g.startswith("Q")],
+              "SELECT DISTINCT ?x WHERE { {v} ?x wdt:P31/wdt:P279* wd:Q215380 }", 300)}
+    jasenyys = defaultdict(set)
+    for q, d in D.items():
+        jasenyys[q] |= d.get("P463", set()) & ryhmat
+    hs = set(henkilot)
+    for r in erissa(yhtyeet | ryhmat, "SELECT ?x ?m WHERE { {v} ?x wdt:P527 ?m }"):
+        if q_(r["m"]) in hs:
+            jasenyys[q_(r["m"])].add(q_(r["x"]))
+    jasenet = [q for q in henkilot if jasenyys.get(q)]
+
+    print("soololevytykset", len(jasenet), flush=True)
+    soolo = {q_(r["x"]) for r in erissa(jasenet, """SELECT DISTINCT ?x WHERE { {v}
+            { ?w wdt:P175 ?x; wdt:P31 ?t. VALUES ?t { wd:Q482994 wd:Q208569 wd:Q134556 wd:Q169930 wd:Q7366 wd:Q105543609 } }
+            UNION { ?x wdt:P358 ?disko } }""", 200)}
+
+    # ------------------------------------------------ nimet ja suosio
+    mrivit = json.loads((HAK / "data" / "kerays" / "maat.json").read_text())["listat"]["maat-artistit"]
+    nimella = defaultdict(list)
+    for r in mrivit:
+        nimella[nrm(re.sub(r"\s*\([^)]*\)$", "", r["n"]))].append(r)
+
+    def yksi(d, k):
+        v = sorted(d.get(k, ()), key=lambda x: (len(x), x))
+        return v[0] if v else None
+
+    def nimi_(q):
+        if q in perus:
+            return re.sub(r"\s*\([^)]*\)$", "", perus[q]["n"]).strip()
+        d = L.get(q, {})
+        return yksi(d, "fi") or yksi(d, "mul") or yksi(d, "en") or yksi(d, "sv")
+
+    def paino(q):
+        return perus[q]["s"] if q in perus else T[q][0]
+
+    nimet = {}
+    for q in henkilot:
+        n = nimi_(q)
+        if n and not maat.latina(n):
+            n = yksi(L.get(q, {}), "en")
+        if n and nrm(n) and maat.latina(n):
+            nimet[q] = maat.NIMET.get(n, n)
+    samat = defaultdict(list)
+    for q, n in nimet.items():
+        samat[nrm(n)].append(q)
+
+    tiedot = {}
+    for avain, qt in samat.items():
+        qt.sort(key=lambda q: -paino(q))
+        ehdokkaat = [r for r in nimella.get(avain, []) if "yhtye" not in r["t"]]
+        ehdokkaat.sort(key=lambda r: -r["s"])
+        for q in qt:
+            suku = perus[q]["t"] if q in perus else None
+            fi = q in suomalaiset
+            sopivat = [r for r in ehdokkaat if ("Q33" in r["t"]) == fi and (not suku or suku in r["t"])] \
+                or [r for r in ehdokkaat if ("Q33" in r["t"]) == fi]
+            if sopivat:
+                r = sopivat[0]
+                ehdokkaat.remove(r)
+                s, a = r["s"], r["a"]
+                sp = "nainen" if "nainen" in r["t"] else "mies" if "mies" in r["t"] else None
+            else:
+                s, a, sp = max(paino(q), 1) * 0.3, sorted(L.get(q, {}).get("en", set())), suku
+            tiedot[q] = (nimet[q], a, s, sp)
+
+    # ------------------------------------------------ tagit
+    musat = {q for q in tiedot if L.get(q, {}).get("o", set()) & MUUSIKKO}
+    rivit = {}
+    for q in musat:
+        n, a, s, sp = tiedot[q]
+        o = L[q]["o"]
+        d = D.get(q, {})
+        t = {"suomi" if q in suomalaiset else "ulk"}
+        if sp in ("mies", "nainen"):
+            t.add(sp)
+        if o & LAULAJA:
+            t.add("laulaja")
+        if o & NAYTTELIJA:
+            t.add("nayttelija")
+        syn = [x for x in map(pvm, d.get("P569", ())) if x]
+        syn = min(syn) if syn else None
+        if d.get("P570"):
+            t.add("kuollut")
+            vv = [x[0] for x in map(pvm, d["P570"]) if x]
+            if vv:
+                t.add(f"k-{max(vv) // 10 * 10}")
+        elif syn and syn[0] >= 1926:
+            t.add("elossa")
+            ika = TANAAN[0] - syn[0] - ((syn[1], syn[2]) > TANAAN[1:])
+            if ika > 70:
+                t.add("yli70")
+            if ika >= 80:
+                t.add("yli80")
+            if ika < 30:
+                t.add("alle30")
+        if jasenyys.get(q):
+            t.add("yhtyeessa")
+            if q in soolo:
+                t.add("soolo")
+        if set(d.get("P26", ())) & musat:
+            t.add("puoliso")
+        rivit[q] = {"n": n, "a": [x for x in a if maat.latina(x)], "s": round(s * KORJAUS.get(n, 1), 1), "t": sorted(t)}
+
+    def lista(ehto):
+        v = sorted((r for r in rivit.values() if ehto(set(r["t"]))), key=lambda r: (-r["s"], r["n"]))
+        # Samannimiset yhdistetään (tagit yhteen), ettei nimi toistu
+        out = {}
+        for r in v:
+            k = nrm(r["n"])
+            if k not in out:
+                out[k] = dict(r)
+        return list(out.values())
+
+    listat = {
+        "ihmiset-kuolleet": lista(lambda t: "kuollut" in t),
+        "ihmiset-idat": lista(lambda t: t & {"yli70", "alle30"}),
+        "ihmiset-nayttelijat": lista(lambda t: {"laulaja", "nayttelija"} <= t),
+        "ihmiset-yhtyelaiset": lista(lambda t: "yhtyeessa" in t),
+        "ihmiset-puolisot": lista(lambda t: "puoliso" in t),
+    }
+
+    K = []
+    def k(id_, teksti, l, *tagit, paikka="maailma", vajaa=False):
+        q = {"id": "ihmiset-" + id_, "k": teksti, "l": "ihmiset-" + l, "p": paikka}
+        if tagit:
+            q["e"] = {"t": [[x] for x in tagit]}
+        if vajaa:
+            q["vajaa"] = True
+        K.append(q)
+
+    k("kuollut-muusikko", "Nimeä edesmennyt laulaja tai muusikko", "kuolleet")
+    k("kuollut-suomalainen", "Nimeä edesmennyt suomalainen laulaja tai muusikko", "kuolleet", "suomi", paikka="suomi")
+    k("kuollut-ulkomainen-nainen", "Nimeä edesmennyt ulkomainen naislaulaja", "kuolleet", "ulk", "nainen", "laulaja")
+    k("kuollut-2010", "Nimeä 2010-luvulla kuollut muusikko", "kuolleet", "k-2010")
+    k("kuollut-2020", "Nimeä 2020-luvulla kuollut muusikko", "kuolleet", "k-2020")
+    k("yli70", "Nimeä yli 70-vuotias elossa oleva artisti", "idat", "yli70")
+    k("yli80", "Nimeä vähintään 80-vuotias elossa oleva artisti", "idat", "yli80")
+    k("yli70-suomi", "Nimeä yli 70-vuotias elossa oleva suomalainen artisti", "idat", "yli70", "suomi", paikka="suomi")
+    k("alle30", "Nimeä alle 30-vuotias artisti", "idat", "alle30", vajaa=True)
+    k("alle30-suomi", "Nimeä alle 30-vuotias suomalainen artisti", "idat", "alle30", "suomi", paikka="suomi", vajaa=True)
+    k("nayttelija", "Nimeä laulaja, joka on myös näyttelijä", "nayttelijat")
+    k("nayttelija-suomi", "Nimeä suomalainen laulaja, joka on myös näyttelijä", "nayttelijat", "suomi", paikka="suomi")
+    k("soolo", "Nimeä yhtyeen jäsen, joka on tehnyt myös soolouran", "yhtyelaiset", "soolo", vajaa=True)
+    k("laulaja-yhtyeessa", "Nimeä laulaja, joka on ollut yhtyeessä", "yhtyelaiset", "laulaja", vajaa=True)
+    k("yhtyeessa-suomi", "Nimeä suomalaisen yhtyeen jäsen tai entinen jäsen", "yhtyelaiset", "suomi", paikka="suomi", vajaa=True)
+    k("puoliso", "Nimeä muusikko, jonka puoliso tai entinen puoliso on myös muusikko", "puolisot", vajaa=True)
+
+    tulos = {"aihe": "ihmiset",
+             "lahteet": ["Wikidata SPARQL (P569, P570, P106, P26, P463, P527, P175, P358)",
+                         "data/wd-ulkomaiset.json, data/wd-suomalaiset.json", "kerays/maat.json (suosio)"],
+             "listat": listat, "kysymykset": K}
+    ULOS.write_text(json.dumps(tulos, ensure_ascii=False, separators=(",", ":")))
+    print("kirjoitettu", ULOS, {a: len(b) for a, b in listat.items()})
+
+
+# Käsin korjattu suosio (kerroin): kärjen selvät virheet.
+KORJAUS = {}
+
+if __name__ == "__main__":
+    main()

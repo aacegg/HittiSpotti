@@ -23,13 +23,14 @@ Wikidatan tyylitieto on vajaa, joten tyylikysymykset merkitään
 "vajaa": true, kun tarkistusnimistä (TUNNETUT, vain tarkistukseen,
 ei dataksi) puuttuu jokin.
 """
-import json, math, re, sys, unicodedata
+import hashlib, json, os, re, sys, time, unicodedata, urllib.error, urllib.request
 from pathlib import Path
-from urllib.parse import unquote
+from urllib.parse import quote, unquote
 
 HAK = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(HAK))
 import wd  # noqa: E402
+import wikiparse  # noqa: E402
 
 ULOS = HAK / "data" / "kerays" / "tyylit-artistit.json"
 AIHE = "tyylit-artistit"
@@ -78,7 +79,7 @@ TYYLIT = {
     "britpop": (["Q189045"], [], {}),
     "eurodance": (["Q216961"], [], {}),
     "iskelma": (["Q959583", "Q1051575"], [], {}),
-    "tango": (["Q338450"], [], {}),
+    "tango": (["Q14390274"], [], {}),
     "rockandroll": (["Q7749", "Q203720"], [], {"g-rockabilly": ["Q203720"]}),
     "emo": (["Q10926"], [], {}),
     "gospel": (["Q180268"], [], {}),
@@ -464,6 +465,18 @@ def palat(xs, n):
         yield xs[i:i + n]
 
 
+def erat(idt, n):
+    """Vakaat erät: kohteen lisääminen muuttaa vain yhtä erää (välimuisti säilyy)."""
+    idt = list(idt)
+    korit = max(1, len(idt) // n)
+    korit = 1 << max(0, korit.bit_length() - 1)
+    out = [[] for _ in range(korit)]
+    for q in sorted(idt):
+        out[int(q[1:]) % korit].append(q)
+    for kori in out:
+        yield from palat(kori, int(n * 2.5))
+
+
 _sulku = {}
 
 
@@ -502,10 +515,171 @@ def hae_ominaisuudella(ominaisuus, arvot, tyyppi, koko=60):
         tyyppiehto = f"?x wdt:P31 ?t. VALUES ?t {{ {vals(YHTYELUOKAT)} }}"
     for osa in palat(sorted(arvot), koko):
         r = wd.sparql(f"""SELECT DISTINCT ?x ?g WHERE {{ VALUES ?g {{ {vals(osa)} }}
-          ?x wdt:{ominaisuus} ?g. {tyyppiehto} {FILTTERI} }}""")
+          ?x p:{ominaisuus}/ps:{ominaisuus} ?g. {tyyppiehto} {FILTTERI} }}""")
         for x in r:
             tulos.setdefault(qid(x["x"]), set()).add(qid(x["g"]))
     return tulos
+
+
+# ---------------------------------------------------------------- en.wikipedian listasivut
+
+# sivu -> (lista, tagit)
+ENLISTAT = {
+    "heavy metal bands": ("metalli", ["g-heavy"]), "black metal bands, 0–K": ("metalli", ["g-black"]),
+    "black metal bands, L–Z": ("metalli", ["g-black"]), "death metal bands, !–K": ("metalli", ["g-death"]),
+    "death metal bands, L–Z": ("metalli", ["g-death"]), "melodic death metal bands": ("metalli", ["g-melodeath"]),
+    "thrash metal bands": ("metalli", ["g-thrash"]), "power metal bands": ("metalli", ["g-power"]),
+    "symphonic metal bands": ("metalli", ["g-sinfoninen"]), "nu metal bands": ("metalli", ["g-numetal"]),
+    "glam metal bands and artists": ("metalli", ["g-glam"]), "doom metal bands": ("metalli", ["g-doom"]),
+    "folk metal bands": ("metalli", ["g-folkmetal"]), "progressive metal artists": ("metalli", ["g-progemetal"]),
+    "metalcore bands": ("metalli", ["g-metalcore"]), "gothic metal bands": ("metalli", ["g-gootti"]),
+    "alternative metal artists": ("metalli", ["g-altmetal"]), "speed metal bands": ("metalli", ["g-speed"]),
+    "industrial metal bands": ("metalli", ["g-industrial"]), "Viking metal bands": ("metalli", ["g-viikinki"]),
+    "grindcore bands": ("metalli", ["g-grindcore"]),
+    "punk rock bands, 0–K": ("punk", []), "punk rock bands, L–Z": ("punk", []),
+    "hardcore punk bands": ("punk", ["g-hardcore"]), "pop punk bands": ("punk", ["g-poppunk"]),
+    "post-punk bands": ("punk", ["g-postpunk"]), "hip-hop groups": ("hiphop", []),
+    "hip-hop musicians": ("hiphop", []), "grunge bands": ("grunge", []),
+    "hard rock musicians (A–M)": ("hardrock", []), "hard rock musicians (N–Z)": ("hardrock", []),
+    "progressive rock artists": ("progerock", []), "Britpop musicians": ("britpop", []),
+    "shoegaze musicians": ("vaihtoehtorock", ["g-shoegaze"]), "emo artists": ("emo", []),
+    "gothic rock artists": ("goottirock", []), "Eurodance artists": ("eurodance", []),
+    "disco artists (0–E)": ("disko", []), "disco artists (F–K)": ("disko", []),
+    "disco artists (L–R)": ("disko", []), "disco artists (S–Z)": ("disko", []),
+    "funk musicians": ("funk", []), "soul musicians": ("soul", ["g-soul"]), "blues musicians": ("blues", []),
+    "country music performers": ("country", []), "reggae musicians": ("reggae", []),
+    "ska musicians": ("reggae", ["g-ska"]), "South Korean idol groups (2000s)": ("kpop", []),
+    "South Korean idol groups (2010s)": ("kpop", []), "South Korean idol groups (2020s)": ("kpop", []),
+    "boy bands": ("poikabandit", []), "girl groups": ("tyttobandit", []),
+    "new wave artists": ("uusiaalto", []), "synth-pop artists": ("uusiaalto", ["g-synthpop"]),
+    "rock and roll artists": ("rockandroll", []), "psychedelic rock artists": ("psykedeelinen", []),
+    "garage rock bands": ("garagerock", []), "industrial music bands": ("industrial", []),
+    "indie rock musicians": ("vaihtoehtorock", ["g-indie"]), "alternative rock artists": ("vaihtoehtorock", []),
+    "jazz musicians": ("jazz", []), "jazz pianists": ("jazz", []), "jazz saxophonists": ("jazz", []),
+    "jazz guitarists": ("jazz", []), "jazz trumpeters": ("jazz", []), "jazz drummers": ("jazz", []),
+    "jazz bassists": ("jazz", []), "glam rock artists": ("glamrock", []),
+    "trance artists": ("elektroninen", ["g-trance"]), "house music artists": ("elektroninen", ["g-house"]),
+    "dubstep musicians": ("elektroninen", ["g-dubstep"]), "drum and bass artists": ("elektroninen", ["g-dnb"]),
+    "ambient music artists": ("elektroninen", ["g-ambient"]),
+    "electronic music performers": ("elektroninen", []), "trap musicians": ("hiphop", ["g-trap"]),
+    "gangsta rap artists": ("hiphop", ["g-gangsta"]), "reggaeton musicians": ("latino", ["g-reggaeton"]),
+    "tango musicians": ("tango", []), "folk rock artists": ("folkrock", []),
+}
+
+
+def raaka(sivu, syvyys=0):
+    """Kuten _raaka, mutta seuraa uudelleenohjauksen."""
+    t = _raaka(sivu)
+    m = re.match(r"(?i)\s*#redirect\s*\[\[([^\]#|]+)", t)
+    return raaka(m.group(1).strip(), syvyys + 1) if m and syvyys < 2 else t
+
+
+def _raaka(sivu):
+    """en.wikipedian raakateksti välimuistista tai verkosta; '' jos ei saada."""
+    p = Path(wd.VM) / ("enraw_" + sivu.replace("/", "_") + ".txt")
+    if p.exists():
+        return p.read_text()
+    u = "https://en.wikipedia.org/w/index.php?action=raw&title=" + quote(sivu.replace(" ", "_"))
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": wd.UA}), timeout=60) as r:
+            t = r.read().decode()
+    except urllib.error.HTTPError as e:
+        print("  listasivu", sivu, e.code, flush=True)
+        if e.code != 404:
+            return ""
+        t = ""
+    except OSError:
+        return ""
+    p.write_text(t)
+    time.sleep(3)
+    return t
+
+
+def enwiki_listat():
+    """{q: {(lista, tagi|None)}} listasivujen linkeistä."""
+    otsikot = {}
+    for sivu, (lista, tagit) in ENLISTAT.items():
+        t = raaka("List of " + sivu)
+        t = re.split(r"(?m)^==\s*(?:See also|References|External links|Notes)\s*==", t)[0]
+        t = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>|<!--.*?-->", "", t, flags=re.S)
+        for en, _, _ in wikiparse.linkit(t):
+            en = (en or "").split("#")[0].strip().replace("_", " ")
+            if not en or ":" in en[:12] or en.startswith(("List of", "Lists of")):
+                continue
+            otsikot.setdefault(en[0].upper() + en[1:], set()).update([(lista, x) for x in tagit] or [(lista, None)])
+    out = {}
+    for osa in palat(sorted(otsikot), 100):
+        arvot = " ".join("<https://en.wikipedia.org/wiki/%s>" % quote(o.replace(" ", "_"), safe="(),'!-.") for o in osa)
+        for r in wd.sparql(f"SELECT ?en ?x WHERE {{ VALUES ?en {{ {arvot} }} ?en schema:about ?x. }}"):
+            o = unquote(r["en"].rsplit("/wiki/", 1)[1]).replace("_", " ")
+            out.setdefault(qid(r["x"]), set()).update(otsikot.get(o, ()))
+    return out
+
+
+# ---------------------------------------------------------------- tunnistus kuvauksista
+
+# lista -> säännöllinen lauseke, jonka pitää näkyä kuvauksessa tai artikkelin alussa
+SANAT = {
+    "metalli": r"metal|metalli|metalcore|grindcore", "hiphop": r"\brap|hip[ -]?hop|räpp", "jazz": r"jazz",
+    "punk": r"punk", "country": r"country (music|singer|artist|band|duo|group)|country[ -](pop|rock)|kantri|bluegrass",
+    "reggae": r"reggae|dancehall|\bska\b", "grunge": r"grunge", "kpop": r"south korean|k-pop|eteläkorealai",
+    "jpop": r"japanese|j-pop|japanilai", "blues": r"blues", "soul": r"\bsoul\b|r&b|rhythm and blues",
+    "disko": r"\bdisco\b|disko", "funk": r"funk",
+    "elektroninen": r"electronic|\bdj\b|techno|house music|trance|\bedm\b|synth|ambient|elektro|tekno|dubstep|drum and bass|eurodance",
+    "hardrock": r"hard[ -]rock|heavy metal", "progerock": r"progressive|\bprog\b|progressiivi|progerock",
+    "psykedeelinen": r"psychedel|psykedel", "glamrock": r"\bglam", "goottirock": r"goth|gootti",
+    "folkrock": r"folk[ -]rock|folkrock", "vaihtoehtorock": r"alternative|indie|grunge|vaihtoehto|shoegaze|britpop",
+    "uusiaalto": r"new wave|synth|post-punk|uuden aallon|syntikka", "britpop": r"britpop",
+    "eurodance": r"eurodance|dance (act|music|group|project)", "iskelma": r"schlager|iskelm|dansband",
+    "tango": r"tango", "rockandroll": r"rock and roll|rock 'n' roll|rock'n'roll|rockabilly",
+    "emo": r"\bemo\b|pop punk|post-hardcore", "gospel": r"gospel", "latino": r"\blatin|reggaeton|salsa|bachata|latino",
+    "garagerock": r"garage", "industrial": r"industrial", "chanson": r"chanson",
+    "bossanova": r"bossa|samba", "fado": r"\bfado", "flamenco": r"flamenco", "tanssipop": r"dance[ -]pop|tanssipop|pop (singer|star|girl group)",
+    # roolit
+    "kitaristi": r"guitarist|kitaristi", "rumpali": r"drummer|rumpali", "basisti": r"bassist|bass guitar|basisti",
+    "pianisti": r"pianist|pianisti", "dj": r"\bdj\b|disc jockey|deejay",
+    "oopperalaulaja": r"opera|soprano|\btenor\b|baritone|mezzo|contralto|ooppera|sopraano",
+    "kapellimestari": r"\bconductor\b|kapellimestari", "viulisti": r"violinist|fiddler|viulisti",
+    "saksofonisti": r"saxophon|saksofon", "trumpetisti": r"trumpet", "kosketinsoittaja": r"keyboard|kosketinsoit|synthesi[sz]er",
+    "sellisti": r"cellist|sellisti", "urkuri": r"\borganist|urkuri", "harmonikka": r"accordion|harmonikka|haitari",
+    "huilisti": r"flautist|flutist|huilisti", "lauluntekija": r"singer[- ]songwriter|singer and songwriter|singer, songwriter|lauluntekijä",
+    "tuottaja": r"record producer|music producer|levytuottaja|musiikkituottaja|producer", "rappari": r"rapper|räppär",
+}
+SOITTAJAT = {"kitaristi", "rumpali", "basisti", "pianisti", "viulisti", "saksofonisti", "trumpetisti",
+             "kosketinsoittaja", "sellisti", "urkuri", "harmonikka", "huilisti"}
+
+
+def alku(teksti):
+    """Kaksi ensimmäistä virkettä."""
+    return " ".join(re.split(r"(?<=[a-zä0-9)]{3}\.)\s+(?=[A-ZÅÄÖ])", teksti)[:2])
+
+
+def intro(otsikko, haku):
+    """en.wikipedia-artikkelin tiivistelmä (REST summary) välimuistilla."""
+    avain = hashlib.sha1(("intro:" + otsikko).encode()).hexdigest()
+    p = Path(wd.VM) / (avain + ".json")
+    if p.exists():
+        return json.loads(p.read_text()).get("extract", "")
+    if not haku[0]:
+        return ""
+    u = "https://en.wikipedia.org/api/rest_v1/page/summary/" + quote(otsikko.replace(" ", "_"), safe="")
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": wd.UA}), timeout=30) as r:
+            t = json.load(r).get("extract", "")
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            haku[1] += 1
+            time.sleep(min(60, 5 * haku[1]))
+            if haku[1] > 25:
+                haku[0] = False
+            return ""
+        t = ""
+    except OSError:
+        return ""
+    haku[1] = 0
+    p.write_text(json.dumps({"extract": t}))
+    time.sleep(0.25)
+    return t
 
 
 # ---------------------------------------------------------------- haku
@@ -535,6 +709,8 @@ def main():
         for osa in palat(sorted(C), 60):
             for x in wd.sparql(f"""SELECT DISTINCT ?x WHERE {{ VALUES ?c {{ {vals(osa)} }} ?x wdt:P31 ?c. {FILTTERI} }}"""):
                 m.setdefault(qid(x["x"]), {"g": set(), "via": {"tyyppi"}})
+        for x in wd.sparql(f"""SELECT DISTINCT ?x WHERE {{ ?x p:P136/ps:P136 wd:{luokka}. {FILTTERI} }}"""):
+            m.setdefault(qid(x["x"]), {"g": set(), "via": {"tyyppi"}})
         jasenet[lista] = m
         print(f"tyyppi {lista}: {len(m)}", flush=True)
 
@@ -558,15 +734,30 @@ def main():
     roolisulku["laulaja"] = sulkeuma([LAULAJA])
     soitinsulku = {l: sulkeuma(ROOLIT[l][2], ROOLIT[l][3]) for l in ROOLIT if ROOLIT[l][2]}
 
-    kaikki = sorted(set().union(*[set(m) for m in jasenet.values()]))
+    # en.wikipedian listasivut täydentävät.
+    enl = enwiki_listat()
+    print("listasivuilta kohteita", len(enl), flush=True)
+    # Suomalaiset musiikkitoimijat: kuvaus kertoo tyylin, vaikka P136 puuttuisi.
+    muusikot = sulkeuma(["Q639669", "Q177220", "Q2252262", "Q36834", "Q753110"])
+    suomi = set()
+    for osa in palat(sorted(muusikot), 40):
+        suomi |= {qid(x["x"]) for x in wd.sparql(f"""SELECT DISTINCT ?x WHERE {{ VALUES ?g {{ {vals(osa)} }}
+            ?x p:P106/ps:P106 ?g; wdt:P27 wd:Q33; wdt:P31 wd:Q5. {FILTTERI} }}""")}
+    for osa in palat(YHTYELUOKAT, 40):
+        suomi |= {qid(x["x"]) for x in wd.sparql(f"""SELECT DISTINCT ?x WHERE {{ VALUES ?t {{ {vals(osa)} }}
+            ?x wdt:P495 wd:Q33; wdt:P31 ?t. {FILTTERI} }}""")}
+    print("suomalaisia musiikkitoimijoita", len(suomi), flush=True)
+
+    kaikki = sorted(set().union(suomi, enl, *[set(m) for m in jasenet.values()]))
     print("kohteita yhteensä", len(kaikki), flush=True)
 
     # Ominaisuudet: P31 P27 P495 P17 P21 P106 P1303 P734 P1477
     om = {q: {} for q in kaikki}
-    for osa in palat(kaikki, 250):
+    for osa in erat(kaikki, 250):
         for r in wd.sparql(f"""SELECT ?x ?p ?v WHERE {{ VALUES ?x {{ {vals(osa)} }}
-            VALUES ?p {{ wdt:P31 wdt:P27 wdt:P495 wdt:P17 wdt:P21 wdt:P106 wdt:P1303 wdt:P734 wdt:P1477 }}
-            ?x ?p ?v. }}"""):
+            VALUES (?p ?ps) {{ (p:P31 ps:P31) (p:P27 ps:P27) (p:P495 ps:P495) (p:P17 ps:P17) (p:P21 ps:P21)
+              (p:P106 ps:P106) (p:P136 ps:P136) (p:P1303 ps:P1303) (p:P734 ps:P734) (p:P1477 ps:P1477) }}
+            ?x ?p ?st. ?st ?ps ?v. }}"""):
             p = r["p"].rsplit("/", 1)[1]
             v = r["v"].rsplit("/", 1)[1] if r["v"].startswith("http://www.wikidata.org/entity/") else r["v"]
             om[qid(r["x"])].setdefault(p, set()).add(v)
@@ -574,7 +765,7 @@ def main():
 
     # Nimet
     nimi = {}
-    for osa in palat(kaikki, 250):
+    for osa in erat(kaikki, 250):
         for r in wd.sparql(f"""SELECT ?x ?s ?fi ?en ?art WHERE {{ VALUES ?x {{ {vals(osa)} }}
             ?x wikibase:sitelinks ?s.
             OPTIONAL {{ ?x rdfs:label ?fi. FILTER(lang(?fi)="fi") }}
@@ -585,9 +776,20 @@ def main():
             ?x skos:altLabel ?al. FILTER(lang(?al)="fi") }}"""):
             nimi.setdefault(qid(r["x"]), {}).setdefault("alt", set()).add(r["al"])
     print("nimet haettu", flush=True)
+    kuv = {}
+    for osa in erat(kaikki, 250):
+        for r in wd.sparql(f"""SELECT ?x ?d WHERE {{ VALUES ?x {{ {vals(osa)} }}
+            ?x schema:description ?d. FILTER(lang(?d)="en" || lang(?d)="fi") }}"""):
+            kuv.setdefault(qid(r["x"]), []).append(r["d"])
+    enots = {}
+    for osa in erat(kaikki, 250):
+        for r in wd.sparql(f"""SELECT ?x ?a WHERE {{ VALUES ?x {{ {vals(osa)} }}
+            ?a schema:about ?x; schema:isPartOf <https://en.wikipedia.org/>. }}"""):
+            enots[qid(r["x"])] = unquote(r["a"].rsplit("/wiki/", 1)[1]).replace("_", " ")
+    print("kuvaukset haettu", flush=True)
 
     # Sukunimien nimet (P734)
-    suku_idt = sorted({v for o in om.values() for v in o.get("P734", ())})
+    suku_idt = sorted({v for o in om.values() for v in o.get("P734", ()) if re.fullmatch(r"Q\d+", v)})
     suku = {}
     for osa in palat(suku_idt, 300):
         for r in wd.sparql(f"""SELECT ?x ?l WHERE {{ VALUES ?x {{ {vals(osa)} }}
@@ -596,7 +798,7 @@ def main():
 
     # Levytysmäärät (P175), lasketaan itse.
     lev = {}
-    for osa in palat(kaikki, 150):
+    for osa in erat(kaikki, 150):
         for r in wd.sparql(f"SELECT ?x ?w WHERE {{ VALUES ?x {{ {vals(osa)} }} ?w wdt:P175 ?x }}"):
             q = qid(r["x"])
             lev[q] = lev.get(q, 0) + 1
@@ -669,22 +871,129 @@ def main():
         if t:
             perus[q] = t
 
+    # Listasivut ja kuvaukset lisäävät jäseniä.
+    on_listalla = set()
+    for q, paikat in enl.items():
+        if q not in perus:
+            continue
+        t = perus[q]["t"]
+        amm = om[q].get("P106", set())
+        if "henkilo" in t and not amm & muusikot:
+            continue
+        for lista, tagi in paikat:
+            info = jasenet[lista].setdefault(q, {"g": set(), "via": {"lista"}})
+            on_listalla.add((lista, q))
+            if tagi:
+                info.setdefault("tagit", set()).add(tagi)
+    lausekkeet = {l: re.compile(x, re.I) for l, x in SANAT.items()}
+    for q in suomi:
+        if q not in perus:
+            continue
+        teksti = " | ".join(kuv.get(q, []))
+        for lista in TYYLIT:
+            if lista not in ("kpop", "jpop", "tanssipop") and lausekkeet[lista].search(teksti):
+                jasenet[lista].setdefault(q, {"g": set(), "via": {"kuvaus"}})
+
+    # Artikkelien alut: listojen kärki, joiden kuvaus ei kerro asiaa, ja suomalaiset.
+    haku = [os.environ.get("INTROT", "1") == "1", 0]
+    tarve = []
+    for i in range(150):
+        for lista, m in jasenet.items():
+            if lista not in lausekkeet:
+                continue
+            if i == 0:
+                m_ = sorted((q for q in m if q in perus and q in enots
+                             and not lausekkeet[lista].search(" | ".join(kuv.get(q, [])))),
+                            key=lambda q: -perus[q]["pis"])
+                tarve.append(m_)
+    jono = []
+    for i in range(150):
+        jono += [m_[i] for m_ in tarve if i < len(m_)]
+    jono += sorted((q for q in suomi if q in perus and q in enots), key=lambda q: -perus[q]["pis"])
+    jono = list(dict.fromkeys(jono))
+    print("artikkelialkuja tarvitaan", len(jono), flush=True)
+    introt = {}
+    for i, q in enumerate(jono):
+        introt[q] = alku(intro(enots[q], haku))
+        if i % 500 == 499:
+            print("  introt", i + 1, flush=True)
+    print("introt haettu", sum(1 for v in introt.values() if v), flush=True)
+    for q in suomi:
+        if q in perus and introt.get(q):
+            for lista in TYYLIT:
+                if lista not in ("kpop", "jpop", "tanssipop") and lausekkeet[lista].search(introt[q]):
+                    jasenet[lista].setdefault(q, {"g": set(), "via": {"kuvaus"}})
+
+    tunnetut = {}
+    for kq in K:
+        tunnetut.setdefault(kq["l"], set()).update(nrm(x) for x in kq["tunnetut"] + kq["suomi_tunnetut"])
+    genret = {l: sulkeuma(list(j) + [x for js in al.values() for x in js], p) for l, (j, p, al) in TYYLIT.items()}
+
     listat = {}
     for lista, m in jasenet.items():
+        lause = lausekkeet.get(lista)
         rivit = []
         for q, info in m.items():
             if q not in perus:
                 continue
             b = perus[q]
             tagit = set(b["t"])
+            omat = om[q].get("P136", set())
             for t, G in alatagit.get(lista, {}).items():
-                if info["g"] & G:
+                if (info["g"] | omat) & G:
                     tagit.add(t)
+            tagit |= info.get("tagit", set())
+            nimet = {nrm(x) for x in [b["n"]] + b["a"]}
+            tuttu = bool(nimet & tunnetut.get(lista, set()))
+            ku = " | ".join(kuv.get(q, []))
+            al = introt.get(q, "")
+            osuma = 0.0
+            if lause:
+                if lause.search(ku) or lause.search(al):
+                    osuma = 1.0
+                    # soittaja, joka esitellään ensin laulajana tms.
+                    if lista in SOITTAJAT and not lause.search(ku):
+                        sana = lause.search(al).start()
+                        muu = re.search(r"singer|songwriter|actor|actress|rapper", al, re.I)
+                        if muu and muu.start() < sana:
+                            osuma = 0.5
+            taso, poista = 1.0, False
+            if tuttu:
+                pass
+            elif lista in TYYLIT:
+                osuus = len(omat & genret[lista]) / len(omat) if omat else 0.0
+                listalla = (lista, q) in on_listalla
+                if not osuma:
+                    if listalla:
+                        taso = min(1.0, 0.25 + osuus)
+                    elif osuus >= 0.5:
+                        taso = 0.7
+                    elif osuus >= 0.25:
+                        taso = 0.25
+                    elif osuus >= 0.12 or not omat:
+                        taso = 0.05
+                    else:
+                        poista = True
+            elif lause and not osuma:
+                taso = 0.03 if info["via"] == {"soitin"} else 0.08
+            elif lause:
+                taso = osuma
+            if poista:
+                continue
             pis = b["pis"]
-            if lista in ROOLIT and info["via"] == {"soitin"}:
-                pis *= 0.3
-            pis *= KORJAUS.get((lista, b["n"]), 1.0)
-            rivit.append({"n": b["n"], "a": b["a"], "s": max(1, round(pis)), "t": sorted(tagit), "q": q})
+            if tuttu:
+                pis *= 2.0
+            if "Q33" in tagit:
+                pis *= 1.5
+            rivit.append({"n": b["n"], "a": b["a"], "pis": pis, "taso": taso, "t": sorted(tagit), "q": q})
+        # Epävarmat eivät nouse kärkeen: katto on varmojen 80. suurin suosio.
+        varmat = sorted((r["pis"] for r in rivit if r["taso"] >= 1.0), reverse=True)
+        katto = varmat[min(80, len(varmat) - 1)] if varmat else None
+        for r in rivit:
+            pis, taso = r.pop("pis"), r.pop("taso")
+            if taso < 1.0:
+                pis = min(pis, katto or pis) * taso ** 0.5 if taso >= 0.4 else min(pis, (katto or pis)) * taso * 2
+            r["s"] = max(1, round(pis))
         rivit.sort(key=lambda r: -r["s"])
         listat[f"{AIHE}-{lista}"] = rivit
     return listat
@@ -698,6 +1007,7 @@ def sopii(r, ehto):
 
 
 def kysymykset(listat):
+    TAYDENNETYT = {l for sivu, (l, _) in ENLISTAT.items() if raaka("List of " + sivu)}
     out, raportti = [], []
     for kq in K:
         lid = f"{AIHE}-{kq['l']}"
@@ -724,7 +1034,8 @@ def kysymykset(listat):
             q = {"id": qid_, "k": teksti, "l": lid, "p": paikat[versio == "suomi"]}
             if ehto:
                 q["e"] = {"t": ehto}
-            if puuttuu and (tyyliperuste or len(puuttuu) >= 2):
+            if (puuttuu and (tyyliperuste or len(puuttuu) >= 2)) or (
+                    kq["l"] in TYYLIT and (kq["l"] not in TAYDENNETYT or (versio == "suomi" and len(sop) < 60))):
                 q["vajaa"] = True
             out.append(q)
     return out, raportti
@@ -735,7 +1046,10 @@ def tallenna(listat, kys):
     data = {
         "aihe": AIHE,
         "lahteet": ["Wikidata SPARQL: P136 tyyli (alatyyleineen P279*), P106 ammatti, P1303 soitin, "
-                    "P31 yhtyetyyppi; suosio sitelinks × (1 + P175-levytysten määrä)"],
+                    "P31 yhtyetyyppi, kuvaukset; suosio sitelinks × (1 + P175-levytysten määrä), "
+                    "painotettuna sillä, mainitaanko tyyli/rooli kuvauksessa",
+                    "en.wikipedia: artikkelien alut (tyylin ja roolin varmistus)"]
+        + ["en.wikipedia: List of " + s for s in ENLISTAT if raaka("List of " + s)],
         "listat": {l: [{k: v for k, v in r.items() if k != "q"} for r in rivit]
                    for l, rivit in listat.items() if l in kaytetyt},
         "kysymykset": kys,

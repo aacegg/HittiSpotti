@@ -1,0 +1,10988 @@
+{
+ "aihe": "laulut",
+ "lahteet": [
+  "MusicBrainz (suomalaiset kokoelmalevyt)",
+  "Wikidata SPARQL",
+  "en.wikipedia: List of Christmas carols",
+  "en.wikipedia: Christmas music",
+  "HittiSpotin joululaulut (scripts/joulu-valinnat.json)"
+ ],
+ "listat": {
+  "laulut-joulu": [
+   {
+    "n": "Last Christmas",
+    "s": 1000.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "All I Want for Christmas Is You",
+    "a": [
+     "All I Want for Christmas"
+    ],
+    "s": 990.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Joulupuu on rakennettu",
+    "s": 950.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kulkuset",
+    "a": [
+     "Jingle Bells",
+     "Kulkunen",
+     "Vive le vent",
+     "The One Horse Open Sleigh"
+    ],
+    "s": 930.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jouluyö, juhlayö",
+    "a": [
+     "Silent Night",
+     "Stille Nacht",
+     "Stille Nacht, heilige Nacht"
+    ],
+    "s": 900.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Petteri Punakuono",
+    "a": [
+     "Rudolph the Red-Nosed Reindeer",
+     "Rudolf punakuono",
+     "Rudolph"
+    ],
+    "s": 870.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tonttujen jouluyö",
+    "a": [
+     "Soihdut sammuu",
+     "Tipi-tii tipi-tii",
+     "Tomtarnas julnatt"
+    ],
+    "s": 850.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sylvian joululaulu",
+    "s": 800.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Varpunen jouluaamuna",
+    "a": [
+     "Varpunen",
+     "Sparven på julmorgonen",
+     "Sparven om julmorgonen"
+    ],
+    "s": 750.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "En etsi valtaa, loistoa",
+    "a": [
+     "En etsi valtaa",
+     "Giv mig ej glans",
+     "Jouluvirsi op. 1 nro 4"
+    ],
+    "s": 700.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukki matkaan jo käy",
+    "a": [
+     "Santa Claus Is Coming to Town",
+     "Santa Claus Is Comin' to Town"
+    ],
+    "s": 620.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Valkea joulu",
+    "a": [
+     "White Christmas"
+    ],
+    "s": 600.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "We Wish You a Merry Christmas",
+    "a": [
+     "We Wish You a Merry Xmas",
+     "I Wish You a Merry Christmas",
+     "Toivotamme hyvää joulua",
+     "Hyvän joulun toivotus"
+    ],
+    "s": 560.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Feliz Navidad",
+    "s": 520.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Joulumaa",
+    "s": 480.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Heinillä härkien kaukalon",
+    "a": [
+     "Heinillä härkien",
+     "Il est né le divin enfant",
+     "Entre le boeuf et l'âne gris",
+     "Entre le bœuf et l'âne gris"
+    ],
+    "s": 430.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Rockin' Around the Christmas Tree",
+    "s": 400.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jingle Bell Rock",
+    "s": 390.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Oh Holy Night",
+    "a": [
+     "O Holy Night",
+     "Oi jouluyö",
+     "Cantique de Noël",
+     "Minuit, chrétiens",
+     "La nuit sacrée"
+    ],
+    "s": 380.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Driving Home for Christmas",
+    "s": 370.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Oi kuusipuu",
+    "a": [
+     "O Christmas Tree",
+     "O Tannenbaum",
+     "Oh Christmas Tree"
+    ],
+    "s": 340.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Let It Snow! Let It Snow! Let It Snow!",
+    "a": [
+     "Let It Snow"
+    ],
+    "s": 330.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kun joulupukki suukon sai",
+    "a": [
+     "Joulupukki suukon sai"
+    ],
+    "s": 320.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sydämeeni joulun teen",
+    "a": [
+     "Sydämmeeni joulun teen"
+    ],
+    "s": 320.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Maa on niin kaunis",
+    "a": [
+     "Schönster Herr Jesu"
+    ],
+    "s": 310.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Santa Baby",
+    "s": 300.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Porsaita äidin oomme kaikki",
+    "a": [
+     "Porsaita äidin",
+     "Äidin porsaat"
+    ],
+    "s": 300.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tulkoon joulu",
+    "s": 300.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Merry Christmas Everyone",
+    "s": 290.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Joulu on taas",
+    "s": 290.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Happy Xmas (War Is Over)",
+    "a": [
+     "Happy Xmas",
+     "War Is Over",
+     "So This Is Christmas",
+     "Happy Christmas"
+    ],
+    "s": 280.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Joulupukki, joulupukki",
+    "a": [
+     "Joulupukki"
+    ],
+    "s": 280.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "No onkos tullut kesä",
+    "a": [
+     "No onkos tullut kesä nyt talven keskelle"
+    ],
+    "s": 270.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "It's Beginning to Look a Lot Like Christmas",
+    "s": 260.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tonttu",
+    "s": 260.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Santa Tell Me",
+    "s": 250.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Do They Know It's Christmas?",
+    "s": 240.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Winter Wonderland",
+    "a": [
+     "Talven ihmemaa"
+    ],
+    "s": 230.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Frosty the Snowman",
+    "a": [
+     "Lumiukko Frosty"
+    ],
+    "s": 220.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Little Drummer Boy",
+    "a": [
+     "Little Drummer Boy",
+     "Pieni rumpali",
+     "Pikku rumpalipoika",
+     "Pieni rumpalipoika",
+     "Carol of the Drum"
+    ],
+    "s": 210.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Underneath the Tree",
+    "s": 200.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Deck the Halls",
+    "a": [
+     "Deck the Hall",
+     "Kuusen kotiin tuoda saamme"
+    ],
+    "s": 200.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tuikkikaa, oi joulun tähtöset",
+    "a": [
+     "Gläns över sjö och strand"
+    ],
+    "s": 200.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Arkihuolesi kaikki heitä",
+    "a": [
+     "On jouluyö, nyt laulaa saa"
+    ],
+    "s": 200.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hei tonttu-ukot hyppikää",
+    "a": [
+     "Tonttu-ukot hyppikää"
+    ],
+    "s": 200.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Mistletoe",
+    "s": 190.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "It's the Most Wonderful Time of the Year",
+    "s": 190.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Enkeli taivaan",
+    "a": [
+     "Enkeli taivaan lausui näin",
+     "Vom Himmel hoch"
+    ],
+    "s": 190.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kun joulu on",
+    "s": 190.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Snowman",
+    "s": 180.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Joy to the World",
+    "s": 180.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "On hanget korkeat, nietokset",
+    "a": [
+     "On hanget korkeat"
+    ],
+    "s": 180.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Carol of the Bells",
+    "a": [
+     "Shchedryk",
+     "Štšedryk",
+     "Carol of the Bells / Shchedryk"
+    ],
+    "s": 170.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wonderful Christmastime",
+    "s": 170.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Konsta Jylhän joululaulu",
+    "a": [
+     "Konstan joululaulu"
+    ],
+    "s": 170.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Fairytale of New York",
+    "s": 160.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Blue Christmas",
+    "s": 150.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Me käymme joulun viettohon",
+    "s": 150.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun kellot",
+    "a": [
+     "Hiljaa, hiljaa"
+    ],
+    "s": 150.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "O Come, All Ye Faithful",
+    "a": [
+     "Adeste Fideles",
+     "Oi, kaikki uskovaiset",
+     "Nyt riemuiten tänne"
+    ],
+    "s": 140.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A Holly Jolly Christmas",
+    "a": [
+     "Holly Jolly Christmas"
+    ],
+    "s": 140.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jossain on kai vielä joulu",
+    "s": 140.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hark! The Herald Angels Sing",
+    "s": 130.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Have Yourself a Merry Little Christmas",
+    "s": 130.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Walking in the Air",
+    "a": [
+     "Leijun taivaalla"
+    ],
+    "s": 130.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sika",
+    "s": 130.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joululaulu",
+    "s": 124,
+    "t": [
+     "suom",
+     "ulk"
+    ]
+   },
+   {
+    "n": "I'll Be Home for Christmas",
+    "a": [
+     "Jouluksi kotiin",
+     "Going Home for Christmas"
+    ],
+    "s": 120.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Wish It Could Be Christmas Everyday",
+    "s": 110.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Saw Mommy Kissing Santa Claus",
+    "a": [
+     "Äiti pussasi joulupukkia"
+    ],
+    "s": 110.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Baby, It's Cold Outside",
+    "s": 110.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Taas kaikki kauniit muistot",
+    "s": 110.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "The First Noel",
+    "a": [
+     "The First Nowell"
+    ],
+    "s": 100.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Thank God It's Christmas",
+    "s": 90.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mary's Boy Child",
+    "a": [
+     "Mary's Boy Child – Oh My Lord",
+     "Marian poikalapsi"
+    ],
+    "s": 90.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sleigh Ride",
+    "a": [
+     "Rekiretki joulumaassa"
+    ],
+    "s": 90.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Twelve Days of Christmas",
+    "a": [
+     "Twelve Days of Christmas",
+     "12 Days of Christmas"
+    ],
+    "s": 90.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jo joutuu ilta",
+    "s": 88,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "We Three Kings",
+    "a": [
+     "We Three Kings of Orient Are"
+    ],
+    "s": 80.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Merry Xmas Everybody",
+    "s": 80.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Lights",
+    "s": 80.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas (Baby Please Come Home)",
+    "s": 80.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pyhä Lucia",
+    "a": [
+     "Santa Lucia"
+    ],
+    "s": 80.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Joulupukin maa",
+    "s": 80.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Step into Christmas",
+    "s": 70.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Tree Farm",
+    "s": 70.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Here Comes Santa Claus",
+    "s": 70.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Christmas Song",
+    "a": [
+     "Chestnuts Roasting on an Open Fire"
+    ],
+    "s": 70.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Oi sä riemuisa",
+    "a": [
+     "O du fröhliche"
+    ],
+    "s": 70.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tähti tähdistä kirkkain",
+    "s": 70.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tule joulu kultainen",
+    "s": 70.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Mary, Did You Know?",
+    "s": 60.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Silver Bells",
+    "s": 60.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kuului laulu enkelten",
+    "a": [
+     "Angels We Have Heard on High"
+    ],
+    "s": 60.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ave Maria",
+    "s": 60.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jouluksi mummolaan",
+    "s": 60.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sinivuorten yö",
+    "s": 60.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Mökit nukkuu lumiset",
+    "s": 60.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Rauhaa, vain rauhaa",
+    "s": 56,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ja neitsyt pikku poijuttansa",
+    "s": 56,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "You're a Mean One, Mr. Grinch",
+    "s": 50.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nisse-polkka",
+    "a": [
+     "Nissepolkka"
+    ],
+    "s": 50.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nyt syttyy valot tuhannet",
+    "s": 44,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hoosianna",
+    "s": 44,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun kanssas jaan",
+    "s": 42,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Little Saint Nick",
+    "s": 40.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Run Rudolph Run",
+    "s": 40.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ensimmäinen joulu",
+    "s": 40.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "God Rest Ye Merry, Gentlemen",
+    "a": [
+     "God Rest You Merry Gentlemen",
+     "God Rest You Merry"
+    ],
+    "s": 40.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "What Child Is This?",
+    "s": 40.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Marian poika",
+    "s": 40,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluyönä",
+    "s": 40,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulukirkkoon",
+    "s": 40,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttuparaati",
+    "s": 40,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tuo armon valkokyyhky",
+    "s": 40,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Rekiretki",
+    "s": 36,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kilisee, kilisee kulkunen",
+    "s": 36,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukin Töissä",
+    "s": 34,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Merry Christmas",
+    "s": 34,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Joulun rauhaa",
+    "s": 32,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Mele Kalikimaka",
+    "s": 30.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Stay Another Day",
+    "s": 30.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Good King Wenceslas",
+    "s": 30.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Away in a Manger",
+    "s": 30.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "In dulci jubilo",
+    "s": 30.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Gaudete",
+    "s": 30.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ding Dong Merrily on High",
+    "s": 30.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jouluhymni",
+    "s": 28,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kautta tyynen, vienon yön",
+    "s": 28,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Taivas sylissäni",
+    "s": 28,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tule Meille Jouluksi",
+    "s": 26,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulurauhaa Kellot Soittaa",
+    "s": 26,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On Rankka Olla Tonttumies",
+    "s": 26,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Candy Cane Lane",
+    "s": 26,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Christmas",
+    "s": 26,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Go Tell It on the Mountain",
+    "s": 25.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Grandma Got Run Over by a Reindeer",
+    "s": 25.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Betlehem",
+    "s": 24,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluyö",
+    "s": 24,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulurauhaa",
+    "s": 24,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluenkeli",
+    "s": 24,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Riemuitse tytär Siionin",
+    "s": 24,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiljainen joululaulu",
+    "s": 24,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Happy New Year",
+    "s": 20.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Holly and the Ivy",
+    "s": 20.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "All I Want for Christmas Is My Two Front Teeth",
+    "s": 20.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Vanha joululaulu",
+    "s": 20,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluaamuna",
+    "s": 20,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Talvi-iltana",
+    "s": 20,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluaattona",
+    "s": 20,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu joka päivä",
+    "s": 20,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Toivioretkellä",
+    "s": 20,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Katso, ihme taivainen",
+    "s": 20,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulutaivas tähtineen",
+    "s": 20,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu tullut on",
+    "s": 20,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tee Mulle Joulu",
+    "s": 18,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun Sanoma",
+    "s": 18,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Taika Joulun Pohjoisen",
+    "s": 18,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oh Santa",
+    "s": 18,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Eve / Sarajevo 12/24",
+    "s": 18,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jouluvirsi",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On jouluyö",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Suloäänet enkelten",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiljaa, hiljaa helkkyellen",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ilouutinen",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Riemuita saa",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oi Betlehem, sä pienoinen",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun tähti",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kauan sitten Beetlehem",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Reippahasti käypi askeleet",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Reippahasti käypi askelet",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hajamielinen joulupukki",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jos joulua ei tänä vuonna tulekaan",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kuuraparta",
+    "s": 16,
+    "t": [
+     "suom",
+     "ulk"
+    ]
+   },
+   {
+    "n": "Helkkää pienet tiu'ut",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jollei jouluna ole lunta",
+    "a": [
+     "If It Doesn't Snow on Christmas"
+    ],
+    "s": 16,
+    "t": [
+     "suom",
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tonttu Torvinen",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluaatto on nyt herttainen",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lumienkeli",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pieni liekki",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joudu, satakiel'",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ave maris stella",
+    "s": 16,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Seimeen syntynyt",
+    "s": 16,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Psallat scholarum",
+    "s": 16,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kolmen kuninkaan marssi",
+    "a": [
+     "The March of the Kings"
+    ],
+    "s": 16,
+    "t": [
+     "suom",
+     "ulk"
+    ]
+   },
+   {
+    "n": "It Must Have Been Love",
+    "s": 15.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jul, jul, strålande jul",
+    "s": 15.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mä kanssa paimenten",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu saapuu portin luo",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Soittakaa kellot",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulurukous",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Enkelien joululaulu",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oi Jeesus, lapsi armainen",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Eevil Stöö matkaan jo käy",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukki puree ja lyö",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lumiukko",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kuusen ympärillä",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On maassa hanget puhtahat",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kun maass' on hanki",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Aattoiltana",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulukortti",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oikein surullista joulua",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulukertomus",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Onneksi jouluun on aikaa",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lumivalkeaa",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hyvää joulua",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kop kop kop",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluilta",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kukkurimäen joulupolkka",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun lapsi",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Mä kanssa enkelten",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Mä uskon joulupukkiin",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kun maas on hanki",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun tarina",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Juhla on verraton",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Metsän joulu",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kuule kuin kellojen malmi",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluyön hymni",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Enkelten laulu",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Psallat scholarum concio",
+    "s": 12,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jouluna Jumala syntyi",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kaikki uskoo joulupukkiin",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lunta saa tuiskuttaa",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiutaleet maahan leijailee",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun virsi",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun odotuksessa",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluiltana",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Yön keskellä tähtönen loisti",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jos joulu jää sydämeen",
+    "s": 12,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Muistan joulun",
+    "s": 10,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun Aikaan",
+    "s": 10,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kello joulun soi",
+    "s": 10,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Christmas Time Is Here",
+    "s": 10,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Stop the Cavalry",
+    "s": 10,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Cozy Little Christmas",
+    "s": 9.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "My Only Wish",
+    "s": 8.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Puer natus in Bethlehem",
+    "s": 8.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Santa's Coming for Us",
+    "s": 8.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "El cant dels ocells",
+    "s": 8.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Bog sie rodzi",
+    "s": 7.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Coventry Carol",
+    "s": 7.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pitkää tietä Betlehemiin",
+    "a": [
+     "Once in Royal David's City"
+    ],
+    "s": 7.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Saw Three Ships",
+    "s": 7.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Alle Jahre wieder",
+    "s": 7.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "In the Bleak Midwinter",
+    "s": 7.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Petit Papa Noël",
+    "s": 7.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Personent hodie",
+    "s": 5.9,
+    "t": [
+     "suom",
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tu scendi dalle stelle",
+    "s": 5.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Without You",
+    "s": 5.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Believe in Father Christmas",
+    "s": 5.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Boar's Head Carol",
+    "s": 5.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ich steh an deiner Krippen hier",
+    "s": 5.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "All I Want for Christmas Is New Year's Day",
+    "s": 5.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Forest Raised a Christmas Tree",
+    "s": 5.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "One More Sleep",
+    "s": 5.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Gabriel's Message",
+    "a": [
+     "The angel Gabriel from heaven came",
+     "Birjina gaztetto bat zegoen"
+    ],
+    "s": 4.7,
+    "t": [
+     "suom",
+     "ulk"
+    ]
+   },
+   {
+    "n": "While Shepherds Watched Their Flocks",
+    "s": 4.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Saves The Year",
+    "s": 4.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Bring a Torch, Jeanette, Isabella",
+    "s": 4.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Fum, Fum, Fum",
+    "s": 4.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kling Glöckchen",
+    "a": [
+     "Christkindchens Einlass"
+    ],
+    "s": 4.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Up on the House Top",
+    "s": 4.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Take Me Home",
+    "s": 4.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Heard the Bells on Christmas Day",
+    "s": 4.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Angels from the Realms of Glory",
+    "s": 4.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas in My Heart",
+    "s": 4.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "'Tis the Damn Season",
+    "s": 4.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "This Christmas",
+    "s": 4.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "All I Want",
+    "s": 4.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "One I've Been Missing",
+    "s": 4.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christum wir sollen loben schon",
+    "a": [
+     "Wij lofwom Christ en Konung båld"
+    ],
+    "s": 4.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kommet, ihr Hirten",
+    "s": 4.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O Kerstnacht, schoner dan de dagen",
+    "s": 4.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Resonet in laudibus",
+    "a": [
+     "Lad det klinge sødt i sky",
+     "Let the voice of praise resound"
+    ],
+    "s": 4.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Angels' Carol",
+    "s": 4,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Paimenhuilun joululaulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tiernapojat",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oi muistatko vielä sen virren",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kellot soi",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "The Little Road to Bethlehem",
+    "s": 4,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jo on joulu täällä",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Taivaanvalkea",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On syntynyt nyt lapsonen",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lasten joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluihme",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Odotan jouluvierasta",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sä kansa vaeltava",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Soiva jouluyllätys",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Huomenna on joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu vuosia myöhemmin",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Taas kun joululta näyttää",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun suuri salaisuus",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu on rakkautta",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pikkuoravien joululaulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pellavapään joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupolkka",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Saa joulu aikaan sen",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttupolkka",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttujen joulupolkka",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kirje Korvatunturille",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiljenee maa",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluaattoyö",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Saavu joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kirje joulupukille",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Meidän kahden joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tontun tehtävät",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttu Taneli",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hyasinttien aika",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Anna joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluyön rauha",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joululetkis",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pakollinen joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu yksinäistä lohduttaa",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tule joulu uudestaan",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu metsämaille saapui",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Juokse porosein",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Nipsun ja Hipsun joulupuuro",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sydämeni lennä",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Maria, Herran piikanen",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu omin päin",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Silti joulu jaksaa naurattaa",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lapsuusjoulut",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Talven rauha",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulusydän",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Musta joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pyhä yö",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Betlehemin tähti",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tanssiva lumiukko",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Santtu Saunatonttu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluevankeliumi",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Maa ja taivas riemuitkaa",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Koska meillä on joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Seimen lapsi",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jeesuslapsi suloinen",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Puer natus in Betlehem",
+    "s": 4,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nyt seimelle pienoisen lapsen",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Vuotaa armo, taivaan ilo",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Talviyöhön synkkään",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tule rakkaus ihmisrintaan",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Läbi lume sahiseva",
+    "s": 4,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kello löi jo viisi",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiljene maa",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tervehtii jo meitä joulu armahin",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kerran joulukuun aikaan",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Elämä ikkunan takana",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jumala kuiskaa joulun",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kolme yötä jouluun",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pyhäaamun rauha",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On jouluilta",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Vaikka kylmää on",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hauskaa joulua",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Se joulu oli pitempi kuin muut",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kaikille hauskaa joulua",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pappilan joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pikkuveljen joulupuuro",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jo valkee aamun tullen yö",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tuhat kynttilää",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Yksinäinen joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Metsien joulu",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tulemme Jeesus pienoises",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On ruusu Iisain juuren",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On ilta ja tummuu maa",
+    "s": 4,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Here We Come A-wassailing",
+    "s": 3.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Still, Still, Still",
+    "s": 3.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Noël des enfants qui n'ont plus de maison",
+    "a": [
+     "Villancico para los niños que ya no tienen hogar"
+    ],
+    "s": 3.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Santa, Can't You Hear Me",
+    "s": 3.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Fall in Love at Christmas",
+    "s": 3.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Time Is in the Air Again",
+    "s": 3.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Wrapping",
+    "s": 3.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "På låven sitter nissen",
+    "s": 3.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Fröhliche Weihnacht überall",
+    "s": 3.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tre pepparkaksgubbar",
+    "s": 3.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Peace on Earth/Little Drummer Boy",
+    "s": 3.5,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Believe",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Chipmunk Song",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jolly Old Saint Nicholas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mistletoe and Wine",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Christmas Waltz",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Give Love on Christmas Day",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Happy Holiday",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Time",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Where Are You Christmas?",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Want a Hippopotamus for Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas in the Sand",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Man with the Bag",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Star ng Pasko",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Canon",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Little Boy that Santa Claus Forgot",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Three Drovers",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mistletoe and Holly",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Joseph's Lullaby",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Do You Hear What I Hear?",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dominick the Donkey",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Snoopy's Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "AP2018",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Rock Around the Clock",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Christmas Shoes",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "ASCAP 2016",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Whitburn",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tony Springer",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Slate",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Adult contemporary",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Adult Top 40",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hip-hop/R&B",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Country",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Smooth jazz",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Lonely This Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "PRS-2010",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Silver Stars are in the Sky",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Day",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Carol of the Birds",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Light-hearted Australian Christmas songs",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Six White Boomers",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Aussie Jingle Bells",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Australian Twelve Days of Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Photo",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Go Santa, Go",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Anderson",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "My Little Christmas Belle",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "How to Make Gravy",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas in Our Hearts",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Thank You, Thank You, Ang Babait Ninyo",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Lilly's Secret",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I've Got My Love to Keep Me Warm",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Merry Christmas Baby",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Holiday Season",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A Marshmallow World",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "It's a Marshmallow World",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Wonder as I Wander",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dixieland Band from Santa Claus Land",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Poppa Santa Claus",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Suzy Snowflake",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Up on the Housetop",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The First Snowfall",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Bells",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Is A-Comin'",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Caroling, Caroling",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Secret of Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Please Come Home for Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Must Be Santa",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Billboard",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Blue Holiday",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Merriest",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Heart",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ring a Merry Bell",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Seven Shades of Snow",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "We Wish You the Merriest",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pretty Paper",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Silver and Gold",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Toyland",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Snowfall",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "My Favorite Things",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Santa Looked a Lot Like Daddy",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "All I Want for Christmas, Dear, Is You",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "We Need a Little Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Happiest Christmas Tree",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "What Christmas Means to Me",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Merry Christmas Darling",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Donny Pitts",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Be There",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "My Christmas Card To You",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "River",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ho! Ho! Ho! (Who'd Be A Turkey At Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Humbug",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Troika",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A Spaceman Came Travelling",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "When a Child is Born",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Soleado",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Zacar",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Every Time You Touch Me",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Celebrate Me Home",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Father Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Prince of the Punks",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Peace on Earth",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Funky New Year",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "It Must Have Been The Mistletoe",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Same Old Lang Syne",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hearts and Crafts",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Laughing Tonight",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Israel",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Red Over White",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas is the Time to Say 'I Love You'",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "My Kinda Lover",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Fever",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hard Candy Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Act Like a Fool",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Another Rock and Roll Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Man on the Prowl",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Keep Passing the Open Windows",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Another Lonely Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Power of Love",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The World Is My Oyster",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "With My Heart",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "There's a New Kid in Town",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas in Hollis",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Peter Piper",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Little Match Girl",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Marmaduke",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Saviour's Day",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Where You Are",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Grown-Up Christmas List",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "All Alone on Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas All Over Again",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hey Santa",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Chanukah Song",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Merry Christmas, Happy Holidays",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Maybe This Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wizards in Winter",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "White Is in the Winter Night",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "It Doesn't Often Snow at Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas in Harlem",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wrapped in Red",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "That's Christmas to Me",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Every Day's Like Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Holiday",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "DJ Play a Christmas Song",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dear Santa",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Magic",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "December the 25th",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Thank You Very Much",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Making Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "What's This?",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Town Meeting Song",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jack's Obsession",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sparklejollytwinklejingley",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Chrismas is My Favorite Time of Year",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Counting Down to Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Yust Go Nuts at Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Green Chri$tma$",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I'm Gonna Spend My Christmas with a Dalek",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Santa Claus and His Old Lady",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas at Ground Zero",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Rusty Chevrolet",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Convoy",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Convoy",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dick in a Box",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Don't Shoot Me Santa",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Night Santa Went Crazy",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Weird Al",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ho, Ho, Ho",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Wanna Rock You Hard This Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Please Don't Bomb Nobody This Holiday",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Get Drunk & Make Out This Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Text Me Merry Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sieczkowski",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nuttin' for Christmas",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Snoopy Vs. The Red Baron",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Santa Claus Is a Black Man",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Home for the Holidays",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "InterfaithFamily 2012",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jerry",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Santa Claus Is Back in Town",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Washington Post",
+    "s": 3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sussex Carol",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Am Weihnachtsbaum die Lichter brennen",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Barn Jesus i en krybbe lå",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "100 Degrees",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wish Tree",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "En stjerne skinner i natt",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Julpolska",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kring julgranen",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Is Coming",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dormi, dormi, bel Bambin",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Seven Joys of Mary",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Es ist für uns eine Zeit angekommen",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wonderful Dream",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "D'où viens-tu, bergère?",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Love Is Everything",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Transeamus usque Bethlehem",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Morgen, Kinder, wird's was geben",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Noël nouvelet",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "El Burrito de Belén",
+    "s": 2.9,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Infant Holy, Infant Lowly",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sjömansjul på Hawaii",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Välkommen du härliga juletid",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mizerna cicha",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Schlaf wohl, du Himmelsknabe du",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Morgen kommt der Weihnachtsmann",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wexford Carol",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "If Every Day Was Like Christmas",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Adam lay ybounden",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mer jul",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Someday at Christmas",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "See, amid the Winter's Snow",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Best Side of Life",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Cherry-Tree Carol",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nu så kommer julen",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Natal Africano",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O Menino está dormindo",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nasceu, nasceu, pastores",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Auf, Christen, singt festliche Lieder",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Fröhlich soll mein Herze springen",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Circenīša Ziemassvētki",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Unto Us is Born a Son",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Gloucestershire Wassail",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Star",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Loneliest Time of Year",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Es wird scho glei dumpa",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "El desembre congelat",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ett litet rött paket",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Menschen, die ihr wart verloren",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Vom Himmel hoch, o Engel, kommt",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Der Christbaum ist der schönste Baum",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I'll Be Home",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Angelus ad virginem",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Glory to God",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Flappie",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "De herdertjes lagen bij nachte",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "La Cambo me fai mau",
+    "s": 2.3,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Laps' on meille syntynyt",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ecce Novum Gaudium",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "This Little Babe",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Etsin joulun hiljaisuutta",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ad cantus laetitiae",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Vanha virsi Taalainmaan karjamajoilta",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Nattlig madonna",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nebo i zemla",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dnjes Hristos",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Turo's Xmas Everybody",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Lauluyö, juhlayö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulurap",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiljaa kolahtaa, joulun kellot",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tervehtii jo meitä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Synnyintähti",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ma seimes ääreen seisahdun",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On totuus tullut",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kun Jeesus oli syntynyt",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun sävel soi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Loistaa tähdet korkeat",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hyvän tahdon sanoma",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Uinuu valkoinen maa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jeesuslapsen kehtolaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On pyhä jouluyö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Beetlehem, Beetlehem",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "A Maiden Most Gentle",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sans Day Carol",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Shepherd's Cradle-Song",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Come, O Come Emmanuel",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Shepherds' Farewell",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christians Awake",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "The Truth from Above",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Quelle est cette odeur agréable",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Adam Lay Y-Bounden",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "As With Gladness Men of Old",
+    "s": 2,
+    "t": [
+     "suom",
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Saw a Maiden",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jolupukki kolkuttaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Enkellaulu kajahtaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Taivahalla syttyi juuri",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Gangstatonttu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hävytön misteli",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu, joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tähtisadetikkui rakettei tykäreit",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiljaisuuden valo",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sielläkin on joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Suojaamaton",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kun vielä tiennyt en",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Suutari ja vieras",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Saunapolulla",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "O Notte Santa",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tuo armon valkokyyhku",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Salve, flos et decor Ecclesiae",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kanarian joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Svengiä aatonaattona",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lapsuuden joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Iloisen tontun tarina",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tuureporin kaupungissa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Käsittämätön joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun jatsit",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Rakkauskävelyllä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukin juhannusyö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluyö, taikayö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sateinen joulukuu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulumuunnelmia -71",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Minun joululauluni",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu on se verraton",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun paperitähti",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Nyt kiireet pysähtyy",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttu on tonttu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kuinka voisi joulu tulla",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hipi-hepan joululahja",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Talven poika",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tuntureilla tuiskuttaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lintujen joululaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun kieli",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ja nyt on taasen joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Mökit nukkuu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiljaa hiljaa helkytellen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Te lapsoset, lapsoset kiiruhtakaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Luo, luo, loistosi luo",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu-uni",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sauna jouluksi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "When the land is white with snow",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Koska on taas joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ensi jouluksi Jerusalemiin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Viekää sanaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On lapsi syntynyt",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tuo vuorilta jo viesti",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulujuhla",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jeesus kanssani kulkee",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Seimellä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kauneimmat joululaulut soi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluaattona kännissä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hyvää Joulua ystävä sinulle",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ehkä vielä löytäisin joulun",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Riemuitkaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu ikkunan takaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Talven syliin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sydämessäni on taivas",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Saa joulun ihme koskettaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Maan hiljaisten joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Saavumme ihmettä katsomaan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kaunein jouluni",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jeesus, sinä lapsi olit niinkuin minäkin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Talvi-illan hiljaisuus",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu kahdestaan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulukuvaelma",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Laulujen joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kunnon joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu tulee aina",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kauneimmat joululaulut",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ei tuu jouluu ilman rauhaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Riemutise tytär Siionin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Taas joulu saapuu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tähdistä kirkkain",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun tunnelma",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupuun haaveistain rakennan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Milloin on joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttuvaari",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Muistojen kultaamat joulut",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kimmeltävä tähtönen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kauan sitten Betlehem",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Seuraa tähteä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Arvaas, kuinka tonttu-ukko",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukki verraton",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pukki ovella kolkuttaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ai ai ai ja voi voi voi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Marin joululaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Te laaksot, notkot nouskaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluyönä loistavat",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Käy joulu taivaan ylle",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kannan pientä kynttilää",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oi ruusu lisain juuren",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oi Beetlehem tuo pienoinen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Matkalla jouluun",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Neitsyt Marian poika",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulumieli sisälläni",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Leivästä enkelten",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiljaa, hiljaa, joulun kellot kajahtaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jumalan kunnia luonnossa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu ikkunan takana",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Siitä tuntee joulun",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pieni odottaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun satu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kodin kynttilät",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulumieli",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiljaisin Helsinki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Enkelikello",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Piilotonttu Pakarinen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu josta uneksin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tähtiyö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Vuoden vaan saan joulua odottaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Onnellista uutta vuotta",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluaattona vasta",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu ainainen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pohjolan joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pikkuoravien hyppyrilinko",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oi Juhlayö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttujen juhlayö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukki, kelpo ukki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kutsu kirkonkellojen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulukirkossa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pieni taivaan enkeli",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Poika Kuninkaan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Nostakaa päänne",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Minä tulin sinua varten",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Valkoiset hiutaleet",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Halki aikojen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kun joulu valkeneepi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oravan joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tavaratalon ikkuna",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Voitko vaari vilkuttaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Purppurataivas",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu avaruudessa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sian leuka",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukki tepsuttaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kun saapuu joulu kaupunkiin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluna rokataan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluyön hiljaisuus",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lumilinna",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Vain kanssasi joulu on joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiljaa on Betlehem",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lapsi tuoksuu joululta",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lämmin lumi peittää maan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Menneen talven lumet",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Enkeli taivaan – Mä kanssa enkelten",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun ilo kultainen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pyhä joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun enkeleitä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulunaa aina",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Laulu joulupukille",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu tuo taas luoksein rakkaat",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu, loisteesi luo",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tule sydänten seimehen, Herra",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu saapuu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jeesus, seimes kirkkauteen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oi terve, joulukuusi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jo laulavat lumi ja tuuli",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Marjatan jouluvirsi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupiparit",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulutortturalli",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulutortut",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ken kuullut on laulua enkelien",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukki kolkuttaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Rottamaista joulua",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluna touhutaan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukki tule jo",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttu kurkistaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun kellot soi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lasten Joululaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jumala kuiskaa jouluun",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tuikkikkaa, oi joulun tähtöset",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttujen joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Seimen äärellä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu on jul",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttuleikki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu joutuu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttuhyppely",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Talvella",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lumiukkomarssi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttuorkesteri",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulusauna-Rock",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulukuusi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Viisi lumiukkoa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pikkuinen tonttu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulumuorin perhe",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttuja",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Saako joulu sisään tulla?",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Maatilan joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sydämeni joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On rankkaa olla tonttumies",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kauan sitten Betlehemissä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On hienoo olla tonttumies",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Miks' jouluna täytyy touhottaa?",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lumihiutale",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On hauskaa tontuilla",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ti-Ti Nallen lahjalista joulupukille",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Voi jos tonttu näki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lapsen joululaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukin karvalakki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Nalleperheen jouluyö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttuheviä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sijaispukki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Heavy metal joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluhumis",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lumisota",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Yhteinen joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Betlehem, Betlehem",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kaunein on jouluni Karjalan maan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joululumi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukin valmistelut",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Entisajan joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Vaikkei enkeleitä ollakaan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Orpojen joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hei tonttu-ukot hyppikäätte",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joululaulu pikku Tuulalle",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu on tullut taas",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluaatto on herttainen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulustöö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluaaton lumous",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Mistä tiedän joulun saapuneen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Vihreä joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Seimen ääressä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hiljainen jouluyö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukin matka",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulukalenteri",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Äidin joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lumiukkojen polkka",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oton pieni joululaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Keskitalvi synkkä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kaikuu laulu enkelkuoron",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulut lapsuuden",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Se oli tonttu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulusalaisuuksia",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulukuusen hakureissu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tontun tipsutus",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluaaton aamuna",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Nyt on joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Rakas joulupukki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun enkeli",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pikkutontun joululipas",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttuvanhus",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Seimi ja risti",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Nykyajan joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun joutsen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lumilyhty",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sata joulukuusta",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oi pukki, oi pukki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Käy kansat seimen luo",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluristeilyllä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Rakkaat joulumuistot",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Veteraanin joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hei tonttu-ukot",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joko joulun alkaa saa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun taikaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluyön rukous",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun sydänyö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Sitä joulua ei voi ostaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun sankari",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jokisen joulukuusi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluvieras",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluinen tunne",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tunnelmaa jouluun",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun tunne",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Vuoden vaan saa joulua odottaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jos joulu tuo rintaan rauhan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Taas jouluaika riemuisa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluna taas lapsi olla saan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tervetuloa jouluun",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ottakaa joulupukki kiinni",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulusauna",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ole mulle ensilumi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Rakkaudesta jouluun",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun tonttu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lauran joululaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluvappujuhannus",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Uskon vielä joulupukkiin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oi joulunajan ihmiset",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Minun jouluni",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Yhteinen joulun sävel",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun tuntu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ole joulu sisälläni aina",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Humpaton joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Täydellinen joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pahvinen joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu peruutettu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu mielessäin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ketun joululaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pukki tietää",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun neiet",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jeesuslapsen joululahjat",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jeesuksen seimellä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Laulaa lapset kuin enkelit",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Enkelit ja paimenet",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukin yölöysi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Vähäosaisten joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulutanssit",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kreeta Haapasalon joululaulu I",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kreeta Haapasalon joululaulu II",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttuarmeija",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jänkä-Aapon joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Harmaa joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Me ollaan hengissä, hyvää joulua",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukin syntymäpäivät",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Känkkäränkkä jouluaamuna",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukki on muuttanut mielensä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hakkeri-Pekan joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hassu Joulupukki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulutonttujen Tapaninpäivätanssit",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun henki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Konsta Jylhän joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu on täällä kuunnelkaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tämä on jouluyö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun lintu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulutähti",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ja niin joulu tulla saa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulukellot soi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tuodaan joulu meidän kotiin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Paimenten joululaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Taas on joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Hauskempaa Joulua",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ensimmäinen Joulu Selvinpäin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "American Pukki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Matin ja Tepon Joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttu ja Enkeli",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joululäskilaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Andy McJoulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukin Rundi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tarja julistaa joulurauhan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joululöylylaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Rytsölän Joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Fyysisesti Hauskaa Joulua",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu ensimmäinen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu Havaijilla",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Salajoulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lahjattoman joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluaamu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluruno",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Nyt seisahdun mä seimelles",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Suojelusenkeli",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Silti niin joululta tuntuu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lumi On Jo Peittänyt",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ja Niin Joulu Joutui",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kuule, kuinka joulun kellot",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Oi Beetlehem, sä pienoinen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Enkelten laulu kajahtaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Onnellisen Apinan Jenkka Talvi-Illaksi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Enkeleiden joululaulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukki tulee",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pukki ja pappatunturi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tontut on kierroksella",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Korpitonttu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Höpönassujen jouluilta",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pikkuinen parraton tonttu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluraketti",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Porot rokkaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu tiu tii",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Feispukki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Näin piirretään joulutonttu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "On joulu jepaa taas",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pukki ja Billy",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulukellot",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulurauha anna meille",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun ihmerauha",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu, joulu tullut on",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Vain poika Betlehemin tuo valon",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Kun jouluaamu koittaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Betlehem, pieni kaupunki",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluyön hymniin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jouluinen tarina",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joululaulu Finnmarkenissa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tää ei oo se joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun kellot kajahtaa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu takaisin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Jätä mut, joulu rauhaan",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Talvi Talvikin kanssa",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tuunhan Jouluks Kotiin",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Mustasta joulusta valkoinen",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Lapsen joulu",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulun viettää kun sellaisen sais",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Silloin joulu vasta joulu on",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulukranssi kuudella kielellä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttujen joulukuusi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tontut asialla",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulutontun ohjesääntö",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulu merellä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tonttu tietää",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulupukki villissä lännessä",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Taskutontun dirlidarlidoi",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Ethän vain sä joulu-ukko",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Joulusahti",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Pikku-tontun kuntorock",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Tontut tykkää",
+    "s": 2,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "A Virgin Unspotted",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sir Christèmas",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jesus Christ the Apple Tree",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Of the Father's Heart Begotten",
+    "a": [
+     "Corde natus ex parentis"
+    ],
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Candlelight Carol",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Down in Yon Forest",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Past Three O'Clock",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Zither Carol",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A Christmas Carol",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A Great and Mighty Wonder",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Babe in Bethlem's Manger",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Beautiful Star of Bethlehem",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Benedicamus Domino",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Bethlehem Down",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Brightest and Best",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Calypso Carol",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Children, Go Where I Send Thee",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Chrissy the Christmas Mouse",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christians, awake, salute the happy morn",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas for Cowboys",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Come and I will sing you",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Come, Thou Long Expected Jesus",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "December in the North",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Far, Far Away on Judea's Plains",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Friendly Beasts",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Good Christian Men, Rejoice",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jesus, he is born",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "It Came Upon the Midnight Clear",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Judea",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Little Donkey",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Love Came Down at Christmas",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Lord at first did Adam make",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Masters in This Hall",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Night of Silence",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O Little Town of Bethlehem",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Rise Up Shepherd and Foller",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Rocking Carol",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Shepherds Arise",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sleep, Baby, Sleep",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Star of the East",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sweet Little Jesus Boy",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Apple White Carol",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "This Endris Night",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "There Is No Rose",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Torches",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Unto Us a Boy is Born",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Whence Is That Lovely Fragrance Wafting",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "While by My Sheep I Watched at Night",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "With Wondering Awe",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wolcum Yole",
+    "s": 2,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "När det lider mot jul",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ute på vischan",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Vår julskinka har rymt",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "With Bells on",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Gdy śliczna Panna",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mędrcy świata, Monarchowie",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Przybieżeli do Betlejem",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pójdźmy wszyscy do stajenki",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Natal de Linhares",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Eine Muh, eine Mäh",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Es hat sich halt eröffnet",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "À ordem de César",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Beijai o Menino",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Belo Infante dos meus olhos",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "C'est Noël",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Three Kings",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "December",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas with the Yours",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jul",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Julen är här",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Juligen",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Julpolskan",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Natten tänder ljus på himlen",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Santa, Bring My Baby Back to Me",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "It's Christmas Time",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Rise Up, Shepherd, and Follow",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Carnal and the Crane",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Als du kamst zur Erde nieder",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Los peces en el río",
+    "a": [
+     "Los Peces en l Río",
+     "Pero mira cómo beben"
+    ],
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Como estais tão galantinho",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Rejoice",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "All Hail to the Days",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Star Carol",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Happiness",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ermuntre dich, mein schwacher Geist",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Virgin's Cradle Hymn",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Välkommen hem",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Winter Song",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wsród nocnej ciszy",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jag önskar er alla en riktigt god jul",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Snart kommer änglarna att landa",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A Hymn to the Virgin",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "In der Weihnachtsbäckerei",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O selige Nacht",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Virgin Mary Had A Baby Boy",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Was soll das bedeuten",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Als ich bei meinen Schafen wacht'",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Heiligste Nacht",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Eve",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ehre sei Gott in der Höhe",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Heiligobndlied",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Frohes Fest",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I'll Be Home on Christmas Day",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I denna natt blir världen ny",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas in New York",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Det brinner ett ljus",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hej, mitt vinterland",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Himlen i min famn",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Believe in Santa Claus",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I kväll jag tänder ett ljus",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A Silent Night with You",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O Freude über Freude",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Auf dem Berge, da wehet der Wind",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Der Heiland ist geboren",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Joseph, lieber Joseph mein",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tausend Sterne sind ein Dom",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sikken voldsom trængsel og alarm",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Who Would Imagine a King",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Danielis prophetia",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Chtíc, aby spal",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kleenes Kindla, gruußer Goot",
+    "s": 1.7,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tomtarna",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Schlagers nyårssingel",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Schlagers julsingel",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wrap Myself in Paper",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Home for Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "En Belén tocan a fuego",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Karpate szczęście",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dear Lord",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Lonely Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Lapset pienet, laulakaa",
+    "a": [
+     "Little children, sing a song"
+    ],
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Capitán de madera",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Rockin' Around the Christmas Tree / Deck the Blooming Halls",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Valhalleluja",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Light of the World",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mössens julafton",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Baby It's Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Zimetschtern han i gern",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jullov",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Lamb",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wishes",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Here This Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Can't Stop Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Noche Buena",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Julefeber",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Spirit of the Season",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "In Bethlehem of Judaea, When",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Geen wiegje als rustplaats",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pues a Dios humano vemos",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ancient and devout Christmas carols",
+    "a": [
+     "An Nouelou ancien ha devot"
+    ],
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jag kommer hem igen till jul",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Donkey Carol",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Vinterhamn",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Weihnachtslieder : ein Cyklus für eine Singstimme mit Pianofortebegleitung : Op. 8",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Guuterput qutsinnermiu",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Holidays",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "You're Christmas to Me",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Quan somrius",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "New Prince, New Pomp",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas in the Sun",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Come Buy My Nice Fresh Ivy",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Coming Home for Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Cool Yule",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Happy Elf",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tomorrow Shall Be My Dancing Day",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Universal Child",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Xmas 93",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Bracia patrzcie jeno",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tryumfy Króla Niebieskiego",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Another Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Bells of Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jerusalem rejoice for joy",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dream of Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Guten Abend, schön Abend, es weihnachtet schon",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hodie Christus natus est",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The More You Give",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Rockin' Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas This Year",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Give This Christmas Away",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "21st Century Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Heavenly Hosts",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Altijd Kerstmis",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Gaueko izar",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Sinner's Redemption",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Little Town",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Thanks for Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Still Believe in Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Weihnachtssong",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Gesù bambino",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Green Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I Pray on Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Finns det mirakel",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Sisters of Prague",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Boogie / A Merry Jingle",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Gå inte förbi",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O Menino está com frio",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Min barndoms jul",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Love You More at Christmas Time",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Alaken",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "L'altro Natale",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Behold",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O What a King",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wonderful Christmastime / Rudolph the Red-Nosed Reggae",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hohe Nacht der klaren Sterne",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sind die Lichter angezündet",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "So viel Heimlichkeit",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Let the Season Take Wing",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Light of the Stable",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "My Favourite Time of Year",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Not This Year",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dringilin dron",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hator hator",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mesias sarritan",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Oi Bethlem",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Olentzero",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Højt fra træets grønne top",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Juletræet med sin pynt",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Birthday of A King",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hey Ho",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hey Mister Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Turaluraluralu – Ich mach BuBu was machst du",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "8 Days of Christmas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Oh, es riecht gut",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Poslechněte, národové",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pásli ovce Valaši",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Štěstí, zdraví, pokoj svatý",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Branĉo jiŝaja",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ande la marimorena",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sankt Niklas war ein Seemann",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Reverend Nicholas",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sankt Niklas wüer een Seemann",
+    "s": 1.1,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jingle Bells Rock",
+    "s": 1.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Joulupuu",
+    "a": [
+     "O Tannenbaum suomeksi"
+    ],
+    "s": 1.0,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jouluna",
+    "a": [
+     "Juha Tapio Jouluna"
+    ],
+    "s": 1.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Somerkersfees",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Laylat Al-Milad",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Birjina maite",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mari Domingi",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Oi Bethleem",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Olentzero joan zaigu",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "El Noi de la Mare",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A Betlem me'n vull anar",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "El dimoni escuat",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ara ve Nadal",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Les dotze van tocant",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Descanseu ben alegres",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pastorets de la muntanya",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sant Josep i la Mare de Déu",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "La pastora Caterina",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Anem a Betlem",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "El rabadà",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kasadya Ning Taknaa",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "U to vrijeme godišta",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Svim na Zemlji, mir, veselje",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Radujte se narodi",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Narodi nam se",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tri kralja jahahu",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Veselje ti navješćujem",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O Betleme",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Oj, pastiri",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Djetešce nam se rodilo",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Veseli se Majko Božja",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nesem vám noviny",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Come, All Ye Shepherds",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Půjdem spolu do Betléma",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Štědrý večer nastal",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Narodil se Kristus pán",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Den přeslavný jest k nám přišel",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jak si krásné neviňátko",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dejlig er jorden",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Det første lys er Ordet talt af Gud",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Det kimer nu til julefest",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "En rose så jeg skyde",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Es ist ein Ros entsprungen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "En sød og liflig klang",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Et lidet barn så lysteligt",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hjerte, løft din glædes vinger",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "I denne søde juletid",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ind under jul",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Julebudet til dem, der bygge",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Julen har bragt velsignet bud",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Julen har englelyd",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mit hjerte altid vanker",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Lille Guds barn, hvad skader dig?",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Velkommen igen, Guds engle små",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Een kind geboren in Bethlehem",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O, Kindeke klein, o, Kindeke teer",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Het was een maged uitverkoren",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Herders, hij is geboren",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hoe leit dit kindeke",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Eer zij God in onze/deze dagen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Maria die zoude naar Betlehem gaan",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Er is een kindeke geboren op aard",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kling/Luidt, klokje/-s, klingelingeling",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Komt allen tezamen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "'t Is geboren het Goddelijk Kind",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Midden in de winternacht",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kelgusõit",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tiliseb, tiliseb aisakell",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ang Pasko ay Sumapit",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Les Anges dans nos campagnes",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Çà, bergers, assemblons-nous",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Cantate de Noël",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dans cette étable",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "La Marche Des Rois Mages",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Noel Bourguignon",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Patapan",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Trois Anges (sont venus ce soir",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Un flambeau, Jeannette, Isabelle",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Venez divin Messie",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Da Ulla a meu cabo veño",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "En Belén hai moita festa",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nadal De Luíntra",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Null'ome per ren non-deve",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Die Könige",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Der Morgenstern ist aufgedrungen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Es kommt ein Schiff, geladen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Freu dich, Erd und Sternenzelt",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Gelobet seist du, Jesu Christ",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Herbei, oh ihr Gläubigen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ihr Kinderlein, kommet",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jauchzet, ihr Himmel",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kommt und lasst uns Christus ehren",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Come, and Christ the Lord be praising",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Lasst uns das Kindlein grüßen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Lasst uns das Kindlein wiegen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Lasst uns froh und munter sein",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Leise rieselt der Schnee",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Lobt Gott, ihr Christen alle gleich",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Maria durch ein Dornwald ging",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nun liebe Seel, nun ist es Zeit",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Oh, how joyfully",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Schneeflöckchen, Weißröckchen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Stern über Bethlehem",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Süßer die Glocken nie klingen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tochter Zion, freue dich",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Vom Himmel hoch, da komm ich her",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "From heaven high I come to you",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wie schön leuchtet der Morgenstern",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Zu Bethlehem geboren",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Βυζαντινά",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Απόψε Χριστός γεννήθηκε",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Κάλαντα Χριστουγέννων",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Κάλαντα Πελοποννήσου",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christoúgenna, Prōtoúgenna",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Κάλαντα Πρωτοχρονιάς",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Archimēniá ki archichroniá",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Των Φώτων",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mennyből az angyal",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pásztorok, Pásztorok",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kis karácsony, nagy karácsony",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Fel nagy örömre",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pásztorok keljünk fel",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dicsőség mennyben az Istennek",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ó, gyönyörű szép",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A kis Jézus arany alma",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Csordapásztorok",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Bethlehemi királyok",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "An Angel This Night",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Angel Said to Joseph Mild",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Behold Three Kings Come From the East",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Christmas Day Is Come",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Codail A Linbh",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Kerry Christmas Carol",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Curoo Curoo",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dia do Bheatha",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Darkest Midnight in December",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Don Oíche Úd i mBeithil",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The First Day of the Year",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hail Ye Flowers of Martyrs",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jerusalem, Our Happy Home",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Now To Conclude Our Christmas Mirth",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Oíche Nollag",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "St John did Lean on Jesus' Breast",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "St Stephen Had an Angel's Face",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Suantraí na Maighdine",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sweet Jesus Was the Sacred Name",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sweetest of All Names, Jesus",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "An Teitheadh go hÉigipt",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "This Christmass Day You Pray me Sing",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "This Feast of St Sylvester So Well Deserves a Song",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "This is our Christmas Day",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "This is St Stephen's Day",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "To Greet Our Saviour's Dear One",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A Virgin Queen in Bethlehem",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ye Sons of Men with Me Rejoice",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "When Blossoms Flowered",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Carol",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Carol 2.0",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Carol 3.0",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dona nobis pacem",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Laetabundus",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O Sanctissima",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Psallite, unigenito",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pueri Concinite",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Anak Yesus dilahirkan",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kelahiran Penebus",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Malak Bergemar",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Musevisa",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Eit barn er født i Betlehem",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ach, ubogi żłobie",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ach, witajże pożądana",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Anioł pasterzom mówił",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A wczora z wieczora",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Będzie kolęda",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Do szopy, hej, pasterze",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dzisiaj w Betlejem",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Gdy się Chrystus rodzi",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Gore gwiazda Jezusowi",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hej, w dzień narodzenia",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jasna Panna",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jest taki dzień",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jezus malusieńki",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jezusa narodzonego",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Jezusicek malusieński",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kolęda dla nieobecnych",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Lulajże, Jezuniu",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nie było miejsca dla Ciebie",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nowy Rok bieży",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nuż my dziś krześcijani",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O gwiazdo betlejemska",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Oj, Maluśki, Maluśki, Maluśki",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pasterze mili coście widzieli",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pokłon Jezusowi",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Północ już była",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Skrzypi wóz",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Uciekali, uciekali",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wesołą nowinę",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Wesoły nam ten to dzień Pan sprawił",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Witaj Synu najśliczniejszy",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "W kropki zielone",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "W żłobie leży",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Z narodzenia Pana",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Zdrów bądź, królu anjelski",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A todos um Bom Natal",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sã qui turo zente pleta",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "O, ce veste minunată",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pluguşorul",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Deschide uşa, creştine",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Linu-i lin",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Florile dalbe",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Domn, domn sa-năltăm",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Leganelul Lui Iisus",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Asta-i seara de Craciun",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Mos Craciun cu plete dalbe",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Cantec de Craciun",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Trei Pastori",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sus la Poarta Raiului",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Taladh Chriosda",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Baloo, Lammy",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Arre borriquito",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hacia Belén va una burra",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ay del chiquirritín",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "La marimorena",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Campana sobre campana",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dime niño de quién eres",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Canta, ríe y bebe",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ya vienen los Reyes Magos",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Madre, en la puerta hay un niño",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ya viene la vieja",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Alegría, alegría, alegría",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Pastores venid",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A la Nanita Nana",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Vamos todos a Belen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Vamos cantemos somos ocho",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Giv mig ej glans, ej guld, ej prakt",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nu har vi ljus här i vårt hus",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Nu tändas tusen juleljus",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Räven raskar över isen",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Sankta Lucia",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Var hälsad, sköna morgonstund",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Бог предвічний народився",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Небо і земля нині торжествують",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Бог ся рождає",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Во Вифлиємі нині новина",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Добрий вечір тобі, пане господарю",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Нова радість стала",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Виді Бог, виді Сотворитель",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Днесь поюще",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Щедрик",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Hang Bêlem",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Cao Cung Lên",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Ar Hyd y Nos",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Oer yw'r gŵr sy'n methu caru",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tua Bethlem Dref",
+    "s": 0.8,
+    "t": [
+     "ulk"
+    ]
+   }
+  ]
+ },
+ "kysymykset": [
+  {
+   "id": "laulut-joululaulu",
+   "k": "Nimeä joululaulu",
+   "l": "laulut-joulu",
+   "p": "tapahtumat"
+  },
+  {
+   "id": "laulut-suomalainen-joululaulu",
+   "k": "Nimeä suomalainen joululaulu",
+   "l": "laulut-joulu",
+   "p": "tapahtumat",
+   "e": {
+    "t": [
+     [
+      "suom"
+     ]
+    ]
+   },
+   "vajaa": true
+  },
+  {
+   "id": "laulut-ulkomainen-joulubiisi",
+   "k": "Nimeä ulkomainen joulubiisi",
+   "l": "laulut-joulu",
+   "p": "tapahtumat",
+   "e": {
+    "t": [
+     [
+      "ulk"
+     ]
+    ]
+   }
+  }
+ ]
+}

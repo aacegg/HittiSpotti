@@ -75,10 +75,13 @@ const ylihuominen = new Date(Date.now() + 2 * 86400000).toISOString().slice(0, 1
 vaita("huominen kelpaa (aikavyöhyke), ylihuominen ei", (await paiva(huominen)).status === 200 && (await paiva(ylihuominen)).status === 400);
 
 // Kysymys, johon on helppo keksiä oikea ja sopimaton vastaus
-const kaikki = JSON.parse(fs.readFileSync("palvelin/harvinainen/kysymykset.json", "utf8")).kysymykset;
+const { kysymykset: kaikki, jaetut } = JSON.parse(fs.readFileSync("palvelin/harvinainen/kysymykset.json", "utf8"));
+const listanRivit = (l) => (jaetut.includes(l)
+  ? fs.readdirSync(`palvelin/harvinainen/${l}`).flatMap((f) => JSON.parse(fs.readFileSync(`palvelin/harvinainen/${l}/${f}`, "utf8")))
+  : JSON.parse(fs.readFileSync(`palvelin/harvinainen/${l}.json`, "utf8")));
 const paivan = H.paivanKysymykset(kaikki, p);
-const k = paivan.find((x) => x.p === "biisit");
-const kRivit = JSON.parse(fs.readFileSync(`palvelin/harvinainen/${k.l}.json`, "utf8"));
+const k = paivan.find((x) => x.p === "biisit" && !jaetut.includes(x.l)) || paivan.find((x) => x.p === "biisit") || paivan[0];
+const kRivit = listanRivit(k.l).filter((r) => H.taytyy({ nimi: r[2], tagit: r[4] }, k.e));
 const jarj = [...new Map(kRivit.map((r) => [r[1], r])).values()].sort((a, b) => b[3] - a[3]);
 const ylin = [jarj[0][1], jarj[0][2]];
 let v = await vastaa({ p, k: k.id, t: ylin[1].toLowerCase() });
@@ -96,7 +99,10 @@ vaita("määrät kertyvät", rivi && rivi.n === 4, JSON.stringify(rivi));
 const pitka = jarj.map((r) => [r[1], r[2]]).find((x) => H.normalize(x[1]).length >= 12 && !x[1].includes("("));
 if (pitka) {
   const n = H.normalize(pitka[1]);
-  const virhe = n.slice(0, 4) + n[5] + n[4] + n.slice(6);
+  // Kaksi vierekkäistä eri kirjainta vaihtaa paikkaa.
+  let i = 4;
+  while (i < n.length - 2 && (n[i] === n[i + 1] || n[i] === " " || n[i + 1] === " ")) i++;
+  const virhe = n.slice(0, i) + n[i + 1] + n[i] + n.slice(i + 2);
   const ennen = db.prepare("SELECT SUM(n) s FROM harv_vastaukset").get().s;
   v = await vastaa({ p, k: k.id, t: virhe });
   vaita(`kirjoitusvirheestä ehdotus ("${virhe}")`, v.data.tila === "ehdotus" && v.data.nimi === pitka[1], JSON.stringify(v.data).slice(0, 80));

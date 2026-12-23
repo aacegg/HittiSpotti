@@ -29,6 +29,7 @@ Vastauksen tunniste lasketaan listan nimestä ja Wikidata-id:stä (tai
 nimestä), kysymyksen tunniste on kirjoitettu alle käsin. Kumpaakaan ei saa
 muuttaa julkaisun jälkeen: palvelimen vastausmäärät ovat niiden alla.
 """
+import functools
 import json, os, re, sys, unicodedata
 from collections import defaultdict
 from pathlib import Path
@@ -44,6 +45,7 @@ import koonti
 KARKI = 0.2
 
 
+@functools.lru_cache(maxsize=None)
 def nrm(s):
     s = unicodedata.normalize("NFD", str(s).lower().replace("&", " ja "))
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
@@ -303,7 +305,7 @@ ALBUMIT_ENINTAAN = 40
 # Keruiden käsin tarkistetut korjaukset: virheelliset kysymykset pois ja
 # kärkipään oudot vastaukset alas (lista, nimi) -> suosio.
 KERAYS_POIS = {"klassinen-ooppera-fr", "klassinen-ooppera-de", "klassinen-ooppera-uk", "klassinen-ooppera-us",
-               "klassinen-ooppera-cz", "klassinen-kapellimestari-nainen", "klassinen-sav-belgialainen"}
+               "klassinen-ooppera-cz", "tapahtumat-vainelamaa", "klassinen-kapellimestari-nainen", "klassinen-sav-belgialainen"}
 KERAYS_SUOSIO = {("klassinen-teokset-mozart", "Land der Berge"): 1, ("klassinen-teokset-mozart", "Land am Strome"): 1}
 for polku in sorted((DATA / "kerays").glob("*.json")):
     d = json.loads(polku.read_text())
@@ -377,6 +379,9 @@ SALLITUT = [
     r"^Nimeä maa, joka on osallistunut Euroviisuihin$", r"^Nimeä euroviisu(kappale|esiintyjä)$",
     r"Euroviisuissa kolmen parhaan", r"^Nimeä (19[89]0|20[0-2]0)-luvu(n euroviisukappale|lla Euroviisuissa)",
     r"^Nimeä (suomen|ruotsin)kielinen euroviisukappale$", r"^Nimeä (Suomen|Ruotsin) euroviisu",
+    r"^Nimeä (Emma|Grammy)-palkittu (artisti tai yhtye|yhtye|naisartisti|miesartisti|kappale)$",
+    r"^Nimeä (suomalainen|ulkomainen) musiikkifestivaali$", r"^Nimeä levy-yhtiö$", r"^Nimeä UMK:ssa",
+    r"^Nimeä Suomen Idolsin finalisti$", r"^Nimeä Masked Singer Suomessa",
     r"^Nimeä elokuvasäveltäjä$", r"^Nimeä Oscar-palkittu elokuvalaulu$", r"^Nimeä musikaali$",
     # klassinen
     r"^Nimeä (suomalainen |ulkomainen )?säveltäjä$", r"^Nimeä (ooppera|baletti)$",
@@ -421,9 +426,27 @@ ALBUMIT_TUTUT = ("Queenin", "The Beatlesin", "Metallican", "ABBA:n", "Madonnan",
                  "Popedan", "Leevi and the Leavingsin", "Nightwishin", "Apulannan", "Cheekin", "HIMin")
 # Helppouden mukaan kerätyt keruut (laulut, biisinimet, arki, tutut artistit)
 # menevät sellaisinaan; niiden agentit ohjeistettiin tekemään vain helppoja.
-HELPOT = ("laulut-", "nimet-", "arki-", "tutut-")
+HELPOT = ("laulut-", "nimet-", "arki-", "tutut-", "hitit-", "artnimi-", "ihmiset-", "perinne-")
+# Tutut-keruusta pois artistit, joita harva suomalainen tuntee.
+TUTUT_POIS = ("Three Days Gracen", "Skilletin", "Powerwolfin", "Noah Kahanin", "Gracie Abramsin", "Bring Me the Horizonin",
+              "Snow Patrolin", "Journeyn", "Whitesnaken", "Def Leppardin", "Status Quon", "Cliff Richardin", "Neil Diamondin",
+              "Darinin", "Blurin", "Kings of Leonin", "Tove Lon", "Halseyn", "Hozierin", "The Scriptin", "Fall Out Boyn",
+              "Panic! at the Discon", "Olly Mursin", "Travis Scottin", "Electric Light Orchestran", "5 Seconds of Summerin",
+              "Culture Clubin", "Van Halenin", "Ne-Yon", "Little Mixin", "Take Thatin", "Westlifen", "No Doubtin",
+              "George Ezran", "ZZ Topin", "Marilyn Mansonin", "Pauli Hanhiniemen", "John Legendin", "Jason Derulon",
+              "Clean Banditin", "Anne-Marien", "Tate McRaen", "The Offspringin")
+# Suomalaiset, jotka jäävät tunnistustilaston rajan alle mutta jotka tunnetaan laajasti.
+SUOMALAISET_LISAKSI = set("""ultra-bra danny nelja-ruusua kolmas-nainen mamba laura-voutilainen irina agents egotrippi
+pete-parkkonen hanna-pakarinen johanna-kurkela pate-mustajarvi frobelin-palikat terasbetoni pave-maijanen meiju-suvas
+leningrad-cowboys eino-gron bess kwan benjamin ari-koivunen lord-est tauski pikku-g reino-nordin don-huonot fintelligens
+tommi-lantinen tuure-boelius jesse-kaikuranta raptori movetron aikakone stam1na kotiteollisuus cmx ismo-alanko sielun-veljet
+samuli-putro hevisaurus mirella costee maustetytot lapinlahden-linnut reijo-taipale fredi markku-aro arja-koriseva raappana
+uniikki stig kasmir turmion-katilot viikate antti-ketonen joel-hallikainen anna-hanski vesterinen-yhtyeineen
+jope-ruonansuu""".split())
 def tuttu_biisi(q):
     if q["id"].startswith(HELPOT):
+        return not any(q["k"] == f"Nimeä {n} biisi" for n in TUTUT_POIS)
+    if q["l"].startswith("biisit-") and q["l"][7:] in SUOMALAISET_LISAKSI and "albumi" not in q["k"]:
         return True
     if "albumi" in q["k"]:
         return any(f"Nimeä {n} " in q["k"] for n in ALBUMIT_TUTUT)
@@ -431,8 +454,20 @@ def tuttu_biisi(q):
         return q["l"][3:] in TUTUT_ULKOMAISET and ("albumi" not in q["k"] or q.get("r", 9999) <= 60)
     r = q.get("r", 9999)
     return r <= 120
-K[:] = [q for q in K if q["id"].startswith(HELPOT) or (tuttu_biisi(q) if q["p"] == "biisit" else bool(SALLITUT_RE.search(q["k"])))]
+K[:] = [q for q in K if (q["id"].startswith(HELPOT) and q["p"] != "biisit") or (tuttu_biisi(q) if q["p"] == "biisit" else bool(SALLITUT_RE.search(q["k"])))]
 # Sama artisti sekä "albumi" että "studioalbumi": vain jälkimmäinen.
+# Sama biisikysymys kahdesta keruusta: laajempi lista jää.
+_paras = {}
+for q in K:
+    vanha = _paras.get(q["k"])
+    if vanha is None or len(LISTAT[q["l"]]) > len(LISTAT[vanha["l"]]):
+        _paras[q["k"]] = q
+K[:] = [q for q in K if _paras[q["k"]] is q]
+# Kirjainkysymyksiä olisi liikaa: "artisti alkaen A" riittää, eikä samaa
+# kysytä erikseen ulkomaisista, naisista ja miehistä. Muutama kysymys on
+# vaikea ilman alan harrastusta.
+LIIKAA = re.compile(r"^(ulkomaiset-alku-|suomi-(nainen|mies)-alku-|thrash-yhtye$|suomalainen-kapellimestari$)")
+K[:] = [q for q in K if not LIIKAA.match(q["id"])]
 _studio = {q["k"].replace(" studioalbumi", " albumi") for q in K if q["k"].endswith(" studioalbumi")}
 K[:] = [q for q in K if not (q["k"].endswith(" albumi") and q["k"] in _studio)]
 print("karsittu liian erikoisia:", ennen_karsintaa - len(K))

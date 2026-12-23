@@ -316,7 +316,10 @@ KERAYS_POIS = {"klassinen-ooppera-fr", "klassinen-ooppera-de", "klassinen-oopper
                "ihmiset-yli80", "ihmiset-puoliso", "ihmiset-laulaja-yhtyeessa"}
 KERAYS_SUOSIO = {("klassinen-teokset-mozart", "Land der Berge"): 1, ("klassinen-teokset-mozart", "Land am Strome"): 1}
 KOODI = (HAK / "nimet.py").read_bytes() + re.search(rb"def tunniste.*?# -{5,} Listat.*?LISTAT\[lid\] = out", (HAK / "tee_peli.py").read_bytes(), re.S)[0]
+KESKEN = {"sanat.json"}      # keräys on vielä työn alla, ei peliin
 for polku in sorted((DATA / "kerays").glob("*.json")):
+    if polku.name in KESKEN:
+        continue
     raaka = polku.read_bytes()
     d = json.loads(raaka)
     # Valmiiksi normalisoidut listat välimuistista, avaimena tiedoston sisältö

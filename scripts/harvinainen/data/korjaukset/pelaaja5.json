@@ -9,6 +9,18 @@
     ],
     "sijalle": 12
    }
+  ],
+  "suomi-ykkossinglet": [
+   {
+    "n": "Justin Timberlake",
+    "a": [
+     "Timberlake"
+    ],
+    "t": [
+     "ulkomainen"
+    ],
+    "sijalle": 30
+   }
   ]
  },
  "alias": {
@@ -70,11 +82,6 @@
    "Animals": [
     "Animals (Pink Floyd album)",
     "Pink Floyd Animals"
-   ]
-  },
-  "suomi-ykkossinglet": {
-   "Justin Timberlake": [
-    "Justin<br />Timberlake"
    ]
   },
   "tapahtumat-emma-artistit": {
@@ -360,7 +367,7 @@
    "Spinefarm",
    "Jenni Vartiainen (95 394 kpl",
    "kapellimestari Dima Slobodeniouk",
-   "Video Vortex  Disco Ensemble",
+   "Video Vortex  Disco Ensemble",
    "Rasmus",
    "DJBB",
    "Stamina"
@@ -439,6 +446,184 @@
   "tyylit-artistit-rumpali": [
    "Lady Gaga",
    "Debi Derryberry"
+  ],
+  "ulkom-norja-biisi": [
+   "Suomi",
+   "Se Soi",
+   "Täydelliset",
+   "Eilisen Aurinko",
+   "Sä oot mun",
+   "What's Love Got to Do with It"
+  ],
+  "ulkom-saksa-biisi": [
+   "Hava Nagila"
+  ],
+  "ulkom-kanada-biisi": [
+   "Bad Guy"
+  ],
+  "ulkom-australia-biisi": [
+   "Let Her Go"
+  ],
+  "ulkom-ranska-biisi": [
+   "Stand By Your Man",
+   "Walk On the Wild Side",
+   "Amazing Grace",
+   "Moon River",
+   "Enjoy The Silence",
+   "Hava Nagila"
+  ],
+  "ulkom-italia-biisi": [
+   "Enjoy the Silence",
+   "Losing My Religion",
+   "Somebody Told Me",
+   "Moon River",
+   "Stand By Your Man",
+   "Bésame Mucho"
+  ],
+  "ulkom-rockbiisi": [
+   "Waka Waka (This Time for Africa)"
+  ],
+  "ulkom-diskobiisi": [
+   "Earth Song",
+   "Heal the World",
+   "Gone Too Soon",
+   "She's Out of My Life",
+   "Ben",
+   "They Don't Care About Us",
+   "Stranger in Moscow",
+   "Cry",
+   "You Are Not Alone",
+   "The Girl Is Mine",
+   "I Just Can't Stop Loving You",
+   "Will You Be There",
+   "HIStory/Ghosts",
+   "Leave Me Alone",
+   "Hold My Hand",
+   "This Is It",
+   "Give In to Me",
+   "Dirty Diana",
+   "Man in the Mirror",
+   "Human Nature",
+   "Liberian Girl",
+   "Butterflies",
+   "Who Is It",
+   "The Winner Takes It All"
+  ],
+  "ulkom-kpop-biisi": [
+   "Listen to What the Man Said"
+  ],
+  "ulkom-reggaebiisi": [
+   "Nothing Compares 2 U",
+   "Killing Me Softly With His Song",
+   "Livin' la Vida Loca",
+   "She Bangs",
+   "Bésame Mucho",
+   "Give Me Everything",
+   "Hollaback Girl",
+   "California Gurls",
+   "Cheap Thrills",
+   "Timber",
+   "Say So",
+   "Paint The Town Red",
+   "Heathens",
+   "It's My Life",
+   "Don't Speak",
+   "NUEVAYoL",
+   "Rain Over Me",
+   "Sexy Bitch",
+   "Kiss Me More",
+   "Agora Hills",
+   "Je t'aime... moi non plus",
+   "A Change Is Gonna Come",
+   "Stressed Out"
+  ],
+  "ulkom-kantribiisi": [
+   "Shake It Off",
+   "Blank Space",
+   "Anti-Hero",
+   "Look What You Made Me Do",
+   "Bad Blood",
+   "22",
+   "Karma",
+   "Lavender Haze",
+   "Style",
+   "...Ready for It?",
+   "Cruel Summer",
+   "End Game",
+   "The Fate of Ophelia",
+   "Opalite",
+   "You Need to Calm Down",
+   "ME!",
+   "Wildest Dreams",
+   "Delicate",
+   "Fortnight",
+   "Willow",
+   "Cardigan",
+   "I Don't Wanna Live Forever",
+   "Exile",
+   "New Romantics",
+   "False God",
+   "Out of the Woods",
+   "I Knew You Were Trouble",
+   "We Are Never Ever Getting Back Together"
+  ],
+  "ulkom-punkbiisi": [
+   "Black Hole Sun",
+   "Would?",
+   "Do I Wanna Know?",
+   "R U Mine?",
+   "Seven Nation Army",
+   "Behind Blue Eyes",
+   "Hallelujah",
+   "Wish You Were Here",
+   "Smile",
+   "Keep Holding On",
+   "I'm with You",
+   "Nobody's Home",
+   "Hello Kitty",
+   "Alice",
+   "Hot",
+   "When You're Gone",
+   "Everlong",
+   "Learn to Fly",
+   "Perfect Day"
+  ],
+  "ulkom-hardrockbiisi": [
+   "Love of My Life",
+   "'39",
+   "Las Palabras de Amor",
+   "Teo Torriatte (Let Us Cling Together)",
+   "Delilah",
+   "Good Old-Fashioned Lover Boy",
+   "Crazy Little Thing Called Love",
+   "Bicycle Race",
+   "Radio Ga Ga",
+   "Who Wants to Live Forever",
+   "You're My Best Friend",
+   "The Invisible Man"
+  ],
+  "ulkom-kuolleet-mieslaulajat": [
+   "Ravi Shankar",
+   "Quincy Jones",
+   "John Coltrane",
+   "Jeff Beck",
+   "Mikis Theodorakis",
+   "Rabindranath Tagore"
+  ],
+  "ulkom-soulbiisi": [
+   "Despacito",
+   "HIStory/Ghosts",
+   "Earth Song",
+   "Heal the World"
+  ],
+  "ulkom-espanjankielinen": [
+   "Señorita",
+   "Whenever, Wherever",
+   "Dare (La La La)",
+   "Chiquitita"
+  ],
+  "ulkom-usa-biisi": [
+   "HIStory/Ghosts"
   ]
  },
  "tagi_pois": {
@@ -729,6 +914,28 @@
  "suosio": {
   "levyt-albumit": {
    "Animals": 14
+  },
+  "artnimi-artistit": {
+   "Corbin Bleu": 15,
+   "Anggun": 14,
+   "Lila Downs": 15,
+   "Agnes Monica": 5,
+   "Noemi": 12,
+   "Andrea Fuentealba Valbak": 3,
+   "Michael Anthony": 20,
+   "Michael Patrick Kelly": 15
+  },
+  "maat-artistit": {
+   "Corbin Bleu": 15,
+   "Anggun": 14,
+   "Lila Downs": 15,
+   "Agnes Monica": 5,
+   "Noemi": 12,
+   "Andrea Fuentealba Valbak": 3,
+   "Lukas Graham": 120
   }
+ },
+ "teksti": {
+  "kisat-keikkakalusto": "Nimeä tavara, jota bändi tarvitsee keikalla"
  }
 }

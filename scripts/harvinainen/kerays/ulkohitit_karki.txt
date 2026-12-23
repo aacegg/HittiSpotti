@@ -88,7 +88,7 @@ bm-arctic-monkeys|Arctic Monkeys|uk|R|Do I Wanna Know?;I Wanna Be Yours;505;R U 
 bm-calvin-harris|Calvin Harris|uk|E|Summer;This Is What You Came For;One Kiss;We Found Love;Feel So Close;How Deep Is Your Love;Outside;Sweet Nothing;Promises;I Need Your Love;Acceptable in the 80s;Miracle
 bm-zara-larsson|Zara Larsson||P|Lush Life;Symphony;Never Forget You;Ain't My Fault;Midnight Sun;Uncover;Can't Tame Her;Ruin My Life;This One's for You;I Would Like;On My Love;Words
 bm-alan-walker|Alan Walker (music producer)|no|E|Faded;Alone;Sing Me to Sleep;The Spectre;Darkside;On My Way;Lily;Diamond Heart;Ignite;Alone, Pt. II;All Falls Down;Tired
-bm-sam-smith|Sam Smith (singer)|uk|PS|Stay with Me;Unholy;Too Good at Goodbyes;I'm Not the Only One;Writing's on the Wall;Dancing with a Stranger;Latch;La La La;How Do You Sleep?;Diamonds;Promises;Lay Me Down
+bm-sam-smith|Sam Smith|uk|PS|Stay with Me;Unholy;Too Good at Goodbyes;I'm Not the Only One;Writing's on the Wall;Dancing with a Stranger;Latch;La La La;How Do You Sleep?;Diamonds;Promises;Lay Me Down
 bm-limp-bizkit|Limp Bizkit|us|RHMA|Behind Blue Eyes;Rollin' (Air Raid Vehicle);Take a Look Around;Break Stuff;Nookie;My Way;My Generation;Faith;Boiler;Re-Arranged;Eat You Alive;Dad Vibes
 bm-nickelback|Nickelback|ca|R|How You Remind Me;Rockstar;Photograph;Someday;Far Away;If Today Was Your Last Day;Too Bad;Burn It to the Ground;Gotta Be Somebody;Savin' Me;Hero;When We Stand Together
 bm-foo-fighters|Foo Fighters|us|R|The Pretender;Everlong;Best of You;Learn to Fly;My Hero;Times Like These;All My Life;Walk;Big Me;Monkey Wrench;Run;Long Road to Ruin
@@ -102,7 +102,7 @@ tutut-flo-rida|Flo Rida|us|PA|Low;Whistle;Right Round;Good Feeling;Wild Ones;Clu
 tutut-meghan-trainor|Meghan Trainor|us|P|All About That Bass;Lips Are Movin;Made You Look;Dear Future Husband;Like I'm Gonna Lose You;No;Me Too;Marvin Gaye;Better When I'm Dancin';Criminals;Been Like This;Mother
 tutut-lewis-capaldi|Lewis Capaldi|uk|P|Someone You Loved;Before You Go;Bruises;Hold Me While You Wait;Forget Me;Wish You the Best;Grace;Pointless;Survive;Something in the Heavens;Forever;Tough
 tutut-justin-timberlake|Justin Timberlake|us|PS|Can't Stop the Feeling!;SexyBack;Cry Me a River;Mirrors;Rock Your Body;My Love;What Goes Around... Comes Around;Like I Love You;Señorita;4 Minutes;Suit & Tie;Summer Love
-tutut-the-pussycat-dolls|The Pussycat Dolls|us|PT|Don't Cha;Buttons;When I Grow Up;Stickwitu;Jai Ho! (You Are My Destiny);Beep;I Don't Need a Man;Hush Hush; Hush Hush;Wait a Minute;Sway;I Hate This Part;React
+tutut-the-pussycat-dolls|The Pussycat Dolls|us|PT|Don't Cha;Buttons;When I Grow Up;Stickwitu;Jai Ho! (You Are My Destiny);Beep;I Don't Need a Man;Hush Hush;Wait a Minute;Sway;I Hate This Part;React
 tutut-destiny-s-child|Destiny's Child|us|PST|Say My Name;Survivor;Bootylicious;Independent Women, Part I;Jumpin', Jumpin';Lose My Breath;Bills, Bills, Bills;Soldier;No, No, No;Emotion;Bug a Boo;Cater 2 U
 tutut-gorillaz|Gorillaz|uk|PR|Feel Good Inc.;Clint Eastwood;DARE;On Melancholy Hill;19-2000;Dirty Harry;Stylo;Rhinestone Eyes;Tomorrow Comes Today;El Mañana;Rock the House;DoYaThing
 tutut-nsync|NSYNC|us|PB|Bye Bye Bye;It's Gonna Be Me;Tearin' Up My Heart;I Want You Back;Girlfriend;Pop;This I Promise You;Gone;God Must Have Spent a Little More Time on You;Merry Christmas, Happy Holidays;Better Place;Together Again

@@ -81,6 +81,8 @@ def singlet(teksti):
         m = re.match(r"^[|!].*?\b((?:19|20)\d\d)\s*$", r)
         if m and len(r) < 60:
             vuosi = int(m.group(1))
+        if r.startswith("!") and not re.search(r"scope\s*=\s*\"?col", r):
+            r = re.sub(r"[\w-]+\s*=\s*\"[^\"]*\"", "", r)
         if r.startswith("!") and '"' in r:
             solu = re.sub(r"^!\s*(scope\s*=\s*\"?row\"?)?[^\[\"{|]*\|?\s*", "", r)
             solu = re.sub(r"\{\{[^{}]*\}\}", "", solu)
@@ -93,13 +95,17 @@ def singlet(teksti):
     return out
 
 # ---------------- haut
-otsikot = [t for a in ART for t in (f"{a[1]} singles discography", f"{a[1]} discography")]
+def disko(nimi):
+    l = re.sub(r" \(.*\)$", "", nimi)
+    return [f"{l} singles discography", f"{l} discography", f"{nimi} discography"]
+otsikot = list(dict.fromkeys(t for a in ART for t in disko(a[1])))
 S = sivut(otsikot)
 print("diskografiasivuja", len(S), flush=True)
 
-arvot = " ".join("<https://en.wikipedia.org/wiki/%s>" % urllib.parse.quote(a[1].replace(" ", "_"), safe="(),'!-.*:/") for a in ART)
+arvot = " ".join("<https://en.wikipedia.org/wiki/%s>" % urllib.parse.quote(a[1].replace(" ", "_"), safe="(),!-.*:/") for a in ART)
 qid = {urllib.parse.unquote(x["en"].rsplit("/wiki/", 1)[1]).replace("_", " "): x["x"].rsplit("/", 1)[1]
        for x in wd.sparql("SELECT ?en ?x WHERE { VALUES ?en {%s} ?en schema:about ?x }" % arvot)}
+qid.setdefault("Alan Walker (music producer)", "Q21808729")
 print("qid", len(qid), [a[1] for a in ART if a[1] not in qid], flush=True)
 
 def wikidata(q):
@@ -164,7 +170,7 @@ for n, (lid, nimi, maa, tyylit, karki, muut) in enumerate(ART):
             r[2] = max(r[2], kv); r[3] |= single
         else:
             laulut[k] = [t, v, kv, single]
-    for o in (f"{nimi} singles discography", f"{nimi} discography"):
+    for o in disko(nimi):
         for t, v in singlet(S.get(o, "")):
             laula(t, v, 0, True)
     nsingle = len(laulut)

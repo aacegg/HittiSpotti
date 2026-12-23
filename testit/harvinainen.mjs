@@ -77,6 +77,11 @@ const aantamys = { "nirwana": "Nirvana", "metalica": "Metallica", "kolplay": "Co
 const vaarin = Object.entries(aantamys).filter(([v, n]) => { const o = tunnista(K["ulkomainen-yhtye"], v); return !o || !o.sopii || o.rivi.nimi !== n; });
 vaita("ääntämisen mukaan kirjoitettu nimi löytyy", !vaarin.length, JSON.stringify(vaarin));
 
+// Taivutetut sanat tunnistetaan sanakysymyksissä.
+const samaVartalo = (a, b) => { const x = H.vartalot(H.normalize(a)); return [...H.vartalot(H.normalize(b))].some((v) => x.has(v)); };
+vaita("taivutettu sana löytyy", [["julisteita", "juliste"], ["bajamajoja", "bajamaja"], ["englantia", "englanti"], ["kitaran kieliä", "kitaran kieli"]].every(([a, b]) => samaVartalo(a, b))
+  && !samaVartalo("lava", "lavuaari") && !samaVartalo("rumpu", "rumba"));
+
 // 3. Päivän kysymykset
 const sarjat = Array.from({ length: 400 }, (_, i) => H.paivanKysymykset(kaikki, lisaa("2026-12-22", i)).map((k) => k.id));
 vaita(`joka päivä ${H.PAIVASSA} eri kysymystä`, sarjat.every((s) => s.length === H.PAIVASSA && new Set(s).size === s.length));

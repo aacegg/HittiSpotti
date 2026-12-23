@@ -273,13 +273,32 @@ export function syy(rivi, e = {}) {
   return "ei sovi tähän kysymykseen";
 }
 
+/* Suomen taivutus kevyesti: sanan mahdolliset vartalot ilman päätettä ja
+ * loppuvokaaleja (julisteita, julisteet, juliste -> julist). Vain viimeinen
+ * sana taipuu: "kitaran kieliä". Tekstit ovat jo vertailumuodossa (ä = a). */
+const PAATTEET = ["eita", "oita", "issa", "illa", "ista", "ilta", "ille", "iksi", "eja", "oja", "uja", "ija", "ita", "ssa", "lla",
+  "sta", "lta", "lle", "ksi", "tta", "ia", "ja", "ta", "et", "it", "at", "t", "n", "a"];
+export function vartalot(n) {
+  const vali = n.lastIndexOf(" ") + 1;
+  const alku = n.slice(0, vali), w = n.slice(vali);
+  const out = new Set();
+  for (const p of ["", ...PAATTEET]) {
+    if (p && !w.endsWith(p)) continue;
+    const v = w.slice(0, w.length - p.length).replace(/[aeiouy]+$/, "");
+    if (v.length >= 3) out.add(alku + v);
+  }
+  return out;
+}
+/* Kysymykset, joissa vastaus on tavallinen sana eikä nimi. */
+export const SANAKYSYMYS = /^(sanat2?|kisat|arki|paikat)-/;
+
 /* Etsii vastauksen palan riveistä: [alias, id, nimi, suosio, tagit].
  * Palauttaa { rivi, sopii } tai null. Järjestys: täsmälleen sama,
  * kirjoitusvirhe, alku ("kaikki häipyy" = "Kaikki häipyy, on vain nyt") kun
  * alku sopii vain yhteen vastaukseen. Samanarvoisista voittaa ehdon
  * täyttävä, sitten se jonka oma nimi on kirjoitettu ("basso" on basso eikä
  * bassokitara, jonka aliaksia basso myös on), sitten tunnetumpi. */
-export function tunnista(rivit, teksti, e = {}) {
+export function tunnista(rivit, teksti, e = {}, taivuta = false) {
   const t = ilmanThe(normalize(teksti));
   if (!t) return null;
   const olio = (r) => ({ alias: r[0], id: r[1], nimi: r[2], pop: r[3], tagit: r[4] });
@@ -291,6 +310,20 @@ export function tunnista(rivit, teksti, e = {}) {
   };
   const suora = rivit.filter((r) => r[0] === t);
   if (suora.length) return paras(suora, "suora");
+  if (taivuta) {
+    const omat = vartalot(t);
+    let samat = [], ero = Infinity;
+    for (const r of rivit) {
+      const d = Math.abs(r[0].length - t.length);
+      if (d > 5 || d > ero || r[0].slice(0, 3) !== t.slice(0, 3)) continue;
+      let osuu = false;
+      for (const v of vartalot(r[0])) if (omat.has(v)) { osuu = true; break; }
+      if (!osuu) continue;
+      if (d < ero) { samat = []; ero = d; }
+      samat.push(r);
+    }
+    if (samat.length) return paras(samat, "lahin");
+  }
   let lahin = [], lahinD = Infinity;
   for (const r of rivit) {
     const raja = Math.min(sallittu(t.length), sallittu(r[0].length));

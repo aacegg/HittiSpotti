@@ -398,13 +398,6 @@
 ],
 "arki-tanssielokuvat": [
 {
-"n": "Dance Academy",
-"a": [
-"The Movie: dance academy"
-],
-"sijalle": 60
-},
-{
 "n": "Musta joutsen",
 "a": [
 "black swan"
@@ -1444,6 +1437,3230 @@
 "a": [],
 "sijalle": 60
 }
+],
+"paikat-biisi-kaupunki": [
+{
+"n": "Dublin",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Hamina",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Rauma",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Hanko",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Savonlinna",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-biisi-suomipaikka": [
+{
+"n": "Jyväskylä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Hämeenlinna",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Lappeenranta",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Kerava",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Raisio",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Järvenpää",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Riihimäki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Valkeakoski",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Vuosaari",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Lapua",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pasila",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Rauma",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-biisi-maa": [
+{
+"n": "Unkari",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Irak",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Syyria",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Latvia",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Tsekki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Jugoslavia",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Albania",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-nainen": [
+{
+"n": "Saara",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Linnea",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Tuula",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Angelina",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Carol",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Barbie",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Ella",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Kirsti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Katri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Katja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Milla",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Ronja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pauliina",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Maija",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Marketta",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Annikki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Hilma",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Vilma",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-mies": [
+{
+"n": "Sami",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Harri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Heikki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Esa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Teppo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Tauno",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Reino",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Eino",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pekko",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Jeesus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Santeri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Anton",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Joonas",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Niko",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Eetu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Onni",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Elias",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Veikko",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Väinö",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Ilmari",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Taavi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Jarmo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sepi",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-elain": [
+{
+"n": "Possu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sorsa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Näätä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pulu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pääskynen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Leivonen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sääski",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Etana",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-ruoka": [
+{
+"n": "Likööri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Puolukka",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Silakka",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Lohi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Kebab",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pihvi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pannukakku",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Lettu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Vohveli",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Piparkakku",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Salmiakki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sima",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Glögi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Aamiainen",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-ammatti": [
+{
+"n": "Pastori",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Taksikuski",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Rekkakuski",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pelimanni",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sankari",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Neiti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Herra",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Rouva",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pormestari",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Johtaja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pomo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Tukkilainen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Isäntä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Emäntä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Mestari",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-automerkki": [
+{
+"n": "Toyota",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Citroen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Chrysler",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Land Rover",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Lexus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Suzuki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Fiat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Skoda",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Trabant",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-numero": [
+{
+"n": "puoli",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-keho": [
+{
+"n": "kyynel",
+"a": [
+"kyyneleet",
+"kyynelet"
+],
+"sijalle": 60
+},
+{
+"n": "syli",
+"a": [
+"sylii"
+],
+"sijalle": 60
+},
+{
+"n": "peukalo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "niska",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "takapuoli",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "maksa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kainalo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ranne",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "nilkka",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "povi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "uuma",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hermo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "nahka",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-festaripaikka": [
+{
+"n": "Ilmajoki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Tuuri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Alavus",
+"a": [],
+"sijalle": 60
+}
+],
+"paikat-hittikieli": [
+{
+"n": "kantoni",
+"a": [
+"kantoninkiina"
+],
+"sijalle": 60
+},
+{
+"n": "siansaksa",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-levykauppa": [
+{
+"n": "alelaatikko",
+"a": [
+"alennuslaari"
+],
+"sijalle": 60
+},
+{
+"n": "klassikko",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ihmisiä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "taustamusiikki",
+"a": [
+"musiikkia taustalla"
+],
+"sijalle": 60
+}
+],
+"sanat-bandin-perustaminen": [
+{
+"n": "sävellykset",
+"a": [
+"sävellyksiä"
+],
+"sijalle": 60
+},
+{
+"n": "hyvä porukka",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "treenaaminen",
+"a": [
+"treenejä"
+],
+"sijalle": 60
+},
+{
+"n": "bändipaita",
+"a": [
+"paitoja"
+],
+"sijalle": 60
+},
+{
+"n": "yhteinen musiikkimaku",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "päättäväisyys",
+"a": [
+"päättäväisyyttä"
+],
+"sijalle": 60
+},
+{
+"n": "luovuus",
+"a": [
+"luovuutta"
+],
+"sijalle": 60
+},
+{
+"n": "pa-laitteet",
+"a": [
+"pa laitteet"
+],
+"sijalle": 60
+},
+{
+"n": "ideoita",
+"a": [
+"ideat"
+],
+"sijalle": 60
+},
+{
+"n": "kavereita",
+"a": [
+"ystäviä"
+],
+"sijalle": 60
+},
+{
+"n": "lauluääni",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "treenitila",
+"a": [
+"tila"
+],
+"sijalle": 60
+}
+],
+"sanat-musiikkipaikka": [
+{
+"n": "risteilylaiva",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "aula",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hampurilaispaikka",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "radiosta",
+"a": [
+"radio"
+],
+"sijalle": 60
+},
+{
+"n": "kylässä",
+"a": [
+"kyläpaikka"
+],
+"sijalle": 60
+}
+],
+"sanat-laulupaikka": [
+{
+"n": "leirikoulu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "urheilukatsomo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kaupunki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pesuhuone",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "joulukirkko",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lauluilta",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "opiskelijabileet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "jalkapallo-ottelu",
+"a": [
+"jalkapallo ottelu",
+"jääkiekko matsi"
+],
+"sijalle": 60
+},
+{
+"n": "ryyppyilta",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "krapula-aamu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "koulumatka",
+"a": [
+"kouluun matkalla"
+],
+"sijalle": 60
+}
+],
+"sanat-tilaisuus": [
+{
+"n": "koulun juhla",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "potkiaiset",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "karnevaali",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "urheilukisat",
+"a": [
+"jääkiekko matsi"
+],
+"sijalle": 60
+},
+{
+"n": "marssi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "joululounas",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "seurakunnan tilaisuus",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-karaoke": [
+{
+"n": "kisa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Singa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "karaokevideo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tunnelma",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "krapula",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "väärin laulaminen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kännissä laulaminen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sininen ja valkoinen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "käheä ääni",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "huono laulaja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hyvä laulaja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "karaoketähti",
+"a": [
+"karaoke tähti"
+],
+"sijalle": 60
+},
+{
+"n": "sanat ruudulla",
+"a": [
+"värikkäät sanat"
+],
+"sijalle": 60
+},
+{
+"n": "nuottivihko",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hyvä meno",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kannustus",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-tanssilava": [
+{
+"n": "pariskunta",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pukuhuone",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pysäköinti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "iltamat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pettymys",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "beguine",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lippukassa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "flirttailu",
+"a": [
+"flirtti"
+],
+"sijalle": 60
+},
+{
+"n": "treffit",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "vanhat ihmiset",
+"a": [
+"vanhukset"
+],
+"sijalle": 60
+},
+{
+"n": "tanssiinkutsu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hyvä musiikki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kavaljeeri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "daami",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tanssijat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "järven ranta",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-disko": [
+{
+"n": "sisäänpääsymaksu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "basso",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pöytävaraus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "nakkikioski",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hodari",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "juhlat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pimeys",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "peili",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Bee Gees",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hitit",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lasit",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pöydät",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "nuoret",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ahtaus",
+"a": [
+"tungos"
+],
+"sijalle": 60
+},
+{
+"n": "remixit",
+"a": [
+"remix"
+],
+"sijalle": 60
+},
+{
+"n": "hidas biisi",
+"a": [
+"viimeinen hidas"
+],
+"sijalle": 60
+},
+{
+"n": "kuohuviini",
+"a": [
+"kuoharia",
+"kuohari"
+],
+"sijalle": 60
+},
+{
+"n": "viikonloppu",
+"a": [
+"vkonloppu"
+],
+"sijalle": 60
+}
+],
+"sanat-ooppera": [
+{
+"n": "bel canto",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "korkea C",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lihava nainen laulaa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "viikingit",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sarvikypärä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "resitatiivi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kova ääni",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "rikkaat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kulttuuri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "maestro",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "teatteri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "juoni",
+"a": [
+"tarina"
+],
+"sijalle": 60
+},
+{
+"n": "korkealta laulaminen",
+"a": [
+"laulaminen korkealta"
+],
+"sijalle": 60
+},
+{
+"n": "vanhat ihmiset",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "juhlavaatteet",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-kuoro": [
+{
+"n": "koulukuoro",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "seisominen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ystävät",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "harrastus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "duetto",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "serenadi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pappi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kravatti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kuoroasut",
+"a": [
+"asut",
+"mustat vaatteet",
+"kuorokaapu"
+],
+"sijalle": 60
+},
+{
+"n": "ääniharjoitus",
+"a": [
+"äänenavausharjoitus"
+],
+"sijalle": 60
+},
+{
+"n": "juhlat",
+"a": [
+"juhla"
+],
+"sijalle": 60
+}
+],
+"sanat-joululaulun-aihe": [
+{
+"n": "lapsuus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tiernapojat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lintu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "joulumieli",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lumihiutaleet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sodan päättyminen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hyväntahtoisuus",
+"a": [
+"hyvä tahto"
+],
+"sijalle": 60
+},
+{
+"n": "joulupukki tulee",
+"a": [
+"pukki tulee"
+],
+"sijalle": 60
+},
+{
+"n": "joulun taika",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-euroviisut": [
+{
+"n": "yleisöäänet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "häviäjä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "veikkaus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sateenkaari",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "euroviisuklubi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "eurodance",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "europop",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "musiikkivideo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hype",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Antti Selostaja",
+"a": [
+"antti"
+],
+"sijalle": 60
+},
+{
+"n": "big five",
+"a": [
+"viisi suurta"
+],
+"sijalle": 60
+},
+{
+"n": "Jahn Teigen",
+"a": [
+"jankhu"
+],
+"sijalle": 60
+}
+],
+"sanat-fanituote": [
+{
+"n": "kuvakirja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lehti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "korttipeli",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "puhelinkuoret",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "käsineet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kondomi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "vaatteet",
+"a": [
+"vaate"
+],
+"sijalle": 60
+},
+{
+"n": "olut",
+"a": [
+"kalja"
+],
+"sijalle": 60
+},
+{
+"n": "viski",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-hevivaate": [
+{
+"n": "platformit",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pitkä takki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "cowboy saappaat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tiukat housut",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "niittipanta",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kangaskassi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "camo-housut",
+"a": [
+"camo housut",
+"maastohousut"
+],
+"sijalle": 60
+},
+{
+"n": "vansit",
+"a": [
+"tennarit"
+],
+"sijalle": 60
+}
+],
+"sanat-tunne": [
+{
+"n": "uhma",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "onnenkyyneleet",
+"a": [
+"kyyneleet"
+],
+"sijalle": 60
+},
+{
+"n": "halu laulaa",
+"a": [
+"lauluhalu"
+],
+"sijalle": 60
+}
+],
+"sanat-iskelma-aihe": [
+{
+"n": "kulkuri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Pohjanmaa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "harmonikka",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "avioero",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "usko",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "uusi rakkaus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ensirakkaus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "vanha rakkaus",
+"a": [
+"entinen rakkaus"
+],
+"sijalle": 60
+},
+{
+"n": "menetetty rakkaus",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-rakkauslaulu-aihe": [
+{
+"n": "tuska",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kipu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "läheisyys",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sinä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pettymys",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "riita",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sovinto",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tunteet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "nukkuminen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "rakastaja",
+"a": [
+"rakastajatar"
+],
+"sijalle": 60
+},
+{
+"n": "minä ja sinä",
+"a": [
+"minä",
+"me",
+"me kaksi"
+],
+"sijalle": 60
+},
+{
+"n": "yhdessäolo",
+"a": [
+"vierekkäin",
+"yhdessä"
+],
+"sijalle": 60
+},
+{
+"n": "yhteinen koti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hääpäivä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hidas tanssi",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-kotiaani": [
+{
+"n": "wc-pönttö",
+"a": [
+"wc pönttö",
+"pönttö"
+],
+"sijalle": 60
+},
+{
+"n": "naapurin remontti",
+"a": [
+"remontti"
+],
+"sijalle": 60
+},
+{
+"n": "kello tikittää",
+"a": [
+"tikittävä kello"
+],
+"sijalle": 60
+},
+{
+"n": "käkikello",
+"a": [
+"käki kello"
+],
+"sijalle": 60
+},
+{
+"n": "ukko",
+"a": [
+"mies",
+"puoliso"
+],
+"sijalle": 60
+},
+{
+"n": "puheääni",
+"a": [
+"puhe"
+],
+"sijalle": 60
+},
+{
+"n": "riitely",
+"a": [
+"riita"
+],
+"sijalle": 60
+},
+{
+"n": "tiskaaminen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lehtipuhallin",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lukko",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "avaimet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lintu",
+"a": [
+"häkkilintu"
+],
+"sijalle": 60
+}
+],
+"sanat-elainaani": [
+{
+"n": "pääskynen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "heinäkatti",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-luontoaani": [
+{
+"n": "pauhu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "karjaisu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sammakoiden kurnutus",
+"a": [
+"sammakot kurnuttaa"
+],
+"sijalle": 60
+},
+{
+"n": "oksan napsahdus",
+"a": [
+"risujen ritinä"
+],
+"sijalle": 60
+},
+{
+"n": "veden tippuminen",
+"a": [
+"tippuva vesi"
+],
+"sijalle": 60
+},
+{
+"n": "nuotion räiske",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "joutsenten huuto",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lokkien kirkuminen",
+"a": [
+"lokin kirkuminen"
+],
+"sijalle": 60
+},
+{
+"n": "aaltojen loiske",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kivien kolina",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "puun kaatuminen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ruohon suhina",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sorsien vaakunta",
+"a": [
+"sorsan vaakunta"
+],
+"sijalle": 60
+},
+{
+"n": "koiran haukku",
+"a": [
+"koiran haukunta"
+],
+"sijalle": 60
+}
+],
+"sanat-kitaranosa": [
+{
+"n": "nappi",
+"a": [
+"tone nappi"
+],
+"sijalle": 60
+},
+{
+"n": "plekusuoja",
+"a": [
+"pickguard"
+],
+"sijalle": 60
+},
+{
+"n": "ylätalla",
+"a": [
+"yläsatula"
+],
+"sijalle": 60
+},
+{
+"n": "alatalla",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "slide",
+"a": [
+"slideputki"
+],
+"sijalle": 60
+},
+{
+"n": "kieliteline",
+"a": [
+"kielenpidin"
+],
+"sijalle": 60
+},
+{
+"n": "humbucker",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "singlecoil",
+"a": [
+"single coil"
+],
+"sijalle": 60
+},
+{
+"n": "etumikki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tallamikki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "cutaway",
+"a": [
+"lovi"
+],
+"sijalle": 60
+},
+{
+"n": "mekanismi",
+"a": [
+"koneisto"
+],
+"sijalle": 60
+}
+],
+"sanat-rumpusetti": [
+{
+"n": "malletit",
+"a": [
+"malletti"
+],
+"sijalle": 60
+},
+{
+"n": "bassorumpupedaali",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pikkurumpu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "peltiteline",
+"a": [
+"symbaaliteline"
+],
+"sijalle": 60
+},
+{
+"n": "rumpuharjat",
+"a": [
+"harjat"
+],
+"sijalle": 60
+},
+{
+"n": "vesi",
+"a": [
+"vettä",
+"vesipullo"
+],
+"sijalle": 60
+},
+{
+"n": "varakapulat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "varakalvot",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "rumpukoroke",
+"a": [
+"koroke"
+],
+"sijalle": 60
+},
+{
+"n": "sähkörummut",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "konga",
+"a": [
+"kongat"
+],
+"sijalle": 60
+},
+{
+"n": "perkussiot",
+"a": [
+"lyömäsoittimet"
+],
+"sijalle": 60
+},
+{
+"n": "kellopeli",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "puupalikka",
+"a": [
+"clave"
+],
+"sijalle": 60
+},
+{
+"n": "shakeri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kapulapussi",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-lava-ihminen": [
+{
+"n": "merch-myyjä",
+"a": [
+"merch myyjä"
+],
+"sijalle": 60
+},
+{
+"n": "lavamestari",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lavahenkilö",
+"a": [
+"lavahenkilöstö",
+"apulainen"
+],
+"sijalle": 60
+},
+{
+"n": "narikka",
+"a": [
+"narikkatyöntekijä"
+],
+"sijalle": 60
+},
+{
+"n": "kitaran virittäjä",
+"a": [
+"virittäjä"
+],
+"sijalle": 60
+},
+{
+"n": "settilistan kirjoittaja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "striimaaja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tanssiryhmä",
+"a": [
+"tanssijat"
+],
+"sijalle": 60
+},
+{
+"n": "keulakuva",
+"a": [
+"nokkamies",
+"keulahahmo"
+],
+"sijalle": 60
+},
+{
+"n": "bändin johtaja",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-lahto": [
+{
+"n": "kotiin pitää päästä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lapsi",
+"a": [
+"lapset"
+],
+"sijalle": 60
+},
+{
+"n": "puhelinsoitto",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "paniikki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "bändi myöhässä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "laulaja kännissä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "heitettiin ulos",
+"a": [
+"portsari heitti ulos"
+],
+"sijalle": 60
+},
+{
+"n": "ero",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ikävä ihminen",
+"a": [
+"haiseva ihminen",
+"juopuneet"
+],
+"sijalle": 60
+},
+{
+"n": "turvallisuus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "onnettomuus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kipu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "närästys",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kuukautiset",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "en tykkää bändistä",
+"a": [
+"ei kiinnosta"
+],
+"sijalle": 60
+},
+{
+"n": "iskutus",
+"a": [
+"iskeminen"
+],
+"sijalle": 60
+}
+],
+"sanat-festarijuoma": [
+{
+"n": "jäger",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "roseeviini",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pontikka",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "slushy",
+"a": [
+"hilejuoma"
+],
+"sijalle": 60
+}
+],
+"sanat-festariruoka": [
+{
+"n": "nakkikioski",
+"a": [
+"kärry ruoka",
+"street food"
+],
+"sijalle": 60
+},
+{
+"n": "paistettu riisi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kahvi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "vegaaniburgeri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "langos",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "paahdettu pähkinä",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-pakkaus": [
+{
+"n": "lämmin paita",
+"a": [
+"villapaita"
+],
+"sijalle": 60
+},
+{
+"n": "jesari",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "juomapeli",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-videolla": [
+{
+"n": "talo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "huone",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "efektit",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "aaveet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "laskettelu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sanat",
+"a": [
+"tekstitys"
+],
+"sijalle": 60
+},
+{
+"n": "itkeminen",
+"a": [
+"itku"
+],
+"sijalle": 60
+},
+{
+"n": "käveleminen",
+"a": [
+"kävely"
+],
+"sijalle": 60
+},
+{
+"n": "ajaminen",
+"a": [
+"autolla ajaminen"
+],
+"sijalle": 60
+},
+{
+"n": "muotivaatteet",
+"a": [
+"hienot vaatteet"
+],
+"sijalle": 60
+}
+],
+"sanat-korvamato": [
+{
+"n": "tv-sarja",
+"a": [
+"tv sarja"
+],
+"sijalle": 60
+},
+{
+"n": "lapset soittaa sitä",
+"a": [
+"lapset"
+],
+"sijalle": 60
+},
+{
+"n": "kuulin kaupassa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kuulin aamulla",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "herätys",
+"a": [
+"herätyskello"
+],
+"sijalle": 60
+},
+{
+"n": "lempibiisi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "iskevä",
+"a": [
+"kova"
+],
+"sijalle": 60
+},
+{
+"n": "työkaveri lauloi",
+"a": [
+"joku lauloi"
+],
+"sijalle": 60
+},
+{
+"n": "laulan mukana",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "mieleenpainuva",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tuttuus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "koominen",
+"a": [
+"hauska"
+],
+"sijalle": 60
+}
+],
+"sanat-rap": [
+{
+"n": "sanoitus",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "808",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "rumpukone",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "asenne",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "liput",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "albumi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "vierailija",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sanaleikki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tarina",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "protesti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "viina",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "juhliminen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "posse",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hype man",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "swag",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "respect",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "sneakers",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "skratsaus",
+"a": [
+"skrätsäys"
+],
+"sijalle": 60
+},
+{
+"n": "sämpläys",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kädet ilmaan",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "levyttäminen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "yhteiskuntakritiikki",
+"a": [
+"yhteiskunta kritiikki"
+],
+"sijalle": 60
+},
+{
+"n": "adlib",
+"a": [
+"adlibit"
+],
+"sijalle": 60
+},
+{
+"n": "tag",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-haamusiikki": [
+{
+"n": "urkumusiikki",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kvartetti",
+"a": [
+"jousikvartetti"
+],
+"sijalle": 60
+},
+{
+"n": "viulisti",
+"a": [
+"viulu"
+],
+"sijalle": 60
+},
+{
+"n": "häärunoelma",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Olet puolisoni nyt",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Sinä olet aurinkoni",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Akselin ja Elinan häämarssi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "häävalssi vaimo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "häälaulaja",
+"a": [
+"häälaulu laulaja"
+],
+"sijalle": 60
+},
+{
+"n": "yhteislaulu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "isän ja tyttären tanssi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "anoppi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hääkakku",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "bileet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "juhlat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "serenadi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "häävieraat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "trubaduuri",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "biisitoiveet",
+"a": [
+"toivebiisit"
+],
+"sijalle": 60
+},
+{
+"n": "sisääntulomusiikki",
+"a": [
+"sisääntulo"
+],
+"sijalle": 60
+},
+{
+"n": "poistumismusiikki",
+"a": [
+"poistuminen",
+"ulosmarssi"
+],
+"sijalle": 60
+}
+],
+"sanat-kuunnellessa": [
+{
+"n": "pyykätä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "jumpata",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kutoa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "virkata",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "unelmoida",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "käydä salilla",
+"a": [
+"kuntosali"
+],
+"sijalle": 60
+},
+{
+"n": "istua bussissa",
+"a": [
+"bussimatka"
+],
+"sijalle": 60
+},
+{
+"n": "tehdä läksyjä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tehdä töitä",
+"a": [
+"työskennellä"
+],
+"sijalle": 60
+},
+{
+"n": "surffata netissä",
+"a": [
+"selata puhelinta",
+"selata nettiä"
+],
+"sijalle": 60
+},
+{
+"n": "korjata autoa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "maalata seinää",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "viikata pyykkejä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pelata korttia",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "syödä herkkuja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "olutta juoda",
+"a": [
+"juoda olutta",
+"juoda kaljaa"
+],
+"sijalle": 60
+},
+{
+"n": "leikata nurmikkoa",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-adjektiivi": [
+{
+"n": "meluisa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "paras",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "eroottinen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "raaka",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "naiivi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "aito",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "teennäinen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "iskevä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "soiva",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "magee",
+"a": [
+"makee"
+],
+"sijalle": 60
+},
+{
+"n": "groovaava",
+"a": [
+"groovy"
+],
+"sijalle": 60
+},
+{
+"n": "rokkaava",
+"a": [
+"rock"
+],
+"sijalle": 60
+},
+{
+"n": "mieleenpainuva",
+"a": [
+"korvamato"
+],
+"sijalle": 60
+}
+],
+"sanat-musiikkitunti": [
+{
+"n": "kannel",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Beethoven",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "solfa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "käsimerkit",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "stereot",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kuulokkeet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "monisteet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "viritys",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "tahti",
+"a": [
+"rytmi"
+],
+"sijalle": 60
+},
+{
+"n": "yhdessä soittaminen",
+"a": [
+"yhteissoitto"
+],
+"sijalle": 60
+},
+{
+"n": "esiintyminen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "häpeä",
+"a": [
+"nolous"
+],
+"sijalle": 60
+},
+{
+"n": "meteli",
+"a": [
+"kikatus"
+],
+"sijalle": 60
+},
+{
+"n": "läksy",
+"a": [
+"läksyt"
+],
+"sijalle": 60
+},
+{
+"n": "soittimien tunnistaminen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "soitin",
+"a": [
+"soittimet"
+],
+"sijalle": 60
+},
+{
+"n": "laulun sanat",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "harmooni",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lauluääni",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-keikkamoka": [
+{
+"n": "kieli katkeaa",
+"a": [
+"kieli poikki"
+],
+"sijalle": 60
+},
+{
+"n": "mikki ei toimi",
+"a": [
+"mikrofoni reistaa"
+],
+"sijalle": 60
+},
+{
+"n": "nuotti vierestä",
+"a": [
+"laulaa nuotin vierestä"
+],
+"sijalle": 60
+},
+{
+"n": "putoaa lavalta",
+"a": [
+"laulaja putoaa lavalta"
+],
+"sijalle": 60
+},
+{
+"n": "kiertoääni",
+"a": [
+"ujellus"
+],
+"sijalle": 60
+},
+{
+"n": "piuha irtoaa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "rumpukapula tippuu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ääni käheä",
+"a": [
+"ääni lähtee"
+],
+"sijalle": 60
+},
+{
+"n": "laulaja kipeä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "bändi myöhässä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "laulaja kännissä",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "taustanauha pätkii",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "unohtaa kaupungin nimen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pyrovahinko",
+"a": [
+"pyro vahinko"
+],
+"sijalle": 60
+},
+{
+"n": "korvamonitorit ei toimi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ei kuulu mitään",
+"a": [
+"äänet ei kuulu"
+],
+"sijalle": 60
+},
+{
+"n": "liian kovalla",
+"a": [
+"liian kova ääni"
+],
+"sijalle": 60
+},
+{
+"n": "keikkabussi hajoaa",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "soittimet unohtuu",
+"a": [
+"avain unohtuu"
+],
+"sijalle": 60
+},
+{
+"n": "riita lavalla",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "ylipitkä puhe",
+"a": [
+"liikaa puhetta"
+],
+"sijalle": 60
+},
+{
+"n": "vitsi ei naura",
+"a": [
+"huono vitsi"
+],
+"sijalle": 60
+}
+],
+"sanat-lahja": [
+{
+"n": "laulukirja",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pipo",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "keikkamatka",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kassi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "lehti",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "viritin",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kakku",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kahvikuppi",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kaulakoru",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "Apple Music tilaus",
+"a": [
+"apple music tilaus"
+],
+"sijalle": 60
+},
+{
+"n": "boksi",
+"a": [
+"kokoelmalevy",
+"levyboksi"
+],
+"sijalle": 60
+},
+{
+"n": "oma biisi",
+"a": [
+"biisi"
+],
+"sijalle": 60
+},
+{
+"n": "musiikkitrivia-peli",
+"a": [
+"musiikkitrivia peli",
+"musiikkivisa"
+],
+"sijalle": 60
+},
+{
+"n": "soittotaito",
+"a": [],
+"sijalle": 60
+}
+],
+"sanat-lastenlaulu": [
+{
+"n": "yö",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "menninkäinen",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "kirjaimet",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "hampaiden pesu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "satu",
+"a": [],
+"sijalle": 60
+},
+{
+"n": "pää olkapää polvet",
+"a": [
+"kehonosat"
+],
+"sijalle": 60
+}
 ]
 },
 "alias": {
@@ -1557,6 +4774,9 @@
 ],
 "Center Stage": [
 "center stage 2"
+],
+"Dance Academy: The Movie": [
+"dance academy"
 ]
 },
 "arki-tvohjelmat": {
@@ -1671,6 +4891,474 @@
 "kisat-k-sana": {
 "konserttitalo": [
 "konserttisali"
+]
+},
+"paikat-biisi-maa": {
+"Suomi": [
+"suomen"
+],
+"Englanti": [
+"englannin"
+]
+},
+"paikat-nainen": {
+"Marianne": [
+"mariannen"
+],
+"Martha": [
+"martta"
+]
+},
+"paikat-mies": {
+"David": [
+"daavid"
+],
+"Adam": [
+"aadam"
+]
+},
+"paikat-elain": {
+"Norsu": [
+"elefantti"
+]
+},
+"paikat-ruoka": {
+"Samppanja": [
+"shampanja"
+],
+"Puuro": [
+"puuroa"
+],
+"Keitto": [
+"soppa"
+]
+},
+"paikat-numero": {
+"100": [
+"satanen"
+],
+"1000": [
+"tonni"
+],
+"1": [
+"ensimmäinen"
+],
+"2": [
+"toinen"
+],
+"3": [
+"kolmas"
+],
+"69": [
+"kuusikymmentäyhdeksän"
+],
+"99": [
+"yhdeksänkymmentäyhdeksän"
+]
+},
+"paikat-keho": {
+"Kulmakarva": [
+"kulmakarvat"
+],
+"Korva": [
+"korvat"
+],
+"Polvi": [
+"polvet"
+],
+"Rinta": [
+"rinnat"
+],
+"Varvas": [
+"varpaat"
+],
+"Kynsi": [
+"kynnet"
+],
+"Hammas": [
+"hampaat"
+],
+"Poski": [
+"posket"
+],
+"Luu": [
+"luut"
+],
+"Suoni": [
+"suonet"
+]
+},
+"paikat-viisukaupunki": {
+"Bryssel": [
+"brysseli"
+]
+},
+"paikat-viisukieli": {
+"englanti": [
+"englantia",
+"englanniksi"
+],
+"ruotsi": [
+"ruotsia",
+"ruotsiksi"
+],
+"suomi": [
+"suomea",
+"suomeksi"
+],
+"ranska": [
+"ranskaa",
+"ranskaksi"
+],
+"espanja": [
+"espanjaa",
+"espanjaksi"
+],
+"italia": [
+"italiaa",
+"italiaksi"
+],
+"latina": [
+"latinaa"
+],
+"viro": [
+"viroa"
+],
+"ukraina": [
+"ukrainaa"
+],
+"heprea": [
+"hepreaa"
+],
+"võro": [
+"võru"
+]
+},
+"paikat-hittikieli": {
+"englanti": [
+"englantia",
+"jamaikan englanti"
+],
+"suomi": [
+"suomea",
+"stadin slangi",
+"savo",
+"savon murre",
+"rauman murre"
+],
+"ruotsi": [
+"ruotsia"
+],
+"espanja": [
+"espanjaa"
+],
+"ranska": [
+"ranskaa"
+],
+"saksa": [
+"saksaa"
+],
+"korea": [
+"koreaa"
+],
+"italia": [
+"italiaa"
+],
+"japani": [
+"japania"
+]
+},
+"paikat-artistimaa": {
+"Trinidad ja Tobago": [
+"trinidad"
+]
+},
+"sanat-levykauppa": {
+"käytetyt levyt": [
+"vanhoja levyjä",
+"käytettyjä levyjä",
+"vanhat levyt"
+],
+"kansitaide": [
+"levyjen kannet"
+],
+"juliste": [
+"bändin julisteita"
+]
+},
+"sanat-bandin-perustaminen": {
+"innostus": [
+"motivaatiota",
+"motivaatio"
+],
+"sanoitukset": [
+"sanoituksia"
+],
+"koskettimet": [
+"kosketinsoittimet"
+],
+"kärsivällisyys": [
+"kärsivällisyyttä"
+],
+"olut": [
+"olutta"
+]
+},
+"sanat-musiikkipaikka": {
+"suihku": [
+"suihkussa"
+],
+"keikka": [
+"keikoilla"
+]
+},
+"sanat-tilaisuus": {
+"valmistujaiset": [
+"valmistumisjuhlat"
+],
+"markkinat": [
+"tori tapahtuma",
+"kylätapahtuma",
+"kylän juhla"
+]
+},
+"sanat-karaoke": {
+"karaokeisäntä": [
+"karaoke emäntä"
+]
+},
+"sanat-tanssilava": {
+"lavatanssit": [
+"lava tanssit"
+],
+"hidas valssi": [
+"hidas tanssi",
+"hidaspalat",
+"hitaat"
+]
+},
+"sanat-kuoro": {
+"kanon": [
+"kaanon"
+]
+},
+"sanat-joululaulun-aihe": {
+"tonttu": [
+"tontuista"
+],
+"kuusenkoristeet": [
+"kuusen koristeet"
+]
+},
+"sanat-euroviisut": {
+"palkinto": [
+"kristalli mikrofoni"
+],
+"nolla pistettä": [
+"norja nolla pistettä"
+],
+"vedonlyönti": [
+"kerroinlista"
+]
+},
+"sanat-fanituote": {
+"kangasmerkki": [
+"patch"
+],
+"lippu": [
+"flag",
+"lippu lippu"
+],
+"boxi": [
+"boksi"
+]
+},
+"sanat-tunne": {
+"ilo": [
+"ilahtuminen"
+],
+"viha": [
+"vihainen"
+],
+"rentous": [
+"rentoutunut"
+],
+"tanssihalu": [
+"halu tanssia",
+"tanssinhalu"
+],
+"ahdistus": [
+"ahdistuneisuus"
+]
+},
+"sanat-kotiaani": {
+"postiluukku": [
+"posti luukku"
+]
+},
+"sanat-luontoaani": {
+"suden ulvonta": [
+"susien ulvonta"
+],
+"tuuli": [
+"tuulen ulina"
+],
+"mehiläisen surina": [
+"mehiläisten surina",
+"ampiaisen surina"
+],
+"käen kukunta": [
+"käki kukkuu"
+],
+"sirkan siritys": [
+"heinäsirkan siritys"
+]
+},
+"sanat-kitaranosa": {
+"ääniaukko": [
+"kaikuaukko",
+"sointiaukko"
+],
+"volyymisäädin": [
+"volyyminappi"
+],
+"mikkivalitsin": [
+"mikin valitsin"
+],
+"satula": [
+"alasatula",
+"satulaluu"
+],
+"kaulaliitos": [
+"kaulan liitos"
+],
+"plektra": [
+"pleku"
+]
+},
+"sanat-rumpusetti": {
+"bassorumpu": [
+"isorumpu"
+],
+"ruuvit": [
+"kiristysruuvi"
+],
+"hi-hat-teline": [
+"hihatin teline"
+]
+},
+"sanat-lava-ihminen": {
+"miksaaja": [
+"ääni mies",
+"äänimies"
+],
+"haitaristi": [
+"harmonikan soittaja"
+],
+"kiertuemanageri": [
+"tour manageri"
+]
+},
+"sanat-lahto": {
+"liian kova ääni": [
+"liian kovaa",
+"korvat soi"
+],
+"jalat kipeät": [
+"jalat kipeänä"
+],
+"kaveri sammuu": [
+"kaveri sammui"
+],
+"akku loppuu": [
+"akku loppu"
+],
+"keikka peruttu": [
+"keikka peruttiin"
+],
+"eksä": [
+"ex näkyy"
+]
+},
+"sanat-festarijuoma": {
+"seltzeri": [
+"seltzer"
+]
+},
+"sanat-festariruoka": {
+"thairuoka": [
+"thai ruoka"
+]
+},
+"sanat-videolla": {
+"paljas pinta": [
+"paljasta pintaa"
+]
+},
+"sanat-korvamato": {
+"toisto": [
+"toistuva",
+"toistolla"
+],
+"kuuntelin sen monta kertaa": [
+"kuuntelin liikaa",
+"soi liikaa radiossa"
+]
+},
+"sanat-haamusiikki": {
+"canon": [
+"kaanon"
+],
+"disco": [
+"disko"
+]
+},
+"sanat-kuunnellessa": {
+"lenkkeily": [
+"lenkkeillä"
+],
+"suuteleminen": [
+"pussailla"
+],
+"ostoksilla käyminen": [
+"shoppailla"
+],
+"hoivata lasta": [
+"hoitaa lasta"
+]
+},
+"sanat-musiikkitunti": {
+"marakassit": [
+"marakassi"
+],
+"ksylofoni": [
+"laatta soittimet",
+"laattasoittimet"
+],
+"boomwhackerit": [
+"boomwhackers"
+],
+"urut": [],
+"sävel": [
+"sävelet"
+]
+},
+"sanat-keikkamoka": {
+"keikka peruuntuu": [
+"keikka perutaan"
+],
+"housut repeävät": [
+"vaatteet repeää"
+],
+"sähkökatko": [
+"sähköt poikki",
+"valot sammuu"
+]
+},
+"sanat-lahja": {
+"oopperaliput": [
+"ooppera liput",
+"musikaali liput"
 ]
 }
 }

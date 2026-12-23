@@ -601,7 +601,7 @@ export default {
       const jaetut = await harvJaetut(env);
       const tiedosto = norm ? await harvTiedosto(env, H.listaTiedosto(kysymys.l, jaetut, norm)) : null;
       const pala = tiedosto && H.palanRivit(tiedosto, kysymys.l, jaetut, norm);
-      const osuma = pala ? H.tunnista(pala, sana, kysymys.e) : null;
+      const osuma = pala ? H.tunnista(pala, sana, kysymys.e, H.SANAKYSYMYS.test(kysymys.id)) : null;
 
       if (!osuma) {
         await env.DB.prepare(`

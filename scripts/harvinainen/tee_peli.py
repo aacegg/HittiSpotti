@@ -744,6 +744,29 @@ for lid, rivit in LISTAT.items():
         if oikea and alias not in oikea["al"] and nrm(oikea["nimi"]) != alias:
             oikea["al"] = [*oikea["al"], alias]
     LISTAT[lid] = sorted((r for r in rivit if id(r) not in pois), key=lambda r: -r["pop"])
+# Tasainen kärki: jos moni vastaus on yhtä suosittu, ilmeisinkin antaisi paljon
+# pisteitä ("Spotify" 56 p). Silloin suosio lasketaan sijasta (1/sija).
+# Tasatilanteet ratkaisee biisin tunnettuus HittiSpotissa, sitten keruun järjestys.
+biisin_maine = {}
+for s in kat:
+    n = nrm(re.sub(r"\s*[\(\[].*?[\)\]]", "", s["title"]))
+    biisin_maine[n] = max(biisin_maine.get(n, 0), koonti.tunnettuus(tilastot.get(s["id"]), s.get("tier")))
+KAYTOSSA = {q["l"] for q in K}
+for lid in sorted(KAYTOSSA):
+    rivit = LISTAT[lid]
+    tasainen = False
+    for q in K:
+        if q["l"] == lid and not tasainen:
+            pop = [max(pyorista(r["pop"]), 1e-6) for r in rivit if tayttaa(r, q["e"])]
+            if len(pop) >= 8:
+                karki = max(pop)
+                tasainen = sum((x / karki) ** 4 for x in pop) > 1 / (KARKI * 0.8)
+    if tasainen:
+        lauluja = lid.startswith(("hitit-", "laulut-elo-"))
+        rivit.sort(key=lambda r: (-r["pop"], -(biisin_maine.get(nrm(r["nimi"]), 0) if lauluja else 0)))
+        for n, r in enumerate(rivit):
+            r["pop"] = 3000 / (n + 2)
+        print("tasainen kärki, suosio sijasta:", lid)
 kaytetyt = set()
 ulos_k = []
 for q in K:

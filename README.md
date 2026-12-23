@@ -344,7 +344,9 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   suomalaisille lisäksi HittiSpotin tunnistustilastoista. Ennuste painaa
   30 pelaajan verran, joten oikeat vastaukset ottavat vallan nopeasti.
   Määrät ovat kysymyskohtaisia kaikkien päivien yli (taulu `harv_vastaukset`).
-- **Pisteet** lukittuvat vastaushetkellä. Vastaus putoaa levyhyllyyn
+- **Pisteet** lukittuvat vastaushetkellä: joka viidennen keksimä vastaus
+  antaa 10 p, yhden sadasta noin 70 p ja yhden viidestäsadasta 100 p.
+  Vastaus putoaa levyhyllyyn
   sitä syvemmälle, mitä harvinaisempi se on: Radiohitti (10–24 p),
   Soittolistalla, B-puoli, Levyhyllyn pohjalta ja Keräilykappale (95–100 p).
   Kysymyksen saa lukea 3 sekuntia ennen kuin kello lähtee. Lopussa näkyy,

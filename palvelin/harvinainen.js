@@ -286,10 +286,14 @@ export function osuus(n, kaikki, ennusteOsuus) {
   return (n + K * ennusteOsuus) / (kaikki + K);
 }
 
-/* Oikea vastaus antaa aina vähintään 10 p. 20 % vastaajista = 12 p, ja
- * jokainen puolitus tuo 20 p lisää: 1 % = 98 p, harvempi 100 p. */
+/* Oikea vastaus antaa aina vähintään 10 p: sen saa vastaus, jonka joka viides
+ * keksii. Jokainen puolitus tuo noin 14 p lisää: 5 % = 37 p, 1 % = 69 p ja
+ * yksi viidestäsadasta 100 p. Loivempi kuin ensimmäinen asteikko, jossa jo 20.
+ * suosituin vastaus antoi täydet pisteet. */
+const YLEINEN = 0.2, HARVINAINEN = 0.002;
 export function pisteet(o) {
-  return Math.max(10, Math.min(100, Math.round(20 * Math.log2(0.3 / o))));
+  const p = 10 + 90 * Math.log(YLEINEN / o) / Math.log(YLEINEN / HARVINAINEN);
+  return Math.max(10, Math.min(100, Math.round(p)));
 }
 
 /* Päivän tulosten jakauma: pisteet kymmenen pisteen koreissa 0-70. */

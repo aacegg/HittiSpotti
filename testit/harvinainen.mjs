@@ -134,10 +134,10 @@ tunnistaa("suomalainen-saveltaja", "Sibelius", "Jean Sibelius");
 
 // 5. Pisteet
 vaita("oikea vastaus antaa aina vähintään 10", H.pisteet(1) === 10);
-vaita("yksi sadasta antaa lähes 100", H.pisteet(0.01) >= 95 && H.pisteet(0.001) === 100);
+vaita("yksi sadasta antaa noin 70, yksi viidestäsadasta 100", H.pisteet(0.01) >= 60 && H.pisteet(0.01) <= 75 && H.pisteet(0.002) === 100 && H.pisteet(0.2) === 10);
 vaita("pisteet kasvavat harvinaisuuden mukana", [0.5, 0.3, 0.1, 0.03, 0.01, 0.001].map(H.pisteet).every((p, i, a) => i === 0 || p >= a[i - 1]));
 vaita("oikeat vastaukset ohittavat ennusteen",
-  H.pisteet(H.osuus(1000, 1000, 0.001)) === 10 && H.pisteet(H.osuus(0, 1000, 0.2)) === 100);
+  H.pisteet(H.osuus(1000, 1000, 0.001)) === 10 && H.pisteet(H.osuus(0, 5000, 0.2)) === 100);
 
 console.log(ok ? "\nKaikki kunnossa." : "\nVIRHEITÄ.");
 process.exit(ok ? 0 : 1);

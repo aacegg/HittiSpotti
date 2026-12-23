@@ -466,8 +466,36 @@ K[:] = [q for q in K if _paras[q["k"]] is q]
 # Kirjainkysymyksiä olisi liikaa: "artisti alkaen A" riittää, eikä samaa
 # kysytä erikseen ulkomaisista, naisista ja miehistä. Muutama kysymys on
 # vaikea ilman alan harrastusta.
-LIIKAA = re.compile(r"^(ulkomaiset-alku-|suomi-(nainen|mies)-alku-|thrash-yhtye$|suomalainen-kapellimestari$)")
+LIIKAA = re.compile(r"^(ulkomaiset-alku-|suomi-(nainen|mies)-alku-|suomi-ykkos(single|albumi)(-yhtye|-nainen|-mies)?$|suomi-ykkosalbumi-ulkomainen$|thrash-yhtye$|suomalainen-kapellimestari$)")
 K[:] = [q for q in K if not LIIKAA.match(q["id"])]
+# Käsin tarkistetut taivutukset: keruu kiersi epävarmat muodolla "biisi, jonka
+# esittää X" ja taivutti osan monisanaisista nimistä väärin.
+JONKA = {
+    "Tina Turner": "Tina Turnerin", "Daft Punk, Pharrell Williams & Nile Rodgers": "Daft Punkin", "Charli XCX": "Charli XCX:n",
+    "Kirka": "Kirkan", "Kuumaa": "Kuumaa-yhtyeen", "Ares": "Areksen", "Darude": "Daruden", "Sunrise Avenue": "Sunrise Avenuen",
+    "Lauri Tähkä": "Lauri Tähkän", "Jukka Poika": "Jukka Pojan", "Kikka": "Kikan", "Pyhimys": "Pyhimyksen",
+    "The 69 Eyes": "The 69 Eyesin", "Saara Aalto": "Saara Aallon", "Michael Monroe": "Michael Monroen",
+    "Miljoonasade": "Miljoonasateen", "Olavi Uusivirta": "Olavi Uusivirran", "Uniikki": "Uniikin",
+    "Reijo Taipale": "Reijo Taipaleen", "Egotrippi": "Egotripin", "Ismo Alanko": "Ismo Alangon", "Aikakone": "Aikakoneen",
+    "Hevisaurus": "Hevisauruksen", "Jesse Kaikuranta": "Jesse Kaikurannan",
+}
+GENETIIVI = {
+    "Kolmas Naisen": "Kolmannen Naisen", "Vesterinen Yhtyeineenin": "Vesterinen yhtyeineen -yhtyeen",
+    "Maustetytötin": "Maustetyttöjen", "Sielun Veljetin": "Sielun Veljien", "Fröbelin Palikatin": "Fröbelin Palikoiden",
+    "Turmion Kätilötin": "Turmion Kätilöiden", "Don Huonotin": "Don Huonojen", "Pikku Gin": "Pikku G:n",
+    "Neljä Ruusuan": "Neljän Ruusun", "iben": "Iben", "costeen": "Costeen", "Amorphisin": "Amorphiksen",
+    "Abreun": "Anna Abreun", "*NSYNCin": "NSYNCin", "Pinkin": "P!nkin", "a-han": "a-ha:n", "ABBA:n": "ABBAn",
+}
+for q in K:
+    m = re.match(r"^Nimeä (biisi|albumi), jonka esittää (.+)$", q["k"])
+    if m and m[2] in JONKA:
+        q["k"] = f"Nimeä {JONKA[m[2]]} {m[1]}"
+    m = re.match(r"^Nimeä (.+) (biisi|albumi|studioalbumi)$", q["k"])
+    if m and m[1] in GENETIIVI:
+        q["k"] = f"Nimeä {GENETIIVI[m[1]]} {m[2]}"
+_jaljella = [q["k"] for q in K if "jonka esittää" in q["k"]]
+if _jaljella:
+    print("taivuttamatta:", _jaljella)
 _studio = {q["k"].replace(" studioalbumi", " albumi") for q in K if q["k"].endswith(" studioalbumi")}
 K[:] = [q for q in K if not (q["k"].endswith(" albumi") and q["k"] in _studio)]
 print("karsittu liian erikoisia:", ennen_karsintaa - len(K))

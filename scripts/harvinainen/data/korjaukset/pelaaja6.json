@@ -1,0 +1,2654 @@
+{
+ "lisaa": {
+  "sanat-levykauppa": [
+   {
+    "n": "levynkerääjä",
+    "a": [
+     "keräilijä"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "divarilevyt",
+    "a": [
+     "kansiot",
+     "selailukansiot"
+    ],
+    "sijalle": 150
+   }
+  ],
+  "sanat-bandin-perustaminen": [
+   {
+    "n": "kaveri",
+    "a": [
+     "kavereita",
+     "kaverit",
+     "soittokaveri",
+     "soittokaverit",
+     "jäseniä",
+     "jäsen"
+    ],
+    "sijalle": 8
+   }
+  ],
+  "sanat-laulupaikka": [
+   {
+    "n": "juhlat",
+    "a": [
+     "juhlissa",
+     "juhla",
+     "bileissä"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "lava",
+    "a": [
+     "lavalla",
+     "esiintymislava"
+    ],
+    "sijalle": 25
+   }
+  ],
+  "sanat-tilaisuus": [
+   {
+    "n": "pikkujoulut",
+    "a": [
+     "pikkujoulu"
+    ],
+    "sijalle": 14
+   },
+   {
+    "n": "eläkejuhlat",
+    "a": [
+     "eläkkeelle jääminen",
+     "läksiäisjuhla"
+    ],
+    "sijalle": 120
+   },
+   {
+    "n": "voitonjuhla",
+    "a": [
+     "kultajuhla",
+     "mestaruusjuhla"
+    ],
+    "sijalle": 60
+   }
+  ],
+  "sanat-karaoke": [
+   {
+    "n": "musiikki",
+    "a": [
+     "soittimet",
+     "taustamusiikki"
+    ],
+    "sijalle": 20
+   }
+  ],
+  "sanat-tanssilava": [
+   {
+    "n": "tanssittaja",
+    "a": [
+     "tanssittajat"
+    ],
+    "sijalle": 80
+   },
+   {
+    "n": "pulla",
+    "a": [
+     "munkki",
+     "munkkikahvit"
+    ],
+    "sijalle": 70
+   },
+   {
+    "n": "mökki",
+    "a": [],
+    "sijalle": 150
+   },
+   {
+    "n": "lava",
+    "a": [
+     "tanssilavat",
+     "tanssipaikka"
+    ],
+    "sijalle": 15
+   }
+  ],
+  "sanat-disko": [
+   {
+    "n": "bileet",
+    "a": [
+     "bilettäminen"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "baarimikko",
+    "a": [],
+    "sijalle": 40
+   },
+   {
+    "n": "yöelämä",
+    "a": [],
+    "sijalle": 90
+   }
+  ],
+  "sanat-ooppera": [
+   {
+    "n": "laulu",
+    "a": [
+     "laulaminen",
+     "oopperalaulu"
+    ],
+    "sijalle": 5
+   },
+   {
+    "n": "tarina",
+    "a": [
+     "näytelmä",
+     "draama",
+     "tragedia",
+     "rakkaustarina"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "kristallikruunu",
+    "a": [],
+    "sijalle": 150
+   }
+  ],
+  "sanat-kuoro": [
+   {
+    "n": "kirkkolaulu",
+    "a": [
+     "virsi",
+     "virret"
+    ],
+    "sijalle": 35
+   },
+   {
+    "n": "tapiolan kuoro",
+    "a": [
+     "yl",
+     "ylioppilaskunnan laulajat"
+    ],
+    "sijalle": 150
+   }
+  ],
+  "sanat-euroviisut": [
+   {
+    "n": "show",
+    "a": [
+     "lavashow",
+     "esiintyminen"
+    ],
+    "sijalle": 25
+   },
+   {
+    "n": "kilpailu",
+    "a": [
+     "kisat",
+     "kisa"
+    ],
+    "sijalle": 6
+   }
+  ],
+  "sanat-fanituote": [
+   {
+    "n": "valokuva",
+    "a": [
+     "kuva",
+     "nimikirjoitettu kuva"
+    ],
+    "sijalle": 45
+   }
+  ],
+  "sanat-hevivaate": [
+   {
+    "n": "pitkä tukka",
+    "a": [
+     "hiukset",
+     "pitkät hiukset"
+    ],
+    "sijalle": 25
+   }
+  ],
+  "sanat-iskelma-aihe": [
+   {
+    "n": "satumaa",
+    "a": [
+     "kaukomaa"
+    ],
+    "sijalle": 80
+   }
+  ],
+  "sanat-rakkauslaulu-aihe": [
+   {
+    "n": "parisuhde",
+    "a": [
+     "avioliitto"
+    ],
+    "sijalle": 60
+   },
+   {
+    "n": "uskollisuus",
+    "a": [],
+    "sijalle": 150
+   }
+  ],
+  "sanat-rumpusetti": [
+   {
+    "n": "rumpupalli",
+    "a": [
+     "nuija",
+     "huopanuija"
+    ],
+    "sijalle": 150
+   }
+  ],
+  "sanat-videolla": [
+   {
+    "n": "luonto",
+    "a": [
+     "luontomaisema"
+    ],
+    "sijalle": 30
+   }
+  ],
+  "sanat-korvamato": [
+   {
+    "n": "hyvät sanat",
+    "a": [],
+    "sijalle": 30
+   }
+  ],
+  "sanat-rap": [
+   {
+    "n": "gangsterit",
+    "a": [
+     "gangsteri",
+     "ghetto",
+     "getto"
+    ],
+    "sijalle": 40
+   }
+  ],
+  "sanat-haamusiikki": [
+   {
+    "n": "häämusiikki",
+    "a": [],
+    "sijalle": 20
+   },
+   {
+    "n": "metsäkukkia",
+    "a": [],
+    "sijalle": 120
+   },
+   {
+    "n": "macarena",
+    "a": [],
+    "sijalle": 180
+   }
+  ],
+  "sanat-adjektiivi": [
+   {
+    "n": "tunnelmallinen",
+    "a": [],
+    "sijalle": 30
+   },
+   {
+    "n": "ikivihreä",
+    "a": [],
+    "sijalle": 60
+   },
+   {
+    "n": "sävykäs",
+    "a": [],
+    "sijalle": 180
+   }
+  ],
+  "sanat-musiikkitunti": [
+   {
+    "n": "soittimet",
+    "a": [
+     "koulun soittimet",
+     "bändisoittimet"
+    ],
+    "sijalle": 10
+   },
+   {
+    "n": "kuorolaulu",
+    "a": [],
+    "sijalle": 60
+   },
+   {
+    "n": "virret",
+    "a": [
+     "virsi"
+    ],
+    "sijalle": 35
+   },
+   {
+    "n": "joululaulut",
+    "a": [],
+    "sijalle": 40
+   }
+  ],
+  "sanat-keikkamoka": [
+   {
+    "n": "oksentaminen",
+    "a": [],
+    "sijalle": 40
+   }
+  ],
+  "sanat-lahja": [
+   {
+    "n": "matka",
+    "a": [
+     "konserttimatka"
+    ],
+    "sijalle": 80
+   }
+  ],
+  "sanat-lastenlaulu": [
+   {
+    "n": "eläimet",
+    "a": [
+     "eläin"
+    ],
+    "sijalle": 0
+   },
+   {
+    "n": "ruoka",
+    "a": [],
+    "sijalle": 40
+   },
+   {
+    "n": "ystävyys",
+    "a": [],
+    "sijalle": 40
+   },
+   {
+    "n": "kehon osat",
+    "a": [
+     "kehonosat"
+    ],
+    "sijalle": 60
+   }
+  ],
+  "yhtye-suomi": [
+   {
+    "n": "Apulanta",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Hassisen kone",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Klamydia",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Neljä Ruusua",
+    "t": [
+     "rock",
+     "vanha"
+    ]
+   },
+   {
+    "n": "Kolmas Nainen",
+    "t": [
+     "rock",
+     "vanha"
+    ]
+   },
+   {
+    "n": "Egotrippi",
+    "t": [
+     "rock",
+     "per-1990"
+    ]
+   },
+   {
+    "n": "Mamba",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Tehosekoitin",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Sleepy Sleepers",
+    "t": [
+     "rock",
+     "lopettanut",
+     "nimi-en"
+    ]
+   },
+   {
+    "n": "Juice Leskinen Slam",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Kwan",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Aknestik",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Hausmylly",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Ne Luumäet",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Nyrkkitappelu",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "A-tyyppi",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Pelle Miljoona Oy",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Problems?",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Karkkiautomaatti",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Lama",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Radiopuhelimet",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Pertti Kurikan Nimipäivät",
+    "t": [
+     "rock",
+     "etunimi"
+    ]
+   },
+   {
+    "n": "CMX",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Hurriganes",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "Gimmel",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "Zen Café",
+    "t": [
+     "nimi-en"
+    ]
+   },
+   {
+    "n": "Ella ja Aleksi",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Kuunkuiskaajat",
+    "t": [
+     "naislaulu"
+    ]
+   },
+   {
+    "n": "Regina",
+    "t": [
+     "naislaulu"
+    ]
+   }
+  ],
+  "yhtye-kaikki": [
+   {
+    "n": "Apulanta",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Hassisen kone",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Klamydia",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Neljä Ruusua",
+    "t": [
+     "rock",
+     "vanha"
+    ]
+   },
+   {
+    "n": "Kolmas Nainen",
+    "t": [
+     "rock",
+     "vanha"
+    ]
+   },
+   {
+    "n": "Egotrippi",
+    "t": [
+     "rock",
+     "per-1990"
+    ]
+   },
+   {
+    "n": "Mamba",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Tehosekoitin",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Sleepy Sleepers",
+    "t": [
+     "rock",
+     "lopettanut",
+     "nimi-en"
+    ]
+   },
+   {
+    "n": "Juice Leskinen Slam",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Kwan",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Aknestik",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Hausmylly",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Ne Luumäet",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Nyrkkitappelu",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "A-tyyppi",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Pelle Miljoona Oy",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Problems?",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Karkkiautomaatti",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Lama",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Radiopuhelimet",
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Pertti Kurikan Nimipäivät",
+    "t": [
+     "rock",
+     "etunimi"
+    ]
+   },
+   {
+    "n": "CMX",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Hurriganes",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "Gimmel",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "Zen Café",
+    "t": [
+     "nimi-en"
+    ]
+   },
+   {
+    "n": "Ella ja Aleksi",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Belle & Sebastian",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Kuunkuiskaajat",
+    "t": [
+     "naislaulu"
+    ]
+   },
+   {
+    "n": "Regina",
+    "t": [
+     "naislaulu"
+    ]
+   }
+  ],
+  "yhtye-jasenet": [
+   {
+    "n": "Frida",
+    "t": [
+     "laulaja",
+     "nainen"
+    ],
+    "a": [
+     "anni frid lyngstad"
+    ]
+   },
+   {
+    "n": "Vesala",
+    "t": [
+     "nainen"
+    ]
+   }
+  ],
+  "suomart-lasten": [
+   {
+    "n": "Ti-Ti Nalle",
+    "a": [
+     "titinalle",
+     "ti ti nalle"
+    ],
+    "sijalle": 5
+   },
+   {
+    "n": "Satu Sopanen",
+    "a": [
+     "satu sopanen ja tuttiorkesteri",
+     "tuttiorkesteri"
+    ],
+    "sijalle": 12
+   }
+  ],
+  "suomart-huumori": [
+   {
+    "n": "Kummeli",
+    "a": [],
+    "sijalle": 10
+   }
+  ],
+  "suomart-tanssi": [
+   {
+    "n": "Jari Sillanpää",
+    "a": [],
+    "sijalle": 12
+   }
+  ],
+  "suomart-1960": [
+   {
+    "n": "Carola",
+    "a": [],
+    "sijalle": 25
+   },
+   {
+    "n": "Ann-Christine",
+    "a": [
+     "ann christine nyström"
+    ],
+    "sijalle": 35
+   },
+   {
+    "n": "Kristiina Hautala",
+    "a": [
+     "kristina hautala"
+    ],
+    "sijalle": 35
+   }
+  ],
+  "suomart-1990": [
+   {
+    "n": "Fintelligens",
+    "a": [],
+    "sijalle": 25
+   },
+   {
+    "n": "XL5",
+    "a": [],
+    "sijalle": 50
+   },
+   {
+    "n": "Kwan",
+    "a": [],
+    "sijalle": 35
+   }
+  ],
+  "suomart-englanniksi": [
+   {
+    "n": "Disco Ensemble",
+    "a": [],
+    "sijalle": 60
+   },
+   {
+    "n": "The Crash",
+    "a": [
+     "crash"
+    ],
+    "sijalle": 50
+   },
+   {
+    "n": "LCMDF",
+    "a": [],
+    "sijalle": 150
+   }
+  ],
+  "suomart-sanoittaja": [
+   {
+    "n": "Heikki Salo",
+    "a": [],
+    "sijalle": 15
+   },
+   {
+    "n": "Ilkka Alanko",
+    "a": [],
+    "sijalle": 20
+   },
+   {
+    "n": "Maija Vilkkumaa",
+    "a": [],
+    "sijalle": 15
+   },
+   {
+    "n": "Samuli Putro",
+    "a": [],
+    "sijalle": 15
+   },
+   {
+    "n": "Pertsa Reponen",
+    "a": [],
+    "sijalle": 40
+   },
+   {
+    "n": "Jori Sivonen",
+    "a": [],
+    "sijalle": 45
+   }
+  ],
+  "suomart-metallilaulaja": [
+   {
+    "n": "Floor Jansen",
+    "a": [
+     "floor"
+    ],
+    "sijalle": 8
+   },
+   {
+    "n": "Anette Olzon",
+    "a": [
+     "anette"
+    ],
+    "sijalle": 20
+   },
+   {
+    "n": "Yannis Papadopoulos",
+    "a": [
+     "yannis"
+    ],
+    "sijalle": 60
+   }
+  ],
+  "suomart-suomenruotsalainen": [
+   {
+    "n": "Alfons Håkans",
+    "a": [
+     "alfons"
+    ],
+    "sijalle": 50
+   }
+  ],
+  "paikat-biisi-kaupunki": [
+   {
+    "n": "Oulu",
+    "a": [],
+    "sijalle": 12
+   },
+   {
+    "n": "Rovaniemi",
+    "a": [],
+    "sijalle": 14
+   },
+   {
+    "n": "Kotka",
+    "a": [],
+    "sijalle": 25
+   },
+   {
+    "n": "Lahti",
+    "a": [],
+    "sijalle": 25
+   },
+   {
+    "n": "Pori",
+    "a": [],
+    "sijalle": 25
+   },
+   {
+    "n": "Vaasa",
+    "a": [],
+    "sijalle": 30
+   },
+   {
+    "n": "Kuopio",
+    "a": [],
+    "sijalle": 30
+   },
+   {
+    "n": "Joensuu",
+    "a": [],
+    "sijalle": 40
+   },
+   {
+    "n": "Seinäjoki",
+    "a": [],
+    "sijalle": 60
+   },
+   {
+    "n": "Kemi",
+    "a": [],
+    "sijalle": 60
+   },
+   {
+    "n": "Mikkeli",
+    "a": [],
+    "sijalle": 70
+   },
+   {
+    "n": "Kajaani",
+    "a": [],
+    "sijalle": 80
+   },
+   {
+    "n": "Kokkola",
+    "a": [],
+    "sijalle": 90
+   },
+   {
+    "n": "Porvoo",
+    "a": [],
+    "sijalle": 80
+   },
+   {
+    "n": "Vantaa",
+    "a": [],
+    "sijalle": 90
+   },
+   {
+    "n": "Espoo",
+    "a": [],
+    "sijalle": 90
+   },
+   {
+    "n": "Jyväskylä",
+    "a": [],
+    "sijalle": 30
+   },
+   {
+    "n": "Iisalmi",
+    "a": [],
+    "sijalle": 100
+   },
+   {
+    "n": "Kouvola",
+    "a": [],
+    "sijalle": 90
+   },
+   {
+    "n": "Imatra",
+    "a": [],
+    "sijalle": 90
+   }
+  ],
+  "paikat-biisi-suomipaikka": [
+   {
+    "n": "Savonlinna",
+    "a": [],
+    "sijalle": 40
+   }
+  ],
+  "paikat-mies": [
+   {
+    "n": "Pekka",
+    "a": [],
+    "sijalle": 30
+   },
+   {
+    "n": "Mikko",
+    "a": [],
+    "sijalle": 40
+   }
+  ],
+  "paikat-ruoka": [
+   {
+    "n": "Vodka",
+    "a": [
+     "votka"
+    ],
+    "sijalle": 15
+   }
+  ]
+ },
+ "alias": {
+  "sanat-levykauppa": {
+   "c-kasetti": [
+    "kaseteja",
+    "kasetteja"
+   ],
+   "asiakas": [
+    "asiakkaita",
+    "asiakkaat"
+   ],
+   "kansi": [
+    "levyn kansi",
+    "levynkannet"
+   ],
+   "tarjouslaari": [
+    "tarjouskori",
+    "alekori"
+   ],
+   "kuulokkeet": [
+    "kuulokepiste",
+    "kuuntelupiste"
+   ],
+   "soitin": [
+    "soittimia",
+    "soittimet"
+   ],
+   "nimikirjoitus": [
+    "nimmari",
+    "nimmarit"
+   ],
+   "metalli": [
+    "hevilevyt",
+    "hevi",
+    "heavy"
+   ]
+  },
+  "sanat-bandin-perustaminen": {
+   "soittimet": [
+    "kamat",
+    "vehkeet",
+    "kitarakamat",
+    "bändikamat"
+   ],
+   "treenit": [
+    "treenaamista",
+    "treenaaminen",
+    "harjoittelu"
+   ],
+   "rumpukapulat": [
+    "rumputkapulat"
+   ],
+   "nimi": [
+    "hyvä nimi"
+   ],
+   "treenikämppä": [
+    "paikka soittaa",
+    "soittopaikka",
+    "treenipaikka"
+   ]
+  },
+  "sanat-musiikkipaikka": {
+   "festarit": [
+    "festareilla"
+   ],
+   "auto": [
+    "autossa"
+   ],
+   "koulu": [
+    "kouluun"
+   ],
+   "elokuvateatteri": [
+    "elokuvissa",
+    "leffassa"
+   ],
+   "ooppera": [
+    "ooppera talo",
+    "oopperatalo"
+   ]
+  },
+  "sanat-laulupaikka": {
+   "karaoke": [
+    "karaokessa",
+    "karaokebaari",
+    "karaokebaarissa"
+   ],
+   "synttärit": [
+    "synttäreillä"
+   ],
+   "festarit": [
+    "festareilla"
+   ],
+   "stadion": [
+    "stadionilla",
+    "katsomo",
+    "katsomossa"
+   ],
+   "suihku": [
+    "kylpyhuoneessa",
+    "kylpyhuone"
+   ],
+   "kirkko": [
+    "seurakunta"
+   ]
+  },
+  "sanat-tilaisuus": {
+   "synttärit": [
+    "synttärijuhlat",
+    "lasten synttärit"
+   ],
+   "hautajaiset": [
+    "hautajaisissa"
+   ],
+   "koulun kevätjuhla": [
+    "suvivirsi"
+   ],
+   "ristiäiset": [
+    "kastajaiset",
+    "kaste",
+    "nimiäiset"
+   ],
+   "vappu": [
+    "vappuaatto"
+   ],
+   "itsenäisyyspäivä": [
+    "itsenäisyyspäivän vastaanotto",
+    "linnan juhlat"
+   ],
+   "tupaantuliaiset": [
+    "tupaantulijaiset"
+   ],
+   "polttarit": [
+    "polttari"
+   ]
+  },
+  "sanat-karaoke": {
+   "biisilista": [
+    "biisivihko",
+    "biisiluettelo",
+    "biisikirja"
+   ],
+   "näyttö": [
+    "televisio",
+    "tv"
+   ],
+   "karaokeisäntä": [
+    "emäntä",
+    "karaokeemäntä"
+   ],
+   "jono": [
+    "jonotus",
+    "jonottaminen"
+   ],
+   "nuotin vierestä": [
+    "epävireisyys"
+   ],
+   "laulaminen": [
+    "esiintyminen"
+   ],
+   "jännittäminen": [
+    "esiintymisjännitys",
+    "jännitys"
+   ],
+   "baari": [
+    "baarissa"
+   ],
+   "lappu": [
+    "lippulappu"
+   ]
+  },
+  "sanat-tanssilava": {
+   "lavatanssit": [
+    "lavatanssi"
+   ],
+   "paritanssi": [
+    "tanssipari",
+    "pari"
+   ],
+   "hakeminen": [
+    "sekahaku",
+    "naistenhaku",
+    "miestenhaku"
+   ],
+   "tanssikengät": [
+    "lavakengät",
+    "tanssikenkä"
+   ],
+   "solisti": [
+    "iskelmätähti"
+   ],
+   "hidas": [
+    "hitaita",
+    "hitaat"
+   ],
+   "lippu": [
+    "lippuluukku"
+   ],
+   "makkara": [
+    "pihvi"
+   ],
+   "romantiikka": [
+    "rakastuminen",
+    "flirtti"
+   ],
+   "hiki": [
+    "hikinen"
+   ]
+  },
+  "sanat-disko": {
+   "portsari": [
+    "vahtimestari",
+    "ovimies",
+    "poke",
+    "poket"
+   ],
+   "jono": [
+    "jonottaminen"
+   ],
+   "valot": [
+    "valoshow"
+   ],
+   "laser": [
+    "lasersäteet"
+   ],
+   "musiikki": [
+    "kova musiikki"
+   ],
+   "hitaat": [
+    "hitaat tanssit"
+   ],
+   "tanssilattia": [
+    "tanssilattialla"
+   ],
+   "vip": [
+    "vip tila"
+   ]
+  },
+  "sanat-ooppera": {
+   "laulaja": [
+    "oopperalaulaja"
+   ],
+   "näytös": [
+    "esitys"
+   ],
+   "klassinen musiikki": [
+    "klassinen"
+   ],
+   "italia": [
+    "italialainen",
+    "italian kieli"
+   ],
+   "kiikarit": [
+    "kiikari",
+    "teatterikiikarit"
+   ],
+   "väliaika": [
+    "väliaikatarjoilu"
+   ],
+   "puku": [
+    "hienot vaatteet"
+   ],
+   "aplodit": [
+    "taputus",
+    "bravo"
+   ],
+   "lasin särkyminen": [
+    "lasi särkyy"
+   ]
+  },
+  "sanat-kuoro": {
+   "kuoronjohtaja": [
+    "kanttori"
+   ],
+   "harjoitukset": [
+    "harjoitus",
+    "treenit"
+   ],
+   "konsertti": [
+    "esitys",
+    "esiintyminen"
+   ],
+   "sekakuoro": [
+    "laulukuoro"
+   ],
+   "kaavut": [
+    "asu",
+    "yhtenäiset asut"
+   ],
+   "melodia": [
+    "sävel",
+    "äänenkorkeus"
+   ],
+   "äänirauta": [
+    "viritys"
+   ],
+   "seurakunta": [
+    "seurakunnan kuoro"
+   ]
+  },
+  "sanat-joululaulun-aihe": {
+   "tonttu": [
+    "tonttulakki"
+   ],
+   "joulu": [
+    "joulun aika",
+    "aatto",
+    "jouluaatto",
+    "jouluyö",
+    "joulu yö"
+   ]
+  },
+  "sanat-euroviisut": {
+   "pisteet": [
+    "piste",
+    "12 pistettä",
+    "douze points"
+   ],
+   "nolla pistettä": [
+    "nolla points",
+    "zero points",
+    "häviö"
+   ],
+   "laulu": [
+    "ääni",
+    "esitys"
+   ],
+   "äänestys": [
+    "tekstiviestiäänestys"
+   ],
+   "pyrotekniikka": [
+    "tulet"
+   ],
+   "glitter": [
+    "glitteri"
+   ],
+   "yleisö": [
+    "katsomo"
+   ],
+   "käärijä": [
+    "käärijän bolero"
+   ]
+  },
+  "sanat-fanituote": {
+   "bändipaita": [
+    "tpaita",
+    "bändi paita"
+   ],
+   "avaimenperä": [
+    "avaimen perä"
+   ],
+   "kangasmerkki": [
+    "merkki"
+   ],
+   "huppari": [
+    "collegepaita",
+    "bändihuppari"
+   ]
+  },
+  "sanat-hevivaate": {
+   "nahkatakki": [
+    "nahkis",
+    "nahka takki"
+   ],
+   "nahkahousut": [
+    "nahkahousu"
+   ],
+   "bändipaita": [
+    "musta paita",
+    "bändi paita",
+    "mustat vaatteet"
+   ],
+   "maiharit": [
+    "buutsit"
+   ],
+   "farkkuliivi": [
+    "merkkiliivi"
+   ],
+   "kangasmerkit": [
+    "kangasmerkki"
+   ],
+   "kasvomaali": [
+    "korpsipaint",
+    "korpsimaalaus",
+    "corpse paint"
+   ],
+   "huppari": [
+    "huput"
+   ],
+   "pentagrammi": [
+    "pentagrammi koru"
+   ],
+   "spandex": [
+    "spandex housut"
+   ]
+  },
+  "sanat-tunne": {
+   "nostalgia": [
+    "nostalgisuus"
+   ]
+  },
+  "sanat-iskelma-aihe": {
+   "rakkaus": [
+    "rakkaudesta"
+   ],
+   "järvi": [
+    "järven ranta"
+   ],
+   "koivu": [
+    "koivikko"
+   ],
+   "lapsuus": [
+    "lapsuuden koti"
+   ]
+  },
+  "sanat-rakkauslaulu-aihe": {
+   "sydän": [
+    "sydämet"
+   ],
+   "rakastettu": [
+    "exä",
+    "eksä"
+   ],
+   "toivo": [
+    "toive"
+   ]
+  },
+  "sanat-kotiaani": {
+   "herätyskello": [
+    "herätys kello"
+   ],
+   "ovikello": [
+    "ovi kello"
+   ],
+   "vessanpönttö": [
+    "vessanpöntön vetäminen"
+   ],
+   "hana": [
+    "hana tippuu",
+    "vesihana"
+   ],
+   "puhelin": [
+    "pöytäpuhelin",
+    "lankapuhelin"
+   ],
+   "porakone": [
+    "naapurin pora",
+    "pora"
+   ]
+  },
+  "sanat-elainaani": {
+   "joutsen": [
+    "joutsenet"
+   ],
+   "käki": [
+    "käet"
+   ]
+  },
+  "sanat-luontoaani": {
+   "linnunlaulu": [
+    "linnun viserrys",
+    "linnun laulu"
+   ],
+   "lehtien kahina": [
+    "puiden havina",
+    "lehtien havina"
+   ],
+   "aallot": [
+    "aaltojen liplatus",
+    "laineet"
+   ],
+   "puron solina": [
+    "veden solina"
+   ],
+   "koski": [
+    "kosken kohina"
+   ],
+   "oksan risahdus": [
+    "risun katkeaminen"
+   ],
+   "jään pauke": [
+    "jään ritinä"
+   ],
+   "lumen narske": [
+    "lumen narskunta"
+   ],
+   "myrsky": [
+    "myrskytuuli"
+   ],
+   "sade": [
+    "sadepisarat"
+   ]
+  },
+  "sanat-kitaranosa": {
+   "kaula": [
+    "kitaran kaula"
+   ],
+   "volyymisäädin": [
+    "volyymi nuppi"
+   ],
+   "kampi": [
+    "veivi"
+   ],
+   "sivut": [
+    "kylki"
+   ]
+  },
+  "sanat-rumpusetti": {
+   "bassorumpu": [
+    "bassarit",
+    "bassari",
+    "basari"
+   ],
+   "virveli": [
+    "virveli rumpu",
+    "snare"
+   ],
+   "hi-hat": [
+    "haitsu",
+    "hihat",
+    "hi hat"
+   ],
+   "tomi": [
+    "tomtom",
+    "tomit"
+   ],
+   "lehmänkello": [
+    "lehmän kello",
+    "cowbell"
+   ],
+   "crash": [
+    "crash pelti"
+   ],
+   "ride": [
+    "ride pelti"
+   ]
+  },
+  "sanat-lava-ihminen": {
+   "miksaaja": [
+    "äänitekniikko",
+    "äänimies"
+   ],
+   "ensiapu": [
+    "ensiapuhenkilö"
+   ]
+  },
+  "sanat-lahto": {
+   "väsymys": [
+    "väsy"
+   ],
+   "tylsyys": [
+    "tylsä keikka",
+    "tylsistyminen"
+   ],
+   "liian kova ääni": [
+    "liian kova meteli",
+    "meteli"
+   ],
+   "humala": [
+    "liika humala"
+   ],
+   "jalat kipeät": [
+    "jalat väsyy"
+   ],
+   "sade": [
+    "vesisade"
+   ],
+   "ulosheitto": [
+    "poke heittää ulos"
+   ],
+   "lapsenvahti": [
+    "lapsenvahti soittaa"
+   ],
+   "aikainen herätys": [
+    "töihin aamulla"
+   ],
+   "kaveri lähtee": [
+    "kaveri lähti"
+   ],
+   "ahtaus": [
+    "liikaa porukkaa"
+   ]
+  },
+  "sanat-festarijuoma": {
+   "energiajuoma": [
+    "es",
+    "redbull",
+    "red bull"
+   ],
+   "minttu": [
+    "minttuviina"
+   ]
+  },
+  "sanat-festariruoka": {
+   "ranskalaiset": [
+    "ranskalaiset perunat"
+   ],
+   "muurinpohjalettu": [
+    "muurikkalettu"
+   ],
+   "kebab": [
+    "kebab rulla",
+    "kebabrulla"
+   ],
+   "jäätelö": [
+    "jäde"
+   ],
+   "irtokarkkipussi": [
+    "irttarit"
+   ],
+   "metrilakritsi": [
+    "metrilaku",
+    "lakut"
+   ],
+   "crepe": [
+    "crepes"
+   ],
+   "lohi": [
+    "lohta"
+   ]
+  },
+  "sanat-pakkaus": {
+   "varavirtalähde": [
+    "puhelimen laturi",
+    "laturi"
+   ],
+   "lääkkeet": [
+    "krapulalääke"
+   ]
+  },
+  "sanat-videolla": {
+   "soittimet": [
+    "soittajia"
+   ],
+   "auto": [
+    "lamborghini",
+    "urheiluauto"
+   ],
+   "suudelma": [
+    "suutelu",
+    "halaus"
+   ]
+  },
+  "sanat-korvamato": {
+   "tarttuva melodia": [
+    "tarttuva",
+    "koukuttava",
+    "helppo melodia",
+    "hyvä melodia"
+   ],
+   "tarttuva kertosäe": [
+    "tarttuva kertsi"
+   ],
+   "toisto": [
+    "toistuva kertosäe"
+   ],
+   "rytmi": [
+    "hyvä rytmi"
+   ],
+   "radiosoitto": [
+    "radiossa koko ajan"
+   ],
+   "mainos": [
+    "mainoksessa"
+   ],
+   "kuuntelin sen monta kertaa": [
+    "kuunteli liikaa",
+    "liikaa kuuntelua"
+   ],
+   "kuulin juuri ennen nukkumaanmenoa": [
+    "kuulin juuri"
+   ],
+   "kaveri laulaa sitä": [
+    "joku hyräili",
+    "joku lauloi"
+   ],
+   "samaistuttavuus": [
+    "samaistuttava"
+   ],
+   "biisi on uusi": [
+    "uusi biisi"
+   ]
+  },
+  "sanat-rap": {
+   "kultaketju": [
+    "koru",
+    "ketjut"
+   ],
+   "huppari": [
+    "huput"
+   ],
+   "löysät housut": [
+    "löysät vaatteet"
+   ],
+   "collegehousut": [
+    "collari"
+   ],
+   "huumeet": [
+    "kannabis"
+   ],
+   "dj": [
+    "scratch",
+    "skrätsäys"
+   ],
+   "diss": [
+    "diss biisi"
+   ]
+  },
+  "sanat-haamusiikki": {
+   "häävalssi": [
+    "hää valssi",
+    "häävalssin tanssiminen"
+   ],
+   "häämarssi": [
+    "sisääntulomusiikki",
+    "alttarille kävely",
+    "mendelssohn"
+   ],
+   "tanssi": [
+    "häätanssi",
+    "ensitanssi"
+   ],
+   "yksinlaulu": [
+    "yksinlaulaja"
+   ],
+   "kakun leikkaus": [
+    "kakku"
+   ],
+   "puheet": [
+    "puhe"
+   ],
+   "musiikkitoive": [
+    "toivebiisi",
+    "anottu kappale"
+   ],
+   "letkajenkka": [
+    "letkis"
+   ]
+  },
+  "sanat-kuunnellessa": {
+   "lenkkeily": [
+    "juoksu"
+   ],
+   "kuntoilu": [
+    "urheilla",
+    "kuntosali"
+   ],
+   "ruoanlaitto": [
+    "kokkaaminen"
+   ],
+   "työnteko": [
+    "töitä"
+   ],
+   "suihkussa käynti": [
+    "käydä suihkussa"
+   ],
+   "matkustaminen": [
+    "olla bussissa"
+   ]
+  },
+  "sanat-adjektiivi": {
+   "kiva": [
+    "makee"
+   ]
+  },
+  "sanat-musiikkitunti": {
+   "soittaminen": [
+    "soitto"
+   ],
+   "nokkahuilu": [
+    "nokkis"
+   ],
+   "basso": [
+    "bassokitara"
+   ],
+   "nuotit": [
+    "nuottiviiva"
+   ],
+   "koe": [
+    "kokeet",
+    "laulukoe"
+   ],
+   "musiikkiluokka": [
+    "musaluokka",
+    "musiikin luokka"
+   ]
+  },
+  "sanat-keikkamoka": {
+   "kitaran kieli katkeaa": [
+    "kitaran kieli poikki",
+    "kieli katkeaa"
+   ],
+   "sähkökatko": [
+    "sähköt menee",
+    "sähkökatkos"
+   ],
+   "sanat unohtuvat": [
+    "unohtaa sanat",
+    "väärät sanat"
+   ],
+   "epävire": [
+    "epävireessä"
+   ],
+   "ääni lähtee": [
+    "ääni menee",
+    "huono ääni"
+   ],
+   "laulaja kaatuu": [
+    "laulaja kompastuu",
+    "lavalta putoaminen",
+    "tippuu lavalta"
+   ],
+   "vahvistin hajoaa": [
+    "vahvistin rikki"
+   ],
+   "äänentoisto": [
+    "tekniikka pettää",
+    "tekniset ongelmat",
+    "äänentoisto pettää",
+    "huono miksaus"
+   ],
+   "mikin kierto": [
+    "kiertää",
+    "feedback"
+   ],
+   "känni": [
+    "humalassa",
+    "liikaa viinaa"
+   ],
+   "housut repeävät": [
+    "housut repeää"
+   ],
+   "valot sammuvat": [
+    "valot pimenee"
+   ],
+   "rytmi karkaa": [
+    "rumpali sekoaa"
+   ]
+  },
+  "sanat-lahja": {
+   "levy": [
+    "cd levy"
+   ],
+   "konserttiliput": [
+    "keikkalippu",
+    "konserttilippu",
+    "liput keikalle",
+    "konsertti"
+   ],
+   "kaiutin": [
+    "kaiuttimet"
+   ],
+   "levysoitin": [
+    "levysoittimen"
+   ],
+   "elämäkerta": [
+    "elämänkerta"
+   ],
+   "lahjakortti": [
+    "lahjakortti levykauppaan",
+    "spotify lahjakortti"
+   ],
+   "nimikirjoitus": [
+    "nimmari"
+   ]
+  },
+  "sanat-lastenlaulu": {
+   "kissa": [
+    "kissoista"
+   ],
+   "äiti": [
+    "äidistä"
+   ],
+   "isä": [
+    "isi"
+   ]
+  },
+  "yhtye-jasenet": {
+   "Agnetha Fältskog": [
+    "agnetha"
+   ],
+   "Ronnie James Dio": [
+    "dio"
+   ],
+   "Chester Bennington": [
+    "chester"
+   ],
+   "Timo Kotipelto": [
+    "kotipelto"
+   ]
+  },
+  "suomart-lasten": {
+   "Fröbelin Palikat": [
+    "fröbelit"
+   ]
+  },
+  "suomart-tanssi": {
+   "Souvarit": [
+    "lasse hoikka",
+    "lasse hoikka ja souvarit"
+   ]
+  }
+ },
+ "pois": {
+  "sanat-levykauppa": [
+   "kissa",
+   "kitaran kieli",
+   "hälytinportti",
+   "rumpukapula",
+   "symbaali",
+   "ksylofoni",
+   "nokkahuilu",
+   "triangeli",
+   "rytmimunat",
+   "djembe",
+   "bongorummut",
+   "harppu",
+   "urut",
+   "klarinetti",
+   "oboe",
+   "pasuuna",
+   "fagotti",
+   "tuuba",
+   "käyrätorvi",
+   "baritonitorvi",
+   "kornetti",
+   "piccolo",
+   "alttohuilu",
+   "englannintorvi",
+   "bassoklarinetti",
+   "cembalo",
+   "klavikordi",
+   "kanteleet",
+   "virsikantele",
+   "jouhikko",
+   "munniharppu",
+   "huiluharmonikka",
+   "kaksirivinen",
+   "sello",
+   "kontrabasso",
+   "viola",
+   "alttoviulu",
+   "sitraa",
+   "balalaikka",
+   "lyyra",
+   "luuttu",
+   "säkkipilli",
+   "panhuilu",
+   "okariina",
+   "didgeridoo",
+   "sitar",
+   "tabla",
+   "marimba",
+   "kalimba",
+   "vibrafoni",
+   "kellopeli",
+   "tamburiini",
+   "kapulat"
+  ],
+  "sanat-bandin-perustaminen": [
+   "herätyskello",
+   "laskin",
+   "kopiokone",
+   "printteri",
+   "vinkki",
+   "satelliitti",
+   "antenni",
+   "nappula",
+   "volyyminuppi",
+   "älykello",
+   "älykaiutin",
+   "tekoäly",
+   "synteettinen ääni",
+   "drooni",
+   "gopro",
+   "videokamera",
+   "pelikonsoli",
+   "blu-ray-soitin",
+   "dvd-soitin",
+   "jukebox",
+   "gramofoni",
+   "autoradio",
+   "kelanauhuri",
+   "minidisc",
+   "mp3-soitin",
+   "korvalappustereot",
+   "cd-soitin",
+   "kasettisoitin",
+   "televisio",
+   "radio",
+   "projektori",
+   "lehmänkello",
+   "subwoofer",
+   "soundbar",
+   "muistikortti",
+   "kovalevy",
+   "kaukosäädin",
+   "paristo",
+   "sahasoitto",
+   "pesulauta",
+   "lusikat",
+   "vihellyspilli",
+   "teremin"
+  ],
+  "sanat-musiikkipaikka": [
+   "kela",
+   "verotoimisto",
+   "vaalikopit",
+   "raketti",
+   "hääpäivä",
+   "vuosipäivä",
+   "jalkahoito",
+   "solarium",
+   "päivystys",
+   "optikko",
+   "kultasepänliike",
+   "eduskunta",
+   "maistraatti",
+   "apteekki",
+   "hevonen ja kärryt",
+   "reki",
+   "kuorma-auto",
+   "pakettiauto",
+   "skeittilauta",
+   "rullaluistimet",
+   "potkulauta",
+   "suksi",
+   "neuvola"
+  ],
+  "sanat-laulupaikka": [
+   "apteekki",
+   "pankki",
+   "posti",
+   "raketti",
+   "hääpäivä",
+   "vuosipäivä",
+   "hevonen ja kärryt",
+   "reki",
+   "kuorma-auto",
+   "pakettiauto",
+   "skeittilauta",
+   "rullaluistimet",
+   "potkulauta",
+   "suksi",
+   "neuvola",
+   "ilmapallo",
+   "alko",
+   "terveyskeskus",
+   "helikopteri",
+   "limusiini"
+  ],
+  "sanat-tilaisuus": [
+   "lakko",
+   "peruskiven muuraus",
+   "äänestys",
+   "keilailu",
+   "huutokauppa",
+   "koiranäyttely",
+   "kokous",
+   "seminaari"
+  ],
+  "sanat-karaoke": [
+   "death metal",
+   "black metal",
+   "trance",
+   "grunge",
+   "K-pop",
+   "dubstep",
+   "indie",
+   "R&B",
+   "power metal",
+   "folk metal",
+   "thrash metal",
+   "elektroninen musiikki",
+   "drum and bass",
+   "ska",
+   "emo",
+   "trap",
+   "nu metal",
+   "indie rock",
+   "pop-punk",
+   "hardcore punk",
+   "progressiivinen rock",
+   "hardstyle",
+   "eurodance",
+   "synthpop",
+   "ambient",
+   "progressiivinen metalli",
+   "flamenco",
+   "reggaeton",
+   "rhythm and blues",
+   "bluegrass",
+   "J-pop",
+   "rockabilly",
+   "sinfoninen metalli",
+   "melodinen death metal",
+   "hardbass",
+   "psykedeelinen rock",
+   "pop rock",
+   "glam rock",
+   "metalcore",
+   "goottimetalli",
+   "doom metal",
+   "bebop",
+   "bossa nova",
+   "EDM",
+   "eurobeat",
+   "garage rock",
+   "post-punk",
+   "folk rock",
+   "soft rock",
+   "uusi aalto",
+   "gangsta rap",
+   "marssimusiikki",
+   "vaihtoehtorock",
+   "grindcore",
+   "lo-fi",
+   "latino",
+   "puhallinmusiikki",
+   "new age",
+   "hardcore",
+   "instrumentaalimusiikki",
+   "piimä",
+   "urheilujuoma",
+   "pirtelö",
+   "maito",
+   "smoothie",
+   "mustasukkaisuus",
+   "kateus",
+   "katumus",
+   "hämmennys",
+   "myötätunto"
+  ],
+  "sanat-tanssilava": [
+   "Haka",
+   "sadetanssi",
+   "lohikäärmetanssi",
+   "Leijonatanssi",
+   "Bharata Natyam",
+   "Kathakali",
+   "Kathak",
+   "Odissi",
+   "Manipuri",
+   "Kuchipudi",
+   "Koodiyattam",
+   "Mohiniattam",
+   "Chhau",
+   "Muixeranga",
+   "Cham dance",
+   "Butō",
+   "aurinkotanssi",
+   "Ganggangsullae",
+   "Umhlanga",
+   "Căluşari",
+   "Yakshagana",
+   "Tandava",
+   "Bihu",
+   "Diablada",
+   "Kagura",
+   "Saman-tanssi",
+   "kalbeliya",
+   "Giddha",
+   "Kecak",
+   "Legong",
+   "Dab",
+   "floss",
+   "Moonwalk",
+   "capoeira",
+   "Passacaglia",
+   "chaconne",
+   "Sarabande",
+   "Allemande",
+   "courante",
+   "gaillarde",
+   "pavane",
+   "gigue",
+   "Passepied",
+   "Garba",
+   "Kochari",
+   "rumpukapula",
+   "symbaali",
+   "ksylofoni",
+   "kellopeli",
+   "nokkahuilu",
+   "triangeli",
+   "rytmimunat",
+   "djembe",
+   "bongorummut",
+   "harppu",
+   "urut",
+   "oboe",
+   "fagotti",
+   "tuuba",
+   "käyrätorvi",
+   "baritonitorvi",
+   "kornetti",
+   "piccolo",
+   "alttohuilu",
+   "bassoklarinetti",
+   "englannintorvi",
+   "cembalo",
+   "klavikordi",
+   "kanteleet",
+   "jouhikko",
+   "munniharppu"
+  ],
+  "sanat-disko": [
+   "hengellinen musiikki",
+   "Haka",
+   "Bharata Natyam",
+   "ooppera",
+   "klassinen musiikki",
+   "marssimusiikki",
+   "puhallinmusiikki",
+   "a cappella",
+   "new age",
+   "joulumusiikki",
+   "lastenmusiikki",
+   "baletti",
+   "letkajenkka",
+   "poloneesi",
+   "Menuetti",
+   "katrilli",
+   "Sirtaki",
+   "bebop",
+   "grindcore",
+   "doom metal",
+   "instrumentaalimusiikki",
+   "elokuvamusiikki",
+   "musikaali"
+  ],
+  "sanat-ooppera": [
+   "Michael Jackson",
+   "Frank Zappa",
+   "Miles Davis",
+   "Ravi Shankar",
+   "John Williams",
+   "Hans Zimmer",
+   "Ennio Morricone",
+   "Paul McCartney",
+   "Charles Chaplin",
+   "Rabindranath Tagore",
+   "Martti Luther",
+   "Hildegard Bingeniläinen",
+   "Alexandra David-Néel",
+   "Ezra Miller",
+   "Madame du Barry",
+   "Müslüm Maqomayev",
+   "Dorothy Dandridge",
+   "Lila Downs",
+   "Jamala",
+   "Jean-Jacques Rousseau",
+   "Jesus Christ Superstar",
+   "phantom of the opera",
+   "Giovanni Pierluigi da Palestrina",
+   "Niccolò Paganini"
+  ],
+  "sanat-kuoro": [
+   "death metal",
+   "black metal",
+   "thrash",
+   "power metal",
+   "dubstep",
+   "drum and bass",
+   "trap",
+   "reggaeton",
+   "hardstyle",
+   "nu metal",
+   "folk metal",
+   "grunge",
+   "trance",
+   "house",
+   "tekno",
+   "edm",
+   "lo-fi",
+   "ambient",
+   "hardcore",
+   "emo",
+   "heldenbaritone",
+   "soprano sfogato",
+   "soprano falcon",
+   "octavist",
+   "character baritone",
+   "lyric baritone",
+   "Wagnerian soprano",
+   "dramatic coloratura soprano",
+   "lyric mezzo-soprano",
+   "light soprano",
+   "tenor buffo",
+   "Tenore contraltino",
+   "spinto soprano",
+   "basso buffo"
+  ],
+  "sanat-hevivaate": [
+   "hääpuku",
+   "smokki",
+   "frakki",
+   "kansallispuku",
+   "tutu",
+   "bikinit",
+   "uikkarit",
+   "kimono",
+   "höyhenboa",
+   "tiara",
+   "rintaliivit",
+   "alushousut",
+   "boxerit",
+   "aamutossut",
+   "toga",
+   "munkinkaapu",
+   "napakoru",
+   "pitkät kalsarit",
+   "lämpökerrasto",
+   "huomioliivi",
+   "työhousut"
+  ],
+  "sanat-kotiaani": [
+   "tarra",
+   "magneetti",
+   "laskin",
+   "vinkki",
+   "satelliitti",
+   "antenni",
+   "nappula",
+   "paperi",
+   "sakset",
+   "teippi",
+   "liima",
+   "lompakko",
+   "matto",
+   "juliste",
+   "valokuva",
+   "taulu",
+   "maljakko",
+   "kukka",
+   "sateenvarjo",
+   "silmälasit",
+   "pyyhe",
+   "lakana",
+   "reppu",
+   "käsilaukku",
+   "kynä",
+   "vihko",
+   "muovipussi",
+   "laukku",
+   "kampa",
+   "hiusharja",
+   "avaimet",
+   "hylly",
+   "laatikko",
+   "peili",
+   "peitto",
+   "tyyny",
+   "sytkäri",
+   "tupakka",
+   "roskakori",
+   "luuta",
+   "ämpäri",
+   "muistikortti",
+   "kovalevy",
+   "sovellus",
+   "hiljaisuus",
+   "netti",
+   "bluetooth",
+   "tekoäly",
+   "synteettinen ääni",
+   "volyyminuppi",
+   "adapteri",
+   "jakorasia",
+   "muistitikku",
+   "akku"
+  ],
+  "sanat-elainaani": [
+   "etana",
+   "mato"
+  ],
+  "sanat-luontoaani": [
+   "kana ja kukko",
+   "yksisarvinen",
+   "lohikäärme",
+   "dinosaurus",
+   "basso",
+   "särö",
+   "kierto",
+   "torven töötötys",
+   "bravo-huuto",
+   "buuaus",
+   "encore-huuto",
+   "ovien paukunta",
+   "lasien kilinä",
+   "kellonsoitto",
+   "pirinä",
+   "piippaus",
+   "aurinko",
+   "kirahvi",
+   "hiekka"
+  ],
+  "sanat-iskelma-aihe": [
+   "pölyä",
+   "koreografi",
+   "stylisti",
+   "meikkaaja",
+   "puvustaja",
+   "lavastaja",
+   "akrobaatti",
+   "klovni",
+   "talkoolainen",
+   "vahtimestari",
+   "miksaaja",
+   "valomies",
+   "roudari",
+   "äänittäjä",
+   "sovittaja",
+   "manageri",
+   "rehtori",
+   "järjestyksenvalvoja",
+   "luola",
+   "laguuni"
+  ],
+  "sanat-rakkauslaulu-aihe": [
+   "pölyä",
+   "päänsärky",
+   "muta",
+   "inho",
+   "2000-luku",
+   "70-luku",
+   "80-luku",
+   "90-luku"
+  ],
+  "sanat-rap": [
+   "neulominen",
+   "lumityöt",
+   "puutarhanhoito",
+   "remontointi",
+   "kalastus",
+   "pyykinpesu",
+   "tiskaaminen",
+   "imurointi",
+   "jooga",
+   "kylpeminen",
+   "meditointi",
+   "saunominen",
+   "ruoanlaitto",
+   "gospel",
+   "tango",
+   "humppa",
+   "jenkka",
+   "polkka",
+   "valssi",
+   "schlager",
+   "hengellinen musiikki",
+   "puhallinmusiikki",
+   "marssimusiikki",
+   "lastenmusiikki",
+   "joulumusiikki",
+   "ooppera",
+   "flamenco",
+   "bossa nova",
+   "death metal",
+   "black metal",
+   "power metal",
+   "rockabilly",
+   "new age",
+   "jonottaminen",
+   "meikkaaminen"
+  ],
+  "sanat-haamusiikki": [
+   "death metal",
+   "black metal",
+   "thrash",
+   "grunge",
+   "dubstep",
+   "trap",
+   "hardstyle",
+   "nu metal",
+   "folk metal",
+   "sinfoninen metalli",
+   "emo",
+   "hardcore",
+   "didgeridoo",
+   "sitar",
+   "tabla",
+   "okariina",
+   "teremin",
+   "sahasoitto",
+   "pesulauta",
+   "lusikat",
+   "launchpad"
+  ],
+  "sanat-musiikkitunti": [
+   "death metal",
+   "black metal",
+   "thrash",
+   "power metal",
+   "grunge",
+   "dubstep",
+   "drum and bass",
+   "trap",
+   "hardstyle",
+   "hardcore",
+   "emo",
+   "nu metal",
+   "trance",
+   "house"
+  ],
+  "sanat-lahja": [
+   "herätyskello",
+   "laskin",
+   "kopiokone",
+   "printteri",
+   "vinkki",
+   "satelliitti",
+   "antenni",
+   "nappula",
+   "volyyminuppi",
+   "jakorasia",
+   "jatkojohto",
+   "adapteri",
+   "netti",
+   "bluetooth",
+   "tekoäly",
+   "synteettinen ääni",
+   "youtube",
+   "tiktok",
+   "sovellus",
+   "kuulutusjärjestelmä",
+   "kovalevy",
+   "johto",
+   "paristo",
+   "äänikortti"
+  ],
+  "sanat-pakkaus": [
+   "ikkuna",
+   "ovi",
+   "porras",
+   "tikkaat",
+   "vasara",
+   "naula",
+   "ruuvi",
+   "aita",
+   "sohva",
+   "kaappi",
+   "hylly",
+   "verho",
+   "magneetti",
+   "vaasi",
+   "maljakko",
+   "taulu",
+   "nojatuoli",
+   "frakki",
+   "smokki",
+   "hääpuku",
+   "univormu",
+   "luuta",
+   "roskakori",
+   "makaronilaatikko"
+  ],
+  "sanat-videolla": [
+   "talkoolainen",
+   "vahtimestari",
+   "rehtori",
+   "urkuri"
+  ],
+  "sanat-lastenlaulu": [
+   "pölyä",
+   "cocktailpalat",
+   "limusiini",
+   "avoauto",
+   "urheiluauto",
+   "dippi",
+   "sushi",
+   "voileipäkakku",
+   "salmiakki",
+   "kebab"
+  ],
+  "sanat-joululaulun-aihe": [
+   "pölyä",
+   "muta",
+   "rakeet",
+   "helle",
+   "laguuni",
+   "aavikko",
+   "palmu",
+   "viidakko",
+   "kaatosade",
+   "ukkonen",
+   "salama",
+   "sumu",
+   "tihku"
+  ],
+  "sanat-tunne": [
+   "päänsärky",
+   "paino",
+   "pahuus",
+   "hurlumhei"
+  ],
+  "sanat-lava-ihminen": [
+   "striptease-tanssija",
+   "merimies",
+   "rehtori",
+   "asiakas"
+  ]
+ }
+}

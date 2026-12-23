@@ -311,7 +311,9 @@
   const LEVY_X = 200, LEVY_K = 44;
   function levySvg(t, nimi) {
     const rivit = nimiRiveiksi(nimi);
-    const teksti = rivit.map((r, i) => `<text x="4" y="${LEVY_K - 5 - (rivit.length - 1 - i) * 7.4}">${esc(r)}</text>`).join("");
+    // Pitkä sana pienemmällä, jotta se mahtuu kanteen.
+    const koko = Math.min(6.6, (LEVY_K - 7) / (Math.max(...rivit.map((r) => r.length)) * 0.58)).toFixed(2);
+    const teksti = rivit.map((r, i) => `<text x="4" style="font-size:${koko}px" y="${LEVY_K - 5 - (rivit.length - 1 - i) * 7.4}">${esc(r)}</text>`).join("");
     return `<g class="h-levykansi h-t${t}">
       <circle cx="30" cy="22" r="21" fill="#141211"/><circle cx="30" cy="22" r="16" fill="none" stroke="#2a2522" stroke-width=".6"/>
       <circle cx="30" cy="22" r="11" fill="none" stroke="#2a2522" stroke-width=".6"/><circle class="h-levy-etiketti" cx="30" cy="22" r="6"/>
@@ -340,6 +342,7 @@
     $("h-kentta").value = "";
     $("h-viesti").textContent = "";
     tila.ehdotus = null;
+    tila.lahetaAlussa = false;
     $("h-lomake").hidden = false;
     $("h-lomake").classList.remove("h-pois");
     $("h-paljastus").hidden = true;
@@ -366,6 +369,7 @@
     if ($("h-kysymys").classList.contains("h-lukee")) {
       $("h-kysymys").classList.remove("h-lukee");
       $("h-viesti").textContent = "";
+      if (tila.lahetaAlussa) { tila.lahetaAlussa = false; yrita(); }
     }
     const jaljella = Math.max(0, tila.loppuu - nyt);
     $("h-kaari").style.strokeDashoffset = String(119.4 * (1 - jaljella / (AIKA * 1000)));
@@ -382,7 +386,9 @@
 
   async function yrita(pakota = false) {
     const teksti = $("h-kentta").value.trim();
-    if (!teksti || tila.odottaa || $("h-lomake").hidden || $("h-lomake").classList.contains("h-pois") || Date.now() < tila.alkaa) return;
+    if (!teksti || tila.odottaa || $("h-lomake").hidden || $("h-lomake").classList.contains("h-pois")) return;
+    // Lukuaikana lähetetty vastaus lähtee heti, kun kello käynnistyy.
+    if (Date.now() < tila.alkaa) { tila.lahetaAlussa = true; return; }
     if (Date.now() >= tila.loppuu) pakota = true;
     const k = tila.kysymykset[tila.nyt];
     tila.odottaa = true;

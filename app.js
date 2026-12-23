@@ -1882,7 +1882,7 @@
   function lataaArtistit() {
     if (state.artistit.length) return Promise.resolve();
     if (!artistiLataus) {
-      artistiLataus = fetch("artistit.json?v=" + KATALOGI_K)
+      artistiLataus = fetch("artistit.json?v=" + KATALOGI_K + "b")
         .then((v) => {
           if (!v.ok) throw new Error("artistit.json (" + v.status + ")");
           return v.json();

@@ -77,6 +77,13 @@ def kuva_artistille(nimi: str):
         if osumat is None:
             kaatui = True
             continue
+        # Samannimisiä artisteja voi olla monta: Aurora sai norjalaisen
+        # AURORAn kannen. Silloin kuva valitaan käsin (tee_artistidata.py:n
+        # KUVA_KASIN).
+        samat = {r.get("artistId") for r in osumat
+                 if avain(r.get("artistName")) == avain(nimi)}
+        if len(samat) > 1:
+            print(f"MONTA SAMANNIMISTÄ, tarkista kuva: {nimi}", file=sys.stderr)
         for r in osumat:
             if avain(r.get("artistName")) == avain(nimi) and r.get("artworkUrl100"):
                 return r["artworkUrl100"].replace("100x100", "300x300")

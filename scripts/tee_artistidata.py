@@ -73,6 +73,18 @@ VALINNAISET = [
 KUVA_ETU = "https://is1-ssl.mzstatic.com/image/thumb/"
 KUVA_PAATE = "/300x300bb.jpg"
 
+# Kuvat, jotka haku otti samannimiseltä ulkomaiselta artistilta. Avain on
+# MusicBrainz-tunniste. Aurora sai norjalaisen AURORAn kannen (palaute
+# 22.12.2026), ja tarkistus löysi kaksi muuta.
+KUVA_KASIN = {
+    "91bd6ce0-2742-4e7d-8a1f-d7751fc6f18d":
+        "Music60/v4/0a/3d/8e/0a3d8e8d-7abc-f6ab-d709-f107c1203eae/mzm.pctgbsxn.jpg",
+    "d4fac2da-2ebb-429e-abc2-f7e89f044a38":
+        "Music113/v4/29/5f/d7/295fd789-def0-576f-3c13-922398c3bc95/190295216443.jpg",
+    "fa57d5dc-bcfa-40ea-9638-3d3cd89d1258":
+        "Music3/v4/b4/77/25/b4772547-f445-212f-5511-a54b06144e25/7332334259575.jpg",
+}
+
 
 def main() -> int:
     tiedot = json.loads(LAHDE.read_text(encoding="utf-8"))
@@ -121,6 +133,7 @@ def main() -> int:
                               file=sys.stderr)
                         continue
                     arvo = arvo[len(KUVA_ETU):-len(KUVA_PAATE)]
+                    arvo = KUVA_KASIN.get(rivi["id"], arvo)
                 rivi[lyhyt] = arvo
             # Maakunta mukaan valmiiksi laskettuna. Peli tarvitsee sen
             # keltaista ruutua varten, ja vaihtoehto olisi kuljettaa

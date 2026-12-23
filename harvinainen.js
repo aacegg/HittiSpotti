@@ -567,6 +567,10 @@
         const s = document.documentElement.style;
         s.setProperty("--vvy", `${vv.offsetTop}px`);
         s.setProperty("--vvh", `${vv.height}px`);
+        // Koko ruudun korkeus ilman näppäimistöä (näppäimistö pienentää vain vv:tä).
+        if (vv.height > (parseFloat(s.getPropertyValue("--lh")) || 0) * 0.85 || !s.getPropertyValue("--lh")) {
+          s.setProperty("--lh", `${Math.max(innerHeight, vv.height)}px`);
+        }
       };
       const ajasta = () => { if (!odottaa) { odottaa = true; requestAnimationFrame(nakyvaAlue); } };
       vv.addEventListener("resize", ajasta);

@@ -105,6 +105,8 @@ body:has(.h-vastattu) .h-tausta::after { opacity: .25; }
 }
 body:has(.h-vastattu) .h-tausta::before { height: 40%; }
 #h-kauppa { display: block; width: 100%; height: 100%; }
+/* Kaupan sivuosat vain leveällä näytöllä (sama raja kuin harvinainen.js:n kokoAsento). */
+@media (max-width: 699px) { #h-sivut { display: none; } }
 .h-sivu { position: relative; z-index: 1; }
 #h-kauppa .h-himmennys { opacity: 0; transition: opacity .5s; }
 #h-kauppa.h-valmis .h-himmennys:not(.h-osui) { opacity: .5; }

@@ -150,7 +150,7 @@
     // Vasen: laari lattialla
     ["#bcd14a", "#ff8a4c", "#f2ebdf"].forEach((cc, i) => o.push(rec(-250 + i * 8, 672 + i * 3, 56 - i * 4, 48 - i * 3, "#0a0908"), rec(-248 + i * 8, 674 + i * 3, 52 - i * 4, 44 - i * 3, cc)));
     o.push(rec(-262, 708, 104, 44, "#4a301c"), rec(-262, 708, 104, 5, "#5a3a22"));
-    return o.join("");
+    return `<g id="h-sivut">${o.join("")}</g>`;
   }
 
   function kauppaSvg() {
@@ -250,9 +250,19 @@
   }
   /* Lepoasento: koko kauppa ruudun alaosassa, yläosa jää kysymykselle. */
   const kokoAsento = () => {
-    // Leveällä näytöllä mukaan myös kaupan sivut.
-    const v = nakyva(), leveä = v.w / v.h > 1;
-    return sovita(leveä ? { x: -340, y: OFS + 240, w: 1120, h: 520 } : { x: 0, y: OFS + 240, w: KW, h: 520 }, 0.4, 0.84);
+    // Tietokoneella mukaan myös kaupan sivut; puhelimella pelkkä kauppa.
+    const leve = innerWidth >= 700;
+    // Kauppa kysymyksen ja vastausrivin väliin (näppäimistö voi pienentää tilaa).
+    let ala = 0.4, yla = 0.84;
+    const r = $("h-kauppa").getBoundingClientRect();
+    const iso = $("h-iso").getBoundingClientRect();
+    const rivi = $("h-lomake").querySelector(".h-rivi").getBoundingClientRect();
+    if (r.height > 0 && iso.height > 0 && rivi.height > 0) {
+      ala = (iso.bottom - r.top + 10) / r.height;
+      yla = (rivi.top - r.top - 34) / r.height;
+      if (yla - ala < 0.12) yla = ala + 0.12;
+    }
+    return sovita(leve ? { x: -340, y: OFS + 240, w: 1120, h: 520 } : { x: 0, y: OFS + 240, w: KW, h: 520 }, ala, yla);
   };
   const hyllyAsento = () => sovita({ x: HY.x - 8, y: OFS + HY.y - 10, w: HY.w + 16, h: HY.t * 5 + 14 }, 0.1, 0.71);
   const tasoAsento = (ti) => sovita({ x: HY.x - 4, y: OFS + tasonYla(ti) - 14, w: 150, h: HY.t + 22 }, 0.24, 0.66);
@@ -429,6 +439,7 @@
   async function palaaKauppaan(kesto) {
     $("h-paljastus").hidden = true;
     $("h-kauppa").classList.remove("h-valmis");
+    $("h-lomake").hidden = false;
     const levy = $("h-levy");
     await Promise.all([lenna(kokoAsento(), kesto), animoi(kesto * 0.6, (s) => { levy.style.opacity = String(1 - s); })]);
     levy.innerHTML = "";

@@ -588,12 +588,12 @@
   }
 
   /* Vapaa peli: arvottuja kierroksia niin monta kuin jaksaa. Selain muistaa
-   * nähdyt kysymykset, joten ne eivät toistu ennen kuin kaikki on pelattu.
+   * nähdyt kysymykset (vanhin ensin), joten ne eivät toistu ennen kuin kaikki
+   * on pelattu, ja sittenkin kauimmin sitten nähdyt tulevat ensin.
    * Kesken jäänyt kierros jatkuu samana päivänä. */
   function muistaNahdyt(kysymykset) {
-    const nahdyt = store.get("nahdyt", []);
-    const uudet = kysymykset.map((k) => k.id).filter((id) => !nahdyt.includes(id));
-    if (uudet.length) store.set("nahdyt", [...nahdyt, ...uudet].slice(-1500));
+    const nyt = kysymykset.map((k) => k.id);
+    store.set("nahdyt", [...store.get("nahdyt", []).filter((id) => !nyt.includes(id)), ...nyt].slice(-1500));
   }
 
   async function pelaaVapaata() {
@@ -605,7 +605,6 @@
       const kesken = peli && peli.pvm === paivaAvain() && peli.vastaukset.length < peli.kysymykset.length;
       if (!kesken) {
         const v = await palvelin("/harvinainen/vapaa", { n: store.get("nahdyt", []) });
-        if (v.alusta) store.set("nahdyt", []);
         muistaNahdyt(v.kysymykset);
         peli = { pvm: paivaAvain(), kysymykset: v.kysymykset, vastaukset: [] };
       }

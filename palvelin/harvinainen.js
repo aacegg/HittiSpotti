@@ -194,7 +194,7 @@ export function paivanKysymykset(kysymykset, pvm, paivat = null) {
 /* Vapaa peli: kysymykset, jotka eivät ole päivän pelissä eilisestä lähiviikkoihin.
  * Näin vapaa peli ei paljasta tulevia päiviä. Vastauksen tarkistus käyttää
  * lyhyempää varausta, jotta kesken oleva kierros kelpaa keskiyön yli. */
-export const VARAUS_PV = 60;
+export const VARAUS_PV = 30;
 const vapaaMuisti = new Map();
 export function vapaatKysymykset(kysymykset, tanaan, paivat = null, varaus = VARAUS_PV) {
   const avain = `${tanaan}:${varaus}`;
@@ -211,16 +211,24 @@ export function vapaatKysymykset(kysymykset, tanaan, paivat = null, varaus = VAR
   return vapaat;
 }
 
-/* Arpoo kierroksen: ei jo nähtyjä, ei kahta samantapaista eikä yli kolmea
- * artistin biisiä. Kun uudet loppuvat, vanhat palaavat (alusta: true). */
+/* Arpoo kierroksen: ei kahta samantapaista eikä yli kolmea artistin biisiä.
+ * nahdyt on järjestyksessä vanhin ensin. Uudet kysymykset tulevat ennen
+ * nähtyjä, ja kun ne loppuvat, palaavat kauimmin sitten nähdyt eivätkä juuri
+ * pelatut (alusta: true). */
+const PALAAVIA = 40;
 export function arvoKierros(vapaat, nahdyt = new Set(), arpa = Math.random) {
+  const sekoita = (l) => {
+    for (let i = l.length - 1; i > 0; i--) {
+      const j = Math.floor(arpa() * (i + 1));
+      [l[i], l[j]] = [l[j], l[i]];
+    }
+    return l;
+  };
   const uudet = vapaat.filter((k) => !nahdyt.has(k.id));
   const alusta = uudet.length < PAIVASSA;
-  const pakka = (alusta ? vapaat : uudet).slice();
-  for (let i = pakka.length - 1; i > 0; i--) {
-    const j = Math.floor(arpa() * (i + 1));
-    [pakka[i], pakka[j]] = [pakka[j], pakka[i]];
-  }
+  const kaikki = new Map(vapaat.map((k) => [k.id, k]));
+  const vanhat = [...nahdyt].map((id) => kaikki.get(id)).filter(Boolean).slice(0, PALAAVIA);
+  const pakka = [...sekoita(uudet), ...sekoita(vanhat)];
   const kierros = [];
   const kaytetyt = new Set();
   let biiseja = 0;

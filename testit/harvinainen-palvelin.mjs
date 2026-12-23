@@ -104,7 +104,7 @@ vaita("määrät kertyvät", rivi && rivi.n === 4, JSON.stringify(rivi));
 {
   const vapaa = async (n) => { const r = await palvelin.fetch(new Request("https://x/harvinainen/vapaa", { method: "POST", headers: { origin: PELI }, body: JSON.stringify({ n }) }), env, ctx); return { status: r.status, data: await r.json() }; };
   const tulevat = new Set();
-  for (let i = -1; i <= 60; i++) for (const x of H.paivanKysymykset(kaikki, new Date(Date.now() + i * 86400000).toISOString().slice(0, 10))) tulevat.add(x.id);
+  for (let i = -1; i <= H.VARAUS_PV; i++) for (const x of H.paivanKysymykset(kaikki, new Date(Date.now() + i * 86400000).toISOString().slice(0, 10))) tulevat.add(x.id);
   const nahdyt = [];
   let ok = true, toisto = false;
   for (let i = 0; i < 20; i++) {
@@ -117,6 +117,18 @@ vaita("määrät kertyvät", rivi && rivi.n === 4, JSON.stringify(rivi));
   vaita("vapaassa pelissä kysymykset eivät toistu", !toisto && new Set(nahdyt).size === 140);
   const { data } = await vapaa(kaikki.map((x) => x.id));
   vaita("kun kaikki on nähty, alkaa alusta", data.alusta === true && data.kysymykset.length === 7);
+  // 200 kierrosta peräkkäin kuten selain: sama kysymys ei tule pian uudestaan.
+  let muisti = [], lyhin = Infinity, samantapaisia = 0;
+  const vapaat = H.vapaatKysymykset(kaikki, p), viimeksi = new Map();
+  for (let i = 0; i < 200; i++) {
+    const ids = H.arvoKierros(vapaat, new Set(muisti)).kierros;
+    const r = ids.flatMap(H.ryhmat);
+    if (new Set(r).size !== r.length) samantapaisia++;
+    for (const { id } of ids) { if (viimeksi.has(id)) lyhin = Math.min(lyhin, i - viimeksi.get(id)); viimeksi.set(id, i); }
+    muisti = [...muisti.filter((id) => !ids.some((x) => x.id === id)), ...ids.map((x) => x.id)];
+  }
+  vaita("vapaassa pelissä kysymys palaa aikaisintaan 50 kierroksen päästä", lyhin >= 50, `${lyhin} (vapaita ${vapaat.length})`);
+  vaita("vapaan pelin kierrokset ovat monipuolisia", samantapaisia <= 4, `${samantapaisia}/200`);
   const vk = kaikki.find((x) => x.id === nahdyt[0]);
   const paras = [...listanRivit(vk.l)].filter((r) => H.taytyy({ nimi: r[2], tagit: r[4] }, vk.e)).sort((a, b) => b[3] - a[3])[0];
   const v2 = await vastaa({ p: "vapaa", k: vk.id, t: paras[2] });

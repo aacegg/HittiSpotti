@@ -323,7 +323,8 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   ja päivät tulevat suoraan pankin järjestyksestä.
 - **Vapaa peli**: arvottuja seitsemän kysymyksen kierroksia niin monta kuin
   haluaa (`POST /harvinainen/vapaa`). Mukana eivät ole kysymykset, jotka
-  tulevat päivän peliin seuraavan 60 päivän aikana. Selain muistaa nähdyt
+  tulevat päivän peliin seuraavan 30 päivän aikana. Kun kaikki on pelattu,
+  kauimmin sitten nähdyt palaavat ensin. Selain muistaa nähdyt
   kysymykset ja oman ennätyksen. Vastaukset kertyvät samoihin määriin kuin
   päivän pelissä, mutta tulos ei mene päivän vertailuun.
 - **Putki ja omat tilastot** ovat vain selaimessa (`historia`) ja laskevat

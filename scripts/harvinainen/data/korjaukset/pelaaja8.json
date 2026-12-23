@@ -1,0 +1,560 @@
+{
+ "lisaa": {
+  "maat-artistit": [
+   {
+    "n": "Kula Shaker",
+    "t": [
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Miss Li",
+    "t": [
+     "Q34",
+     "nainen",
+     "ulk"
+    ]
+   },
+   {
+    "n": "Snoh Aalegra",
+    "t": [
+     "Q34",
+     "nainen",
+     "ulk"
+    ]
+   },
+   {
+    "n": "Drupi",
+    "t": [
+     "Q38",
+     "mies",
+     "ulk"
+    ]
+   },
+   {
+    "n": "Dirty Loops",
+    "t": [
+     "Q34",
+     "yhtye",
+     "ulk"
+    ]
+   },
+   {
+    "n": "Quevedo",
+    "t": [
+     "Q29",
+     "mies",
+     "ulk"
+    ]
+   },
+   {
+    "n": "Tom Petty and the Heartbreakers",
+    "a": [
+     "tom petty & the heartbreakers"
+    ],
+    "t": [
+     "Q30",
+     "yhtye",
+     "ulk",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "The B-52's",
+    "a": [
+     "the b52s",
+     "b52s",
+     "b-52s"
+    ],
+    "t": [
+     "Q30",
+     "yhtye",
+     "ulk",
+     "v-1970"
+    ]
+   }
+  ],
+  "yhtye-jasenet": [
+   {
+    "n": "Lauri Ylönen",
+    "t": [
+     "kitara"
+    ]
+   },
+   {
+    "n": "Aki Tykki",
+    "t": [
+     "kitara"
+    ]
+   }
+  ],
+  "yhtye-kaikki": [
+   {
+    "n": "Eppu Normaali",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Sir Elwoodin hiljaiset värit",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Pink Floyd",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Pearl Jam",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Uriah Heep",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Thin Lizzy",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Fintelligens",
+    "t": [
+     "per-1990",
+     "rock",
+     "suomi",
+     "vanha",
+     "yksisana"
+    ]
+   }
+  ],
+  "yhtye-suomi": [
+   {
+    "n": "Fintelligens",
+    "t": [
+     "per-1990",
+     "suomi",
+     "vanha",
+     "yksisana"
+    ]
+   }
+  ],
+  "hitit-biisit": [
+   {
+    "n": "Perfect Duet",
+    "t": [
+     "duetto"
+    ]
+   },
+   {
+    "n": "Barcelona",
+    "t": [
+     "duetto"
+    ]
+   },
+   {
+    "n": "Fairytale of New York",
+    "t": [
+     "duetto"
+    ]
+   },
+   {
+    "n": "Purple Rain",
+    "t": [
+     "ulko-1980",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "I Will Survive",
+    "t": [
+     "ulko-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Sweet home Alabama",
+    "t": [
+     "ulko",
+     "ulko-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Hound Dog",
+    "t": [
+     "us1"
+    ]
+   },
+   {
+    "n": "99 Red Balloons",
+    "t": [
+     "ulko",
+     "ulko-1980",
+     "v-1980"
+    ]
+   }
+  ],
+  "nimet-biisit": [
+   {
+    "n": "99 Red Balloons",
+    "t": [
+     "numero",
+     "punainen"
+    ]
+   },
+   {
+    "n": "Sateinen yö",
+    "t": [
+     "sade"
+    ]
+   },
+   {
+    "n": "Starships",
+    "t": [
+     "tahti"
+    ]
+   },
+   {
+    "n": "Daydreamer",
+    "t": [
+     "dream"
+    ]
+   },
+   {
+    "n": "Daydream Believer",
+    "t": [
+     "dream"
+    ]
+   }
+  ],
+  "nimet2-biisit": [
+   {
+    "n": "Juhlapäivä",
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Bilehile",
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Juhlavalssi",
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Fight for Your Right (To Party)",
+    "a": [
+     "fight for your right",
+     "fight for your right to party"
+    ],
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Jesus Christ Superstar",
+    "t": [
+     "jumala"
+    ]
+   },
+   {
+    "n": "God Bless the U.S.A.",
+    "a": [
+     "god bless the usa"
+    ],
+    "t": [
+     "jumala"
+    ]
+   }
+  ],
+  "levyt-albumit": [
+   {
+    "n": "Seventh Son of a Seventh Son",
+    "t": [
+     "numero"
+    ]
+   }
+  ],
+  "tapahtumat-grammy-artistit": [
+   {
+    "n": "Foo Fighters",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Sabrina Carpenter",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Esa-Pekka Salonen",
+    "t": [
+     "voittaja"
+    ]
+   }
+  ],
+  "paikat-ruoka": [
+   {
+    "n": "Strawberry Fields Forever"
+   },
+   {
+    "n": "Red Red Wine"
+   },
+   {
+    "n": "Watermelon Sugar"
+   },
+   {
+    "n": "Cherry Pie"
+   },
+   {
+    "n": "American Pie"
+   },
+   {
+    "n": "Lemon Tree"
+   },
+   {
+    "n": "Cake by the Ocean"
+   },
+   {
+    "n": "Milkshake"
+   },
+   {
+    "n": "Peaches"
+   },
+   {
+    "n": "Jambalaya"
+   },
+   {
+    "n": "Honey, Honey"
+   },
+   {
+    "n": "Vadelmavene"
+   },
+   {
+    "n": "Mustaa kahvia"
+   }
+  ],
+  "paikat-automerkki": [
+   {
+    "n": "Pink Cadillac"
+   },
+   {
+    "n": "Little Red Corvette"
+   }
+  ],
+  "arki-musiikkielokuvat": [
+   {
+    "n": "Olavi Virta"
+   },
+   {
+    "n": "Kulkuri ja joutsen"
+   },
+   {
+    "n": "A Complete Unknown",
+    "a": [
+     "complete unknown"
+    ]
+   }
+  ],
+  "tyylit-artistit-hiphop": [
+   {
+    "n": "Mercedes Bentso",
+    "t": [
+     "r-rappari",
+     "nainen",
+     "Q33"
+    ]
+   },
+   {
+    "n": "Salt-N-Pepa",
+    "t": [
+     "r-rappari",
+     "nainen"
+    ]
+   }
+  ],
+  "suomart-1970": [
+   {
+    "n": "Pave Maijanen"
+   }
+  ],
+  "suomart-1980": [
+   {
+    "n": "Mikko Kuustonen"
+   }
+  ],
+  "tyylit-artistit-tyttobandit": [
+   {
+    "n": "Indica"
+   }
+  ],
+  "tyylit-artistit-rockandroll": [
+   {
+    "n": "Jussi Raittinen"
+   }
+  ],
+  "tyylit-artistit-dj": [
+   {
+    "n": "Swedish House Mafia"
+   }
+  ],
+  "sanat-kuunnellessa": [
+   {
+    "n": "tehdä läksyjä",
+    "a": [
+     "tehdä läksyt",
+     "läksyt"
+    ]
+   },
+   {
+    "n": "tehdä töitä",
+    "a": [
+     "työnteko"
+    ]
+   },
+   {
+    "n": "jumpata",
+    "a": [
+     "jumppa"
+    ]
+   }
+  ],
+  "kisat-festarit-asia": [
+   {
+    "n": "humalaiset",
+    "a": [
+     "humalainen",
+     "känniläiset"
+    ]
+   }
+  ],
+  "soittimet": [
+   {
+    "n": "keytar",
+    "t": [
+     "kosketin"
+    ]
+   }
+  ],
+  "sanat-euroviisut": [
+   {
+    "n": "Big Five",
+    "a": [
+     "big 5",
+     "isot viisi"
+    ]
+   },
+   {
+    "n": "euroviisuhymni",
+    "a": [
+     "te deum"
+    ]
+   },
+   {
+    "n": "esiintymisasu",
+    "a": [
+     "puku",
+     "asu",
+     "puvut"
+    ]
+   }
+  ],
+  "ulkom-saksa-biisi": [
+   {
+    "n": "Schnappi",
+    "a": [
+     "schnappi das kleine krokodil"
+    ]
+   }
+  ],
+  "biisit-marion-rung": [
+   {
+    "n": "Tom tom tom"
+   },
+   {
+    "n": "El Bimbo"
+   }
+  ],
+  "biisit-mikael-gabriel": [
+   {
+    "n": "Boom kah"
+   }
+  ],
+  "biisit-raptori": [
+   {
+    "n": "Moe!",
+    "a": [
+     "moe"
+    ]
+   }
+  ],
+  "biisit-j-karjalainen": [
+   {
+    "n": "Missä se Väinö on?",
+    "a": [
+     "väinö"
+    ]
+   }
+  ],
+  "biisit-sunrise-avenue": [
+   {
+    "n": "You Can Never Be Ready"
+   }
+  ]
+ },
+ "alias": {
+  "kisat-festarit-asia": {
+   "bändipaita": [
+    "merch",
+    "oheistuotteet"
+   ]
+  },
+  "arki-radiot": {
+   "Radio Sandels": [
+    "sandels"
+   ]
+  },
+  "tutut-creedence-clearwater-revival": {
+   "Lookin' Out My Back Door": [
+    "looking out my back door"
+   ]
+  },
+  "ulkomaiset": {
+   "AC/DC": [
+    "acdc"
+   ]
+  },
+  "soittimet": {
+   "trombooni": [
+    "trombone"
+   ],
+   "theremin": [
+    "thereemin"
+   ]
+  }
+ },
+ "kysymys_pois": [
+  "biisit-ahti",
+  "biisit-ari-koivunen",
+  "biisit-markku-aro"
+ ],
+ "teksti": {
+  "sanat-lava-ihminen": "Nimeä ammatti tai tehtävä, jota tarvitaan keikalla"
+ }
+}

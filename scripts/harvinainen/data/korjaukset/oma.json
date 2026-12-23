@@ -142,6 +142,107 @@
      "suom"
     ]
    }
+  ],
+  "tyylit-artistit-poikabandit": [
+   {
+    "n": "NSYNC",
+    "a": [
+     "*NSYNC",
+     "n sync"
+    ],
+    "s": 24000,
+    "t": [
+     "yhtye",
+     "Q30"
+    ]
+   }
+  ],
+  "tyylit-artistit-hiphop": [
+   {
+    "n": "Don Johnson Big Band",
+    "a": [
+     "djbb"
+    ],
+    "s": 9000,
+    "t": [
+     "yhtye",
+     "Q33"
+    ]
+   },
+   {
+    "n": "Seremoniamestari",
+    "s": 900,
+    "t": [
+     "yhtye",
+     "Q33"
+    ]
+   }
   ]
+ },
+ "kysymys_pois": [
+  "artnimi-etu-michael",
+  "bluesmuusikko",
+  "grunge-yhtye",
+  "klassinen-baletti",
+  "kpop-yhtye",
+  "levyt-ykkonen",
+  "maat-etelakorealainen-artisti",
+  "maat-islantilainen-artisti",
+  "maat-jamaikalainen-artisti",
+  "maat-norjalainen-yhtye",
+  "suomalainen-dj",
+  "suomalainen-oopperalaulaja",
+  "suomalainen-punkyhtye",
+  "suomalainen-rumpali",
+  "suomalaiset-alku-v",
+  "suomi-yhtye-alku-j",
+  "ulkom-kpop-biisi"
+ ],
+ "suosio": {
+  "tyylit-artistit-hiphop": {
+   "JVG": 60000,
+   "Teflon Brothers": 40000,
+   "Raptori": 20000,
+   "Gasellit": 17000
+  },
+  "tyylit-artistit-tyttobandit": {
+   "Spice Girls": 90000,
+   "The Pussycat Dolls": 60000,
+   "Destiny’s Child": 50000,
+   "Little Mix": 30000,
+   "Blackpink": 25000,
+   "Girls Aloud": 12000,
+   "Sugababes": 20000,
+   "The Supremes": 18000,
+   "Tiktak": 22000,
+   "Atomic Kitten": 12000,
+   "Fifth Harmony": 12000,
+   "Twice": 9000,
+   "Morning Musume": 900
+  },
+  "tyylit-artistit-poikabandit": {
+   "Backstreet Boys": 70000,
+   "One Direction": 65000,
+   "Westlife": 25000,
+   "Boyzone": 20000,
+   "New Kids on the Block": 17000,
+   "Jonas Brothers": 16000,
+   "Take That": 28000
+  },
+  "artnimi-artistit": {
+   "John Bonham": 5,
+   "Justin Timberlake": 70,
+   "Hande Yener": 5
+  },
+  "maat-artistit": {
+   "Viggo Mortensen": 2,
+   "Justin Timberlake": 70
+  },
+  "ulkomaiset": {
+   "Justin Timberlake": 70
+  },
+  "suomi-ykkossinglet": {
+   "Justin Timberlake": 50
+  }
  }
 }

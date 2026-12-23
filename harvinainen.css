@@ -211,7 +211,7 @@ body:has(.h-vastattu) .h-tausta::before { height: 31%; }
   position: absolute; left: 12px; bottom: 0; z-index: 1; line-height: 13px;
   font-size: 10.5px; color: #f2ebdf;
 }
-.h-oma-hylly .h-osui .h-hyllynimi { color: var(--tc); font-weight: 700; }
+.h-oma-hylly .h-osui .h-hyllynimi { background: var(--tc); color: #17120a; font-weight: 700; left: 8px; padding: 0 5px; border-radius: 1px; }
 
 .h-kansi {
   --k: 108px;
@@ -239,6 +239,7 @@ body:has(.h-vastattu) .h-tausta::before { height: 31%; }
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
 }
 .h-kansi.h-pieni { --k: 40px; left: max(8px, calc(var(--x) * 100% - var(--k) * .7)); filter: drop-shadow(0 4px 5px rgb(0 0 0 / .5)); }
+.h-kansi.h-pieni.h-perilla { top: calc(var(--ti) * 20% + 20% - 13px - var(--k) * 1.02); }
 .h-pieni .h-kansipaperi { padding: 0; align-items: center; justify-content: center; }
 .h-pieni .h-kansipaperi b { display: none; }
 .h-pieni .h-kansipaperi span { font-family: var(--display); font-weight: 800; font-size: 15px; color: #17120a; }

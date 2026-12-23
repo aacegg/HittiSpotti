@@ -61,6 +61,47 @@ def main():
     henkilot = [r["q"] for r in U + S if r["t"] != "yhtye"] + [q for q, v in T.items() if v[1]]
     yhtyeet = {r["q"] for r in U + S if r["t"] == "yhtye"} | {q for q, v in T.items() if not v[1]}
 
+    # Täydennys: pohjalistoilta ja maat.py:n maakohtaisesta täydennyksestä puuttuu
+    # tunnettujakin (Justin Timberlake, Gene Simmons), joten haetaan esittävät
+    # muusikot ammatin mukaan suoraan (kaikki ammattiarvot).
+    print("täydennys ammateittain", flush=True)
+    lisat = {}
+    ESITTAJAT = ("Q177220 Q639669 Q2252262 Q488205 Q855091 Q386854 Q486748 Q130857 "
+                 "Q584301 Q183945 Q2643890 Q2865819 Q15981151 Q1259917").split()
+    for o in ESITTAJAT:
+        for r in sparql(f"SELECT ?x ?s WHERE {{ ?x p:P106/ps:P106 wd:{o}; wikibase:sitelinks ?s. FILTER(?s>=15) }}"):
+            lisat[q_(r["x"])] = int(r["s"])
+        # suomalaisilla ei kieliversiorajaa
+        for r in sparql(f"SELECT ?x ?s WHERE {{ ?x wdt:P27 wd:Q33; p:P106/ps:P106 wd:{o}; wikibase:sitelinks ?s. FILTER(?s>=1) }}"):
+            lisat[q_(r["x"])] = int(r["s"])
+    lisat = {q: n for q, n in lisat.items() if q not in perus and q not in T}
+    print("  uusia", len(lisat), flush=True)
+    uudet_tiedot = defaultdict(lambda: defaultdict(set))
+    for r in erissa(lisat, """SELECT ?x ?k ?v WHERE { {v}
+            { ?x rdfs:label ?v. FILTER(lang(?v) IN ("fi","mul","en")) BIND(lang(?v) AS ?k) }
+            UNION { ?x skos:altLabel ?v. FILTER(lang(?v)="en") BIND("ea" AS ?k) }
+            UNION { ?x wdt:P31 wd:Q5; wdt:P21 ?v. BIND("sp" AS ?k) }
+            UNION { ?x wdt:P27 ?v. BIND("m" AS ?k) }
+            UNION { ?x wdt:P31 ?v. BIND("p31" AS ?k) } }"""):
+        uudet_tiedot[q_(r["x"])][r["k"]].add(r["v"])
+    for q, sl in lisat.items():
+        d = uudet_tiedot[q]
+        if "http://www.wikidata.org/entity/Q5" not in d.get("p31", ()):
+            continue
+        for k in ("fi", "mul", "en"):
+            if d.get(k):
+                L[q][k] |= d[k]
+        L[q]["en"] |= d.get("ea", set()) if not d.get("en") else set()
+        sp = {q_(x) for x in d.get("sp", ())}
+        t = "nainen" if sp & {"Q6581072", "Q1052281"} else "mies" if sp & {"Q6581097", "Q2449503"} else "henkilo"
+        nimi = next((sorted(d[k])[0] for k in ("fi", "mul", "en") if d.get(k)), None)
+        if not nimi:
+            continue
+        perus[q] = {"q": q, "n": nimi, "s": sl, "t": t, "uusi": True}
+        henkilot.append(q)
+        if "http://www.wikidata.org/entity/Q33" in d.get("m", ()):
+            suomalaiset.add(q)
+
     LAULAJA = alaluokat("Q177220", "Q2252262")
     NAYTTELIJA = alaluokat("Q33999")
     MUUSIKKO = AMMATIT | LAULAJA
@@ -155,6 +196,8 @@ def main():
     rivit = {}
     for q in musat:
         n, a, s, sp = tiedot[q]
+        if n in EI_MUUSIKKOJA:
+            continue
         o = L[q]["o"]
         d = D.get(q, {})
         t = {"suomi" if q in suomalaiset else "ulk"}
@@ -186,6 +229,10 @@ def main():
                 t.add("soolo")
         if set(d.get("P26", ())) & musat:
             t.add("puoliso")
+        if perus.get(q, {}).get("uusi"):
+            # sivuammattina musiikki (kirjailija, poliitikko...): suosio alas
+            if len(o & MUUSIKKO) / len(o) < 0.34:
+                s *= 0.2
         rivit[q] = {"n": n, "a": [x for x in a if maat.latina(x)], "s": round(s, 1), "t": sorted(t)}
 
     def lista(ehto):
@@ -196,6 +243,8 @@ def main():
             k = nrm(r["n"])
             if k not in out:
                 out[k] = dict(r)
+            else:
+                out[k]["t"] = sorted(set(out[k]["t"]) | set(r["t"]))
         return list(out.values())
 
     listat = {
@@ -246,6 +295,9 @@ def main():
     print("kirjoitettu", ULOS, {a: len(b) for a, b in listat.items()})
 
 
+# Wikidata antaa sivuammattina musiikin, mutta pelaaja ei pidä muusikkona.
+EI_MUUSIKKOJA = {"Benjamin Franklin", "Ursula K. Le Guin", "Imelda Marcos"}
+
 # Käsin korjattu suosio listoittain (mitä suomalainen keksii ensimmäisenä).
 KARKI = {
     "kuolleet": {
@@ -254,7 +306,7 @@ KARKI = {
         "Ozzy Osbourne": 180, "Vesa-Matti Loiri": 200, "Juice Leskinen": 190, "Irwin Goodman": 180,
         "Kari Tapio": 170, "Olavi Virta": 160, "Tapio Rautavaara": 140, "Rauli Badding Somerjoki": 130,
         "Kirka": 130, "Juha Vainio": 110, "Olli Lindholm": 120, "Topi Sorsakoski": 90, "Jean Sibelius": 90,
-        "Laila Kinnunen": 70, "Aki Sirkesalo": 70, "Pave Maijanen": 70, "Robin": 3, "Marilyn Monroe": 60,
+        "Gene Simmons": 90, "Laila Kinnunen": 70, "Aki Sirkesalo": 70, "Pave Maijanen": 70, "Robin": 3, "Marilyn Monroe": 60,
     },
     "idat": {
         "Paul McCartney": 300, "Mick Jagger": 270, "Elton John": 260, "Bob Dylan": 200, "Cher": 190,
@@ -273,7 +325,10 @@ KARKI = {
         "Phil Collins": 200, "Sting": 200, "Harry Styles": 220, "Beyoncé": 230, "Robbie Williams": 200,
         "Tarja Turunen": 160, "Ville Valo": 150, "Lauri Ylönen": 130, "Toni Wirtanen": 120,
         "Jonne Aaron": 90, "Olli Lindholm": 100, "Elvis Presley": 60, "Madonna": 100, "Britney Spears": 30,
-        "Katri Helena": 30, "Louis Armstrong": 40,
+        "Katri Helena": 30, "Louis Armstrong": 40, "Kurt Cobain": 260, "Mick Jagger": 280, "Bono": 220,
+        "Dave Grohl": 150, "James Hetfield": 100, "Martti Syrjä": 80, "Michael Monroe": 70,
+        "Marko Hietala": 60, "Gene Simmons": 90, "Axl Rose": 110, "Steven Tyler": 80, "Chris Martin": 110,
+        "Noel Gallagher": 50, "Ismo Alanko": 60, "Pate Mustajärvi": 80, "A. W. Yrjänä": 30, "Volodymyr Zelenskyi": 1,
     },
     "puolisot": {},
 }

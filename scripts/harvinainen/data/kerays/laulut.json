@@ -912,6 +912,16 @@
     ]
    },
    {
+    "n": "Reippahasti käypi askelet",
+    "a": [
+     "Reippahasti käypi askeleet"
+    ],
+    "s": 50.0,
+    "t": [
+     "suom"
+    ]
+   },
+   {
     "n": "Nyt syttyy valot tuhannet",
     "s": 44,
     "t": [
@@ -1028,13 +1038,6 @@
     ]
    },
    {
-    "n": "Merry Christmas",
-    "s": 34,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
     "n": "Joulun rauhaa",
     "s": 32,
     "t": [
@@ -1137,13 +1140,6 @@
     "s": 26,
     "t": [
      "suom"
-    ]
-   },
-   {
-    "n": "Christmas",
-    "s": 26,
-    "t": [
-     "ulk"
     ]
    },
    {
@@ -1379,20 +1375,6 @@
    },
    {
     "n": "Kauan sitten Beetlehem",
-    "s": 16,
-    "t": [
-     "suom"
-    ]
-   },
-   {
-    "n": "Reippahasti käypi askeleet",
-    "s": 16,
-    "t": [
-     "suom"
-    ]
-   },
-   {
-    "n": "Reippahasti käypi askelet",
     "s": 16,
     "t": [
      "suom"
@@ -1939,7 +1921,6 @@
     "n": "Personent hodie",
     "s": 5.9,
     "t": [
-     "suom",
      "ulk"
     ]
    },
@@ -9934,34 +9915,6 @@
     ]
    },
    {
-    "n": "Βυζαντινά",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Απόψε Χριστός γεννήθηκε",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Κάλαντα Χριστουγέννων",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Κάλαντα Πελοποννήσου",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
     "n": "Christoúgenna, Prōtoúgenna",
     "s": 0.8,
     "t": [
@@ -9969,21 +9922,7 @@
     ]
    },
    {
-    "n": "Κάλαντα Πρωτοχρονιάς",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
     "n": "Archimēniá ki archichroniá",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Των Φώτων",
     "s": 0.8,
     "t": [
      "ulk"
@@ -10851,69 +10790,6 @@
     ]
    },
    {
-    "n": "Бог предвічний народився",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Небо і земля нині торжествують",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Бог ся рождає",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Во Вифлиємі нині новина",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Добрий вечір тобі, пане господарю",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Нова радість стала",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Виді Бог, виді Сотворитель",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Днесь поюще",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
-    "n": "Щедрик",
-    "s": 0.8,
-    "t": [
-     "ulk"
-    ]
-   },
-   {
     "n": "Hang Bêlem",
     "s": 0.8,
     "t": [
@@ -10947,6 +10823,8414 @@
     "t": [
      "ulk"
     ]
+   }
+  ],
+  "laulut-lasten": [
+   {
+    "n": "Ukko Nooa",
+    "s": 1000.0
+   },
+   {
+    "n": "Jänis istui maassa",
+    "a": [
+     "Jänis istui maassa torkkuen"
+    ],
+    "s": 950.0
+   },
+   {
+    "n": "Hämä-hämä-häkki",
+    "a": [
+     "Hämä-hämähäkki",
+     "Incy Wincy Spider"
+    ],
+    "s": 940.0
+   },
+   {
+    "n": "Tuiki, tuiki tähtönen",
+    "a": [
+     "Tuiki tuiki",
+     "Twinkle Twinkle Little Star"
+    ],
+    "s": 900.0
+   },
+   {
+    "n": "Piippolan vaari",
+    "a": [
+     "Piippolan vaarin talo",
+     "Piippolan vaarin talonpito",
+     "Old MacDonald Had a Farm"
+    ],
+    "s": 880.0
+   },
+   {
+    "n": "Jaakko kulta",
+    "a": [
+     "Frère Jacques",
+     "Veli Jaakko"
+    ],
+    "s": 850.0
+   },
+   {
+    "n": "Pienet sammakot",
+    "a": [
+     "Små grodorna"
+    ],
+    "s": 750.0
+   },
+   {
+    "n": "Leijonan metsästys",
+    "a": [
+     "Leijonanmetsästys",
+     "Lähdetään leijonajahtiin"
+    ],
+    "s": 600.0
+   },
+   {
+    "n": "Mörri-Möykky",
+    "a": [
+     "Mörrimöykky"
+    ],
+    "s": 580.0
+   },
+   {
+    "n": "Jos sul lysti on",
+    "a": [
+     "Jos sulla lysti on",
+     "Jos sinulla on lysti olla"
+    ],
+    "s": 560.0
+   },
+   {
+    "n": "Peppi Pitkätossu",
+    "a": [
+     "Här kommer Pippi Långstrump"
+    ],
+    "s": 520.0
+   },
+   {
+    "n": "Pää, olkapää, peppu, polvet, varpaat",
+    "a": [
+     "Pää olkapää",
+     "Head, Shoulders, Knees and Toes"
+    ],
+    "s": 520.0
+   },
+   {
+    "n": "Baby Shark",
+    "s": 500.0
+   },
+   {
+    "n": "Bussilaulu",
+    "a": [
+     "Bussin pyörät pyörii",
+     "The Wheels on the Bus"
+    ],
+    "s": 480.0
+   },
+   {
+    "n": "Paljon onnea vaan",
+    "a": [
+     "Happy Birthday",
+     "Happy Birthday to You"
+    ],
+    "s": 450.0
+   },
+   {
+    "n": "Popsi popsi porkkanaa",
+    "a": [
+     "Porkkanalaulu"
+    ],
+    "s": 420.0
+   },
+   {
+    "n": "Tonttujen jouluyö",
+    "a": [
+     "Soihdut sammuu"
+    ],
+    "s": 400.0
+   },
+   {
+    "n": "Oravan pesä",
+    "s": 400.0
+   },
+   {
+    "n": "Sininen uni",
+    "s": 390.0
+   },
+   {
+    "n": "Tuu tuu tupakkarulla",
+    "s": 380.0
+   },
+   {
+    "n": "Sairas karhunpoika",
+    "s": 370.0
+   },
+   {
+    "n": "Jänöjussin mäenlasku",
+    "s": 360.0
+   },
+   {
+    "n": "Piiri pieni pyörii",
+    "s": 360.0
+   },
+   {
+    "n": "Aa, aa Allin lasta",
+    "a": [
+     "Aa allin lasta"
+    ],
+    "s": 350.0
+   },
+   {
+    "n": "Ihahaa",
+    "a": [
+     "Ihhahhaa"
+    ],
+    "s": 340.0
+   },
+   {
+    "n": "Satu meni saunaan",
+    "s": 340.0
+   },
+   {
+    "n": "Lennä lennä leppäkerttu",
+    "a": [
+     "Leppäkerttu"
+    ],
+    "s": 330.0
+   },
+   {
+    "n": "Nukkumatti",
+    "s": 320.0
+   },
+   {
+    "n": "Körö körö kirkkoon",
+    "s": 300.0
+   },
+   {
+    "n": "Täti Monika",
+    "s": 300.0
+   },
+   {
+    "n": "Elefanttimarssi",
+    "a": [
+     "Yksi pieni elefantti"
+    ],
+    "s": 300.0
+   },
+   {
+    "n": "Saku sammakko",
+    "s": 260.0
+   },
+   {
+    "n": "Bää bää karitsa",
+    "a": [
+     "Bää, bää, valkea lammas",
+     "Baa Baa Black Sheep"
+    ],
+    "s": 260.0
+   },
+   {
+    "n": "Päivänsäde ja menninkäinen",
+    "s": 260.0
+   },
+   {
+    "n": "Harakka huttua keittää",
+    "a": [
+     "Harakka huttua keittää hännällänsä hämmentää"
+    ],
+    "s": 250.0
+   },
+   {
+    "n": "Pii, pii pikkuinen lintu",
+    "s": 250.0
+   },
+   {
+    "n": "Maijan karitsa",
+    "a": [
+     "Maijall' oli karitsa",
+     "Mary Had a Little Lamb"
+    ],
+    "s": 250.0
+   },
+   {
+    "n": "Mikkihiiri merihädässä",
+    "a": [
+     "Mikki-Hiiri merihädässä"
+    ],
+    "s": 240.0
+   },
+   {
+    "n": "Teddykarhujen huviretki",
+    "a": [
+     "Nallekarhujen huviretki"
+    ],
+    "s": 230.0
+   },
+   {
+    "n": "Vaarilla on saari",
+    "s": 220.0
+   },
+   {
+    "n": "Känkkäränkkä",
+    "s": 210.0
+   },
+   {
+    "n": "Nalle Puh",
+    "s": 200.0
+   },
+   {
+    "n": "Suojelusenkeli",
+    "s": 200.0
+   },
+   {
+    "n": "Intiaanin sotahuuto",
+    "s": 126
+   },
+   {
+    "n": "Ti-Ti Nalle",
+    "s": 120.0
+   },
+   {
+    "n": "Minä soitan harmonikkaa",
+    "s": 112
+   },
+   {
+    "n": "Raparperin alla",
+    "s": 112
+   },
+   {
+    "n": "Mörkö se lähti piiriin",
+    "s": 112
+   },
+   {
+    "n": "Kotini",
+    "s": 98
+   },
+   {
+    "n": "Huugi-guugi",
+    "s": 98
+   },
+   {
+    "n": "Pieni ankanpoikanen",
+    "s": 98
+   },
+   {
+    "n": "Lasten liikennelaulu",
+    "s": 98
+   },
+   {
+    "n": "Hyljätty nukke",
+    "s": 84
+   },
+   {
+    "n": "Telefooni Afrikassa",
+    "s": 84
+   },
+   {
+    "n": "Mirri sairastaa",
+    "s": 84
+   },
+   {
+    "n": "Putte-possun nimipäivät",
+    "s": 84
+   },
+   {
+    "n": "Polkupyörä",
+    "s": 84
+   },
+   {
+    "n": "Tao Tao",
+    "s": 84
+   },
+   {
+    "n": "Ihme ja kumma",
+    "s": 84
+   },
+   {
+    "n": "Liisa Ihmemaassa",
+    "s": 84
+   },
+   {
+    "n": "Neljä kissanpoikaa",
+    "s": 84
+   },
+   {
+    "n": "Lörpötys",
+    "s": 84
+   },
+   {
+    "n": "Tässä tulee Rölli",
+    "s": 84
+   },
+   {
+    "n": "Käy Muumilaaksoon",
+    "s": 84
+   },
+   {
+    "n": "Mustan kissan tango",
+    "a": [
+     "Kuroneko no Tango"
+    ],
+    "s": 84
+   },
+   {
+    "n": "Herra Huu",
+    "s": 70
+   },
+   {
+    "n": "Peipon pesä",
+    "s": 70
+   },
+   {
+    "n": "Pikku Lauri",
+    "s": 70
+   },
+   {
+    "n": "Lounatuulen laulu",
+    "s": 70
+   },
+   {
+    "n": "Unihiekkaa",
+    "s": 70
+   },
+   {
+    "n": "Magdaleena",
+    "s": 70
+   },
+   {
+    "n": "Etkö ymmärrä",
+    "s": 70
+   },
+   {
+    "n": "Peukaloisen retket",
+    "s": 70
+   },
+   {
+    "n": "Lähdetään Korkeasaareen",
+    "s": 70
+   },
+   {
+    "n": "Aja hiljaa isi",
+    "s": 70
+   },
+   {
+    "n": "Tiku ja Taku",
+    "s": 70
+   },
+   {
+    "n": "Hottentottilaulu",
+    "s": 70
+   },
+   {
+    "n": "Bonzo pieni leikkihauva",
+    "s": 70
+   },
+   {
+    "n": "Ollin marjamatka",
+    "s": 70
+   },
+   {
+    "n": "Hopoti hoi",
+    "s": 70
+   },
+   {
+    "n": "Sutsisatsi",
+    "s": 70
+   },
+   {
+    "n": "Hei muumit",
+    "s": 70
+   },
+   {
+    "n": "Opettaja ja lapset kaupungissa",
+    "s": 56
+   },
+   {
+    "n": "Kumipallo",
+    "s": 56
+   },
+   {
+    "n": "Roomeo ja Juulia",
+    "s": 56
+   },
+   {
+    "n": "Valtava jänis",
+    "s": 56
+   },
+   {
+    "n": "Vieterihiiri",
+    "s": 56
+   },
+   {
+    "n": "Intiaanien laulu",
+    "s": 56
+   },
+   {
+    "n": "Tuku, tuku lampaitani",
+    "s": 56
+   },
+   {
+    "n": "Autorämärokki",
+    "s": 56
+   },
+   {
+    "n": "Helikopteri",
+    "s": 56
+   },
+   {
+    "n": "Kenkärokki",
+    "s": 56
+   },
+   {
+    "n": "Kapteeni Koukku",
+    "s": 56
+   },
+   {
+    "n": "Batman",
+    "s": 56
+   },
+   {
+    "n": "Puruluurock",
+    "s": 56
+   },
+   {
+    "n": "Leikkilaulu",
+    "s": 56
+   },
+   {
+    "n": "Peppi-karhun aamutossut",
+    "s": 56
+   },
+   {
+    "n": "Rati riti ralla",
+    "s": 56
+   },
+   {
+    "n": "Ajomatka",
+    "s": 56
+   },
+   {
+    "n": "Rosvolaulu",
+    "s": 56
+   },
+   {
+    "n": "Pikkuoravien kuuraketti",
+    "s": 56
+   },
+   {
+    "n": "Lohikäärme Puff",
+    "s": 56
+   },
+   {
+    "n": "Joulu on taas",
+    "s": 56
+   },
+   {
+    "n": "Joulupuu on rakennettu",
+    "s": 56
+   },
+   {
+    "n": "Pukki ovella kolkuttaa",
+    "s": 56
+   },
+   {
+    "n": "Honky Tonk",
+    "s": 56
+   },
+   {
+    "n": "Hänkki-pänkki",
+    "s": 56
+   },
+   {
+    "n": "Leipuri Hiiva",
+    "s": 56
+   },
+   {
+    "n": "Hyttys-Hubert",
+    "s": 56
+   },
+   {
+    "n": "Kanalomamatka",
+    "s": 42
+   },
+   {
+    "n": "Mamma Miau",
+    "s": 42
+   },
+   {
+    "n": "On sika kunnossa",
+    "s": 42
+   },
+   {
+    "n": "Auto synnyttää",
+    "s": 42
+   },
+   {
+    "n": "Jänikset maailmankartalle",
+    "s": 42
+   },
+   {
+    "n": "Autiotalon lapset",
+    "s": 42
+   },
+   {
+    "n": "Kuka koskaan uskoo satuja?",
+    "s": 42
+   },
+   {
+    "n": "Pässinpää",
+    "s": 42
+   },
+   {
+    "n": "Kapteeni katsoi horisonttihin",
+    "s": 42
+   },
+   {
+    "n": "Mummon kanat",
+    "s": 42
+   },
+   {
+    "n": "Pieni Nokikolari",
+    "s": 42
+   },
+   {
+    "n": "Mä olen niin pienoinen",
+    "s": 42
+   },
+   {
+    "n": "Jummi jammi",
+    "s": 42
+   },
+   {
+    "n": "Pikku maalari",
+    "s": 42
+   },
+   {
+    "n": "Lapinäidin Kehtolaulu",
+    "s": 42
+   },
+   {
+    "n": "Maija Mehiläinen",
+    "s": 42
+   },
+   {
+    "n": "Siili menee lypsylle",
+    "s": 42
+   },
+   {
+    "n": "Mörri-Möykky tanssii",
+    "s": 42
+   },
+   {
+    "n": "Pieni nokipoika",
+    "s": 42
+   },
+   {
+    "n": "Saunavihdat",
+    "s": 42
+   },
+   {
+    "n": "Kimmon puuhevonen",
+    "s": 42
+   },
+   {
+    "n": "Nallen syntymäpäivä",
+    "s": 42
+   },
+   {
+    "n": "Matkalaulu",
+    "s": 42
+   },
+   {
+    "n": "Putte possun nimipäivä",
+    "s": 42
+   },
+   {
+    "n": "Inke tinke minki",
+    "s": 42
+   },
+   {
+    "n": "Pöllörock",
+    "s": 42
+   },
+   {
+    "n": "Pikkulintu riemuissaan",
+    "s": 42
+   },
+   {
+    "n": "Pieni metsälintu",
+    "s": 42
+   },
+   {
+    "n": "Petteri Punakuono",
+    "s": 42
+   },
+   {
+    "n": "Tonttu Torvinen",
+    "s": 42
+   },
+   {
+    "n": "Nytpä tahdon olla ma",
+    "s": 42
+   },
+   {
+    "n": "Pikku Inkerin laulu tilhelle",
+    "s": 42
+   },
+   {
+    "n": "Mikkihiiri ja susihukka",
+    "s": 42
+   },
+   {
+    "n": "Lockenlollia",
+    "s": 42
+   },
+   {
+    "n": "Ei hassumpaa",
+    "s": 42
+   },
+   {
+    "n": "Katso, kenguru loikkaa",
+    "s": 42
+   },
+   {
+    "n": "Kissankulman kauhu Eemeli",
+    "s": 42
+   },
+   {
+    "n": "Ystävyys",
+    "s": 42
+   },
+   {
+    "n": "Pii-paa autot",
+    "s": 42
+   },
+   {
+    "n": "Hauva ikkunassa",
+    "s": 42
+   },
+   {
+    "n": "Viisi pientä ankkaa",
+    "s": 42
+   },
+   {
+    "n": "Kolme varista",
+    "s": 42
+   },
+   {
+    "n": "Keinustuoli",
+    "s": 42
+   },
+   {
+    "n": "Sambalele",
+    "s": 42
+   },
+   {
+    "n": "Dino",
+    "s": 42
+   },
+   {
+    "n": "Tonttuparaati",
+    "s": 42
+   },
+   {
+    "n": "Reippahasti käypi askeleet",
+    "s": 42
+   },
+   {
+    "n": "Pupurock",
+    "s": 42
+   },
+   {
+    "n": "Sätkyukko",
+    "s": 42
+   },
+   {
+    "n": "Apinaorkesteri",
+    "s": 42
+   },
+   {
+    "n": "Kilisee, kilisee kulkunen",
+    "s": 42
+   },
+   {
+    "n": "Sinivuorten yö",
+    "s": 42
+   },
+   {
+    "n": "Tonttupolkka",
+    "s": 42
+   },
+   {
+    "n": "Pumppulaulu",
+    "s": 42
+   },
+   {
+    "n": "Pienen pieni veturi",
+    "s": 42
+   },
+   {
+    "n": "Jouluaatto on nyt herttainen",
+    "s": 42
+   },
+   {
+    "n": "Kas metsämökin ikkuna",
+    "s": 42
+   },
+   {
+    "n": "Unilaulu",
+    "s": 42
+   },
+   {
+    "n": "Arvokkain leluni",
+    "s": 42
+   },
+   {
+    "n": "Kalaparven unelma",
+    "s": 42
+   },
+   {
+    "n": "Lähdetään retkelle pilven päälle",
+    "s": 42
+   },
+   {
+    "n": "Pieni sydän",
+    "s": 42
+   },
+   {
+    "n": "Revontulet",
+    "s": 42
+   },
+   {
+    "n": "Valoa ikkunassa",
+    "s": 42
+   },
+   {
+    "n": "Yön värit",
+    "s": 42
+   },
+   {
+    "n": "Luolanalle",
+    "s": 42
+   },
+   {
+    "n": "Ti-Ti Nallen eka koulupäivä",
+    "s": 42
+   },
+   {
+    "n": "Markan Possu",
+    "s": 28
+   },
+   {
+    "n": "Kamelilaulu",
+    "s": 28
+   },
+   {
+    "n": "Kookospähkinä",
+    "s": 28
+   },
+   {
+    "n": "Poliisi ja rosvo",
+    "s": 28
+   },
+   {
+    "n": "Limonaatia",
+    "s": 28
+   },
+   {
+    "n": "Laiva merelle ryntää",
+    "s": 28
+   },
+   {
+    "n": "Krokotiili",
+    "s": 28
+   },
+   {
+    "n": "Taikanappi",
+    "s": 28
+   },
+   {
+    "n": "Äidin vika",
+    "s": 28
+   },
+   {
+    "n": "Vuorenpeikon apulaiset",
+    "s": 28
+   },
+   {
+    "n": "Takapenkin räpätys",
+    "s": 28
+   },
+   {
+    "n": "Poppaloora",
+    "s": 28
+   },
+   {
+    "n": "Karkkipäivä",
+    "s": 28
+   },
+   {
+    "n": "Paimenpoika",
+    "s": 28
+   },
+   {
+    "n": "Kissanpoikien saunamatka",
+    "s": 28
+   },
+   {
+    "n": "Mökin laittaja",
+    "s": 28
+   },
+   {
+    "n": "Pienelle pajulle",
+    "s": 28
+   },
+   {
+    "n": "Varis",
+    "s": 28
+   },
+   {
+    "n": "Pikku Prinssi Päivänpaiste",
+    "s": 28
+   },
+   {
+    "n": "Äidin porsaat",
+    "s": 28
+   },
+   {
+    "n": "Lentävä mies",
+    "s": 28
+   },
+   {
+    "n": "Jänis istui maassa Suomessa",
+    "s": 28
+   },
+   {
+    "n": "Savusauna-Rock",
+    "s": 28
+   },
+   {
+    "n": "Kulkuneuvoja",
+    "s": 28
+   },
+   {
+    "n": "Rouva Hulda huoleton",
+    "s": 28
+   },
+   {
+    "n": "Pikku posteljooni",
+    "s": 28
+   },
+   {
+    "n": "Pitkätukkarockpoppoo",
+    "s": 28
+   },
+   {
+    "n": "Kulkukauppias",
+    "s": 28
+   },
+   {
+    "n": "Katinka",
+    "s": 28
+   },
+   {
+    "n": "Mikki-Hiiri Ja Vuorenpeikko",
+    "s": 28
+   },
+   {
+    "n": "Äidin Sydän",
+    "s": 28
+   },
+   {
+    "n": "Kolme Pientä Porsasta",
+    "s": 28
+   },
+   {
+    "n": "Levon Hetki Nyt Lyö",
+    "s": 28
+   },
+   {
+    "n": "Leikkisät koiranpennut",
+    "s": 28
+   },
+   {
+    "n": "Kissa kehrääväinen",
+    "s": 28
+   },
+   {
+    "n": "Metsähiirten leikki",
+    "s": 28
+   },
+   {
+    "n": "Varikset",
+    "s": 28
+   },
+   {
+    "n": "Olen pikku urheilija",
+    "s": 28
+   },
+   {
+    "n": "Nukke Nieminen",
+    "s": 28
+   },
+   {
+    "n": "Kissankulman kauhu",
+    "s": 28
+   },
+   {
+    "n": "Mikkihiiri ja vuorenpeikko",
+    "s": 28
+   },
+   {
+    "n": "Lumiukko",
+    "s": 28
+   },
+   {
+    "n": "Jöröjukkarock",
+    "s": 28
+   },
+   {
+    "n": "Porsaita äidin",
+    "s": 28
+   },
+   {
+    "n": "Nisse-polkka",
+    "s": 28
+   },
+   {
+    "n": "Jouluyö, juhlayö",
+    "s": 28
+   },
+   {
+    "n": "Mä kuljen metsätiellä",
+    "s": 28
+   },
+   {
+    "n": "Suurin arvoitus",
+    "s": 28
+   },
+   {
+    "n": "Leikin vuoro",
+    "s": 28
+   },
+   {
+    "n": "Kuukaudet",
+    "s": 28
+   },
+   {
+    "n": "Nasulassa",
+    "s": 28
+   },
+   {
+    "n": "Jo Mie Viikon",
+    "s": 28
+   },
+   {
+    "n": "Auringon Lapset",
+    "s": 28
+   },
+   {
+    "n": "Muumimaailmabluussi",
+    "s": 28
+   },
+   {
+    "n": "Iltalaulu",
+    "s": 28
+   },
+   {
+    "n": "Koiramuonablues",
+    "s": 28
+   },
+   {
+    "n": "Pekka-naakka",
+    "s": 28
+   },
+   {
+    "n": "Suutarin emännän kehtolaulu",
+    "s": 28
+   },
+   {
+    "n": "Peppi Pitkätossun jäähyväislaulu",
+    "s": 28
+   },
+   {
+    "n": "Soo-soo-sormet",
+    "s": 28
+   },
+   {
+    "n": "Omituisten otusten kerho",
+    "s": 28
+   },
+   {
+    "n": "Telefoni Afrikassa",
+    "s": 28
+   },
+   {
+    "n": "Kippari‐Kalle",
+    "s": 28
+   },
+   {
+    "n": "Siili ja mansikat",
+    "s": 28
+   },
+   {
+    "n": "Suutarinemännän kehtolaulu",
+    "s": 28
+   },
+   {
+    "n": "Vanha kissa",
+    "s": 28
+   },
+   {
+    "n": "Kolme pientä hiirtä",
+    "s": 28
+   },
+   {
+    "n": "Atsipoppaa",
+    "s": 28
+   },
+   {
+    "n": "Minttu sekä Ville",
+    "s": 28
+   },
+   {
+    "n": "Tillin tallin",
+    "s": 28
+   },
+   {
+    "n": "Apina ja gorilla",
+    "s": 28
+   },
+   {
+    "n": "Muumitanssi",
+    "s": 28
+   },
+   {
+    "n": "Muumipappa",
+    "s": 28
+   },
+   {
+    "n": "Pikku Myy soittaa",
+    "s": 28
+   },
+   {
+    "n": "Joulumaa",
+    "s": 28
+   },
+   {
+    "n": "Varpunen jouluaamuna",
+    "s": 28
+   },
+   {
+    "n": "Sadetanssi",
+    "s": 28
+   },
+   {
+    "n": "Chim chim cheree",
+    "s": 28
+   },
+   {
+    "n": "Hirsilaulu",
+    "s": 28
+   },
+   {
+    "n": "Pingviinitanssi",
+    "s": 28
+   },
+   {
+    "n": "Tuuti tuuti",
+    "s": 28
+   },
+   {
+    "n": "Äideistä parhain",
+    "s": 28
+   },
+   {
+    "n": "Värilaulu",
+    "s": 28
+   },
+   {
+    "n": "Tiitiäisen tuutulaulu",
+    "s": 28
+   },
+   {
+    "n": "Pieni kissanpoikanen",
+    "s": 28
+   },
+   {
+    "n": "Kimmeltävä tähtönen",
+    "s": 28
+   },
+   {
+    "n": "No, onkos tullut kesä",
+    "s": 28
+   },
+   {
+    "n": "Pieni rumpali",
+    "s": 28
+   },
+   {
+    "n": "Joulupukki",
+    "s": 28
+   },
+   {
+    "n": "Hyvää yötä",
+    "s": 28
+   },
+   {
+    "n": "Tohtori Sykerö",
+    "s": 28
+   },
+   {
+    "n": "Muskettikoirat",
+    "s": 28
+   },
+   {
+    "n": "Ville ja Valle",
+    "s": 28
+   },
+   {
+    "n": "Leijonan häntä",
+    "s": 28
+   },
+   {
+    "n": "Matilda gorilla",
+    "s": 28
+   },
+   {
+    "n": "Merirosvolaulu",
+    "s": 28
+   },
+   {
+    "n": "Juokse porosein",
+    "s": 28
+   },
+   {
+    "n": "Juhla on verraton",
+    "s": 28
+   },
+   {
+    "n": "Joulukirkkoon",
+    "s": 28
+   },
+   {
+    "n": "Heinillä härkien",
+    "s": 28
+   },
+   {
+    "n": "Marian poikalapsi",
+    "s": 28
+   },
+   {
+    "n": "Valaskala",
+    "s": 28
+   },
+   {
+    "n": "Aistit",
+    "s": 28
+   },
+   {
+    "n": "Jumppalaulu",
+    "s": 28
+   },
+   {
+    "n": "Oli synkkä yö",
+    "s": 28
+   },
+   {
+    "n": "Viisi vauhtiveikkoa",
+    "s": 28
+   },
+   {
+    "n": "Robotti-rock",
+    "s": 28
+   },
+   {
+    "n": "Leikimme ja loikimme",
+    "s": 28
+   },
+   {
+    "n": "Me merirosvot",
+    "s": 28
+   },
+   {
+    "n": "Kurki",
+    "s": 28
+   },
+   {
+    "n": "Hippulat vinkumaan",
+    "s": 28
+   },
+   {
+    "n": "Kapteeni käskee",
+    "s": 28
+   },
+   {
+    "n": "Viisi ilmapalloa",
+    "s": 28
+   },
+   {
+    "n": "Peukku tahtoo tanssia",
+    "s": 28
+   },
+   {
+    "n": "Autopesula",
+    "s": 28
+   },
+   {
+    "n": "Maja",
+    "s": 28
+   },
+   {
+    "n": "Lilli",
+    "s": 28
+   },
+   {
+    "n": "Autot vanhanaikaiset",
+    "s": 28
+   },
+   {
+    "n": "Täilaulu",
+    "s": 28
+   },
+   {
+    "n": "Huimapäät",
+    "s": 28
+   },
+   {
+    "n": "Yxi",
+    "s": 28
+   },
+   {
+    "n": "Tonttu ja pikku-peikko",
+    "s": 28
+   },
+   {
+    "n": "Vanha vieteriukko",
+    "s": 28
+   },
+   {
+    "n": "Vauvahai",
+    "s": 28
+   },
+   {
+    "n": "Yläpeti, alapeti",
+    "s": 28
+   },
+   {
+    "n": "Onpas heviä",
+    "s": 28
+   },
+   {
+    "n": "Heijastin",
+    "s": 28
+   },
+   {
+    "n": "Bamalama-luuta",
+    "s": 28
+   },
+   {
+    "n": "Pyykki-laulu",
+    "s": 28
+   },
+   {
+    "n": "Sami ja Timppa",
+    "s": 28
+   },
+   {
+    "n": "Taikurin hattu",
+    "s": 28
+   },
+   {
+    "n": "Linnan juhlat",
+    "s": 28
+   },
+   {
+    "n": "Marsilaiset",
+    "s": 28
+   },
+   {
+    "n": "Lämpömittari",
+    "s": 28
+   },
+   {
+    "n": "Ompelukone",
+    "s": 28
+   },
+   {
+    "n": "Missä on peukalo",
+    "s": 28
+   },
+   {
+    "n": "Bingo",
+    "s": 28
+   },
+   {
+    "n": "Pikkuiset kultakalat",
+    "s": 28
+   },
+   {
+    "n": "Hälytysajoneuvot",
+    "s": 28
+   },
+   {
+    "n": "Nyt on aika",
+    "s": 28
+   },
+   {
+    "n": "Izakazoomba",
+    "s": 28
+   },
+   {
+    "n": "Humppeli Romppeli",
+    "s": 28
+   },
+   {
+    "n": "Oli kerran",
+    "s": 28
+   },
+   {
+    "n": "Kissanminttupolkka",
+    "s": 28
+   },
+   {
+    "n": "Kun suureksi kasvan",
+    "s": 28
+   },
+   {
+    "n": "Laivarotta",
+    "s": 28
+   },
+   {
+    "n": "Simo sammakko",
+    "s": 28
+   },
+   {
+    "n": "Herkkujuhlat",
+    "s": 28
+   },
+   {
+    "n": "Krokotiili Herbertti",
+    "s": 28
+   },
+   {
+    "n": "Pikkunoitien Iltalaulu",
+    "s": 28
+   },
+   {
+    "n": "Lattiapomppulaulu",
+    "s": 28
+   },
+   {
+    "n": "Liikennemerkkilaulu",
+    "s": 28
+   },
+   {
+    "n": "Torsti torakka",
+    "s": 28
+   },
+   {
+    "n": "Sä oot siinä",
+    "s": 28
+   },
+   {
+    "n": "Kesäillan häävalssi",
+    "s": 28
+   },
+   {
+    "n": "Uu-aa-ti-ti-taa",
+    "s": 28
+   },
+   {
+    "n": "Onkalon kaiku",
+    "s": 28
+   },
+   {
+    "n": "Vauhtia tassuihin",
+    "s": 28
+   },
+   {
+    "n": "Ethän mee",
+    "s": 28
+   },
+   {
+    "n": "On luonto hiljaa",
+    "s": 28
+   },
+   {
+    "n": "Autolla ajetaan varovasti",
+    "s": 28
+   },
+   {
+    "n": "Kirppu",
+    "s": 28
+   },
+   {
+    "n": "Takkavalkea",
+    "s": 28
+   },
+   {
+    "n": "Saunamatka",
+    "s": 28
+   },
+   {
+    "n": "Unimaa",
+    "s": 28
+   },
+   {
+    "n": "Rytmihyppelyt",
+    "s": 28
+   },
+   {
+    "n": "Untenmaiden sävelmä",
+    "s": 28
+   },
+   {
+    "n": "Siivota, siivota",
+    "s": 28
+   },
+   {
+    "n": "Ulappaa päin näin räpylöin",
+    "s": 28
+   },
+   {
+    "n": "Yöllinen seikkailu",
+    "s": 28
+   },
+   {
+    "n": "Otathan mut syliin",
+    "s": 28
+   },
+   {
+    "n": "Pidä itsestäsi huolta nalle",
+    "s": 28
+   },
+   {
+    "n": "Kiitos isä ja äiti",
+    "s": 28
+   },
+   {
+    "n": "Pilviharso",
+    "s": 28
+   },
+   {
+    "n": "Auringonvalo",
+    "s": 28
+   },
+   {
+    "n": "Viidakon varjot",
+    "s": 28
+   },
+   {
+    "n": "Päänkääntö-rock",
+    "s": 28
+   },
+   {
+    "n": "Reilu kaveri",
+    "s": 28
+   },
+   {
+    "n": "Hau-mau-muu-kukkuu",
+    "s": 28
+   },
+   {
+    "n": "Opetellaan pukemaan",
+    "s": 28
+   },
+   {
+    "n": "Nappinapa",
+    "s": 28
+   },
+   {
+    "n": "Ota kiinni",
+    "s": 28
+   },
+   {
+    "n": "Lumilautaillaan",
+    "s": 28
+   },
+   {
+    "n": "Kun aurinko kyllästyy nukkumaan",
+    "s": 28
+   },
+   {
+    "n": "Jalka eteen, jalka taakse",
+    "s": 28
+   },
+   {
+    "n": "Ti-Ti Nallen ratsastus",
+    "s": 28
+   },
+   {
+    "n": "Tunturin tuulet",
+    "s": 28
+   },
+   {
+    "n": "Neljän tuulen tie",
+    "s": 28
+   },
+   {
+    "n": "Rumpurei",
+    "s": 28
+   },
+   {
+    "n": "Lo-lo-lomalle",
+    "s": 28
+   },
+   {
+    "n": "Niittyreggae",
+    "s": 28
+   },
+   {
+    "n": "1-2-3-4-5-6",
+    "s": 28
+   },
+   {
+    "n": "Huopatossut tanssittaa",
+    "s": 28
+   },
+   {
+    "n": "Ti-Ti Nallen valssi",
+    "s": 28
+   },
+   {
+    "n": "Hoo-hoo-ho",
+    "s": 28
+   },
+   {
+    "n": "Paras ystävä",
+    "s": 28
+   },
+   {
+    "n": "Nallereggae huumaa",
+    "s": 28
+   },
+   {
+    "n": "Linnan ritarit",
+    "s": 28
+   },
+   {
+    "n": "London Bridge is Falling Down",
+    "s": 7.7
+   },
+   {
+    "n": "Brahmsin kehtolaulu",
+    "a": [
+     "Wiegenlied, Op. 49, No. 4"
+    ],
+    "s": 6.8
+   },
+   {
+    "n": "Au clair de la lune",
+    "s": 6.2
+   },
+   {
+    "n": "Good Night",
+    "s": 5.3
+   },
+   {
+    "n": "Sur le pont d'Avignon",
+    "s": 4.7
+   },
+   {
+    "n": "El cant dels ocells",
+    "s": 4.4
+   },
+   {
+    "n": "Berceuse",
+    "s": 4.1
+   },
+   {
+    "n": "A Ram Sam Sam",
+    "s": 3.8
+   },
+   {
+    "n": "Soft Kitty",
+    "s": 3.8
+   },
+   {
+    "n": "Little Bo-Peep",
+    "s": 3.5
+   },
+   {
+    "n": "Ring Around the Rosie",
+    "s": 3.5
+   },
+   {
+    "n": "Suo Gân",
+    "s": 3.5
+   },
+   {
+    "n": "Row, Row, Row Your Boat",
+    "s": 3.5
+   },
+   {
+    "n": "Hotaru no Hikari",
+    "s": 3.5
+   },
+   {
+    "n": "Ah! vous dirais-je, Maman",
+    "s": 3.5
+   },
+   {
+    "n": "Il Pulcino Pio",
+    "s": 3.2
+   },
+   {
+    "n": "Jack and Jill",
+    "s": 3.2
+   },
+   {
+    "n": "Johny Johny Yes Papa",
+    "s": 3.2
+   },
+   {
+    "n": "Chanson de l'Oignon",
+    "s": 3.2
+   },
+   {
+    "n": "Schlafe, mein Prinzchen, schlaf ein",
+    "s": 3.2
+   },
+   {
+    "n": "There was an Old Woman Who Lived in a Shoe",
+    "s": 3.2
+   },
+   {
+    "n": "Under stjernerne på himlen",
+    "s": 3.2
+   },
+   {
+    "n": "Minä, Nalle Ja Kuu",
+    "s": 3
+   },
+   {
+    "n": "Pekka Töpöhäntä",
+    "s": 3
+   },
+   {
+    "n": "Meidän Uusi Vauva",
+    "s": 3
+   },
+   {
+    "n": "Ankkapäällikkö Annaliisa",
+    "s": 3
+   },
+   {
+    "n": "Hyllyt Täynnä Aarteita",
+    "s": 3
+   },
+   {
+    "n": "Mennään Hiljaa",
+    "s": 3
+   },
+   {
+    "n": "Pyykkipäivä",
+    "s": 3
+   },
+   {
+    "n": "Nikkolopa Kaniini",
+    "s": 3
+   },
+   {
+    "n": "Vaarinvaari",
+    "s": 3
+   },
+   {
+    "n": "Vielä Rumpu Soi Tansaniassa",
+    "s": 3
+   },
+   {
+    "n": "Mistä on hyvät räppärit tehty?",
+    "s": 3
+   },
+   {
+    "n": "Tee-se-itse-mies",
+    "s": 3
+   },
+   {
+    "n": "Päivä taksi",
+    "s": 3
+   },
+   {
+    "n": "Pillipiipari",
+    "s": 3
+   },
+   {
+    "n": "Ei toivottu lastenlaulu",
+    "s": 3
+   },
+   {
+    "n": "Digattava",
+    "s": 3
+   },
+   {
+    "n": "Olipa kerran artisti",
+    "s": 3
+   },
+   {
+    "n": "Häkkilintu",
+    "s": 3
+   },
+   {
+    "n": "Mittasuhde maailma",
+    "s": 3
+   },
+   {
+    "n": "Kuka mitä hä?",
+    "s": 3
+   },
+   {
+    "n": "Ammatinvalinta",
+    "s": 3
+   },
+   {
+    "n": "Lastenvaunuja",
+    "s": 3
+   },
+   {
+    "n": "Kurkista",
+    "s": 3
+   },
+   {
+    "n": "Iloinen",
+    "s": 3
+   },
+   {
+    "n": "Eläimellinen jatsilaulu",
+    "s": 3
+   },
+   {
+    "n": "Jäniksenä junassa",
+    "s": 3
+   },
+   {
+    "n": "Vesi ja hana",
+    "s": 3
+   },
+   {
+    "n": "Rullaati rullalauta",
+    "s": 3
+   },
+   {
+    "n": "Minen mee uimaan",
+    "s": 3
+   },
+   {
+    "n": "Amaldiina ja mies-mies",
+    "s": 3
+   },
+   {
+    "n": "Epistä ja asiaa",
+    "s": 3
+   },
+   {
+    "n": "Isi Kasvattaa",
+    "s": 3
+   },
+   {
+    "n": "Valkoista sekä mustaa",
+    "s": 3
+   },
+   {
+    "n": "Känkkäränkkä aamiaispöydässä",
+    "s": 3
+   },
+   {
+    "n": "Poika, jolla oli maailman suurin ääni",
+    "s": 3
+   },
+   {
+    "n": "Laulava koira",
+    "s": 3
+   },
+   {
+    "n": "Kolmen markan hevoinen",
+    "s": 3
+   },
+   {
+    "n": "La bamba",
+    "s": 3
+   },
+   {
+    "n": "Känkkäränkän salaisuus",
+    "s": 3
+   },
+   {
+    "n": "Kiva kun se on mukavaa",
+    "s": 3
+   },
+   {
+    "n": "Naurunappula",
+    "s": 3
+   },
+   {
+    "n": "Höpö höpö",
+    "s": 3
+   },
+   {
+    "n": "Nakke Nakuttaja",
+    "s": 3
+   },
+   {
+    "n": "Eläinten olympialaiset",
+    "s": 3
+   },
+   {
+    "n": "Hassu joulupukki",
+    "s": 3
+   },
+   {
+    "n": "Laululihakset",
+    "s": 3
+   },
+   {
+    "n": "Ohoh",
+    "s": 3
+   },
+   {
+    "n": "Kiva kun on mukavaa",
+    "s": 3
+   },
+   {
+    "n": "Taitaa tulla kesä",
+    "s": 3
+   },
+   {
+    "n": "Totta valheen kautta",
+    "s": 3
+   },
+   {
+    "n": "Raitiovaunu",
+    "s": 3
+   },
+   {
+    "n": "Olen eläimellinen",
+    "s": 3
+   },
+   {
+    "n": "Jo nouskaa, lapsikullat",
+    "s": 3
+   },
+   {
+    "n": "Perhosleikki",
+    "s": 3
+   },
+   {
+    "n": "Pajalaulu",
+    "s": 3
+   },
+   {
+    "n": "Mä olen paimenpoikanen",
+    "s": 3
+   },
+   {
+    "n": "Talvilaulu",
+    "s": 3
+   },
+   {
+    "n": "Kevättalven tarina",
+    "s": 3
+   },
+   {
+    "n": "Seuraa johtajaa",
+    "s": 3
+   },
+   {
+    "n": "Olla huoleton",
+    "s": 3
+   },
+   {
+    "n": "Jänis",
+    "s": 3
+   },
+   {
+    "n": "Teddykarhu Tarvainen",
+    "s": 3
+   },
+   {
+    "n": "Chim chim, cher-ree",
+    "s": 3
+   },
+   {
+    "n": "Hopoti hopoti",
+    "s": 3
+   },
+   {
+    "n": "Pikku Inkerin laulu tilhille",
+    "s": 3
+   },
+   {
+    "n": "Pikku postiljooni",
+    "s": 3
+   },
+   {
+    "n": "Taikalaulu",
+    "s": 3
+   },
+   {
+    "n": "Tikka Tuulispää",
+    "s": 3
+   },
+   {
+    "n": "Heinäsirkan kilpa-ajot",
+    "s": 3
+   },
+   {
+    "n": "Orava puussa",
+    "s": 3
+   },
+   {
+    "n": "Kissimirri, kissimirri",
+    "s": 3
+   },
+   {
+    "n": "Kissankello kilkkaa",
+    "s": 3
+   },
+   {
+    "n": "Junaleikki",
+    "s": 3
+   },
+   {
+    "n": "Västäräkit",
+    "s": 3
+   },
+   {
+    "n": "Mää, mää, lampaani",
+    "s": 3
+   },
+   {
+    "n": "Sinivuokot",
+    "s": 3
+   },
+   {
+    "n": "Mummoni",
+    "s": 3
+   },
+   {
+    "n": "Postiljooni",
+    "s": 3
+   },
+   {
+    "n": "Kuukausilaulu",
+    "s": 3
+   },
+   {
+    "n": "Ammatit",
+    "s": 3
+   },
+   {
+    "n": "Mitä tämä on?",
+    "s": 3
+   },
+   {
+    "n": "Opitaan numeroita",
+    "s": 3
+   },
+   {
+    "n": "Vertailulaulu",
+    "s": 3
+   },
+   {
+    "n": "Miltä tuntuu nallesta?",
+    "s": 3
+   },
+   {
+    "n": "Liikutaan",
+    "s": 3
+   },
+   {
+    "n": "Rakennetaan Sampoa",
+    "s": 3
+   },
+   {
+    "n": "Mikä maa?",
+    "s": 3
+   },
+   {
+    "n": "Vuorokausi",
+    "s": 3
+   },
+   {
+    "n": "Synttärimarssi",
+    "s": 3
+   },
+   {
+    "n": "Postipaketti",
+    "s": 3
+   },
+   {
+    "n": "Pilviä Vain",
+    "s": 3
+   },
+   {
+    "n": "Vaarin Tarinat",
+    "s": 3
+   },
+   {
+    "n": "Jalat",
+    "s": 3
+   },
+   {
+    "n": "Kilpajuoksu",
+    "s": 3
+   },
+   {
+    "n": "Runokoira Pentti",
+    "s": 3
+   },
+   {
+    "n": "Roima Kissavalikoima",
+    "s": 3
+   },
+   {
+    "n": "Suru",
+    "s": 3
+   },
+   {
+    "n": "Ritarin Paluu",
+    "s": 3
+   },
+   {
+    "n": "Huimapää-Halttusen Lentävä Bussi",
+    "s": 3
+   },
+   {
+    "n": "Yö On Tie",
+    "s": 3
+   },
+   {
+    "n": "Ennenvanhaan",
+    "s": 3
+   },
+   {
+    "n": "Norsujen Tanssi",
+    "s": 3
+   },
+   {
+    "n": "Rok-Lintu-Rock",
+    "s": 3
+   },
+   {
+    "n": "Kanavanrannan Manta",
+    "s": 3
+   },
+   {
+    "n": "Hauki",
+    "s": 3
+   },
+   {
+    "n": "Donald Maki Song",
+    "s": 3
+   },
+   {
+    "n": "Viidakkohotelli",
+    "s": 3
+   },
+   {
+    "n": "Laiturilaulu",
+    "s": 3
+   },
+   {
+    "n": "Ukko Seisoo Lumessa",
+    "s": 3
+   },
+   {
+    "n": "Voi Himputti",
+    "s": 3
+   },
+   {
+    "n": "Alakerran Väki",
+    "s": 3
+   },
+   {
+    "n": "Olipa Kerran",
+    "s": 3
+   },
+   {
+    "n": "Koiran Juhla",
+    "s": 3
+   },
+   {
+    "n": "Satu",
+    "s": 3
+   },
+   {
+    "n": "Kello on yksi",
+    "s": 3
+   },
+   {
+    "n": "Missä on sun silmät?",
+    "s": 3
+   },
+   {
+    "n": "Nallen talo",
+    "s": 3
+   },
+   {
+    "n": "Missä nalle on?",
+    "s": 3
+   },
+   {
+    "n": "Juhlia juhlitaan",
+    "s": 3
+   },
+   {
+    "n": "Kiukun kesytys",
+    "s": 3
+   },
+   {
+    "n": "Minä osaan aamutoimet",
+    "s": 3
+   },
+   {
+    "n": "Minä autan sinua",
+    "s": 3
+   },
+   {
+    "n": "Kierrätämme",
+    "s": 3
+   },
+   {
+    "n": "Molemmat",
+    "s": 3
+   },
+   {
+    "n": "Minä haluan",
+    "s": 3
+   },
+   {
+    "n": "Harjoitellaan muotoja",
+    "s": 3
+   },
+   {
+    "n": "Hyönteiset",
+    "s": 3
+   },
+   {
+    "n": "Marjat",
+    "s": 3
+   },
+   {
+    "n": "Eilen, tänään, huomenna",
+    "s": 3
+   },
+   {
+    "n": "Leikit",
+    "s": 3
+   },
+   {
+    "n": "Uutiset",
+    "s": 3
+   },
+   {
+    "n": "Ihminen on keksinyt koneita",
+    "s": 3
+   },
+   {
+    "n": "Mennään ulos",
+    "s": 3
+   },
+   {
+    "n": "Viikonpäiväsoppa",
+    "s": 3
+   },
+   {
+    "n": "Neljä vuodenaikaa",
+    "s": 3
+   },
+   {
+    "n": "Puetaan",
+    "s": 3
+   },
+   {
+    "n": "Lähdetään yhdessä",
+    "s": 3
+   },
+   {
+    "n": "Pestään puhtaaksi",
+    "s": 3
+   },
+   {
+    "n": "Ruokailu alkaa",
+    "s": 3
+   },
+   {
+    "n": "Hienoja sanoja on paljon",
+    "s": 3
+   },
+   {
+    "n": "Perhe on hieno juttu",
+    "s": 3
+   },
+   {
+    "n": "Mitä kissa sanoo?",
+    "s": 3
+   },
+   {
+    "n": "Hedelmäkori",
+    "s": 3
+   },
+   {
+    "n": "Taidan olla kipeä",
+    "s": 3
+   },
+   {
+    "n": "Liikunta on kivaa",
+    "s": 3
+   },
+   {
+    "n": "Missä kasvaa punainen kukka",
+    "s": 3
+   },
+   {
+    "n": "Askartelulaulu",
+    "s": 3
+   },
+   {
+    "n": "Suomalainen metsä",
+    "s": 3
+   },
+   {
+    "n": "Millainen sää on tänään?",
+    "s": 3
+   },
+   {
+    "n": "Viisi aistia",
+    "s": 3
+   },
+   {
+    "n": "Häläpäti-laulu",
+    "s": 3
+   },
+   {
+    "n": "Pötkötellään",
+    "s": 3
+   },
+   {
+    "n": "Muksis",
+    "s": 3
+   },
+   {
+    "n": "Orvokkini",
+    "s": 3
+   },
+   {
+    "n": "Kapteeni",
+    "s": 3
+   },
+   {
+    "n": "Kaksi Varsaa",
+    "s": 3
+   },
+   {
+    "n": "Lukuloru",
+    "s": 3
+   },
+   {
+    "n": "Jospa Minä Kissan Saisin",
+    "s": 3
+   },
+   {
+    "n": "Hyvä Paimen Rakastaa",
+    "s": 3
+   },
+   {
+    "n": "Puuhevonen",
+    "s": 3
+   },
+   {
+    "n": "Kasvissyöjän laulu",
+    "s": 3
+   },
+   {
+    "n": "Nalle Puhin pilvilaulu",
+    "s": 3
+   },
+   {
+    "n": "Soittajapaimen",
+    "s": 3
+   },
+   {
+    "n": "Annapa peikolle kättä",
+    "s": 3
+   },
+   {
+    "n": "Pupuperhe",
+    "s": 3
+   },
+   {
+    "n": "Kille ja Kalle",
+    "s": 3
+   },
+   {
+    "n": "Nuotiolaulu",
+    "s": 3
+   },
+   {
+    "n": "Pikku Matti",
+    "s": 3
+   },
+   {
+    "n": "Myyrälaulu",
+    "s": 3
+   },
+   {
+    "n": "Tottelematon Tipi",
+    "s": 3
+   },
+   {
+    "n": "Pöllö huu huu huu",
+    "s": 3
+   },
+   {
+    "n": "Kakarakestit",
+    "s": 3
+   },
+   {
+    "n": "Kertun syntymäpäivä",
+    "s": 3
+   },
+   {
+    "n": "Rakit ja piskit",
+    "s": 3
+   },
+   {
+    "n": "Jussin talo",
+    "s": 3
+   },
+   {
+    "n": "Putte Possun autonosto",
+    "s": 3
+   },
+   {
+    "n": "Leikkikalu",
+    "s": 3
+   },
+   {
+    "n": "Pieni tytön tylleröinen",
+    "s": 3
+   },
+   {
+    "n": "Unilintu",
+    "s": 3
+   },
+   {
+    "n": "Peikkoäidin kehtolaulu",
+    "a": [
+     "Trollmors vaggsång"
+    ],
+    "s": 3
+   },
+   {
+    "n": "Ystävä sä lapsien",
+    "s": 3
+   },
+   {
+    "n": "Minä laulan lapselleni",
+    "s": 3
+   },
+   {
+    "n": "Joulupukki, kelpoukki",
+    "s": 3
+   },
+   {
+    "n": "Tonttujen joulukiireet",
+    "s": 3
+   },
+   {
+    "n": "Rekipolska",
+    "s": 3
+   },
+   {
+    "n": "Kop kop kop",
+    "s": 3
+   },
+   {
+    "n": "Kulkuset",
+    "s": 3
+   },
+   {
+    "n": "Kirje Korvatunturille",
+    "s": 3
+   },
+   {
+    "n": "Valkea joulu",
+    "s": 3
+   },
+   {
+    "n": "Taas jouluaika riemuisa",
+    "s": 3
+   },
+   {
+    "n": "Oli hepokatti maantiellä poikittain",
+    "s": 3
+   },
+   {
+    "n": "Loppulaulu",
+    "s": 3
+   },
+   {
+    "n": "Hattu lättänen",
+    "s": 3
+   },
+   {
+    "n": "Menninkäisten maa",
+    "s": 3
+   },
+   {
+    "n": "Peikko ja keijukaisprimadonna",
+    "s": 3
+   },
+   {
+    "n": "Tiibetin noidat",
+    "s": 3
+   },
+   {
+    "n": "Päivänsäde ja sokea tyttö",
+    "s": 3
+   },
+   {
+    "n": "Kissa soitteli viulua",
+    "s": 3
+   },
+   {
+    "n": "Vanhapeikko ja päivänkeiju",
+    "s": 3
+   },
+   {
+    "n": "Satu pajupillistä",
+    "s": 3
+   },
+   {
+    "n": "Päivänsäde",
+    "s": 3
+   },
+   {
+    "n": "Satu ihmeellisestä vuoresta",
+    "s": 3
+   },
+   {
+    "n": "Tinasotamies ja suklaanukke",
+    "s": 3
+   },
+   {
+    "n": "Saukin syntymäpäivä",
+    "s": 3
+   },
+   {
+    "n": "Kummitusten Linna",
+    "s": 3
+   },
+   {
+    "n": "Aku Ankan Jouluaatto",
+    "s": 3
+   },
+   {
+    "n": "Astupa Polle",
+    "s": 3
+   },
+   {
+    "n": "Satujen Metsä",
+    "s": 3
+   },
+   {
+    "n": "Kaksi Pikku Possua",
+    "s": 3
+   },
+   {
+    "n": "Enkel' Valkosiipinen",
+    "s": 3
+   },
+   {
+    "n": "Etkö Ymmärä",
+    "s": 3
+   },
+   {
+    "n": "Pieni Merimies",
+    "s": 3
+   },
+   {
+    "n": "Puruluurock -Rokkiorkka Eikuniinku",
+    "s": 3
+   },
+   {
+    "n": "Kissimirri",
+    "s": 3
+   },
+   {
+    "n": "Palomies",
+    "s": 3
+   },
+   {
+    "n": "Kesäloma",
+    "s": 3
+   },
+   {
+    "n": "Popsi porkkanaa",
+    "s": 3
+   },
+   {
+    "n": "Mitä purkkaa bätmänit syö?",
+    "s": 3
+   },
+   {
+    "n": "Sydänaita",
+    "s": 3
+   },
+   {
+    "n": "Maaseudun kasvatuspulma",
+    "s": 3
+   },
+   {
+    "n": "Mussu muurahainen",
+    "s": 3
+   },
+   {
+    "n": "Tyhmä aikuinen",
+    "s": 3
+   },
+   {
+    "n": "Nôtre Damen kellonsoittaja",
+    "s": 3
+   },
+   {
+    "n": "Taivaan ilmavaivat",
+    "s": 3
+   },
+   {
+    "n": "Etana bensaa",
+    "s": 3
+   },
+   {
+    "n": "Rockabilly paukkuu",
+    "s": 3
+   },
+   {
+    "n": "Delfiini",
+    "s": 3
+   },
+   {
+    "n": "Meksikon pikajuna",
+    "s": 3
+   },
+   {
+    "n": "Ruttusen oikosulku",
+    "s": 3
+   },
+   {
+    "n": "Kaikkeen hyvä syy",
+    "s": 3
+   },
+   {
+    "n": "Hannun ja Kertun karkkilaulu",
+    "s": 3
+   },
+   {
+    "n": "Sohvaperuna",
+    "s": 3
+   },
+   {
+    "n": "Minne menee, mistä tulee",
+    "s": 3
+   },
+   {
+    "n": "Simpukka pieni",
+    "s": 3
+   },
+   {
+    "n": "Kolme pientä possua",
+    "s": 3
+   },
+   {
+    "n": "Davy Crockett",
+    "s": 3
+   },
+   {
+    "n": "Kuningaskobra – Snake Charmer",
+    "s": 3
+   },
+   {
+    "n": "Pää, olka, polvi, varvas",
+    "s": 3
+   },
+   {
+    "n": "Neljä kissaa ja hiiri",
+    "s": 3
+   },
+   {
+    "n": "Jörö-Jukka-rock",
+    "s": 3
+   },
+   {
+    "n": "Tikka hakkaa",
+    "s": 3
+   },
+   {
+    "n": "Viimeinen mohikaani",
+    "s": 3
+   },
+   {
+    "n": "Myyrän laulu",
+    "s": 3
+   },
+   {
+    "n": "Kaunis, kirkas aurinko paistaa",
+    "s": 3
+   },
+   {
+    "n": "Lampaat maassa vuoriston",
+    "s": 3
+   },
+   {
+    "n": "Pieni kynttilä",
+    "s": 3
+   },
+   {
+    "n": "Ken on luonut sinitaivaan",
+    "s": 3
+   },
+   {
+    "n": "Lähellä sydäntä",
+    "s": 3
+   },
+   {
+    "n": "Pikku nukkumatti",
+    "s": 3
+   },
+   {
+    "n": "Lintu siipirikkoinen",
+    "s": 3
+   },
+   {
+    "n": "Kissäidin perhe",
+    "s": 3
+   },
+   {
+    "n": "Pikku Pekan pajupilli",
+    "s": 3
+   },
+   {
+    "n": "Varpunen",
+    "s": 3
+   },
+   {
+    "n": "Elmerin humppa",
+    "s": 3
+   },
+   {
+    "n": "Pupujussin kilpalaukka",
+    "s": 3
+   },
+   {
+    "n": "Nuku pikkumies",
+    "s": 3
+   },
+   {
+    "n": "Pääsky ja merikotka",
+    "s": 3
+   },
+   {
+    "n": "Viheltäjä ja hänen koiransa",
+    "s": 3
+   },
+   {
+    "n": "Pikkuoravien tuutulaulu",
+    "s": 3
+   },
+   {
+    "n": "Iloinen kupariseppä",
+    "s": 3
+   },
+   {
+    "n": "Laulu kotikoululle",
+    "s": 3
+   },
+   {
+    "n": "Aa aa Heikki",
+    "s": 3
+   },
+   {
+    "n": "Jesse James",
+    "s": 3
+   },
+   {
+    "n": "Täti Moonika",
+    "s": 3
+   },
+   {
+    "n": "Ukko ja akka",
+    "s": 3
+   },
+   {
+    "n": "Linnunpoika",
+    "s": 3
+   },
+   {
+    "n": "Vokaalilaulu",
+    "s": 3
+   },
+   {
+    "n": "Magdalena",
+    "s": 3
+   },
+   {
+    "n": "Mummin kummi",
+    "s": 3
+   },
+   {
+    "n": "Kapteeni-Kalle ja muut kaverit",
+    "s": 3
+   },
+   {
+    "n": "Kerrostalon rokkibändi",
+    "s": 3
+   },
+   {
+    "n": "Tanssi nukkeni",
+    "s": 3
+   },
+   {
+    "n": "Laula kukko",
+    "s": 3
+   },
+   {
+    "n": "Peppi-karhun kalamatka",
+    "s": 3
+   },
+   {
+    "n": "Isi tuulettaa",
+    "s": 3
+   },
+   {
+    "n": "Mummo ja vaari tanssii",
+    "s": 3
+   },
+   {
+    "n": "Kymmmenen hattua",
+    "s": 3
+   },
+   {
+    "n": "Elegantti elefantti",
+    "s": 3
+   },
+   {
+    "n": "Minä ratsastan",
+    "s": 3
+   },
+   {
+    "n": "Hyvin hiljaa",
+    "s": 3
+   },
+   {
+    "n": "Meidän möröt",
+    "s": 3
+   },
+   {
+    "n": "Kalavale",
+    "s": 3
+   },
+   {
+    "n": "Kolmijalkainen kettu",
+    "s": 3
+   },
+   {
+    "n": "Onneksi olkoon",
+    "s": 3
+   },
+   {
+    "n": "Jos minä osaisin laulun tehdä",
+    "s": 3
+   },
+   {
+    "n": "Sun sain sydämeen juuri",
+    "s": 3
+   },
+   {
+    "n": "Iloinen joukko",
+    "s": 3
+   },
+   {
+    "n": "Syksy saapuu kaupunkiin",
+    "s": 3
+   },
+   {
+    "n": "Muurahaiset",
+    "s": 3
+   },
+   {
+    "n": "Sikopaimen",
+    "s": 3
+   },
+   {
+    "n": "Uuden sammon takojain marssi",
+    "s": 3
+   },
+   {
+    "n": "Pioneerien viesti",
+    "s": 3
+   },
+   {
+    "n": "Fiestan aika",
+    "s": 3
+   },
+   {
+    "n": "Minä olen matkalla mummon luo",
+    "s": 3
+   },
+   {
+    "n": "Rikas sulhanen",
+    "s": 3
+   },
+   {
+    "n": "Carmela",
+    "s": 3
+   },
+   {
+    "n": "Peruna",
+    "s": 3
+   },
+   {
+    "n": "Karhunpojat",
+    "s": 3
+   },
+   {
+    "n": "Venceremos",
+    "s": 3
+   },
+   {
+    "n": "Lapsikuninkaan käskyt",
+    "s": 3
+   },
+   {
+    "n": "Kauas tahdon matkustaa",
+    "s": 3
+   },
+   {
+    "n": "Kiinalaiset kastesanat",
+    "s": 3
+   },
+   {
+    "n": "Oi mahtava totemi",
+    "s": 3
+   },
+   {
+    "n": "Kylmää ja kuumaa",
+    "s": 3
+   },
+   {
+    "n": "Puhuva moottori",
+    "s": 3
+   },
+   {
+    "n": "Krokotiili ja käärme",
+    "s": 3
+   },
+   {
+    "n": "Elämätön elämä",
+    "s": 3
+   },
+   {
+    "n": "Hyvästi kotimaa",
+    "s": 3
+   },
+   {
+    "n": "Lasten mehuhetki",
+    "s": 3
+   },
+   {
+    "n": "Tuulipuut",
+    "s": 3
+   },
+   {
+    "n": "Kirkkaasta hämärään",
+    "s": 3
+   },
+   {
+    "n": "Iho, Hiukset Ja Luut",
+    "s": 3
+   },
+   {
+    "n": "Tiet vie pimeään",
+    "s": 3
+   },
+   {
+    "n": "Hilja",
+    "s": 3
+   },
+   {
+    "n": "Susien lauma",
+    "s": 3
+   },
+   {
+    "n": "Sara & Israel",
+    "s": 3
+   },
+   {
+    "n": "Tyttöni",
+    "s": 3
+   },
+   {
+    "n": "Kiputyttö",
+    "s": 3
+   },
+   {
+    "n": "Naulat",
+    "s": 3
+   },
+   {
+    "n": "Pudasjärven Ufo",
+    "s": 3
+   },
+   {
+    "n": "Lasten Hautausmaa",
+    "s": 3
+   },
+   {
+    "n": "Tunteita Ja Savupenttejä",
+    "s": 3
+   },
+   {
+    "n": "Ambulanssilla kouluun",
+    "s": 3
+   },
+   {
+    "n": "Jättiläismarsu on haisuli",
+    "s": 3
+   },
+   {
+    "n": "Raita 4",
+    "s": 3
+   },
+   {
+    "n": "Puhuri tulee",
+    "s": 3
+   },
+   {
+    "n": "Raita 6",
+    "s": 3
+   },
+   {
+    "n": "Ei aikuisia, ei velvollisuuksia",
+    "s": 3
+   },
+   {
+    "n": "Raita 8",
+    "s": 3
+   },
+   {
+    "n": "Rasva-Anteron tuskan hetket",
+    "s": 3
+   },
+   {
+    "n": "Rohkeusluumu auttaa",
+    "s": 3
+   },
+   {
+    "n": "Raita 11",
+    "s": 3
+   },
+   {
+    "n": "Reksi saa lampun päähänsä",
+    "s": 3
+   },
+   {
+    "n": "Varokaa! Seja Lipsanen on zombie",
+    "s": 3
+   },
+   {
+    "n": "Rasvattu muuri",
+    "s": 3
+   },
+   {
+    "n": "Valehtelevat vanhemmat",
+    "s": 3
+   },
+   {
+    "n": "Raita 2",
+    "s": 3
+   },
+   {
+    "n": "Hohtava ja maukuva poro",
+    "s": 3
+   },
+   {
+    "n": "Pii-paa, hammas on katki",
+    "s": 3
+   },
+   {
+    "n": "Johtaja-äänestys ja pari löytökoiraa",
+    "s": 3
+   },
+   {
+    "n": "Olen kastemato",
+    "s": 3
+   },
+   {
+    "n": "Simo valloittaa Youtuben",
+    "s": 3
+   },
+   {
+    "n": "Jättiläismarsu antaa tehtävän",
+    "s": 3
+   },
+   {
+    "n": "Kaikkien aikojen ylläri",
+    "s": 3
+   },
+   {
+    "n": "Simo on stara ja aikuiset on höhliä",
+    "s": 3
+   },
+   {
+    "n": "Mau, olet haavissa",
+    "s": 3
+   },
+   {
+    "n": "Kahvin himo voittaa Seijan",
+    "s": 3
+   },
+   {
+    "n": "Kultainen riukukortti vie Lassen",
+    "s": 3
+   },
+   {
+    "n": "Kissaporo on muuttanut Kreikkaan",
+    "s": 3
+   },
+   {
+    "n": "Vielä myöhemmin",
+    "s": 3
+   },
+   {
+    "n": "Raita 9",
+    "s": 3
+   },
+   {
+    "n": "Takaisin kotiin",
+    "s": 3
+   },
+   {
+    "n": "Raita 12",
+    "s": 3
+   },
+   {
+    "n": "Äiti",
+    "s": 3
+   },
+   {
+    "n": "Äänikirjan tiedot",
+    "s": 3
+   },
+   {
+    "n": "Tittelintuure",
+    "s": 3
+   },
+   {
+    "n": "Holle-muori",
+    "s": 3
+   },
+   {
+    "n": "Kana Kot",
+    "s": 3
+   },
+   {
+    "n": "Ei lasten käsiin",
+    "s": 3
+   },
+   {
+    "n": "Traktorilla ajelen",
+    "s": 3
+   },
+   {
+    "n": "Sateen tanssi",
+    "s": 3
+   },
+   {
+    "n": "Onkilaulu",
+    "s": 3
+   },
+   {
+    "n": "Karhulassa",
+    "s": 3
+   },
+   {
+    "n": "Aarretta etsien",
+    "s": 3
+   },
+   {
+    "n": "Viiteen",
+    "s": 3
+   },
+   {
+    "n": "Polskin, polskin",
+    "s": 3
+   },
+   {
+    "n": "Sirkuspellet",
+    "s": 3
+   },
+   {
+    "n": "Pöllöäidin pesässä",
+    "s": 3
+   },
+   {
+    "n": "Unitukka",
+    "s": 3
+   },
+   {
+    "n": "Pienen pieni poikanen",
+    "s": 3
+   },
+   {
+    "n": "Hyväpahakakku",
+    "s": 3
+   },
+   {
+    "n": "Ammuu",
+    "s": 3
+   },
+   {
+    "n": "Traktori jyrää",
+    "s": 3
+   },
+   {
+    "n": "Leppäkerttu moi",
+    "s": 3
+   },
+   {
+    "n": "Silkkutukka",
+    "s": 3
+   },
+   {
+    "n": "Oiva vauva",
+    "s": 3
+   },
+   {
+    "n": "Hämmäskäärme",
+    "s": 3
+   },
+   {
+    "n": "Saunavuorolaulu",
+    "s": 3
+   },
+   {
+    "n": "Loitsulaulu",
+    "s": 3
+   },
+   {
+    "n": "Matkataan",
+    "s": 3
+   },
+   {
+    "n": "Menninkäisen tuutulaulu",
+    "s": 3
+   },
+   {
+    "n": "Leikki on lasten työtä",
+    "s": 3
+   },
+   {
+    "n": "Jälkeen Pikku Kakkosen",
+    "s": 3
+   },
+   {
+    "n": "Minä ja sinä",
+    "s": 3
+   },
+   {
+    "n": "Taikasanat",
+    "s": 3
+   },
+   {
+    "n": "Jokapäivänsankari",
+    "s": 3
+   },
+   {
+    "n": "Lumihiutaleita",
+    "s": 3
+   },
+   {
+    "n": "Se on tutti",
+    "s": 3
+   },
+   {
+    "n": "Namigaattori",
+    "s": 3
+   },
+   {
+    "n": "Seikkailulaulu",
+    "s": 3
+   },
+   {
+    "n": "Tule kesäsade",
+    "s": 3
+   },
+   {
+    "n": "Me emme kiusaa",
+    "s": 3
+   },
+   {
+    "n": "Kevätlaulu",
+    "s": 3
+   },
+   {
+    "n": "K niinkuin Kesä",
+    "s": 3
+   },
+   {
+    "n": "Joulukalenterin luukut",
+    "s": 3
+   },
+   {
+    "n": "Miltä silloin tuntuu?",
+    "s": 3
+   },
+   {
+    "n": "Pimeys on mun boyfriend",
+    "s": 3
+   },
+   {
+    "n": "Siddhartha ja sahti",
+    "s": 3
+   },
+   {
+    "n": "Viikonloppu",
+    "s": 3
+   },
+   {
+    "n": "Varsovan lapset",
+    "s": 3
+   },
+   {
+    "n": "Hauska linja-automatka",
+    "s": 3
+   },
+   {
+    "n": "Isä ja Kyösti",
+    "s": 3
+   },
+   {
+    "n": "Nyt kaikki rokkaamaan",
+    "s": 3
+   },
+   {
+    "n": "Tikkeri takkeri",
+    "s": 3
+   },
+   {
+    "n": "Tyhmä Antti",
+    "s": 3
+   },
+   {
+    "n": "Syksy",
+    "s": 3
+   },
+   {
+    "n": "Kirppu on jotain niin pientä",
+    "s": 3
+   },
+   {
+    "n": "Kaupungin kumma lääkäri",
+    "s": 3
+   },
+   {
+    "n": "Suutari Joonaksen rauhanmarssi",
+    "s": 3
+   },
+   {
+    "n": "Kärpänen istui katossa",
+    "s": 3
+   },
+   {
+    "n": "Kenkä voi olla auto",
+    "s": 3
+   },
+   {
+    "n": "Joonas taikoi ja taikoi",
+    "s": 3
+   },
+   {
+    "n": "Kevät: lehdet tipahtelevat puista",
+    "s": 3
+   },
+   {
+    "n": "Ihminen menee kuuhun",
+    "s": 3
+   },
+   {
+    "n": "Ihmisruumiin jäsenet",
+    "s": 3
+   },
+   {
+    "n": "Pahan miehen uimaretki",
+    "s": 3
+   },
+   {
+    "n": "Satuja voi uskoa, joo",
+    "s": 3
+   },
+   {
+    "n": "Kaupungin ja maaseudun lapset",
+    "s": 3
+   },
+   {
+    "n": "Unessa tapahtuu kummia",
+    "s": 3
+   },
+   {
+    "n": "Ahaa, Herra Huu siis",
+    "s": 3
+   },
+   {
+    "n": "Jestapa jepulis, penikat sipuliks'",
+    "s": 3
+   },
+   {
+    "n": "Halpakin vaate voi olla kaunis",
+    "s": 3
+   },
+   {
+    "n": "Isän ja äidin työlaulu",
+    "s": 3
+   },
+   {
+    "n": "Hän on hän",
+    "s": 3
+   },
+   {
+    "n": "Uneen, uneen, uneen",
+    "s": 3
+   },
+   {
+    "n": "Varmaan kesä joskus tulee kaupunkiin",
+    "s": 3
+   },
+   {
+    "n": "Herra Huu pelkää joulupukkia",
+    "s": 3
+   },
+   {
+    "n": "Duhadedä",
+    "s": 3
+   },
+   {
+    "n": "Voi permannon permanto",
+    "s": 3
+   },
+   {
+    "n": "Aaveenpoikasten tanssi",
+    "s": 3
+   },
+   {
+    "n": "Pienten kätten suuret teot",
+    "s": 3
+   },
+   {
+    "n": "Orkesteri*– Jänisten Alkumarssi",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Jänikset Maailmankartalle",
+    "s": 3
+   },
+   {
+    "n": "Sinikka Sokka– Mielikin Tarmokas Valssi",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Kukurtajan Kehtolaulu",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Jänis Palaa Luontoon",
+    "s": 3
+   },
+   {
+    "n": "Sinikka Sokka– Yö On Ystäväni",
+    "s": 3
+   },
+   {
+    "n": "Sinikka Sokka, Seppo Hovi & Karviaiset– Jänikset Ja Ihmiset",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Taiteilijan Kohtalo",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Äijä Ja Poika",
+    "s": 3
+   },
+   {
+    "n": "Sinikka Sokka– Radiolaulu",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Eläinten Tappelu",
+    "s": 3
+   },
+   {
+    "n": "Sinikka Sokka– Sum-Sum-Sum",
+    "s": 3
+   },
+   {
+    "n": "Orkesteri*– Yökaanon",
+    "s": 3
+   },
+   {
+    "n": "Eeva-Leena Pokela– Kukkuu, Kukkuu, Missä Jatsi Nukkuu?",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Mistä Lapset Tulevat?",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Perhekommelluksia",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Pulla Kasvaa",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Taitava Laulajatar",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen & Pedro Hietanen– Silmälasiapina",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Missä Jatsi On Piilossa?",
+    "s": 3
+   },
+   {
+    "n": "Eeva-Leena Pokela– Jyggym Jyggym",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen & Juha Siltanen– Äiti Ja Poika",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Auto Synnyttää",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Tuhatjalka = Tusindben",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Kumipallo = Rubber Ball",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Tikka Tuulispää",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Syö Karkkia Vain Karkkipäivänä",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Hampaiden Puhdistus",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Pekka Puupää On Suomen Sankari",
+    "s": 3
+   },
+   {
+    "n": "Rauli Somerjoki*– Ahoi! Kaikki",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Nigeria",
+    "s": 3
+   },
+   {
+    "n": "Tuulikki Eloranta– Zaria",
+    "s": 3
+   },
+   {
+    "n": "Katri Helena– Hirmuhurja Sambatanssi",
+    "s": 3
+   },
+   {
+    "n": "Katri Helena– Tee Se Itse -Leikkikalulaulu",
+    "s": 3
+   },
+   {
+    "n": "Katri Helena– Kesä Ja Linnut Ja Lapset",
+    "s": 3
+   },
+   {
+    "n": "Marjo Ja Jaana– Ho Ho, Kesä On, Ho Ho",
+    "s": 3
+   },
+   {
+    "n": "Marjo Ja Jaana– Kesä On Tullut",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Rakastan Ihmisiä = Jag Älskar Människor",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Kaksi Kukkoa Ja Sika",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Ohhoh Hohhoh, Kunto Kohhoo",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Kieku Kiekuu, Kaiku Kaikuu",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Kaiku Sai Sairaudesta Keppihevosen",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Kissa Mietti",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Kieun Ja Kaiun Ystävät",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Toista Täytyy Kunnioittaa",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Jenkka Hevosen Puhdistamisesta",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Lapset Tanssivat",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Leikkilaulu",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Karkkipoika",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Robotti, Robotti, Robotti",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Spaghetti, Spaghetti, Spaghetti",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Mikko Virtanen",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Pekka Töpöhäntä",
+    "s": 3
+   },
+   {
+    "n": "Jussi Raittinen– Meidän Varsa",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Kamelilaulu",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Totta Valheen Kautta",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Raitiovaunu",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Vesi Ja Hana",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Harmonikka, Piano Sekä Banjo",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen & Pedro Hietanen– Syö Säästäen Savea",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen & Pedro Hietanen– Laiva Ja Lentokone",
+    "s": 3
+   },
+   {
+    "n": "Pedro Hietanen– Vieterihiiri",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Puhelinkoppi",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen & Pedro Hietanen– Poliisi Tulee",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Toteemipaalu",
+    "s": 3
+   },
+   {
+    "n": "Huutokuoro– Häntä Sisään",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen & Pedro Hietanen– Prr, Prr, Prr",
+    "s": 3
+   },
+   {
+    "n": "Pedro Hietanen– Aamu On Ilta",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Sukelluspallo",
+    "s": 3
+   },
+   {
+    "n": "Gommi Koikkalainen– Maggara Ja Ruumisarggu",
+    "s": 3
+   },
+   {
+    "n": "Gommi Koikkalainen– Gummidusgaugobudgi",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– On Sika Kunnossa",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Limonaatia",
+    "s": 3
+   },
+   {
+    "n": "Pedro Hietanen– Olen Eläimellinen",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Poliisi Ja Rosvo",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Tallinnan Ja Tukholman Laulu",
+    "s": 3
+   },
+   {
+    "n": "Pedro Hietanen– Olin Tyrmässä",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Kylpylään",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen & Pedro Hietanen– Kissa Lääkärissä",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Suihkusta Päin Pläsiä",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Meillä On Ratikka",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Laiva Merelle Ryntää",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Laivamatka WC:ssä",
+    "s": 3
+   },
+   {
+    "n": "Pedro Hietanen– Konehuone-Rock",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Sairaus Pois! -Woodoo",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen & Eeva-Leena Pokela– Eläimellinen Jatsilaulu",
+    "s": 3
+   },
+   {
+    "n": "Eeva-Leena Pokela– Puhalletaan Yhteen Hiileen",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Jäniksenä Junassa",
+    "s": 3
+   },
+   {
+    "n": "Pedro Hietanen– Kissa-Blues",
+    "s": 3
+   },
+   {
+    "n": "Eeva-Leena Pokela– Torielämää",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Pakko Tehdä Työtä",
+    "s": 3
+   },
+   {
+    "n": "Eeva-Leena Pokela– Ihan Pimee Taskulamppu",
+    "s": 3
+   },
+   {
+    "n": "Pedro Hietanen– Sieni Sieni Sieni",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Ilmojen Huimapäät",
+    "s": 3
+   },
+   {
+    "n": "Meri Simola– Baila Baila Baila",
+    "s": 3
+   },
+   {
+    "n": "Mika Siekkinen– Koerankoppi",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Suti-Suti",
+    "s": 3
+   },
+   {
+    "n": "Pedro Hietanen– Koko Illan Svengijuhla",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Metsässä On Pikku Maja",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Nopsaa Matkantekkoo",
+    "s": 3
+   },
+   {
+    "n": "Eeva-Leena Pokela– Tunturilla Tuulee",
+    "s": 3
+   },
+   {
+    "n": "Eeva-Leena Pokela & Kuorot– Joululle Laulamme",
+    "s": 3
+   },
+   {
+    "n": "Mika Siekkinen– Syökää, Juokaa",
+    "s": 3
+   },
+   {
+    "n": "Pedro Hietanen– Yksin Lapin Erämaassa",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Voulez-Vous, S'il Vous Plaît",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Herra Huu",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Opettaja Ja Lapset Kaupungissa",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Autiotalon Lapset",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Kuka Koskaan Uskoo Satuja?",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Roomeo Ja Juulia",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Lentävä Mies",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Valtava Jänis",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Pässinpää",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Haren Satt I Gropen I Finland",
+    "s": 3
+   },
+   {
+    "n": "Rauli Somerjoki*– Allas Rock = Nyt Kaikki Rokkaamaan",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Människokroppens Delar = Ihmisruumiin Jäsenet",
+    "s": 3
+   },
+   {
+    "n": "Turid Lundqvist– Fluga Med Väldigt Öga",
+    "s": 3
+   },
+   {
+    "n": "Tomi Päiväläinen– Loppan = Kirppu On Jotain Niin Pientä",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Dumma Anders = Tyhmä Antti",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Romeo Och Julia = Roomeo Ja Juulia",
+    "s": 3
+   },
+   {
+    "n": "Turid Lundqvist– Radiosången = Radiolaulu",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Jag Älskar Människor",
+    "s": 3
+   },
+   {
+    "n": "Turid Lundqvist– Fårskallevisan = Pässinpää",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Ödehusets Barn = Autiotalon Lapset",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Bässen Och Flickan",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Herr Hu = Herra Huu",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Människan På Månen = Ihminen Menee Kuuhun",
+    "s": 3
+   },
+   {
+    "n": "Sollentunas Barnkör– Han Är Han = Hän On Hän",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Den Flygande Mannen = Lentävä Mies",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Bilen Föder = Auto Synnyttää",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Hackspett Håkansson = Tikka Tuulispää",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Den Väldiga Haren = Valtava Jänis",
+    "s": 3
+   },
+   {
+    "n": "M.A. Numminen– Fårskallevisan = Pässinpää",
+    "s": 3
+   },
+   {
+    "n": "Kertoja",
+    "s": 3
+   },
+   {
+    "n": "Alkulaulu",
+    "s": 3
+   },
+   {
+    "n": "Söötti ja Töötti",
+    "s": 3
+   },
+   {
+    "n": "Aasi, ankka ja apina",
+    "s": 3
+   },
+   {
+    "n": "Bambi, boa ja biisoni",
+    "s": 3
+   },
+   {
+    "n": "Chilenmetsäkissa",
+    "s": 3
+   },
+   {
+    "n": "Dingo ja delfiini",
+    "s": 3
+   },
+   {
+    "n": "Etana ja elefantti",
+    "s": 3
+   },
+   {
+    "n": "Fasaani ja fossiili",
+    "s": 3
+   },
+   {
+    "n": "Gaselli, gepardi ja gorilla",
+    "s": 3
+   },
+   {
+    "n": "Hyeena, hevonen ja härkä",
+    "s": 3
+   },
+   {
+    "n": "Ilves",
+    "s": 3
+   },
+   {
+    "n": "Jaguaari",
+    "s": 3
+   },
+   {
+    "n": "Kirahvi, korppi ja karhu",
+    "s": 3
+   },
+   {
+    "n": "Leijona ja lampaat",
+    "s": 3
+   },
+   {
+    "n": "Myyrä ja muuli",
+    "s": 3
+   },
+   {
+    "n": "Naakka, närhi ja norppa",
+    "s": 3
+   },
+   {
+    "n": "Orava",
+    "s": 3
+   },
+   {
+    "n": "Palokärki ja paviaani",
+    "s": 3
+   },
+   {
+    "n": "Qkkeli",
+    "s": 3
+   },
+   {
+    "n": "Rapu ja rotta",
+    "s": 3
+   },
+   {
+    "n": "Siili ja sika",
+    "s": 3
+   },
+   {
+    "n": "Töyhtöhyyppä",
+    "s": 3
+   },
+   {
+    "n": "Uikku ja undulaatti",
+    "s": 3
+   },
+   {
+    "n": "Wauwa",
+    "s": 3
+   },
+   {
+    "n": "X-eläin",
+    "s": 3
+   },
+   {
+    "n": "Yökkönen",
+    "s": 3
+   },
+   {
+    "n": "Zse-kärpänen",
+    "s": 3
+   },
+   {
+    "n": "Ålannin ylitys",
+    "s": 3
+   },
+   {
+    "n": "Äyriäinen ja äimänkäki",
+    "s": 3
+   },
+   {
+    "n": "Ötökkä ja loppulaulu",
+    "s": 3
+   },
+   {
+    "n": "Muumit Muumit",
+    "s": 3
+   },
+   {
+    "n": "Nuuskamuikkusen laulu",
+    "s": 3
+   },
+   {
+    "n": "Nipsu on kultainen",
+    "s": 3
+   },
+   {
+    "n": "Onko korvat pesty",
+    "s": 3
+   },
+   {
+    "n": "Muumimamman synttärit",
+    "s": 3
+   },
+   {
+    "n": "Muumilaakson talvi",
+    "s": 3
+   },
+   {
+    "n": "Noidan loitsu",
+    "s": 3
+   },
+   {
+    "n": "Muumit ne osaa",
+    "s": 3
+   },
+   {
+    "n": "Onnelliset Muumit",
+    "s": 3
+   },
+   {
+    "n": "Mitä kummitukset syövät",
+    "s": 3
+   },
+   {
+    "n": "Metsämökin ikkuna",
+    "s": 3
+   },
+   {
+    "n": "Helkkää pienet tiu'ut",
+    "s": 3
+   },
+   {
+    "n": "Kukkurinmäen joulupolkka",
+    "s": 3
+   },
+   {
+    "n": "Hajamielinen joulupukki",
+    "s": 3
+   },
+   {
+    "n": "Pikkuoravien joululaulu",
+    "s": 3
+   },
+   {
+    "n": "Kun joulupukki suukon sai",
+    "s": 3
+   },
+   {
+    "n": "Joulu tulee laulamalla",
+    "s": 3
+   },
+   {
+    "n": "Tonttu",
+    "s": 3
+   },
+   {
+    "n": "Tassut",
+    "s": 3
+   },
+   {
+    "n": "Koko Jengi = Coco Jambo",
+    "s": 3
+   },
+   {
+    "n": "Ile Ihmemato",
+    "s": 3
+   },
+   {
+    "n": "Landelta Lävähtää",
+    "s": 3
+   },
+   {
+    "n": "Buenos Tardes",
+    "s": 3
+   },
+   {
+    "n": "Axel F",
+    "s": 3
+   },
+   {
+    "n": "Muumitanssi = De Moominsdans",
+    "s": 3
+   },
+   {
+    "n": "Eläintarhassa Tapahtuu",
+    "s": 3
+   },
+   {
+    "n": "Schnappi, Das Kleine Krokodil",
+    "s": 3
+   },
+   {
+    "n": "Naurava Kulkuri = Gambler's Guitar",
+    "s": 3
+   },
+   {
+    "n": "Pomppufiilis",
+    "s": 3
+   },
+   {
+    "n": "Mahtava Myrskysää",
+    "s": 3
+   },
+   {
+    "n": "Meren Kekkerit",
+    "s": 3
+   },
+   {
+    "n": "Ihan Sama",
+    "s": 3
+   },
+   {
+    "n": "Kun Laiskottaa... = Vakantietijd",
+    "s": 3
+   },
+   {
+    "n": "Puuroräppi",
+    "s": 3
+   },
+   {
+    "n": "Oikea Intiaani",
+    "s": 3
+   },
+   {
+    "n": "Yksisilmäinen Jättiläinen",
+    "s": 3
+   },
+   {
+    "n": "Hei, Hammaskeiju",
+    "s": 3
+   },
+   {
+    "n": "Vaahteramäen Eemeli = Emil I Lönneberga",
+    "s": 3
+   },
+   {
+    "n": "Barbi = Barbie Girl",
+    "s": 3
+   },
+   {
+    "n": "Jag Är En Gummibjörn",
+    "s": 3
+   },
+   {
+    "n": "Viimeinen Mammutti",
+    "s": 3
+   },
+   {
+    "n": "Karvakuonojen Matkassa",
+    "s": 3
+   },
+   {
+    "n": "Tuhinaralli",
+    "s": 3
+   },
+   {
+    "n": "Täältä Tulee Sauruxet",
+    "s": 3
+   },
+   {
+    "n": "Amalia Tanssii",
+    "s": 3
+   },
+   {
+    "n": "Kumipallo = Rubberball",
+    "s": 3
+   },
+   {
+    "n": "Sirkusapina = Circusapan",
+    "s": 3
+   },
+   {
+    "n": "Unten Mailla",
+    "s": 3
+   },
+   {
+    "n": "Kylpylaulu",
+    "s": 3
+   },
+   {
+    "n": "Tärisee, värisee",
+    "s": 3
+   },
+   {
+    "n": "Äiti venyy",
+    "s": 3
+   },
+   {
+    "n": "Yksinäinen peikko",
+    "s": 3
+   },
+   {
+    "n": "Hippasilla",
+    "s": 3
+   },
+   {
+    "n": "Ronnie James Biojäteastia",
+    "s": 3
+   },
+   {
+    "n": "Kiitos",
+    "s": 3
+   },
+   {
+    "n": "Hiekkalaatikkojengi",
+    "s": 3
+   },
+   {
+    "n": "Hertan maailma",
+    "s": 3
+   },
+   {
+    "n": "Kuuraketilla Kuusamoon",
+    "s": 3
+   },
+   {
+    "n": "Puuseppä",
+    "s": 3
+   },
+   {
+    "n": "Tuttiritarilaulu",
+    "s": 3
+   },
+   {
+    "n": "Kaamea kalsarimies",
+    "s": 3
+   },
+   {
+    "n": "Chili Con Carne",
+    "s": 3
+   },
+   {
+    "n": "Voi kunpa voisin olla",
+    "s": 3
+   },
+   {
+    "n": "Pomppijoiden maa",
+    "s": 3
+   },
+   {
+    "n": "Paras päivä ikinä",
+    "s": 3
+   },
+   {
+    "n": "MC Koppakuoriainen",
+    "s": 3
+   },
+   {
+    "n": "Traktori-Aapo",
+    "s": 3
+   },
+   {
+    "n": "Teletapit sanovat hei hei",
+    "s": 3
+   },
+   {
+    "n": "Hepokatti",
+    "s": 3
+   },
+   {
+    "n": "Istuva Härkä",
+    "s": 3
+   },
+   {
+    "n": "Kokkelivekkuli",
+    "s": 3
+   },
+   {
+    "n": "Fixu vekotin",
+    "s": 3
+   },
+   {
+    "n": "Mikki-Hiiri ja susihukka",
+    "s": 3
+   },
+   {
+    "n": "Pienen laulajan laulu",
+    "s": 3
+   },
+   {
+    "n": "Telefooni Afrikasta",
+    "s": 3
+   },
+   {
+    "n": "Merimieslaulu",
+    "s": 3
+   },
+   {
+    "n": "Mä kuljin metsätietä",
+    "s": 3
+   },
+   {
+    "n": "Kysymyksiä",
+    "s": 3
+   },
+   {
+    "n": "Tuuti äidin lasta",
+    "s": 3
+   },
+   {
+    "n": "Haassamme",
+    "s": 3
+   },
+   {
+    "n": "Opi uimaan",
+    "s": 3
+   },
+   {
+    "n": "Levolle lasken luojani",
+    "s": 3
+   },
+   {
+    "n": "Tuhatjalka-Taneli ja Kastemato-Kaneli",
+    "s": 3
+   },
+   {
+    "n": "Enkeli valkosiipinen",
+    "s": 3
+   },
+   {
+    "n": "Pikkuinen poika",
+    "s": 3
+   },
+   {
+    "n": "Uinu vain",
+    "s": 3
+   },
+   {
+    "n": "Lenni Lokinpoikanen",
+    "s": 3
+   },
+   {
+    "n": "Jopo",
+    "s": 3
+   },
+   {
+    "n": "Kengurumeininki",
+    "s": 3
+   },
+   {
+    "n": "Ole mulle kaveri",
+    "s": 3
+   },
+   {
+    "n": "Kuningas ei",
+    "s": 3
+   },
+   {
+    "n": "Meidaän uusi vauva",
+    "s": 3
+   },
+   {
+    "n": "Hyväntuoksuinen",
+    "s": 3
+   },
+   {
+    "n": "Dodo-sorsa",
+    "s": 3
+   },
+   {
+    "n": "Naurava kulkuri",
+    "s": 3
+   },
+   {
+    "n": "Minä soitan harmoikkaa",
+    "s": 3
+   },
+   {
+    "n": "Lastenlaulu",
+    "s": 3
+   },
+   {
+    "n": "Kamala Amalia",
+    "s": 3
+   },
+   {
+    "n": "Jänikseltä housut puttoo",
+    "s": 3
+   },
+   {
+    "n": "Mörrimöykky tanssii",
+    "s": 3
+   },
+   {
+    "n": "Teddy-karhujen huviretki",
+    "s": 3
+   },
+   {
+    "n": "Jöröjukka-rock",
+    "s": 3
+   },
+   {
+    "n": "Täällä Pohjantähden alla",
+    "s": 3
+   },
+   {
+    "n": "Niin kaunis on maa",
+    "s": 3
+   },
+   {
+    "n": "Suvivirsi",
+    "s": 3
+   },
+   {
+    "n": "Mä silmät luon ylös taivaaseen",
+    "s": 3
+   },
+   {
+    "n": "Tiira lensi yli taivaan",
+    "s": 3
+   },
+   {
+    "n": "Lapsi raunioilla",
+    "s": 3
+   },
+   {
+    "n": "Teinienkeli",
+    "s": 3
+   },
+   {
+    "n": "Isä ja lapsi",
+    "s": 3
+   },
+   {
+    "n": "Syntymäpäivälaulu",
+    "s": 3
+   },
+   {
+    "n": "Pitkä tie",
+    "s": 3
+   },
+   {
+    "n": "En etsi valtaa loistoa",
+    "s": 3
+   },
+   {
+    "n": "Joulun kellot",
+    "s": 3
+   },
+   {
+    "n": "Heinillä härkien kaukalon",
+    "s": 3
+   },
+   {
+    "n": "Jouluilta",
+    "s": 3
+   },
+   {
+    "n": "Jouluaamuna",
+    "s": 3
+   },
+   {
+    "n": "Kauan sitten Betlehem",
+    "s": 3
+   },
+   {
+    "n": "Seuraa tähteä",
+    "s": 3
+   },
+   {
+    "n": "Reippahasti käypi askelet",
+    "s": 3
+   },
+   {
+    "n": "Arvaas, kuinka tonttu-ukko",
+    "s": 3
+   },
+   {
+    "n": "Joulupukki verraton",
+    "s": 3
+   },
+   {
+    "n": "Buuga duuga duu",
+    "s": 3
+   },
+   {
+    "n": "Villin lännen koulu",
+    "s": 3
+   },
+   {
+    "n": "Pablo ja Paloma",
+    "s": 3
+   },
+   {
+    "n": "Jos lapset päättää vois",
+    "s": 3
+   },
+   {
+    "n": "Mummon rokkikengät",
+    "s": 3
+   },
+   {
+    "n": "Maailman lasten laulut",
+    "s": 3
+   },
+   {
+    "n": "Kuollut lintu",
+    "s": 3
+   },
+   {
+    "n": "Maata ohoi",
+    "s": 3
+   },
+   {
+    "n": "Kakaravaara",
+    "s": 3
+   },
+   {
+    "n": "Pedro ja Juanita",
+    "s": 3
+   },
+   {
+    "n": "Liian kiltti linnunpelätin",
+    "s": 3
+   },
+   {
+    "n": "Nico Rosberg Formula Rock",
+    "s": 3
+   },
+   {
+    "n": "Postimies Pate",
+    "s": 3
+   },
+   {
+    "n": "Totuus löytyy kaurapuurosta",
+    "s": 3
+   },
+   {
+    "n": "Kanoottilaulu",
+    "s": 3
+   },
+   {
+    "n": "Muumi Muumi",
+    "s": 3
+   },
+   {
+    "n": "Philadelphian jättiläissammakot",
+    "s": 3
+   },
+   {
+    "n": "Kissa ja myyrä",
+    "s": 3
+   },
+   {
+    "n": "Kuinka saisin rikki kookospähkinän",
+    "s": 3
+   },
+   {
+    "n": "Histamiinin laulu",
+    "s": 3
+   },
+   {
+    "n": "Vislaa vaan",
+    "s": 3
+   },
+   {
+    "n": "Alfred J. Kwak",
+    "s": 3
+   },
+   {
+    "n": "Sankarit",
+    "s": 3
+   },
+   {
+    "n": "Vaahteramäen Eemeli",
+    "s": 3
+   },
+   {
+    "n": "Prinsessa Ruusunen",
+    "s": 3
+   },
+   {
+    "n": "Kokkilaulu",
+    "s": 3
+   },
+   {
+    "n": "Saarenlaulu",
+    "s": 3
+   },
+   {
+    "n": "Aarresaaren salaisuus",
+    "s": 3
+   },
+   {
+    "n": "Daiga-daiga-duu",
+    "s": 3
+   },
+   {
+    "n": "Jimmyn banjo",
+    "s": 3
+   },
+   {
+    "n": "Pitkäjukkarockpoppoo",
+    "s": 3
+   },
+   {
+    "n": "Leijonaa mä metsästän",
+    "s": 3
+   },
+   {
+    "n": "Itsensäpelottelulaulu",
+    "s": 3
+   },
+   {
+    "n": "Tässä tulee Risto Räppääjä",
+    "s": 3
+   },
+   {
+    "n": "Hesseli kissa",
+    "s": 3
+   },
+   {
+    "n": "Vaarallista elämää",
+    "s": 3
+   },
+   {
+    "n": "Pigviinitanssi",
+    "s": 3
+   },
+   {
+    "n": "Sammakoiden kuoro",
+    "s": 3
+   },
+   {
+    "n": "Jee jee jee",
+    "s": 3
+   },
+   {
+    "n": "Karuselli",
+    "s": 3
+   },
+   {
+    "n": "Nokipoika",
+    "s": 3
+   },
+   {
+    "n": "Hämähäkki",
+    "s": 3
+   },
+   {
+    "n": "KESÄLOMA-ROCK",
+    "s": 3
+   },
+   {
+    "n": "VIIKONPÄIVÄT",
+    "s": 3
+   },
+   {
+    "n": "ILOINEN AMPIAINEN JA VANHA ROKKARI",
+    "s": 3
+   },
+   {
+    "n": "PÖLLÖ-ROCK",
+    "s": 3
+   },
+   {
+    "n": "KISSALAULU",
+    "s": 3
+   },
+   {
+    "n": "KYMMENEN PIENTÄ INTIAANIPOIKAA",
+    "s": 3
+   },
+   {
+    "n": "HUVIPUISTORALLI",
+    "s": 3
+   },
+   {
+    "n": "My little pony",
+    "s": 3
+   },
+   {
+    "n": "Autiotalo",
+    "s": 3
+   },
+   {
+    "n": "Ville vallaton = dennis",
+    "s": 3
+   },
+   {
+    "n": "Pieni ankanpoikanen = little white duck",
+    "s": 3
+   },
+   {
+    "n": "Jospas minä kissan saisin",
+    "s": 3
+   },
+   {
+    "n": "Hyvännäköinen",
+    "s": 3
+   },
+   {
+    "n": "Denver dinosaurus",
+    "s": 3
+   },
+   {
+    "n": "Peukaloisen retket = die wunderbaren reisen nils holgersson",
+    "s": 3
+   },
+   {
+    "n": "Tom ja jerry",
+    "s": 3
+   },
+   {
+    "n": "Maija mehiläinen = die biene maja",
+    "s": 3
+   },
+   {
+    "n": "Liisa ihmemaassa = alice in wünderland",
+    "s": 3
+   },
+   {
+    "n": "Tomppa ja sammakonpojat",
+    "s": 3
+   },
+   {
+    "n": "Hiutalelapset",
+    "s": 3
+   },
+   {
+    "n": "Kova kingi",
+    "s": 3
+   },
+   {
+    "n": "Joulupukin aattoilta",
+    "s": 3
+   },
+   {
+    "n": "Koska meillä on joulu",
+    "s": 3
+   },
+   {
+    "n": "Jollei jouluna ole lunta",
+    "s": 3
+   },
+   {
+    "n": "Hei tonttu-ukot hyppikää",
+    "s": 3
+   },
+   {
+    "n": "Joulupukin matka",
+    "s": 3
+   },
+   {
+    "n": "Joulu on tullut taas",
+    "s": 3
+   },
+   {
+    "n": "Oi kuusipuu",
+    "s": 3
+   },
+   {
+    "n": "Enkeli taivaan",
+    "s": 3
+   },
+   {
+    "n": "Joulupukin maa",
+    "s": 3
+   },
+   {
+    "n": "Joulupukki, joulupukki",
+    "s": 3
+   },
+   {
+    "n": "Leipuri Pulla",
+    "s": 3
+   },
+   {
+    "n": "Avaruus",
+    "s": 3
+   },
+   {
+    "n": "Joulu on jul",
+    "s": 3
+   },
+   {
+    "n": "Tonttuleikki",
+    "s": 3
+   },
+   {
+    "n": "Joulu joutuu",
+    "s": 3
+   },
+   {
+    "n": "Mökin väki",
+    "s": 3
+   },
+   {
+    "n": "Tonttuhyppely",
+    "s": 3
+   },
+   {
+    "n": "Talvella",
+    "s": 3
+   },
+   {
+    "n": "Lumiukkomarssi",
+    "s": 3
+   },
+   {
+    "n": "Tonttuorkesteri",
+    "s": 3
+   },
+   {
+    "n": "Joulusauna-Rock",
+    "s": 3
+   },
+   {
+    "n": "Jääkarhujen kahvila",
+    "s": 3
+   },
+   {
+    "n": "Joulukuusi",
+    "s": 3
+   },
+   {
+    "n": "Viisi lumiukkoa",
+    "s": 3
+   },
+   {
+    "n": "Pikkuinen tonttu",
+    "s": 3
+   },
+   {
+    "n": "Joulumuorin perhe",
+    "s": 3
+   },
+   {
+    "n": "Tonttuja",
+    "s": 3
+   },
+   {
+    "n": "Saako joulu sisään tulla?",
+    "s": 3
+   },
+   {
+    "n": "Maatilan joulu",
+    "s": 3
+   },
+   {
+    "n": "Mukaan sä tuu",
+    "s": 3
+   },
+   {
+    "n": "Aamuin, illoin",
+    "s": 3
+   },
+   {
+    "n": "Kassit käsissäin",
+    "s": 3
+   },
+   {
+    "n": "Hämähäkki-rock",
+    "s": 3
+   },
+   {
+    "n": "Puhaltamaan",
+    "s": 3
+   },
+   {
+    "n": "Junan lähtö",
+    "s": 3
+   },
+   {
+    "n": "Päinvastoin",
+    "s": 3
+   },
+   {
+    "n": "Laiska lehmä",
+    "s": 3
+   },
+   {
+    "n": "Kaivan monttua",
+    "s": 3
+   },
+   {
+    "n": "Ei sais",
+    "s": 3
+   },
+   {
+    "n": "Pölkkypää",
+    "s": 3
+   },
+   {
+    "n": "Maasta se sienikin",
+    "s": 3
+   },
+   {
+    "n": "Astronautit",
+    "s": 3
+   },
+   {
+    "n": "Lotta",
+    "s": 3
+   },
+   {
+    "n": "Kulkuri",
+    "s": 3
+   },
+   {
+    "n": "Elefantti ja norsu",
+    "s": 3
+   },
+   {
+    "n": "Tekis mieli soittaa",
+    "s": 3
+   },
+   {
+    "n": "Piilossa",
+    "s": 3
+   },
+   {
+    "n": "Hervoton hepuli",
+    "s": 3
+   },
+   {
+    "n": "Aurinko laskee",
+    "s": 3
+   },
+   {
+    "n": "Pieni laulu",
+    "s": 3
+   },
+   {
+    "n": "Pallo",
+    "s": 3
+   },
+   {
+    "n": "Coco-krokotiili",
+    "s": 3
+   },
+   {
+    "n": "Mustekala mummo",
+    "s": 3
+   },
+   {
+    "n": "Uu onni gonna",
+    "s": 3
+   },
+   {
+    "n": "Eno Etukeno",
+    "s": 3
+   },
+   {
+    "n": "Töihin sirkukseen",
+    "s": 3
+   },
+   {
+    "n": "Luurangon unelma",
+    "s": 3
+   },
+   {
+    "n": "Roxammakko",
+    "s": 3
+   },
+   {
+    "n": "Tuuli",
+    "s": 3
+   },
+   {
+    "n": "Fröbelin vaari",
+    "s": 3
+   },
+   {
+    "n": "Apinatanssi",
+    "s": 3
+   },
+   {
+    "n": "Monitoimikone",
+    "s": 3
+   },
+   {
+    "n": "On vanha ukko kuollut",
+    "s": 3
+   },
+   {
+    "n": "Tautinen blues",
+    "s": 3
+   },
+   {
+    "n": "Pakko mennä nukkumaan",
+    "s": 3
+   },
+   {
+    "n": "Soitan suuta",
+    "s": 3
+   },
+   {
+    "n": "Hedelmäsalaatti",
+    "s": 3
+   },
+   {
+    "n": "Sormitaputus",
+    "s": 3
+   },
+   {
+    "n": "Haisunäätä",
+    "s": 3
+   },
+   {
+    "n": "Paa-paa-palikka",
+    "s": 3
+   },
+   {
+    "n": "Kirppu kotieläimeksi",
+    "s": 3
+   },
+   {
+    "n": "Matkailu avartaa",
+    "s": 3
+   },
+   {
+    "n": "Etana",
+    "s": 3
+   },
+   {
+    "n": "Hankalajuttu",
+    "s": 3
+   },
+   {
+    "n": "7-leikki",
+    "s": 3
+   },
+   {
+    "n": "Laivan lastaus",
+    "s": 3
+   },
+   {
+    "n": "Rouva Huttunen",
+    "s": 3
+   },
+   {
+    "n": "Rytmijalka",
+    "s": 3
+   },
+   {
+    "n": "Koira, kissa ja varis",
+    "s": 3
+   },
+   {
+    "n": "Perhonen",
+    "s": 3
+   },
+   {
+    "n": "Taputan",
+    "s": 3
+   },
+   {
+    "n": "Japadi-jap",
+    "s": 3
+   },
+   {
+    "n": "Kanalassa tapahtuu",
+    "s": 3
+   },
+   {
+    "n": "Ha-he-hi-ho-hu-hy-hå-hä-höö",
+    "s": 3
+   },
+   {
+    "n": "Letkujumppa",
+    "s": 3
+   },
+   {
+    "n": "Peikon punnitus",
+    "s": 3
+   },
+   {
+    "n": "Heikki ja Kaija",
+    "s": 3
+   },
+   {
+    "n": "Konkkis",
+    "s": 3
+   },
+   {
+    "n": "Eläimellinen uimakoulu",
+    "s": 3
+   },
+   {
+    "n": "Yksin satulassa",
+    "s": 3
+   },
+   {
+    "n": "Tahdon lentää",
+    "s": 3
+   },
+   {
+    "n": "Niilon näppylät",
+    "s": 3
+   },
+   {
+    "n": "Sikamainen juttu",
+    "s": 3
+   },
+   {
+    "n": "Haivaara",
+    "s": 3
+   },
+   {
+    "n": "Lahjapaketti",
+    "s": 3
+   },
+   {
+    "n": "Rumpali Rumba-Ali",
+    "s": 3
+   },
+   {
+    "n": "Peilin edessä",
+    "s": 3
+   },
+   {
+    "n": "Svengi-jengi",
+    "s": 3
+   },
+   {
+    "n": "Naapurin sika",
+    "s": 3
+   },
+   {
+    "n": "Rockia Fröba",
+    "s": 3
+   },
+   {
+    "n": "Rapuperhe",
+    "s": 3
+   },
+   {
+    "n": "I-buu-i-tai",
+    "s": 3
+   },
+   {
+    "n": "Kivi, sakset, paperi",
+    "s": 3
+   },
+   {
+    "n": "Kastemato ja kimalainen",
+    "s": 3
+   },
+   {
+    "n": "Suutari, räätäli",
+    "s": 3
+   },
+   {
+    "n": "Eläinkasvit",
+    "s": 3
+   },
+   {
+    "n": "Sattuu",
+    "s": 3
+   },
+   {
+    "n": "Tänk juu",
+    "s": 3
+   },
+   {
+    "n": "Lällätys",
+    "s": 3
+   },
+   {
+    "n": "Harmaa lokki",
+    "s": 3
+   },
+   {
+    "n": "Harakka-loru",
+    "s": 3
+   },
+   {
+    "n": "Kollikissa harrastaa",
+    "s": 3
+   },
+   {
+    "n": "Koirakoulu",
+    "s": 3
+   },
+   {
+    "n": "Herne rokkaa",
+    "s": 3
+   },
+   {
+    "n": "Strutsi",
+    "s": 3
+   },
+   {
+    "n": "Onko vastahasi tullut",
+    "s": 3
+   },
+   {
+    "n": "Päivänsankarille",
+    "s": 3
+   },
+   {
+    "n": "Terve, moro",
+    "s": 3
+   },
+   {
+    "n": "Unikuvia",
+    "s": 3
+   },
+   {
+    "n": "Jee jee",
+    "s": 3
+   },
+   {
+    "n": "Aaluette",
+    "s": 3
+   },
+   {
+    "n": "Sardiinilaulu",
+    "s": 3
+   },
+   {
+    "n": "Ukko Nooan perhe",
+    "s": 3
+   },
+   {
+    "n": "Kymmenen maukasta makkaraa",
+    "s": 3
+   },
+   {
+    "n": "Kynttilä",
+    "s": 3
+   },
+   {
+    "n": "Joulutoitotus",
+    "s": 3
+   },
+   {
+    "n": "Tonttulan aamujumppa",
+    "s": 3
+   },
+   {
+    "n": "Tonttu lähti matkaan",
+    "s": 3
+   },
+   {
+    "n": "Timppa-tonttu",
+    "s": 3
+   },
+   {
+    "n": "Piparkakkupoika",
+    "s": 3
+   },
+   {
+    "n": "Tonttu kiertää kartanoa",
+    "s": 3
+   },
+   {
+    "n": "Mökökökököntys",
+    "s": 3
+   },
+   {
+    "n": "Saunatontut",
+    "s": 3
+   },
+   {
+    "n": "Oma lumiukko",
+    "s": 3
+   },
+   {
+    "n": "Tonttuillaan",
+    "s": 3
+   },
+   {
+    "n": "12 naulaa",
+    "s": 3
+   },
+   {
+    "n": "Poropeukalo",
+    "s": 3
+   },
+   {
+    "n": "Lahjalista",
+    "s": 3
+   },
+   {
+    "n": "Tonttujen paja",
+    "s": 3
+   },
+   {
+    "n": "Puuronkeitto",
+    "s": 3
+   },
+   {
+    "n": "Intiaanien joululaulu",
+    "s": 3
+   },
+   {
+    "n": "Teille teitä",
+    "s": 3
+   },
+   {
+    "n": "Autolla ajetaan",
+    "s": 3
+   },
+   {
+    "n": "Fillarilla",
+    "s": 3
+   },
+   {
+    "n": "Lits, läts",
+    "s": 3
+   },
+   {
+    "n": "Lumiukot",
+    "s": 3
+   },
+   {
+    "n": "Peikkopiiri",
+    "s": 3
+   },
+   {
+    "n": "Huutokaupassa",
+    "s": 3
+   },
+   {
+    "n": "Keinutaan",
+    "s": 3
+   },
+   {
+    "n": "Mun boogie",
+    "s": 3
+   },
+   {
+    "n": "Vanha reissaaja",
+    "s": 3
+   },
+   {
+    "n": "Jaksaa heilua",
+    "s": 3
+   },
+   {
+    "n": "Maaleja",
+    "s": 3
+   },
+   {
+    "n": "Jalalla",
+    "s": 3
+   },
+   {
+    "n": "Viisi pientä dinoa",
+    "s": 3
+   },
+   {
+    "n": "Meripoika",
+    "s": 3
+   },
+   {
+    "n": "Urheiluliikkeitä 4",
+    "s": 3
+   },
+   {
+    "n": "Rokkia Fröba",
+    "s": 3
+   },
+   {
+    "n": "Peikkolan aamujumppa",
+    "s": 3
+   },
+   {
+    "n": "Varma nakki",
+    "s": 3
+   },
+   {
+    "n": "Kolme rastasta",
+    "s": 3
+   },
+   {
+    "n": "Hiekkakakut",
+    "s": 3
+   },
+   {
+    "n": "Vedetään alusta",
+    "s": 3
+   },
+   {
+    "n": "Ilotulitus",
+    "s": 3
+   },
+   {
+    "n": "Unta näät",
+    "s": 3
+   },
+   {
+    "n": "Leikkitunti",
+    "s": 3
+   },
+   {
+    "n": "Kuningas jumppaa",
+    "s": 3
+   },
+   {
+    "n": "Missähän ne korvat on",
+    "s": 3
+   },
+   {
+    "n": "Värikäs laulu",
+    "s": 3
+   },
+   {
+    "n": "Tanssivarpaat",
+    "s": 3
+   },
+   {
+    "n": "Sormi on linnun laulupuu",
+    "s": 3
+   },
+   {
+    "n": "Isoisän navetta",
+    "s": 3
+   },
+   {
+    "n": "Minä näin",
+    "s": 3
+   },
+   {
+    "n": "Oravalla veitikalla",
+    "s": 3
+   },
+   {
+    "n": "Ystäväni tuttavani",
+    "s": 3
+   },
+   {
+    "n": "Viisi veljestä",
+    "s": 3
+   },
+   {
+    "n": "Hyvästelylaulu",
+    "s": 3
+   },
+   {
+    "n": "Puhu hiljaa silakoista",
+    "s": 3
+   },
+   {
+    "n": "Dinosaurus rex ja keiju",
+    "s": 3
+   },
+   {
+    "n": "Ajellaan vaan",
+    "s": 3
+   },
+   {
+    "n": "Harakan tarakka",
+    "s": 3
+   },
+   {
+    "n": "Varvaslaulu",
+    "s": 3
+   },
+   {
+    "n": "Apinalaulu",
+    "s": 3
+   },
+   {
+    "n": "Juoksee metsähiiroset",
+    "s": 3
+   },
+   {
+    "n": "Pikkupupun herkkulaulu",
+    "s": 3
+   },
+   {
+    "n": "Pikku pörriäinen",
+    "s": 3
+   },
+   {
+    "n": "Piparkakkutalossa",
+    "s": 3
+   },
+   {
+    "n": "Soittorasia",
+    "s": 3
+   },
+   {
+    "n": "Kilipukin Navettabändi",
+    "s": 3
+   },
+   {
+    "n": "Mama Waruno",
+    "s": 3
+   },
+   {
+    "n": "Peikkopolkka",
+    "s": 3
+   },
+   {
+    "n": "Tili-Pikkunen Ja Taru-Takkunen",
+    "s": 3
+   },
+   {
+    "n": "Maahan Tarujen",
+    "s": 3
+   },
+   {
+    "n": "John Kanaka",
+    "s": 3
+   },
+   {
+    "n": "Nalle-Kalle",
+    "s": 3
+   },
+   {
+    "n": "Vaarin Saari",
+    "s": 3
+   },
+   {
+    "n": "Posteljooni",
+    "s": 3
+   },
+   {
+    "n": "Nalle Puhin Sadelaulu",
+    "s": 3
+   },
+   {
+    "n": "Autonrämärokki",
+    "s": 3
+   },
+   {
+    "n": "Reisuutunti",
+    "s": 3
+   },
+   {
+    "n": "Lähtekäämme reissuun",
+    "s": 3
+   },
+   {
+    "n": "Mitä tänään tekisin",
+    "s": 3
+   },
+   {
+    "n": "Oravasatu",
+    "s": 3
+   },
+   {
+    "n": "Pupu ja mäyra",
+    "s": 3
+   },
+   {
+    "n": "Reissureggae",
+    "s": 3
+   },
+   {
+    "n": "Mennään muille maille",
+    "s": 3
+   },
+   {
+    "n": "Kengurumatka",
+    "s": 3
+   },
+   {
+    "n": "Eläintarhaan",
+    "s": 3
+   },
+   {
+    "n": "Pitkäsäärinen",
+    "s": 3
+   },
+   {
+    "n": "Teetkö näin?",
+    "s": 3
+   },
+   {
+    "n": "Trullan trullan",
+    "s": 3
+   },
+   {
+    "n": "Kiukkuloru",
+    "s": 3
+   },
+   {
+    "n": "Valonsäde",
+    "s": 3
+   },
+   {
+    "n": "Taikapeitto",
+    "s": 3
+   },
+   {
+    "n": "Kameli",
+    "s": 3
+   },
+   {
+    "n": "On tumma yö",
+    "s": 3
+   },
+   {
+    "n": "Buffalo Jim",
+    "s": 3
+   },
+   {
+    "n": "Hiljaa Hiljaa",
+    "s": 3
+   },
+   {
+    "n": "Hiiri Hupakko",
+    "s": 3
+   },
+   {
+    "n": "On kiva soittaa orkesterissa",
+    "s": 3
+   },
+   {
+    "n": "Hei dum duubi",
+    "s": 3
+   },
+   {
+    "n": "Ullakon aarre",
+    "s": 3
+   },
+   {
+    "n": "Lypsylaulu",
+    "s": 3
+   },
+   {
+    "n": "Isoisänalle ja isoäitinalle",
+    "s": 3
+   },
+   {
+    "n": "Nallejami",
+    "s": 3
+   },
+   {
+    "n": "Antaa tuulen tuivertaa",
+    "s": 3
+   },
+   {
+    "n": "Sakke salamanteri",
+    "s": 3
+   },
+   {
+    "n": "Autolla ajetaan varo-varovasti",
+    "s": 3
+   },
+   {
+    "n": "Neiti hämähäkki",
+    "s": 3
+   },
+   {
+    "n": "Lepakkolaulu",
+    "s": 3
+   },
+   {
+    "n": "Heinäkeijujen laulu",
+    "s": 3
+   },
+   {
+    "n": "Kamelit yössä",
+    "s": 3
+   },
+   {
+    "n": "Matka lelumaahan",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti-Nallen räppi",
+    "s": 3
+   },
+   {
+    "n": "Ti-Tin ja Taun aamuherätys",
+    "s": 3
+   },
+   {
+    "n": "Laula Ti-Ti-Nallen kanssa",
+    "s": 3
+   },
+   {
+    "n": "Hyvä mieli",
+    "s": 3
+   },
+   {
+    "n": "Hassu velho",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti-nNllen naamiaiset",
+    "s": 3
+   },
+   {
+    "n": "Valonappi",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen perhe Ikaalisissa",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen aattoaamu",
+    "s": 3
+   },
+   {
+    "n": "Miks' jouluna täytyy touhottaa?",
+    "s": 3
+   },
+   {
+    "n": "Lumihiutale",
+    "s": 3
+   },
+   {
+    "n": "On hauskaa tontuilla",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen lahjalista joulupukille",
+    "s": 3
+   },
+   {
+    "n": "Voi jos tonttu näki",
+    "s": 3
+   },
+   {
+    "n": "Lapsen joululaulu",
+    "s": 3
+   },
+   {
+    "n": "Joulupukin karvalakki",
+    "s": 3
+   },
+   {
+    "n": "Onkos kilttejä lapsia?",
+    "s": 3
+   },
+   {
+    "n": "Metsän joulu",
+    "s": 3
+   },
+   {
+    "n": "Nissepolkka",
+    "s": 3
+   },
+   {
+    "n": "Nalleperheen jouluyö",
+    "s": 3
+   },
+   {
+    "n": "Nalleperhe",
+    "s": 3
+   },
+   {
+    "n": "Minkä äänen kuulet?",
+    "s": 3
+   },
+   {
+    "n": "Nallekalle",
+    "s": 3
+   },
+   {
+    "n": "Rytmiloru",
+    "s": 3
+   },
+   {
+    "n": "Don Kati",
+    "s": 3
+   },
+   {
+    "n": "Napa",
+    "s": 3
+   },
+   {
+    "n": "Röpönallen räppi",
+    "s": 3
+   },
+   {
+    "n": "Kuus' pikku karhua",
+    "s": 3
+   },
+   {
+    "n": "Tuttiorkesteri",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen rytmiretki",
+    "s": 3
+   },
+   {
+    "n": "Pulkkamäki",
+    "s": 3
+   },
+   {
+    "n": "Kellarin asukkaat",
+    "s": 3
+   },
+   {
+    "n": "Jänöleikki",
+    "s": 3
+   },
+   {
+    "n": "Pyöriötanssi",
+    "s": 3
+   },
+   {
+    "n": "Ystävät on tärkeitä",
+    "s": 3
+   },
+   {
+    "n": "Rytmisaappaat",
+    "s": 3
+   },
+   {
+    "n": "Kenen tassut taputtaa?",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen kumppa",
+    "s": 3
+   },
+   {
+    "n": "Kaikurytmit",
+    "s": 3
+   },
+   {
+    "n": "Nallevauva",
+    "s": 3
+   },
+   {
+    "n": "Ti-Tin tutti",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen kaverit",
+    "s": 3
+   },
+   {
+    "n": "Ankkalaulu",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen laulutupa",
+    "s": 3
+   },
+   {
+    "n": "Sormileikki",
+    "s": 3
+   },
+   {
+    "n": "Rämpyti-ti",
+    "s": 3
+   },
+   {
+    "n": "Ullakolla narisee",
+    "s": 3
+   },
+   {
+    "n": "Hiirenhiljaa",
+    "s": 3
+   },
+   {
+    "n": "Karhutarina",
+    "s": 3
+   },
+   {
+    "n": "Ei oo mitään tekemistä",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen harhanäky",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen kanssa",
+    "s": 3
+   },
+   {
+    "n": "Etana-Elli",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen talossa tapahtuu",
+    "s": 3
+   },
+   {
+    "n": "Väärä ovi",
+    "s": 3
+   },
+   {
+    "n": "Nalleperhe paukuttaa",
+    "s": 3
+   },
+   {
+    "n": "Karhunlapset",
+    "s": 3
+   },
+   {
+    "n": "Tilijali tulijali",
+    "s": 3
+   },
+   {
+    "n": "Rutkasti onnea",
+    "s": 3
+   },
+   {
+    "n": "Karhunpoika sairastaa",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen metsätie",
+    "s": 3
+   },
+   {
+    "n": "Tassut taputtaa",
+    "s": 3
+   },
+   {
+    "n": "Käsi kädessä",
+    "s": 3
+   },
+   {
+    "n": "Tuhkimo Ullakolla",
+    "s": 3
+   },
+   {
+    "n": "Tuuthan pitämään hauskaa",
+    "s": 3
+   },
+   {
+    "n": "Hei nallet, lennetän",
+    "s": 3
+   },
+   {
+    "n": "Tässä ja tänään",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nalle foxi",
+    "s": 3
+   },
+   {
+    "n": "Hirsimetsärokki",
+    "s": 3
+   },
+   {
+    "n": "Joodaleijaa",
+    "s": 3
+   },
+   {
+    "n": "Sataa, sataa ihanaa",
+    "s": 3
+   },
+   {
+    "n": "Ti-Tin varjofunk",
+    "s": 3
+   },
+   {
+    "n": "Voimme lentää",
+    "s": 3
+   },
+   {
+    "n": "Poutapilviblues",
+    "s": 3
+   },
+   {
+    "n": "Jouluenkeli",
+    "s": 3
+   },
+   {
+    "n": "Hammaspeikot lakoon",
+    "s": 3
+   },
+   {
+    "n": "Kaksi oikealle",
+    "s": 3
+   },
+   {
+    "n": "Ti-ti-humppa",
+    "s": 3
+   },
+   {
+    "n": "Tuhatjalkainen",
+    "s": 3
+   },
+   {
+    "n": "Amppari-pamppari",
+    "s": 3
+   },
+   {
+    "n": "Jarrusukan kuminastat",
+    "s": 3
+   },
+   {
+    "n": "Rami ja kitara",
+    "s": 3
+   },
+   {
+    "n": "Tassut heilumaan",
+    "s": 3
+   },
+   {
+    "n": "Kuunsilta",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen jonoleikki",
+    "s": 3
+   },
+   {
+    "n": "Pyöri, pyöri ympäri",
+    "s": 3
+   },
+   {
+    "n": "Uimaan pulikoimaan",
+    "s": 3
+   },
+   {
+    "n": "Jumppavenytykset",
+    "s": 3
+   },
+   {
+    "n": "Retkilaulu",
+    "s": 3
+   },
+   {
+    "n": "Uimaan",
+    "s": 3
+   },
+   {
+    "n": "Aavekaupunki",
+    "s": 3
+   },
+   {
+    "n": "Souda sukkelaan",
+    "s": 3
+   },
+   {
+    "n": "Pidä itsestäs huolta nalle",
+    "s": 3
+   },
+   {
+    "n": "Rytmi kiertää",
+    "s": 3
+   },
+   {
+    "n": "Junppavenytykset",
+    "s": 3
+   },
+   {
+    "n": "Liidän ja kiidän",
+    "s": 3
+   },
+   {
+    "n": "Maailmanpyörä",
+    "s": 3
+   },
+   {
+    "n": "Kaloja meressä",
+    "s": 3
+   },
+   {
+    "n": "Nappaan, nappaan",
+    "s": 3
+   },
+   {
+    "n": "Hiihtoretki",
+    "s": 3
+   },
+   {
+    "n": "Rakennetaan karsina",
+    "s": 3
+   },
+   {
+    "n": "Yksinäinen lumikinos",
+    "s": 3
+   },
+   {
+    "n": "Veto ja veto",
+    "s": 3
+   },
+   {
+    "n": "Salaperäinen lumiluola",
+    "s": 3
+   },
+   {
+    "n": "Pian nähdään",
+    "s": 3
+   },
+   {
+    "n": "Hiio-hoi",
+    "s": 3
+   },
+   {
+    "n": "Aito ystävyys",
+    "s": 3
+   },
+   {
+    "n": "Mikä kurnii vatsassa?",
+    "s": 3
+   },
+   {
+    "n": "Meren sylissä",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nalle ja Ti-Ri Vauva",
+    "s": 3
+   },
+   {
+    "n": "Myrskytuulen tanssi",
+    "s": 3
+   },
+   {
+    "n": "Pottapolkka",
+    "s": 3
+   },
+   {
+    "n": "Paras lahja",
+    "s": 3
+   },
+   {
+    "n": "Ti-Ti Nallen aamuherätys",
+    "s": 3
+   },
+   {
+    "n": "Rakkauden palanen",
+    "s": 3
+   },
+   {
+    "n": "Avaruuden maisema",
+    "s": 3
+   },
+   {
+    "n": "Pieni tyttö tylleröinen",
+    "s": 3
+   },
+   {
+    "n": "Uinu nekke pieni, vierelläin",
+    "s": 3
+   },
+   {
+    "n": "Vedenneito",
+    "s": 3
+   },
+   {
+    "n": "Suruvaippa",
+    "s": 3
+   },
+   {
+    "n": "Uppo-Nallen talviuni",
+    "s": 3
+   },
+   {
+    "n": "Vedenpinnan alla",
+    "s": 3
+   },
+   {
+    "n": "Kerro satu",
+    "s": 3
+   },
+   {
+    "n": "Laulu oravasta",
+    "s": 3
+   },
+   {
+    "n": "Jo nouskaa",
+    "s": 3
+   },
+   {
+    "n": "Tikin, takin tikka hakkaa",
+    "s": 3
+   },
+   {
+    "n": "Iloinen tikka",
+    "s": 3
+   },
+   {
+    "n": "Lintuset",
+    "s": 3
+   },
+   {
+    "n": "Tuli luokseni lintu",
+    "s": 3
+   },
+   {
+    "n": "Etana, etana, näytä sarves'",
+    "s": 3
+   },
+   {
+    "n": "Vekkuli sammakko",
+    "s": 3
+   },
+   {
+    "n": "Sammakkomummo",
+    "s": 3
+   },
+   {
+    "n": "Neiti Kerttuli",
+    "s": 3
+   },
+   {
+    "n": "Ahne hiirulainen",
+    "s": 3
+   },
+   {
+    "n": "Juokse hiiri",
+    "s": 3
+   },
+   {
+    "n": "Eläinlaulu",
+    "s": 3
+   },
+   {
+    "n": "Mull' on hyvä hevonen",
+    "s": 3
+   },
+   {
+    "n": "Kiinan keisari ratsastaa",
+    "s": 3
+   },
+   {
+    "n": "Karhu Pörröturkki",
+    "s": 3
+   },
+   {
+    "n": "Valas",
+    "s": 3
+   },
+   {
+    "n": "Silkkiperhosentoukat",
+    "s": 3
+   },
+   {
+    "n": "Pieni laiskiainen",
+    "s": 3
+   },
+   {
+    "n": "Aa aa ankka",
+    "s": 3
+   },
+   {
+    "n": "Cot Cot",
+    "s": 3
+   },
+   {
+    "n": "Dilliä ja piparjuurta",
+    "s": 3
+   },
+   {
+    "n": "Emokissa",
+    "s": 3
+   },
+   {
+    "n": "Fiuu",
+    "s": 3
+   },
+   {
+    "n": "Goljatti",
+    "s": 3
+   },
+   {
+    "n": "Heppuli",
+    "s": 3
+   },
+   {
+    "n": "Juppe-koira",
+    "s": 3
+   },
+   {
+    "n": "Koppakuoriainen",
+    "s": 3
+   },
+   {
+    "n": "Lumikki",
+    "s": 3
+   },
+   {
+    "n": "Mehiläisten mökissä",
+    "s": 3
+   },
+   {
+    "n": "Niku-porsas",
+    "s": 3
+   },
+   {
+    "n": "Otto",
+    "s": 3
+   },
+   {
+    "n": "Pelle-pässi",
+    "s": 3
+   },
+   {
+    "n": "Röh-röh",
+    "s": 3
+   },
+   {
+    "n": "Surrur",
+    "s": 3
+   },
+   {
+    "n": "Tipu, tipu",
+    "s": 3
+   },
+   {
+    "n": "Ulla, pieni karitsa",
+    "s": 3
+   },
+   {
+    "n": "Vellamo",
+    "s": 3
+   },
+   {
+    "n": "Yöllä",
+    "s": 3
+   },
+   {
+    "n": "Äkäinen",
+    "s": 3
+   },
+   {
+    "n": "Öö Öö",
+    "s": 3
+   },
+   {
+    "n": "Koira ikkunassa",
+    "s": 3
+   },
+   {
+    "n": "Pahaa sutta ken pelkäisi?",
+    "s": 3
+   },
+   {
+    "n": "Pupu Tupuna",
+    "s": 3
+   },
+   {
+    "n": "Paras kukko",
+    "s": 3
+   },
+   {
+    "n": "Kissa ja hiiri",
+    "s": 3
+   },
+   {
+    "n": "Minä rakastan",
+    "s": 3
+   },
+   {
+    "n": "Sammakkokuoro",
+    "s": 3
+   },
+   {
+    "n": "Kotieläinten laulukilpailut",
+    "s": 3
+   },
+   {
+    "n": "Jänönen",
+    "s": 3
+   },
+   {
+    "n": "Miukulan mauku pinteessä",
+    "s": 3
+   },
+   {
+    "n": "Jänöpupu ristiturpa",
+    "s": 3
+   },
+   {
+    "n": "Pupu Tupunan synttärit",
+    "s": 3
+   },
+   {
+    "n": "Näitkö?",
+    "s": 3
+   },
+   {
+    "n": "Kanaset",
+    "s": 3
+   },
+   {
+    "n": "Pikku-Mirri viirusilmä",
+    "s": 3
+   },
+   {
+    "n": "Toivomuksia",
+    "s": 3
+   },
+   {
+    "n": "Rohkeat kissanpojat",
+    "s": 3
+   },
+   {
+    "n": "Minä tykkään sammakoista",
+    "s": 3
+   },
+   {
+    "n": "Pingviiniherran liivinnappi",
+    "s": 3
+   },
+   {
+    "n": "Aamu kanalassa",
+    "s": 3
+   },
+   {
+    "n": "Merileijona",
+    "s": 3
+   },
+   {
+    "n": "Meidän kissa",
+    "s": 3
+   },
+   {
+    "n": "Es tanzt ein Bi-Ba-Butzemann",
+    "s": 2.9
+   },
+   {
+    "n": "Thirty days hath September",
+    "s": 2.9
+   },
+   {
+    "n": "Oi Khodyt Son Kolo Vikon",
+    "s": 2.9
+   },
+   {
+    "n": "Lasst uns froh und munter sein",
+    "s": 2.9
+   },
+   {
+    "n": "Three Blind Mice",
+    "s": 2.9
+   },
+   {
+    "n": "Nanatsu no Ko",
+    "s": 2.9
+   },
+   {
+    "n": "She'll Be Coming 'Round the Mountain",
+    "s": 2.6
+   },
+   {
+    "n": "Little Jack Horner",
+    "s": 2.6
+   },
+   {
+    "n": "Here We Go Round the Mulberry Bush",
+    "s": 2.6
+   },
+   {
+    "n": "Boku wa Kuma",
+    "s": 2.6
+   },
+   {
+    "n": "Hey Diddle Diddle",
+    "s": 2.6
+   },
+   {
+    "n": "Sing a Song of Sixpence",
+    "s": 2.6
+   },
+   {
+    "n": "Ar Hyd y Nos",
+    "s": 2.6
+   },
+   {
+    "n": "Idas sommarvisa",
+    "s": 2.6
+   },
+   {
+    "n": "Cock Robin",
+    "s": 2.6
+   },
+   {
+    "n": "Little Miss Muffet",
+    "s": 2.6
+   },
+   {
+    "n": "Monday's Child",
+    "s": 2.3
+   },
+   {
+    "n": "Edo Lullaby",
+    "s": 2.3
+   },
+   {
+    "n": "Berceuses du chat",
+    "s": 2.3
+   },
+   {
+    "n": "Three Little Fishies",
+    "s": 2.3
+   },
+   {
+    "n": "Hush, Little Baby",
+    "s": 2.3
+   },
+   {
+    "n": "Mickey Mouse March",
+    "s": 2.3
+   },
+   {
+    "n": "Pussy Cat Pussy Cat",
+    "s": 2.3
+   },
+   {
+    "n": "This Is the House That Jack Built",
+    "s": 2.3
+   },
+   {
+    "n": "Wee Willie Winkie",
+    "s": 2.3
+   },
+   {
+    "n": "What Are Little Boys Made Of?",
+    "s": 2.3
+   },
+   {
+    "n": "Mary, Mary, Quite Contrary",
+    "s": 2.3
+   },
+   {
+    "n": "Rain Rain Go Away",
+    "s": 2.3
+   },
+   {
+    "n": "Ladybird Ladybird",
+    "s": 2.3
+   },
+   {
+    "n": "Cock a doodle doo",
+    "s": 2.3
+   },
+   {
+    "n": "Dango 3 Kyodai",
+    "s": 2.3
+   },
+   {
+    "n": "Akatombo",
+    "s": 2.0
+   },
+   {
+    "n": "Girls and Boys Come Out To Play",
+    "s": 2.0
+   },
+   {
+    "n": "Tre pepparkaksgubbar",
+    "s": 2.0
+   },
+   {
+    "n": "One, Two, Buckle My Shoe",
+    "s": 2.0
+   },
+   {
+    "n": "Schlaf, Kindlein, schlaf",
+    "s": 2.0
+   },
+   {
+    "n": "Little Tommy Tucker",
+    "s": 2.0
+   },
+   {
+    "n": "Musevisa",
+    "s": 2.0
+   },
+   {
+    "n": "Old King Cole",
+    "s": 2.0
+   },
+   {
+    "n": "Jack Be Nimble",
+    "s": 2.0
+   },
+   {
+    "n": "Pat-a-cake, pat-a-cake, baker's man",
+    "s": 2.0
+   },
+   {
+    "n": "Ten Green Bottles",
+    "s": 2.0
+   },
+   {
+    "n": "Berend Botje",
+    "s": 2.0
+   },
+   {
+    "n": "Rock-a-bye Baby",
+    "s": 2.0
+   },
+   {
+    "n": "Simple Simon",
+    "s": 2.0
+   },
+   {
+    "n": "Taffy was a Welshman",
+    "s": 2.0
+   },
+   {
+    "n": "Raisins and Almonds",
+    "s": 2.0
+   },
+   {
+    "n": "This Little Piggy",
+    "s": 2.0
+   },
+   {
+    "n": "This Old Man",
+    "s": 2.0
+   },
+   {
+    "n": "Three Little Kittens",
+    "s": 2.0
+   },
+   {
+    "n": "Wiegenlied, D. 498",
+    "s": 2.0
+   },
+   {
+    "n": "Ding Dong Bell",
+    "s": 2.0
+   },
+   {
+    "n": "Duerme Negrito",
+    "s": 2.0
+   },
+   {
+    "n": "Mariae Wiegenlied",
+    "s": 2.0
+   },
+   {
+    "n": "Goosey Goosey Gander",
+    "s": 1.7
+   },
+   {
+    "n": "Itsuki Lullaby",
+    "s": 1.7
+   },
+   {
+    "n": "Takeda Lullaby",
+    "s": 1.7
+   },
+   {
+    "n": "Auf einem Baum ein Kuckuck",
+    "s": 1.7
+   },
+   {
+    "n": "Sockerbagaren",
+    "s": 1.7
+   },
+   {
+    "n": "Alle Vögel sind schon da",
+    "s": 1.7
+   },
+   {
+    "n": "Der Kuckuck und der Esel",
+    "s": 1.7
+   },
+   {
+    "n": "Schneeflöckchen, Weißröckchen",
+    "s": 1.7
+   },
+   {
+    "n": "Fuchs, du hast die Gans gestohlen",
+    "s": 1.7
+   },
+   {
+    "n": "Old Mother Hubbard",
+    "s": 1.7
+   },
+   {
+    "n": "Planet Saturno's harmonies",
+    "s": 1.7
+   },
+   {
+    "n": "Heidschi Bumbeidschi",
+    "s": 1.7
+   },
+   {
+    "n": "There Was a Man in Our Town",
+    "s": 1.7
+   },
+   {
+    "n": "Omanathinkal Kidavo",
+    "s": 1.7
+   },
+   {
+    "n": "Pease Porridge Hot",
+    "s": 1.7
+   },
+   {
+    "n": "Peter Peter Pumpkin Eater",
+    "s": 1.7
+   },
+   {
+    "n": "Peter Piper",
+    "s": 1.7
+   },
+   {
+    "n": "Poor Mary",
+    "s": 1.7
+   },
+   {
+    "n": "Le Carillon de Vendôme",
+    "s": 1.7
+   },
+   {
+    "n": "See Saw Margery Daw",
+    "s": 1.7
+   },
+   {
+    "n": "Skip to My Lou",
+    "s": 1.7
+   },
+   {
+    "n": "Sticks and Stones",
+    "s": 1.7
+   },
+   {
+    "n": "Pikku Quinquin",
+    "a": [
+     "P'tit quinquin"
+    ],
+    "s": 1.7
+   },
+   {
+    "n": "Ach, śpij kochanie",
+    "s": 1.7
+   },
+   {
+    "n": "The Queen of Hearts",
+    "s": 1.7
+   },
+   {
+    "n": "There Was an Old Woman Who Lived Under a Hill",
+    "s": 1.7
+   },
+   {
+    "n": "Hine E Hine",
+    "s": 1.7
+   },
+   {
+    "n": "Akai Kutsu",
+    "s": 1.7
+   },
+   {
+    "n": "Bye, baby Bunting",
+    "s": 1.7
+   },
+   {
+    "n": "Hot Cross Buns",
+    "s": 1.7
+   },
+   {
+    "n": "Raining Tacos",
+    "s": 1.7
+   },
+   {
+    "n": "Miss Polly Had a Dolly",
+    "s": 1.7
+   },
+   {
+    "n": "Uralin pihlaja",
+    "s": 1.7
+   },
+   {
+    "n": "Inu no Omawarisan",
+    "s": 1.4
+   },
+   {
+    "n": "entten tentten teelikamentten",
+    "s": 1.4
+   },
+   {
+    "n": "Five little speckled frogs",
+    "s": 1.4
+   },
+   {
+    "n": "How Many Miles to Babylon?",
+    "s": 1.4
+   },
+   {
+    "n": "Jack Sprat",
+    "s": 1.4
+   },
+   {
+    "n": "John Jacob Jingleheimer Schmidt",
+    "s": 1.4
+   },
+   {
+    "n": "Tired Sleeping Toys",
+    "s": 1.4
+   },
+   {
+    "n": "Zo san",
+    "s": 1.4
+   },
+   {
+    "n": "Sevivon sov sov sov",
+    "s": 1.4
+   },
+   {
+    "n": "Ein Mann, der sich Kolumbus nannt",
+    "s": 1.4
+   },
+   {
+    "n": "Drie kleine kleutertjes",
+    "s": 1.4
+   },
+   {
+    "n": "Morningtown Ride",
+    "s": 1.4
+   },
+   {
+    "n": "Chunga-Changa",
+    "s": 1.4
+   },
+   {
+    "n": "Jeg ved en lærkerede",
+    "s": 1.4
+   },
+   {
+    "n": "Guter Mond, du gehst so stille",
+    "s": 1.4
+   },
+   {
+    "n": "Little Boy Blue",
+    "s": 1.4
+   },
+   {
+    "n": "Mary Mack",
+    "s": 1.4
+   },
+   {
+    "n": "Mighty Lak' a Rose",
+    "s": 1.4
+   },
+   {
+    "n": "Kommt ein Vogel geflogen",
+    "s": 1.4
+   },
+   {
+    "n": "Grün, grün, grün sind alle meine Kleider",
+    "s": 1.4
+   },
+   {
+    "n": "Hark, Hark! The Dogs Do Bark",
+    "s": 1.4
+   },
+   {
+    "n": "Moriaantje zo zwart als roet",
+    "s": 1.4
+   },
+   {
+    "n": "Circenīša Ziemassvētki",
+    "s": 1.4
+   },
+   {
+    "n": "Donkey Riding",
+    "s": 1.4
+   },
+   {
+    "n": "Oyoge! Taiyaki-kun",
+    "s": 1.4
+   },
+   {
+    "n": "Pi's Lullaby",
+    "s": 1.4
+   },
+   {
+    "n": "Ride a cock horse to Banbury Cross",
+    "s": 1.4
+   },
+   {
+    "n": "Chūgoku chihō no komoriuta",
+    "a": [
+     "Chūgoku Region Lullaby"
+    ],
+    "s": 1.4
+   },
+   {
+    "n": "Rub-a-dub-dub",
+    "s": 1.4
+   },
+   {
+    "n": "Shimabara Lullaby",
+    "s": 1.4
+   },
+   {
+    "n": "Sov du lilla vide ung",
+    "s": 1.4
+   },
+   {
+    "n": "Escravos de Jó",
+    "s": 1.4
+   },
+   {
+    "n": "Little Poll Parrot",
+    "s": 1.4
+   },
+   {
+    "n": "Aan de oever van de Rotte",
+    "s": 1.4
+   },
+   {
+    "n": "A Sailor Went to Sea",
+    "s": 1.4
+   },
+   {
+    "n": "To market, to market",
+    "s": 1.4
+   },
+   {
+    "n": "Tom, Tom, the Piper's Son",
+    "s": 1.4
+   },
+   {
+    "n": "Two Tigers",
+    "s": 1.4
+   },
+   {
+    "n": "Wlazł kotek na płotek",
+    "s": 1.4
+   },
+   {
+    "n": "All the Pretty Little Horses",
+    "s": 1.4
+   },
+   {
+    "n": "Brother, Come and Dance With Me",
+    "s": 1.4
+   },
+   {
+    "n": "Did You Ever See a Lassie?",
+    "s": 1.4
+   },
+   {
+    "n": "Dong, Dong, Dongdaemun",
+    "s": 1.4
+   },
+   {
+    "n": "Lille katt",
+    "s": 1.4
+   },
+   {
+    "n": "Volevo un gatto nero",
+    "s": 1.4
+   },
+   {
+    "n": "Vaggsång till Jesus",
+    "s": 1.4
+   },
+   {
+    "n": "Toys Dancing Cha Cha Cha",
+    "s": 1.4
+   },
+   {
+    "n": "Zhao pengyou",
+    "s": 1.1
+   },
+   {
+    "n": "Ware wa Umi no Ko",
+    "s": 1.1
+   },
+   {
+    "n": "Aye-Aye",
+    "s": 1.1
+   },
+   {
+    "n": "January 1st",
+    "s": 1.1
+   },
+   {
+    "n": "Tenohira wo Taiyou ni",
+    "s": 1.1
+   },
+   {
+    "n": "Shojoji no Tanuki Bayashi",
+    "s": 1.1
+   },
+   {
+    "n": "Hato Poppo",
+    "s": 1.1
+   },
+   {
+    "n": "Sleep Safe and Warm",
+    "s": 1.1
+   },
+   {
+    "n": "Little Arabella Miller",
+    "s": 1.1
+   },
+   {
+    "n": "Where are you Going My Pretty Maid",
+    "s": 1.1
+   },
+   {
+    "n": "Une poule sur un mur",
+    "s": 1.1
+   },
+   {
+    "n": "Lovely Evening",
+    "s": 1.1
+   },
+   {
+    "n": "Bummi-Lied",
+    "s": 1.1
+   },
+   {
+    "n": "Solen er så rød, mor",
+    "s": 1.1
+   },
+   {
+    "n": "Ichinensei Ni Nattara",
+    "s": 1.1
+   },
+   {
+    "n": "The Rabbit",
+    "s": 1.1
+   },
+   {
+    "n": "Im Märzen der Bauer",
+    "s": 1.1
+   },
+   {
+    "n": "A dog came in the kitchen",
+    "s": 1.1
+   },
+   {
+    "n": "One for the Money",
+    "s": 1.1
+   },
+   {
+    "n": "Three children sliding on the ice",
+    "s": 1.1
+   },
+   {
+    "n": "Now That Night Is Near",
+    "s": 1.1
+   },
+   {
+    "n": "Three bears",
+    "s": 1.1
+   },
+   {
+    "n": "Es klappert die Mühle am rauschenden Bach",
+    "s": 1.1
+   },
+   {
+    "n": "Nuts in May",
+    "s": 1.1
+   },
+   {
+    "n": "Auf der Mauer, auf der Lauer",
+    "s": 1.1
+   },
+   {
+    "n": "Zhong taiyang",
+    "s": 1.1
+   },
+   {
+    "n": "Five Little Ducks",
+    "s": 1.1
+   },
+   {
+    "n": "Needles and Pins",
+    "s": 1.1
+   },
+   {
+    "n": "Smile In Your Sleep",
+    "s": 1.1
+   },
+   {
+    "n": "Pretty Little Dutch Girl",
+    "s": 1.1
+   },
+   {
+    "n": "Wer hat die schönsten Schäfchen",
+    "s": 1.1
+   },
+   {
+    "n": "Alle meine Entchen",
+    "s": 1.1
+   },
+   {
+    "n": "Compagnons de la Marjolaine",
+    "s": 1.1
+   },
+   {
+    "n": "Maman les p'tits bateaux",
+    "s": 1.1
+   },
+   {
+    "n": "Savez-vous planter les choux",
+    "s": 1.1
+   },
+   {
+    "n": "Trois petits chats",
+    "s": 1.1
+   },
+   {
+    "n": "Star Light",
+    "s": 1.1
+   },
+   {
+    "n": "ik ga slapen ik ben moe",
+    "s": 1.1
+   },
+   {
+    "n": "Here Comes an Old Soldier from Botany Bay",
+    "s": 1.1
+   },
+   {
+    "n": "Ute blåser sommarvind",
+    "s": 1.1
+   },
+   {
+    "n": "I Have Two Hands",
+    "s": 1.1
+   },
+   {
+    "n": "Dinogad's Smock",
+    "s": 1.1
+   },
+   {
+    "n": "The Riddle Song",
+    "s": 1.1
+   },
+   {
+    "n": "The Virgin's Cradle Hymn",
+    "s": 1.1
+   },
+   {
+    "n": "A gray goat lived with a grandmother",
+    "s": 1.1
+   },
+   {
+    "n": "Yon Yonson",
+    "s": 1.1
+   },
+   {
+    "n": "Uncle Satchmo's Lullaby",
+    "s": 1.1
+   },
+   {
+    "n": "Blommig falukorv",
+    "s": 1.1
+   },
+   {
+    "n": "Baloo Baleerie",
+    "s": 1.1
+   },
+   {
+    "n": "Down Down Baby",
+    "s": 1.1
+   },
+   {
+    "n": "Här är polisen",
+    "s": 1.1
+   },
+   {
+    "n": "The Man in the Wilderness",
+    "s": 1.1
+   },
+   {
+    "n": "A carrion-crow sat on an oak",
+    "s": 1.1
+   },
+   {
+    "n": "Two legs sat upon three legs",
+    "s": 1.1
+   },
+   {
+    "n": "The fair maid who, the first of May",
+    "s": 1.1
+   },
+   {
+    "n": "Three Rhyme and Picture Pages",
+    "s": 1.1
+   },
+   {
+    "n": "I Lost the C on My Clarinet",
+    "s": 1.1
+   },
+   {
+    "n": "Lillebror",
+    "s": 1.1
+   },
+   {
+    "n": "The Little Swallow",
+    "s": 1.1
+   },
+   {
+    "n": "Row and row",
+    "s": 1.1
+   },
+   {
+    "n": "Where is Thumbkin",
+    "s": 1.1
+   },
+   {
+    "n": "Mrs. Bond",
+    "s": 1.1
+   },
+   {
+    "n": "Willy boy, WIlly boy, where are you going?",
+    "s": 1.1
+   },
+   {
+    "n": "Little Polly Flinders",
+    "s": 1.1
+   },
+   {
+    "n": "King Stephen Was a Worthy King",
+    "s": 1.1
+   },
+   {
+    "n": "Christmas Day in the Morning",
+    "s": 1.1
+   },
+   {
+    "n": "The Marriage of Cock Robin and Jenny Wren",
+    "s": 1.1
+   },
+   {
+    "n": "Doctor Faustus",
+    "s": 1.1
+   },
+   {
+    "n": "The Foolish Boy",
+    "s": 1.1
+   },
+   {
+    "n": "Warm Hands Warm",
+    "s": 1.1
+   },
+   {
+    "n": "Dance a Baby Diddy",
+    "s": 1.1
+   },
+   {
+    "n": "There was an old woman sold puddings and pies",
+    "s": 1.1
+   },
+   {
+    "n": "Little Jack a Dandy",
+    "s": 1.1
+   },
+   {
+    "n": "Snail, Snail",
+    "s": 1.1
+   },
+   {
+    "n": "Liar Liar",
+    "s": 1.1
+   },
+   {
+    "n": "There was a little man, and he had a little gun",
+    "s": 1.1
+   },
+   {
+    "n": "I Love the Mountains",
+    "s": 1.1
+   }
+  ],
+  "laulut-kansan": [
+   {
+    "n": "Taivas on sininen ja valkoinen",
+    "s": 1000.0
+   },
+   {
+    "n": "Karjalan kunnailla",
+    "a": [
+     "Jo Karjalan kunnailla"
+    ],
+    "s": 900.0
+   },
+   {
+    "n": "Minun kultani kaunis on",
+    "a": [
+     "Kullan ylistys"
+    ],
+    "s": 800.0
+   },
+   {
+    "n": "Tuoll' on mun kultani",
+    "a": [
+     "Tuolla on mun kultani"
+    ],
+    "s": 750.0
+   },
+   {
+    "n": "Ievan polkka",
+    "a": [
+     "Levan polkka",
+     "Ievan polka"
+    ],
+    "s": 720.0
+   },
+   {
+    "n": "Yksi ruusu on kasvanut laaksossa",
+    "a": [
+     "Yksi ruusu on kasvanna laaksossa"
+    ],
+    "s": 700.0
+   },
+   {
+    "n": "Läksin minä kesäyönä käymään",
+    "a": [
+     "Läksin minä kesäyönä"
+    ],
+    "s": 650.0
+   },
+   {
+    "n": "Isontalon Antti ja Rannanjärvi",
+    "a": [
+     "Isoo-Antti"
+    ],
+    "s": 600.0
+   },
+   {
+    "n": "Kalliolle, kukkulalle",
+    "s": 600.0
+   },
+   {
+    "n": "Tuonne taakse metsämaan",
+    "s": 500.0
+   },
+   {
+    "n": "Niin kauan minä tramppaan",
+    "s": 480.0
+   },
+   {
+    "n": "Arvon mekin ansaitsemme",
+    "s": 450.0
+   },
+   {
+    "n": "Kukkuu kukkuu",
+    "s": 420.0
+   },
+   {
+    "n": "Ol' kaunis kesäilta",
+    "s": 400.0
+   },
+   {
+    "n": "Niin minä neitonen sinulle laulan",
+    "a": [
+     "Niin minä neitonen",
+     "Niin sinulle laulan"
+    ],
+    "s": 380.0
+   },
+   {
+    "n": "Tula tullalla",
+    "a": [
+     "Tula tullallaa",
+     "Tulatulla"
+    ],
+    "s": 380.0
+   },
+   {
+    "n": "Aamulla varhain",
+    "s": 350.0
+   },
+   {
+    "n": "Oolannin sota",
+    "s": 300.0
+   },
+   {
+    "n": "Härmän häät",
+    "s": 250.0
+   },
+   {
+    "n": "Kaksipa poikaa Kurikasta",
+    "s": 250.0
+   },
+   {
+    "n": "Honkain keskellä",
+    "s": 250.0
+   },
+   {
+    "n": "En voi sua unhoittaa poies",
+    "a": [
+     "En voi sua unhottaa poies",
+     "Kaipaus"
+    ],
+    "s": 220.0
+   },
+   {
+    "n": "Rosvo-Roope",
+    "s": 200.0
+   },
+   {
+    "n": "Hallin Janne",
+    "s": 200.0
+   },
+   {
+    "n": "Sinisiä, punasia ruusunkukkia",
+    "a": [
+     "Sinisiä punaisia ruusunkukkia"
+    ],
+    "s": 200.0
+   },
+   {
+    "n": "Oman kullan silmät",
+    "s": 180.0
+   },
+   {
+    "n": "Kotimaani ompi Suomi",
+    "s": 100.0
+   },
+   {
+    "n": "Täällä Pohjantähden alla",
+    "a": [
+     "Kotomaamme"
+    ],
+    "s": 80.0
+   },
+   {
+    "n": "Matalan torpan balladi",
+    "s": 10
+   },
+   {
+    "n": "Silloin minä itkin",
+    "s": 10
+   },
+   {
+    "n": "Penttilän sillalla",
+    "s": 10
+   },
+   {
+    "n": "Mitkä nuo merellä uivat?",
+    "s": 5
+   },
+   {
+    "n": "Alotan minä laulamaan",
+    "s": 5
+   },
+   {
+    "n": "Kiekkumaralla",
+    "s": 5
+   },
+   {
+    "n": "Ololonkos",
+    "s": 5
+   },
+   {
+    "n": "Kettu ja korppi",
+    "s": 5
+   },
+   {
+    "n": "Oli ennen onnimanni",
+    "s": 5
+   },
+   {
+    "n": "Huis sika metsään",
+    "s": 5
+   },
+   {
+    "n": "Kippurahäntä",
+    "s": 5
+   },
+   {
+    "n": "Miu mau martinkello",
+    "s": 5
+   },
+   {
+    "n": "Älä itkelele",
+    "s": 5
+   },
+   {
+    "n": "Ison härän polska",
+    "s": 5
+   },
+   {
+    "n": "Pyykit nyyttiin",
+    "s": 5
+   },
+   {
+    "n": "Sano sano",
+    "s": 5
+   },
+   {
+    "n": "Ukolla, akalla",
+    "s": 5
+   },
+   {
+    "n": "Tiu Vou Vou",
+    "s": 5
+   },
+   {
+    "n": "Elli keitti vellii",
+    "s": 5
+   },
+   {
+    "n": "Rup, rup, rullaa",
+    "s": 5
+   },
+   {
+    "n": "Jos voisin laulaa",
+    "s": 5
+   },
+   {
+    "n": "Soua sorsa, lieku lintu",
+    "s": 5
+   },
+   {
+    "n": "Karjalan kumbuzil",
+    "s": 5
+   },
+   {
+    "n": "Annukka, suaren neido",
+    "s": 5
+   },
+   {
+    "n": "Kaunis koivu",
+    "s": 5
+   },
+   {
+    "n": "Pitkä oli tämä päivä",
+    "s": 5
+   },
+   {
+    "n": "Kullervo, Kallervon poigu",
+    "s": 5
+   },
+   {
+    "n": "Ukskiza",
+    "s": 5
+   },
+   {
+    "n": "Kokko lensi koillisesta",
+    "s": 5
+   },
+   {
+    "n": "Darja, kesriäjä",
+    "s": 5
+   },
+   {
+    "n": "Taiganaizet",
+    "s": 5
+   },
+   {
+    "n": "Muamoni minuo tsakkai",
+    "s": 5
+   },
+   {
+    "n": "L'uul'i l'uul'i",
+    "s": 5
+   },
+   {
+    "n": "Karjalani rahvas soittaa",
+    "s": 5
+   },
+   {
+    "n": "Kun on oikeen hulivililuonto",
+    "s": 5
+   },
+   {
+    "n": "Neito kaunis kultalintu",
+    "s": 5
+   },
+   {
+    "n": "Hilu hilu",
+    "s": 5
+   },
+   {
+    "n": "Hyssyttää",
+    "s": 5
+   },
+   {
+    "n": "Talkoopolska",
+    "s": 5
+   },
+   {
+    "n": "Talonpojan serenadi",
+    "s": 5
+   },
+   {
+    "n": "Järven rannalla",
+    "s": 5
+   },
+   {
+    "n": "Ai kuinka kauniilta kuuluupi",
+    "s": 5
+   },
+   {
+    "n": "Luullahan, jotta on lysti olla",
+    "s": 5
+   },
+   {
+    "n": "Pappani maja",
+    "s": 5
+   },
+   {
+    "n": "Eikä sitä sanaa",
+    "s": 5
+   },
+   {
+    "n": "Huuda hautas pohjasta",
+    "s": 5
+   },
+   {
+    "n": "Voi niitä tuntia tuhansia",
+    "s": 5
+   },
+   {
+    "n": "Pojat ne kulkee kyliä",
+    "s": 5
+   },
+   {
+    "n": "Tuoltapa näkyy se punanen tupa",
+    "s": 5
+   },
+   {
+    "n": "Hautalan Heikki",
+    "s": 5
+   },
+   {
+    "n": "Tuuli se taivutti koivun larvan",
+    "s": 5
+   },
+   {
+    "n": "Ketolan Jukka",
+    "s": 5
+   },
+   {
+    "n": "Hae pois vaan sormukses",
+    "s": 5
+   },
+   {
+    "n": "Ikävä on olla kartanolla",
+    "s": 5
+   },
+   {
+    "n": "Tasalatva",
+    "s": 5
+   },
+   {
+    "n": "Heilini souteli venehellä",
+    "s": 5
+   },
+   {
+    "n": "Tallella",
+    "s": 5
+   },
+   {
+    "n": "Heilani kammarin ikkunan alla",
+    "s": 5
+   },
+   {
+    "n": "Kulkuripoika",
+    "s": 5
+   },
+   {
+    "n": "Pikkulintu erämaassa",
+    "s": 5
+   },
+   {
+    "n": "Tulin onneni yrttitarhaan",
+    "s": 5
+   },
+   {
+    "n": "Pienen lammin rannalla",
+    "s": 5
+   },
+   {
+    "n": "Kun minä kotoani läksin",
+    "s": 5
+   },
+   {
+    "n": "Poikain polku",
+    "s": 5
+   },
+   {
+    "n": "Nirunarukengät",
+    "s": 5
+   },
+   {
+    "n": "Poijat kun raitilla laulelivat",
+    "s": 5
+   },
+   {
+    "n": "Turvaton",
+    "s": 5
+   },
+   {
+    "n": "Hyvää, hyvää iltaa",
+    "s": 5
+   },
+   {
+    "n": "Hei lumpun lumpun",
+    "s": 5
+   },
+   {
+    "n": "Keitä mamma kahvia",
+    "s": 5
+   },
+   {
+    "n": "Kun olit niin koria",
+    "s": 5
+   },
+   {
+    "n": "Koiratkin haukkuu kulkuria",
+    "s": 5
+   },
+   {
+    "n": "Mamman ruma lapsi",
+    "s": 5
+   },
+   {
+    "n": "Lähdetkö Helsinkiin",
+    "s": 5
+   },
+   {
+    "n": "Lindeeni",
+    "s": 5
+   },
+   {
+    "n": "Soittaja",
+    "s": 5
+   },
+   {
+    "n": "Mikä tuolla mettäs",
+    "s": 5
+   },
+   {
+    "n": "Musta lintu merikotka",
+    "s": 5
+   },
+   {
+    "n": "Mun mielessäin",
+    "s": 5
+   },
+   {
+    "n": "Kuinka se joki",
+    "s": 5
+   },
+   {
+    "n": "Ei myö tultu tähä kyllää",
+    "s": 5
+   },
+   {
+    "n": "Pulukalla ja varsalla",
+    "s": 5
+   },
+   {
+    "n": "Paperista paatti",
+    "s": 5
+   },
+   {
+    "n": "Juntalla",
+    "s": 5
+   },
+   {
+    "n": "Huuhkaja",
+    "s": 5
+   },
+   {
+    "n": "Jänis pikku poikanen",
+    "s": 5
+   },
+   {
+    "n": "Kettu itki poikiansa",
+    "s": 5
+   },
+   {
+    "n": "Kaks' on meitä kulkulaista",
+    "s": 5
+   },
+   {
+    "n": "Tullos kyyhky",
+    "s": 5
+   },
+   {
+    "n": "Mikä on pyöriätä ympyriäisemp'",
+    "s": 5
+   },
+   {
+    "n": "Talikkalan markkinoilla",
+    "s": 5
+   },
+   {
+    "n": "Vesi oli tyyni",
+    "s": 5
+   },
+   {
+    "n": "Seiskari",
+    "s": 5
+   },
+   {
+    "n": "Ostin Lontoosta kaulaliinan",
+    "s": 5
+   },
+   {
+    "n": "Rannalla-istuja",
+    "s": 5
+   },
+   {
+    "n": "Antaa rumihin retkahtaa",
+    "s": 5
+   },
+   {
+    "n": "Kuka kumma sulhaselle",
+    "s": 5
+   },
+   {
+    "n": "Muistatko muinoin",
+    "s": 5
+   },
+   {
+    "n": "Tule poika piiriin",
+    "s": 5
+   },
+   {
+    "n": "Ämmät ne sannoo",
+    "s": 5
+   },
+   {
+    "n": "Ketolan Jukka ja Ylisen Maija",
+    "s": 5
+   },
+   {
+    "n": "Lammin kerjäläinen",
+    "s": 5
+   },
+   {
+    "n": "Näin on käynyt",
+    "s": 5
+   },
+   {
+    "n": "Annansilmä",
+    "s": 5
+   },
+   {
+    "n": "Yks' oli tähti taivahalla",
+    "s": 5
+   },
+   {
+    "n": "Istun rannan kivellä",
+    "s": 5
+   },
+   {
+    "n": "Mitähän tuollasekki",
+    "s": 5
+   },
+   {
+    "n": "Ameriikan rannat",
+    "s": 5
+   },
+   {
+    "n": "Keinussa kesällä kerran",
+    "s": 5
+   },
+   {
+    "n": "Keinustuolin minäkin ostan",
+    "s": 5
+   },
+   {
+    "n": "Tammerkosken sillalla",
+    "s": 5
+   },
+   {
+    "n": "Suutarinemännän kehtolaulu",
+    "s": 5
+   },
+   {
+    "n": "Suutarin emännän kehtolaulu",
+    "s": 5
+   },
+   {
+    "n": "Kulkurin kaiho",
+    "s": 5
+   },
+   {
+    "n": "Muurari",
+    "s": 5
+   },
+   {
+    "n": "Forssan pojat",
+    "s": 5
+   },
+   {
+    "n": "Kukapa se saunan lämmittääpi",
+    "s": 5
+   },
+   {
+    "n": "Kuusankosken partahalla",
+    "s": 5
+   },
+   {
+    "n": "Pilvien paimen",
+    "s": 5
+   },
+   {
+    "n": "Uni tullee",
+    "s": 5
+   },
+   {
+    "n": "Kun poijat ne menöö amrtiikahan",
+    "s": 5
+   },
+   {
+    "n": "Tuulin luulin",
+    "s": 5
+   },
+   {
+    "n": "Sinisiiro kultakiiro",
+    "s": 5
+   },
+   {
+    "n": "Iltakaste",
+    "s": 5
+   },
+   {
+    "n": "Lunastettava neito",
+    "s": 5
+   },
+   {
+    "n": "Kaksitoistavuotisna",
+    "s": 5
+   },
+   {
+    "n": "Tytöt nuoret huolettomat",
+    "s": 5
+   },
+   {
+    "n": "Velisurmaaja",
+    "s": 5
+   },
+   {
+    "n": "Kun luoja linnut loi",
+    "s": 5
+   },
+   {
+    "n": "Kaikk ilot mie unohin",
+    "s": 5
+   },
+   {
+    "n": "Nikunakua",
+    "s": 5
+   },
+   {
+    "n": "Nuku lapsi",
+    "s": 5
+   },
+   {
+    "n": "Seitsemän miehen voima",
+    "s": 5
+   },
+   {
+    "n": "Yksinäinen laulu rannan",
+    "s": 5
+   },
+   {
+    "n": "On neidolla punapaula",
+    "s": 5
+   },
+   {
+    "n": "Konevitsan kirkonkellot",
+    "s": 5
+   },
+   {
+    "n": "Tuomi on virran reunalla",
+    "s": 5
+   },
+   {
+    "n": "Minä olen Härmän Kankaanpäästä",
+    "s": 5
+   },
+   {
+    "n": "Hurja min oon ollu",
+    "s": 5
+   },
+   {
+    "n": "Se ilta oli pimiä",
+    "s": 5
+   },
+   {
+    "n": "Hoi, Mansikki! Hoi Muurikki, hoi!",
+    "s": 5
+   },
+   {
+    "n": "Lähtekäämme laulamahan",
+    "s": 5
+   },
+   {
+    "n": "Tukkipoika se lautallansa",
+    "s": 5
+   },
+   {
+    "n": "Vot vot ja niin niin",
+    "s": 5
+   },
+   {
+    "n": "Tule, tule kultani",
+    "s": 5
+   }
+  ],
+  "laulut-isanmaa": [
+   {
+    "n": "Maamme",
+    "a": [
+     "Vårt land",
+     "Maamme-laulu"
+    ],
+    "s": 1000.0
+   },
+   {
+    "n": "Finlandia-hymni",
+    "a": [
+     "Finlandia",
+     "Oi Suomi, katso, sinun päiväs koittaa"
+    ],
+    "s": 950.0
+   },
+   {
+    "n": "Sininen ja valkoinen",
+    "s": 750.0
+   },
+   {
+    "n": "Porilaisten marssi",
+    "a": [
+     "Björneborgarnas marsch"
+    ],
+    "s": 700.0
+   },
+   {
+    "n": "Täällä Pohjantähden alla",
+    "a": [
+     "Kotomaamme"
+    ],
+    "s": 650.0
+   },
+   {
+    "n": "Jääkärimarssi",
+    "a": [
+     "Jääkärien marssi",
+     "Jääkärin marssi"
+    ],
+    "s": 500.0
+   },
+   {
+    "n": "Karjalan kunnailla",
+    "a": [
+     "Jo Karjalan kunnailla"
+    ],
+    "s": 400.0
+   },
+   {
+    "n": "Taivas on sininen ja valkoinen",
+    "s": 380.0
+   },
+   {
+    "n": "Isänmaalle",
+    "a": [
+     "Yksi voima sydämehen kätketty on"
+    ],
+    "s": 350.0
+   },
+   {
+    "n": "Suomalainen rukous",
+    "s": 340.0
+   },
+   {
+    "n": "Suomen laulu",
+    "s": 330.0
+   },
+   {
+    "n": "Oi kallis Suomenmaa",
+    "s": 320.0
+   },
+   {
+    "n": "Kotimaani ompi Suomi",
+    "s": 300.0
+   },
+   {
+    "n": "Nälkämaan laulu",
+    "s": 280.0
+   },
+   {
+    "n": "Terve Suomeni maa",
+    "s": 250.0
+   },
+   {
+    "n": "Veteraanin iltahuuto",
+    "a": [
+     "Iltahuuto"
+    ],
+    "s": 200.0
+   },
+   {
+    "n": "Sillanpään marssilaulu",
+    "s": 25
+   },
+   {
+    "n": "Uusmaalaisten laulu",
+    "s": 20
+   },
+   {
+    "n": "Vala",
+    "s": 15
+   },
+   {
+    "n": "Kaunehin maa",
+    "s": 15
+   },
+   {
+    "n": "Olet maamme armahin Suomenmaa",
+    "s": 15
+   },
+   {
+    "n": "Nuijamiesten marssi",
+    "s": 15
+   },
+   {
+    "n": "Sotilaspoika",
+    "s": 15
+   },
+   {
+    "n": "Laps' Suomen",
+    "s": 15
+   },
+   {
+    "n": "Honkain keskellä",
+    "s": 15
+   },
+   {
+    "n": "Varsinaissuomalaisten laulu",
+    "s": 15
+   },
+   {
+    "n": "Satakunnan laulu",
+    "s": 15
+   },
+   {
+    "n": "Hämäläisten laulu",
+    "s": 15
+   },
+   {
+    "n": "Keski-Suomen kotiseutulaulu",
+    "s": 15
+   },
+   {
+    "n": "Kymenlaakson laulu",
+    "s": 15
+   },
+   {
+    "n": "Karjalaisten laulu",
+    "s": 15
+   },
+   {
+    "n": "Vaasan marssi",
+    "s": 15
+   },
+   {
+    "n": "Kymmenen virran maa",
+    "s": 15
+   },
+   {
+    "n": "Ylioppilaslaulu",
+    "s": 10
+   },
+   {
+    "n": "Ateenalaisten laulu",
+    "s": 10
+   },
+   {
+    "n": "Suomenmaa",
+    "s": 10
+   },
+   {
+    "n": "Milloin Pohjolan nähdä saan",
+    "s": 10
+   },
+   {
+    "n": "Narvan marssi",
+    "s": 10
+   },
+   {
+    "n": "Siniristilippumme",
+    "s": 10
+   },
+   {
+    "n": "Soi kunniaksi Luojan",
+    "s": 10
+   },
+   {
+    "n": "Ålänningens sång",
+    "s": 10
+   },
+   {
+    "n": "Keski-Pohjanmaa",
+    "s": 10
+   },
+   {
+    "n": "Lapinmaa",
+    "s": 10
+   },
+   {
+    "n": "Lippulaulu",
+    "s": 10
+   },
+   {
+    "n": "Joulukuun kuudes",
+    "s": 10
+   },
+   {
+    "n": "Muistoja Pohjolasta",
+    "s": 10
+   },
+   {
+    "n": "Suomi-marssi",
+    "s": 10
+   },
+   {
+    "n": "Kansalaislaulu",
+    "s": 10
+   },
+   {
+    "n": "Savolaisten laulu",
+    "s": 10
+   },
+   {
+    "n": "Kesäpäivä Kangasalla",
+    "s": 10
+   },
+   {
+    "n": "Mieslaulu",
+    "s": 5
+   },
+   {
+    "n": "Kauan on kärsitty",
+    "s": 5
+   },
+   {
+    "n": "On maista kaikista",
+    "s": 5
+   },
+   {
+    "n": "Suomen salossa",
+    "s": 5
+   },
+   {
+    "n": "Hurtti ukko",
+    "s": 5
+   },
+   {
+    "n": "Elon taistelossa",
+    "s": 5
+   },
+   {
+    "n": "Sinitakkien marssi",
+    "s": 5
+   },
+   {
+    "n": "Parolan marssi",
+    "s": 5
+   },
+   {
+    "n": "Suomalaisen ratsuväen marssi 30-vuotisessa sodassa",
+    "s": 5
+   },
+   {
+    "n": "Jääkärin morsian",
+    "s": 5
+   },
+   {
+    "n": "Suomen lapsi",
+    "s": 5
+   },
+   {
+    "n": "Laulu Satakunnalle",
+    "s": 5
+   },
+   {
+    "n": "Laulu Vuokselle",
+    "s": 5
+   },
+   {
+    "n": "Varsinais-Suomen laulu",
+    "s": 5
+   },
+   {
+    "n": "Meidän poikamme",
+    "s": 5
+   },
+   {
+    "n": "Ulos ulapalle",
+    "s": 5
+   },
+   {
+    "n": "Laulumarssi",
+    "s": 5
+   },
+   {
+    "n": "Kaartin muistoja",
+    "s": 5
+   },
+   {
+    "n": "Tammenlehvälaulajien testamentti",
+    "s": 5
+   },
+   {
+    "n": "Pohjolan ylistys",
+    "s": 5
+   },
+   {
+    "n": "Suomi on hyvä maa",
+    "s": 5
+   },
+   {
+    "n": "Me teimme sen",
+    "s": 5
+   },
+   {
+    "n": "Kynttilöiden syttyessä",
+    "s": 5
+   },
+   {
+    "n": "Vartiossa",
+    "s": 5
+   },
+   {
+    "n": "Mies mieheltä",
+    "s": 5
+   },
+   {
+    "n": "Leijonamarssi",
+    "s": 5
+   },
+   {
+    "n": "Kaunis kotimaani",
+    "s": 5
+   },
+   {
+    "n": "Kotiseutu Pohjolassa",
+    "s": 5
+   },
+   {
+    "n": "Arvon mekin ansaitsemme",
+    "s": 5
+   },
+   {
+    "n": "Elämää juoksuhaudoissa",
+    "s": 5
    }
   ]
  },
@@ -10983,6 +19267,27 @@
      ]
     ]
    }
+  },
+  {
+   "id": "laulut-lastenlaulu",
+   "k": "Nimeä lastenlaulu",
+   "l": "laulut-lasten",
+   "p": "tapahtumat",
+   "vajaa": true
+  },
+  {
+   "id": "laulut-kansanlaulu",
+   "k": "Nimeä suomalainen kansanlaulu",
+   "l": "laulut-kansan",
+   "p": "tapahtumat",
+   "vajaa": true
+  },
+  {
+   "id": "laulut-isanmaallinen",
+   "k": "Nimeä isänmaallinen laulu",
+   "l": "laulut-isanmaa",
+   "p": "tapahtumat",
+   "vajaa": true
   }
  ]
 }

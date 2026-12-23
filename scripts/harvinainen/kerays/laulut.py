@@ -268,6 +268,7 @@ Sika=130
 Jouluksi mummolaan=60
 Tähti tähdistä kirkkain=70
 Sinivuorten yö=60
+Reippahasti käypi askelet|Reippahasti käypi askeleet=50
 Mökit nukkuu lumiset=60
 Tule joulu kultainen=70
 """
@@ -282,7 +283,7 @@ Sydämeeni joulun teen mastered|Panis Angelicus|Shepherd's Pipe Carol|Dead by Xm
 VIERASKIELINEN = re.compile(
     r"\b(the|christmas|xmas|santa|snow|noel|carol|shepherds?|angels?|gentle|maiden|babe|heiland|jesu christ|"
     r"novum|puer|natus|ave|salve|scholares|scholarum|cantus|dnjes|nebo|madonna|lume|quelle|adam|come|notte|"
-    r"winter|merry|holy)\b", re.I)
+    r"winter|merry|holy|psallat|psallite|personent|gaudete|jubilate)\b", re.I)
 
 
 def joulu():
@@ -351,6 +352,195 @@ def joulu():
     return lista.valmis()
 
 
+# ---------------------------------------------------------------- lastenlaulut
+
+LASTEN = """
+Ukko Nooa=1000
+Jänis istui maassa|Jänis istui maassa torkkuen=950
+Hämä-hämä-häkki|Hämä-hämähäkki|Incy Wincy Spider=940
+Tuiki, tuiki tähtönen|Tuiki tuiki|Twinkle Twinkle Little Star=900
+Piippolan vaari|Piippolan vaarin talo|Piippolan vaarin talonpito|Old MacDonald Had a Farm=880
+Jaakko kulta|Frère Jacques|Veli Jaakko=850
+Pienet sammakot|Små grodorna=750
+Leijonan metsästys|Leijonanmetsästys|Lähdetään leijonajahtiin=600
+Mörri-Möykky|Mörrimöykky=580
+Tonttujen jouluyö|Soihdut sammuu=400
+Bussilaulu|Bussin pyörät pyörii|The Wheels on the Bus=480
+Baby Shark=500
+Paljon onnea vaan|Happy Birthday|Happy Birthday to You=450
+Jos sul lysti on|Jos sulla lysti on|Jos sinulla on lysti olla=560
+Peppi Pitkätossu|Här kommer Pippi Långstrump=520
+Pää, olkapää, peppu, polvet, varpaat|Pää olkapää|Head, Shoulders, Knees and Toes=520
+Nalle Puh=200
+Popsi popsi porkkanaa|Porkkanalaulu=420
+Oravan pesä=400
+Sininen uni=390
+Sairas karhunpoika=370
+Jänöjussin mäenlasku=360
+Aa, aa Allin lasta|Aa allin lasta=350
+Ihahaa|Ihhahhaa=340
+Tuu tuu tupakkarulla=380
+Lennä lennä leppäkerttu|Leppäkerttu=330
+Nukkumatti=320
+Saku sammakko=260
+Piiri pieni pyörii=360
+Satu meni saunaan=340
+Körö körö kirkkoon|Körö, körö kirkkoon=300
+Harakka huttua keittää|Harakka huttua keittää hännällänsä hämmentää=250
+Pii, pii pikkuinen lintu|Pii pii pikkuinen lintu=250
+Maijan karitsa|Maijall' oli karitsa|Mary Had a Little Lamb=250
+Bää bää karitsa|Bää, bää, valkea lammas|Baa Baa Black Sheep=260
+Vaarilla on saari=220
+Täti Monika=300
+Elefanttimarssi|Yksi pieni elefantti=300
+Teddykarhujen huviretki|Nallekarhujen huviretki=230
+Ti-Ti Nalle=120
+Känkkäränkkä=210
+Suojelusenkeli=200
+Päivänsäde ja menninkäinen=260
+Mikkihiiri merihädässä|Mikki-Hiiri merihädässä=240
+"""
+
+LASTENROSKA = re.compile(r" / |potpuri|sikerm|medley|karaoke|taustanauha|remix|^intro|^outro|alkusoitto|loppusoitto|"
+                         r"arkistossa|^osa \d|\bosa \d|www\.|^\d+$|^track", re.I)
+
+
+def lasten():
+    lista = Lista()
+    for n, a, s in taulu(LASTEN):
+        lista.lisaa(n, a, s, kiintea=True)
+    for k, (n, maara, _) in laske(levyt("lapsi")).items():
+        if LASTENROSKA.search(n) or len(n) > 60 or len(k) < 3:
+            continue
+        lista.lisaa(n, s=maara * 14 if maara > 1 else 3)
+    # Wikidata: lastenlaulut, joilla on suomenkielinen nimi
+    wd = sparql("""SELECT ?s ?fi ?en ?sl WHERE {
+      VALUES ?g { wd:Q493169 wd:Q1123037 wd:Q193605 }
+      ?s wdt:P136|wdt:P31 ?g ; wikibase:sitelinks ?sl .
+      FILTER EXISTS { VALUES ?c { wd:Q7366 wd:Q2188189 wd:Q105543609 wd:Q493169 wd:Q1123037 wd:Q134556 wd:Q193605 wd:Q207628 } ?s wdt:P31 ?c }
+      OPTIONAL { ?s rdfs:label ?fi FILTER(lang(?fi)="fi") }
+      OPTIONAL { ?s rdfs:label ?en FILTER(lang(?en)="en") }
+    }""")
+    for x in sorted(wd, key=lambda x: -int(x["sl"])):
+        nimet = [siisti(x[c]) for c in ("fi", "en") if x.get(c)]
+        if nimet and int(x["sl"]) >= 2:
+            lista.lisaa(nimet[0], nimet[1:], min(int(x["sl"]), 40) * 0.3 + 0.5)
+    return lista.valmis()
+
+
+# ---------------------------------------------------------------- kansanlaulut
+
+# Suomalaiset (ja karjalaiset) kansanlaulut MusicBrainzin kansanlaululevyiltä;
+# taidemusiikki, uudet laulut ja muiden maiden kansanlaulut on jätetty pois.
+KANSAN = """
+Taivas on sininen ja valkoinen=1000
+Karjalan kunnailla|Jo Karjalan kunnailla=900
+Minun kultani kaunis on|Kullan ylistys=800
+Tuoll' on mun kultani|Tuolla on mun kultani=750
+Ievan polkka|Levan polkka|Ievan polka=720
+Yksi ruusu on kasvanut laaksossa|Yksi ruusu on kasvanna laaksossa=700
+Läksin minä kesäyönä käymään|Läksin minä kesäyönä=650
+Isontalon Antti ja Rannanjärvi|Isoo-Antti=600
+Arvon mekin ansaitsemme=450
+Tuonne taakse metsämaan=500
+Kukkuu kukkuu=420
+Aamulla varhain=350
+Niin kauan minä tramppaan=480
+Ol' kaunis kesäilta|Ol kaunis kesäilta=400
+Kalliolle, kukkulalle|Kalliolle kukkulalle=600
+Niin minä neitonen sinulle laulan|Niin minä neitonen|Niin sinulle laulan=380
+Tula tullalla|Tula tullallaa|Tulatulla=380
+Härmän häät=250
+Oolannin sota=300
+Rosvo-Roope=200
+En voi sua unhoittaa poies|En voi sua unhottaa poies|Kaipaus=220
+Hallin Janne=200
+Kaksipa poikaa Kurikasta=250
+Oman kullan silmät=180
+Sinisiä, punasia ruusunkukkia|Sinisiä punaisia ruusunkukkia=200
+Honkain keskellä=250
+Täällä Pohjantähden alla|Kotomaamme=80
+Kotimaani ompi Suomi=100
+"""
+KANSAN_MUUT = """Mitkä nuo merellä uivat?|Alotan minä laulamaan|Kiekkumaralla|Ololonkos|Kettu ja korppi|Oli ennen onnimanni|
+Huis sika metsään|Kippurahäntä|Miu mau martinkello|Älä itkelele|Ison härän polska|Pyykit nyyttiin|Sano sano|Ukolla, akalla|
+Tiu Vou Vou|Elli keitti vellii|Rup, rup, rullaa|Jos voisin laulaa|Soua sorsa, lieku lintu|Karjalan kumbuzil|Annukka, suaren neido|
+Kaunis koivu|Pitkä oli tämä päivä|Kullervo, Kallervon poigu|Ukskiza|Kokko lensi koillisesta|Darja, kesriäjä|Taiganaizet|
+Muamoni minuo tsakkai|L'uul'i l'uul'i|Karjalani rahvas soittaa|Kun on oikeen hulivililuonto|Neito kaunis kultalintu|Hilu hilu|
+Hyssyttää|Talkoopolska|Talonpojan serenadi|Järven rannalla|Ai kuinka kauniilta kuuluupi|Luullahan, jotta on lysti olla|Pappani maja|
+Eikä sitä sanaa|Huuda hautas pohjasta|Voi niitä tuntia tuhansia|Pojat ne kulkee kyliä|Tuoltapa näkyy se punanen tupa|
+Hautalan Heikki|Tuuli se taivutti koivun larvan|Ketolan Jukka|Hae pois vaan sormukses|Ikävä on olla kartanolla|Tasalatva|
+Heilini souteli venehellä|Tallella|Heilani kammarin ikkunan alla|Kulkuripoika|Pikkulintu erämaassa|Tulin onneni yrttitarhaan|
+Pienen lammin rannalla|Kun minä kotoani läksin|Poikain polku|Nirunarukengät|Poijat kun raitilla laulelivat|Turvaton|
+Hyvää, hyvää iltaa|Hei lumpun lumpun|Keitä mamma kahvia|Kun olit niin koria|Koiratkin haukkuu kulkuria|Mamman ruma lapsi|
+Lähdetkö Helsinkiin|Lindeeni|Soittaja|Mikä tuolla mettäs|Musta lintu merikotka|Mun mielessäin|Kuinka se joki|Ei myö tultu tähä kyllää|
+Pulukalla ja varsalla|Paperista paatti|Juntalla|Huuhkaja|Jänis pikku poikanen|Kettu itki poikiansa|Kaks' on meitä kulkulaista|
+Tullos kyyhky|Mikä on pyöriätä ympyriäisemp'|Talikkalan markkinoilla|Vesi oli tyyni|Seiskari|Ostin Lontoosta kaulaliinan|
+Rannalla-istuja|Antaa rumihin retkahtaa|Kuka kumma sulhaselle|Muistatko muinoin|Tule poika piiriin|Ämmät ne sannoo|
+Ketolan Jukka ja Ylisen Maija|Lammin kerjäläinen|Näin on käynyt|Annansilmä|Yks' oli tähti taivahalla|Istun rannan kivellä|
+Mitähän tuollasekki|Ameriikan rannat|Keinussa kesällä kerran|Keinustuolin minäkin ostan|Tammerkosken sillalla|
+Suutarinemännän kehtolaulu|Suutarin emännän kehtolaulu|Kulkurin kaiho|Muurari|Matalan torpan balladi|Forssan pojat|
+Kukapa se saunan lämmittääpi|Kuusankosken partahalla|Pilvien paimen|Uni tullee|Kun poijat ne menöö amrtiikahan|Tuulin luulin|
+Sinisiiro kultakiiro|Iltakaste|Lunastettava neito|Kaksitoistavuotisna|Tytöt nuoret huolettomat|Velisurmaaja|Kun luoja linnut loi|
+Kaikk ilot mie unohin|Nikunakua|Nuku lapsi|Silloin minä itkin|Seitsemän miehen voima|Yksinäinen laulu rannan|On neidolla punapaula|
+Konevitsan kirkonkellot|Kullan ylistys|Penttilän sillalla|Tuomi on virran reunalla|Minä olen Härmän Kankaanpäästä|
+Hurja min oon ollu|Se ilta oli pimiä|Hoi, Mansikki! Hoi Muurikki, hoi!|Lähtekäämme laulamahan|Tukkipoika se lautallansa|
+Vot vot ja niin niin|Tule, tule kultani"""
+
+
+def kansan():
+    lista = Lista()
+    for n, a, s in taulu(KANSAN):
+        lista.lisaa(n, a, s, kiintea=True)
+    maarat = laske(levyt("kansa"))
+    for n in KANSAN_MUUT.replace("\n", "").split("|"):
+        lista.lisaa(n, s=5 * maarat.get(avain(n), ["", 1])[1])
+    return lista.valmis()
+
+
+# ---------------------------------------------------------------- isänmaalliset laulut
+
+ISANMAA = """
+Maamme|Vårt land|Maamme-laulu=1000
+Finlandia-hymni|Finlandia|Oi Suomi, katso, sinun päiväs koittaa=950
+Porilaisten marssi|Björneborgarnas marsch=700
+Sininen ja valkoinen=750
+Jääkärimarssi|Jääkärien marssi|Jääkärin marssi=500
+Täällä Pohjantähden alla|Kotomaamme=650
+Isänmaalle|Yksi voima sydämehen kätketty on=350
+Suomalainen rukous=340
+Suomen laulu=330
+Oi kallis Suomenmaa|Oi, kallis Suomenmaa=320
+Terve Suomeni maa|Terve, Suomeni maa=250
+Kotimaani ompi Suomi=300
+Karjalan kunnailla|Jo Karjalan kunnailla=400
+Nälkämaan laulu=280
+Taivas on sininen ja valkoinen=380
+Veteraanin iltahuuto|Iltahuuto=200
+"""
+ISANMAA_MUUT = """Sillanpään marssilaulu|Uusmaalaisten laulu|Vala|Kaunehin maa|Olet maamme armahin Suomenmaa|
+Nuijamiesten marssi|Sotilaspoika|Laps' Suomen|Honkain keskellä|Varsinaissuomalaisten laulu|Satakunnan laulu|Hämäläisten laulu|
+Keski-Suomen kotiseutulaulu|Kymenlaakson laulu|Karjalaisten laulu|Vaasan marssi|Kymmenen virran maa|Ylioppilaslaulu|
+Ateenalaisten laulu|Suomenmaa|Milloin Pohjolan nähdä saan|Narvan marssi|Siniristilippumme|Soi kunniaksi Luojan|Ålänningens sång|
+Keski-Pohjanmaa|Lapinmaa|Lippulaulu|Joulukuun kuudes|Muistoja Pohjolasta|Suomi-marssi|Kansalaislaulu|Savolaisten laulu|
+Kesäpäivä Kangasalla|Mieslaulu|Kauan on kärsitty|On maista kaikista|Suomen salossa|Hurtti ukko|Elon taistelossa|
+Sinitakkien marssi|Parolan marssi|Suomalaisen ratsuväen marssi 30-vuotisessa sodassa|Jääkärin morsian|Suomen lapsi|
+Laulu Satakunnalle|Laulu Vuokselle|Varsinais-Suomen laulu|Meidän poikamme|Ulos ulapalle|Laulumarssi|Kaartin muistoja|
+Tammenlehvälaulajien testamentti|Pohjolan ylistys|Suomi on hyvä maa|Me teimme sen|Kynttilöiden syttyessä|Vartiossa|Mies mieheltä|
+Leijonamarssi|Kaunis kotimaani|Kotiseutu Pohjolassa|Arvon mekin ansaitsemme|Elämää juoksuhaudoissa|Myrskyluodon Maija"""
+
+
+def isanmaa():
+    lista = Lista()
+    for n, a, s in taulu(ISANMAA):
+        lista.lisaa(n, a, s, kiintea=True)
+    maarat = laske(levyt("isanmaa"))
+    for n in ISANMAA_MUUT.replace("\n", "").split("|"):
+        if n != "Myrskyluodon Maija":
+            lista.lisaa(n, s=5 * maarat.get(avain(n), ["", 1])[1])
+    return lista.valmis()
+
+
 def tallenna(listat, kysymykset):
     d = {"aihe": "laulut",
          "lahteet": ["MusicBrainz (suomalaiset kokoelmalevyt)", "Wikidata SPARQL", "en.wikipedia: List of Christmas carols",
@@ -373,6 +563,14 @@ def main():
     kysymykset = [q("joululaulu", "Nimeä joululaulu", "laulut-joulu"),
                   q("suomalainen-joululaulu", "Nimeä suomalainen joululaulu", "laulut-joulu", ["suom"], True),
                   q("ulkomainen-joulubiisi", "Nimeä ulkomainen joulubiisi", "laulut-joulu", ["ulk"])]
+    tallenna(listat, kysymykset)
+    listat["laulut-lasten"] = lasten()
+    kysymykset.append(q("lastenlaulu", "Nimeä lastenlaulu", "laulut-lasten", vajaa=True))
+    tallenna(listat, kysymykset)
+    listat["laulut-kansan"] = kansan()
+    listat["laulut-isanmaa"] = isanmaa()
+    kysymykset.append(q("kansanlaulu", "Nimeä suomalainen kansanlaulu", "laulut-kansan", vajaa=True))
+    kysymykset.append(q("isanmaallinen", "Nimeä isänmaallinen laulu", "laulut-isanmaa", vajaa=True))
     tallenna(listat, kysymykset)
 
 

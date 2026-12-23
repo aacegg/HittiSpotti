@@ -158,6 +158,34 @@ def vuosihaut():
     return ulos
 
 
+def lisahaut():
+    """Täydennys: suomenkielisen artikkelin biisit (myös alle 2 kieliversiota), P571-päiväys ja albumin vuosi."""
+    ulos = []
+    for t in ("Q134556", "Q7366", "Q105543609"):
+        kyselyt = [
+            """SELECT ?x ?s ?d ?p WHERE { ?x wdt:P31 wd:%s; wikibase:sitelinks ?s; wdt:P577|wdt:P571 ?d.
+               ?a schema:about ?x; schema:isPartOf <https://fi.wikipedia.org/>. OPTIONAL { ?x wdt:P175 ?p } }""" % t,
+            """SELECT ?x ?s ?d ?p WHERE { ?x wdt:P31 wd:%s; wikibase:sitelinks ?s; wdt:P571 ?d. FILTER(?s >= 2)
+               FILTER NOT EXISTS { ?x wdt:P577 ?e } OPTIONAL { ?x wdt:P175 ?p } }""" % t,
+            """SELECT ?x ?s ?d ?p WHERE { ?x wdt:P31 wd:%s; wikibase:sitelinks ?s. FILTER(?s >= 3)
+               FILTER NOT EXISTS { ?x wdt:P577 ?e } ?x wdt:P361|wdt:P1433 ?al. ?al wdt:P577 ?d.
+               OPTIONAL { ?x wdt:P175 ?p } }""" % t,
+        ]
+        for k in kyselyt:
+            try:
+                r = wd.sparql(k)
+            except SystemExit as e:
+                print(e, flush=True)
+                continue
+            for x in r:
+                m = re.match(r"(\d{4})-", x["d"])
+                if m and 1900 <= int(m.group(1)) <= 2026:
+                    ulos.append((x["x"].rsplit("/", 1)[1], int(x["s"]), int(m.group(1)),
+                                 x.get("p", "").rsplit("/", 1)[-1], t))
+            print("lisähaku", t, len(r), flush=True)
+    return ulos
+
+
 def arvot(qt):
     return " ".join("wd:" + q for q in qt)
 
@@ -183,6 +211,22 @@ YHTYEET = {nrm(x) for x in ["Freud Marx Engels & Jung", "Florence and the Machin
     "Kool & the Gang", "Huey Lewis and the News", "Tom Petty and the Heartbreakers", "Sly and the Family Stone",
     "Gladys Knight & the Pips", "Bill Haley & His Comets", "Martha and the Vandellas", "Blood, Sweat & Tears",
     "Peter, Paul and Mary", "Crosby, Stills, Nash & Young", "Derek and the Dominos", "Joan Jett & the Blackhearts"]}
+
+
+# (nimi, suomalainen, vuodet): käsin täydennetyt, lähteistä puuttuneet tai väärälle vuosikymmenelle jääneet
+KASIN = [
+    ("Stairway to Heaven", False, [1971]),
+    ("Highway to Hell", False, [1979]),
+    ("Y.M.C.A.", False, [1978]),
+    ("YMCA", False, [1978]),
+    ("Daddy Cool", False, [1976]),
+    ("The Final Countdown", False, [1986]),
+    ("I Want to Break Free", False, [1984]),
+    ("Blinding Lights", False, [2019, 2020]),
+    ("Dance Monkey", False, [2019, 2020]),
+    ("Rööperiin", True, [1970, 1980]),
+    ("Vasten auringon siltaa", True, [1975, 1980]),
+]
 
 
 class Rivit:
@@ -237,11 +281,11 @@ def suomalainen(teksti, linkit, fin):
 
 
 def wikidata(rivit):
-    haut = vuosihaut()
+    haut = vuosihaut() + lisahaut()
     kohteet = {}
     for q, s, y, p, t in haut:
-        k = kohteet.setdefault(q, {"s": s, "y": y, "p": set(), "t": set()})
-        k["y"] = min(k["y"], y)
+        k = kohteet.setdefault(q, {"s": s, "y": set(), "p": set(), "t": set()})
+        k["y"].add(y)
         k["t"].add(t)
         if p.startswith("Q"):
             k["p"].add(p)
@@ -265,7 +309,8 @@ def wikidata(rivit):
         nimi = (x.get("fi") or en) if fi_maa else (en or x.get("fi"))
         if not nimi:
             continue
-        tagit = [vt(k["y"]), "suomi" if fi_maa else "ulko"]
+        # kaikki julkaisuvuosikymmenet (alkuperäinen ja uudet julkaisut) kelpaavat
+        tagit = [vt(y) for y in k["y"]] + ["suomi" if fi_maa else "ulko"]
         if "Q134556" in k["t"] and len(k["p"]) == 2:
             tagit.append("duetto")
         s = 5 + k["s"] * 7 + (120 + k["s"] * 3 if fiw else 0) + (150 if fi_maa else 0)
@@ -327,6 +372,12 @@ def main():
             tagit = [t for t in r["t"] if re.match(r"v-(19|20)\d0$", t)][:1] + ["suomi" if fi else "ulko"]
             rivit.lisaa(r["n"], min(900, 20 + r["s"] * (1 if fi else 0.4)), tagit, r.get("a", []))
         lahteet.append("euroviisut.json (en.wikipedia: Eurovision entries)")
+
+    for nimi, fi, vuodet in KASIN:
+        x = rivit.r.get(nrm(nimi))
+        tagit = [vt(y) for y in vuodet] + ["suomi" if fi else "ulko"]
+        rivit.lisaa(nimi, x["s"] if x else (500 if fi else 300), tagit)
+    lahteet.append("käsin lisätyt ilmeiset hitit ja vuosikymmenet (KASIN, ei lähteistä tarkistettu)")
 
     lista = []
     for k, x in rivit.r.items():

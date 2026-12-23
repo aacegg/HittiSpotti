@@ -322,7 +322,7 @@ for polku in sorted((DATA / "kerays").glob("*.json")):
     for lid, rivit in d["listat"].items():
         for r in rivit:
             # Edesmennyt Robin on Esa Simonen, ei Robin Packalen.
-            if r["n"] == "Robin" and "Esa Simonen" in r.get("a", []):
+            if polku.name == "ihmiset.json" and r["n"] == "Robin" and "Esa Simonen" in r.get("a", []):
                 r["n"], r["s"] = "Robin (Esa Simonen)", 8
                 r["a"] = [*r["a"], "Robin"]
             if (lid, r.get("n")) in KERAYS_SUOSIO:
@@ -550,6 +550,83 @@ import shutil
 if ULOS.exists():
     shutil.rmtree(ULOS)
 ULOS.mkdir(parents=True)
+# Tutut lempinimet ja pelkät etu- tai sukunimet menevät aina sille, jota
+# suomalainen pelaaja tarkoittaa: "elvis" ei ole Roméo Elvis eikä "irwin"
+# Bill Irwin. Muilta sama alias poistetaan.
+LEMPINIMET = {
+    "elvis": "Elvis Presley", "beethoven": "Ludwig van Beethoven", "mozart": "Wolfgang Amadeus Mozart",
+    "bach": "Johann Sebastian Bach", "irwin": "Irwin Goodman", "juice": "Juice Leskinen", "leskinen": "Juice Leskinen",
+    "stones": "The Rolling Stones", "rollarit": "The Rolling Stones", "ozzy": "Ozzy Osbourne", "britney": "Britney Spears",
+    "aha": "a-ha", "mj": "Michael Jackson", "leevit": "Leevi and the Leavings", "leevi": "Leevi and the Leavings",
+    "vesku": "Vesa-Matti Loiri", "loiri": "Vesa-Matti Loiri", "gnr": "Guns N' Roses", "guns n roses": "Guns N' Roses",
+    "guns and roses": "Guns N' Roses", "guns": "Guns N' Roses", "haloo": "Haloo Helsinki!", "whitney": "Whitney Houston",
+    "celine": "Céline Dion", "mariah": "Mariah Carey", "miley": "Miley Cyrus", "selena gomes": "Selena Gomez",
+    "ariana": "Ariana Grande", "billie": "Billie Eilish", "eilish": "Billie Eilish", "bieber": "Justin Bieber",
+    "gaga": "Lady Gaga", "taylor": "Taylor Swift", "swift": "Taylor Swift", "jlo": "Jennifer Lopez", "j lo": "Jennifer Lopez",
+    "lana": "Lana Del Rey", "dua": "Dua Lipa", "freddie": "Freddie Mercury", "mercury": "Freddie Mercury",
+    "jimi": "Jimi Hendrix", "hendrix": "Jimi Hendrix", "cobain": "Kurt Cobain", "kurt": "Kurt Cobain",
+    "amy": "Amy Winehouse", "winehouse": "Amy Winehouse", "springsteen": "Bruce Springsteen", "bruce": "Bruce Springsteen",
+    "manson": "Marilyn Manson", "tupac": "2Pac", "2 pac": "2Pac", "biggie": "The Notorious B.I.G.", "floyd": "Pink Floyd",
+    "zeppelin": "Led Zeppelin", "led zeppelin": "Led Zeppelin", "maiden": "Iron Maiden", "sabbath": "Black Sabbath",
+    "chili peppers": "Red Hot Chili Peppers", "rhcp": "Red Hot Chili Peppers", "weeknd": "The Weeknd",
+    "depeche": "Depeche Mode", "spaissarit": "Spice Girls", "bakkarit": "Backstreet Boys", "biitlesit": "The Beatles",
+    "beatlesit": "The Beatles", "remu": "Remu Aaltonen", "ismo": "Ismo Alanko", "jope": "Jope Ruonansuu",
+    "pate": "Pate Mustajärvi", "badding": "Rauli Badding Somerjoki", "robin": "Robin Packalen", "hietala": "Marko Hietala",
+    "ylonen": "Lauri Ylönen", "valo": "Ville Valo", "holopainen": "Tuomas Holopainen", "tarja": "Tarja Turunen",
+    "turunen": "Tarja Turunen", "arja": "Arja Koriseva", "koriseva": "Arja Koriseva", "katri": "Katri Helena",
+    "marion": "Marion Rung", "sting": "Sting", "madonna": "Madonna", "prince": "Prince", "cher": "Cher", "sia": "Sia",
+    "adele": "Adele", "pink": "Pink", "bowie": "David Bowie", "dylan": "Bob Dylan", "marley": "Bob Marley",
+    "lennon": "John Lennon", "mccartney": "Paul McCartney", "ringo": "Ringo Starr", "sinatra": "Frank Sinatra",
+    "adams": "Bryan Adams", "elton": "Elton John", "clapton": "Eric Clapton", "santana": "Carlos Santana",
+    "jagger": "Mick Jagger", "sheeran": "Ed Sheeran", "guetta": "David Guetta", "avicii": "Avicii", "zimmer": "Hans Zimmer",
+    "pavarotti": "Luciano Pavarotti", "bocelli": "Andrea Bocelli", "sibelius": "Jean Sibelius", "vivaldi": "Antonio Vivaldi",
+    "tsaikovski": "Pjotr Tšaikovski", "hammarberg": "Irwin Goodman",
+}
+# Laulu tunnetaan alkusanoistaan tai puuttui keruusta kokonaan.
+ALKUSANAT = {"satumaa": ["aavan meren tuolla puolen"], "maamme": ["oi maamme suomi", "maamme laulu"]}
+for rivit in LISTAT.values():
+    for r in rivit:
+        for a in ALKUSANAT.get(nrm(r["nimi"]), []):
+            if a not in r["al"]:
+                r["al"] = [*r["al"], a]
+for lid, nimi, pop, tagit in [("laulut-joulu", "Tip-tap", 60, []), ("laulut-lasten", "Robotti Ruttunen", 40, [])]:
+    if lid in LISTAT and all(nrm(r["nimi"]) != nrm(nimi) for r in LISTAT[lid]):
+        malli = next((r for r in LISTAT[lid] if r["nimi"] == "Joulumaa"), None)
+        LISTAT[lid].append({"id": tunniste(f"{lid}:{nrm(nimi)}"), "nimi": nimi, "pop": pop, "al": [],
+                            "tagit": list(malli["tagit"]) if malli else tagit})
+for lid, rivit in LISTAT.items():
+    # Robin Packalen oli osassa keruista sekoittunut edesmenneeseen Robiniin (Esa Simonen).
+    if not lid.startswith("ihmiset-"):
+        robinit = [r for r in rivit if r["nimi"] in ("Robin", "Robin Packalen") and
+                   ("robin packalen" in [nrm(r["nimi"]), *r["al"]] or "esa simonen" in r["al"])]
+        if robinit:
+            oikea = next((r for r in robinit if r["nimi"] == "Robin Packalen"), robinit[0])
+            oikea["pop"] = max(r["pop"] for r in robinit)
+            oikea["nimi"] = "Robin Packalen"
+            oikea["al"] = [a for a in oikea["al"] if "simonen" not in a and a != "ola elo"]
+            for r in robinit:
+                if r is not oikea:
+                    r["nimi"], r["pop"] = "Robin (Esa Simonen)", min(8, r["pop"])
+                    r["al"] = [a for a in r["al"] if "packalen" not in a]
+    # Vain artistilistat: biisin nimi "Juice" tai "Robin" saa olla mitä on.
+    nimella = {nrm(r["nimi"]): r for r in rivit}
+    kohde = {alias: nimella.get(nrm(nimi)) for alias, nimi in LEMPINIMET.items()}
+    if not any(kohde.values()):
+        continue
+    pois = set()
+    for r in rivit:
+        oma = re.sub("^the ", "", nrm(r["nimi"]))
+        for x in [a for a in r["al"] if re.sub("^the ", "", a) in kohde]:
+            alias = re.sub("^the ", "", x)
+            if (kohde[alias] or alias == "beethoven") and r is not kohde[alias] and alias != oma:
+                r["al"] = [a for a in r["al"] if a != x]
+        oikea = kohde.get(oma)
+        if oikea and r is not oikea and oikea["pop"] > 5 * r["pop"]:
+            pois.add(id(r))
+    for alias, oikea in kohde.items():
+        if oikea and alias not in oikea["al"] and nrm(oikea["nimi"]) != alias:
+            oikea["al"] = [*oikea["al"], alias]
+    LISTAT[lid] = sorted((r for r in rivit if id(r) not in pois), key=lambda r: -r["pop"])
 kaytetyt = set()
 ulos_k = []
 for q in K:

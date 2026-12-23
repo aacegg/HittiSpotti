@@ -172,7 +172,8 @@ def tallenna():
         "Wikidata SPARQL (P1056, P136, P921, P31; sitelinks)",
         "en.wikipedia: List of guitar manufacturers", "en.wikipedia: List of piano brand names",
         "en.wikipedia: List of loudspeaker manufacturers", "en.wikipedia: List of radio stations in Finland",
-        "en.wikipedia: Comparison of music streaming services"],
+        "en.wikipedia: Comparison of music streaming services",
+        "en.wikipedia: Disney- ja Pixar-elokuvien ja soundtrackien kappaleluettelot"],
         "listat": {k: v.r for k, v in L.items()}, "kysymykset": K},
         open(ULOS, "w"), ensure_ascii=False, indent=1)
 
@@ -186,6 +187,25 @@ def wd_lista(lista, ids, vuosi=False, t=(), suodata=None):
 
 
 # ------------------------------------------------------------ soittimet ja audio
+def yhdista(l):
+    """'Gibson Guitar Corporation' ja 'ESP Guitars' samaan riviin kuin lyhyt nimi."""
+    paate = r"(?i)[ ,]+(guitars?|guitar (company|corporation)|drums|company|corporation|inc\.?|ltd\.?|co\.)$"
+    for r in sorted(l.r, key=lambda r: -r["s"]):
+        lyhyt = re.sub(paate, "", r["n"]).strip()
+        if lyhyt == r["n"] or r not in l.r or len(lyhyt) < 2:
+            continue
+        v = l.ix.get(nrm(lyhyt))
+        if v is not None and v is not r and v in l.r:
+            l.r.remove(r)
+            for a in [r["n"]] + r["a"]:
+                l.ix[nrm(a)] = v
+                if a not in v["a"]: v["a"].append(a)
+            v["s"] = max(v["s"], r["s"])
+        else:
+            r["a"].append(lyhyt)
+            l.ix.setdefault(nrm(lyhyt), r)
+
+
 def merkit():
     soitin = idt("?x wdt:P1056 ?p . ?p wdt:P279* wd:Q34379 .")
     kitara = idt("VALUES ?g {wd:Q6607 wd:Q46185} ?x wdt:P1056 ?p . ?p wdt:P279* ?g .")
@@ -222,6 +242,12 @@ def merkit():
     for l in (so, kit):
         l.karki(KARKI_KITARA if l is kit else KARKI_SOITIN)
         l.pois(POIS_MERKIT)
+    so.pois(POIS_SOITIN)
+    for l in (so, kit):
+        yhdista(l)
+        for r in l.r:
+            lyhyt = re.sub(r"\s*\((?:yhtiö|soitinvalmistaja|pianotehdas)\)$", "", r["n"])
+            r["n"] = lyhyt
     au.karki(KARKI_AUDIO)
     au.pois(POIS_MERKIT)
     kysymys("arki-soitinmerkki", "Nimeä soitinvalmistaja tai soitinmerkki", "arki-soitinmerkit", True)
@@ -313,6 +339,13 @@ Beyerdynamic
 Anker|Soundcore
 Amphion|Amphion Loudspeakers
 """
+# kuuloke-, mikrofoni-, puhelin- ym. yritykset, jotka eivät ole soitinmerkkejä
+POIS_SOITIN = ("Apple;Realme;Logitech;Radio Corporation of America;Razer;Kenwood Corporation;Redmi;Nothing Technology Ltd.;"
+               "Bose Corporation;Fairphone;Kielisoitinrakentaja;Soitinrakentaja;Anker;Technics;Shure;Røde Microphones;"
+               "Koss Corporation;Axis Communications;Mediaset España;Radio Televisión Madrid;Genelec;Verisure;Cerwin-Vega;"
+               "Skullcandy;Edifier;pianonrakentaja;Kano Computing;Sonab;Oppo Digital;Hercules Computer Technology;KEF;Klipsch Audio Technologies;Ultrasone;Elac;"
+               "Teufel Audio;Turtle Beach;Brionvega;Oktava;Electrocompaniet;FiiO;Focal-JMLab;Guitar Center;Musikhaus Thomann;"
+               "Blue Microphones;Avid Audio;Lokomo;bell founder")
 POIS_MERKIT = ""
 
 
@@ -342,6 +375,9 @@ def elokuvat():
             mus.lisaa(r["n"], r["a"], r["s"])
     tan = L["arki-tanssielokuvat"] = Lista()
     elokuvalisaa(tan, tanssi)
+    for l in (mk, art, mus):
+        l.pois("Pianisti;Oppitunti;Pain & Gain;Blondi;Iivana Julma;Casanova;M. Butterfly;Jeanne du Barry;Grace of Monaco;"
+               "Kuningattaren sisar;Luther;Pelé: Birth of a Legend")
     for l, k in ((mk, KARKI_MUSIKAALI), (art, KARKI_ARTISTI), (mus, KARKI_MUSIIKKI), (tan, KARKI_TANSSI)):
         l.karki(k)
     kysymys("arki-musiikkielokuva", "Nimeä musiikkielokuva tai musiikista kertova elokuva", "arki-musiikkielokuvat", True)
@@ -464,7 +500,10 @@ def tv():
     for q in sorted(D, key=lambda q: -D[q]["s"]):
         o.wd(D, q)
     o.karki(KARKI_TV)
-    o.pois(TV_POIS)
+    o.pois(TV_POIS + ";MTV (televisiokanava);MTV")
+    for r in list(o.r):
+        if re.match(r"Eurovision laulukilpailu \d{4}", r["n"]):
+            o.r.remove(r)
     kysymys("arki-musiikkiohjelma", "Nimeä television musiikkiohjelma tai laulukilpailu", "arki-tvohjelmat", True)
 
 
@@ -570,6 +609,10 @@ def sovellukset():
         if m:
             o.lisaa(m.group(2) or m.group(1), [m.group(1)], 3)
     o.karki(KARKI_SOV)
+    for r in o.r:
+        lyhyt = re.sub(r"\s*\([^)]*\)$", "", r["n"])
+        if lyhyt != r["n"]:
+            r["n"] = lyhyt
     kysymys("arki-musiikkisovellus", "Nimeä musiikkisovellus tai suoratoistopalvelu", "arki-sovellukset", True)
 
 
@@ -600,8 +643,97 @@ Smule
 GarageBand
 """
 
+
+# ------------------------------------------------------------ Disney-laulut
+# Wikipedian soundtrack- ja elokuvasivujen kappaleluettelot (haettu valimuisti/arki/disney/).
+DISNEY_SAVELTAJAT = ("Christophe Beck", "Giacchino", "James Newton Howard", "Silvestri", "Broughton", "Joseph Trapanese",
+                     "Frode Fjellheim", "Dave Metzger", "Henry Jackman", "Mark Mothersbaugh", "Geoff Zanelli")
+
+
+def puhdas(x):
+    x = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|<!--.*?-->", "", x, flags=re.S)
+    x = re.sub(r"\{\{(?:efn|refn|sfn)[^{}]*\}\}|\{\{[^{}]*\}\}", "", x)
+    x = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", x)
+    return re.sub(r"<[^>]+>", " ", x).replace("'''", "").replace("''", "").strip(' "”“\n')
+
+
+def disney():
+    o = L["arki-disneylaulut"] = Lista()
+    for p in sorted((TYO / "disney").glob("*.txt")):
+        t = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|<!--.*?-->", "", p.read_text(), flags=re.S)
+        for osa in re.split(r"(?i)\{\{\s*track ?list(?:ing)?\b", t)[1:]:
+            syv, n = 2, 0
+            while n < len(osa) and syv > 0:
+                syv += {"{{": 2, "}}": -2}.get(osa[n:n + 2], 0)
+                n += 2 if osa[n:n + 2] in ("{{", "}}") else 1
+            b = osa[:n]
+            f = {}
+            for m in re.finditer(r"\|\s*([a-z_]+?)(\d*)\s*=[ \t]*(.*?)(?=\n\s*\||\|\s*[a-z_]+\d*\s*=|\}\}\s*$|\Z)", b, flags=re.S):
+                f[(m.group(1), m.group(2))] = m.group(3)
+            if re.search(r"(?i)score|karaoke|instrumental|demo|international|version|outtake|commentary|remix", f.get(("headline", ""), "")):
+                continue
+            for (k, i), v in f.items():
+                if k != "title" or not i:
+                    continue
+                nimi, extra, note = puhdas(v), puhdas(f.get(("extra", i), "")), puhdas(f.get(("note", i), ""))
+                if not extra or re.search(r"(?i)score|instrumental|karaoke|demo", note + " " + nimi):
+                    continue
+                if any(s in extra for s in DISNEY_SAVELTAJAT) and "&" not in extra and "," not in extra:
+                    continue
+                nimi = re.split(r'["”]?\s*\((?:[Ff]rom|[Rr]eprise|[Ee]nd |[Ss]ingle|[Pp]op |[Ss]oundtrack|[Ff]ilm |[Oo]utro|[Ff]inale)', nimi)[0].strip(' "')
+                nimi = re.sub(r"\s*\(Aladdin's Theme\)", "", nimi)
+                if re.search(r"Inspirado|Interpretada|Recuérdame \(|\(Dúo\)", nimi):
+                    continue
+                if not nimi or re.search(r"(?i)\b(reprise|main title|overture|score|medley|suite|fanfare|prologue|end title|dialogue)\b", nimi):
+                    continue
+                al = []
+                m = re.match(r"^(.*?)\s*\((.*)\)$", nimi)
+                if m and m.group(1): al = [m.group(1)]
+                o.lisaa(nimi, al, 3 if "[[" in v else 1)
+    o.pois("I Wan'na Be like You")
+    o.karki(KARKI_DISNEY)
+    kysymys("arki-disneylaulu", "Nimeä Disney- tai Pixar-elokuvan laulu", "arki-disneylaulut", True)
+
+
+# Suomenkieliset nimet aliaksina vain, kun nimi on varma.
+KARKI_DISNEY = """
+Let It Go|Taakse jää
+Hakuna Matata
+Under the Sea|Alla meren
+A Whole New World
+Circle of Life
+Can You Feel the Love Tonight
+The Bare Necessities
+Beauty and the Beast|Kaunotar ja hirviö
+How Far I'll Go
+We Don't Talk About Bruno
+You've Got a Friend in Me
+Do You Want to Build a Snowman?
+Ev'rybody Wants to Be a Cat|Everybody Wants to Be a Cat|Kaikki haluaa olla kissoja|Kaikki maailman kissat
+Part of Your World
+I Just Can't Wait to Be King
+When You Wish Upon a Star
+Supercalifragilisticexpialidocious
+A Spoonful of Sugar
+Heigh-Ho|Hei ho
+I Wanna Be Like You|I Wan'na Be Like You
+Kiss the Girl
+Friend Like Me
+You're Welcome
+Colors of the Wind
+Reflection
+Into the Unknown
+Remember Me
+Be Our Guest
+Whistle While You Work
+Someday My Prince Will Come
+I See the Light
+"""
+
+
 if __name__ == "__main__":
-    for f in (radio, merkit, elokuvat, tv, pelit, sovellukset):
+    for f in (radio, merkit, elokuvat, tv, pelit, sovellukset, disney):
         f()
         tallenna()
         print(f.__name__, {k: len(v.r) for k, v in L.items()}, flush=True)
+

@@ -380,7 +380,7 @@ SALLITUT = [
     r"^Nimeä elokuvasäveltäjä$", r"^Nimeä Oscar-palkittu elokuvalaulu$", r"^Nimeä musikaali$",
     # klassinen
     r"^Nimeä (suomalainen |ulkomainen )?säveltäjä$", r"^Nimeä (ooppera|baletti)$",
-    r"^Nimeä (Sibeliuksen|Beethovenin|Mozartin) teos$", r"^Nimeä (suomalainen )?oopperalaulaja$",
+    r"^Nimeä (suomalainen )?oopperalaulaja$",
     r"^Nimeä suomalainen kapellimestari$",
     # maailma
     r"^Nimeä ulkomainen (yhtye|naisartisti|miesartisti)$",

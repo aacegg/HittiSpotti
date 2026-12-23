@@ -195,7 +195,7 @@
     // Tasojen himmennys ja nimet (paljastuksessa)
     const tasot = TASOT.slice().reverse();
     const himm = tasot.map((x, ti) => `<rect class="h-himmennys" data-ti="${ti}" x="${HY.x - 6}" y="${tasonYla(ti) - 2}" width="${HY.w + 12}" height="${HY.t}" fill="#0a0908"/>`).join("");
-    const nimet = tasot.map((x, ti) => `<g class="h-tasonimi h-t${x.t}" data-ti="${ti}"><rect x="${HY.x - 2}" y="${lautaY(ti) + 0.8}" width="${x.nimi.length * 3.15 + 6}" height="6.6" rx="1.5"/><text x="${HY.x + 1}" y="${lautaY(ti) + 6}">${x.nimi}</text></g>`).join("");
+    const nimet = tasot.map((x, ti) => `<g class="h-tasonimi h-t${x.t}" data-ti="${ti}"><rect x="${HY.x - 3}" y="${lautaY(ti) - 0.6}" width="${x.nimi.length * 4.3 + 8}" height="9.4" rx="2"/><text x="${HY.x + 1}" y="${lautaY(ti) + 6.6}">${x.nimi}</text></g>`).join("");
     return `<svg id="h-kauppa" viewBox="0 0 ${KW} ${KH}" preserveAspectRatio="xMidYMax slice">
       <defs><pattern id="h-seina" width="14" height="20" patternUnits="userSpaceOnUse"><rect width="14" height="20" fill="#241c16"/><rect width="6" height="20" fill="#2a211a"/></pattern>
       <pattern id="h-lattia" width="40" height="13" patternUnits="userSpaceOnUse" y="650"><rect width="40" height="13" fill="#2a1c12"/><rect width="40" height="1.5" fill="#22170f"/></pattern>
@@ -256,7 +256,7 @@
     const v = nakyva(), leveä = v.w / v.h > 1;
     return sovita(leveä ? { x: -340, y: OFS + 240, w: 1120, h: 520 } : { x: 0, y: OFS + 240, w: KW, h: 520 }, 0.4, 0.84);
   };
-  const hyllyAsento = () => sovita({ x: HY.x - 8, y: OFS + HY.y - 10, w: HY.w + 16, h: HY.t * 5 + 14 }, 0.2, 0.7);
+  const hyllyAsento = () => sovita({ x: HY.x - 8, y: OFS + HY.y - 10, w: HY.w + 16, h: HY.t * 5 + 14 }, 0.1, 0.71);
   const tasoAsento = (ti) => sovita({ x: HY.x - 4, y: OFS + tasonYla(ti) - 14, w: 150, h: HY.t + 22 }, 0.24, 0.66);
 
   function nimiRiveiksi(nimi) {
@@ -393,8 +393,8 @@
     paljasta(tulos);
   }
 
-  /* Paljastus kameralentona: kauppa -> hylly -> levy laskeutuu omalle
-   * tasolleen -> lähikuva tasosta, muut tasot himmenevät. */
+  /* Paljastus kameralentona: kauppa -> koko hylly, levy laskeutuu omalle
+   * tasolleen, taso korostuu ja kaikki tasot jäävät näkyviin. */
   async function paljasta(tulos) {
     const t = tulos.ohi ? null : taso(tulos.pisteet);
     const ti = t ? TASOT.length - 1 - TASOT.indexOf(t) : -1;
@@ -416,7 +416,6 @@
       laskuri(levy.querySelector(".h-levy-pisteet"), tulos.pisteet, "+");
       $("h-kauppa").classList.add("h-valmis");
       for (const el of document.querySelectorAll("#h-kauppa [data-ti]")) el.classList.toggle("h-osui", Number(el.dataset.ti) === ti);
-      await lenna(tasoAsento(ti), 900);
     }
     $("h-paljastus").dataset.t = t ? t.t : "";
     $("h-taso").textContent = t ? t.nimi : "Hiljaisuus";

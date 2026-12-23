@@ -97,7 +97,7 @@ body.h-pelissa .h-sivu {
   content: ""; position: absolute; inset: 0; pointer-events: none; transition: opacity .6s;
   background: linear-gradient(var(--bg) 0, rgb(10 9 8 / .9) 30%, rgb(10 9 8 / 0) 48%);
 }
-body:has(.h-vastattu) .h-tausta::after { opacity: .75; }
+body:has(.h-vastattu) .h-tausta::after { opacity: .25; }
 /* Alalaidan häivytys koko ruudun levyisenä vastausrivin ja paljastuksen alle. */
 .h-tausta::before {
   content: ""; position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; height: 22%; pointer-events: none;
@@ -107,8 +107,8 @@ body:has(.h-vastattu) .h-tausta::before { height: 40%; }
 #h-kauppa { display: block; width: 100%; height: 100%; }
 .h-sivu { position: relative; z-index: 1; }
 #h-kauppa .h-himmennys { opacity: 0; transition: opacity .5s; }
-#h-kauppa.h-valmis .h-himmennys:not(.h-osui) { opacity: .62; }
-#h-kauppa .h-tasonimi text { font: 700 5.4px var(--sans); fill: #f2ebdf; transition: fill .3s; }
+#h-kauppa.h-valmis .h-himmennys:not(.h-osui) { opacity: .5; }
+#h-kauppa .h-tasonimi text { font: 700 7.2px var(--sans); fill: #f2ebdf; transition: fill .3s; }
 #h-kauppa .h-tasonimi rect { fill: var(--tc); opacity: 0; transition: opacity .3s; }
 #h-kauppa.h-valmis .h-tasonimi.h-osui rect { opacity: 1; }
 #h-kauppa.h-valmis .h-tasonimi.h-osui text { fill: var(--ink); font-weight: 800; }
@@ -130,8 +130,9 @@ body:has(.h-vastattu) .h-tausta::before { height: 40%; }
 #h-lomake.h-pois { opacity: 0; pointer-events: none; }
 
 /* Paljastus: koko levyinen levyhylly, löytö sen alla */
-.h-vastattu .h-numero, .h-vastattu .h-iso { color: var(--muted); }
-.h-vastattu .h-iso { font-size: clamp(20px, 5.5vw, 26px); margin-bottom: 8px; }
+.h-numero, .h-iso { transition: opacity .35s; }
+/* Hyllynäkymän ajaksi kysymys pois, jotta tasot ja levy näkyvät kirkkaina. */
+.h-vastattu .h-numero, .h-vastattu .h-iso { opacity: 0; }
 .h-paljastus { animation: h-nouse .35s cubic-bezier(.2, .7, .3, 1); }
 @keyframes h-nouse { from { opacity: 0; transform: translateY(24px); } }
 .h-paljastus[hidden] { display: none; }

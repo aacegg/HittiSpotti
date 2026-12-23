@@ -7,7 +7,7 @@ Artistit: pelin lista "suomalaiset" suosiojärjestyksessä. Jokaiselta haetaan
 nimellä löytyvät ehdokkaat ja suosituimmat 100 biisiä, ja niiltä, joiden
 biisejä peli kysyy ("Nimeä Dingon biisi"), myös albumien raidat. Raja on 50 pyyntöä viidessä sekunnissa.
 """
-import collections, json, math, re, sqlite3, sys, threading, time, urllib.parse, urllib.request
+import collections, json, math, os, re, sqlite3, sys, threading, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -16,7 +16,7 @@ sys.path.insert(0, str(HAK))
 from nimet import nrm  # noqa: E402
 
 PELI = HAK.parents[1] / "palvelin" / "harvinainen"
-KANTA = HAK / "valimuisti" / "deezer.sqlite"
+KANTA = Path(os.environ.get("DEEZER_KANTA", HAK / "valimuisti" / "deezer.sqlite"))
 lukko = threading.Lock()
 kanta = sqlite3.connect(KANTA, check_same_thread=False)
 kanta.execute("CREATE TABLE IF NOT EXISTS vm (polku TEXT PRIMARY KEY, data TEXT)")
@@ -34,7 +34,7 @@ def hae(polku, vain_muisti=False):
         with lukko:                      # tahti: 9 pyyntöä sekunnissa
             nyt = time.time()
             odota = max(0, _seuraava[0] - nyt)
-            _seuraava[0] = max(nyt, _seuraava[0]) + 0.112
+            _seuraava[0] = max(nyt, _seuraava[0]) + float(os.environ.get("DEEZER_VALI", 0.112))
         time.sleep(odota)
         try:
             with urllib.request.urlopen(urllib.request.Request(

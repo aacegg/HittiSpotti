@@ -311,25 +311,32 @@ pisteet tulevat siitä, kuinka harva muu keksii saman oikean vastauksen:
 yleisin 10, harvinaisin 100. Sivu `harvinainen.html` toimii vain
 testisivulla, tuotannossa näkyy "Tulossa pian".
 
-- **Kysymykset** ovat laajoja ("Nimeä brittiläinen yhtye", "Nimeä
-  kielisoitin", "Nimeä suomalainen artisti, jonka nimi alkaa K:lla").
-  Jokainen päivä ottaa yhden kysymyksen seitsemältä paikalta: suomalaiset
-  artistit, ulkomaiset artistit, soittimet, artistin biisit,
-  musiikkityylit, säveltäjät ja alkukirjainkysymykset.
+- **Kysymykset** ovat helppoja ja laajoja: tavallisen pelaajan pitää keksiä
+  25 sekunnissa monta vastausta ("Nimeä joululaulu", "Nimeä suomalainen
+  1980-luvun biisi", "Nimeä syy lähteä keikalta kesken"). Kategorioita ei
+  ole. Koko pankki sekoitetaan, eikä samana päivänä tule kahta kysymystä
+  samasta listasta eikä kahta alkukirjainkysymystä. "Nimeä artistin biisi"
+  -kysymyksiä tulee joka päivä yhtä monta.
+- **Päivät kiinnitetään** (`kiinnita.mjs`, `data/paivat.json`), jotta pankin
+  päivitys ei vaihda kysymyksiä kesken päivän. Tänään ja huominen eivät
+  muutu, myöhemmät päivät tehdään uusiksi. Ennen julkaisua tiedostoa ei ole,
+  ja päivät tulevat suoraan pankin järjestyksestä.
 - **Vastaukset eivät näy selaimelle.** Kysymykset ja vastauslistat ovat
   tilastopalvelimen omina tiedostoina (`palvelin/harvinainen/`, Workerin
   `[assets]` ja `run_worker_first`), eivät sivustolla. Selain saa vain
   päivän kysymysten tekstit (ei tulevia päiviä) ja lähettää vastauksen
   tarkistettavaksi (`palvelin/harvinainen.js`). Muiden vastauksia ei
-  näytetä koskaan, vain oman vastauksen osuus. Listat on pilkottu paloihin
-  vastauksen kahden ensimmäisen kirjaimen mukaan, joten tarkistus lukee
-  vain yhden pienen tiedoston.
-- **Vastauslistat** kootaan etukäteen (`scripts/harvinainen/`): Wikidatasta noin 7800 suomalaista ja 21 000
-  ulkomaista artistia tai yhtyettä, 1250 soitinta, 1000 musiikkityyliä ja
-  9800 säveltäjää, lisäksi HittiSpotin katalogin artistit, euroviisu-
-  edustajat, Vain elämää -artistit ja 25 artistin biisit iTunesista.
-  Kysymys on lista ja ehto, ja vastaus etsitään koko listasta, joten peli
-  osaa sanoa "Sanni ei ala K-kirjaimella".
+  näytetä koskaan, vain oman vastauksen osuus. Isot listat on pilkottu paloihin
+  vastauksen alun mukaan, joten tarkistus lukee vain yhden tiedoston.
+- **Vastauslistat** kootaan etukäteen (`scripts/harvinainen/`). Keruut ovat
+  tiedostoissa `data/kerays/<aihe>.json` ja niiden tekijät kansiossa
+  `kerays/` (ohje `KERAYS.md`): Wikidata, MusicBrainz, iTunes, HittiSpotin
+  kappaleluettelo ja käsin kirjoitetut sanalistat. Koepelissä löytyneet
+  puutteet ovat tiedostoissa `data/korjaukset/*.json` (lisättävät vastaukset,
+  aliakset, poistot, suosio ja kysymystekstit). Kysymys on lista ja ehto, ja
+  vastaus etsitään koko listasta, joten peli osaa sanoa "Sanni ei ala
+  K-kirjaimella". Salliva on parempi kuin tiukka: oikea vastaus, jota ei
+  hyväksytä, on pelin pahin virhe.
 - **Harvinaisuus** on ennusteen ja pelaajien oikeiden vastausten
   sekoitus. Ennuste tulee Wikipedia-kieliversioiden määrästä kerrottuna
   sillä, kuinka paljon henkilön nimissä on Wikidatassa levytyksiä tai
@@ -343,16 +350,21 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   Kysymyksen saa lukea 3 sekuntia ennen kuin kello lähtee. Lopussa näkyy,
   kuinka moni päivän pelaajista jäi pisteissä taakse (taulu `harv_tulos`,
   kymmenen pisteen korit, ei pelaajarivejä).
-- **Kirjoitusvirheet** sallitaan (1-2 merkkiä nimen pituuden mukaan),
-  henkilöistä kelpaa pelkkä sukunimi ja nimen alku riittää, jos se sopii
+- **Kirjoitusvirheet** sallitaan (1-2 merkkiä nimen pituuden mukaan), samoin
+  ääntämisen mukaan kirjoitettu nimi ("nirwana", "metalica"). Silloin peli
+  kysyy ensin, tarkoittiko pelaaja tätä. Vertailumuoto on kahdessa paikassa,
+  joiden pitää täsmätä: `scripts/harvinainen/nimet.py` ja
+  `palvelin/harvinainen.js` (`normalize`, `aanne`, `pala`).
+  Henkilöistä kelpaa pelkkä sukunimi ja nimen alku riittää, jos se sopii
   vain yhteen vastaukseen.
 - **Tunnistamattomat vastaukset** tallentuvat sellaisinaan tauluun
   `harv_tuntematon` 30 päiväksi. Niistä näkee, mitä listoilta puuttuu.
   Vastauksen ja kysymyksen tunnisteita ei saa muuttaa julkaisun jälkeen,
   koska palvelimen määrät ovat niiden alla (ks. `tee_peli.py`).
 
-Listojen päivitys: `hae_wikidata.py` (ja `TEOKSET=1 hae_wikidata.py`),
-`pankki.py`, `tee_peli.py`, sitten `node testit/harvinainen.mjs` ja
+Listojen päivitys: muuta keruuta tai korjaustiedostoa, aja `tee_peli.py`
+(noin minuutti), julkaisun jälkeen myös `kiinnita.mjs`, sitten
+`node testit/harvinainen.mjs`, `node testit/harvinainen-kattavuus.mjs` ja
 `node testit/harvinainen-palvelin.mjs`. Listat menevät käyttöön palvelimen
 julkaisussa (palvelin.yml).
 

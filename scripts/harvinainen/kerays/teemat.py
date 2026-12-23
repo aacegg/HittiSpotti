@@ -18,7 +18,7 @@ DATA = os.path.join(os.path.dirname(TAMA), "data")
 ULOS = os.path.join(DATA, "kerays", "teemat.json")
 JUURI = os.path.dirname(os.path.dirname(os.path.dirname(TAMA)))
 EI_MB = "--ei-mb" in sys.argv
-LEVYJA = 36
+LEVYJA = int(os.environ.get("TEEMAT_LEVYJA", "36"))
 
 
 def avain(x):
@@ -769,7 +769,9 @@ def main():
     if os.path.exists(ULOS):
         d = json.load(open(ULOS))
         listat, kysymykset = d["listat"], {q["id"]: q for q in d["kysymykset"]}
-    for t, tunnus, teksti, vajaa in KYSYMYKSET:
+    vain = os.environ.get("TEEMAT_VAIN", "").split()  # vain nämä teemat, tässä järjestyksessä
+    jarjestys = sorted((k for k in KYSYMYKSET if k[0] in vain), key=lambda k: vain.index(k[0])) if vain else KYSYMYKSET
+    for t, tunnus, teksti, vajaa in jarjestys:
         lid = "teema-" + tunnus
         listat[lid] = teema(t)
         kysymykset[lid] = {"id": lid, "k": teksti, "l": lid, "p": "tapahtumat", **({"vajaa": True} if vajaa else {})}

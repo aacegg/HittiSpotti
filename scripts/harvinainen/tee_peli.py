@@ -341,6 +341,15 @@ for polku in sorted((DATA / "kerays").glob("*.json")):
         ennen.add(q["id"])
     print("keruu", polku.name, len(d["listat"]), "listaa", len(d["kysymykset"]), "kysymystä")
 
+# Lajit-keruun siivottu tyylilista korvaa Wikidatan raakalistan (siinä oli
+# muotoja ja termejä kuten fuuga). Vanha "Nimeä musiikkityyli" on keruussa.
+if "lajit-tyylit" in LISTAT:
+    K[:] = [q for q in K if q["id"] != "musiikkityyli"]
+    for q in K:
+        if q["l"] == "genret":
+            q["l"] = "lajit-tyylit"
+    del LISTAT["genret"]
+
 
 def tayttaa(r, e):
     if any(not set(ryhma) & set(r["tagit"]) for ryhma in e.get("t", [])):

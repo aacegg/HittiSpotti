@@ -117,3 +117,11 @@ ovat makuasioita: pelaaja ei voi tietää, mikä kelpaa. "Nimeä tuutulaulu",
 Sama koskee epämääräisiä "Nimeä asia, joka liittyy ..." -kysymyksiä: niissä
 melkein mikä vain käy. Kysy mieluummin jotain rajattua ("asia, joka on
 äänitysstudiossa").
+
+## Artistin biisit vain kaikkien tuntemilta
+
+"Nimeä X:n biisi" on mahdoton, jos ei tiedä, kuka X on. Kysytään vain
+artisteilta, jotka sekä nuoret että vanhat tuntevat. Lähinnä vanhemmille
+tutut (Roxette, Smokie, Tapani Kansa, CMX) poistettiin joulukuussa 2026
+(`korjaukset/z-oma.json`, `kysymys_pois`). Heidän biisinsä kelpaavat
+edelleen muihin kysymyksiin.

@@ -71,12 +71,21 @@
     "s": 375.0,
     "t": [],
     "a": [
-     "Nordis"
+     "Nordis",
+     "Jäähalli"
+    ]
+   },
+   {
+    "n": "Raatin stadion",
+    "s": 333.33,
+    "t": [],
+    "a": [
+     "Raatti"
     ]
    },
    {
     "n": "On the Rocks",
-    "s": 333.33,
+    "s": 300.0,
     "t": [],
     "a": [
      "OTR"
@@ -84,12 +93,12 @@
    },
    {
     "n": "Nosturi",
-    "s": 300.0,
+    "s": 272.73,
     "t": []
    },
    {
     "n": "Kulttuuritalo",
-    "s": 272.73,
+    "s": 250.0,
     "t": [],
     "a": [
      "Kultsa",
@@ -98,7 +107,7 @@
    },
    {
     "n": "Ratinan stadion",
-    "s": 250.0,
+    "s": 230.77,
     "t": [],
     "a": [
      "Ratina"
@@ -106,7 +115,7 @@
    },
    {
     "n": "Tampere-talo",
-    "s": 230.77,
+    "s": 214.29,
     "t": [],
     "a": [
      "Tamperetalo"
@@ -114,7 +123,7 @@
    },
    {
     "n": "Kaisaniemen puisto",
-    "s": 214.29,
+    "s": 200.0,
     "t": [],
     "a": [
      "Kaisaniemi"
@@ -122,12 +131,12 @@
    },
    {
     "n": "Suvilahti",
-    "s": 200.0,
+    "s": 187.5,
     "t": []
    },
    {
     "n": "Kirjurinluoto Arena",
-    "s": 187.5,
+    "s": 176.47,
     "t": [],
     "a": [
      "Kirjurinluoto"
@@ -135,7 +144,7 @@
    },
    {
     "n": "Ruissalo",
-    "s": 176.47,
+    "s": 166.67,
     "t": [],
     "a": [
      "Ruissalon kansanpuisto"
@@ -143,17 +152,17 @@
    },
    {
     "n": "Logomo",
-    "s": 166.67,
-    "t": []
-   },
-   {
-    "n": "Sibeliustalo",
     "s": 157.89,
     "t": []
    },
    {
-    "n": "Pakkahuone",
+    "n": "Sibeliustalo",
     "s": 150.0,
+    "t": []
+   },
+   {
+    "n": "Pakkahuone",
+    "s": 142.86,
     "t": [],
     "a": [
      "Tampereen Pakkahuone"
@@ -161,7 +170,7 @@
    },
    {
     "n": "Tullikamari",
-    "s": 142.86,
+    "s": 136.36,
     "t": [],
     "a": [
      "Tullikamarin Klubi"
@@ -169,7 +178,7 @@
    },
    {
     "n": "Klubi",
-    "s": 136.36,
+    "s": 130.43,
     "t": [],
     "a": [
      "Tampereen Klubi",
@@ -178,12 +187,12 @@
    },
    {
     "n": "G Livelab",
-    "s": 130.43,
+    "s": 125.0,
     "t": []
    },
    {
     "n": "Apollo Live Club",
-    "s": 125.0,
+    "s": 120.0,
     "t": [],
     "a": [
      "Apollo"
@@ -191,7 +200,7 @@
    },
    {
     "n": "Savoy-teatteri",
-    "s": 120.0,
+    "s": 115.38,
     "t": [],
     "a": [
      "Savoy"
@@ -199,7 +208,7 @@
    },
    {
     "n": "The Circus",
-    "s": 115.38,
+    "s": 111.11,
     "t": [],
     "a": [
      "Circus"
@@ -207,12 +216,12 @@
    },
    {
     "n": "Ääniwalli",
-    "s": 111.11,
+    "s": 107.14,
     "t": []
    },
    {
     "n": "Kulttuuritehdas Korjaamo",
-    "s": 107.14,
+    "s": 103.45,
     "t": [],
     "a": [
      "Korjaamo"
@@ -220,7 +229,7 @@
    },
    {
     "n": "Kaapelitehdas",
-    "s": 103.45,
+    "s": 100.0,
     "t": [],
     "a": [
      "Kaapeli"
@@ -228,7 +237,7 @@
    },
    {
     "n": "Messukeskus",
-    "s": 100.0,
+    "s": 96.77,
     "t": [],
     "a": [
      "Helsingin Messukeskus"
@@ -236,7 +245,7 @@
    },
    {
     "n": "Tanssisali Lutakko",
-    "s": 96.77,
+    "s": 93.75,
     "t": [],
     "a": [
      "Lutakko"
@@ -244,27 +253,27 @@
    },
    {
     "n": "45 Special",
-    "s": 93.75,
-    "t": []
-   },
-   {
-    "n": "Semifinal",
     "s": 90.91,
     "t": []
    },
    {
-    "n": "Kuudes Linja",
+    "n": "Semifinal",
     "s": 88.24,
     "t": []
    },
    {
-    "n": "Siltanen",
+    "n": "Kuudes Linja",
     "s": 85.71,
     "t": []
    },
    {
-    "n": "Bar Loose",
+    "n": "Siltanen",
     "s": 83.33,
+    "t": []
+   },
+   {
+    "n": "Bar Loose",
+    "s": 81.08,
     "t": [],
     "a": [
      "Loose"
@@ -272,7 +281,7 @@
    },
    {
     "n": "Gloria",
-    "s": 81.08,
+    "s": 78.95,
     "t": [],
     "a": [
      "Kulttuuriareena Gloria"
@@ -280,7 +289,7 @@
    },
    {
     "n": "Turkuhalli",
-    "s": 78.95,
+    "s": 76.92,
     "t": [],
     "a": [
      "Gatorade Center",
@@ -289,12 +298,12 @@
    },
    {
     "n": "Turun konserttitalo",
-    "s": 76.92,
+    "s": 75.0,
     "t": []
    },
    {
     "n": "Oulun musiikkikeskus",
-    "s": 75.0,
+    "s": 73.17,
     "t": [],
     "a": [
      "Madetojan sali"
@@ -302,12 +311,12 @@
    },
    {
     "n": "Kuopion Musiikkikeskus",
-    "s": 73.17,
+    "s": 71.43,
     "t": []
    },
    {
     "n": "Jyväskylän Paviljonki",
-    "s": 71.43,
+    "s": 69.77,
     "t": [],
     "a": [
      "Paviljonki"
@@ -315,7 +324,7 @@
    },
    {
     "n": "Mikaeli",
-    "s": 69.77,
+    "s": 68.18,
     "t": [],
     "a": [
      "Konserttitalo Mikaeli"
@@ -323,17 +332,17 @@
    },
    {
     "n": "Verkatehdas",
-    "s": 68.18,
-    "t": []
-   },
-   {
-    "n": "Vanajanlinna",
     "s": 66.67,
     "t": []
    },
    {
-    "n": "Himos",
+    "n": "Vanajanlinna",
     "s": 65.22,
+    "t": []
+   },
+   {
+    "n": "Himos",
+    "s": 63.83,
     "t": [],
     "a": [
      "Himosvuori"
@@ -341,7 +350,7 @@
    },
    {
     "n": "Laulurinne",
-    "s": 63.83,
+    "s": 62.5,
     "t": [],
     "a": [
      "Joensuun Laulurinne"
@@ -349,7 +358,7 @@
    },
    {
     "n": "Olavinlinna",
-    "s": 62.5,
+    "s": 61.22,
     "t": [],
     "a": [
      "Savonlinnan oopperajuhlat"
@@ -357,12 +366,12 @@
    },
    {
     "n": "Suomenlinna",
-    "s": 61.22,
+    "s": 60.0,
     "t": []
    },
    {
     "n": "Kansallisooppera",
-    "s": 60.0,
+    "s": 58.82,
     "t": [],
     "a": [
      "Suomen Kansallisooppera",
@@ -371,12 +380,12 @@
    },
    {
     "n": "Temppeliaukion kirkko",
-    "s": 58.82,
+    "s": 57.69,
     "t": []
    },
    {
     "n": "Bolt Arena",
-    "s": 57.69,
+    "s": 56.6,
     "t": [],
     "a": [
      "Telia 5G -areena"
@@ -384,7 +393,7 @@
    },
    {
     "n": "Espoo Metro Areena",
-    "s": 56.6,
+    "s": 55.56,
     "t": [],
     "a": [
      "Metro Areena",
@@ -393,17 +402,17 @@
    },
    {
     "n": "Rock Cafe",
-    "s": 55.56,
-    "t": []
-   },
-   {
-    "n": "Rytmikorjaamo",
     "s": 54.55,
     "t": []
    },
    {
-    "n": "Vastavirta-klubi",
+    "n": "Rytmikorjaamo",
     "s": 53.57,
+    "t": []
+   },
+   {
+    "n": "Vastavirta-klubi",
+    "s": 52.63,
     "t": [],
     "a": [
      "Vastavirta"
@@ -411,7 +420,7 @@
    },
    {
     "n": "Virgin Oil Co.",
-    "s": 52.63,
+    "s": 51.72,
     "t": [],
     "a": [
      "Virgin Oil"
@@ -419,12 +428,12 @@
    },
    {
     "n": "Kantakrouvi",
-    "s": 51.72,
+    "s": 50.85,
     "t": []
    },
    {
     "n": "Vanha ylioppilastalo",
-    "s": 50.85,
+    "s": 50.0,
     "t": [],
     "a": [
      "Vanha"
@@ -432,32 +441,32 @@
    },
    {
     "n": "Tavara-asema",
-    "s": 50.0,
-    "t": []
-   },
-   {
-    "n": "Telakka",
     "s": 49.18,
     "t": []
    },
    {
-    "n": "YO-talo",
+    "n": "Telakka",
     "s": 48.39,
     "t": []
    },
    {
-    "n": "Teerenpeli",
+    "n": "YO-talo",
     "s": 47.62,
     "t": []
    },
    {
-    "n": "Ilokivi",
+    "n": "Teerenpeli",
     "s": 46.88,
     "t": []
    },
    {
-    "n": "Lepakko",
+    "n": "Ilokivi",
     "s": 46.15,
+    "t": []
+   },
+   {
+    "n": "Lepakko",
+    "s": 45.45,
     "t": [],
     "a": [
      "Lepakkoluola"
@@ -465,12 +474,12 @@
    },
    {
     "n": "Tivoli",
-    "s": 45.45,
+    "s": 44.78,
     "t": []
    },
    {
     "n": "Linnanmäen Peacock-teatteri",
-    "s": 44.78,
+    "s": 44.12,
     "t": [],
     "a": [
      "Peacock",
@@ -479,12 +488,12 @@
    },
    {
     "n": "Aleksanterin teatteri",
-    "s": 44.12,
+    "s": 43.48,
     "t": []
    },
    {
     "n": "Svenska Teatern",
-    "s": 43.48,
+    "s": 42.86,
     "t": [],
     "a": [
      "Svenskan"
@@ -492,246 +501,241 @@
    },
    {
     "n": "Tampereen stadion",
-    "s": 42.86,
-    "t": []
-   },
-   {
-    "n": "Kupittaan jalkapallostadion",
     "s": 42.25,
     "t": []
    },
    {
-    "n": "Kuopion keskuskenttä",
+    "n": "Kupittaan jalkapallostadion",
     "s": 41.67,
     "t": []
    },
    {
-    "n": "Rovaniemen keskuskenttä",
+    "n": "Kuopion keskuskenttä",
     "s": 41.1,
     "t": []
    },
    {
-    "n": "Lahden stadion",
+    "n": "Rovaniemen keskuskenttä",
     "s": 40.54,
     "t": []
    },
    {
-    "n": "OmaSp Stadion",
+    "n": "Lahden stadion",
     "s": 40.0,
     "t": []
    },
    {
-    "n": "Arto Tolsa Areena",
+    "n": "OmaSp Stadion",
     "s": 39.47,
     "t": []
    },
    {
-    "n": "Töölön pallokenttä",
+    "n": "Arto Tolsa Areena",
     "s": 38.96,
     "t": []
    },
    {
-    "n": "Wiklöf Holding Arena",
+    "n": "Töölön pallokenttä",
     "s": 38.46,
     "t": []
    },
    {
-    "n": "Hietalahden jalkapallostadion",
+    "n": "Wiklöf Holding Arena",
     "s": 37.97,
     "t": []
    },
    {
-    "n": "Saviniemen jalkapallostadion",
+    "n": "Hietalahden jalkapallostadion",
     "s": 37.5,
     "t": []
    },
    {
-    "n": "Turun ruotsalainen teatteri",
+    "n": "Saviniemen jalkapallostadion",
     "s": 37.04,
     "t": []
    },
    {
-    "n": "Lahden kisapuisto",
+    "n": "Turun ruotsalainen teatteri",
     "s": 36.59,
     "t": []
    },
    {
-    "n": "Myyrmäen jalkapallostadion",
+    "n": "Lahden kisapuisto",
     "s": 36.14,
     "t": []
    },
    {
-    "n": "Porin stadion",
+    "n": "Myyrmäen jalkapallostadion",
     "s": 35.71,
     "t": []
    },
    {
-    "n": "Tammelan stadion",
+    "n": "Porin stadion",
     "s": 35.29,
     "t": []
    },
    {
-    "n": "Tehtaan kenttä",
+    "n": "Tammelan stadion",
     "s": 34.88,
     "t": []
    },
    {
-    "n": "Isomäen jäähalli",
+    "n": "Tehtaan kenttä",
     "s": 34.48,
     "t": []
    },
    {
-    "n": "Paavo Nurmen stadion",
+    "n": "Isomäen jäähalli",
     "s": 34.09,
     "t": []
    },
    {
-    "n": "Tampereen Teatteri",
+    "n": "Paavo Nurmen stadion",
     "s": 33.71,
     "t": []
    },
    {
-    "n": "Tampereen Työväen Teatteri",
+    "n": "Tampereen Teatteri",
     "s": 33.33,
     "t": []
    },
    {
-    "n": "Harjun stadion",
+    "n": "Tampereen Työväen Teatteri",
     "s": 32.97,
     "t": []
    },
    {
-    "n": "Kivikylän Areena",
+    "n": "Harjun stadion",
     "s": 32.61,
     "t": []
    },
    {
-    "n": "Lahden jäähalli",
+    "n": "Kivikylän Areena",
     "s": 32.26,
     "t": []
    },
    {
-    "n": "Vaasan jäähalli",
+    "n": "Lahden jäähalli",
     "s": 31.91,
     "t": []
    },
    {
-    "n": "Helsingin velodromi",
+    "n": "Vaasan jäähalli",
     "s": 31.58,
     "t": []
    },
    {
-    "n": "Jyväskylän jäähalli",
+    "n": "Helsingin velodromi",
     "s": 31.25,
     "t": []
    },
    {
-    "n": "Kuopion jäähalli",
+    "n": "Jyväskylän jäähalli",
     "s": 30.93,
     "t": []
    },
    {
-    "n": "Lappi-areena",
+    "n": "Kuopion jäähalli",
     "s": 30.61,
     "t": []
    },
    {
-    "n": "Saamelaiskulttuurikeskus Sajos",
+    "n": "Lappi-areena",
     "s": 30.3,
     "t": []
    },
    {
-    "n": "Tapiolan urheilupuisto",
+    "n": "Saamelaiskulttuurikeskus Sajos",
     "s": 30.0,
     "t": []
    },
    {
-    "n": "Wasa Teater",
+    "n": "Tapiolan urheilupuisto",
     "s": 29.7,
     "t": []
    },
    {
-    "n": "Castrenin urheilukeskus",
+    "n": "Wasa Teater",
     "s": 29.41,
     "t": []
    },
    {
-    "n": "Hämeenlinnan jäähalli",
+    "n": "Castrenin urheilukeskus",
     "s": 29.13,
     "t": []
    },
    {
-    "n": "Helsingin kaupunginteatteri",
+    "n": "Hämeenlinnan jäähalli",
     "s": 28.85,
     "t": []
    },
    {
-    "n": "Kouvolan jäähalli",
+    "n": "Helsingin kaupunginteatteri",
     "s": 28.57,
     "t": []
    },
    {
-    "n": "Pietarsaaren keskuskenttä",
+    "n": "Kouvolan jäähalli",
     "s": 28.3,
     "t": []
    },
    {
-    "n": "Pyynikin kesäteatteri",
+    "n": "Pietarsaaren keskuskenttä",
     "s": 28.04,
     "t": []
    },
    {
-    "n": "Retretti",
+    "n": "Pyynikin kesäteatteri",
     "s": 27.78,
     "t": []
    },
    {
-    "n": "Sauvosaaren urheilupuisto",
+    "n": "Retretti",
     "s": 27.52,
     "t": []
    },
    {
-    "n": "Seinäjoen keskuskenttä",
+    "n": "Sauvosaaren urheilupuisto",
     "s": 27.27,
     "t": []
    },
    {
-    "n": "Wanha Satama",
+    "n": "Seinäjoen keskuskenttä",
     "s": 27.03,
     "t": []
    },
    {
-    "n": "Eläintarhan kenttä",
+    "n": "Wanha Satama",
     "s": 26.79,
     "t": []
    },
    {
-    "n": "Joensuu Areena",
+    "n": "Eläintarhan kenttä",
     "s": 26.55,
     "t": []
    },
    {
-    "n": "Joensuun kaupungintalo",
+    "n": "Joensuu Areena",
     "s": 26.32,
     "t": []
    },
    {
-    "n": "Kalevankankaan jäähalli",
+    "n": "Joensuun kaupungintalo",
     "s": 26.09,
     "t": []
    },
    {
-    "n": "Lappia-talo",
+    "n": "Kalevankankaan jäähalli",
     "s": 25.86,
     "t": []
    },
    {
-    "n": "Porin Teatteri",
+    "n": "Lappia-talo",
     "s": 25.64,
     "t": []
    },
    {
-    "n": "Raatin stadion",
+    "n": "Porin Teatteri",
     "s": 25.42,
     "t": []
    },
@@ -2108,6 +2112,7 @@
     "t": [],
     "a": [
      "Metropolitan Opera",
+     "Metropolitan",
      "Met"
     ]
    },
@@ -15332,1568 +15337,1578 @@
     "t": []
    },
    {
-    "n": "Marko Terva-aho",
+    "n": "Susanna Laine",
     "s": 50.85,
     "t": []
    },
    {
-    "n": "Maila Nurmi",
+    "n": "Sebastian Rejman",
     "s": 50.0,
     "t": []
    },
    {
-    "n": "Anna Falchi",
+    "n": "Marko Terva-aho",
     "s": 49.18,
     "t": []
    },
    {
-    "n": "Ville Haapasalo",
+    "n": "Maila Nurmi",
     "s": 48.39,
     "t": []
    },
    {
-    "n": "Lasse Lehtinen",
+    "n": "Anna Falchi",
     "s": 47.62,
     "t": []
    },
    {
-    "n": "Mitro Repo",
+    "n": "Ville Haapasalo",
     "s": 46.88,
     "t": []
    },
    {
-    "n": "Olli Herman",
+    "n": "Lasse Lehtinen",
     "s": 46.15,
     "t": []
    },
    {
-    "n": "Anja Snellman",
+    "n": "Mitro Repo",
     "s": 45.45,
     "t": []
    },
    {
-    "n": "Ismo Leikola",
+    "n": "Olli Herman",
     "s": 44.78,
     "t": []
    },
    {
-    "n": "Petter Morottaja",
+    "n": "Anja Snellman",
     "s": 44.12,
     "t": []
    },
    {
-    "n": "Lola Odusoga",
+    "n": "Ismo Leikola",
     "s": 43.48,
     "t": []
    },
    {
-    "n": "Pirkka-Pekka Petelius",
+    "n": "Petter Morottaja",
     "s": 42.86,
     "t": []
    },
    {
-    "n": "Sara Maria Forsberg",
+    "n": "Lola Odusoga",
     "s": 42.25,
     "t": []
    },
    {
-    "n": "Henri Piispanen",
+    "n": "Pirkka-Pekka Petelius",
     "s": 41.67,
     "t": []
    },
    {
-    "n": "Kim Floor",
+    "n": "Sara Maria Forsberg",
     "s": 41.1,
     "t": []
    },
    {
-    "n": "Antero Mertaranta",
+    "n": "Henri Piispanen",
     "s": 40.54,
     "t": []
    },
    {
-    "n": "Erkki Toivanen",
+    "n": "Kim Floor",
     "s": 40.0,
     "t": []
    },
    {
-    "n": "Jukka Virtanen",
+    "n": "Antero Mertaranta",
     "s": 39.47,
     "t": []
    },
    {
-    "n": "Roman Schatz",
+    "n": "Erkki Toivanen",
     "s": 38.96,
     "t": []
    },
    {
-    "n": "Timo Koivusalo",
+    "n": "Jukka Virtanen",
     "s": 38.46,
     "t": []
    },
    {
-    "n": "Aki Sirkesalo",
+    "n": "Roman Schatz",
     "s": 37.97,
     "t": []
    },
    {
-    "n": "Jouni Hynynen",
+    "n": "Timo Koivusalo",
     "s": 37.5,
     "t": []
    },
    {
-    "n": "Cristal Snow",
+    "n": "Aki Sirkesalo",
     "s": 37.04,
     "t": []
    },
    {
-    "n": "Gösta Sundqvist",
+    "n": "Jouni Hynynen",
     "s": 36.59,
     "t": []
    },
    {
-    "n": "Joel Hokka",
+    "n": "Cristal Snow",
     "s": 36.14,
     "t": []
    },
    {
-    "n": "Jussi 69",
+    "n": "Gösta Sundqvist",
     "s": 35.71,
     "t": []
    },
    {
-    "n": "Markus Kajo",
+    "n": "Joel Hokka",
     "s": 35.29,
     "t": []
    },
    {
-    "n": "Shirly Karvinen",
+    "n": "Jussi 69",
     "s": 34.88,
     "t": []
    },
    {
-    "n": "Wolfram Eilenberger",
+    "n": "Markus Kajo",
     "s": 34.48,
     "t": []
    },
    {
-    "n": "Jaakko Saariluoma",
+    "n": "Shirly Karvinen",
     "s": 34.09,
     "t": []
    },
    {
-    "n": "Joalin Loukamaa",
+    "n": "Wolfram Eilenberger",
     "s": 33.71,
     "t": []
    },
    {
-    "n": "Johanna Tukiainen",
+    "n": "Jaakko Saariluoma",
     "s": 33.33,
     "t": []
    },
    {
-    "n": "Jorma Piisinen",
+    "n": "Joalin Loukamaa",
     "s": 32.97,
     "t": []
    },
    {
-    "n": "Martina Aitolehti",
+    "n": "Johanna Tukiainen",
     "s": 32.61,
     "t": []
    },
    {
-    "n": "Miika Nousiainen",
+    "n": "Jorma Piisinen",
     "s": 32.26,
     "t": []
    },
    {
-    "n": "Tuure Boelius",
+    "n": "Martina Aitolehti",
     "s": 31.91,
     "t": []
    },
    {
-    "n": "Carl-Erik Creutz",
+    "n": "Miika Nousiainen",
     "s": 31.58,
     "t": []
    },
    {
-    "n": "Eero Ettala",
+    "n": "Tuure Boelius",
     "s": 31.25,
     "t": []
    },
    {
-    "n": "Erkki Pohjanheimo",
+    "n": "Carl-Erik Creutz",
     "s": 30.93,
     "t": []
    },
    {
-    "n": "Kati Bergman",
+    "n": "Eero Ettala",
     "s": 30.61,
     "t": []
    },
    {
-    "n": "Tere Sammallahti",
+    "n": "Erkki Pohjanheimo",
     "s": 30.3,
     "t": []
    },
    {
-    "n": "Tero Karhu",
+    "n": "Kati Bergman",
     "s": 30.0,
     "t": []
    },
    {
-    "n": "Aleksi Sariola",
+    "n": "Tere Sammallahti",
     "s": 29.7,
     "t": []
    },
    {
-    "n": "Daniel Olin",
+    "n": "Tero Karhu",
     "s": 29.41,
     "t": []
    },
    {
-    "n": "Emilia Vuorisalmi",
+    "n": "Aleksi Sariola",
     "s": 29.13,
     "t": []
    },
    {
-    "n": "Jaakko Jahnukainen",
+    "n": "Daniel Olin",
     "s": 28.85,
     "t": []
    },
    {
-    "n": "Johanna Koljonen",
+    "n": "Emilia Vuorisalmi",
     "s": 28.57,
     "t": []
    },
    {
-    "n": "Johanna Pirttilahti",
+    "n": "Jaakko Jahnukainen",
     "s": 28.3,
     "t": []
    },
    {
-    "n": "Lieko Zachovalová",
+    "n": "Johanna Koljonen",
     "s": 28.04,
     "t": []
    },
    {
-    "n": "Raimo Lintuniemi",
+    "n": "Johanna Pirttilahti",
     "s": 27.78,
     "t": []
    },
    {
-    "n": "Sara Sieppi",
+    "n": "Lieko Zachovalová",
     "s": 27.52,
     "t": []
    },
    {
-    "n": "Ville Klinga",
+    "n": "Raimo Lintuniemi",
     "s": 27.27,
     "t": []
    },
    {
-    "n": "Wenzel Hagelstam",
+    "n": "Sara Sieppi",
     "s": 27.03,
     "t": []
    },
    {
-    "n": "Ali Jahangiri",
+    "n": "Ville Klinga",
     "s": 26.79,
     "t": []
    },
    {
-    "n": "Andrea Reuter",
+    "n": "Wenzel Hagelstam",
     "s": 26.55,
     "t": []
    },
    {
-    "n": "Antti Einiö",
+    "n": "Ali Jahangiri",
     "s": 26.32,
     "t": []
    },
    {
-    "n": "Antto Terras",
+    "n": "Andrea Reuter",
     "s": 26.09,
     "t": []
    },
    {
-    "n": "Ari Kettukangas",
+    "n": "Antti Einiö",
     "s": 25.86,
     "t": []
    },
    {
-    "n": "Elias Poutanen",
+    "n": "Antto Terras",
     "s": 25.64,
     "t": []
    },
    {
-    "n": "Hanna Partanen",
+    "n": "Ari Kettukangas",
     "s": 25.42,
     "t": []
    },
    {
-    "n": "Heimo Holopainen",
+    "n": "Elias Poutanen",
     "s": 25.21,
     "t": []
    },
    {
-    "n": "Henkka Hyppönen",
+    "n": "Hanna Partanen",
     "s": 25.0,
     "t": []
    },
    {
-    "n": "Ira Hammermann",
+    "n": "Heimo Holopainen",
     "s": 24.79,
     "t": []
    },
    {
-    "n": "Jaakko Salonoja",
+    "n": "Henkka Hyppönen",
     "s": 24.59,
     "t": []
    },
    {
-    "n": "Janni Hussi",
+    "n": "Ira Hammermann",
     "s": 24.39,
     "t": []
    },
    {
-    "n": "Jari Aula",
+    "n": "Jaakko Salonoja",
     "s": 24.19,
     "t": []
    },
    {
-    "n": "Joona Kortesmäki",
+    "n": "Janni Hussi",
     "s": 24.0,
     "t": []
    },
    {
-    "n": "Kaarina Suonperä",
+    "n": "Jari Aula",
     "s": 23.81,
     "t": []
    },
    {
-    "n": "Konstantin Ranks",
+    "n": "Joona Kortesmäki",
     "s": 23.62,
     "t": []
    },
    {
-    "n": "Kylli Koski",
+    "n": "Kaarina Suonperä",
     "s": 23.44,
     "t": []
    },
    {
-    "n": "Lorenz Backman",
+    "n": "Konstantin Ranks",
     "s": 23.26,
     "t": []
    },
    {
-    "n": "Lotta Backlund",
+    "n": "Kylli Koski",
     "s": 23.08,
     "t": []
    },
    {
-    "n": "Mårten Svartström",
+    "n": "Lorenz Backman",
     "s": 22.9,
     "t": []
    },
    {
-    "n": "Mikael Kosola",
+    "n": "Lotta Backlund",
     "s": 22.73,
     "t": []
    },
    {
-    "n": "Mikko Peltola",
+    "n": "Mårten Svartström",
     "s": 22.56,
     "t": []
    },
    {
-    "n": "Nina Björkfelt",
+    "n": "Mikael Kosola",
     "s": 22.39,
     "t": []
    },
    {
-    "n": "Pasi Viheraho",
+    "n": "Mikko Peltola",
     "s": 22.22,
     "t": []
    },
    {
-    "n": "Petra Magga-Vars",
+    "n": "Nina Björkfelt",
     "s": 22.06,
     "t": []
    },
    {
-    "n": "Roni Bäck",
+    "n": "Pasi Viheraho",
     "s": 21.9,
     "t": []
    },
    {
-    "n": "Sampo Marjomaa",
+    "n": "Petra Magga-Vars",
     "s": 21.74,
     "t": []
    },
    {
-    "n": "Seppo Hovi",
+    "n": "Roni Bäck",
     "s": 21.58,
     "t": []
    },
    {
-    "n": "Sikke Sumari",
+    "n": "Sampo Marjomaa",
     "s": 21.43,
     "t": []
    },
    {
-    "n": "Sonja Kailassaari",
+    "n": "Seppo Hovi",
     "s": 21.28,
     "t": []
    },
    {
-    "n": "Taika Mannila",
+    "n": "Sikke Sumari",
     "s": 21.13,
     "t": []
    },
    {
-    "n": "Timo T. A. Mikkonen",
+    "n": "Sonja Kailassaari",
     "s": 20.98,
     "t": []
    },
    {
-    "n": "Tom Nylund",
+    "n": "Taika Mannila",
     "s": 20.83,
     "t": []
    },
    {
-    "n": "Veronica Verho",
+    "n": "Timo T. A. Mikkonen",
     "s": 20.69,
     "t": []
    },
    {
-    "n": "Viivi Avellán",
+    "n": "Tom Nylund",
     "s": 20.55,
     "t": []
    },
    {
-    "n": "Ville Eerikkilä",
+    "n": "Veronica Verho",
     "s": 20.41,
     "t": []
    },
    {
-    "n": "Aatu Paul",
+    "n": "Viivi Avellán",
     "s": 20.27,
     "t": []
    },
    {
-    "n": "Aleksi Rantamaa",
+    "n": "Ville Eerikkilä",
     "s": 20.13,
     "t": []
    },
    {
-    "n": "Ali Leiniö",
+    "n": "Aatu Paul",
     "s": 20.0,
     "t": []
    },
    {
-    "n": "Alpo Halinen",
+    "n": "Aleksi Rantamaa",
     "s": 19.87,
     "t": []
    },
    {
-    "n": "Anders Helenius",
+    "n": "Ali Leiniö",
     "s": 19.74,
     "t": []
    },
    {
-    "n": "Ani Kellomäki",
+    "n": "Alpo Halinen",
     "s": 19.61,
     "t": []
    },
    {
-    "n": "Anna Riihimäki",
+    "n": "Anders Helenius",
     "s": 19.48,
     "t": []
    },
    {
-    "n": "Anne Lainto",
+    "n": "Ani Kellomäki",
     "s": 19.35,
     "t": []
    },
    {
-    "n": "Anni Jämsä",
+    "n": "Anna Riihimäki",
     "s": 19.23,
     "t": []
    },
    {
-    "n": "Anniina Valtonen",
+    "n": "Anne Lainto",
     "s": 19.11,
     "t": []
    },
    {
-    "n": "Annika Damström",
+    "n": "Anni Jämsä",
     "s": 18.99,
     "t": []
    },
    {
-    "n": "Antti Granlund",
+    "n": "Anniina Valtonen",
     "s": 18.87,
     "t": []
    },
    {
-    "n": "Antti Pendikainen",
+    "n": "Annika Damström",
     "s": 18.75,
     "t": []
    },
    {
-    "n": "Anu Pensola",
+    "n": "Antti Granlund",
     "s": 18.63,
     "t": []
    },
    {
-    "n": "Ari Hursti",
+    "n": "Antti Pendikainen",
     "s": 18.52,
     "t": []
    },
    {
-    "n": "Arttu Lindeman",
+    "n": "Anu Pensola",
     "s": 18.4,
     "t": []
    },
    {
-    "n": "Auri Kananen",
+    "n": "Ari Hursti",
     "s": 18.29,
     "t": []
    },
    {
-    "n": "Beata Rodas",
+    "n": "Arttu Lindeman",
     "s": 18.18,
     "t": []
    },
    {
-    "n": "Daniel Ahola",
+    "n": "Auri Kananen",
     "s": 18.07,
     "t": []
    },
    {
-    "n": "Dosdela",
+    "n": "Beata Rodas",
     "s": 17.96,
     "t": []
    },
    {
-    "n": "Eeddspeaks",
+    "n": "Daniel Ahola",
     "s": 17.86,
     "t": []
    },
    {
-    "n": "Eeva Vekki",
+    "n": "Dosdela",
     "s": 17.75,
     "t": []
    },
    {
-    "n": "Ella Kanninen",
+    "n": "Eeddspeaks",
     "s": 17.65,
     "t": []
    },
    {
-    "n": "Emma Karasjoki",
+    "n": "Eeva Vekki",
     "s": 17.54,
     "t": []
    },
    {
-    "n": "Eric Savolainen",
+    "n": "Ella Kanninen",
     "s": 17.44,
     "t": []
    },
    {
-    "n": "Erja Häkkinen",
+    "n": "Emma Karasjoki",
     "s": 17.34,
     "t": []
    },
    {
-    "n": "Esko Eerikäinen",
+    "n": "Eric Savolainen",
     "s": 17.24,
     "t": []
    },
    {
-    "n": "Finntop5",
+    "n": "Erja Häkkinen",
     "s": 17.14,
     "t": []
    },
    {
-    "n": "Hanna-Mari Katila",
+    "n": "Esko Eerikäinen",
     "s": 17.05,
     "t": []
    },
    {
-    "n": "Hanna Sumari",
+    "n": "Finntop5",
     "s": 16.95,
     "t": []
    },
    {
-    "n": "Heikki Hilander",
+    "n": "Hanna-Mari Katila",
     "s": 16.85,
     "t": []
    },
    {
-    "n": "Heli Nevakare",
+    "n": "Hanna Sumari",
     "s": 16.76,
     "t": []
    },
    {
-    "n": "Helmi Hollström",
+    "n": "Heikki Hilander",
     "s": 16.67,
     "t": []
    },
    {
-    "n": "Hugo Ahlberg",
+    "n": "Heli Nevakare",
     "s": 16.57,
     "t": []
    },
    {
-    "n": "Iida Ketola",
+    "n": "Helmi Hollström",
     "s": 16.48,
     "t": []
    },
    {
-    "n": "Inari Fernández",
+    "n": "Hugo Ahlberg",
     "s": 16.39,
     "t": []
    },
    {
-    "n": "Isa-Eerika Lehto",
+    "n": "Iida Ketola",
     "s": 16.3,
     "t": []
    },
    {
-    "n": "Jaakko Parkkali",
+    "n": "Inari Fernández",
     "s": 16.22,
     "t": []
    },
    {
-    "n": "Jaakko Väisänen",
+    "n": "Isa-Eerika Lehto",
     "s": 16.13,
     "t": []
    },
    {
-    "n": "Janne Antin",
+    "n": "Jaakko Parkkali",
     "s": 16.04,
     "t": []
    },
    {
-    "n": "Janne Immonen",
+    "n": "Jaakko Väisänen",
     "s": 15.96,
     "t": []
    },
    {
-    "n": "Janne Mikkonen",
+    "n": "Janne Antin",
     "s": 15.87,
     "t": []
    },
    {
-    "n": "Janne Porkka",
+    "n": "Janne Immonen",
     "s": 15.79,
     "t": []
    },
    {
-    "n": "Janne Saarinen",
+    "n": "Janne Mikkonen",
     "s": 15.71,
     "t": []
    },
    {
-    "n": "Jannik Svensson",
+    "n": "Janne Porkka",
     "s": 15.62,
     "t": []
    },
    {
-    "n": "Jari Mäkipää",
+    "n": "Janne Saarinen",
     "s": 15.54,
     "t": []
    },
    {
-    "n": "Jari Vesa",
+    "n": "Jannik Svensson",
     "s": 15.46,
     "t": []
    },
    {
-    "n": "Jasmin Beloued",
+    "n": "Jari Mäkipää",
     "s": 15.38,
     "t": []
    },
    {
-    "n": "Jenni Poikelus",
+    "n": "Jari Vesa",
     "s": 15.31,
     "t": []
    },
    {
-    "n": "Jenny Lehtinen",
+    "n": "Jasmin Beloued",
     "s": 15.23,
     "t": []
    },
    {
-    "n": "Jenny Ye",
+    "n": "Jenni Poikelus",
     "s": 15.15,
     "t": []
    },
    {
-    "n": "Jesse Rauhamo",
+    "n": "Jenny Lehtinen",
     "s": 15.08,
     "t": []
    },
    {
-    "n": "Joanna Kuvaja",
+    "n": "Jenny Ye",
     "s": 15.0,
     "t": []
    },
    {
-    "n": "Johannes Mollberg",
+    "n": "Jesse Rauhamo",
     "s": 14.93,
     "t": []
    },
    {
-    "n": "Johannes Teppo",
+    "n": "Joanna Kuvaja",
     "s": 14.85,
     "t": []
    },
    {
-    "n": "Jonna Paananen",
+    "n": "Johannes Mollberg",
     "s": 14.78,
     "t": []
    },
    {
-    "n": "Joona Puhakka",
+    "n": "Johannes Teppo",
     "s": 14.71,
     "t": []
    },
    {
-    "n": "Joonas Vuorela",
+    "n": "Jonna Paananen",
     "s": 14.63,
     "t": []
    },
    {
-    "n": "Juho Keskitalo",
+    "n": "Joona Puhakka",
     "s": 14.56,
     "t": []
    },
    {
-    "n": "Jukka Lindström",
+    "n": "Joonas Vuorela",
     "s": 14.49,
     "t": []
    },
    {
-    "n": "Julia Ahonen",
+    "n": "Juho Keskitalo",
     "s": 14.42,
     "t": []
    },
    {
-    "n": "Julianna Jokela",
+    "n": "Jukka Lindström",
     "s": 14.35,
     "t": []
    },
    {
-    "n": "Jussi Ridanpää",
+    "n": "Julia Ahonen",
     "s": 14.29,
     "t": []
    },
    {
-    "n": "Justus Jokinen",
+    "n": "Julianna Jokela",
     "s": 14.22,
     "t": []
    },
    {
-    "n": "Jusu Lounela",
+    "n": "Jussi Ridanpää",
     "s": 14.15,
     "t": []
    },
    {
-    "n": "Juuso Karikuusi",
+    "n": "Justus Jokinen",
     "s": 14.08,
     "t": []
    },
    {
-    "n": "Jyrki Laaksonen",
+    "n": "Jusu Lounela",
     "s": 14.02,
     "t": []
    },
    {
-    "n": "Kaarina Alanen",
+    "n": "Juuso Karikuusi",
     "s": 13.95,
     "t": []
    },
    {
-    "n": "Kalle Havumäki",
+    "n": "Jyrki Laaksonen",
     "s": 13.89,
     "t": []
    },
    {
-    "n": "Kari Tervo",
+    "n": "Kaarina Alanen",
     "s": 13.82,
     "t": []
    },
    {
-    "n": "Karoliina Tuominen",
+    "n": "Kalle Havumäki",
     "s": 13.76,
     "t": []
    },
    {
-    "n": "Kim Sainio",
+    "n": "Kari Tervo",
     "s": 13.7,
     "t": []
    },
    {
-    "n": "Konsta Saajanto",
+    "n": "Karoliina Tuominen",
     "s": 13.64,
     "t": []
    },
    {
-    "n": "Kristiina Komulainen",
+    "n": "Kim Sainio",
     "s": 13.57,
     "t": []
    },
    {
-    "n": "Lauri Karhuvaara",
+    "n": "Konsta Saajanto",
     "s": 13.51,
     "t": []
    },
    {
-    "n": "Lauri Kottonen",
+    "n": "Kristiina Komulainen",
     "s": 13.45,
     "t": []
    },
    {
-    "n": "Lloyd Libiso",
+    "n": "Lauri Karhuvaara",
     "s": 13.39,
     "t": []
    },
    {
-    "n": "Maija Salo",
+    "n": "Lauri Kottonen",
     "s": 13.33,
     "t": []
    },
    {
-    "n": "Maiju Jokinen",
+    "n": "Lloyd Libiso",
     "s": 13.27,
     "t": []
    },
    {
-    "n": "Maiju Voutilainen",
+    "n": "Maija Salo",
     "s": 13.22,
     "t": []
    },
    {
-    "n": "Mandimai Sundberg",
+    "n": "Maiju Jokinen",
     "s": 13.16,
     "t": []
    },
    {
-    "n": "Mari Sainio",
+    "n": "Maiju Voutilainen",
     "s": 13.1,
     "t": []
    },
    {
-    "n": "Maria Jungner",
+    "n": "Mandimai Sundberg",
     "s": 13.04,
     "t": []
    },
    {
-    "n": "Marika Holländer",
+    "n": "Mari Sainio",
     "s": 12.99,
     "t": []
    },
    {
-    "n": "Marko Paananen",
+    "n": "Maria Jungner",
     "s": 12.93,
     "t": []
    },
    {
-    "n": "Marko Vanhanen",
+    "n": "Marika Holländer",
     "s": 12.88,
     "t": []
    },
    {
-    "n": "Marko Vidlund",
+    "n": "Marko Paananen",
     "s": 12.82,
     "t": []
    },
    {
-    "n": "Matti Mäki-Kokkila",
+    "n": "Marko Vanhanen",
     "s": 12.77,
     "t": []
    },
    {
-    "n": "Meri-Tuuli Väntsi",
+    "n": "Marko Vidlund",
     "s": 12.71,
     "t": []
    },
    {
-    "n": "Miisa Rotola-Pukkila",
+    "n": "Matti Mäki-Kokkila",
     "s": 12.66,
     "t": []
    },
    {
-    "n": "Mika Parikka",
+    "n": "Meri-Tuuli Väntsi",
     "s": 12.61,
     "t": []
    },
    {
-    "n": "Mika Tommola",
+    "n": "Miisa Rotola-Pukkila",
     "s": 12.55,
     "t": []
    },
    {
-    "n": "Mikael Hertell",
+    "n": "Mika Parikka",
     "s": 12.5,
     "t": []
    },
    {
-    "n": "Mikaela Sonck",
+    "n": "Mika Tommola",
     "s": 12.45,
     "t": []
    },
    {
-    "n": "Mike Bäck",
+    "n": "Mikael Hertell",
     "s": 12.4,
     "t": []
    },
    {
-    "n": "Mikko Kekäläinen",
+    "n": "Mikaela Sonck",
     "s": 12.35,
     "t": []
    },
    {
-    "n": "Mikko Töyssy",
+    "n": "Mike Bäck",
     "s": 12.3,
     "t": []
    },
    {
-    "n": "Minna Ottavainen",
+    "n": "Mikko Kekäläinen",
     "s": 12.24,
     "t": []
    },
    {
-    "n": "Minttu Penttinen",
+    "n": "Mikko Töyssy",
     "s": 12.2,
     "t": []
    },
    {
-    "n": "Miranda Rönnberg",
+    "n": "Minna Ottavainen",
     "s": 12.15,
     "t": []
    },
    {
-    "n": "Miska Haakana",
+    "n": "Minttu Penttinen",
     "s": 12.1,
     "t": []
    },
    {
-    "n": "Netta Laurenne",
+    "n": "Miranda Rönnberg",
     "s": 12.05,
     "t": []
    },
    {
-    "n": "Nicklas Wancke",
+    "n": "Miska Haakana",
     "s": 12.0,
     "t": []
    },
    {
-    "n": "Niina Backman",
+    "n": "Netta Laurenne",
     "s": 11.95,
     "t": []
    },
    {
-    "n": "Niko Kivelä",
+    "n": "Nicklas Wancke",
     "s": 11.9,
     "t": []
    },
    {
-    "n": "Niko Nousiainen",
+    "n": "Niina Backman",
     "s": 11.86,
     "t": []
    },
    {
-    "n": "Niko Saarinen",
+    "n": "Niko Kivelä",
     "s": 11.81,
     "t": []
    },
    {
-    "n": "Nora Vilva",
+    "n": "Niko Nousiainen",
     "s": 11.76,
     "t": []
    },
    {
-    "n": "Nuppu Stenros",
+    "n": "Niko Saarinen",
     "s": 11.72,
     "t": []
    },
    {
-    "n": "Oku Luukkainen",
+    "n": "Nora Vilva",
     "s": 11.67,
     "t": []
    },
    {
-    "n": "Olli Litmanen",
+    "n": "Nuppu Stenros",
     "s": 11.63,
     "t": []
    },
    {
-    "n": "Olli Oikarinen",
+    "n": "Oku Luukkainen",
     "s": 11.58,
     "t": []
    },
    {
-    "n": "Papananaama",
+    "n": "Olli Litmanen",
     "s": 11.54,
     "t": []
    },
    {
-    "n": "Patti Hansén",
+    "n": "Olli Oikarinen",
     "s": 11.49,
     "t": []
    },
    {
-    "n": "Pauli Kurikka",
+    "n": "Papananaama",
     "s": 11.45,
     "t": []
    },
    {
-    "n": "Pauli Matalamäki",
+    "n": "Patti Hansén",
     "s": 11.41,
     "t": []
    },
    {
-    "n": "Pauliina Puurila",
+    "n": "Pauli Kurikka",
     "s": 11.36,
     "t": []
    },
    {
-    "n": "Pekka Luodeslampi",
+    "n": "Pauli Matalamäki",
     "s": 11.32,
     "t": []
    },
    {
-    "n": "Pernilla Böckerman",
+    "n": "Pauliina Puurila",
     "s": 11.28,
     "t": []
    },
    {
-    "n": "Petra Piipari",
+    "n": "Pekka Luodeslampi",
     "s": 11.24,
     "t": []
    },
    {
-    "n": "Petri Liski",
+    "n": "Pernilla Böckerman",
     "s": 11.19,
     "t": []
    },
    {
-    "n": "Petri Raivio",
+    "n": "Petra Piipari",
     "s": 11.15,
     "t": []
    },
    {
-    "n": "Petteri Ahomaa",
+    "n": "Petri Liski",
     "s": 11.11,
     "t": []
    },
    {
-    "n": "Petteri Löppönen",
+    "n": "Petri Raivio",
     "s": 11.07,
     "t": []
    },
    {
-    "n": "Petteri Mikkonen",
+    "n": "Petteri Ahomaa",
     "s": 11.03,
     "t": []
    },
    {
-    "n": "Pia Christiansen",
+    "n": "Petteri Löppönen",
     "s": 10.99,
     "t": []
    },
    {
-    "n": "Piia Koriseva",
+    "n": "Petteri Mikkonen",
     "s": 10.95,
     "t": []
    },
    {
-    "n": "Pinja Sanaksenaho",
+    "n": "Pia Christiansen",
     "s": 10.91,
     "t": []
    },
    {
-    "n": "Pippa Laukka",
+    "n": "Piia Koriseva",
     "s": 10.87,
     "t": []
    },
    {
-    "n": "Pipsa Hurmerinta",
+    "n": "Pinja Sanaksenaho",
     "s": 10.83,
     "t": []
    },
    {
-    "n": "Reetta Rönkä",
+    "n": "Pippa Laukka",
     "s": 10.79,
     "t": []
    },
    {
-    "n": "Reijo Salminen",
+    "n": "Pipsa Hurmerinta",
     "s": 10.75,
     "t": []
    },
    {
-    "n": "Renne Korppila",
+    "n": "Reetta Rönkä",
     "s": 10.71,
     "t": []
    },
    {
-    "n": "Risto Viitanen",
+    "n": "Reijo Salminen",
     "s": 10.68,
     "t": []
    },
    {
-    "n": "Rosa Kettumäki",
+    "n": "Renne Korppila",
     "s": 10.64,
     "t": []
    },
    {
-    "n": "Ruusu Leppänen",
+    "n": "Risto Viitanen",
     "s": 10.6,
     "t": []
    },
    {
-    "n": "Salsa Sinisalo",
+    "n": "Rosa Kettumäki",
     "s": 10.56,
     "t": []
    },
    {
-    "n": "Sami Huovila",
+    "n": "Ruusu Leppänen",
     "s": 10.53,
     "t": []
    },
    {
-    "n": "Sampo Axelsson",
+    "n": "Salsa Sinisalo",
     "s": 10.49,
     "t": []
    },
    {
-    "n": "Samuli Aaltonen",
+    "n": "Sami Huovila",
     "s": 10.45,
     "t": []
    },
    {
-    "n": "Sanna Hirvaskari",
+    "n": "Sampo Axelsson",
     "s": 10.42,
     "t": []
    },
    {
-    "n": "Sanna Savikko",
+    "n": "Samuli Aaltonen",
     "s": 10.38,
     "t": []
    },
    {
-    "n": "Sanna Stellan",
+    "n": "Sanna Hirvaskari",
     "s": 10.34,
     "t": []
    },
    {
-    "n": "Sanna Ukkola",
+    "n": "Sanna Savikko",
     "s": 10.31,
     "t": []
    },
    {
-    "n": "Sara Haapakoski",
+    "n": "Sanna Stellan",
     "s": 10.27,
     "t": []
    },
    {
-    "n": "Sari Seppälä",
+    "n": "Sanna Ukkola",
     "s": 10.24,
     "t": []
    },
    {
-    "n": "Seksikäs-Suklaa",
+    "n": "Sara Haapakoski",
     "s": 10.2,
     "t": []
    },
    {
-    "n": "Sinikka Hein",
+    "n": "Sari Seppälä",
     "s": 10.17,
     "t": []
    },
    {
-    "n": "Sisko Ramsay",
+    "n": "Seksikäs-Suklaa",
     "s": 10.14,
     "t": []
    },
    {
-    "n": "Sita Salminen",
+    "n": "Sinikka Hein",
     "s": 10.1,
     "t": []
    },
    {
-    "n": "Sointu Borg",
+    "n": "Sisko Ramsay",
     "s": 10.07,
     "t": []
    },
    {
-    "n": "Sonja Hämäläinen",
+    "n": "Sita Salminen",
     "s": 10.03,
     "t": []
    },
    {
-    "n": "Susanna Silvander-Rosti",
+    "n": "Sointu Borg",
     "s": 10.0,
     "t": []
    },
    {
-    "n": "Taina Licciardo-Toivola",
+    "n": "Sonja Hämäläinen",
     "s": 9.97,
     "t": []
    },
    {
-    "n": "Taru Valkeapää",
+    "n": "Susanna Silvander-Rosti",
     "s": 9.93,
     "t": []
    },
    {
-    "n": "Ted Forsström",
+    "n": "Taina Licciardo-Toivola",
     "s": 9.9,
     "t": []
    },
    {
-    "n": "Teresa De Rita-Cavlek",
+    "n": "Taru Valkeapää",
     "s": 9.87,
     "t": []
    },
    {
-    "n": "Tiina-Maija Anetjärvi",
+    "n": "Ted Forsström",
     "s": 9.84,
     "t": []
    },
    {
-    "n": "Timo Salonen",
+    "n": "Teresa De Rita-Cavlek",
     "s": 9.8,
     "t": []
    },
    {
-    "n": "Tino Singh",
+    "n": "Tiina-Maija Anetjärvi",
     "s": 9.77,
     "t": []
    },
    {
-    "n": "Tito Huovila",
+    "n": "Timo Salonen",
     "s": 9.74,
     "t": []
    },
    {
-    "n": "Tomas Grekov",
+    "n": "Tino Singh",
     "s": 9.71,
     "t": []
    },
    {
-    "n": "Tommi Liuhala",
+    "n": "Tito Huovila",
     "s": 9.68,
     "t": []
    },
    {
-    "n": "Tommy Rundgren",
+    "n": "Tomas Grekov",
     "s": 9.65,
     "t": []
    },
    {
-    "n": "Totti Toivonen",
+    "n": "Tommi Liuhala",
     "s": 9.62,
     "t": []
    },
    {
-    "n": "Tuija Pehkonen",
+    "n": "Tommy Rundgren",
     "s": 9.58,
     "t": []
    },
    {
-    "n": "Tuomas Kukkonen",
+    "n": "Totti Toivonen",
     "s": 9.55,
     "t": []
    },
    {
-    "n": "Tuomo Rannankari",
+    "n": "Tuija Pehkonen",
     "s": 9.52,
     "t": []
    },
    {
-    "n": "Tytti Junna",
+    "n": "Tuomas Kukkonen",
     "s": 9.49,
     "t": []
    },
    {
-    "n": "Tytti Shemeikka",
+    "n": "Tuomo Rannankari",
     "s": 9.46,
     "t": []
    },
    {
-    "n": "Ulla Gyllenberg",
+    "n": "Tytti Junna",
     "s": 9.43,
     "t": []
    },
    {
-    "n": "Veli Kauppinen",
+    "n": "Tytti Shemeikka",
     "s": 9.4,
     "t": []
    },
    {
-    "n": "Venny Helén",
+    "n": "Ulla Gyllenberg",
     "s": 9.38,
     "t": []
    },
    {
-    "n": "Vesa Nuotio",
+    "n": "Veli Kauppinen",
     "s": 9.35,
     "t": []
    },
    {
-    "n": "Ville Kankare",
+    "n": "Venny Helén",
     "s": 9.32,
     "t": []
    },
    {
-    "n": "Ville Kinaret",
+    "n": "Vesa Nuotio",
     "s": 9.29,
     "t": []
    },
    {
-    "n": "Ville Mäkipelto",
+    "n": "Ville Kankare",
     "s": 9.26,
     "t": []
    },
    {
-    "n": "Ville Tanskanen",
+    "n": "Ville Kinaret",
     "s": 9.23,
     "t": []
    },
    {
-    "n": "Ville Toivonen",
+    "n": "Ville Mäkipelto",
     "s": 9.2,
     "t": []
    },
    {
-    "n": "Wilma Schlizewski",
+    "n": "Ville Tanskanen",
     "s": 9.17,
     "t": []
    },
    {
-    "n": "Womma Seppälä",
+    "n": "Ville Toivonen",
     "s": 9.15,
     "t": []
    },
    {
-    "n": "Yagmur Özberkan",
+    "n": "Wilma Schlizewski",
     "s": 9.12,
     "t": []
    },
    {
-    "n": "Abinash Oli",
+    "n": "Womma Seppälä",
     "s": 9.09,
     "t": []
    },
    {
-    "n": "Airi Vilhunen",
+    "n": "Yagmur Özberkan",
     "s": 9.06,
     "t": []
    },
    {
-    "n": "Anna Lehmusvesi",
+    "n": "Abinash Oli",
     "s": 9.04,
     "t": []
    },
    {
-    "n": "Anni Huttunen",
+    "n": "Airi Vilhunen",
     "s": 9.01,
     "t": []
    },
    {
-    "n": "Elin Skagersten-Ström",
+    "n": "Anna Lehmusvesi",
     "s": 8.98,
     "t": []
    },
    {
-    "n": "Elina",
+    "n": "Anni Huttunen",
     "s": 8.96,
     "t": []
    },
    {
-    "n": "Ella Grüssner Cromwell-Morgan",
+    "n": "Elin Skagersten-Ström",
     "s": 8.93,
     "t": []
    },
    {
-    "n": "Ella Ossi",
+    "n": "Elina",
     "s": 8.9,
     "t": []
    },
    {
-    "n": "Ella Tarmo",
+    "n": "Ella Grüssner Cromwell-Morgan",
     "s": 8.88,
     "t": []
    },
    {
-    "n": "Ella Tarvonen",
+    "n": "Ella Ossi",
     "s": 8.85,
     "t": []
    },
    {
-    "n": "Hanna Kataja-Rahko",
+    "n": "Ella Tarmo",
     "s": 8.82,
     "t": []
    },
    {
-    "n": "Hannah Norrena",
+    "n": "Ella Tarvonen",
     "s": 8.8,
     "t": []
    },
    {
-    "n": "Helmi Kantola",
+    "n": "Hanna Kataja-Rahko",
     "s": 8.77,
     "t": []
    },
    {
-    "n": "Henkka Remes",
+    "n": "Hannah Norrena",
     "s": 8.75,
     "t": []
    },
    {
-    "n": "Henrik Lindberg",
+    "n": "Helmi Kantola",
     "s": 8.72,
     "t": []
    },
    {
-    "n": "Henry Weckström",
+    "n": "Henkka Remes",
     "s": 8.7,
     "t": []
    },
    {
-    "n": "Ilkka Lahti",
+    "n": "Henrik Lindberg",
     "s": 8.67,
     "t": []
    },
    {
-    "n": "Irmeli Heliö",
+    "n": "Henry Weckström",
     "s": 8.65,
     "t": []
    },
    {
-    "n": "Jan Inberg",
+    "n": "Ilkka Lahti",
     "s": 8.62,
     "t": []
    },
    {
-    "n": "Jere Tiihonen",
+    "n": "Irmeli Heliö",
     "s": 8.6,
     "t": []
    },
    {
-    "n": "Joel Yliluoma",
+    "n": "Jan Inberg",
     "s": 8.57,
     "t": []
    },
    {
-    "n": "Laura Jokinen",
+    "n": "Jere Tiihonen",
     "s": 8.55,
     "t": []
    },
    {
-    "n": "Laura Vähähyyppä",
+    "n": "Joel Yliluoma",
     "s": 8.52,
     "t": []
    },
    {
-    "n": "Lauri Pitkänen",
+    "n": "Laura Jokinen",
     "s": 8.5,
     "t": []
    },
    {
-    "n": "Lina Schiffer",
+    "n": "Laura Vähähyyppä",
     "s": 8.47,
     "t": []
    },
    {
-    "n": "Marika Häkkilä",
+    "n": "Lauri Pitkänen",
     "s": 8.45,
     "t": []
    },
    {
-    "n": "Märta Westerlund",
+    "n": "Lina Schiffer",
     "s": 8.43,
     "t": []
    },
    {
-    "n": "Melina Mäkelä",
+    "n": "Marika Häkkilä",
     "s": 8.4,
     "t": []
    },
    {
-    "n": "Mia Haataja",
+    "n": "Märta Westerlund",
     "s": 8.38,
     "t": []
    },
    {
-    "n": "Miika Pehkonen",
+    "n": "Melina Mäkelä",
     "s": 8.36,
     "t": []
    },
    {
-    "n": "Mikael Rundman",
+    "n": "Mia Haataja",
     "s": 8.33,
     "t": []
    },
    {
-    "n": "Nadine Baarman",
+    "n": "Miika Pehkonen",
     "s": 8.31,
     "t": []
    },
    {
-    "n": "Niko Meuronen",
+    "n": "Mikael Rundman",
     "s": 8.29,
     "t": []
    },
    {
-    "n": "Santeri Hänninen",
+    "n": "Nadine Baarman",
     "s": 8.26,
     "t": []
    },
    {
-    "n": "Senja Meriläinen",
+    "n": "Niko Meuronen",
     "s": 8.24,
     "t": []
    },
    {
-    "n": "Sofia",
+    "n": "Santeri Hänninen",
     "s": 8.22,
     "t": []
    },
    {
-    "n": "Stefanie af Björksten",
+    "n": "Senja Meriläinen",
     "s": 8.2,
     "t": []
    },
    {
-    "n": "Susanna Volanto",
+    "n": "Sofia",
     "s": 8.17,
     "t": []
    },
    {
-    "n": "Teemu Ahtee",
+    "n": "Stefanie af Björksten",
     "s": 8.15,
     "t": []
    },
    {
-    "n": "Teresa Ekman",
+    "n": "Susanna Volanto",
     "s": 8.13,
     "t": []
    },
    {
-    "n": "Tim Sparv",
+    "n": "Teemu Ahtee",
     "s": 8.11,
     "t": []
    },
    {
-    "n": "Tommi Manninen",
+    "n": "Teresa Ekman",
     "s": 8.09,
+    "t": []
+   },
+   {
+    "n": "Tim Sparv",
+    "s": 8.06,
+    "t": []
+   },
+   {
+    "n": "Tommi Manninen",
+    "s": 8.04,
     "t": []
    }
   ],
@@ -23011,8 +23026,16 @@
     ]
    },
    {
-    "n": "kirkkomusiikki",
+    "n": "kiipparit",
     "s": 26.55,
+    "t": [],
+    "a": [
+     "kiippari"
+    ]
+   },
+   {
+    "n": "kirkkomusiikki",
+    "s": 26.32,
     "t": [],
     "a": [
      "Christian liturgical",
@@ -23028,17 +23051,17 @@
    },
    {
     "n": "klavikordi",
-    "s": 26.32,
-    "t": []
-   },
-   {
-    "n": "klubi",
     "s": 26.09,
     "t": []
    },
    {
-    "n": "kokoelmalevy",
+    "n": "klubi",
     "s": 25.86,
+    "t": []
+   },
+   {
+    "n": "kokoelmalevy",
+    "s": 25.64,
     "t": [],
     "a": [
      "kokoelma"
@@ -23046,7 +23069,7 @@
    },
    {
     "n": "kongarumpu",
-    "s": 25.64,
+    "s": 25.42,
     "t": [],
     "a": [
      "konga"
@@ -23054,22 +23077,22 @@
    },
    {
     "n": "konserttitalo",
-    "s": 25.42,
-    "t": []
-   },
-   {
-    "n": "koraali",
     "s": 25.21,
     "t": []
    },
    {
-    "n": "korvamato",
+    "n": "koraali",
     "s": 25.0,
     "t": []
    },
    {
-    "n": "ksylofoni",
+    "n": "korvamato",
     "s": 24.79,
+    "t": []
+   },
+   {
+    "n": "ksylofoni",
+    "s": 24.59,
     "t": [],
     "a": [
      "xylophone",
@@ -23080,7 +23103,7 @@
    },
    {
     "n": "kuplettilaulu",
-    "s": 24.59,
+    "s": 24.39,
     "t": [],
     "a": [
      "kupletti"
@@ -23088,7 +23111,7 @@
    },
    {
     "n": "kuulokorvakappale",
-    "s": 24.39,
+    "s": 24.19,
     "t": [],
     "a": [
      "korvakuuloke"
@@ -23096,12 +23119,12 @@
    },
    {
     "n": "Kılıç Kalkan",
-    "s": 24.19,
+    "s": 24.0,
     "t": []
    },
    {
     "n": "K-pop",
-    "s": 24.0,
+    "s": 23.81,
     "t": [],
     "a": [
      "Korean pop",
@@ -23115,7 +23138,7 @@
    },
    {
     "n": "kaariharppu",
-    "s": 23.81,
+    "s": 23.62,
     "t": [],
     "a": [
      "arched harp",
@@ -23124,22 +23147,22 @@
    },
    {
     "n": "Kabarett",
-    "s": 23.62,
-    "t": []
-   },
-   {
-    "n": "Kabasaran",
     "s": 23.44,
     "t": []
    },
    {
-    "n": "Kabela",
+    "n": "Kabasaran",
     "s": 23.26,
     "t": []
    },
    {
-    "n": "Kacapi suling",
+    "n": "Kabela",
     "s": 23.08,
+    "t": []
+   },
+   {
+    "n": "Kacapi suling",
+    "s": 22.9,
     "t": [],
     "a": [
      "Kecapi suling",
@@ -23149,12 +23172,12 @@
    },
    {
     "n": "Kachāshī",
-    "s": 22.9,
+    "s": 22.73,
     "t": []
    },
    {
     "n": "Kachchhi Ghodi dance",
-    "s": 22.73,
+    "s": 22.56,
     "t": [],
     "a": [
      "Kachchhi Ghodi"
@@ -23162,7 +23185,7 @@
    },
    {
     "n": "Kadangot Makkam",
-    "s": 22.56,
+    "s": 22.39,
     "t": [],
     "a": [
      "Makka Bhagavathy",
@@ -23172,7 +23195,7 @@
    },
    {
     "n": "Kadans",
-    "s": 22.39,
+    "s": 22.22,
     "t": [],
     "a": [
      "cadence",
@@ -23184,7 +23207,7 @@
    },
    {
     "n": "Kadodi",
-    "s": 22.22,
+    "s": 22.06,
     "t": [],
     "a": [
      "Kadodi dance",
@@ -23193,7 +23216,7 @@
    },
    {
     "n": "Kadongo Kamu",
-    "s": 22.06,
+    "s": 21.9,
     "t": [],
     "a": [
      "solo guitar"
@@ -23201,7 +23224,7 @@
    },
    {
     "n": "kaerajaan",
-    "s": 21.9,
+    "s": 21.74,
     "t": [],
     "a": [
      "kaaratsimm"
@@ -23209,12 +23232,12 @@
    },
    {
     "n": "Kafi",
-    "s": 21.74,
+    "s": 21.58,
     "t": []
    },
    {
     "n": "Kaga lion dance",
-    "s": 21.58,
+    "s": 21.43,
     "t": [],
     "a": [
      "Kaga shishi",
@@ -23225,12 +23248,12 @@
    },
    {
     "n": "Kagura",
-    "s": 21.43,
+    "s": 21.28,
     "t": []
    },
    {
     "n": "Kailao",
-    "s": 21.28,
+    "s": 21.13,
     "t": [],
     "a": [
      "Sipi-tau"
@@ -23238,12 +23261,12 @@
    },
    {
     "n": "Kajari",
-    "s": 21.13,
+    "s": 20.98,
     "t": []
    },
    {
     "n": "kakaki",
-    "s": 20.98,
+    "s": 20.83,
     "t": [],
     "a": [
      "malakat"
@@ -23251,12 +23274,12 @@
    },
    {
     "n": "Kakilambe",
-    "s": 20.83,
+    "s": 20.69,
     "t": []
    },
    {
     "n": "Kakubē jishi",
-    "s": 20.69,
+    "s": 20.55,
     "t": [],
     "a": [
      "Kakubei jishi"
@@ -23264,12 +23287,12 @@
    },
    {
     "n": "Kalamatianos",
-    "s": 20.55,
+    "s": 20.41,
     "t": []
    },
    {
     "n": "kalbeliya",
-    "s": 20.41,
+    "s": 20.27,
     "t": [],
     "a": [
      "Kalbelia",
@@ -23278,12 +23301,12 @@
    },
    {
     "n": "Kalela",
-    "s": 20.27,
+    "s": 20.13,
     "t": []
    },
    {
     "n": "Kalenda",
-    "s": 20.13,
+    "s": 20.0,
     "t": [],
     "a": [
      "Calinda"
@@ -23291,22 +23314,22 @@
    },
    {
     "n": "Kalikapatadi",
-    "s": 20.0,
-    "t": []
-   },
-   {
-    "n": "kalosi prrken",
     "s": 19.87,
     "t": []
    },
    {
-    "n": "Kalymnikos",
+    "n": "kalosi prrken",
     "s": 19.74,
     "t": []
    },
    {
-    "n": "kalyuka",
+    "n": "Kalymnikos",
     "s": 19.61,
+    "t": []
+   },
+   {
+    "n": "kalyuka",
+    "s": 19.48,
     "t": [],
     "a": [
      "willow flute"
@@ -23314,12 +23337,12 @@
    },
    {
     "n": "Kamarinskaya",
-    "s": 19.48,
+    "s": 19.35,
     "t": []
    },
    {
     "n": "kamaripop",
-    "s": 19.35,
+    "s": 19.23,
     "t": [],
     "a": [
      "Baroque pop",
@@ -23331,7 +23354,7 @@
    },
    {
     "n": "Kambara dance",
-    "s": 19.23,
+    "s": 19.11,
     "t": [],
     "a": [
      "Kambara"
@@ -23339,17 +23362,17 @@
    },
    {
     "n": "Kambon-waa",
-    "s": 19.11,
-    "t": []
-   },
-   {
-    "n": "Kamilierikos",
     "s": 18.99,
     "t": []
    },
    {
-    "n": "kampiliira",
+    "n": "Kamilierikos",
     "s": 18.87,
+    "t": []
+   },
+   {
+    "n": "kampiliira",
+    "s": 18.75,
     "t": [],
     "a": [
      "hurdy-gurdy",
@@ -23363,7 +23386,7 @@
    },
    {
     "n": "Kamrupi dance",
-    "s": 18.75,
+    "s": 18.63,
     "t": [],
     "a": [
      "Kamrupi"
@@ -23371,32 +23394,32 @@
    },
    {
     "n": "Kamsale",
-    "s": 18.63,
-    "t": []
-   },
-   {
-    "n": "kan ha diskan",
     "s": 18.52,
     "t": []
    },
    {
-    "n": "kanászkürt",
+    "n": "kan ha diskan",
     "s": 18.4,
     "t": []
    },
    {
-    "n": "Kancet Papatai",
+    "n": "kanászkürt",
     "s": 18.29,
     "t": []
    },
    {
-    "n": "Kandanar Kelan",
+    "n": "Kancet Papatai",
     "s": 18.18,
     "t": []
    },
    {
-    "n": "Kandyan dance",
+    "n": "Kandanar Kelan",
     "s": 18.07,
+    "t": []
+   },
+   {
+    "n": "Kandyan dance",
+    "s": 17.96,
     "t": [],
     "a": [
      "Kandyan"
@@ -23404,17 +23427,17 @@
    },
    {
     "n": "Kanella",
-    "s": 17.96,
-    "t": []
-   },
-   {
-    "n": "Kangeli",
     "s": 17.86,
     "t": []
    },
    {
-    "n": "Kangilu",
+    "n": "Kangeli",
     "s": 17.75,
+    "t": []
+   },
+   {
+    "n": "Kangilu",
+    "s": 17.65,
     "t": [],
     "a": [
      "Kangeelu"
@@ -23422,32 +23445,32 @@
    },
    {
     "n": "Kankangui",
-    "s": 17.65,
-    "t": []
-   },
-   {
-    "n": "kanklės",
     "s": 17.54,
     "t": []
    },
    {
-    "n": "Kannangattu Bhagavathi",
+    "n": "kanklės",
     "s": 17.44,
     "t": []
    },
    {
-    "n": "Kansas City blues",
+    "n": "Kannangattu Bhagavathi",
     "s": 17.34,
     "t": []
    },
    {
-    "n": "Kansas City jazz",
+    "n": "Kansas City blues",
     "s": 17.24,
     "t": []
    },
    {
-    "n": "Kantopop",
+    "n": "Kansas City jazz",
     "s": 17.14,
+    "t": []
+   },
+   {
+    "n": "Kantopop",
+    "s": 17.05,
     "t": [],
     "a": [
      "Cantonese pop",
@@ -23458,7 +23481,7 @@
    },
    {
     "n": "Kantrum",
-    "s": 17.05,
+    "s": 16.95,
     "t": [],
     "a": [
      "kantruem"
@@ -23466,17 +23489,17 @@
    },
    {
     "n": "Kantu",
-    "s": 16.95,
-    "t": []
-   },
-   {
-    "n": "Kanyarkali",
     "s": 16.85,
     "t": []
    },
    {
-    "n": "Kaosikii dance",
+    "n": "Kanyarkali",
     "s": 16.76,
+    "t": []
+   },
+   {
+    "n": "Kaosikii dance",
+    "s": 16.67,
     "t": [],
     "a": [
      "Kaosikii"
@@ -23484,22 +23507,22 @@
    },
    {
     "n": "Kapa haka",
-    "s": 16.67,
-    "t": []
-   },
-   {
-    "n": "Kapitan Louka",
     "s": 16.57,
     "t": []
    },
    {
-    "n": "Kapustka",
+    "n": "Kapitan Louka",
     "s": 16.48,
     "t": []
    },
    {
-    "n": "Kara Jorgo",
+    "n": "Kapustka",
     "s": 16.39,
+    "t": []
+   },
+   {
+    "n": "Kara Jorgo",
+    "s": 16.3,
     "t": [],
     "a": [
      "Kara zhorga",
@@ -23511,7 +23534,7 @@
    },
    {
     "n": "Karabiyen",
-    "s": 16.3,
+    "s": 16.22,
     "t": [],
     "a": [
      "Karabinye"
@@ -23519,17 +23542,17 @@
    },
    {
     "n": "Karadikali",
-    "s": 16.22,
-    "t": []
-   },
-   {
-    "n": "Karakattam",
     "s": 16.13,
     "t": []
    },
    {
-    "n": "Karakteritanssi",
+    "n": "Karakattam",
     "s": 16.04,
+    "t": []
+   },
+   {
+    "n": "Karakteritanssi",
+    "s": 15.96,
     "t": [],
     "a": [
      "character dance",
@@ -23538,12 +23561,12 @@
    },
    {
     "n": "Karana",
-    "s": 15.96,
+    "s": 15.87,
     "t": []
    },
    {
     "n": "Karanavar Theyyam",
-    "s": 15.87,
+    "s": 15.79,
     "t": [],
     "a": [
      "Karanavar"
@@ -23551,12 +23574,12 @@
    },
    {
     "n": "Karikázó",
-    "s": 15.79,
+    "s": 15.71,
     "t": []
    },
    {
     "n": "Karimchamundi",
-    "s": 15.71,
+    "s": 15.62,
     "t": [],
     "a": [
      "Karimchamundi Theyyam",
@@ -23565,17 +23588,17 @@
    },
    {
     "n": "Karinkali",
-    "s": 15.62,
-    "t": []
-   },
-   {
-    "n": "Karinthiri Nair",
     "s": 15.54,
     "t": []
    },
    {
-    "n": "Karma-tanssi",
+    "n": "Karinthiri Nair",
     "s": 15.46,
+    "t": []
+   },
+   {
+    "n": "Karma-tanssi",
+    "s": 15.38,
     "t": [],
     "a": [
      "Karma Naach"
@@ -23583,7 +23606,7 @@
    },
    {
     "n": "karnā",
-    "s": 15.38,
+    "s": 15.31,
     "t": [],
     "a": [
      "karnay",
@@ -23592,7 +23615,7 @@
    },
    {
     "n": "karnaattinen musiikki",
-    "s": 15.31,
+    "s": 15.23,
     "t": [],
     "a": [
      "Carnatic",
@@ -23610,12 +23633,12 @@
    },
    {
     "n": "Karsilamas",
-    "s": 15.23,
+    "s": 15.15,
     "t": []
    },
    {
     "n": "Kartik Naach",
-    "s": 15.15,
+    "s": 15.08,
     "t": [],
     "a": [
      "Kartik dance",
@@ -23624,17 +23647,17 @@
    },
    {
     "n": "Kartuli",
-    "s": 15.08,
-    "t": []
-   },
-   {
-    "n": "Kaşık Havası",
     "s": 15.0,
     "t": []
    },
    {
-    "n": "Kasakkalaulut",
+    "n": "Kaşık Havası",
     "s": 14.93,
+    "t": []
+   },
+   {
+    "n": "Kasakkalaulut",
+    "s": 14.85,
     "t": [],
     "a": [
      "Cossack song",
@@ -23644,17 +23667,17 @@
    },
    {
     "n": "Kasékò",
-    "s": 14.85,
-    "t": []
-   },
-   {
-    "n": "Kastorianos",
     "s": 14.78,
     "t": []
    },
    {
-    "n": "kastraattilaulaja",
+    "n": "Kastorianos",
     "s": 14.71,
+    "t": []
+   },
+   {
+    "n": "kastraattilaulaja",
+    "s": 14.63,
     "t": [],
     "a": [
      "castrato",
@@ -23665,7 +23688,7 @@
    },
    {
     "n": "Katalonialainen rumba",
-    "s": 14.63,
+    "s": 14.56,
     "t": [],
     "a": [
      "Catalan rumba",
@@ -23674,7 +23697,7 @@
    },
    {
     "n": "Kathak",
-    "s": 14.56,
+    "s": 14.49,
     "t": [],
     "a": [
      "Katthak"
@@ -23682,12 +23705,12 @@
    },
    {
     "n": "Kathakali",
-    "s": 14.49,
+    "s": 14.42,
     "t": []
    },
    {
     "n": "Kathivanoor Veeran",
-    "s": 14.42,
+    "s": 14.35,
     "t": [],
     "a": [
      "Kathivannur Veeran",
@@ -23696,7 +23719,7 @@
    },
    {
     "n": "katrilli",
-    "s": 14.35,
+    "s": 14.29,
     "t": [],
     "a": [
      "Quadrille"
@@ -23704,12 +23727,12 @@
    },
    {
     "n": "Katsabadianos",
-    "s": 14.29,
+    "s": 14.22,
     "t": []
    },
    {
     "n": "Katurock",
-    "s": 14.22,
+    "s": 14.15,
     "t": [],
     "a": [
      "Street Rock",
@@ -23718,7 +23741,7 @@
    },
    {
     "n": "Kaura",
-    "s": 14.15,
+    "s": 14.08,
     "t": [],
     "a": [
      "Chutka",
@@ -23727,7 +23750,7 @@
    },
    {
     "n": "Kavalierbariton",
-    "s": 14.08,
+    "s": 14.02,
     "t": [],
     "a": [
      "cavalier baritone"
@@ -23735,12 +23758,12 @@
    },
    {
     "n": "Kawaii future bass",
-    "s": 14.02,
+    "s": 13.95,
     "t": []
    },
    {
     "n": "kawaii metal",
-    "s": 13.95,
+    "s": 13.89,
     "t": [],
     "a": [
      "Kawaii metalli",
@@ -23756,12 +23779,12 @@
    },
    {
     "n": "Kaxarranka",
-    "s": 13.89,
+    "s": 13.82,
     "t": []
    },
    {
     "n": "Kayōkyoku",
-    "s": 13.82,
+    "s": 13.76,
     "t": [],
     "a": [
      "kayo-kyoku",
@@ -23775,17 +23798,17 @@
    },
    {
     "n": "Kaza",
-    "s": 13.76,
-    "t": []
-   },
-   {
-    "n": "Kazagi",
     "s": 13.7,
     "t": []
    },
    {
-    "n": "Kazakh folk dance",
+    "n": "Kazagi",
     "s": 13.64,
+    "t": []
+   },
+   {
+    "n": "Kazakh folk dance",
+    "s": 13.57,
     "t": [],
     "a": [
      "Kazakh traditional dance",
@@ -23795,7 +23818,7 @@
    },
    {
     "n": "Kaze no bon",
-    "s": 13.57,
+    "s": 13.51,
     "t": [],
     "a": [
      "Owara Kaze no bon"
@@ -23803,7 +23826,7 @@
    },
    {
     "n": "Kebagh dance",
-    "s": 13.51,
+    "s": 13.45,
     "t": [],
     "a": [
      "Kebagh"
@@ -23811,12 +23834,12 @@
    },
    {
     "n": "Kebyar duduk",
-    "s": 13.45,
+    "s": 13.39,
     "t": []
    },
    {
     "n": "Kecak",
-    "s": 13.39,
+    "s": 13.33,
     "t": [],
     "a": [
      "Kechak",
@@ -23825,12 +23848,12 @@
    },
    {
     "n": "Kechagiadikos",
-    "s": 13.33,
+    "s": 13.27,
     "t": []
    },
    {
     "n": "Keçimemesi",
-    "s": 13.27,
+    "s": 13.22,
     "t": [],
     "a": [
      "Kechi memesi",
@@ -23840,7 +23863,7 @@
    },
    {
     "n": "kehärumpu",
-    "s": 13.22,
+    "s": 13.16,
     "t": [],
     "a": [
      "frame drum",
@@ -23849,17 +23872,17 @@
    },
    {
     "n": "Kehraus",
-    "s": 13.16,
-    "t": []
-   },
-   {
-    "n": "Keisabadi",
     "s": 13.1,
     "t": []
    },
    {
-    "n": "kelttiläinen musiikki",
+    "n": "Keisabadi",
     "s": 13.04,
+    "t": []
+   },
+   {
+    "n": "kelttiläinen musiikki",
+    "s": 12.99,
     "t": [],
     "a": [
      "Celtic",
@@ -23871,7 +23894,7 @@
    },
    {
     "n": "kelttipunk",
-    "s": 12.99,
+    "s": 12.93,
     "t": [],
     "a": [
      "Celtic punk",
@@ -23885,7 +23908,7 @@
    },
    {
     "n": "Kemanai no Bon-odori",
-    "s": 12.93,
+    "s": 12.88,
     "t": [],
     "a": [
      "Kemanai Bon Odori"
@@ -23893,7 +23916,7 @@
    },
    {
     "n": "Kemusan",
-    "s": 12.88,
+    "s": 12.82,
     "t": [],
     "a": [
      "Ke Mu San",
@@ -23902,32 +23925,32 @@
    },
    {
     "n": "kensenbu",
-    "s": 12.82,
-    "t": []
-   },
-   {
-    "n": "Kenshibu",
     "s": 12.77,
     "t": []
    },
    {
-    "n": "Kerala Natanam",
+    "n": "Kenshibu",
     "s": 12.71,
     "t": []
    },
    {
-    "n": "Kerkiraikos",
+    "n": "Kerala Natanam",
     "s": 12.66,
     "t": []
    },
    {
-    "n": "Keroncong",
+    "n": "Kerkiraikos",
     "s": 12.61,
     "t": []
    },
    {
-    "n": "Keskiaikahenkinen nykymusiikki",
+    "n": "Keroncong",
     "s": 12.55,
+    "t": []
+   },
+   {
+    "n": "Keskiaikahenkinen nykymusiikki",
+    "s": 12.5,
     "t": [],
     "a": [
      "Keskiaikahenkinen nyky",
@@ -23937,7 +23960,7 @@
    },
    {
     "n": "Keskiajan musiikki",
-    "s": 12.5,
+    "s": 12.45,
     "t": [],
     "a": [
      "Keskiajan",
@@ -23950,7 +23973,7 @@
    },
    {
     "n": "keskikorkea lauluääni",
-    "s": 12.45,
+    "s": 12.4,
     "t": [],
     "a": [
      "medium voice"
@@ -23958,12 +23981,12 @@
    },
    {
     "n": "Kesma",
-    "s": 12.4,
+    "s": 12.35,
     "t": []
    },
    {
     "n": "ketjutanssi",
-    "s": 12.35,
+    "s": 12.3,
     "t": [],
     "a": [
      "Ball rodó",
@@ -23975,32 +23998,32 @@
    },
    {
     "n": "ketuk tilu",
-    "s": 12.3,
-    "t": []
-   },
-   {
-    "n": "keyed trumpet",
     "s": 12.24,
     "t": []
    },
    {
-    "n": "keytar",
+    "n": "keyed trumpet",
     "s": 12.2,
     "t": []
    },
    {
-    "n": "Khalabaji",
+    "n": "keytar",
     "s": 12.15,
     "t": []
    },
    {
-    "n": "Khaleegy",
+    "n": "Khalabaji",
     "s": 12.1,
     "t": []
    },
    {
-    "n": "Khaliji",
+    "n": "Khaleegy",
     "s": 12.05,
+    "t": []
+   },
+   {
+    "n": "Khaliji",
+    "s": 12.0,
     "t": [],
     "a": [
      "Gulf",
@@ -24012,7 +24035,7 @@
    },
    {
     "n": "Khamba Thoibi Jagoi",
-    "s": 12.0,
+    "s": 11.95,
     "t": [],
     "a": [
      "Khamba Thoibi Dance",
@@ -24022,17 +24045,17 @@
    },
    {
     "n": "Khanchobany",
-    "s": 11.95,
-    "t": []
-   },
-   {
-    "n": "Khattak",
     "s": 11.9,
     "t": []
    },
    {
-    "n": "Khiamniungan folk dance",
+    "n": "Khattak",
     "s": 11.86,
+    "t": []
+   },
+   {
+    "n": "Khiamniungan folk dance",
+    "s": 11.81,
     "t": [],
     "a": [
      "Khiamniungan"
@@ -24040,17 +24063,17 @@
    },
    {
     "n": "Khigga",
-    "s": 11.81,
-    "t": []
-   },
-   {
-    "n": "Khon",
     "s": 11.76,
     "t": []
    },
    {
-    "n": "Khorovod",
+    "n": "Khon",
     "s": 11.72,
+    "t": []
+   },
+   {
+    "n": "Khorovod",
+    "s": 11.67,
     "t": [],
     "a": [
      "Horovod"
@@ -24058,17 +24081,17 @@
    },
    {
     "n": "Khorumi",
-    "s": 11.67,
-    "t": []
-   },
-   {
-    "n": "Khual Lam",
     "s": 11.63,
     "t": []
    },
    {
-    "n": "Khyal",
+    "n": "Khual Lam",
     "s": 11.58,
+    "t": []
+   },
+   {
+    "n": "Khyal",
+    "s": 11.54,
     "t": [],
     "a": [
      "Khayal"
@@ -24076,27 +24099,27 @@
    },
    {
     "n": "Kiarou",
-    "s": 11.54,
-    "t": []
-   },
-   {
-    "n": "Kidandali",
     "s": 11.49,
     "t": []
    },
    {
-    "n": "Kikican",
+    "n": "Kidandali",
     "s": 11.45,
     "t": []
    },
    {
-    "n": "Kikkli",
+    "n": "Kikican",
     "s": 11.41,
     "t": []
    },
    {
-    "n": "Kindie rock",
+    "n": "Kikkli",
     "s": 11.36,
+    "t": []
+   },
+   {
+    "n": "Kindie rock",
+    "s": 11.32,
     "t": [],
     "a": [
      "Kindierock"
@@ -24104,37 +24127,37 @@
    },
    {
     "n": "King 3B",
-    "s": 11.32,
-    "t": []
-   },
-   {
-    "n": "Kinnor",
     "s": 11.28,
     "t": []
    },
    {
-    "n": "Kirana gharana",
+    "n": "Kinnor",
     "s": 11.24,
     "t": []
    },
    {
-    "n": "kirtan",
+    "n": "Kirana gharana",
     "s": 11.19,
     "t": []
    },
    {
-    "n": "Kisanola",
+    "n": "kirtan",
     "s": 11.15,
     "t": []
    },
    {
-    "n": "kitarasyntetisaattori",
+    "n": "Kisanola",
     "s": 11.11,
     "t": []
    },
    {
-    "n": "kithara",
+    "n": "kitarasyntetisaattori",
     "s": 11.07,
+    "t": []
+   },
+   {
+    "n": "kithara",
+    "s": 11.03,
     "t": [],
     "a": [
      "cithara"
@@ -24142,7 +24165,7 @@
    },
    {
     "n": "kitsune dance",
-    "s": 11.03,
+    "s": 10.99,
     "t": [],
     "a": [
      "kitsune"
@@ -24150,12 +24173,12 @@
    },
    {
     "n": "Kizomba",
-    "s": 10.99,
+    "s": 10.95,
     "t": []
    },
    {
     "n": "Klapa",
-    "s": 10.95,
+    "s": 10.91,
     "t": [],
     "a": [
      "klape",
@@ -24164,7 +24187,7 @@
    },
    {
     "n": "klassinen baletti",
-    "s": 10.91,
+    "s": 10.87,
     "t": [],
     "a": [
      "classical ballet"
@@ -24172,7 +24195,7 @@
    },
    {
     "n": "klassinen rock",
-    "s": 10.87,
+    "s": 10.83,
     "t": [],
     "a": [
      "Klassinenrock",
@@ -24182,7 +24205,7 @@
    },
    {
     "n": "klassismin musiikki",
-    "s": 10.83,
+    "s": 10.79,
     "t": [],
     "a": [
      "Classical",
@@ -24199,7 +24222,7 @@
    },
    {
     "n": "Klavinetti",
-    "s": 10.79,
+    "s": 10.75,
     "t": [],
     "a": [
      "clavinet"
@@ -24207,7 +24230,7 @@
    },
    {
     "n": "Klezmer",
-    "s": 10.75,
+    "s": 10.71,
     "t": [],
     "a": [
      "klezmer music"
@@ -24215,7 +24238,7 @@
    },
    {
     "n": "Klompendans",
-    "s": 10.71,
+    "s": 10.68,
     "t": [],
     "a": [
      "Klompendansen"
@@ -24223,17 +24246,17 @@
    },
    {
     "n": "Kochari",
-    "s": 10.68,
-    "t": []
-   },
-   {
-    "n": "Koftos",
     "s": 10.64,
     "t": []
    },
    {
-    "n": "kokeellinen musiikki",
+    "n": "Koftos",
     "s": 10.6,
+    "t": []
+   },
+   {
+    "n": "kokeellinen musiikki",
+    "s": 10.56,
     "t": [],
     "a": [
      "'''Experimental electronic'''",
@@ -24244,7 +24267,7 @@
    },
    {
     "n": "kokeellinen pop",
-    "s": 10.56,
+    "s": 10.53,
     "t": [],
     "a": [
      "experimental pop",
@@ -24254,7 +24277,7 @@
    },
    {
     "n": "kokeellinen rock",
-    "s": 10.53,
+    "s": 10.49,
     "t": [],
     "a": [
      "Experimental rock",
@@ -24268,22 +24291,22 @@
    },
    {
     "n": "kokh par",
-    "s": 10.49,
-    "t": []
-   },
-   {
-    "n": "Kola",
     "s": 10.45,
     "t": []
    },
    {
-    "n": "Kolam Thullal",
+    "n": "Kola",
     "s": 10.42,
     "t": []
    },
    {
-    "n": "Kolannalu",
+    "n": "Kolam Thullal",
     "s": 10.38,
+    "t": []
+   },
+   {
+    "n": "Kolannalu",
+    "s": 10.34,
     "t": [],
     "a": [
      "Kolattam AP",
@@ -24292,7 +24315,7 @@
    },
    {
     "n": "Kolata",
-    "s": 10.34,
+    "s": 10.31,
     "t": [],
     "a": [
      "hinde"
@@ -24300,7 +24323,7 @@
    },
    {
     "n": "Kolbastı",
-    "s": 10.31,
+    "s": 10.27,
     "t": [],
     "a": [
      "Hoptek"
@@ -24308,7 +24331,7 @@
    },
    {
     "n": "Koli Dance",
-    "s": 10.27,
+    "s": 10.24,
     "t": [],
     "a": [
      "Koli"
@@ -24316,7 +24339,7 @@
    },
    {
     "n": "koliadka",
-    "s": 10.24,
+    "s": 10.2,
     "t": [],
     "a": [
      "Slavic Christmas carol",
@@ -24327,12 +24350,12 @@
    },
    {
     "n": "Kolkali",
-    "s": 10.2,
+    "s": 10.17,
     "t": []
    },
    {
     "n": "Kolo",
-    "s": 10.17,
+    "s": 10.14,
     "t": [],
     "a": [
      "kolo (dance)"
@@ -24340,12 +24363,12 @@
    },
    {
     "n": "Kolomyjka",
-    "s": 10.14,
+    "s": 10.1,
     "t": []
    },
    {
     "n": "koloratuurisopraano",
-    "s": 10.1,
+    "s": 10.07,
     "t": [],
     "a": [
      "coloratura soprano",
@@ -24354,12 +24377,12 @@
    },
    {
     "n": "komagaku",
-    "s": 10.07,
+    "s": 10.03,
     "t": []
    },
    {
     "n": "Kombu",
-    "s": 10.03,
+    "s": 10.0,
     "t": [],
     "a": [
      "Kumbu"
@@ -24367,7 +24390,7 @@
    },
    {
     "n": "Kompa",
-    "s": 10.0,
+    "s": 9.97,
     "t": [],
     "a": [
      "compas",
@@ -24379,7 +24402,7 @@
    },
    {
     "n": "kompang dance",
-    "s": 9.97,
+    "s": 9.93,
     "t": [],
     "a": [
      "kompang"
@@ -24387,7 +24410,7 @@
    },
    {
     "n": "Komuz",
-    "s": 9.93,
+    "s": 9.9,
     "t": [],
     "a": [
      "gopuz",
@@ -24396,12 +24419,12 @@
    },
    {
     "n": "koncovka",
-    "s": 9.9,
+    "s": 9.87,
     "t": []
    },
    {
     "n": "konkreettinen musiikki",
-    "s": 9.87,
+    "s": 9.84,
     "t": [],
     "a": [
      "Konkreettinen",
@@ -24412,7 +24435,7 @@
    },
    {
     "n": "konnakol",
-    "s": 9.84,
+    "s": 9.8,
     "t": [],
     "a": [
      "konakkol",
@@ -24422,7 +24445,7 @@
    },
    {
     "n": "konserttikantele",
-    "s": 9.8,
+    "s": 9.77,
     "t": [],
     "a": [
      "concert kantele",
@@ -24431,7 +24454,7 @@
    },
    {
     "n": "Könsrock",
-    "s": 9.77,
+    "s": 9.74,
     "t": [],
     "a": [
      "genitalia rock",
@@ -24440,7 +24463,7 @@
    },
    {
     "n": "Kontakti-improvisaatio",
-    "s": 9.74,
+    "s": 9.71,
     "t": [],
     "a": [
      "CI",
@@ -24449,7 +24472,7 @@
    },
    {
     "n": "kontrabassopasuuna",
-    "s": 9.71,
+    "s": 9.68,
     "t": [],
     "a": [
      "contrabass trombone"
@@ -24457,7 +24480,7 @@
    },
    {
     "n": "kontrabassoserpentti",
-    "s": 9.68,
+    "s": 9.65,
     "t": [],
     "a": [
      "contrabass serpent",
@@ -24466,7 +24489,7 @@
    },
    {
     "n": "Kontradans",
-    "s": 9.65,
+    "s": 9.62,
     "t": [],
     "a": [
      "French-Haitian Contredanse"
@@ -24474,12 +24497,12 @@
    },
    {
     "n": "kontrafagotti",
-    "s": 9.62,
+    "s": 9.58,
     "t": []
    },
    {
     "n": "kontratanssi",
-    "s": 9.58,
+    "s": 9.55,
     "t": [],
     "a": [
      "Contra dance",
@@ -24492,7 +24515,7 @@
    },
    {
     "n": "kontratenori",
-    "s": 9.55,
+    "s": 9.52,
     "t": [],
     "a": [
      "countertenor",
@@ -24506,12 +24529,12 @@
    },
    {
     "n": "Koodiyattam",
-    "s": 9.52,
+    "s": 9.49,
     "t": []
    },
    {
     "n": "koothu",
-    "s": 9.49,
+    "s": 9.46,
     "t": [],
     "a": [
      "Tamil drama",
@@ -24520,7 +24543,7 @@
    },
    {
     "n": "Kopačka",
-    "s": 9.46,
+    "s": 9.43,
     "t": [],
     "a": [
      "Kopačka (folk dance)",
@@ -24531,7 +24554,7 @@
    },
    {
     "n": "Kopanitsa",
-    "s": 9.43,
+    "s": 9.4,
     "t": [],
     "a": [
      "Gankino",
@@ -24540,7 +24563,7 @@
    },
    {
     "n": "Korean court music",
-    "s": 9.4,
+    "s": 9.38,
     "t": [],
     "a": [
      "Korean classical",
@@ -24551,7 +24574,7 @@
    },
    {
     "n": "Korean rock",
-    "s": 9.38,
+    "s": 9.35,
     "t": [],
     "a": [
      "K-rock",
@@ -24560,17 +24583,17 @@
    },
    {
     "n": "Korg Kronos",
-    "s": 9.35,
-    "t": []
-   },
-   {
-    "n": "Korg M1",
     "s": 9.32,
     "t": []
    },
    {
-    "n": "Korg MS-20",
+    "n": "Korg M1",
     "s": 9.29,
+    "t": []
+   },
+   {
+    "n": "Korg MS-20",
+    "s": 9.26,
     "t": [],
     "a": [
      "ms-20"
@@ -24578,7 +24601,7 @@
    },
    {
     "n": "korkea lauluääni",
-    "s": 9.26,
+    "s": 9.23,
     "t": [],
     "a": [
      "high voice"
@@ -24586,22 +24609,22 @@
    },
    {
     "n": "Körtánc",
-    "s": 9.23,
-    "t": []
-   },
-   {
-    "n": "Kos Alka",
     "s": 9.2,
     "t": []
    },
    {
-    "n": "Koseder",
+    "n": "Kos Alka",
     "s": 9.17,
     "t": []
    },
    {
-    "n": "Kosmische musik",
+    "n": "Koseder",
     "s": 9.15,
+    "t": []
+   },
+   {
+    "n": "Kosmische musik",
+    "s": 9.12,
     "t": [],
     "a": [
      "Kosmische",
@@ -24611,17 +24634,17 @@
    },
    {
     "n": "Kost ar c'hoad",
-    "s": 9.12,
-    "t": []
-   },
-   {
-    "n": "Kothammuriyattam",
     "s": 9.09,
     "t": []
    },
    {
-    "n": "Kotiljonki",
+    "n": "Kothammuriyattam",
     "s": 9.06,
+    "t": []
+   },
+   {
+    "n": "Kotiljonki",
+    "s": 9.04,
     "t": [],
     "a": [
      "Cotillion"
@@ -24629,7 +24652,7 @@
    },
    {
     "n": "kotilotorvi",
-    "s": 9.04,
+    "s": 9.01,
     "t": [],
     "a": [
      "conch",
@@ -24642,17 +24665,17 @@
    },
    {
     "n": "Koutsos",
-    "s": 9.01,
-    "t": []
-   },
-   {
-    "n": "Kovali",
     "s": 8.98,
     "t": []
    },
    {
-    "n": "Kōwakamai",
+    "n": "Kovali",
     "s": 8.96,
+    "t": []
+   },
+   {
+    "n": "Kōwakamai",
+    "s": 8.93,
     "t": [],
     "a": [
      "Kōwaka drama"
@@ -24660,7 +24683,7 @@
    },
    {
     "n": "Kozachok",
-    "s": 8.93,
+    "s": 8.9,
     "t": [],
     "a": [
      "cosaque",
@@ -24669,7 +24692,7 @@
    },
    {
     "n": "Kozara Kolo",
-    "s": 8.9,
+    "s": 8.88,
     "t": [],
     "a": [
      "Kozara Round Dance",
@@ -24678,12 +24701,12 @@
    },
    {
     "n": "Kpanlogo",
-    "s": 8.88,
+    "s": 8.85,
     "t": []
    },
    {
     "n": "Krakowiak",
-    "s": 8.85,
+    "s": 8.82,
     "t": [],
     "a": [
      "cracovienne",
@@ -24692,7 +24715,7 @@
    },
    {
     "n": "Krautrock",
-    "s": 8.82,
+    "s": 8.8,
     "t": [],
     "a": [
      "Kraut rock"
@@ -24700,7 +24723,7 @@
    },
    {
     "n": "kreetalainen lyyra",
-    "s": 8.8,
+    "s": 8.77,
     "t": [],
     "a": [
      "Cretan lyra"
@@ -24708,12 +24731,12 @@
    },
    {
     "n": "krez",
-    "s": 8.77,
+    "s": 8.75,
     "t": []
    },
    {
     "n": "Krishnacore",
-    "s": 8.75,
+    "s": 8.72,
     "t": [],
     "a": [
      "Krishna conscious hardcore"
@@ -24721,12 +24744,12 @@
    },
    {
     "n": "Krishnanattam",
-    "s": 8.72,
+    "s": 8.7,
     "t": []
    },
    {
     "n": "Kristillinen lastenmusiikki",
-    "s": 8.7,
+    "s": 8.67,
     "t": [],
     "a": [
      "Christian Kids",
@@ -24743,7 +24766,7 @@
    },
    {
     "n": "kristillinen metalli",
-    "s": 8.67,
+    "s": 8.65,
     "t": [],
     "a": [
      "Christian heavy metal",
@@ -24768,7 +24791,7 @@
    },
    {
     "n": "kristillinen musiikki",
-    "s": 8.65,
+    "s": 8.62,
     "t": [],
     "a": [
      "Christian",
@@ -24778,7 +24801,7 @@
    },
    {
     "n": "Kristillinen nykymusiikki",
-    "s": 8.62,
+    "s": 8.6,
     "t": [],
     "a": [
      "CCM",
@@ -24791,7 +24814,7 @@
    },
    {
     "n": "kristillinen rock",
-    "s": 8.6,
+    "s": 8.57,
     "t": [],
     "a": [
      "Christian rock",
@@ -24801,7 +24824,7 @@
    },
    {
     "n": "kristillinen vaihtoehtorock",
-    "s": 8.57,
+    "s": 8.55,
     "t": [],
     "a": [
      "Christian alternative rock"
@@ -24809,7 +24832,7 @@
    },
    {
     "n": "Kromanti dance",
-    "s": 8.55,
+    "s": 8.52,
     "t": [],
     "a": [
      "Kromanti"
@@ -24817,7 +24840,7 @@
    },
    {
     "n": "Kroncong",
-    "s": 8.52,
+    "s": 8.5,
     "t": [],
     "a": [
      "krontjong"
@@ -24825,12 +24848,12 @@
    },
    {
     "n": "Krumping",
-    "s": 8.5,
+    "s": 8.47,
     "t": []
    },
    {
     "n": "Krushclub",
-    "s": 8.47,
+    "s": 8.45,
     "t": [],
     "a": [
      "krushklub"
@@ -24838,12 +24861,12 @@
    },
    {
     "n": "Kryzhachok",
-    "s": 8.45,
+    "s": 8.43,
     "t": []
    },
    {
     "n": "Krzesany",
-    "s": 8.43,
+    "s": 8.4,
     "t": [],
     "a": [
      "Kshesany"
@@ -24851,12 +24874,12 @@
    },
    {
     "n": "Kuchipudi",
-    "s": 8.4,
+    "s": 8.38,
     "t": []
    },
    {
     "n": "kuda kepang",
-    "s": 8.38,
+    "s": 8.36,
     "t": [],
     "a": [
      "ebeg",
@@ -24870,12 +24893,12 @@
    },
    {
     "n": "Kudasha",
-    "s": 8.36,
+    "s": 8.33,
     "t": []
    },
    {
     "n": "Kudiveeran",
-    "s": 8.33,
+    "s": 8.31,
     "t": [],
     "a": [
      "Kudiveeran Theyyam"
@@ -24883,7 +24906,7 @@
    },
    {
     "n": "kuduro",
-    "s": 8.31,
+    "s": 8.29,
     "t": [],
     "a": [
      "kuduru"
@@ -24891,7 +24914,7 @@
    },
    {
     "n": "kuhlohorn",
-    "s": 8.29,
+    "s": 8.26,
     "t": [],
     "a": [
      "Kuhlo flugelhorn"
@@ -24899,7 +24922,7 @@
    },
    {
     "n": "Kui",
-    "s": 8.26,
+    "s": 8.24,
     "t": [],
     "a": [
      "Dombra Kuy",
@@ -24911,7 +24934,7 @@
    },
    {
     "n": "kuichaa",
-    "s": 8.24,
+    "s": 8.22,
     "t": [],
     "a": [
      "kuichā"
@@ -24919,7 +24942,7 @@
    },
    {
     "n": "Kujawiak",
-    "s": 8.22,
+    "s": 8.2,
     "t": [],
     "a": [
      "gładki",
@@ -24935,7 +24958,7 @@
    },
    {
     "n": "Kullawada",
-    "s": 8.2,
+    "s": 8.17,
     "t": [],
     "a": [
      "cullaguada",
@@ -24945,7 +24968,7 @@
    },
    {
     "n": "Kumi Odori",
-    "s": 8.17,
+    "s": 8.15,
     "t": [],
     "a": [
      "Kumiodori"
@@ -24953,7 +24976,7 @@
    },
    {
     "n": "Kumina",
-    "s": 8.15,
+    "s": 8.13,
     "t": [],
     "a": [
      "Cumina"
@@ -24961,12 +24984,12 @@
    },
    {
     "n": "Kummattikali",
-    "s": 8.13,
+    "s": 8.11,
     "t": []
    },
    {
     "n": "Kummi",
-    "s": 8.11,
+    "s": 8.09,
     "t": [],
     "a": [
      "Kummi (tanssi)"
@@ -24974,12 +24997,12 @@
    },
    {
     "n": "Kundadi Chamundi Theyyam",
-    "s": 8.09,
+    "s": 8.06,
     "t": []
    },
    {
     "n": "kuoromusiikki",
-    "s": 8.06,
+    "s": 8.04,
     "t": [],
     "a": [
      "choir",
@@ -24992,7 +25015,7 @@
    },
    {
     "n": "Kurathi Theyyam",
-    "s": 8.04,
+    "s": 8.02,
     "t": [],
     "a": [
      "Kurathy Theyyam"
@@ -25000,7 +25023,7 @@
    },
    {
     "n": "Kurdish dabkeh",
-    "s": 8.02,
+    "s": 8.0,
     "t": [],
     "a": [
      "Halperke",
@@ -25010,7 +25033,7 @@
    },
    {
     "n": "Kurdish folk",
-    "s": 8.0,
+    "s": 7.98,
     "t": [],
     "a": [
      "Kurdish folk music"
@@ -25018,7 +25041,7 @@
    },
    {
     "n": "Kurdish music",
-    "s": 7.98,
+    "s": 7.96,
     "t": [],
     "a": [
      "Kurdish"
@@ -25026,7 +25049,7 @@
    },
    {
     "n": "Kurditanssi",
-    "s": 7.96,
+    "s": 7.94,
     "t": [],
     "a": [
      "Kurdish dance",
@@ -25035,7 +25058,7 @@
    },
    {
     "n": "kurkkulaulu",
-    "s": 7.94,
+    "s": 7.92,
     "t": [],
     "a": [
      "guttural singing",
@@ -25045,12 +25068,12 @@
    },
    {
     "n": "kusemai",
-    "s": 7.92,
+    "s": 7.89,
     "t": []
    },
    {
     "n": "Kushan dance",
-    "s": 7.89,
+    "s": 7.87,
     "t": [],
     "a": [
      "Kushan"
@@ -25058,17 +25081,17 @@
    },
    {
     "n": "Kushtdepdi",
-    "s": 7.87,
-    "t": []
-   },
-   {
-    "n": "Kuthiyottam",
     "s": 7.85,
     "t": []
    },
    {
-    "n": "Kuttichathan Theyyam",
+    "n": "Kuthiyottam",
     "s": 7.83,
+    "t": []
+   },
+   {
+    "n": "Kuttichathan Theyyam",
+    "s": 7.81,
     "t": [],
     "a": [
      "Kuttichathan",
@@ -25077,7 +25100,7 @@
    },
    {
     "n": "Kuubalainen rumba",
-    "s": 7.81,
+    "s": 7.79,
     "t": [],
     "a": [
      "Afro-Cuban rumba",
@@ -25090,7 +25113,7 @@
    },
    {
     "n": "kuvitsi",
-    "s": 7.79,
+    "s": 7.77,
     "t": [],
     "a": [
      "kuvytsi",
@@ -25100,17 +25123,17 @@
    },
    {
     "n": "Kwadril",
-    "s": 7.77,
-    "t": []
-   },
-   {
-    "n": "Kwaito",
     "s": 7.75,
     "t": []
    },
    {
-    "n": "Kwassa kwassa",
+    "n": "Kwaito",
     "s": 7.73,
+    "t": []
+   },
+   {
+    "n": "Kwassa kwassa",
+    "s": 7.71,
     "t": [],
     "a": [
      "kwasa kwasa"
@@ -25118,7 +25141,7 @@
    },
    {
     "n": "Kwela",
-    "s": 7.71,
+    "s": 7.69,
     "t": [],
     "a": [
      "pennywhistle kwela"
@@ -25126,7 +25149,7 @@
    },
    {
     "n": "Kyrgyzstani dance",
-    "s": 7.69,
+    "s": 7.67,
     "t": [],
     "a": [
      "dance in Kyrgyzstan",
@@ -25136,7 +25159,7 @@
    },
    {
     "n": "Kyynärtanssi",
-    "s": 7.67,
+    "s": 7.65,
     "t": [],
     "a": [
      "Pornopolkka",

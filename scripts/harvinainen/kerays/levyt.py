@@ -7,7 +7,7 @@ suomalaisten esittäjien albumit), MusicBrainz (Suomessa julkaistut ja
 suomenkieliset albumit), iTunes-välimuisti ja valmiit keruutiedostot.
 Haut tallentuvat välimuistiin, joten uusinta-ajo ei hae uudestaan.
 """
-import glob, json, os, re, sys, time, unicodedata, urllib.parse, collections
+import glob, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request, collections
 
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, H)
@@ -85,31 +85,64 @@ def wikidata():
 
 
 def mb_hae(u):
-    """Kuten wd.hae, mutta sietää MusicBrainzin ruuhkan (503) pidempään."""
-    for yritys in range(20):
+    """Välimuistin kautta; MusicBrainzin ruuhkassa (503) uusi yritys pian."""
+    d = mb_valimuistista(u)
+    if d is not None:
+        return d
+    for _ in range(60):
         try:
-            return wd.hae(u, odota=1.1)
-        except SystemExit:
-            time.sleep(10)
-    raise SystemExit("MusicBrainz ei vastaa")
+            req = urllib.request.Request(u, headers={"User-Agent": "HittiSpotti/1.0 (musiikkivisa)"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                d = json.load(r)
+            p = os.path.join(wd.VM, wd.hashlib.sha1(u.encode()).hexdigest() + ".json")
+            json.dump(d, open(p, "w"))
+            time.sleep(1.1)
+            return d
+        except Exception:
+            time.sleep(3)
+    print("ohitettu", u, flush=True)
 
 
-def mb(haku, mita="release", raja=100000):
-    """MusicBrainzin haku sivuittain."""
+def mb_url(haku, off):
+    return "https://musicbrainz.org/ws/2/release?" + urllib.parse.urlencode(
+        {"query": haku, "limit": 100, "offset": off, "fmt": "json"})
+
+
+# MusicBrainzin haku antaa enintään 500 tulosta, joten suomenkieliset albumit
+# haetaan vuosi kerrallaan ja isot vuodet vielä formaateittain.
+MB_PERUS = "lang:fin AND primarytype:album AND status:official AND date:{}*"
+MB_FORMAATIT = ['format:CD', 'format:vinyl', 'format:"Digital Media"', 'format:cassette']
+MB_VUODET = range(1965, 2027)
+
+
+def mb_sivut(haku, lue):
+    """Sivut enintään 500 tulokseen asti; `lue` hakee yhden sivun tai palauttaa None."""
     off = 0
-    while off < raja:
-        u = f"https://musicbrainz.org/ws/2/{mita}?" + urllib.parse.urlencode(
-            {"query": haku, "limit": 100, "offset": off, "fmt": "json"})
-        d = mb_hae(u)
-        yield from d.get(mita + "s", [])
+    while off < 500:
+        d = lue(mb_url(haku, off))
+        if d is None:
+            return
+        yield d
         off += 100
         if off >= d.get("count", 0):
-            break
+            return
 
 
-MB_HAUT = [('lang:fin AND primarytype:album AND status:official', "release"),
-           ('country:FI', "artist"),
-           ('country:FI AND primarytype:album AND status:official', "release")]
+def mb_kaikki(lue):
+    for y in MB_VUODET:
+        haku, iso = MB_PERUS.format(y), False
+        for d in mb_sivut(haku, lue):
+            iso = d.get("count", 0) > 500
+            yield from d.get("releases", [])
+        if iso:
+            for f in MB_FORMAATIT:
+                for d in mb_sivut(f"{haku} AND {f}", lue):
+                    yield from d.get("releases", [])
+
+
+def mb_valimuistista(u):
+    p = os.path.join(wd.VM, wd.hashlib.sha1(u.encode()).hexdigest() + ".json")
+    return json.load(open(p)) if os.path.exists(p) else None
 
 
 # ---------- Koonti ----------
@@ -214,15 +247,6 @@ def artistit(wd_albumit, wd_es, genret):
                 ULA.setdefault(anrm(n), yhtye)
             if metal:
                 METALLI.add(anrm(n))
-    for h, mita in MB_HAUT:
-        if mita == "artist":
-            for r in mb_valimuisti(h, mita):
-                t = r.get("type")
-                yhtye = False if t == "Person" else True if t in ("Group", "Orchestra", "Choir") else None
-                for n in [r["name"]]:
-                    FIA.setdefault(anrm(n), yhtye)
-                    if any("metal" in x["name"] for x in r.get("tags", [])):
-                        METALLI.add(anrm(n))
     for f in glob.glob(os.path.join(P, "*.json")):
         if f.endswith("levyt.json"):
             continue
@@ -242,23 +266,6 @@ def artistit(wd_albumit, wd_es, genret):
     for x in list(FIA) + list(ULA):
         if not x:
             FIA.pop(x, None), ULA.pop(x, None)
-
-
-def mb_valimuisti(haku, mita):
-    """Vain jo haetut sivut (--mb ajetaan erikseen)."""
-    off = 0
-    while True:
-        u = f"https://musicbrainz.org/ws/2/{mita}?" + urllib.parse.urlencode(
-            {"query": haku, "limit": 100, "offset": off, "fmt": "json"})
-        p = os.path.join(wd.VM, wd.hashlib.sha1(u.encode()).hexdigest() + ".json")
-        if not os.path.exists(p):
-            print("MB: haettu", off, haku, flush=True)
-            return
-        d = json.load(open(p))
-        yield from d.get(mita + "s", [])
-        off += 100
-        if off >= d.get("count", 0):
-            return
 
 
 def kerää(wd_albumit, wd_es, genret, ykkoset):
@@ -291,30 +298,23 @@ def kerää(wd_albumit, wd_es, genret, ykkoset):
         s = x["s"] * (6 if fi else 1)
         lisaa(artisti, nimi, x.get("v"), 0, suomi, yhtye, ty, alias, s)
     # MusicBrainz
-    for h, mita in MB_HAUT:
-        if mita != "release":
+    for r in mb_kaikki(mb_valimuistista):
+        rg = r.get("release-group", {})
+        if rg.get("primary-type") != "Album":
             continue
-        for r in mb_valimuisti(h, mita):
-            rg = r.get("release-group", {})
-            if rg.get("primary-type") != "Album":
-                continue
-            ac = r.get("artist-credit") or []
-            artisti = ac[0]["name"] if ac else ""
-            if artisti == "Various Artists":
-                artisti = ""
-            ty = {{"Compilation": "kokoelma", "Live": "live", "Soundtrack": "soundtrack"}.get(t, "")
-                  for t in rg.get("secondary-types", [])}
-            if set(rg.get("secondary-types", [])) & {"Interview", "Audiobook", "Spokenword", "DJ-mix", "Demo",
-                                                     "Mixtape/Street", "Audio drama"}:
-                continue
-            d = r.get("date") or ""
-            suomi = None
-            if h.startswith("lang:fin") and artisti:
-                suomi = True
-            if not artisti:
-                suomi = True if h.startswith("lang:fin") else None
-            lisaa(artisti, rg.get("title") or r["title"], int(d[:4]) if d[:4].isdigit() else None, 1, suomi,
-                  None, ty, (), 2.0 if suomi or anrm(artisti) in FIA else 0.3)
+        ac = r.get("artist-credit") or []
+        artisti = ac[0]["name"] if ac else ""
+        if artisti == "Various Artists":
+            artisti = ""
+        ty = {{"Compilation": "kokoelma", "Live": "live", "Soundtrack": "soundtrack"}.get(t, "")
+              for t in rg.get("secondary-types", [])}
+        if set(rg.get("secondary-types", [])) & {"Interview", "Audiobook", "Spokenword", "DJ-mix", "Demo",
+                                                 "Mixtape/Street", "Audio drama"}:
+            continue
+        d = r.get("date") or ""
+        suomi = True
+        lisaa(artisti, rg.get("title") or r["title"], int(d[:4]) if d[:4].isdigit() else None, 1, suomi,
+              None, ty, (), 2.0)
     # iTunes-välimuisti
     import multiprocessing
     with multiprocessing.Pool(4) as pooli:
@@ -633,13 +633,12 @@ def paa(wd_tiedosto, ykkos_tiedosto):
 
 
 if __name__ == "__main__" and "--mb" in sys.argv:
-    for h, mita in MB_HAUT:
-        n = 0
-        for r in mb(h, mita):
-            n += 1
-            if n % 2000 == 0:
-                print(h, n, flush=True)
-        print(h, "valmis", n, flush=True)
+    n = 0
+    for r in mb_kaikki(mb_hae):
+        n += 1
+        if n % 1000 == 0:
+            print(n, r.get("date"), flush=True)
+    print("valmis", n, flush=True)
 elif __name__ == "__main__":
     # Listaykköset haetaan ja Wikidata-tulos säilytetään valimuisti-hakemistossa.
     paa(os.path.join(wd.VM, "levyt-wd.pkl"), os.path.join(wd.VM, "levyt-ykkoset.pkl"))

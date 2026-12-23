@@ -5,7 +5,7 @@
 Biisit: biisit-maailma.json, tutut.json, katalogi.json, välimuistin iTunes-vastaukset
 (uusia hakuja ei tehdä) ja Wikidata (P175) 8000 tunnetuimmalle ulkomaiselle artistille.
 Artistin maa: maat.json ja wd-ulkomaiset.json. Tyyli: tyylit-artistit.json ja Wikidata P136.
-Grammy-voittajat, yhden hitin ihmeet, Super Bowl ja Rock and Roll Hall of Fame: en.wikipedia.
+Grammy-voittajat, Super Bowl ja Rock and Roll Hall of Fame: en.wikipedia.
 """
 import collections, glob, hashlib, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 from pathlib import Path
@@ -343,9 +343,42 @@ def lisaa(k, nimi, p, al, lisat):
 for k, n, p, al, lisat in ehdokkaat:
     lisaa(k, n, p, al, lisat)
 
+# Käsin: ilmeiset tunnetut biisit, jotka puuttuivat lähteistä tai tyyliltä (esittäjä, nimi, tagit)
+for esittaja, nimi, tagit_ in [
+        ("Lynyrd Skynyrd", "Sweet Home Alabama", "c-us g-rock g-hardrock g-country"), ("UB40", "Red Red Wine", "c-uk g-reggae g-pop"),
+        ("UB40", "Can't Help Falling In Love", "c-uk g-reggae"), ("Hank Williams", "Jambalaya", "c-us g-country"),
+        ("Darius Rucker", "Wagon Wheel", "c-us g-country"), ("Beyoncé", "Texas Hold 'Em", "c-us g-country"),
+        ("Joe Dassin", "Aux Champs-Élysées", "c-fr g-pop"), ("Stray Kids", "God's Menu", "g-kpop g-poika"),
+        ("Sugababes", "Freak Like Me", "c-uk g-tytto g-pop"), ("The Emotions", "Best of My Love", "c-us g-disko g-soul"),
+        ("Labelle", "Lady Marmalade", "c-us g-disko g-soul g-tytto"),
+        ("McFadden & Whitehead", "Ain't No Stoppin' Us Now", "c-us g-disko g-soul"),
+        ("Cheryl Lynn", "Got to Be Real", "c-us g-disko g-soul"), ("Althea & Donna", "Uptown Top Ranking", "g-reggae"),
+        ("Diana King", "Shy Guy", "g-reggae g-pop"), ("Chaka Demus & Pliers", "Murder She Wrote", "g-reggae"),
+        ("Pato Banton", "Baby Come Back", "c-uk g-reggae"), ("Shabba Ranks", "Mr. Loverman", "g-reggae"),
+        ("Laid Back", "Sunshine Reggae", "g-reggae g-pop"), ("Bobby McFerrin", "Don't Worry, Be Happy", "c-us g-reggae g-pop"),
+        ("Waylon Jennings", "Mammas Don't Let Your Babies Grow Up to Be Cowboys", "c-us g-country"),
+        ("Sam Hunt", "Body Like a Back Road", "c-us g-country"), ("Thomas Rhett", "Die a Happy Man", "c-us g-country"),
+        ("George Strait", "Amarillo by Morning", "c-us g-country"),
+        ("Charlie Daniels Band", "The Devil Went Down to Georgia", "c-us g-country"),
+        ("Lit", "My Own Worst Enemy", "c-us g-punk g-rock"), ("Judas Priest", "Living After Midnight", "c-uk g-metal g-hardrock g-rock"),
+        ("Metallica", "Seek & Destroy", "c-us g-metal g-rock"), ("Zombie Nation", "Kernkraft 400", "c-de g-edm"),
+        ("Corona", "The Rhythm of the Night", "c-it g-edm g-pop")]:
+    key = nrm(nimi)
+    a = art.get(nrm(esittaja), {"fame": 30})
+    versiot[key].append(((10 + a["fame"]) * 0.5, nimi, {"ulk"} | set(tagit_.split()), [], nrm(esittaja)))
+for nimi, alias in [("Seek & Destroy", "Seek and Destroy"), ("Bring Me to Life", "Wake Me Up Inside"),
+                    ("The Rhythm of the Night", "Rhythm of the Night"), ("The Devil Went Down to Georgia", "Devil Went Down to Georgia"),
+                    ("Mr. Loverman", "Mr. Lover Man"), ("Y.M.C.A.", "YMCA")]:
+    for v in versiot.get(nrm(nimi), []):
+        v[3].append(alias)
+
 KASIN = json.loads((Path(__file__).with_name("ulkom_karki.json")).read_text())
 for n in KASIN.get("espanjankielinen", []):
     versiot[nrm(n)] = [(x, y, t | {"espanja"}, al, z) for x, y, t, al, z in versiot.get(nrm(n), [])]
+for n in ["Beautiful Liar", "She Wolf", "Can't Remember to Forget You", "Did It Again", "The One", "Illegal", "Objection",
+          "Don't Bother", "Give It Up to Me", "Dai Dai", "Love Don't Cost a Thing", "Gypsy", "I Like It"]:
+    if n != "I Like It":
+        versiot[nrm(n)] = [(x, y, t - {"espanja"}, al, z) for x, y, t, al, z in versiot.get(nrm(n), [])]
 parhaat = {k: max(v, key=lambda x: x[0]) for k, v in versiot.items() if v}
 
 
@@ -363,7 +396,7 @@ def kokoa(tagi):
         al = {}
         for x in sop:
             for y in x[3]:
-                if nrm(y) != key and nrm(y) not in versiot:
+                if nrm(y) != key:
                     al[nrm(y)] = y
         out[key] = {"n": n, "s": s}
         if al:
@@ -382,7 +415,14 @@ def karkeen(out, nimet, lid):
 
 
 def rivit_listaksi(out):
-    for r in out.values():
+    for key, r in out.items():
+        al = {nrm(y): y for y in r.get("a", [])}
+        if "." in r["n"]:
+            al[nrm(r["n"].replace(".", ""))] = r["n"].replace(".", "")
+        al = [v for n, v in al.items() if n not in out]
+        r.pop("a", None)
+        if al:
+            r["a"] = al
         r["s"] = round(max(r["s"], 0.001), 4)
     return sorted(out.values(), key=lambda x: (-x["s"], x["n"]))
 
@@ -390,7 +430,7 @@ def rivit_listaksi(out):
 rivit = kokoa(None)
 listat = {}
 
-# ---------------------------------------------------------------- Grammy ja yhden hitin ihmeet
+# ---------------------------------------------------------------- Grammy-voittajat
 
 
 def linkkiteksti(s):
@@ -411,11 +451,16 @@ def biisirivit(nimet, taka):
             continue
         x = dict(rivit[key]) if key in rivit else {"n": n, "s": taka}
         x["s"] = round(x["s"], 3)
+        lyhyt = re.sub(r"\s*\([^)]*\)", "", x["n"]).strip()
+        x["a"] = sorted(set(x.get("a", [])) | {y for y in (lyhyt, x["n"].replace(".", "")) if nrm(y) and nrm(y) != key})
+        if not x["a"]:
+            del x["a"]
         out[key] = x
     return sorted(out.values(), key=lambda x: (-x["s"], x["n"]))
 
 
 grammy = []
+PAAPALKINNOT = set()
 for g in ["Record of the Year", "Song of the Year", "Best Pop Solo Performance", "Best Pop Duo/Group Performance",
           "Best Female Pop Vocal Performance", "Best Male Pop Vocal Performance",
           "Best Pop Performance by a Duo or Group with Vocals", "Best Rock Song", "Best Rock Performance", "Best Rap Song",
@@ -438,19 +483,24 @@ for g in ["Record of the Year", "Song of the Year", "Best Pop Solo Performance",
         q = lainaukset(lohko)
         if q:
             grammy.append(q[0])
+            if g in ("Record of the Year", "Song of the Year"):
+                PAAPALKINNOT.add(nrm(siisti(linkkiteksti(q[0]).strip("\"' "))))
     print("grammy", g, len(grammy) - ennen)
-listat["ulkom-grammy"] = biisirivit(grammy, 15)
-
-ihme = []
-s = wiki("List of one-hit wonders in the United States")
-for l in s[s.find("==1950s=="):].split("\n"):
-    if l.startswith("*"):
-        ihme += lainaukset(l)[:1]
-for lohko in re.split(r"\n\|-", wiki("List of one-hit wonders on the UK Singles Chart")):
-    solut = [x for x in lohko.split("\n") if x.startswith("|")]
-    if len(solut) >= 3:
-        ihme += lainaukset(solut[2])[:1]
-listat["ulkom-ihmeet"] = biisirivit(ihme, 8)
+g_rivit = biisirivit(grammy, 15)
+# samannimiset tunnetut biisit eivät saa nostaa vähän tunnettua voittajaa kärkeen
+TUNNETUT = [nrm(n) for n in KASIN["grammybiisi"]]
+for r in g_rivit:
+    k = nrm(r["n"])
+    if k in TUNNETUT:
+        r["s"] = round(10000 - 100 * TUNNETUT.index(k), 3)
+    elif k in PAAPALKINNOT:
+        r["s"] = round(100 + min(r["s"], 3000) / 10, 3)
+    else:
+        r["s"] = round(min(r["s"], 3000) / 40 + 1, 3)
+for n in KASIN["grammybiisi"]:
+    if nrm(n) not in {nrm(r["n"]) for r in g_rivit}:
+        print("kärki puuttuu: grammy", n)
+listat["ulkom-grammy"] = sorted(g_rivit, key=lambda x: (-x["s"], x["n"]))
 
 # ---------------------------------------------------------------- artistilistat
 
@@ -463,6 +513,8 @@ def artistirivit(nimet):
             continue
         a = art.get(key) or art.get(re.sub(r"^the ", "", key)) or {"fame": 5}
         al = [n[4:]] if n.startswith("The ") else []
+        if n == "Tom Petty and the Heartbreakers":
+            al.append("Tom Petty")
         x = {"n": n, "s": round(a["fame"] + 5 + len(out) % 97 / 1000, 3)}
         if al:
             x["a"] = al
@@ -516,6 +568,8 @@ kuolleet = []
 for r in lue("kerays/ihmiset.json")["listat"]["ihmiset-kuolleet"]:
     if {"ulk", "mies", "laulaja"} <= set(r["t"]) and "suomi" not in r["t"]:
         x = {"n": r["n"], "s": r["s"]}
+        if r["n"] == "Tupac Shakur":
+            r = dict(r, a=r.get("a", []) + ["2Pac", "Tupac"])
         if r.get("a"):
             x["a"] = r["a"]
         kuolleet.append(x)
@@ -569,7 +623,6 @@ for i, k, t in [
     listat[lid] = rivit_listaksi(out)
     kysymys(i, k, lid)
 kysymys("grammybiisi", "Nimeä Grammy-palkittu biisi", "ulkom-grammy")
-kysymys("yhden-hitin-ihme", "Nimeä yhden hitin ihmeen biisi", "ulkom-ihmeet")
 kysymys("superbowl", "Nimeä Super Bowlin väliaikashow'ssa esiintynyt artisti tai yhtye", "ulkom-superbowl", vajaa=False)
 kysymys("rockhall", "Nimeä Rock and Roll Hall of Famen jäsen", "ulkom-rockhall", vajaa=False)
 kysymys("kuollut-mieslaulaja", "Nimeä edesmennyt ulkomainen mieslaulaja", "ulkom-kuolleet-mieslaulajat")
@@ -577,7 +630,7 @@ kysymys("kuollut-mieslaulaja", "Nimeä edesmennyt ulkomainen mieslaulaja", "ulko
 d = {"aihe": "ulkom",
      "lahteet": ["data/kerays/maat.json, tyylit-artistit.json, biisit-maailma.json, tutut.json, hitit.json, ihmiset.json",
                  "HittiSpotin katalogi.json", "iTunes-vastaukset välimuistista", "Wikidata SPARQL (P175, P136, P407)",
-                 "en.wikipedia: Grammy-palkintosivut, List of one-hit wonders (US, UK), List of Super Bowl halftime shows, "
+                 "en.wikipedia: Grammy-palkintosivut, List of Super Bowl halftime shows, "
                  "List of Rock and Roll Hall of Fame inductees"],
      "listat": listat, "kysymykset": kys}
 tmp = str(ULOS) + ".tmp"

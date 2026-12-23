@@ -501,6 +501,11 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     $("h-tausta").innerHTML = kauppaSvg();
+    // Pelin aikana sivu ei vierity: muuten iOS siirtää näkymää näppäimistön
+    // ollessa auki ja alalaidan vastausrivi liikkuu sormen mukana.
+    document.addEventListener("touchmove", (e) => {
+      if (document.body.classList.contains("h-pelissa")) e.preventDefault();
+    }, { passive: false });
     // Näppäimistön korkeus, jotta alalaidan vastausrivi nousee sen päälle (iOS).
     const vv = window.visualViewport;
     if (vv) {

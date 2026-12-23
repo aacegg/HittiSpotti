@@ -80,6 +80,7 @@ body { background: var(--bg); color: var(--text); }
 
 /* Pelinäkymä: sivuston yläpalkki pois */
 body.h-pelissa .s-yla { display: none; }
+html:has(body.h-pelissa), body.h-pelissa { overflow: hidden; overscroll-behavior: none; }
 
 /* Levykauppa koko näytön taustana pelin aikana.
    Yläreunan liukuväri pitää kysymyksen luettavana. */

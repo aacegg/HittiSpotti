@@ -109,35 +109,23 @@ def mb_url(haku, off):
 
 
 # MusicBrainzin haku antaa enintään 500 tulosta, joten suomenkieliset albumit
-# haetaan vuosi kerrallaan ja isot vuodet vielä formaateittain.
+# haetaan vuosi kerrallaan (joka vuonna alle 500).
 MB_PERUS = "lang:fin AND primarytype:album AND status:official AND date:{}"
-MB_FORMAATIT = ['format:CD', 'format:vinyl', 'format:"Digital Media"', 'format:cassette']
 MB_VUODET = range(1965, 2027)
 
 
-def mb_sivut(haku, lue):
-    """Sivut enintään 500 tulokseen asti; `lue` hakee yhden sivun tai palauttaa None."""
-    off = 0
-    while off < 500:
-        d = lue(mb_url(haku, off))
-        if d is None:
-            return
-        yield d
-        off += 100
-        if off >= d.get("count", 0):
-            return
-
-
 def mb_kaikki(lue):
-    for y in MB_VUODET:
-        haku, iso = MB_PERUS.format(y), False
-        for d in mb_sivut(haku, lue):
-            iso = d.get("count", 0) > 500
+    """Ensin jokaisen vuoden 1. sivu, sitten 2. jne., niin keskeytynytkin haku kattaa kaikki vuodet."""
+    maarat = {}
+    for off in range(0, 500, 100):
+        for y in MB_VUODET:
+            if off and off >= maarat.get(y, 0):
+                continue
+            d = lue(mb_url(MB_PERUS.format(y), off))
+            if d is None:
+                continue
+            maarat[y] = d.get("count", 0)
             yield from d.get("releases", [])
-        if iso:
-            for f in MB_FORMAATIT:
-                for d in mb_sivut(f"{haku} AND {f}", lue):
-                    yield from d.get("releases", [])
 
 
 def mb_valimuistista(u):
@@ -214,7 +202,7 @@ METALLI = set()  # metalliartistit
 
 
 def lisaa(artisti, nimi, vuosi=None, lahde=0, suomi=None, yhtye=None, tyyppi=(), alias=(), suosio=0.0):
-    nimi = siisti({"÷": "Divide", "×": "Multiply", "+": "Plus", "=": "Equals"}.get(nimi, nimi))
+    nimi = siisti({"÷": "Divide", "×": "x", "+": "Plus", "=": "Equals"}.get(nimi, nimi))
     pitka = None
     m = OSTHANTA.search(nimi)
     if m and nrm(nimi[:m.start()]):
@@ -226,6 +214,8 @@ def lisaa(artisti, nimi, vuosi=None, lahde=0, suomi=None, yhtye=None, tyyppi=(),
         return
     r = A.setdefault(k, {"n": nimi, "a": set(), "v": None, "l": 9, "fi": None, "y": None, "t": set(), "s": 0.0,
                          "artisti": artisti})
+    if "&" in nimi:
+        alias = set(alias) | {nimi.replace("&", "and")}
     if vuosi and 1940 <= vuosi <= 2026 and (lahde < r["l"] or lahde == r["l"] and vuosi < r["v"]):
         r["v"], r["l"] = vuosi, lahde
     if suomi is None:
@@ -247,7 +237,7 @@ def artistit(wd_albumit, wd_es, genret):
     for p, e in wd_es.items():
         yhtye = (False if "Q5" in e["i"] else True) if e["i"] else None
         fi = "Q33" in e["m"]
-        metal = any("metal" in genret.get(g, "") for g in e["g"])
+        metal = sum("metal" in genret.get(g, "") for g in e["g"]) * 3 >= len(e["g"]) > 0
         for n in e["nimet"]:
             if fi:
                 FIA.setdefault(anrm(n), yhtye)
@@ -299,7 +289,7 @@ def kerää(wd_albumit, wd_es, genret, ykkoset):
             ty.add({"Q209939": "live", "Q963099": "live", "Q222910": "kokoelma", "Q4176708": "soundtrack",
                     "Q24672043": "soundtrack"}.get(f, ""))
         g = [genret.get(i, "") for i in x.get("g", ())]
-        if any("metal" in i for i in g) or (not g and anrm(artisti) in METALLI):
+        if anrm(artisti) in METALLI and (not g or any("metal" in i for i in g)):
             ty.add("metalli")
         if any("soundtrack" in i or "film score" in i for i in g):
             ty.add("soundtrack")
@@ -335,7 +325,7 @@ def kerää(wd_albumit, wd_es, genret, ykkoset):
                     continue
                 uusinta = re.search(r"remaster|deluxe|anniversary|edition|painos|version", c, re.I) or KOKOELMA.search(c)
                 ty = set()
-                if "metal" in g.lower():
+                if "metal" in g.lower() and k in METALLI:
                     ty.add("metalli")
                 if g == "Soundtrack":
                     ty.add("soundtrack")
@@ -424,6 +414,13 @@ Kohta sataa
 Maailma on tehty meitä varten
 Nostalgia
 Kaikki kuvat
+Kahdeksas ihme
+Rupisia riimejä karmeita tarinoita
+Täysin raakileet
+Tolerance
+Back to Mystery City
+Two Steps from the Move
+Bangkok Shocks, Saigon Shakes, Hanoi Rocks
 """
 KARKI_U = """
 Thriller
@@ -438,7 +435,7 @@ Bad
 Appetite for Destruction
 Metallica|Black Album|The Black Album|Musta albumi
 Rumours
-Born in the U.S.A.
+Born in the U.S.A.|Born in the USA
 A Night at the Opera
 Hotel California
 Sgt. Pepper's Lonely Hearts Club Band|Sgt. Pepper|Sgt Peppers|Sergeant Pepper
@@ -494,6 +491,7 @@ Toxicity
 Divide
 Future Nostalgia
 When We All Fall Asleep, Where Do We Go?
+MTV Unplugged in New York|Nirvana Unplugged|Unplugged in New York
 """
 
 
@@ -594,6 +592,9 @@ def koonti(wd_albumit, wd_es, genret, ykkoset):
                 x["t"].discard("ulko")
                 x["t"].add("suomi")
                 x["t"] |= {f"suomi-{v[2:]}" for v in x["t"] if v.startswith("v-")}
+    for k in ("the beatles", "metallica"):
+        if k in rivit:
+            rivit[k]["t"].add("vari")
     print("kärjestä puuttuu:", kasin.get(None))
     return rivit
 
@@ -624,6 +625,8 @@ def tyyppilista(rivit, tyyppi):
         x = osa.setdefault(k, {**rivit[k], "a": dict(rivit[k]["a"]), "t": set(rivit[k]["t"])})
         x["n"], x["s"] = nimi, round(3000 / (i + 2), 2)
         x["t"].add(tyyppi)
+        if tyyppi == "metalli" and "suomi" in x["t"]:
+            x["t"].add("suomimetalli")
         for a in al:
             x["a"].setdefault(nrm(a), a)
     print(tyyppi, "kärjestä puuttuu:", puuttuu)
@@ -632,6 +635,33 @@ def tyyppilista(rivit, tyyppi):
 
 # Käsin tarkistetut tunnetuimmat: levy on varmasti tätä lajia.
 KARJET = {
+"metalli": """
+Metallica|Black Album|The Black Album
+Master of Puppets
+The Number of the Beast|Number of the Beast
+Ride the Lightning
+Paranoid
+Once
+Oceanborn
+Wishmaster
+Reign in Blood
+Toxicity
+The Arockalypse|Arockalypse
+Kill 'Em All|Kill Em All
+...And Justice for All|And Justice for All
+Painkiller
+Holy Diver
+British Steel
+Powerslave
+Rust in Peace
+Iowa
+Hatebreeder
+Ecliptica
+Mutter
+Vulgar Display of Power
+Black Sabbath
+Appetite for Destruction
+""",
 "live": """
 MTV Unplugged in New York|Unplugged in New York|Nirvana Unplugged
 Live at Wembley '86|Live at Wembley|Queen Live at Wembley
@@ -790,6 +820,8 @@ def paa(wd_tiedosto, ykkos_tiedosto):
         q_ = {"id": f"levyt-{i}", "k": k, "l": "levyt-albumit", "p": "tapahtumat"}
         if t in KARJET:
             q_["l"] = f"levyt-{t}"
+        elif t == "suomimetalli":
+            q_["l"], q_["e"] = "levyt-metalli", {"t": [[t]]}
         elif t:
             q_["e"] = {"t": [[t]]}
         if "metalli" in i or i in ("soundtrack", "ykkonen", "live", "kokoelma"):

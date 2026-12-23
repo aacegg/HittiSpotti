@@ -1,0 +1,12308 @@
+{
+"aihe": "paikat",
+"lahteet": [
+"repon biisilistat (data/kerays/*.json, katalogi.json, data/biisivuodet.json)",
+"Wikidata SPARQL (maat, Suomen kunnat)",
+"en.wikipedia: List of languages / host cities / Eurovision Song Contest 2021-2026"
+],
+"listat": {
+"paikat-biisi-kaupunki": [
+{
+"n": "Helsinki",
+"s": 1000.0,
+"a": [
+"Hesa",
+"Stadi"
+]
+},
+{
+"n": "New York",
+"s": 750.0,
+"a": [
+"Nyk",
+"NYC",
+"New York City"
+]
+},
+{
+"n": "Pariisi",
+"s": 600.0,
+"a": [
+"Paris"
+]
+},
+{
+"n": "Lontoo",
+"s": 500.0,
+"a": [
+"London"
+]
+},
+{
+"n": "Rooma",
+"s": 428.571,
+"a": [
+"Rome",
+"Roma"
+]
+},
+{
+"n": "Los Angeles",
+"s": 375.0,
+"a": [
+"LA",
+"L.A."
+]
+},
+{
+"n": "Tokio",
+"s": 333.333,
+"a": [
+"Tokyo"
+]
+},
+{
+"n": "Berliini",
+"s": 300.0,
+"a": [
+"Berlin"
+]
+},
+{
+"n": "Amsterdam",
+"s": 272.727
+},
+{
+"n": "Turku",
+"s": 250.0,
+"a": [
+"Åbo"
+]
+},
+{
+"n": "Tampere",
+"s": 230.769,
+"a": [
+"Manse",
+"Tammerfors"
+]
+},
+{
+"n": "Barcelona",
+"s": 214.286
+},
+{
+"n": "Venetsia",
+"s": 200.0,
+"a": [
+"Venice",
+"Venezia"
+]
+},
+{
+"n": "Moskova",
+"s": 187.5,
+"a": [
+"Moscow",
+"Moskva"
+]
+},
+{
+"n": "Tukholma",
+"s": 176.471,
+"a": [
+"Stockholm"
+]
+},
+{
+"n": "San Francisco",
+"s": 166.667,
+"a": [
+"Frisco"
+]
+},
+{
+"n": "Las Vegas",
+"s": 157.895,
+"a": [
+"Vegas"
+]
+},
+{
+"n": "Chicago",
+"s": 150.0
+},
+{
+"n": "Memphis",
+"s": 142.857
+},
+{
+"n": "Nashville",
+"s": 136.364
+},
+{
+"n": "Havanna",
+"s": 130.435,
+"a": [
+"Havana"
+]
+},
+{
+"n": "Kalkutta",
+"s": 125.0,
+"a": [
+"Calcutta"
+]
+},
+{
+"n": "Bangkok",
+"s": 120.0
+},
+{
+"n": "Casablanca",
+"s": 115.385
+},
+{
+"n": "Monte Carlo",
+"s": 111.111
+},
+{
+"n": "Miami",
+"s": 107.143
+},
+{
+"n": "Hollywood",
+"s": 103.448
+},
+{
+"n": "Liverpool",
+"s": 100.0
+},
+{
+"n": "Manchester",
+"s": 96.774
+},
+{
+"n": "Glasgow",
+"s": 93.75
+},
+{
+"n": "Brighton",
+"s": 90.909
+},
+{
+"n": "Birmingham",
+"s": 88.235
+},
+{
+"n": "Belfast",
+"s": 85.714
+},
+{
+"n": "Wien",
+"s": 83.333,
+"a": [
+"Vienna"
+]
+},
+{
+"n": "Praha",
+"s": 81.081,
+"a": [
+"Prague"
+]
+},
+{
+"n": "Budapest",
+"s": 78.947
+},
+{
+"n": "Varsova",
+"s": 76.923,
+"a": [
+"Warsaw"
+]
+},
+{
+"n": "Lissabon",
+"s": 75.0,
+"a": [
+"Lisbon",
+"Lisboa"
+]
+},
+{
+"n": "Madrid",
+"s": 73.171
+},
+{
+"n": "Sevilla",
+"s": 71.429,
+"a": [
+"Seville"
+]
+},
+{
+"n": "Rio de Janeiro",
+"s": 69.767,
+"a": [
+"Rio"
+]
+},
+{
+"n": "Betlehem",
+"s": 68.182,
+"a": [
+"Bethlehem"
+]
+},
+{
+"n": "Harlem",
+"s": 66.667
+},
+{
+"n": "Babylon",
+"s": 65.217,
+"a": [
+"Babylonia"
+]
+},
+{
+"n": "New Orleans",
+"s": 63.83
+},
+{
+"n": "Jerusalem",
+"s": 62.5
+},
+{
+"n": "Hongkong",
+"s": 61.224,
+"a": [
+"Hong Kong"
+]
+},
+{
+"n": "Milano",
+"s": 60.0,
+"a": [
+"Milan"
+]
+},
+{
+"n": "Brooklyn",
+"s": 58.824
+},
+{
+"n": "Napoli",
+"s": 57.692,
+"a": [
+"Naples"
+]
+},
+{
+"n": "Detroit",
+"s": 56.604
+},
+{
+"n": "Jackson",
+"s": 55.556
+},
+{
+"n": "Manhattan",
+"s": 54.545
+},
+{
+"n": "Pietari",
+"s": 53.571,
+"a": [
+"Leningrad",
+"Saint Petersburg",
+"St. Petersburg"
+]
+},
+{
+"n": "Boston",
+"s": 52.632
+},
+{
+"n": "Ibiza",
+"s": 51.724
+},
+{
+"n": "Phoenix",
+"s": 50.847
+},
+{
+"n": "Shanghai",
+"s": 50.0
+},
+{
+"n": "Firenze",
+"s": 49.18,
+"a": [
+"Florence"
+]
+},
+{
+"n": "Tulsa",
+"s": 48.387
+},
+{
+"n": "Atlanta",
+"s": 47.619
+},
+{
+"n": "Kansas City",
+"s": 46.875
+},
+{
+"n": "Washington",
+"s": 46.154
+},
+{
+"n": "Houston",
+"s": 45.455
+},
+{
+"n": "Dallas",
+"s": 44.776
+},
+{
+"n": "Bombay",
+"s": 44.118,
+"a": [
+"Mumbai"
+]
+},
+{
+"n": "Dakar",
+"s": 43.478
+},
+{
+"n": "Atlantis",
+"s": 42.857
+},
+{
+"n": "Capri",
+"s": 42.254
+},
+{
+"n": "Tallinna",
+"s": 41.667,
+"a": [
+"Tallinn"
+]
+},
+{
+"n": "Philadelphia",
+"s": 41.096,
+"a": [
+"Philly"
+]
+},
+{
+"n": "Reno",
+"s": 40.541
+},
+{
+"n": "Porto",
+"s": 40.0
+},
+{
+"n": "Acapulco",
+"s": 39.474
+},
+{
+"n": "Mobile",
+"s": 38.961
+},
+{
+"n": "Denver",
+"s": 38.462
+},
+{
+"n": "Scarborough",
+"s": 37.975
+},
+{
+"n": "Galway",
+"s": 37.5
+},
+{
+"n": "Sorrento",
+"s": 37.037
+},
+{
+"n": "Kööpenhamina",
+"s": 36.585,
+"a": [
+"Copenhagen",
+"København",
+"Köpis"
+]
+},
+{
+"n": "Ateena",
+"s": 36.145,
+"a": [
+"Athens"
+]
+},
+{
+"n": "Amarillo",
+"s": 35.714
+},
+{
+"n": "Wichita",
+"s": 35.294
+},
+{
+"n": "St. Louis",
+"s": 34.884,
+"a": [
+"Saint Louis"
+]
+},
+{
+"n": "Baltimore",
+"s": 34.483
+},
+{
+"n": "Waterloo",
+"s": 34.091
+},
+{
+"n": "Kairo",
+"s": 33.708,
+"a": [
+"Cairo"
+]
+},
+{
+"n": "Buenos Aires",
+"s": 33.333
+},
+{
+"n": "Austin",
+"s": 32.967
+},
+{
+"n": "Bagdad",
+"s": 32.609,
+"a": [
+"Baghdad"
+]
+},
+{
+"n": "Marseille",
+"s": 32.258
+},
+{
+"n": "Saint-Tropez",
+"s": 31.915,
+"a": [
+"St. Tropez"
+]
+},
+{
+"n": "Istanbul",
+"s": 31.579,
+"a": [
+"Konstantinopoli",
+"Constantinople"
+]
+},
+{
+"n": "Cleveland",
+"s": 31.25
+},
+{
+"n": "Seattle",
+"s": 30.928
+},
+{
+"n": "Honolulu",
+"s": 30.612
+},
+{
+"n": "Sarajevo",
+"s": 30.303
+},
+{
+"n": "Mandalay",
+"s": 30.0
+},
+{
+"n": "Portofino",
+"s": 29.703
+},
+{
+"n": "Verona",
+"s": 29.412
+},
+{
+"n": "Monaco",
+"s": 29.126
+},
+{
+"n": "Marrakesh",
+"s": 28.846
+},
+{
+"n": "Kingston",
+"s": 28.571
+},
+{
+"n": "Santiago",
+"s": 28.302
+},
+{
+"n": "San Antonio",
+"s": 28.037
+},
+{
+"n": "Pittsburgh",
+"s": 27.778
+},
+{
+"n": "Compton",
+"s": 27.523
+},
+{
+"n": "Singapore",
+"s": 27.273
+},
+{
+"n": "Hiroshima",
+"s": 27.027
+},
+{
+"n": "Viipuri",
+"s": 26.786,
+"a": [
+"Vyborg"
+]
+},
+{
+"n": "Rotterdam",
+"s": 26.549
+},
+{
+"n": "Zürich",
+"s": 26.316,
+"a": [
+"Zurich"
+]
+},
+{
+"n": "Oslo",
+"s": 26.087
+},
+{
+"n": "El Paso",
+"s": 25.862
+},
+{
+"n": "Cincinnati",
+"s": 25.641
+},
+{
+"n": "Portland",
+"s": 25.424
+},
+{
+"n": "Santa Fe",
+"s": 25.21
+},
+{
+"n": "Malibu",
+"s": 25.0
+},
+{
+"n": "Peking",
+"s": 24.793,
+"a": [
+"Beijing"
+]
+},
+{
+"n": "Beirut",
+"s": 24.59
+},
+{
+"n": "Woodstock",
+"s": 24.39
+},
+{
+"n": "Adelaide",
+"s": 24.194
+},
+{
+"n": "Malaga",
+"s": 24.0
+},
+{
+"n": "Torino",
+"s": 23.81,
+"a": [
+"Turin"
+]
+},
+{
+"n": "Köln",
+"s": 23.622,
+"a": [
+"Cologne"
+]
+},
+{
+"n": "Geneve",
+"s": 23.438,
+"a": [
+"Geneva"
+]
+},
+{
+"n": "Göteborg",
+"s": 23.256,
+"a": [
+"Gothenburg"
+]
+},
+{
+"n": "Kiova",
+"s": 23.077,
+"a": [
+"Kyiv",
+"Kiev"
+]
+},
+{
+"n": "Tijuana",
+"s": 22.901
+},
+{
+"n": "Bogota",
+"s": 22.727,
+"a": [
+"Bogotá"
+]
+},
+{
+"n": "Montreal",
+"s": 22.556
+},
+{
+"n": "San Diego",
+"s": 22.388
+},
+{
+"n": "Santa Monica",
+"s": 22.222
+},
+{
+"n": "Manila",
+"s": 22.059
+},
+{
+"n": "Katmandu",
+"s": 21.898,
+"a": [
+"Kathmandu"
+]
+},
+{
+"n": "Teheran",
+"s": 21.739,
+"a": [
+"Tehran"
+]
+},
+{
+"n": "Damaskos",
+"s": 21.583,
+"a": [
+"Damascus"
+]
+},
+{
+"n": "Nagasaki",
+"s": 21.429
+},
+{
+"n": "Oxford",
+"s": 21.277
+},
+{
+"n": "Coventry",
+"s": 21.127
+},
+{
+"n": "Pompeii",
+"s": 20.979,
+"a": [
+"Pompeji"
+]
+},
+{
+"n": "Genova",
+"s": 20.833,
+"a": [
+"Genoa"
+]
+},
+{
+"n": "Bologna",
+"s": 20.69
+},
+{
+"n": "San Remo",
+"s": 20.548,
+"a": [
+"Sanremo"
+]
+},
+{
+"n": "Lyon",
+"s": 20.408
+},
+{
+"n": "Calais",
+"s": 20.27
+},
+{
+"n": "Coimbra",
+"s": 20.134
+},
+{
+"n": "Guantanamo",
+"s": 20.0
+},
+{
+"n": "Valencia",
+"s": 19.868
+},
+{
+"n": "Granada",
+"s": 19.737
+},
+{
+"n": "Bryssel",
+"s": 19.608,
+"a": [
+"Brussels"
+]
+},
+{
+"n": "Hampuri",
+"s": 19.481,
+"a": [
+"Hamburg"
+]
+},
+{
+"n": "München",
+"s": 19.355,
+"a": [
+"Munich"
+]
+},
+{
+"n": "Düsseldorf",
+"s": 19.231
+},
+{
+"n": "Bergen",
+"s": 19.108
+},
+{
+"n": "Malmö",
+"s": 18.987
+},
+{
+"n": "Riika",
+"s": 18.868,
+"a": [
+"Riga"
+]
+},
+{
+"n": "Vilna",
+"s": 18.75,
+"a": [
+"Vilnius"
+]
+},
+{
+"n": "Mexico City",
+"s": 18.634,
+"a": [
+"México"
+]
+},
+{
+"n": "Lima",
+"s": 18.519
+},
+{
+"n": "Vancouver",
+"s": 18.405
+},
+{
+"n": "Galveston",
+"s": 18.293
+},
+{
+"n": "San Jose",
+"s": 18.182
+},
+{
+"n": "Beverly Hills",
+"s": 18.072
+},
+{
+"n": "Sydney",
+"s": 17.964
+},
+{
+"n": "Melbourne",
+"s": 17.857
+},
+{
+"n": "Delhi",
+"s": 17.751
+},
+{
+"n": "Soweto",
+"s": 17.647
+},
+{
+"n": "Lagos",
+"s": 17.544
+},
+{
+"n": "Vladivostok",
+"s": 17.442
+},
+{
+"n": "Narva",
+"s": 17.341
+},
+{
+"n": "Leeds",
+"s": 17.241
+},
+{
+"n": "Bristol",
+"s": 17.143
+},
+{
+"n": "Nottingham",
+"s": 17.045
+},
+{
+"n": "Newcastle",
+"s": 16.949
+},
+{
+"n": "Winchester",
+"s": 16.854
+},
+{
+"n": "Waterford",
+"s": 16.76
+},
+{
+"n": "Tipperary",
+"s": 16.667
+},
+{
+"n": "Dresden",
+"s": 16.575
+},
+{
+"n": "Bremen",
+"s": 16.484
+},
+{
+"n": "Palermo",
+"s": 16.393
+},
+{
+"n": "Rimini",
+"s": 16.304
+},
+{
+"n": "Avignon",
+"s": 16.216
+},
+{
+"n": "Bordeaux",
+"s": 16.129
+},
+{
+"n": "Kingston Town",
+"s": 16.043
+},
+{
+"n": "Montego Bay",
+"s": 15.957
+}
+],
+"paikat-biisi-suomipaikka": [
+{
+"n": "Helsinki",
+"s": 1000.0,
+"a": [
+"Hesa",
+"Stadi"
+]
+},
+{
+"n": "Turku",
+"s": 750.0,
+"a": [
+"Åbo"
+]
+},
+{
+"n": "Tampere",
+"s": 600.0,
+"a": [
+"Manse"
+]
+},
+{
+"n": "Rovaniemi",
+"s": 500.0,
+"a": [
+"Roi"
+]
+},
+{
+"n": "Oulu",
+"s": 428.571
+},
+{
+"n": "Kuopio",
+"s": 375.0
+},
+{
+"n": "Pori",
+"s": 333.333
+},
+{
+"n": "Vaasa",
+"s": 300.0
+},
+{
+"n": "Lahti",
+"s": 272.727
+},
+{
+"n": "Joensuu",
+"s": 250.0
+},
+{
+"n": "Seinäjoki",
+"s": 230.769
+},
+{
+"n": "Kotka",
+"s": 214.286
+},
+{
+"n": "Kemi",
+"s": 200.0
+},
+{
+"n": "Mikkeli",
+"s": 187.5
+},
+{
+"n": "Kajaani",
+"s": 176.471
+},
+{
+"n": "Kokkola",
+"s": 166.667
+},
+{
+"n": "Porvoo",
+"s": 157.895
+},
+{
+"n": "Vantaa",
+"s": 150.0
+},
+{
+"n": "Espoo",
+"s": 142.857
+},
+{
+"n": "Kauniainen",
+"s": 136.364
+},
+{
+"n": "Imatra",
+"s": 130.435
+},
+{
+"n": "Kouvola",
+"s": 125.0
+},
+{
+"n": "Iisalmi",
+"s": 120.0
+},
+{
+"n": "Salo",
+"s": 115.385
+},
+{
+"n": "Tornio",
+"s": 111.111
+},
+{
+"n": "Sodankylä",
+"s": 107.143
+},
+{
+"n": "Ivalo",
+"s": 103.448
+},
+{
+"n": "Muonio",
+"s": 100.0
+},
+{
+"n": "Kuusamo",
+"s": 96.774
+},
+{
+"n": "Sotkamo",
+"s": 93.75
+},
+{
+"n": "Kallio",
+"s": 90.909
+},
+{
+"n": "Töölö",
+"s": 88.235
+},
+{
+"n": "Sörnäinen",
+"s": 85.714
+},
+{
+"n": "Malmi",
+"s": 83.333
+},
+{
+"n": "Kontula",
+"s": 81.081
+},
+{
+"n": "Itäkeskus",
+"s": 78.947,
+"a": [
+"Itis"
+]
+},
+{
+"n": "Hakaniemi",
+"s": 76.923
+},
+{
+"n": "Kaivopuisto",
+"s": 75.0
+},
+{
+"n": "Suomenlinna",
+"s": 73.171,
+"a": [
+"Viapori"
+]
+},
+{
+"n": "Hervanta",
+"s": 71.429
+},
+{
+"n": "Simo",
+"s": 69.767
+},
+{
+"n": "Kitee",
+"s": 68.182
+},
+{
+"n": "Pello",
+"s": 66.667
+},
+{
+"n": "Somero",
+"s": 65.217
+},
+{
+"n": "Aura",
+"s": 63.83
+},
+{
+"n": "Pispala",
+"s": 62.5
+},
+{
+"n": "Espa",
+"s": 61.224,
+"a": [
+"Esplanadi"
+]
+},
+{
+"n": "Kaarina",
+"s": 60.0
+},
+{
+"n": "Heinola",
+"s": 58.824
+},
+{
+"n": "Keuruu",
+"s": 57.692
+},
+{
+"n": "Nokia",
+"s": 56.604
+},
+{
+"n": "Salla",
+"s": 55.556
+},
+{
+"n": "Kalajoki",
+"s": 54.545
+},
+{
+"n": "Laihia",
+"s": 53.571
+},
+{
+"n": "Kirkkonummi",
+"s": 52.632
+},
+{
+"n": "Loimaa",
+"s": 51.724
+},
+{
+"n": "Kuhmo",
+"s": 50.847
+},
+{
+"n": "Tapiola",
+"s": 50.0
+},
+{
+"n": "Multia",
+"s": 49.18
+},
+{
+"n": "Vehmaa",
+"s": 48.387
+},
+{
+"n": "Haapavesi",
+"s": 47.619
+},
+{
+"n": "Juva",
+"s": 46.875
+},
+{
+"n": "Sievi",
+"s": 46.154
+},
+{
+"n": "Lieto",
+"s": 45.455
+},
+{
+"n": "Rusko",
+"s": 44.776
+},
+{
+"n": "Ilomantsi",
+"s": 44.118
+},
+{
+"n": "Rautavaara",
+"s": 43.478
+},
+{
+"n": "Kankaanpää",
+"s": 42.857
+},
+{
+"n": "Kolari",
+"s": 42.254
+},
+{
+"n": "Liperi",
+"s": 41.667
+},
+{
+"n": "Pyynikki",
+"s": 41.096
+},
+{
+"n": "Käpylä",
+"s": 40.541
+},
+{
+"n": "Isojoki",
+"s": 40.0
+},
+{
+"n": "Varkaus",
+"s": 39.474
+},
+{
+"n": "Huittinen",
+"s": 38.961
+},
+{
+"n": "Kauhajoki",
+"s": 38.462
+},
+{
+"n": "Soini",
+"s": 37.975
+},
+{
+"n": "Ähtäri",
+"s": 37.5
+},
+{
+"n": "Kärsämäki",
+"s": 37.037
+},
+{
+"n": "Vårdö",
+"s": 36.585
+},
+{
+"n": "Närpiö",
+"s": 36.145
+},
+{
+"n": "Forssa",
+"s": 35.714
+},
+{
+"n": "Keminmaa",
+"s": 35.294
+},
+{
+"n": "Pudasjärvi",
+"s": 34.884
+},
+{
+"n": "Vesilahti",
+"s": 34.483
+},
+{
+"n": "Kaustinen",
+"s": 34.091
+},
+{
+"n": "Perho",
+"s": 33.708
+},
+{
+"n": "Orimattila",
+"s": 33.333
+},
+{
+"n": "Puumala",
+"s": 32.967
+},
+{
+"n": "Lohja",
+"s": 32.609
+},
+{
+"n": "Hattula",
+"s": 32.258
+},
+{
+"n": "Saarijärvi",
+"s": 31.915
+},
+{
+"n": "Parikkala",
+"s": 31.579
+},
+{
+"n": "Mynämäki",
+"s": 31.25
+},
+{
+"n": "Nivala",
+"s": 30.928
+},
+{
+"n": "Mäntsälä",
+"s": 30.612
+},
+{
+"n": "Hamina",
+"s": 30.303
+},
+{
+"n": "Sulkava",
+"s": 30.0
+},
+{
+"n": "Kihniö",
+"s": 29.703
+},
+{
+"n": "Naantali",
+"s": 29.412
+},
+{
+"n": "Ruovesi",
+"s": 29.126
+},
+{
+"n": "Lapinlahti",
+"s": 28.846
+},
+{
+"n": "Karkkila",
+"s": 28.571
+},
+{
+"n": "Posio",
+"s": 28.302
+},
+{
+"n": "Virolahti",
+"s": 28.037
+},
+{
+"n": "Lieksa",
+"s": 27.778
+},
+{
+"n": "Urjala",
+"s": 27.523
+},
+{
+"n": "Pieksämäki",
+"s": 27.273
+},
+{
+"n": "Raahe",
+"s": 27.027
+}
+],
+"paikat-biisi-maa": [
+{
+"n": "Suomi",
+"s": 1000.0,
+"a": [
+"Finland"
+]
+},
+{
+"n": "Italia",
+"s": 750.0,
+"a": [
+"Italy"
+]
+},
+{
+"n": "Ruotsi",
+"s": 600.0,
+"a": [
+"Sweden"
+]
+},
+{
+"n": "Yhdysvallat",
+"s": 500.0,
+"a": [
+"USA",
+"Amerikka",
+"America",
+"United States"
+]
+},
+{
+"n": "Ranska",
+"s": 428.571,
+"a": [
+"France"
+]
+},
+{
+"n": "Espanja",
+"s": 375.0,
+"a": [
+"Spain",
+"España"
+]
+},
+{
+"n": "Englanti",
+"s": 333.333,
+"a": [
+"England"
+]
+},
+{
+"n": "Venäjä",
+"s": 300.0,
+"a": [
+"Russia"
+]
+},
+{
+"n": "Saksa",
+"s": 272.727,
+"a": [
+"Germany"
+]
+},
+{
+"n": "Japani",
+"s": 250.0,
+"a": [
+"Japan"
+]
+},
+{
+"n": "Kiina",
+"s": 230.769,
+"a": [
+"China"
+]
+},
+{
+"n": "Afrikka",
+"s": 214.286,
+"a": [
+"Africa"
+]
+},
+{
+"n": "Meksiko",
+"s": 200.0,
+"a": [
+"Mexico",
+"México"
+]
+},
+{
+"n": "Jamaika",
+"s": 187.5,
+"a": [
+"Jamaica"
+]
+},
+{
+"n": "Kuuba",
+"s": 176.471,
+"a": [
+"Cuba"
+]
+},
+{
+"n": "Kreikka",
+"s": 166.667,
+"a": [
+"Greece"
+]
+},
+{
+"n": "Brasilia",
+"s": 157.895,
+"a": [
+"Brazil",
+"Brasil"
+]
+},
+{
+"n": "Intia",
+"s": 150.0,
+"a": [
+"India"
+]
+},
+{
+"n": "Egypti",
+"s": 142.857,
+"a": [
+"Egypt"
+]
+},
+{
+"n": "Norja",
+"s": 136.364,
+"a": [
+"Norway"
+]
+},
+{
+"n": "Tanska",
+"s": 130.435,
+"a": [
+"Denmark"
+]
+},
+{
+"n": "Viro",
+"s": 125.0,
+"a": [
+"Estonia",
+"Eesti"
+]
+},
+{
+"n": "Irlanti",
+"s": 120.0,
+"a": [
+"Ireland"
+]
+},
+{
+"n": "Skotlanti",
+"s": 115.385,
+"a": [
+"Scotland"
+]
+},
+{
+"n": "Kanada",
+"s": 111.111,
+"a": [
+"Canada"
+]
+},
+{
+"n": "Australia",
+"s": 107.143
+},
+{
+"n": "Israel",
+"s": 103.448
+},
+{
+"n": "Argentiina",
+"s": 100.0,
+"a": [
+"Argentina"
+]
+},
+{
+"n": "Puola",
+"s": 96.774,
+"a": [
+"Poland"
+]
+},
+{
+"n": "Islanti",
+"s": 93.75,
+"a": [
+"Iceland"
+]
+},
+{
+"n": "Sveitsi",
+"s": 90.909,
+"a": [
+"Switzerland"
+]
+},
+{
+"n": "Itävalta",
+"s": 88.235,
+"a": [
+"Austria"
+]
+},
+{
+"n": "Portugali",
+"s": 85.714,
+"a": [
+"Portugal"
+]
+},
+{
+"n": "Hollanti",
+"s": 83.333,
+"a": [
+"Alankomaat",
+"Holland",
+"Netherlands"
+]
+},
+{
+"n": "Belgia",
+"s": 81.081,
+"a": [
+"Belgium"
+]
+},
+{
+"n": "Turkki",
+"s": 78.947,
+"a": [
+"Turkey"
+]
+},
+{
+"n": "Vietnam",
+"s": 76.923
+},
+{
+"n": "Thaimaa",
+"s": 75.0,
+"a": [
+"Siam",
+"Thailand"
+]
+},
+{
+"n": "Korea",
+"s": 73.171
+},
+{
+"n": "Kolumbia",
+"s": 71.429,
+"a": [
+"Colombia"
+]
+},
+{
+"n": "Georgia",
+"s": 69.767
+},
+{
+"n": "Chile",
+"s": 68.182
+},
+{
+"n": "Haiti",
+"s": 66.667
+},
+{
+"n": "Marokko",
+"s": 65.217,
+"a": [
+"Morocco"
+]
+},
+{
+"n": "Wales",
+"s": 63.83
+},
+{
+"n": "Britannia",
+"s": 62.5,
+"a": [
+"Iso-Britannia",
+"Britain",
+"UK"
+]
+},
+{
+"n": "Tiibet",
+"s": 61.224,
+"a": [
+"Tibet"
+]
+},
+{
+"n": "Peru",
+"s": 60.0
+},
+{
+"n": "Etelä-Afrikka",
+"s": 58.824,
+"a": [
+"South Africa"
+]
+},
+{
+"n": "Venezuela",
+"s": 57.692
+},
+{
+"n": "Iran",
+"s": 56.604,
+"a": [
+"Persia"
+]
+},
+{
+"n": "Libanon",
+"s": 55.556,
+"a": [
+"Lebanon"
+]
+},
+{
+"n": "Palestiina",
+"s": 54.545,
+"a": [
+"Palestine"
+]
+},
+{
+"n": "Tunisia",
+"s": 53.571
+},
+{
+"n": "Etiopia",
+"s": 52.632,
+"a": [
+"Ethiopia"
+]
+},
+{
+"n": "Kongo",
+"s": 51.724,
+"a": [
+"Congo"
+]
+},
+{
+"n": "Ukraina",
+"s": 50.847,
+"a": [
+"Ukraine"
+]
+},
+{
+"n": "Armenia",
+"s": 50.0
+},
+{
+"n": "Luxemburg",
+"s": 49.18,
+"a": [
+"Luxembourg"
+]
+},
+{
+"n": "Monaco",
+"s": 48.387
+},
+{
+"n": "Indonesia",
+"s": 47.619
+},
+{
+"n": "Panama",
+"s": 46.875
+},
+{
+"n": "Bahama",
+"s": 46.154,
+"a": [
+"Bahamas"
+]
+},
+{
+"n": "Puerto Rico",
+"s": 45.455
+},
+{
+"n": "Madagaskar",
+"s": 44.776,
+"a": [
+"Madagascar"
+]
+},
+{
+"n": "Barbados",
+"s": 44.118
+},
+{
+"n": "Senegal",
+"s": 43.478
+},
+{
+"n": "Mali",
+"s": 42.857
+},
+{
+"n": "Bangladesh",
+"s": 42.254
+},
+{
+"n": "Kazakstan",
+"s": 41.667,
+"a": [
+"Kazakhstan"
+]
+},
+{
+"n": "Tahiti",
+"s": 41.096
+},
+{
+"n": "Afganistan",
+"s": 40.541,
+"a": [
+"Afghanistan"
+]
+},
+{
+"n": "Ghana",
+"s": 40.0
+},
+{
+"n": "Angola",
+"s": 39.474
+},
+{
+"n": "Mosambik",
+"s": 38.961,
+"a": [
+"Mozambique"
+]
+},
+{
+"n": "Romania",
+"s": 38.462
+},
+{
+"n": "Kroatia",
+"s": 37.975,
+"a": [
+"Croatia"
+]
+},
+{
+"n": "Kypros",
+"s": 37.5,
+"a": [
+"Cyprus"
+]
+},
+{
+"n": "Ecuador",
+"s": 37.037
+},
+{
+"n": "Bolivia",
+"s": 36.585
+},
+{
+"n": "Uruguay",
+"s": 36.145
+},
+{
+"n": "Guatemala",
+"s": 35.714
+},
+{
+"n": "Trinidad",
+"s": 35.294
+},
+{
+"n": "Uusi-Seelanti",
+"s": 34.884,
+"a": [
+"New Zealand"
+]
+},
+{
+"n": "Kenia",
+"s": 34.483,
+"a": [
+"Kenya"
+]
+},
+{
+"n": "Nigeria",
+"s": 34.091
+},
+{
+"n": "Zimbabwe",
+"s": 33.708
+},
+{
+"n": "Bulgaria",
+"s": 33.333
+},
+{
+"n": "Serbia",
+"s": 32.967
+},
+{
+"n": "Liettua",
+"s": 32.609,
+"a": [
+"Lithuania"
+]
+},
+{
+"n": "Neuvostoliitto",
+"s": 32.258,
+"a": [
+"Soviet Union",
+"USSR"
+]
+},
+{
+"n": "Nepal",
+"s": 31.915
+},
+{
+"n": "Filippiinit",
+"s": 31.579,
+"a": [
+"Philippines"
+]
+},
+{
+"n": "El Salvador",
+"s": 31.25
+},
+{
+"n": "Liberia",
+"s": 30.928
+},
+{
+"n": "Pakistan",
+"s": 30.612
+}
+],
+"paikat-nainen": [
+{
+"n": "Maria",
+"s": 1000.0
+},
+{
+"n": "Jolene",
+"s": 750.0
+},
+{
+"n": "Anna",
+"s": 600.0
+},
+{
+"n": "Annie",
+"s": 500.0
+},
+{
+"n": "Billie Jean",
+"s": 428.571
+},
+{
+"n": "Sandra",
+"s": 375.0
+},
+{
+"n": "Roxanne",
+"s": 333.333
+},
+{
+"n": "Angie",
+"s": 300.0
+},
+{
+"n": "Michelle",
+"s": 272.727
+},
+{
+"n": "Lucy",
+"s": 250.0
+},
+{
+"n": "Mary",
+"s": 230.769
+},
+{
+"n": "Laila",
+"s": 214.286,
+"a": [
+"Layla"
+]
+},
+{
+"n": "Delilah",
+"s": 200.0
+},
+{
+"n": "Rosanna",
+"s": 187.5
+},
+{
+"n": "Gloria",
+"s": 176.471
+},
+{
+"n": "Diana",
+"s": 166.667
+},
+{
+"n": "Valerie",
+"s": 157.895
+},
+{
+"n": "Caroline",
+"s": 150.0,
+"a": [
+"Carolina"
+]
+},
+{
+"n": "Susan",
+"s": 142.857,
+"a": [
+"Susanna",
+"Susie"
+]
+},
+{
+"n": "Barbara",
+"s": 136.364,
+"a": [
+"Barbra"
+]
+},
+{
+"n": "Carrie",
+"s": 130.435
+},
+{
+"n": "Sara",
+"s": 125.0,
+"a": [
+"Sarah"
+]
+},
+{
+"n": "Eloise",
+"s": 120.0
+},
+{
+"n": "Elizabeth",
+"s": 115.385,
+"a": [
+"Elisabet"
+]
+},
+{
+"n": "Ruby",
+"s": 111.111
+},
+{
+"n": "Lola",
+"s": 107.143
+},
+{
+"n": "Nikita",
+"s": 103.448
+},
+{
+"n": "Laura",
+"s": 100.0
+},
+{
+"n": "Julia",
+"s": 96.774
+},
+{
+"n": "Juliet",
+"s": 93.75
+},
+{
+"n": "Jenny",
+"s": 90.909,
+"a": [
+"Jennifer"
+]
+},
+{
+"n": "Jessica",
+"s": 88.235,
+"a": [
+"Jessie"
+]
+},
+{
+"n": "Linda",
+"s": 85.714
+},
+{
+"n": "Lisa",
+"s": 83.333
+},
+{
+"n": "Liisa",
+"s": 81.081
+},
+{
+"n": "Marleena",
+"s": 78.947
+},
+{
+"n": "Kaisa",
+"s": 76.923
+},
+{
+"n": "Anne",
+"s": 75.0
+},
+{
+"n": "Sofia",
+"s": 73.171,
+"a": [
+"Sophie",
+"Sofie"
+]
+},
+{
+"n": "Emma",
+"s": 71.429
+},
+{
+"n": "Mari",
+"s": 69.767
+},
+{
+"n": "Jane",
+"s": 68.182
+},
+{
+"n": "Eeva",
+"s": 66.667,
+"a": [
+"Eve",
+"Eva"
+]
+},
+{
+"n": "Elsa",
+"s": 65.217
+},
+{
+"n": "Mia",
+"s": 63.83
+},
+{
+"n": "Candy",
+"s": 62.5
+},
+{
+"n": "Donna",
+"s": 61.224
+},
+{
+"n": "Lilli",
+"s": 60.0,
+"a": [
+"Lily"
+]
+},
+{
+"n": "Marianne",
+"s": 58.824,
+"a": [
+"Mary Jane"
+]
+},
+{
+"n": "Sally",
+"s": 57.692
+},
+{
+"n": "April",
+"s": 56.604
+},
+{
+"n": "Bella",
+"s": 55.556
+},
+{
+"n": "Rosie",
+"s": 54.545,
+"a": [
+"Rose",
+"Rosa",
+"Rosita"
+]
+},
+{
+"n": "Grace",
+"s": 53.571
+},
+{
+"n": "Satu",
+"s": 52.632
+},
+{
+"n": "Alice",
+"s": 51.724,
+"a": [
+"Alisa"
+]
+},
+{
+"n": "Kristiina",
+"s": 50.847,
+"a": [
+"Christine",
+"Christina",
+"Kristina"
+]
+},
+{
+"n": "Aino",
+"s": 50.0
+},
+{
+"n": "Jean",
+"s": 49.18
+},
+{
+"n": "Päivi",
+"s": 48.387
+},
+{
+"n": "Stella",
+"s": 47.619
+},
+{
+"n": "Riitta",
+"s": 46.875
+},
+{
+"n": "Louise",
+"s": 46.154,
+"a": [
+"Lulu"
+]
+},
+{
+"n": "Maggie",
+"s": 45.455,
+"a": [
+"Margaret"
+]
+},
+{
+"n": "Holly",
+"s": 44.776
+},
+{
+"n": "Bonnie",
+"s": 44.118
+},
+{
+"n": "Judy",
+"s": 43.478,
+"a": [
+"Judith"
+]
+},
+{
+"n": "Jenni",
+"s": 42.857
+},
+{
+"n": "Penelope",
+"s": 42.254,
+"a": [
+"Penny"
+]
+},
+{
+"n": "Katrina",
+"s": 41.667,
+"a": [
+"Katharina",
+"Catherine",
+"Katariina"
+]
+},
+{
+"n": "June",
+"s": 41.096
+},
+{
+"n": "Tiina",
+"s": 40.541
+},
+{
+"n": "Nina",
+"s": 40.0
+},
+{
+"n": "Helena",
+"s": 39.474,
+"a": [
+"Helen"
+]
+},
+{
+"n": "Beth",
+"s": 38.961
+},
+{
+"n": "Molly",
+"s": 38.462
+},
+{
+"n": "May",
+"s": 37.975
+},
+{
+"n": "Leena",
+"s": 37.5
+},
+{
+"n": "Natalie",
+"s": 37.037,
+"a": [
+"Natalia",
+"Natasha"
+]
+},
+{
+"n": "Virginia",
+"s": 36.585
+},
+{
+"n": "Peggy",
+"s": 36.145
+},
+{
+"n": "Helmi",
+"s": 35.714
+},
+{
+"n": "Claire",
+"s": 35.294,
+"a": [
+"Clara"
+]
+},
+{
+"n": "Ivy",
+"s": 34.884
+},
+{
+"n": "Misty",
+"s": 34.483
+},
+{
+"n": "Carmen",
+"s": 34.091
+},
+{
+"n": "Marja",
+"s": 33.708,
+"a": [
+"Marjaana"
+]
+},
+{
+"n": "Sheila",
+"s": 33.333
+},
+{
+"n": "Jackie",
+"s": 32.967
+},
+{
+"n": "Johanna",
+"s": 32.609,
+"a": [
+"Joanna",
+"Joanne"
+]
+},
+{
+"n": "Daisy",
+"s": 32.258
+},
+{
+"n": "Janet",
+"s": 31.915,
+"a": [
+"Janis"
+]
+},
+{
+"n": "Kelly",
+"s": 31.579
+},
+{
+"n": "Kim",
+"s": 31.25
+},
+{
+"n": "Aurora",
+"s": 30.928
+},
+{
+"n": "Rosemary",
+"s": 30.612
+},
+{
+"n": "Emilia",
+"s": 30.303,
+"a": [
+"Emily"
+]
+},
+{
+"n": "Mona Lisa",
+"s": 30.0
+},
+{
+"n": "Monica",
+"s": 29.703,
+"a": [
+"Monika"
+]
+},
+{
+"n": "Mirja",
+"s": 29.412
+},
+{
+"n": "Isabella",
+"s": 29.126,
+"a": [
+"Isabel",
+"Isobel"
+]
+},
+{
+"n": "Minna",
+"s": 28.846
+},
+{
+"n": "Nancy",
+"s": 28.571
+},
+{
+"n": "Rita",
+"s": 28.302
+},
+{
+"n": "Kate",
+"s": 28.037,
+"a": [
+"Katie",
+"Katy"
+]
+},
+{
+"n": "Amy",
+"s": 27.778
+},
+{
+"n": "Dolly",
+"s": 27.523
+},
+{
+"n": "Magdalena",
+"s": 27.273,
+"a": [
+"Magdalene"
+]
+},
+{
+"n": "Mathilda",
+"s": 27.027,
+"a": [
+"Matilda"
+]
+},
+{
+"n": "Sylvia",
+"s": 26.786
+},
+{
+"n": "Teresa",
+"s": 26.549,
+"a": [
+"Theresa"
+]
+},
+{
+"n": "Victoria",
+"s": 26.316
+},
+{
+"n": "Rebecca",
+"s": 26.087,
+"a": [
+"Rebekka"
+]
+},
+{
+"n": "Hanna",
+"s": 25.862,
+"a": [
+"Hannah"
+]
+},
+{
+"n": "Jaana",
+"s": 25.641
+},
+{
+"n": "Cecilia",
+"s": 25.424,
+"a": [
+"Cecelia"
+]
+},
+{
+"n": "Polly",
+"s": 25.21
+},
+{
+"n": "Pamela",
+"s": 25.0,
+"a": [
+"Pam"
+]
+},
+{
+"n": "Sharon",
+"s": 24.793
+},
+{
+"n": "Veera",
+"s": 24.59,
+"a": [
+"Vera"
+]
+},
+{
+"n": "Veronica",
+"s": 24.39,
+"a": [
+"Veronika"
+]
+},
+{
+"n": "Cindy",
+"s": 24.194,
+"a": [
+"Cynthia"
+]
+},
+{
+"n": "Grazia",
+"s": 24.0
+},
+{
+"n": "Irene",
+"s": 23.81
+},
+{
+"n": "Leila",
+"s": 23.622
+},
+{
+"n": "Heather",
+"s": 23.438
+},
+{
+"n": "Lucille",
+"s": 23.256
+},
+{
+"n": "Samantha",
+"s": 23.077
+},
+{
+"n": "Eleanor",
+"s": 22.901
+},
+{
+"n": "Iris",
+"s": 22.727
+},
+{
+"n": "Josephine",
+"s": 22.556,
+"a": [
+"Josie"
+]
+},
+{
+"n": "Nicole",
+"s": 22.388,
+"a": [
+"Nikki"
+]
+},
+{
+"n": "Ursula",
+"s": 22.222
+},
+{
+"n": "Elina",
+"s": 22.059
+},
+{
+"n": "Madeline",
+"s": 21.898,
+"a": [
+"Madeleine"
+]
+},
+{
+"n": "Martha",
+"s": 21.739
+},
+{
+"n": "Patricia",
+"s": 21.583
+},
+{
+"n": "Paula",
+"s": 21.429
+},
+{
+"n": "Zoe",
+"s": 21.277
+},
+{
+"n": "Amanda",
+"s": 21.127
+},
+{
+"n": "Annabel",
+"s": 20.979
+},
+{
+"n": "Elaine",
+"s": 20.833
+},
+{
+"n": "Sadie",
+"s": 20.69
+},
+{
+"n": "Cleo",
+"s": 20.548,
+"a": [
+"Cleopatra"
+]
+},
+{
+"n": "Joan",
+"s": 20.408
+},
+{
+"n": "Lady Jane",
+"s": 20.27
+},
+{
+"n": "Tarja",
+"s": 20.134
+},
+{
+"n": "Heidi",
+"s": 20.0
+},
+{
+"n": "Wendy",
+"s": 19.868
+},
+{
+"n": "Erika",
+"s": 19.737
+},
+{
+"n": "Fanny",
+"s": 19.608
+},
+{
+"n": "Karen",
+"s": 19.481,
+"a": [
+"Carin",
+"Karin"
+]
+},
+{
+"n": "Lena",
+"s": 19.355
+},
+{
+"n": "Dolores",
+"s": 19.231
+},
+{
+"n": "Sanna",
+"s": 19.108
+},
+{
+"n": "Pirjo",
+"s": 18.987
+},
+{
+"n": "Kerttu",
+"s": 18.868
+},
+{
+"n": "Brandy",
+"s": 18.75
+},
+{
+"n": "Dani",
+"s": 18.634,
+"a": [
+"Daniela"
+]
+},
+{
+"n": "Lorraine",
+"s": 18.519
+},
+{
+"n": "Norma",
+"s": 18.405
+},
+{
+"n": "Ramona",
+"s": 18.293
+},
+{
+"n": "Roberta",
+"s": 18.182
+},
+{
+"n": "Taina",
+"s": 18.072
+},
+{
+"n": "Mandy",
+"s": 17.964
+},
+{
+"n": "Suvi",
+"s": 17.857
+},
+{
+"n": "Sari",
+"s": 17.751
+},
+{
+"n": "Raija",
+"s": 17.647
+},
+{
+"n": "Venla",
+"s": 17.544
+},
+{
+"n": "Amelie",
+"s": 17.442,
+"a": [
+"Amelia"
+]
+},
+{
+"n": "Debora",
+"s": 17.341,
+"a": [
+"Debbie"
+]
+},
+{
+"n": "Dinah",
+"s": 17.241
+},
+{
+"n": "Edith",
+"s": 17.143
+},
+{
+"n": "Hazel",
+"s": 17.045
+},
+{
+"n": "Ophelia",
+"s": 16.949
+},
+{
+"n": "Siiri",
+"s": 16.854
+},
+{
+"n": "Ginger",
+"s": 16.76
+},
+{
+"n": "Stacy",
+"s": 16.667
+},
+{
+"n": "Iida",
+"s": 16.575
+},
+{
+"n": "Jonna",
+"s": 16.484
+},
+{
+"n": "Clementine",
+"s": 16.393
+},
+{
+"n": "Delia",
+"s": 16.304
+},
+{
+"n": "Gina",
+"s": 16.216
+},
+{
+"n": "Kiki",
+"s": 16.129
+},
+{
+"n": "Roxy",
+"s": 16.043
+},
+{
+"n": "Scarlett",
+"s": 15.957
+},
+{
+"n": "Kyllikki",
+"s": 15.873
+},
+{
+"n": "Irma",
+"s": 15.789
+},
+{
+"n": "Impi",
+"s": 15.707
+},
+{
+"n": "Lana",
+"s": 15.625
+},
+{
+"n": "Lydia",
+"s": 15.544
+},
+{
+"n": "Olivia",
+"s": 15.464
+},
+{
+"n": "Rachel",
+"s": 15.385
+},
+{
+"n": "Renee",
+"s": 15.306
+},
+{
+"n": "Ronda",
+"s": 15.228,
+"a": [
+"Rhonda"
+]
+},
+{
+"n": "Shirley",
+"s": 15.152
+},
+{
+"n": "Kirsi",
+"s": 15.075
+},
+{
+"n": "Ritva",
+"s": 15.0
+},
+{
+"n": "Vanessa",
+"s": 14.925
+},
+{
+"n": "Angela",
+"s": 14.851
+},
+{
+"n": "Audrey",
+"s": 14.778
+},
+{
+"n": "Dana",
+"s": 14.706
+},
+{
+"n": "Dorothy",
+"s": 14.634
+},
+{
+"n": "Eileen",
+"s": 14.563
+},
+{
+"n": "Frida",
+"s": 14.493
+},
+{
+"n": "Lara",
+"s": 14.423
+},
+{
+"n": "Leslie",
+"s": 14.354
+},
+{
+"n": "Mildred",
+"s": 14.286
+},
+{
+"n": "Minnie",
+"s": 14.218
+},
+{
+"n": "Nadia",
+"s": 14.151
+},
+{
+"n": "Selma",
+"s": 14.085
+},
+{
+"n": "Tammy",
+"s": 14.019
+},
+{
+"n": "Esther",
+"s": 13.953
+},
+{
+"n": "Denise",
+"s": 13.889
+},
+{
+"n": "Lorelei",
+"s": 13.825
+},
+{
+"n": "Melissa",
+"s": 13.761
+},
+{
+"n": "Niina",
+"s": 13.699
+},
+{
+"n": "Rhiannon",
+"s": 13.636
+},
+{
+"n": "Merja",
+"s": 13.575
+},
+{
+"n": "Felicia",
+"s": 13.514
+},
+{
+"n": "Maxine",
+"s": 13.453
+},
+{
+"n": "Winnie",
+"s": 13.393
+},
+{
+"n": "Yolanda",
+"s": 13.333
+},
+{
+"n": "Ariana",
+"s": 13.274
+},
+{
+"n": "Elvira",
+"s": 13.216
+},
+{
+"n": "Ingrid",
+"s": 13.158
+},
+{
+"n": "Sirpa",
+"s": 13.1
+}
+],
+"paikat-mies": [
+{
+"n": "John",
+"s": 1000.0,
+"a": [
+"Johnny"
+]
+},
+{
+"n": "Ben",
+"s": 750.0,
+"a": [
+"Benny"
+]
+},
+{
+"n": "Jude",
+"s": 600.0
+},
+{
+"n": "Daniel",
+"s": 500.0,
+"a": [
+"Danny"
+]
+},
+{
+"n": "David",
+"s": 428.571,
+"a": [
+"Dave"
+]
+},
+{
+"n": "Michael",
+"s": 375.0,
+"a": [
+"Mikael",
+"Mike"
+]
+},
+{
+"n": "Jack",
+"s": 333.333
+},
+{
+"n": "Billy",
+"s": 300.0,
+"a": [
+"Bill",
+"Billie"
+]
+},
+{
+"n": "Bobby",
+"s": 272.727,
+"a": [
+"Bob"
+]
+},
+{
+"n": "Jimmy",
+"s": 250.0,
+"a": [
+"Jim",
+"James"
+]
+},
+{
+"n": "Joe",
+"s": 230.769,
+"a": [
+"Joey",
+"Joseph"
+]
+},
+{
+"n": "George",
+"s": 214.286,
+"a": [
+"Georg",
+"Yrjö"
+]
+},
+{
+"n": "Frank",
+"s": 200.0,
+"a": [
+"Frankie"
+]
+},
+{
+"n": "Charlie",
+"s": 187.5,
+"a": [
+"Charles"
+]
+},
+{
+"n": "Tom",
+"s": 176.471,
+"a": [
+"Tommy",
+"Thomas"
+]
+},
+{
+"n": "Peter",
+"s": 166.667,
+"a": [
+"Pete",
+"Petteri"
+]
+},
+{
+"n": "Paul",
+"s": 157.895,
+"a": [
+"Pauli",
+"Paavo"
+]
+},
+{
+"n": "Sam",
+"s": 150.0,
+"a": [
+"Sammy",
+"Samuel"
+]
+},
+{
+"n": "Harry",
+"s": 142.857,
+"a": [
+"Henry",
+"Henrik"
+]
+},
+{
+"n": "Kalle",
+"s": 136.364,
+"a": [
+"Carl",
+"Karl"
+]
+},
+{
+"n": "Matti",
+"s": 130.435
+},
+{
+"n": "Jussi",
+"s": 125.0,
+"a": [
+"Juha"
+]
+},
+{
+"n": "Ville",
+"s": 120.0,
+"a": [
+"Willy"
+]
+},
+{
+"n": "Antti",
+"s": 115.385,
+"a": [
+"Andrew",
+"Andy"
+]
+},
+{
+"n": "Janne",
+"s": 111.111,
+"a": [
+"Jani"
+]
+},
+{
+"n": "Pertti",
+"s": 107.143,
+"a": [
+"Pera"
+]
+},
+{
+"n": "Teemu",
+"s": 103.448
+},
+{
+"n": "Timo",
+"s": 100.0
+},
+{
+"n": "Erkki",
+"s": 96.774,
+"a": [
+"Eric",
+"Erik"
+]
+},
+{
+"n": "Pentti",
+"s": 93.75
+},
+{
+"n": "Reijo",
+"s": 90.909,
+"a": [
+"Reiska"
+]
+},
+{
+"n": "Seppo",
+"s": 88.235
+},
+{
+"n": "Kari",
+"s": 85.714
+},
+{
+"n": "Markku",
+"s": 83.333,
+"a": [
+"Mark",
+"Marko"
+]
+},
+{
+"n": "Simo",
+"s": 81.081,
+"a": [
+"Simon"
+]
+},
+{
+"n": "Jake",
+"s": 78.947,
+"a": [
+"Jacob",
+"Jaakko"
+]
+},
+{
+"n": "Alex",
+"s": 76.923,
+"a": [
+"Alexander",
+"Aleksi"
+]
+},
+{
+"n": "Arthur",
+"s": 75.0,
+"a": [
+"Artturi"
+]
+},
+{
+"n": "Oliver",
+"s": 73.171,
+"a": [
+"Olli"
+]
+},
+{
+"n": "Leo",
+"s": 71.429,
+"a": [
+"Leevi"
+]
+},
+{
+"n": "Robert",
+"s": 69.767,
+"a": [
+"Robbie",
+"Rob",
+"Roberto"
+]
+},
+{
+"n": "Toivo",
+"s": 68.182
+},
+{
+"n": "Lee",
+"s": 66.667
+},
+{
+"n": "Dan",
+"s": 65.217
+},
+{
+"n": "Ted",
+"s": 63.83,
+"a": [
+"Teddy",
+"Theo"
+]
+},
+{
+"n": "Elvis",
+"s": 62.5
+},
+{
+"n": "Eddie",
+"s": 61.224,
+"a": [
+"Ed",
+"Edward",
+"Edvard"
+]
+},
+{
+"n": "Jonathan",
+"s": 60.0,
+"a": [
+"Joonatan"
+]
+},
+{
+"n": "Louie",
+"s": 58.824,
+"a": [
+"Louis",
+"Luigi"
+]
+},
+{
+"n": "Steve",
+"s": 57.692,
+"a": [
+"Steven",
+"Stephen"
+]
+},
+{
+"n": "Adam",
+"s": 56.604,
+"a": [
+"Aatami"
+]
+},
+{
+"n": "Martin",
+"s": 55.556,
+"a": [
+"Martti"
+]
+},
+{
+"n": "Richard",
+"s": 54.545,
+"a": [
+"Richie",
+"Rick",
+"Ricky",
+"Riku"
+]
+},
+{
+"n": "Antonio",
+"s": 53.571,
+"a": [
+"Anthony",
+"Tony"
+]
+},
+{
+"n": "Chris",
+"s": 52.632,
+"a": [
+"Christopher"
+]
+},
+{
+"n": "Romeo",
+"s": 51.724
+},
+{
+"n": "Roger",
+"s": 50.847
+},
+{
+"n": "Freddie",
+"s": 50.0,
+"a": [
+"Fred",
+"Frederick",
+"Fredi"
+]
+},
+{
+"n": "Max",
+"s": 49.18
+},
+{
+"n": "Pedro",
+"s": 48.387
+},
+{
+"n": "Rudolf",
+"s": 47.619,
+"a": [
+"Rudi",
+"Rudolph"
+]
+},
+{
+"n": "Nicholas",
+"s": 46.875,
+"a": [
+"Nick",
+"Niklas"
+]
+},
+{
+"n": "Albert",
+"s": 46.154
+},
+{
+"n": "Larry",
+"s": 45.455,
+"a": [
+"Lawrence"
+]
+},
+{
+"n": "Dick",
+"s": 44.776
+},
+{
+"n": "Victor",
+"s": 44.118,
+"a": [
+"Viktor"
+]
+},
+{
+"n": "Gerry",
+"s": 43.478,
+"a": [
+"Gerald"
+]
+},
+{
+"n": "Otto",
+"s": 42.857
+},
+{
+"n": "Stan",
+"s": 42.254,
+"a": [
+"Stanley"
+]
+},
+{
+"n": "Ronnie",
+"s": 41.667,
+"a": [
+"Ronald"
+]
+},
+{
+"n": "Tim",
+"s": 41.096,
+"a": [
+"Timothy"
+]
+},
+{
+"n": "Lauri",
+"s": 40.541
+},
+{
+"n": "Dean",
+"s": 40.0
+},
+{
+"n": "Jose",
+"s": 39.474,
+"a": [
+"José",
+"Josè"
+]
+},
+{
+"n": "Pat",
+"s": 38.961,
+"a": [
+"Patrick"
+]
+},
+{
+"n": "Hans",
+"s": 38.462
+},
+{
+"n": "Juan",
+"s": 37.975
+},
+{
+"n": "Lenny",
+"s": 37.5,
+"a": [
+"Leonard"
+]
+},
+{
+"n": "Gabriel",
+"s": 37.037
+},
+{
+"n": "Jason",
+"s": 36.585
+},
+{
+"n": "Moses",
+"s": 36.145,
+"a": [
+"Mooses"
+]
+},
+{
+"n": "Pablo",
+"s": 35.714
+},
+{
+"n": "Sid",
+"s": 35.294,
+"a": [
+"Sidney"
+]
+},
+{
+"n": "Jari",
+"s": 34.884
+},
+{
+"n": "Vincent",
+"s": 34.483
+},
+{
+"n": "Brian",
+"s": 34.091,
+"a": [
+"Bryan"
+]
+},
+{
+"n": "Dylan",
+"s": 33.708
+},
+{
+"n": "Kevin",
+"s": 33.333
+},
+{
+"n": "Noah",
+"s": 32.967,
+"a": [
+"Nooa"
+]
+},
+{
+"n": "Ray",
+"s": 32.609,
+"a": [
+"Raymond"
+]
+},
+{
+"n": "Sebastian",
+"s": 32.258
+},
+{
+"n": "Wayne",
+"s": 31.915
+},
+{
+"n": "Earl",
+"s": 31.579
+},
+{
+"n": "Kenneth",
+"s": 31.25,
+"a": [
+"Kenny"
+]
+},
+{
+"n": "Lucas",
+"s": 30.928,
+"a": [
+"Luke",
+"Luukas"
+]
+},
+{
+"n": "Nathan",
+"s": 30.612
+},
+{
+"n": "Oscar",
+"s": 30.303,
+"a": [
+"Oskari",
+"Oskar"
+]
+},
+{
+"n": "Roy",
+"s": 30.0
+},
+{
+"n": "Diego",
+"s": 29.703
+},
+{
+"n": "Jukka",
+"s": 29.412
+},
+{
+"n": "Alan",
+"s": 29.126,
+"a": [
+"Allan"
+]
+},
+{
+"n": "Alfie",
+"s": 28.846,
+"a": [
+"Alfred"
+]
+},
+{
+"n": "Barry",
+"s": 28.571
+},
+{
+"n": "Jeff",
+"s": 28.302,
+"a": [
+"Jeffrey"
+]
+},
+{
+"n": "Jeremy",
+"s": 28.037
+},
+{
+"n": "Ralph",
+"s": 27.778
+},
+{
+"n": "Walter",
+"s": 27.523,
+"a": [
+"Wally"
+]
+},
+{
+"n": "Niilo",
+"s": 27.273
+},
+{
+"n": "Abraham",
+"s": 27.027
+},
+{
+"n": "Caesar",
+"s": 26.786,
+"a": [
+"Julius"
+]
+},
+{
+"n": "Hector",
+"s": 26.549
+},
+{
+"n": "Ivan",
+"s": 26.316,
+"a": [
+"Iivana",
+"Iivari"
+]
+},
+{
+"n": "Jesse",
+"s": 26.087
+},
+{
+"n": "Phil",
+"s": 25.862,
+"a": [
+"Philip"
+]
+},
+{
+"n": "Terry",
+"s": 25.641
+},
+{
+"n": "Valentino",
+"s": 25.424,
+"a": [
+"Valentine"
+]
+},
+{
+"n": "Fernando",
+"s": 25.21
+},
+{
+"n": "Aaron",
+"s": 25.0
+},
+{
+"n": "Bruce",
+"s": 24.793
+},
+{
+"n": "Don",
+"s": 24.59,
+"a": [
+"Donald"
+]
+},
+{
+"n": "Stuart",
+"s": 24.39
+},
+{
+"n": "Arvo",
+"s": 24.194
+},
+{
+"n": "Esko",
+"s": 24.0
+},
+{
+"n": "Hannu",
+"s": 23.81
+},
+{
+"n": "Pasi",
+"s": 23.622
+},
+{
+"n": "Sakari",
+"s": 23.438
+},
+{
+"n": "Conrad",
+"s": 23.256
+},
+{
+"n": "Dennis",
+"s": 23.077
+},
+{
+"n": "Doug",
+"s": 22.901,
+"a": [
+"Douglas"
+]
+},
+{
+"n": "Mario",
+"s": 22.727
+},
+{
+"n": "Maurice",
+"s": 22.556
+},
+{
+"n": "Miguel",
+"s": 22.388
+},
+{
+"n": "Amadeus",
+"s": 22.222
+},
+{
+"n": "Ismo",
+"s": 22.059
+},
+{
+"n": "Urho",
+"s": 21.898
+},
+{
+"n": "Calvin",
+"s": 21.739
+},
+{
+"n": "Gary",
+"s": 21.583
+},
+{
+"n": "Gordon",
+"s": 21.429
+},
+{
+"n": "Harold",
+"s": 21.277
+},
+{
+"n": "Keith",
+"s": 21.127
+},
+{
+"n": "Luther",
+"s": 20.979
+},
+{
+"n": "Manuel",
+"s": 20.833
+},
+{
+"n": "Norman",
+"s": 20.69
+},
+{
+"n": "Vladimir",
+"s": 20.548
+},
+{
+"n": "Arnold",
+"s": 20.408
+},
+{
+"n": "Bart",
+"s": 20.27
+},
+{
+"n": "Elijah",
+"s": 20.134
+},
+{
+"n": "Howard",
+"s": 20.0
+},
+{
+"n": "Hugo",
+"s": 19.868,
+"a": [
+"Hugh"
+]
+},
+{
+"n": "Isaac",
+"s": 19.737
+},
+{
+"n": "Julian",
+"s": 19.608
+},
+{
+"n": "Lester",
+"s": 19.481
+},
+{
+"n": "Reuben",
+"s": 19.355,
+"a": [
+"Ruben"
+]
+},
+{
+"n": "Tyrone",
+"s": 19.231
+},
+{
+"n": "Carlos",
+"s": 19.108
+},
+{
+"n": "Aimo",
+"s": 18.987
+},
+{
+"n": "Kimmo",
+"s": 18.868
+},
+{
+"n": "Angus",
+"s": 18.75
+},
+{
+"n": "Colin",
+"s": 18.634
+},
+{
+"n": "Craig",
+"s": 18.519
+},
+{
+"n": "Ernie",
+"s": 18.405,
+"a": [
+"Ernest"
+]
+},
+{
+"n": "Felix",
+"s": 18.293
+},
+{
+"n": "Gilbert",
+"s": 18.182
+},
+{
+"n": "Gus",
+"s": 18.072
+},
+{
+"n": "Herbie",
+"s": 17.964,
+"a": [
+"Herbert"
+]
+},
+{
+"n": "Kurt",
+"s": 17.857
+},
+{
+"n": "Morris",
+"s": 17.751
+},
+{
+"n": "Rufus",
+"s": 17.647
+},
+{
+"n": "Toby",
+"s": 17.544
+},
+{
+"n": "Figaro",
+"s": 17.442
+},
+{
+"n": "Ilkka",
+"s": 17.341
+}
+],
+"paikat-elain": [
+{
+"n": "Koira",
+"s": 1000.0,
+"a": [
+"Dog"
+]
+},
+{
+"n": "Kissa",
+"s": 750.0,
+"a": [
+"Cat"
+]
+},
+{
+"n": "Leijona",
+"s": 600.0,
+"a": [
+"Lion"
+]
+},
+{
+"n": "Tiikeri",
+"s": 500.0,
+"a": [
+"Tiger"
+]
+},
+{
+"n": "Hevonen",
+"s": 428.571,
+"a": [
+"Horse"
+]
+},
+{
+"n": "Susi",
+"s": 375.0,
+"a": [
+"Wolf"
+]
+},
+{
+"n": "Karhu",
+"s": 333.333,
+"a": [
+"Bear"
+]
+},
+{
+"n": "Lintu",
+"s": 300.0,
+"a": [
+"Bird"
+]
+},
+{
+"n": "Lammas",
+"s": 272.727,
+"a": [
+"Sheep"
+]
+},
+{
+"n": "Lehmä",
+"s": 250.0,
+"a": [
+"Cow"
+]
+},
+{
+"n": "Sika",
+"s": 230.769,
+"a": [
+"Pig"
+]
+},
+{
+"n": "Käärme",
+"s": 214.286,
+"a": [
+"Snake"
+]
+},
+{
+"n": "Kala",
+"s": 200.0,
+"a": [
+"Fish"
+]
+},
+{
+"n": "Perhonen",
+"s": 187.5,
+"a": [
+"Butterfly"
+]
+},
+{
+"n": "Kotka",
+"s": 176.471,
+"a": [
+"Eagle"
+]
+},
+{
+"n": "Joutsen",
+"s": 166.667,
+"a": [
+"Swan"
+]
+},
+{
+"n": "Kettu",
+"s": 157.895,
+"a": [
+"Fox"
+]
+},
+{
+"n": "Jänis",
+"s": 150.0,
+"a": [
+"Rabbit",
+"Pupu"
+]
+},
+{
+"n": "Hiiri",
+"s": 142.857,
+"a": [
+"Mouse"
+]
+},
+{
+"n": "Apina",
+"s": 136.364,
+"a": [
+"Monkey"
+]
+},
+{
+"n": "Sammakko",
+"s": 130.435,
+"a": [
+"Frog"
+]
+},
+{
+"n": "Norsu",
+"s": 125.0,
+"a": [
+"Elephant"
+]
+},
+{
+"n": "Krokotiili",
+"s": 120.0,
+"a": [
+"Crocodile",
+"Alligator"
+]
+},
+{
+"n": "Delfiini",
+"s": 115.385,
+"a": [
+"Dolphin"
+]
+},
+{
+"n": "Valas",
+"s": 111.111,
+"a": [
+"Whale"
+]
+},
+{
+"n": "Hai",
+"s": 107.143,
+"a": [
+"Shark"
+]
+},
+{
+"n": "Kyyhky",
+"s": 103.448,
+"a": [
+"Dove",
+"Kyyhkynen"
+]
+},
+{
+"n": "Varis",
+"s": 100.0,
+"a": [
+"Crow"
+]
+},
+{
+"n": "Korppi",
+"s": 96.774,
+"a": [
+"Raven"
+]
+},
+{
+"n": "Pöllö",
+"s": 93.75,
+"a": [
+"Owl"
+]
+},
+{
+"n": "Haukka",
+"s": 90.909,
+"a": [
+"Hawk"
+]
+},
+{
+"n": "Pääsky",
+"s": 88.235,
+"a": [
+"Swallow"
+]
+},
+{
+"n": "Satakieli",
+"s": 85.714,
+"a": [
+"Nightingale"
+]
+},
+{
+"n": "Käki",
+"s": 83.333,
+"a": [
+"Cuckoo"
+]
+},
+{
+"n": "Kiuru",
+"s": 81.081,
+"a": [
+"Lark"
+]
+},
+{
+"n": "Peippo",
+"s": 78.947
+},
+{
+"n": "Varpunen",
+"s": 76.923,
+"a": [
+"Sparrow"
+]
+},
+{
+"n": "Tikka",
+"s": 75.0,
+"a": [
+"Woodpecker"
+]
+},
+{
+"n": "Lokki",
+"s": 73.171,
+"a": [
+"Seagull"
+]
+},
+{
+"n": "Kurki",
+"s": 71.429,
+"a": [
+"Crane"
+]
+},
+{
+"n": "Mehiläinen",
+"s": 69.767,
+"a": [
+"Bee"
+]
+},
+{
+"n": "Kana",
+"s": 68.182,
+"a": [
+"Chicken"
+]
+},
+{
+"n": "Lohikäärme",
+"s": 66.667,
+"a": [
+"Dragon"
+]
+},
+{
+"n": "Härkä",
+"s": 65.217,
+"a": [
+"Bull",
+"Ox"
+]
+},
+{
+"n": "Rotta",
+"s": 63.83,
+"a": [
+"Rat"
+]
+},
+{
+"n": "Hämähäkki",
+"s": 62.5,
+"a": [
+"Spider"
+]
+},
+{
+"n": "Pukki",
+"s": 61.224,
+"a": [
+"Goat",
+"Vuohi"
+]
+},
+{
+"n": "Ankka",
+"s": 60.0,
+"a": [
+"Duck"
+]
+},
+{
+"n": "Lepakko",
+"s": 58.824,
+"a": [
+"Bat"
+]
+},
+{
+"n": "Dinosaurus",
+"s": 57.692,
+"a": [
+"Dinosaur"
+]
+},
+{
+"n": "Gorilla",
+"s": 56.604
+},
+{
+"n": "Fenix",
+"s": 55.556,
+"a": [
+"Phoenix"
+]
+},
+{
+"n": "Kukko",
+"s": 54.545,
+"a": [
+"Rooster"
+]
+},
+{
+"n": "Kilpikonna",
+"s": 53.571,
+"a": [
+"Turtle"
+]
+},
+{
+"n": "Poro",
+"s": 52.632,
+"a": [
+"Reindeer"
+]
+},
+{
+"n": "Aasi",
+"s": 51.724,
+"a": [
+"Donkey"
+]
+},
+{
+"n": "Sirkka",
+"s": 50.847,
+"a": [
+"Cricket"
+]
+},
+{
+"n": "Panda",
+"s": 50.0
+},
+{
+"n": "Pantteri",
+"s": 49.18,
+"a": [
+"Panther"
+]
+},
+{
+"n": "Toukka",
+"s": 48.387,
+"a": [
+"Caterpillar"
+]
+},
+{
+"n": "Orava",
+"s": 47.619,
+"a": [
+"Squirrel"
+]
+},
+{
+"n": "Muurahainen",
+"s": 46.875,
+"a": [
+"Ant"
+]
+},
+{
+"n": "Hanhi",
+"s": 46.154,
+"a": [
+"Goose"
+]
+},
+{
+"n": "Hirvi",
+"s": 45.455,
+"a": [
+"Moose"
+]
+},
+{
+"n": "Peura",
+"s": 44.776,
+"a": [
+"Deer"
+]
+},
+{
+"n": "Hylje",
+"s": 44.118,
+"a": [
+"Seal"
+]
+},
+{
+"n": "Lisko",
+"s": 43.478,
+"a": [
+"Lizard"
+]
+},
+{
+"n": "Kamelo",
+"s": 42.857,
+"a": [
+"Kameli",
+"Camel"
+]
+},
+{
+"n": "Hyttynen",
+"s": 42.254,
+"a": [
+"Mosquito"
+]
+},
+{
+"n": "Gepardi",
+"s": 41.667,
+"a": [
+"Cheetah"
+]
+},
+{
+"n": "Siili",
+"s": 41.096,
+"a": [
+"Hedgehog"
+]
+},
+{
+"n": "Yksisarvinen",
+"s": 40.541,
+"a": [
+"Unicorn"
+]
+},
+{
+"n": "Mustekala",
+"s": 40.0,
+"a": [
+"Octopus"
+]
+},
+{
+"n": "Gaselli",
+"s": 39.474,
+"a": [
+"Gazelle"
+]
+},
+{
+"n": "Seepra",
+"s": 38.961,
+"a": [
+"Zebra"
+]
+},
+{
+"n": "Majava",
+"s": 38.462,
+"a": [
+"Beaver"
+]
+},
+{
+"n": "Kärpänen",
+"s": 37.975,
+"a": [
+"Fly"
+]
+},
+{
+"n": "Kenguru",
+"s": 37.5,
+"a": [
+"Kangaroo"
+]
+},
+{
+"n": "Leopardi",
+"s": 37.037,
+"a": [
+"Leopard"
+]
+},
+{
+"n": "Leppäkerttu",
+"s": 36.585,
+"a": [
+"Ladybug"
+]
+},
+{
+"n": "Pingviini",
+"s": 36.145,
+"a": [
+"Penguin"
+]
+},
+{
+"n": "Flamingo",
+"s": 35.714
+},
+{
+"n": "Riikinkukko",
+"s": 35.294,
+"a": [
+"Peacock"
+]
+},
+{
+"n": "Kondori",
+"s": 34.884,
+"a": [
+"Condor"
+]
+},
+{
+"n": "Sarvikuono",
+"s": 34.483,
+"a": [
+"Rhino"
+]
+},
+{
+"n": "Skorpioni",
+"s": 34.091,
+"a": [
+"Scorpion"
+]
+},
+{
+"n": "Virtahepo",
+"s": 33.708,
+"a": [
+"Hippo"
+]
+},
+{
+"n": "Ahma",
+"s": 33.333,
+"a": [
+"Wolverine"
+]
+},
+{
+"n": "Rapu",
+"s": 32.967,
+"a": [
+"Crab"
+]
+},
+{
+"n": "Kirahvi",
+"s": 32.609,
+"a": [
+"Giraffe"
+]
+},
+{
+"n": "Puuma",
+"s": 32.258,
+"a": [
+"Puma",
+"Cougar"
+]
+},
+{
+"n": "Mursu",
+"s": 31.915,
+"a": [
+"Walrus"
+]
+},
+{
+"n": "Ampiainen",
+"s": 31.579,
+"a": [
+"Wasp"
+]
+},
+{
+"n": "Sudenkorento",
+"s": 31.25,
+"a": [
+"Dragonfly"
+]
+},
+{
+"n": "Kolibri",
+"s": 30.928,
+"a": [
+"Hummingbird"
+]
+},
+{
+"n": "Papukaija",
+"s": 30.612,
+"a": [
+"Parrot"
+]
+},
+{
+"n": "Albatrossi",
+"s": 30.303,
+"a": [
+"Albatross"
+]
+},
+{
+"n": "Ilves",
+"s": 30.0,
+"a": [
+"Lynx"
+]
+},
+{
+"n": "Saukko",
+"s": 29.703,
+"a": [
+"Otter"
+]
+},
+{
+"n": "Lohi",
+"s": 29.412,
+"a": [
+"Salmon"
+]
+},
+{
+"n": "Silakka",
+"s": 29.126,
+"a": [
+"Herring"
+]
+},
+{
+"n": "Laama",
+"s": 28.846,
+"a": [
+"Llama"
+]
+},
+{
+"n": "Kimalainen",
+"s": 28.571,
+"a": [
+"Bumblebee"
+]
+},
+{
+"n": "Hauki",
+"s": 28.302,
+"a": [
+"Pike"
+]
+},
+{
+"n": "Pelikaani",
+"s": 28.037,
+"a": [
+"Pelican"
+]
+},
+{
+"n": "Koppakuoriainen",
+"s": 27.778,
+"a": [
+"Beetle"
+]
+},
+{
+"n": "Koala",
+"s": 27.523
+},
+{
+"n": "Ahven",
+"s": 27.273,
+"a": [
+"Perch"
+]
+},
+{
+"n": "Pirana",
+"s": 27.027,
+"a": [
+"Piranha"
+]
+}
+],
+"paikat-vari": [
+{
+"n": "Sininen",
+"s": 1000.0,
+"a": [
+"Blue",
+"Sini"
+]
+},
+{
+"n": "Punainen",
+"s": 750.0,
+"a": [
+"Red",
+"Puna"
+]
+},
+{
+"n": "Musta",
+"s": 600.0,
+"a": [
+"Black"
+]
+},
+{
+"n": "Valkoinen",
+"s": 500.0,
+"a": [
+"White",
+"Valkea"
+]
+},
+{
+"n": "Keltainen",
+"s": 428.571,
+"a": [
+"Yellow",
+"Kelta"
+]
+},
+{
+"n": "Vihreä",
+"s": 375.0,
+"a": [
+"Green",
+"Vihree"
+]
+},
+{
+"n": "Pinkki",
+"s": 333.333,
+"a": [
+"Pink",
+"Vaaleanpunainen"
+]
+},
+{
+"n": "Kultainen",
+"s": 300.0,
+"a": [
+"Gold",
+"Kulta",
+"Kullanvärinen"
+]
+},
+{
+"n": "Hopea",
+"s": 272.727,
+"a": [
+"Silver",
+"Hopeinen"
+]
+},
+{
+"n": "Harmaa",
+"s": 250.0,
+"a": [
+"Grey",
+"Gray"
+]
+},
+{
+"n": "Ruskea",
+"s": 230.769,
+"a": [
+"Brown"
+]
+},
+{
+"n": "Oranssi",
+"s": 214.286,
+"a": [
+"Orange"
+]
+},
+{
+"n": "Violetti",
+"s": 200.0,
+"a": [
+"Purple",
+"Lila",
+"Liila"
+]
+},
+{
+"n": "Turkoosi",
+"s": 187.5,
+"a": [
+"Turquoise"
+]
+},
+{
+"n": "Beige",
+"s": 176.471,
+"a": [
+"Beesi"
+]
+},
+{
+"n": "Scarlet",
+"s": 166.667,
+"a": [
+"Helakanpunainen",
+"Tulipunainen"
+]
+},
+{
+"n": "Purppura",
+"s": 157.895,
+"a": [
+"Purple"
+]
+},
+{
+"n": "Indigo",
+"s": 150.0
+},
+{
+"n": "Magenta",
+"s": 142.857
+},
+{
+"n": "Syaani",
+"s": 136.364,
+"a": [
+"Cyan"
+]
+},
+{
+"n": "Lime",
+"s": 130.435
+},
+{
+"n": "Azur",
+"s": 125.0,
+"a": [
+"Azzurro",
+"Taivaansininen"
+]
+},
+{
+"n": "Bordeaux",
+"s": 120.0,
+"a": [
+"Viininpunainen"
+]
+},
+{
+"n": "Sateenkaari",
+"s": 115.385,
+"a": [
+"Rainbow",
+"Kirjava"
+]
+}
+],
+"paikat-ruoka": [
+{
+"n": "Sokeri",
+"s": 1000.0,
+"a": [
+"Sugar"
+]
+},
+{
+"n": "Kahvi",
+"s": 750.0,
+"a": [
+"Coffee"
+]
+},
+{
+"n": "Viini",
+"s": 600.0,
+"a": [
+"Wine"
+]
+},
+{
+"n": "Viina",
+"s": 500.0,
+"a": [
+"Booze",
+"Kossu",
+"Pontikka"
+]
+},
+{
+"n": "Olut",
+"s": 428.571,
+"a": [
+"Kalja",
+"Bisse",
+"Beer"
+]
+},
+{
+"n": "Maito",
+"s": 375.0,
+"a": [
+"Milk"
+]
+},
+{
+"n": "Mansikka",
+"s": 333.333,
+"a": [
+"Strawberry"
+]
+},
+{
+"n": "Banaani",
+"s": 300.0,
+"a": [
+"Banana"
+]
+},
+{
+"n": "Omena",
+"s": 272.727,
+"a": [
+"Apple"
+]
+},
+{
+"n": "Sitruuna",
+"s": 250.0,
+"a": [
+"Lemon"
+]
+},
+{
+"n": "Appelsiini",
+"s": 230.769,
+"a": [
+"Orange"
+]
+},
+{
+"n": "Kirsikka",
+"s": 214.286,
+"a": [
+"Cherry"
+]
+},
+{
+"n": "Persikka",
+"s": 200.0,
+"a": [
+"Peach"
+]
+},
+{
+"n": "Mango",
+"s": 187.5
+},
+{
+"n": "Ananas",
+"s": 176.471,
+"a": [
+"Pineapple"
+]
+},
+{
+"n": "Meloni",
+"s": 166.667,
+"a": [
+"Melon",
+"Vesimeloni"
+]
+},
+{
+"n": "Kookos",
+"s": 157.895,
+"a": [
+"Coconut"
+]
+},
+{
+"n": "Vadelma",
+"s": 150.0,
+"a": [
+"Raspberry"
+]
+},
+{
+"n": "Mustikka",
+"s": 142.857,
+"a": [
+"Blueberry"
+]
+},
+{
+"n": "Hilla",
+"s": 136.364,
+"a": [
+"Lakka",
+"Cloudberry"
+]
+},
+{
+"n": "Marja",
+"s": 130.435,
+"a": [
+"Berry"
+]
+},
+{
+"n": "Päärynä",
+"s": 125.0,
+"a": [
+"Pear"
+]
+},
+{
+"n": "Viinirypäle",
+"s": 120.0,
+"a": [
+"Grape",
+"Rypäle"
+]
+},
+{
+"n": "Suklaa",
+"s": 115.385,
+"a": [
+"Chocolate"
+]
+},
+{
+"n": "Jäätelö",
+"s": 111.111,
+"a": [
+"Ice cream",
+"Jätski"
+]
+},
+{
+"n": "Karkki",
+"s": 107.143,
+"a": [
+"Candy",
+"Nami",
+"Karamelli"
+]
+},
+{
+"n": "Hunaja",
+"s": 103.448,
+"a": [
+"Honey"
+]
+},
+{
+"n": "Kakku",
+"s": 100.0,
+"a": [
+"Cake"
+]
+},
+{
+"n": "Piirakka",
+"s": 96.774,
+"a": [
+"Pie"
+]
+},
+{
+"n": "Keksi",
+"s": 93.75,
+"a": [
+"Cookie"
+]
+},
+{
+"n": "Pulla",
+"s": 90.909,
+"a": [
+"Bun"
+]
+},
+{
+"n": "Leipä",
+"s": 88.235,
+"a": [
+"Bread"
+]
+},
+{
+"n": "Voi",
+"s": 85.714,
+"a": [
+"Butter"
+]
+},
+{
+"n": "Juusto",
+"s": 83.333,
+"a": [
+"Cheese"
+]
+},
+{
+"n": "Makkara",
+"s": 81.081,
+"a": [
+"Sausage"
+]
+},
+{
+"n": "Liha",
+"s": 78.947,
+"a": [
+"Meat"
+]
+},
+{
+"n": "Kana",
+"s": 76.923,
+"a": [
+"Chicken"
+]
+},
+{
+"n": "Muna",
+"s": 75.0,
+"a": [
+"Egg",
+"Kananmuna"
+]
+},
+{
+"n": "Kala",
+"s": 73.171,
+"a": [
+"Fish"
+]
+},
+{
+"n": "Peruna",
+"s": 71.429,
+"a": [
+"Potato",
+"Pottu"
+]
+},
+{
+"n": "Vesi",
+"s": 69.767,
+"a": [
+"Water"
+]
+},
+{
+"n": "Marmeladi",
+"s": 68.182,
+"a": [
+"Jam",
+"Hillo"
+]
+},
+{
+"n": "Viski",
+"s": 66.667,
+"a": [
+"Whisky",
+"Whiskey"
+]
+},
+{
+"n": "Samppanja",
+"s": 65.217,
+"a": [
+"Champagne",
+"Skumppa"
+]
+},
+{
+"n": "Suola",
+"s": 63.83,
+"a": [
+"Salt"
+]
+},
+{
+"n": "Tee",
+"s": 62.5,
+"a": [
+"Tea"
+]
+},
+{
+"n": "Limonadi",
+"s": 61.224,
+"a": [
+"Limsa",
+"Soda",
+"Cola"
+]
+},
+{
+"n": "Kerma",
+"s": 60.0,
+"a": [
+"Cream"
+]
+},
+{
+"n": "Drinkki",
+"s": 58.824,
+"a": [
+"Cocktail",
+"Margarita",
+"Martini"
+]
+},
+{
+"n": "Mehu",
+"s": 57.692,
+"a": [
+"Juice"
+]
+},
+{
+"n": "Keitto",
+"s": 56.604,
+"a": [
+"Soup"
+]
+},
+{
+"n": "Kaneli",
+"s": 55.556,
+"a": [
+"Cinnamon"
+]
+},
+{
+"n": "Pippuri",
+"s": 54.545,
+"a": [
+"Pepper"
+]
+},
+{
+"n": "Gin",
+"s": 53.571,
+"a": [
+"Gini"
+]
+},
+{
+"n": "Purkka",
+"s": 52.632,
+"a": [
+"Bubblegum"
+]
+},
+{
+"n": "Sieni",
+"s": 51.724,
+"a": [
+"Mushroom"
+]
+},
+{
+"n": "Rommi",
+"s": 50.847,
+"a": [
+"Rum"
+]
+},
+{
+"n": "Tequila",
+"s": 50.0,
+"a": [
+"Tekila"
+]
+},
+{
+"n": "Pähkinä",
+"s": 49.18,
+"a": [
+"Nut",
+"Peanut"
+]
+},
+{
+"n": "Popcorn",
+"s": 48.387,
+"a": [
+"Popkorn"
+]
+},
+{
+"n": "Pizza",
+"s": 47.619,
+"a": [
+"Pitsa"
+]
+},
+{
+"n": "Salsa",
+"s": 46.875
+},
+{
+"n": "Tikkari",
+"s": 46.154,
+"a": [
+"Lollipop"
+]
+},
+{
+"n": "Sipuli",
+"s": 45.455,
+"a": [
+"Onion"
+]
+},
+{
+"n": "Herne",
+"s": 44.776,
+"a": [
+"Pea"
+]
+},
+{
+"n": "Spagetti",
+"s": 44.118,
+"a": [
+"Spaghetti",
+"Pasta",
+"Makarooni"
+]
+},
+{
+"n": "Paahtoleipä",
+"s": 43.478,
+"a": [
+"Toast"
+]
+},
+{
+"n": "Hampurilainen",
+"s": 42.857,
+"a": [
+"Burger",
+"Hamburger"
+]
+},
+{
+"n": "Konjakki",
+"s": 42.254,
+"a": [
+"Cognac"
+]
+},
+{
+"n": "Tomaatti",
+"s": 41.667,
+"a": [
+"Tomato"
+]
+},
+{
+"n": "Kaakao",
+"s": 41.096,
+"a": [
+"Cocoa"
+]
+},
+{
+"n": "Vanilja",
+"s": 40.541,
+"a": [
+"Vanilla"
+]
+},
+{
+"n": "Kaali",
+"s": 40.0,
+"a": [
+"Cabbage"
+]
+},
+{
+"n": "Riisi",
+"s": 39.474,
+"a": [
+"Rice"
+]
+},
+{
+"n": "Kurkku",
+"s": 38.961,
+"a": [
+"Cucumber"
+]
+},
+{
+"n": "Puuro",
+"s": 38.462,
+"a": [
+"Porridge"
+]
+},
+{
+"n": "Sahti",
+"s": 37.975
+},
+{
+"n": "Lakritsi",
+"s": 37.5,
+"a": [
+"Liquorice"
+]
+},
+{
+"n": "Sinappi",
+"s": 37.037,
+"a": [
+"Mustard"
+]
+},
+{
+"n": "Sushi",
+"s": 36.585
+},
+{
+"n": "Porkkana",
+"s": 36.145,
+"a": [
+"Carrot"
+]
+},
+{
+"n": "Siideri",
+"s": 35.714,
+"a": [
+"Cider"
+]
+},
+{
+"n": "Booli",
+"s": 35.294,
+"a": [
+"Punch"
+]
+},
+{
+"n": "Lonkero",
+"s": 34.884,
+"a": [
+"Long drink"
+]
+},
+{
+"n": "Puding",
+"s": 34.483,
+"a": [
+"Vanukas"
+]
+}
+],
+"paikat-ammatti": [
+{
+"n": "Kuningas",
+"s": 1000.0,
+"a": [
+"King"
+]
+},
+{
+"n": "Kuningatar",
+"s": 750.0,
+"a": [
+"Queen"
+]
+},
+{
+"n": "Prinsessa",
+"s": 600.0,
+"a": [
+"Princess"
+]
+},
+{
+"n": "Prinssi",
+"s": 500.0,
+"a": [
+"Prince"
+]
+},
+{
+"n": "Merimies",
+"s": 428.571,
+"a": [
+"Sailor",
+"Merenkulkija"
+]
+},
+{
+"n": "Kapteeni",
+"s": 375.0,
+"a": [
+"Captain"
+]
+},
+{
+"n": "Poliisi",
+"s": 333.333,
+"a": [
+"Police",
+"Cop"
+]
+},
+{
+"n": "Lääkäri",
+"s": 300.0,
+"a": [
+"Doctor",
+"Tohtori"
+]
+},
+{
+"n": "Opettaja",
+"s": 272.727,
+"a": [
+"Teacher"
+]
+},
+{
+"n": "Sotilas",
+"s": 250.0,
+"a": [
+"Soldier"
+]
+},
+{
+"n": "Kuljettaja",
+"s": 230.769,
+"a": [
+"Driver",
+"Kuski"
+]
+},
+{
+"n": "Postimies",
+"s": 214.286,
+"a": [
+"Postman"
+]
+},
+{
+"n": "Palomies",
+"s": 200.0,
+"a": [
+"Fireman"
+]
+},
+{
+"n": "Lentäjä",
+"s": 187.5,
+"a": [
+"Pilot"
+]
+},
+{
+"n": "Astronautti",
+"s": 176.471,
+"a": [
+"Astronaut"
+]
+},
+{
+"n": "Kalastaja",
+"s": 166.667,
+"a": [
+"Fisherman"
+]
+},
+{
+"n": "Paimen",
+"s": 157.895,
+"a": [
+"Shepherd",
+"Cowboy"
+]
+},
+{
+"n": "Tanssija",
+"s": 150.0,
+"a": [
+"Dancer",
+"Tanssijatar"
+]
+},
+{
+"n": "Laulaja",
+"s": 142.857,
+"a": [
+"Singer"
+]
+},
+{
+"n": "Soittaja",
+"s": 136.364,
+"a": [
+"Muusikko",
+"Musician"
+]
+},
+{
+"n": "Rumpali",
+"s": 130.435,
+"a": [
+"Drummer"
+]
+},
+{
+"n": "Kitaristi",
+"s": 125.0,
+"a": [
+"Guitarist"
+]
+},
+{
+"n": "Taiteilija",
+"s": 120.0,
+"a": [
+"Artist"
+]
+},
+{
+"n": "Maalari",
+"s": 115.385,
+"a": [
+"Painter"
+]
+},
+{
+"n": "Runoilija",
+"s": 111.111,
+"a": [
+"Poet"
+]
+},
+{
+"n": "Kirjailija",
+"s": 107.143,
+"a": [
+"Writer"
+]
+},
+{
+"n": "Näyttelijä",
+"s": 103.448,
+"a": [
+"Actor"
+]
+},
+{
+"n": "Pelle",
+"s": 100.0,
+"a": [
+"Clown",
+"Klovni"
+]
+},
+{
+"n": "Kokki",
+"s": 96.774,
+"a": [
+"Chef",
+"Cook"
+]
+},
+{
+"n": "Leipuri",
+"s": 93.75,
+"a": [
+"Baker"
+]
+},
+{
+"n": "Suutari",
+"s": 90.909,
+"a": [
+"Shoemaker"
+]
+},
+{
+"n": "Räätäli",
+"s": 88.235,
+"a": [
+"Tailor"
+]
+},
+{
+"n": "Seppä",
+"s": 85.714,
+"a": [
+"Blacksmith"
+]
+},
+{
+"n": "Puuseppä",
+"s": 83.333,
+"a": [
+"Carpenter"
+]
+},
+{
+"n": "Mylläri",
+"s": 81.081,
+"a": [
+"Miller"
+]
+},
+{
+"n": "Maanviljelijä",
+"s": 78.947,
+"a": [
+"Farmer",
+"Maajussi"
+]
+},
+{
+"n": "Renki",
+"s": 76.923
+},
+{
+"n": "Piika",
+"s": 75.0,
+"a": [
+"Maid"
+]
+},
+{
+"n": "Tukkijätkä",
+"s": 73.171,
+"a": [
+"Lumberjack",
+"Jätkä",
+"Uittomies"
+]
+},
+{
+"n": "Kaivosmies",
+"s": 71.429,
+"a": [
+"Miner"
+]
+},
+{
+"n": "Lordi",
+"s": 69.767,
+"a": [
+"Lord"
+]
+},
+{
+"n": "Matkamies",
+"s": 68.182,
+"a": [
+"Kulkuri",
+"Drifter"
+]
+},
+{
+"n": "DJ",
+"s": 66.667,
+"a": [
+"Deejay"
+]
+},
+{
+"n": "Kreivi",
+"s": 65.217,
+"a": [
+"Count",
+"Earl"
+]
+},
+{
+"n": "Rosvo",
+"s": 63.83,
+"a": [
+"Outlaw",
+"Varas",
+"Bandit"
+]
+},
+{
+"n": "Metsästäjä",
+"s": 62.5,
+"a": [
+"Hunter"
+]
+},
+{
+"n": "Noita",
+"s": 61.224,
+"a": [
+"Witch"
+]
+},
+{
+"n": "Pappi",
+"s": 60.0,
+"a": [
+"Priest"
+]
+},
+{
+"n": "Velho",
+"s": 58.824,
+"a": [
+"Wizard",
+"Taikuri"
+]
+},
+{
+"n": "Orja",
+"s": 57.692,
+"a": [
+"Slave"
+]
+},
+{
+"n": "Ritari",
+"s": 56.604,
+"a": [
+"Knight"
+]
+},
+{
+"n": "Majuri",
+"s": 55.556,
+"a": [
+"Major"
+]
+},
+{
+"n": "Merirosvo",
+"s": 54.545,
+"a": [
+"Pirate"
+]
+},
+{
+"n": "Keisari",
+"s": 53.571,
+"a": [
+"Emperor"
+]
+},
+{
+"n": "Herttua",
+"s": 52.632,
+"a": [
+"Duke"
+]
+},
+{
+"n": "Presidentti",
+"s": 51.724,
+"a": [
+"President"
+]
+},
+{
+"n": "Tuomari",
+"s": 50.847,
+"a": [
+"Judge"
+]
+},
+{
+"n": "Huora",
+"s": 50.0,
+"a": [
+"Hooker",
+"Stripper"
+]
+},
+{
+"n": "Vartija",
+"s": 49.18,
+"a": [
+"Guard"
+]
+},
+{
+"n": "Vakooja",
+"s": 48.387,
+"a": [
+"Spy",
+"Agentti"
+]
+},
+{
+"n": "Gigolo",
+"s": 47.619
+},
+{
+"n": "Kersantti",
+"s": 46.875,
+"a": [
+"Sergeant"
+]
+},
+{
+"n": "Parturi",
+"s": 46.154,
+"a": [
+"Barber",
+"Kampaaja"
+]
+},
+{
+"n": "Etsivä",
+"s": 45.455,
+"a": [
+"Detective",
+"Salapoliisi"
+]
+},
+{
+"n": "Ministeri",
+"s": 44.776,
+"a": [
+"Minister"
+]
+},
+{
+"n": "Ruhtinas",
+"s": 44.118,
+"a": [
+"Prince"
+]
+},
+{
+"n": "Professori",
+"s": 43.478,
+"a": [
+"Professor"
+]
+},
+{
+"n": "Nunna",
+"s": 42.857,
+"a": [
+"Nun"
+]
+},
+{
+"n": "Sheriffi",
+"s": 42.254,
+"a": [
+"Sheriff"
+]
+},
+{
+"n": "Asianajaja",
+"s": 41.667,
+"a": [
+"Lawyer",
+"Juristi"
+]
+},
+{
+"n": "Kauppias",
+"s": 41.096,
+"a": [
+"Merchant",
+"Myyjä"
+]
+},
+{
+"n": "Pyöveli",
+"s": 40.541,
+"a": [
+"Executioner"
+]
+},
+{
+"n": "Paroni",
+"s": 40.0,
+"a": [
+"Baron"
+]
+},
+{
+"n": "Tarjoilija",
+"s": 39.474,
+"a": [
+"Waitress",
+"Waiter"
+]
+},
+{
+"n": "Portsari",
+"s": 38.961,
+"a": [
+"Doorman",
+"Vahtimestari"
+]
+},
+{
+"n": "Kreivitär",
+"s": 38.462,
+"a": [
+"Countess"
+]
+},
+{
+"n": "Kenraali",
+"s": 37.975,
+"a": [
+"General"
+]
+},
+{
+"n": "Nyrkkeilijä",
+"s": 37.5,
+"a": [
+"Boxer"
+]
+},
+{
+"n": "Insinööri",
+"s": 37.037,
+"a": [
+"Engineer"
+]
+},
+{
+"n": "Sairaanhoitaja",
+"s": 36.585,
+"a": [
+"Nurse",
+"Hoitaja"
+]
+},
+{
+"n": "Munkki",
+"s": 36.145,
+"a": [
+"Monk"
+]
+},
+{
+"n": "Baarimikko",
+"s": 35.714,
+"a": [
+"Bartender"
+]
+},
+{
+"n": "Siivooja",
+"s": 35.294,
+"a": [
+"Cleaner"
+]
+},
+{
+"n": "Talonmies",
+"s": 34.884,
+"a": [
+"Caretaker"
+]
+},
+{
+"n": "Puutarhuri",
+"s": 34.483,
+"a": [
+"Gardener"
+]
+},
+{
+"n": "Sihteeri",
+"s": 34.091,
+"a": [
+"Secretary"
+]
+},
+{
+"n": "Pankkiiri",
+"s": 33.708,
+"a": [
+"Banker"
+]
+},
+{
+"n": "Diktaattori",
+"s": 33.333,
+"a": [
+"Dictator"
+]
+},
+{
+"n": "Eversti",
+"s": 32.967,
+"a": [
+"Colonel"
+]
+},
+{
+"n": "Stuertti",
+"s": 32.609,
+"a": [
+"Lentoemäntä",
+"Stewardess"
+]
+},
+{
+"n": "Keisarinna",
+"s": 32.258,
+"a": [
+"Empress"
+]
+},
+{
+"n": "Urheilija",
+"s": 31.915,
+"a": [
+"Athlete"
+]
+},
+{
+"n": "Nuohooja",
+"s": 31.579,
+"a": [
+"Chimney sweeper"
+]
+},
+{
+"n": "Luutnantti",
+"s": 31.25,
+"a": [
+"Lieutenant"
+]
+},
+{
+"n": "Korpraali",
+"s": 30.928,
+"a": [
+"Corporal"
+]
+},
+{
+"n": "Konduktööri",
+"s": 30.612,
+"a": [
+"Conductor"
+]
+}
+],
+"paikat-automerkki": [
+{
+"n": "Mersu",
+"s": 1000.0,
+"a": [
+"Mercedes",
+"Mercedes-Benz"
+]
+},
+{
+"n": "Cadillac",
+"s": 750.0,
+"a": [
+"Caddy"
+]
+},
+{
+"n": "Ferrari",
+"s": 600.0
+},
+{
+"n": "Lada",
+"s": 500.0
+},
+{
+"n": "Volkswagen",
+"s": 428.571,
+"a": [
+"Volkkari",
+"Kupla"
+]
+},
+{
+"n": "Volvo",
+"s": 375.0
+},
+{
+"n": "Porsche",
+"s": 333.333,
+"a": [
+"Porche"
+]
+},
+{
+"n": "BMW",
+"s": 300.0,
+"a": [
+"Bemari"
+]
+},
+{
+"n": "Ford",
+"s": 272.727,
+"a": [
+"Fordi"
+]
+},
+{
+"n": "Chevrolet",
+"s": 250.0,
+"a": [
+"Chevy",
+"Chevi"
+]
+},
+{
+"n": "Corvette",
+"s": 230.769
+},
+{
+"n": "Mustang",
+"s": 214.286
+},
+{
+"n": "Jaguar",
+"s": 200.0,
+"a": [
+"Jagu"
+]
+},
+{
+"n": "Datsun",
+"s": 187.5
+},
+{
+"n": "Opel",
+"s": 176.471,
+"a": [
+"Opeli"
+]
+},
+{
+"n": "Saab",
+"s": 166.667,
+"a": [
+"Saabi"
+]
+},
+{
+"n": "Audi",
+"s": 157.895
+},
+{
+"n": "Nissan",
+"s": 150.0
+},
+{
+"n": "Honda",
+"s": 142.857
+},
+{
+"n": "Mitsubishi",
+"s": 136.364
+},
+{
+"n": "Volga",
+"s": 130.435
+},
+{
+"n": "Lamborghini",
+"s": 125.0,
+"a": [
+"Lambo"
+]
+},
+{
+"n": "Jeep",
+"s": 120.0,
+"a": [
+"Jeeppi"
+]
+},
+{
+"n": "Dodge",
+"s": 115.385
+},
+{
+"n": "Lincoln",
+"s": 111.111
+},
+{
+"n": "Rolls-Royce",
+"s": 107.143
+},
+{
+"n": "Tesla",
+"s": 103.448
+},
+{
+"n": "Buick",
+"s": 100.0
+},
+{
+"n": "Wartburg",
+"s": 96.774
+},
+{
+"n": "Alfa Romeo",
+"s": 93.75
+},
+{
+"n": "DeLorean",
+"s": 90.909
+},
+{
+"n": "Subaru",
+"s": 88.235
+},
+{
+"n": "Hyundai",
+"s": 85.714
+},
+{
+"n": "Bugatti",
+"s": 83.333
+},
+{
+"n": "Bentley",
+"s": 81.081
+},
+{
+"n": "Pontiac",
+"s": 78.947
+},
+{
+"n": "Plymouth",
+"s": 76.923
+},
+{
+"n": "Scania",
+"s": 75.0,
+"a": [
+"Skania"
+]
+},
+{
+"n": "Hummer",
+"s": 73.171
+}
+],
+"paikat-numero": [
+{
+"n": "1",
+"s": 1000.0,
+"a": [
+"yksi",
+"one"
+]
+},
+{
+"n": "7",
+"s": 750.0,
+"a": [
+"seitsemän",
+"seven"
+]
+},
+{
+"n": "3",
+"s": 600.0,
+"a": [
+"kolme",
+"three"
+]
+},
+{
+"n": "2",
+"s": 500.0,
+"a": [
+"kaksi",
+"two"
+]
+},
+{
+"n": "100",
+"s": 428.571,
+"a": [
+"sata",
+"hundred"
+]
+},
+{
+"n": "99",
+"s": 375.0
+},
+{
+"n": "5",
+"s": 333.333,
+"a": [
+"viisi",
+"five"
+]
+},
+{
+"n": "4",
+"s": 300.0,
+"a": [
+"neljä",
+"four"
+]
+},
+{
+"n": "9",
+"s": 272.727,
+"a": [
+"yhdeksän",
+"nine"
+]
+},
+{
+"n": "1000",
+"s": 250.0,
+"a": [
+"tuhat",
+"thousand"
+]
+},
+{
+"n": "10",
+"s": 230.769,
+"a": [
+"kymmenen",
+"ten"
+]
+},
+{
+"n": "22",
+"s": 214.286
+},
+{
+"n": "17",
+"s": 200.0,
+"a": [
+"seitsemäntoista",
+"seventeen"
+]
+},
+{
+"n": "18",
+"s": 187.5,
+"a": [
+"kahdeksantoista",
+"eighteen"
+]
+},
+{
+"n": "16",
+"s": 176.471,
+"a": [
+"kuusitoista",
+"sixteen"
+]
+},
+{
+"n": "24",
+"s": 166.667
+},
+{
+"n": "6",
+"s": 157.895,
+"a": [
+"kuusi",
+"six"
+]
+},
+{
+"n": "8",
+"s": 150.0,
+"a": [
+"kahdeksan",
+"eight"
+]
+},
+{
+"n": "12",
+"s": 142.857,
+"a": [
+"kaksitoista",
+"twelve"
+]
+},
+{
+"n": "1000000",
+"s": 136.364,
+"a": [
+"miljoona",
+"million"
+]
+},
+{
+"n": "13",
+"s": 130.435,
+"a": [
+"kolmetoista",
+"thirteen"
+]
+},
+{
+"n": "21",
+"s": 125.0
+},
+{
+"n": "50",
+"s": 120.0,
+"a": [
+"viisikymmentä",
+"fifty"
+]
+},
+{
+"n": "1999",
+"s": 115.385
+},
+{
+"n": "2000",
+"s": 111.111
+},
+{
+"n": "0",
+"s": 107.143,
+"a": [
+"nolla",
+"zero"
+]
+},
+{
+"n": "11",
+"s": 103.448,
+"a": [
+"yksitoista",
+"eleven"
+]
+},
+{
+"n": "15",
+"s": 100.0,
+"a": [
+"viisitoista",
+"fifteen"
+]
+},
+{
+"n": "19",
+"s": 96.774,
+"a": [
+"yhdeksäntoista",
+"nineteen"
+]
+},
+{
+"n": "20",
+"s": 93.75,
+"a": [
+"kaksikymmentä",
+"twenty"
+]
+},
+{
+"n": "30",
+"s": 90.909,
+"a": [
+"kolmekymmentä",
+"thirty"
+]
+},
+{
+"n": "2020",
+"s": 88.235
+},
+{
+"n": "2022",
+"s": 85.714
+},
+{
+"n": "14",
+"s": 83.333,
+"a": [
+"neljätoista",
+"fourteen"
+]
+},
+{
+"n": "40",
+"s": 81.081,
+"a": [
+"neljäkymmentä",
+"forty"
+]
+},
+{
+"n": "2009",
+"s": 78.947
+},
+{
+"n": "25",
+"s": 76.923
+},
+{
+"n": "45",
+"s": 75.0
+},
+{
+"n": "2012",
+"s": 73.171
+},
+{
+"n": "2016",
+"s": 71.429
+},
+{
+"n": "80",
+"s": 69.767,
+"a": [
+"kahdeksankymmentä",
+"eighty"
+]
+},
+{
+"n": "60",
+"s": 68.182,
+"a": [
+"kuusikymmentä",
+"sixty"
+]
+},
+{
+"n": "36",
+"s": 66.667
+},
+{
+"n": "1973",
+"s": 65.217
+},
+{
+"n": "2014",
+"s": 63.83
+},
+{
+"n": "35",
+"s": 62.5
+},
+{
+"n": "2021",
+"s": 61.224
+},
+{
+"n": "1970",
+"s": 60.0
+},
+{
+"n": "2010",
+"s": 58.824
+},
+{
+"n": "90",
+"s": 57.692,
+"a": [
+"yhdeksänkymmentä",
+"ninety"
+]
+},
+{
+"n": "77",
+"s": 56.604
+},
+{
+"n": "70",
+"s": 55.556,
+"a": [
+"seitsemänkymmentä",
+"seventy"
+]
+},
+{
+"n": "23",
+"s": 54.545
+},
+{
+"n": "29",
+"s": 53.571
+},
+{
+"n": "2011",
+"s": 52.632
+},
+{
+"n": "52",
+"s": 51.724
+},
+{
+"n": "64",
+"s": 50.847
+},
+{
+"n": "28",
+"s": 50.0
+},
+{
+"n": "98",
+"s": 49.18
+},
+{
+"n": "33",
+"s": 48.387
+},
+{
+"n": "69",
+"s": 47.619
+},
+{
+"n": "2008",
+"s": 46.875
+},
+{
+"n": "26",
+"s": 46.154
+},
+{
+"n": "63",
+"s": 45.455
+},
+{
+"n": "1976",
+"s": 44.776
+},
+{
+"n": "1986",
+"s": 44.118
+},
+{
+"n": "32",
+"s": 43.478
+},
+{
+"n": "101",
+"s": 42.857
+},
+{
+"n": "626",
+"s": 42.254
+},
+{
+"n": "2001",
+"s": 41.667
+},
+{
+"n": "2018",
+"s": 41.096
+},
+{
+"n": "2026",
+"s": 40.541
+},
+{
+"n": "27",
+"s": 40.0
+},
+{
+"n": "500",
+"s": 39.474
+},
+{
+"n": "1977",
+"s": 38.961
+},
+{
+"n": "1980",
+"s": 38.462
+},
+{
+"n": "2017",
+"s": 37.975
+},
+{
+"n": "2019",
+"s": 37.5
+},
+{
+"n": "2023",
+"s": 37.037
+},
+{
+"n": "39",
+"s": 36.585
+},
+{
+"n": "54",
+"s": 36.145
+},
+{
+"n": "2006",
+"s": 35.714
+},
+{
+"n": "46",
+"s": 35.294
+},
+{
+"n": "88",
+"s": 34.884
+},
+{
+"n": "1974",
+"s": 34.483
+},
+{
+"n": "1990",
+"s": 34.091
+},
+{
+"n": "51",
+"s": 33.708
+},
+{
+"n": "66",
+"s": 33.333
+},
+{
+"n": "1995",
+"s": 32.967
+},
+{
+"n": "2013",
+"s": 32.609
+},
+{
+"n": "999",
+"s": 32.258
+},
+{
+"n": "47",
+"s": 31.915
+},
+{
+"n": "31",
+"s": 31.579
+},
+{
+"n": "68",
+"s": 31.25
+},
+{
+"n": "71",
+"s": 30.928
+},
+{
+"n": "96",
+"s": 30.612
+},
+{
+"n": "666",
+"s": 30.303
+},
+{
+"n": "2004",
+"s": 30.0
+},
+{
+"n": "2005",
+"s": 29.703
+},
+{
+"n": "2015",
+"s": 29.412
+},
+{
+"n": "97",
+"s": 29.126
+},
+{
+"n": "42",
+"s": 28.846
+},
+{
+"n": "48",
+"s": 28.571
+},
+{
+"n": "62",
+"s": 28.302
+},
+{
+"n": "200",
+"s": 28.037
+},
+{
+"n": "1953",
+"s": 27.778
+},
+{
+"n": "61",
+"s": 27.523
+},
+{
+"n": "67",
+"s": 27.273
+},
+{
+"n": "73",
+"s": 27.027
+},
+{
+"n": "74",
+"s": 26.786
+},
+{
+"n": "277",
+"s": 26.549
+},
+{
+"n": "365",
+"s": 26.316
+},
+{
+"n": "1941",
+"s": 26.087
+},
+{
+"n": "1943",
+"s": 25.862
+},
+{
+"n": "1963",
+"s": 25.641
+},
+{
+"n": "1968",
+"s": 25.424
+},
+{
+"n": "1975",
+"s": 25.21
+},
+{
+"n": "1000000000",
+"s": 25.0,
+"a": [
+"miljardi",
+"billion"
+]
+},
+{
+"n": "800",
+"s": 24.793
+},
+{
+"n": "44",
+"s": 24.59
+},
+{
+"n": "55",
+"s": 24.39
+},
+{
+"n": "72",
+"s": 24.194
+},
+{
+"n": "93",
+"s": 24.0
+},
+{
+"n": "95",
+"s": 23.81
+},
+{
+"n": "1957",
+"s": 23.622
+},
+{
+"n": "1958",
+"s": 23.438
+},
+{
+"n": "1964",
+"s": 23.256
+},
+{
+"n": "1996",
+"s": 23.077
+},
+{
+"n": "2003",
+"s": 22.901
+},
+{
+"n": "10538",
+"s": 22.727
+},
+{
+"n": "34",
+"s": 22.556
+},
+{
+"n": "38",
+"s": 22.388
+},
+{
+"n": "43",
+"s": 22.222
+},
+{
+"n": "49",
+"s": 22.059
+},
+{
+"n": "58",
+"s": 21.898
+},
+{
+"n": "75",
+"s": 21.739
+},
+{
+"n": "89",
+"s": 21.583
+},
+{
+"n": "105",
+"s": 21.429
+},
+{
+"n": "309",
+"s": 21.277
+},
+{
+"n": "555",
+"s": 21.127
+},
+{
+"n": "909",
+"s": 20.979
+},
+{
+"n": "1939",
+"s": 20.833
+},
+{
+"n": "1951",
+"s": 20.69
+},
+{
+"n": "1956",
+"s": 20.548
+},
+{
+"n": "1972",
+"s": 20.408
+},
+{
+"n": "1983",
+"s": 20.27
+},
+{
+"n": "1985",
+"s": 20.134
+},
+{
+"n": "1989",
+"s": 20.0
+},
+{
+"n": "1997",
+"s": 19.868
+},
+{
+"n": "3000",
+"s": 19.737
+},
+{
+"n": "53",
+"s": 19.608
+},
+{
+"n": "81",
+"s": 19.481
+},
+{
+"n": "109",
+"s": 19.355
+},
+{
+"n": "41",
+"s": 19.231
+},
+{
+"n": "76",
+"s": 19.108
+},
+{
+"n": "78",
+"s": 18.987
+},
+{
+"n": "79",
+"s": 18.868
+},
+{
+"n": "85",
+"s": 18.75
+},
+{
+"n": "123",
+"s": 18.634
+},
+{
+"n": "244",
+"s": 18.519
+},
+{
+"n": "300",
+"s": 18.405
+},
+{
+"n": "911",
+"s": 18.293
+},
+{
+"n": "1944",
+"s": 18.182
+},
+{
+"n": "1947",
+"s": 18.072
+},
+{
+"n": "1959",
+"s": 17.964
+},
+{
+"n": "1969",
+"s": 17.857
+},
+{
+"n": "1979",
+"s": 17.751
+},
+{
+"n": "1984",
+"s": 17.647
+},
+{
+"n": "1988",
+"s": 17.544
+},
+{
+"n": "1994",
+"s": 17.442
+},
+{
+"n": "2007",
+"s": 17.341
+},
+{
+"n": "2024",
+"s": 17.241
+},
+{
+"n": "4000",
+"s": 17.143
+},
+{
+"n": "37",
+"s": 17.045
+},
+{
+"n": "82",
+"s": 16.949
+},
+{
+"n": "86",
+"s": 16.854
+},
+{
+"n": "92",
+"s": 16.76
+},
+{
+"n": "94",
+"s": 16.667
+},
+{
+"n": "150",
+"s": 16.575
+},
+{
+"n": "620",
+"s": 16.484
+},
+{
+"n": "643",
+"s": 16.393
+},
+{
+"n": "1978",
+"s": 16.304
+},
+{
+"n": "1981",
+"s": 16.216
+},
+{
+"n": "1992",
+"s": 16.129
+},
+{
+"n": "1993",
+"s": 16.043
+},
+{
+"n": "1998",
+"s": 15.957
+},
+{
+"n": "2002",
+"s": 15.873
+},
+{
+"n": "5000",
+"s": 15.789
+},
+{
+"n": "5789",
+"s": 15.707
+},
+{
+"n": "24000",
+"s": 15.625
+},
+{
+"n": "56",
+"s": 15.544
+},
+{
+"n": "57",
+"s": 15.464
+},
+{
+"n": "59",
+"s": 15.385
+},
+{
+"n": "83",
+"s": 15.306
+},
+{
+"n": "84",
+"s": 15.228
+},
+{
+"n": "104",
+"s": 15.152
+},
+{
+"n": "128",
+"s": 15.075
+},
+{
+"n": "138",
+"s": 15.0
+},
+{
+"n": "182",
+"s": 14.925
+},
+{
+"n": "360",
+"s": 14.851
+},
+{
+"n": "400",
+"s": 14.778
+},
+{
+"n": "404",
+"s": 14.706
+},
+{
+"n": "525",
+"s": 14.634
+},
+{
+"n": "633",
+"s": 14.563
+},
+{
+"n": "634",
+"s": 14.493
+},
+{
+"n": "705",
+"s": 14.423
+},
+{
+"n": "777",
+"s": 14.354
+},
+{
+"n": "839",
+"s": 14.286
+},
+{
+"n": "1001",
+"s": 14.218
+},
+{
+"n": "1925",
+"s": 14.151
+},
+{
+"n": "1929",
+"s": 14.085
+},
+{
+"n": "1940",
+"s": 14.019
+},
+{
+"n": "1950",
+"s": 13.953
+},
+{
+"n": "1952",
+"s": 13.889
+},
+{
+"n": "1982",
+"s": 13.825
+},
+{
+"n": "1987",
+"s": 13.761
+},
+{
+"n": "2025",
+"s": 13.699
+},
+{
+"n": "2027",
+"s": 13.636
+},
+{
+"n": "65",
+"s": 13.575
+},
+{
+"n": "113",
+"s": 13.514
+},
+{
+"n": "118",
+"s": 13.453
+},
+{
+"n": "119",
+"s": 13.393
+},
+{
+"n": "125",
+"s": 13.333
+},
+{
+"n": "143",
+"s": 13.274
+},
+{
+"n": "148",
+"s": 13.216
+},
+{
+"n": "151",
+"s": 13.158
+},
+{
+"n": "170",
+"s": 13.1
+},
+{
+"n": "212",
+"s": 13.043
+},
+{
+"n": "247",
+"s": 12.987
+},
+{
+"n": "250",
+"s": 12.931
+},
+{
+"n": "288",
+"s": 12.876
+},
+{
+"n": "289",
+"s": 12.821
+},
+{
+"n": "305",
+"s": 12.766
+},
+{
+"n": "328",
+"s": 12.712
+},
+{
+"n": "332",
+"s": 12.658
+},
+{
+"n": "338",
+"s": 12.605
+},
+{
+"n": "361",
+"s": 12.552
+},
+{
+"n": "382",
+"s": 12.5
+},
+{
+"n": "396",
+"s": 12.448
+},
+{
+"n": "405",
+"s": 12.397
+},
+{
+"n": "409",
+"s": 12.346
+},
+{
+"n": "456",
+"s": 12.295
+},
+{
+"n": "471",
+"s": 12.245
+},
+{
+"n": "484",
+"s": 12.195
+},
+{
+"n": "490",
+"s": 12.146
+},
+{
+"n": "492",
+"s": 12.097
+},
+{
+"n": "501",
+"s": 12.048
+},
+{
+"n": "505",
+"s": 12.0
+},
+{
+"n": "506",
+"s": 11.952
+},
+{
+"n": "509",
+"s": 11.905
+},
+{
+"n": "510",
+"s": 11.858
+},
+{
+"n": "512",
+"s": 11.811
+},
+{
+"n": "513",
+"s": 11.765
+},
+{
+"n": "515",
+"s": 11.719
+},
+{
+"n": "552",
+"s": 11.673
+},
+{
+"n": "560",
+"s": 11.628
+},
+{
+"n": "577",
+"s": 11.583
+},
+{
+"n": "600",
+"s": 11.538
+},
+{
+"n": "625",
+"s": 11.494
+},
+{
+"n": "631",
+"s": 11.45
+},
+{
+"n": "635",
+"s": 11.407
+},
+{
+"n": "709",
+"s": 11.364
+},
+{
+"n": "747",
+"s": 11.321
+},
+{
+"n": "808",
+"s": 11.278
+},
+{
+"n": "846",
+"s": 11.236
+},
+{
+"n": "880",
+"s": 11.194
+},
+{
+"n": "915",
+"s": 11.152
+},
+{
+"n": "923",
+"s": 11.111
+},
+{
+"n": "932",
+"s": 11.07
+},
+{
+"n": "1234",
+"s": 11.029
+},
+{
+"n": "1644",
+"s": 10.989
+},
+{
+"n": "1800",
+"s": 10.949
+},
+{
+"n": "1900",
+"s": 10.909
+},
+{
+"n": "1913",
+"s": 10.87
+},
+{
+"n": "1928",
+"s": 10.83
+},
+{
+"n": "1934",
+"s": 10.791
+},
+{
+"n": "1942",
+"s": 10.753
+},
+{
+"n": "1945",
+"s": 10.714
+},
+{
+"n": "1949",
+"s": 10.676
+},
+{
+"n": "1954",
+"s": 10.638
+},
+{
+"n": "1991",
+"s": 10.601
+},
+{
+"n": "2030",
+"s": 10.563
+},
+{
+"n": "2285",
+"s": 10.526
+},
+{
+"n": "2525",
+"s": 10.49
+},
+{
+"n": "2727",
+"s": 10.453
+},
+{
+"n": "3701",
+"s": 10.417
+},
+{
+"n": "7300",
+"s": 10.381
+},
+{
+"n": "223",
+"s": 10.345
+},
+{
+"n": "320",
+"s": 10.309
+},
+{
+"n": "107",
+"s": 10.274
+},
+{
+"n": "108",
+"s": 10.239
+},
+{
+"n": "110",
+"s": 10.204
+},
+{
+"n": "112",
+"s": 10.169
+},
+{
+"n": "115",
+"s": 10.135
+},
+{
+"n": "116",
+"s": 10.101
+},
+{
+"n": "120",
+"s": 10.067
+},
+{
+"n": "135",
+"s": 10.033
+},
+{
+"n": "136",
+"s": 10.0
+},
+{
+"n": "137",
+"s": 9.967
+},
+{
+"n": "147",
+"s": 9.934
+},
+{
+"n": "155",
+"s": 9.901
+},
+{
+"n": "157",
+"s": 9.868
+},
+{
+"n": "160",
+"s": 9.836
+},
+{
+"n": "165",
+"s": 9.804
+},
+{
+"n": "180",
+"s": 9.772
+},
+{
+"n": "192",
+"s": 9.74
+},
+{
+"n": "198",
+"s": 9.709
+},
+{
+"n": "209",
+"s": 9.677
+},
+{
+"n": "213",
+"s": 9.646
+},
+{
+"n": "214",
+"s": 9.615
+},
+{
+"n": "220",
+"s": 9.585
+},
+{
+"n": "221",
+"s": 9.554
+},
+{
+"n": "246",
+"s": 9.524
+},
+{
+"n": "248",
+"s": 9.494
+},
+{
+"n": "249",
+"s": 9.464
+},
+{
+"n": "265",
+"s": 9.434
+},
+{
+"n": "269",
+"s": 9.404
+},
+{
+"n": "273",
+"s": 9.375
+},
+{
+"n": "292",
+"s": 9.346
+},
+{
+"n": "301",
+"s": 9.317
+},
+{
+"n": "303",
+"s": 9.288
+},
+{
+"n": "308",
+"s": 9.259
+},
+{
+"n": "310",
+"s": 9.231
+},
+{
+"n": "313",
+"s": 9.202
+},
+{
+"n": "315",
+"s": 9.174
+},
+{
+"n": "316",
+"s": 9.146
+},
+{
+"n": "317",
+"s": 9.119
+},
+{
+"n": "323",
+"s": 9.091
+},
+{
+"n": "326",
+"s": 9.063
+},
+{
+"n": "327",
+"s": 9.036
+},
+{
+"n": "341",
+"s": 9.009
+},
+{
+"n": "345",
+"s": 8.982
+},
+{
+"n": "356",
+"s": 8.955
+},
+{
+"n": "367",
+"s": 8.929
+},
+{
+"n": "381",
+"s": 8.902
+},
+{
+"n": "402",
+"s": 8.876
+},
+{
+"n": "410",
+"s": 8.85
+},
+{
+"n": "411",
+"s": 8.824
+},
+{
+"n": "421",
+"s": 8.798
+},
+{
+"n": "426",
+"s": 8.772
+},
+{
+"n": "432",
+"s": 8.746
+},
+{
+"n": "435",
+"s": 8.721
+},
+{
+"n": "439",
+"s": 8.696
+},
+{
+"n": "440",
+"s": 8.671
+},
+{
+"n": "441",
+"s": 8.646
+},
+{
+"n": "444",
+"s": 8.621
+},
+{
+"n": "451",
+"s": 8.596
+},
+{
+"n": "455",
+"s": 8.571
+},
+{
+"n": "462",
+"s": 8.547
+},
+{
+"n": "467",
+"s": 8.523
+},
+{
+"n": "498",
+"s": 8.499
+},
+{
+"n": "502",
+"s": 8.475
+},
+{
+"n": "507",
+"s": 8.451
+},
+{
+"n": "511",
+"s": 8.427
+},
+{
+"n": "514",
+"s": 8.403
+},
+{
+"n": "516",
+"s": 8.38
+},
+{
+"n": "519",
+"s": 8.357
+},
+{
+"n": "520",
+"s": 8.333
+},
+{
+"n": "521",
+"s": 8.31
+},
+{
+"n": "522",
+"s": 8.287
+},
+{
+"n": "527",
+"s": 8.264
+},
+{
+"n": "528",
+"s": 8.242
+},
+{
+"n": "530",
+"s": 8.219
+},
+{
+"n": "531",
+"s": 8.197
+},
+{
+"n": "537",
+"s": 8.174
+},
+{
+"n": "541",
+"s": 8.152
+},
+{
+"n": "542",
+"s": 8.13
+},
+{
+"n": "547",
+"s": 8.108
+},
+{
+"n": "548",
+"s": 8.086
+},
+{
+"n": "557",
+"s": 8.065
+},
+{
+"n": "558",
+"s": 8.043
+},
+{
+"n": "563",
+"s": 8.021
+},
+{
+"n": "565",
+"s": 8.0
+},
+{
+"n": "570",
+"s": 7.979
+},
+{
+"n": "571",
+"s": 7.958
+},
+{
+"n": "572",
+"s": 7.937
+},
+{
+"n": "575",
+"s": 7.916
+},
+{
+"n": "608",
+"s": 7.895
+},
+{
+"n": "612",
+"s": 7.874
+},
+{
+"n": "632",
+"s": 7.853
+},
+{
+"n": "665",
+"s": 7.833
+},
+{
+"n": "667",
+"s": 7.812
+},
+{
+"n": "674",
+"s": 7.792
+},
+{
+"n": "679",
+"s": 7.772
+},
+{
+"n": "680",
+"s": 7.752
+},
+{
+"n": "706",
+"s": 7.732
+},
+{
+"n": "713",
+"s": 7.712
+},
+{
+"n": "716",
+"s": 7.692
+},
+{
+"n": "731",
+"s": 7.673
+},
+{
+"n": "737",
+"s": 7.653
+},
+{
+"n": "787",
+"s": 7.634
+},
+{
+"n": "842",
+"s": 7.614
+},
+{
+"n": "853",
+"s": 7.595
+},
+{
+"n": "867",
+"s": 7.576
+},
+{
+"n": "876",
+"s": 7.557
+},
+{
+"n": "881",
+"s": 7.538
+},
+{
+"n": "883",
+"s": 7.519
+},
+{
+"n": "888",
+"s": 7.5
+},
+{
+"n": "900",
+"s": 7.481
+},
+{
+"n": "905",
+"s": 7.463
+},
+{
+"n": "929",
+"s": 7.444
+},
+{
+"n": "943",
+"s": 7.426
+},
+{
+"n": "1007",
+"s": 7.407
+},
+{
+"n": "1009",
+"s": 7.389
+},
+{
+"n": "1024",
+"s": 7.371
+},
+{
+"n": "1065",
+"s": 7.353
+},
+{
+"n": "1103",
+"s": 7.335
+},
+{
+"n": "1107",
+"s": 7.317
+},
+{
+"n": "1121",
+"s": 7.299
+},
+{
+"n": "1140",
+"s": 7.282
+},
+{
+"n": "1210",
+"s": 7.264
+},
+{
+"n": "1353",
+"s": 7.246
+},
+{
+"n": "1400",
+"s": 7.229
+},
+{
+"n": "1411",
+"s": 7.212
+},
+{
+"n": "1420",
+"s": 7.194
+},
+{
+"n": "1469",
+"s": 7.177
+},
+{
+"n": "1492",
+"s": 7.16
+},
+{
+"n": "1589",
+"s": 7.143
+},
+{
+"n": "1628",
+"s": 7.126
+},
+{
+"n": "1648",
+"s": 7.109
+},
+{
+"n": "1685",
+"s": 7.092
+},
+{
+"n": "1728",
+"s": 7.075
+},
+{
+"n": "1765",
+"s": 7.059
+},
+{
+"n": "1822",
+"s": 7.042
+},
+{
+"n": "1870",
+"s": 7.026
+},
+{
+"n": "1880",
+"s": 7.009
+},
+{
+"n": "1901",
+"s": 6.993
+},
+{
+"n": "1905",
+"s": 6.977
+},
+{
+"n": "1909",
+"s": 6.961
+},
+{
+"n": "1916",
+"s": 6.944
+},
+{
+"n": "1917",
+"s": 6.928
+},
+{
+"n": "1919",
+"s": 6.912
+},
+{
+"n": "1921",
+"s": 6.897
+},
+{
+"n": "1927",
+"s": 6.881
+},
+{
+"n": "1930",
+"s": 6.865
+},
+{
+"n": "1932",
+"s": 6.849
+},
+{
+"n": "1936",
+"s": 6.834
+},
+{
+"n": "1938",
+"s": 6.818
+},
+{
+"n": "1948",
+"s": 6.803
+},
+{
+"n": "1955",
+"s": 6.787
+},
+{
+"n": "1960",
+"s": 6.772
+},
+{
+"n": "1961",
+"s": 6.757
+},
+{
+"n": "1962",
+"s": 6.742
+},
+{
+"n": "1965",
+"s": 6.726
+},
+{
+"n": "1971",
+"s": 6.711
+},
+{
+"n": "2033",
+"s": 6.696
+},
+{
+"n": "2036",
+"s": 6.682
+},
+{
+"n": "2051",
+"s": 6.667
+},
+{
+"n": "2055",
+"s": 6.652
+},
+{
+"n": "2070",
+"s": 6.637
+},
+{
+"n": "2080",
+"s": 6.623
+},
+{
+"n": "2095",
+"s": 6.608
+},
+{
+"n": "2099",
+"s": 6.593
+},
+{
+"n": "2112",
+"s": 6.579
+},
+{
+"n": "2120",
+"s": 6.565
+},
+{
+"n": "2254",
+"s": 6.55
+},
+{
+"n": "2300",
+"s": 6.536
+},
+{
+"n": "2815",
+"s": 6.522
+},
+{
+"n": "3005",
+"s": 6.508
+},
+{
+"n": "3089",
+"s": 6.494
+},
+{
+"n": "3200",
+"s": 6.479
+},
+{
+"n": "3234",
+"s": 6.466
+},
+{
+"n": "3500",
+"s": 6.452
+},
+{
+"n": "4080",
+"s": 6.438
+},
+{
+"n": "4422",
+"s": 6.424
+},
+{
+"n": "4711",
+"s": 6.41
+},
+{
+"n": "4859",
+"s": 6.397
+},
+{
+"n": "5150",
+"s": 6.383
+},
+{
+"n": "5309",
+"s": 6.369
+},
+{
+"n": "5500",
+"s": 6.356
+},
+{
+"n": "5792",
+"s": 6.342
+},
+{
+"n": "5937",
+"s": 6.329
+},
+{
+"n": "6700",
+"s": 6.316
+},
+{
+"n": "6852",
+"s": 6.303
+},
+{
+"n": "6969",
+"s": 6.289
+},
+{
+"n": "7203",
+"s": 6.276
+},
+{
+"n": "7500",
+"s": 6.263
+},
+{
+"n": "7734",
+"s": 6.25
+},
+{
+"n": "7861",
+"s": 6.237
+},
+{
+"n": "8255",
+"s": 6.224
+},
+{
+"n": "8701",
+"s": 6.211
+},
+{
+"n": "8938",
+"s": 6.198
+},
+{
+"n": "9000",
+"s": 6.186
+},
+{
+"n": "9027",
+"s": 6.173
+},
+{
+"n": "9311",
+"s": 6.16
+},
+{
+"n": "9700",
+"s": 6.148
+},
+{
+"n": "9999",
+"s": 6.135
+},
+{
+"n": "10100",
+"s": 6.122
+},
+{
+"n": "26287",
+"s": 6.11
+},
+{
+"n": "35331",
+"s": 6.098
+},
+{
+"n": "45910",
+"s": 6.085
+},
+{
+"n": "50000",
+"s": 6.073
+},
+{
+"n": "50056",
+"s": 6.061
+},
+{
+"n": "62100",
+"s": 6.048
+},
+{
+"n": "63784",
+"s": 6.036
+},
+{
+"n": "90059",
+"s": 6.024
+},
+{
+"n": "90210",
+"s": 6.012
+},
+{
+"n": "134340",
+"s": 6.0
+},
+{
+"n": "240024",
+"s": 5.988
+},
+{
+"n": "247365",
+"s": 5.976
+},
+{
+"n": "270183",
+"s": 5.964
+},
+{
+"n": "2000000",
+"s": 5.952
+},
+{
+"n": "6000000000",
+"s": 5.941
+}
+],
+"paikat-keho": [
+{
+"n": "Sydän",
+"s": 1000.0,
+"a": [
+"Heart"
+]
+},
+{
+"n": "Silmä",
+"s": 750.0,
+"a": [
+"Silmät",
+"Eye",
+"Eyes"
+]
+},
+{
+"n": "Käsi",
+"s": 600.0,
+"a": [
+"Kädet",
+"Hand"
+]
+},
+{
+"n": "Huuli",
+"s": 500.0,
+"a": [
+"Huulet",
+"Lips"
+]
+},
+{
+"n": "Pää",
+"s": 428.571,
+"a": [
+"Head"
+]
+},
+{
+"n": "Jalka",
+"s": 375.0,
+"a": [
+"Jalat",
+"Leg",
+"Foot"
+]
+},
+{
+"n": "Suu",
+"s": 333.333,
+"a": [
+"Mouth"
+]
+},
+{
+"n": "Hius",
+"s": 300.0,
+"a": [
+"Hiukset",
+"Hair",
+"Tukka"
+]
+},
+{
+"n": "Selkä",
+"s": 272.727,
+"a": [
+"Back"
+]
+},
+{
+"n": "Iho",
+"s": 250.0,
+"a": [
+"Skin"
+]
+},
+{
+"n": "Sormi",
+"s": 230.769,
+"a": [
+"Sormet",
+"Finger"
+]
+},
+{
+"n": "Polvi",
+"s": 214.286,
+"a": [
+"Knee"
+]
+},
+{
+"n": "Kaula",
+"s": 200.0,
+"a": [
+"Neck"
+]
+},
+{
+"n": "Poski",
+"s": 187.5,
+"a": [
+"Cheek"
+]
+},
+{
+"n": "Nenä",
+"s": 176.471,
+"a": [
+"Nose"
+]
+},
+{
+"n": "Korva",
+"s": 166.667,
+"a": [
+"Ear"
+]
+},
+{
+"n": "Kieli",
+"s": 157.895,
+"a": [
+"Tongue"
+]
+},
+{
+"n": "Hammas",
+"s": 150.0,
+"a": [
+"Teeth",
+"Tooth"
+]
+},
+{
+"n": "Kasvot",
+"s": 142.857,
+"a": [
+"Face",
+"Naama"
+]
+},
+{
+"n": "Rinta",
+"s": 136.364,
+"a": [
+"Chest",
+"Breast"
+]
+},
+{
+"n": "Peppu",
+"s": 130.435,
+"a": [
+"Perse",
+"Pylly",
+"Butt"
+]
+},
+{
+"n": "Vatsa",
+"s": 125.0,
+"a": [
+"Maha",
+"Belly",
+"Stomach"
+]
+},
+{
+"n": "Lantio",
+"s": 120.0,
+"a": [
+"Hips"
+]
+},
+{
+"n": "Olkapää",
+"s": 115.385,
+"a": [
+"Shoulder",
+"Hartia"
+]
+},
+{
+"n": "Kyynärpää",
+"s": 111.111,
+"a": [
+"Elbow"
+]
+},
+{
+"n": "Varvas",
+"s": 107.143,
+"a": [
+"Toe"
+]
+},
+{
+"n": "Kantapää",
+"s": 103.448,
+"a": [
+"Heel"
+]
+},
+{
+"n": "Reisi",
+"s": 100.0,
+"a": [
+"Thigh"
+]
+},
+{
+"n": "Käsivarsi",
+"s": 96.774,
+"a": [
+"Arm"
+]
+},
+{
+"n": "Nyrkki",
+"s": 93.75,
+"a": [
+"Fist"
+]
+},
+{
+"n": "Kämmen",
+"s": 90.909,
+"a": [
+"Palm"
+]
+},
+{
+"n": "Kynsi",
+"s": 88.235,
+"a": [
+"Nail"
+]
+},
+{
+"n": "Napa",
+"s": 85.714,
+"a": [
+"Navel"
+]
+},
+{
+"n": "Aivot",
+"s": 83.333,
+"a": [
+"Aivo",
+"Brain"
+]
+},
+{
+"n": "Luu",
+"s": 81.081,
+"a": [
+"Bone"
+]
+},
+{
+"n": "Veri",
+"s": 78.947,
+"a": [
+"Blood"
+]
+},
+{
+"n": "Vartalo",
+"s": 76.923,
+"a": [
+"Keho",
+"Body"
+]
+},
+{
+"n": "Keuhkot",
+"s": 75.0,
+"a": [
+"Lung"
+]
+},
+{
+"n": "Suoni",
+"s": 73.171,
+"a": [
+"Vein"
+]
+},
+{
+"n": "Kulmakarva",
+"s": 71.429,
+"a": [
+"Eyebrow"
+]
+},
+{
+"n": "Parta",
+"s": 69.767,
+"a": [
+"Beard"
+]
+},
+{
+"n": "Leuka",
+"s": 68.182,
+"a": [
+"Chin",
+"Jaw"
+]
+},
+{
+"n": "Viikset",
+"s": 66.667,
+"a": [
+"Moustache",
+"Viiksi"
+]
+},
+{
+"n": "Kurkku",
+"s": 65.217,
+"a": [
+"Throat"
+]
+},
+{
+"n": "Ripset",
+"s": 63.83,
+"a": [
+"Ripsi",
+"Eyelash"
+]
+},
+{
+"n": "Otsa",
+"s": 62.5,
+"a": [
+"Forehead"
+]
+}
+],
+"paikat-festaripaikka": [
+{
+"n": "Turku",
+"s": 1000.0,
+"a": [
+"Åbo"
+]
+},
+{
+"n": "Seinäjoki",
+"s": 750.0
+},
+{
+"n": "Pori",
+"s": 600.0
+},
+{
+"n": "Joensuu",
+"s": 500.0
+},
+{
+"n": "Helsinki",
+"s": 428.571,
+"a": [
+"Hesa",
+"Stadi"
+]
+},
+{
+"n": "Oulu",
+"s": 375.0
+},
+{
+"n": "Tampere",
+"s": 333.333,
+"a": [
+"Manse"
+]
+},
+{
+"n": "Jyväskylä",
+"s": 300.0
+},
+{
+"n": "Vaasa",
+"s": 272.727
+},
+{
+"n": "Kuopio",
+"s": 250.0
+},
+{
+"n": "Kaustinen",
+"s": 230.769
+},
+{
+"n": "Savonlinna",
+"s": 214.286
+},
+{
+"n": "Lahti",
+"s": 200.0
+},
+{
+"n": "Rauma",
+"s": 187.5
+},
+{
+"n": "Hämeenlinna",
+"s": 176.471
+},
+{
+"n": "Rovaniemi",
+"s": 166.667
+},
+{
+"n": "Kemi",
+"s": 157.895
+},
+{
+"n": "Sodankylä",
+"s": 150.0
+},
+{
+"n": "Kuhmo",
+"s": 142.857
+},
+{
+"n": "Pietarsaari",
+"s": 136.364,
+"a": [
+"Jakobstad"
+]
+},
+{
+"n": "Kokkola",
+"s": 130.435
+},
+{
+"n": "Kotka",
+"s": 125.0
+},
+{
+"n": "Lappeenranta",
+"s": 120.0
+},
+{
+"n": "Kouvola",
+"s": 115.385
+},
+{
+"n": "Mikkeli",
+"s": 111.111
+},
+{
+"n": "Espoo",
+"s": 107.143
+},
+{
+"n": "Vantaa",
+"s": 103.448
+},
+{
+"n": "Porvoo",
+"s": 100.0
+},
+{
+"n": "Naantali",
+"s": 96.774
+},
+{
+"n": "Nummijärvi",
+"s": 93.75
+},
+{
+"n": "Kauhajoki",
+"s": 90.909
+},
+{
+"n": "Alajärvi",
+"s": 88.235
+},
+{
+"n": "Ylivieska",
+"s": 85.714
+},
+{
+"n": "Kalajoki",
+"s": 83.333
+},
+{
+"n": "Raahe",
+"s": 81.081
+},
+{
+"n": "Iisalmi",
+"s": 78.947
+},
+{
+"n": "Kajaani",
+"s": 76.923
+},
+{
+"n": "Kuusamo",
+"s": 75.0
+},
+{
+"n": "Hanko",
+"s": 73.171,
+"a": [
+"Hangö"
+]
+},
+{
+"n": "Raasepori",
+"s": 71.429,
+"a": [
+"Raseborg",
+"Tammisaari",
+"Karjaa"
+]
+},
+{
+"n": "Maarianhamina",
+"s": 69.767,
+"a": [
+"Mariehamn"
+]
+},
+{
+"n": "Forssa",
+"s": 68.182
+},
+{
+"n": "Salo",
+"s": 66.667
+},
+{
+"n": "Uusikaupunki",
+"s": 65.217
+},
+{
+"n": "Loimaa",
+"s": 63.83
+},
+{
+"n": "Somero",
+"s": 62.5
+},
+{
+"n": "Sastamala",
+"s": 61.224
+},
+{
+"n": "Nokia",
+"s": 60.0
+},
+{
+"n": "Valkeakoski",
+"s": 58.824
+},
+{
+"n": "Hyvinkää",
+"s": 57.692
+},
+{
+"n": "Järvenpää",
+"s": 56.604
+},
+{
+"n": "Kerava",
+"s": 55.556
+},
+{
+"n": "Tuusula",
+"s": 54.545
+},
+{
+"n": "Lohja",
+"s": 53.571
+},
+{
+"n": "Nurmijärvi",
+"s": 52.632
+},
+{
+"n": "Riihimäki",
+"s": 51.724
+},
+{
+"n": "Heinola",
+"s": 50.847
+},
+{
+"n": "Asikkala",
+"s": 50.0,
+"a": [
+"Vääksy"
+]
+},
+{
+"n": "Kangasniemi",
+"s": 49.18
+},
+{
+"n": "Pieksämäki",
+"s": 48.387
+},
+{
+"n": "Varkaus",
+"s": 47.619
+},
+{
+"n": "Nurmes",
+"s": 46.875
+},
+{
+"n": "Lieksa",
+"s": 46.154
+},
+{
+"n": "Ilomantsi",
+"s": 45.455
+},
+{
+"n": "Kitee",
+"s": 44.776
+},
+{
+"n": "Imatra",
+"s": 44.118
+},
+{
+"n": "Hamina",
+"s": 43.478
+},
+{
+"n": "Loviisa",
+"s": 42.857
+},
+{
+"n": "Ähtäri",
+"s": 42.254
+},
+{
+"n": "Laukaa",
+"s": 41.667
+},
+{
+"n": "Äänekoski",
+"s": 41.096
+},
+{
+"n": "Keuruu",
+"s": 40.541
+},
+{
+"n": "Saarijärvi",
+"s": 40.0
+},
+{
+"n": "Viitasaari",
+"s": 39.474
+},
+{
+"n": "Lapua",
+"s": 38.961
+},
+{
+"n": "Kurikka",
+"s": 38.462
+},
+{
+"n": "Teuva",
+"s": 37.975
+},
+{
+"n": "Kristiinankaupunki",
+"s": 37.5,
+"a": [
+"Kristinestad"
+]
+},
+{
+"n": "Närpiö",
+"s": 37.037,
+"a": [
+"Närpes"
+]
+},
+{
+"n": "Korsholm",
+"s": 36.585,
+"a": [
+"Mustasaari"
+]
+},
+{
+"n": "Haapavesi",
+"s": 36.145
+},
+{
+"n": "Kannus",
+"s": 35.714
+},
+{
+"n": "Haukipudas",
+"s": 35.294
+},
+{
+"n": "Ii",
+"s": 34.884
+},
+{
+"n": "Tornio",
+"s": 34.483
+},
+{
+"n": "Muonio",
+"s": 34.091
+},
+{
+"n": "Kittilä",
+"s": 33.708,
+"a": [
+"Levi"
+]
+},
+{
+"n": "Inari",
+"s": 33.333
+},
+{
+"n": "Kolari",
+"s": 32.967,
+"a": [
+"Ylläs"
+]
+},
+{
+"n": "Kemiönsaari",
+"s": 32.609,
+"a": [
+"Kimito"
+]
+},
+{
+"n": "Parainen",
+"s": 32.258,
+"a": [
+"Pargas"
+]
+},
+{
+"n": "Kaarina",
+"s": 31.915
+},
+{
+"n": "Raisio",
+"s": 31.579
+},
+{
+"n": "Ulvila",
+"s": 31.25
+},
+{
+"n": "Kankaanpää",
+"s": 30.928
+},
+{
+"n": "Ikaalinen",
+"s": 30.612
+},
+{
+"n": "Ylöjärvi",
+"s": 30.303
+},
+{
+"n": "Kangasala",
+"s": 30.0
+},
+{
+"n": "Hollola",
+"s": 29.703
+},
+{
+"n": "Sysmä",
+"s": 29.412
+},
+{
+"n": "Puumala",
+"s": 29.126
+},
+{
+"n": "Sulkava",
+"s": 28.846
+},
+{
+"n": "Outokumpu",
+"s": 28.571
+},
+{
+"n": "Sotkamo",
+"s": 28.302,
+"a": [
+"Vuokatti"
+]
+},
+{
+"n": "Suomussalmi",
+"s": 28.037
+},
+{
+"n": "Pudasjärvi",
+"s": 27.778
+},
+{
+"n": "Oulainen",
+"s": 27.523
+},
+{
+"n": "Nivala",
+"s": 27.273
+},
+{
+"n": "Haapajärvi",
+"s": 27.027
+},
+{
+"n": "Orivesi",
+"s": 26.786
+},
+{
+"n": "Virrat",
+"s": 26.549
+},
+{
+"n": "Mänttä-Vilppula",
+"s": 26.316,
+"a": [
+"Mänttä"
+]
+},
+{
+"n": "Jämsä",
+"s": 26.087,
+"a": [
+"Himos"
+]
+},
+{
+"n": "Sipoo",
+"s": 25.862
+},
+{
+"n": "Kirkkonummi",
+"s": 25.641
+},
+{
+"n": "Vihti",
+"s": 25.424,
+"a": [
+"Nummela"
+]
+},
+{
+"n": "Karkkila",
+"s": 25.21
+},
+{
+"n": "Mäntsälä",
+"s": 25.0
+},
+{
+"n": "Orimattila",
+"s": 24.793
+}
+],
+"paikat-viisukaupunki": [
+{
+"n": "Helsinki",
+"s": 1000.0
+},
+{
+"n": "Tukholma",
+"s": 750.0,
+"a": [
+"Stockholm"
+]
+},
+{
+"n": "Kööpenhamina",
+"s": 600.0,
+"a": [
+"Copenhagen"
+]
+},
+{
+"n": "Malmö",
+"s": 500.0
+},
+{
+"n": "Göteborg",
+"s": 428.571,
+"a": [
+"Gothenburg"
+]
+},
+{
+"n": "Oslo",
+"s": 375.0
+},
+{
+"n": "Tallinna",
+"s": 333.333,
+"a": [
+"Tallinn"
+]
+},
+{
+"n": "Liverpool",
+"s": 300.0
+},
+{
+"n": "Lissabon",
+"s": 272.727,
+"a": [
+"Lisbon"
+]
+},
+{
+"n": "Torino",
+"s": 250.0,
+"a": [
+"Turin"
+]
+},
+{
+"n": "Rotterdam",
+"s": 230.769
+},
+{
+"n": "Tel Aviv",
+"s": 214.286
+},
+{
+"n": "Kiova",
+"s": 200.0,
+"a": [
+"Kyiv",
+"Kiev"
+]
+},
+{
+"n": "Ateena",
+"s": 187.5,
+"a": [
+"Athens"
+]
+},
+{
+"n": "Moskova",
+"s": 176.471,
+"a": [
+"Moscow"
+]
+},
+{
+"n": "Belgrad",
+"s": 166.667,
+"a": [
+"Belgrade"
+]
+},
+{
+"n": "Baku",
+"s": 157.895
+},
+{
+"n": "Wien",
+"s": 150.0,
+"a": [
+"Vienna"
+]
+},
+{
+"n": "Basel",
+"s": 142.857
+},
+{
+"n": "Lontoo",
+"s": 136.364,
+"a": [
+"London"
+]
+},
+{
+"n": "Dublin",
+"s": 130.435
+},
+{
+"n": "Jerusalem",
+"s": 125.0
+},
+{
+"n": "Riika",
+"s": 120.0,
+"a": [
+"Riga"
+]
+},
+{
+"n": "Istanbul",
+"s": 115.385
+},
+{
+"n": "Düsseldorf",
+"s": 111.111
+},
+{
+"n": "Rooma",
+"s": 107.143,
+"a": [
+"Rome",
+"Roma"
+]
+},
+{
+"n": "Zagreb",
+"s": 103.448
+},
+{
+"n": "Luxemburg",
+"s": 100.0,
+"a": [
+"Luxembourg"
+]
+},
+{
+"n": "Pariisi",
+"s": 96.774,
+"a": [
+"Paris"
+]
+},
+{
+"n": "Amsterdam",
+"s": 93.75
+},
+{
+"n": "Haag",
+"s": 90.909,
+"a": [
+"The Hague",
+"Den Haag"
+]
+},
+{
+"n": "Brighton",
+"s": 88.235
+},
+{
+"n": "Birmingham",
+"s": 85.714
+},
+{
+"n": "Harrogate",
+"s": 83.333
+},
+{
+"n": "Edinburgh",
+"s": 81.081
+},
+{
+"n": "Millstreet",
+"s": 78.947
+},
+{
+"n": "Bergen",
+"s": 76.923
+},
+{
+"n": "München",
+"s": 75.0,
+"a": [
+"Munich"
+]
+},
+{
+"n": "Frankfurt",
+"s": 73.171
+},
+{
+"n": "Bryssel",
+"s": 71.429,
+"a": [
+"Brussels"
+]
+},
+{
+"n": "Madrid",
+"s": 69.767
+},
+{
+"n": "Napoli",
+"s": 68.182,
+"a": [
+"Naples"
+]
+},
+{
+"n": "Hilversum",
+"s": 66.667
+},
+{
+"n": "Cannes",
+"s": 65.217
+},
+{
+"n": "Lugano",
+"s": 63.83
+},
+{
+"n": "Lausanne",
+"s": 62.5
+}
+],
+"paikat-viisufinaali": [
+{
+"n": "Suomi",
+"s": 1000.0,
+"a": [
+"Finland"
+]
+},
+{
+"n": "Ruotsi",
+"s": 750.0,
+"a": [
+"Sweden"
+]
+},
+{
+"n": "Ukraina",
+"s": 600.0,
+"a": [
+"Ukraine"
+]
+},
+{
+"n": "Italia",
+"s": 500.0,
+"a": [
+"Italy"
+]
+},
+{
+"n": "Norja",
+"s": 428.571,
+"a": [
+"Norway"
+]
+},
+{
+"n": "Sveitsi",
+"s": 375.0,
+"a": [
+"Switzerland"
+]
+},
+{
+"n": "Israel",
+"s": 333.333
+},
+{
+"n": "Iso-Britannia",
+"s": 300.0,
+"a": [
+"UK",
+"Britannia",
+"Englanti",
+"United Kingdom"
+]
+},
+{
+"n": "Ranska",
+"s": 272.727,
+"a": [
+"France"
+]
+},
+{
+"n": "Saksa",
+"s": 250.0,
+"a": [
+"Germany"
+]
+},
+{
+"n": "Espanja",
+"s": 230.769,
+"a": [
+"Spain"
+]
+},
+{
+"n": "Itävalta",
+"s": 214.286,
+"a": [
+"Austria"
+]
+},
+{
+"n": "Kroatia",
+"s": 200.0,
+"a": [
+"Croatia"
+]
+},
+{
+"n": "Viro",
+"s": 187.5,
+"a": [
+"Estonia"
+]
+},
+{
+"n": "Liettua",
+"s": 176.471,
+"a": [
+"Lithuania"
+]
+},
+{
+"n": "Islanti",
+"s": 166.667,
+"a": [
+"Iceland"
+]
+},
+{
+"n": "Kreikka",
+"s": 157.895,
+"a": [
+"Greece"
+]
+},
+{
+"n": "Kypros",
+"s": 150.0,
+"a": [
+"Cyprus"
+]
+},
+{
+"n": "Portugali",
+"s": 142.857,
+"a": [
+"Portugal"
+]
+},
+{
+"n": "Alankomaat",
+"s": 136.364,
+"a": [
+"Hollanti",
+"Netherlands",
+"Holland"
+]
+},
+{
+"n": "Belgia",
+"s": 130.435,
+"a": [
+"Belgium"
+]
+},
+{
+"n": "Puola",
+"s": 125.0,
+"a": [
+"Poland"
+]
+},
+{
+"n": "Armenia",
+"s": 120.0
+},
+{
+"n": "Australia",
+"s": 115.385
+},
+{
+"n": "Serbia",
+"s": 111.111
+},
+{
+"n": "Moldova",
+"s": 107.143
+},
+{
+"n": "Tanska",
+"s": 103.448,
+"a": [
+"Denmark"
+]
+},
+{
+"n": "Bulgaria",
+"s": 100.0
+},
+{
+"n": "Malta",
+"s": 96.774
+},
+{
+"n": "Albania",
+"s": 93.75
+},
+{
+"n": "Latvia",
+"s": 90.909
+},
+{
+"n": "Luxemburg",
+"s": 88.235,
+"a": [
+"Luxembourg"
+]
+},
+{
+"n": "Slovenia",
+"s": 85.714
+},
+{
+"n": "Tšekki",
+"s": 83.333,
+"a": [
+"Czechia",
+"Czech Republic",
+"Tsekki"
+]
+},
+{
+"n": "Irlanti",
+"s": 81.081,
+"a": [
+"Ireland"
+]
+},
+{
+"n": "Azerbaidžan",
+"s": 78.947,
+"a": [
+"Azerbaijan",
+"Azerbaidzan"
+]
+},
+{
+"n": "Georgia",
+"s": 76.923
+},
+{
+"n": "Romania",
+"s": 75.0
+},
+{
+"n": "San Marino",
+"s": 73.171
+},
+{
+"n": "Venäjä",
+"s": 71.429,
+"a": [
+"Russia"
+]
+}
+],
+"paikat-viisukieli": [
+{
+"n": "englanti",
+"s": 1000.0,
+"a": [
+"English",
+"englantin kieli"
+]
+},
+{
+"n": "suomi",
+"s": 750.0,
+"a": [
+"Finnish",
+"suomin kieli"
+]
+},
+{
+"n": "ruotsi",
+"s": 600.0,
+"a": [
+"Swedish",
+"ruotsin kieli"
+]
+},
+{
+"n": "ranska",
+"s": 500.0,
+"a": [
+"French",
+"ranskan kieli"
+]
+},
+{
+"n": "italia",
+"s": 428.571,
+"a": [
+"Italian",
+"italian kieli"
+]
+},
+{
+"n": "espanja",
+"s": 375.0,
+"a": [
+"Spanish",
+"espanjan kieli"
+]
+},
+{
+"n": "saksa",
+"s": 333.333,
+"a": [
+"German",
+"saksan kieli"
+]
+},
+{
+"n": "ukraina",
+"s": 300.0,
+"a": [
+"Ukrainian",
+"ukrainan kieli"
+]
+},
+{
+"n": "norja",
+"s": 272.727,
+"a": [
+"Norwegian",
+"norjan kieli"
+]
+},
+{
+"n": "viro",
+"s": 250.0,
+"a": [
+"Estonian",
+"viron kieli",
+"eesti"
+]
+},
+{
+"n": "portugali",
+"s": 230.769,
+"a": [
+"Portuguese",
+"portugalin kieli"
+]
+},
+{
+"n": "heprea",
+"s": 214.286,
+"a": [
+"Hebrew",
+"heprean kieli"
+]
+},
+{
+"n": "tanska",
+"s": 200.0,
+"a": [
+"Danish",
+"tanskan kieli"
+]
+},
+{
+"n": "islanti",
+"s": 187.5,
+"a": [
+"Icelandic",
+"islantin kieli"
+]
+},
+{
+"n": "kreikka",
+"s": 176.471,
+"a": [
+"Greek",
+"kreikkan kieli"
+]
+},
+{
+"n": "venäjä",
+"s": 166.667,
+"a": [
+"Russian",
+"venäjän kieli"
+]
+},
+{
+"n": "kroatia",
+"s": 157.895,
+"a": [
+"Croatian",
+"kroatian kieli"
+]
+},
+{
+"n": "serbia",
+"s": 150.0,
+"a": [
+"Serbian",
+"serbian kieli"
+]
+},
+{
+"n": "hollanti",
+"s": 142.857,
+"a": [
+"Dutch",
+"hollantin kieli",
+"flaami",
+"Flemish"
+]
+},
+{
+"n": "puola",
+"s": 136.364,
+"a": [
+"Polish",
+"puolan kieli"
+]
+},
+{
+"n": "turkki",
+"s": 130.435,
+"a": [
+"Turkish",
+"turkkin kieli"
+]
+},
+{
+"n": "latvia",
+"s": 125.0,
+"a": [
+"Latvian",
+"latvian kieli"
+]
+},
+{
+"n": "liettua",
+"s": 120.0,
+"a": [
+"Lithuanian",
+"liettuan kieli"
+]
+},
+{
+"n": "albania",
+"s": 115.385,
+"a": [
+"Albanian",
+"albanian kieli"
+]
+},
+{
+"n": "armenia",
+"s": 111.111,
+"a": [
+"Armenian",
+"armenian kieli"
+]
+},
+{
+"n": "arabia",
+"s": 107.143,
+"a": [
+"Arabic",
+"arabian kieli"
+]
+},
+{
+"n": "romania",
+"s": 103.448,
+"a": [
+"Romanian",
+"romanian kieli",
+"moldova"
+]
+},
+{
+"n": "sloveeni",
+"s": 100.0,
+"a": [
+"Slovene",
+"sloveenin kieli",
+"slovenia"
+]
+},
+{
+"n": "latina",
+"s": 96.774,
+"a": [
+"Latin",
+"latinan kieli"
+]
+},
+{
+"n": "saame",
+"s": 93.75,
+"a": [
+"Sámi",
+"saamen kieli",
+"pohjoissaame",
+"Sami",
+"Northern Sami"
+]
+},
+{
+"n": "georgia",
+"s": 90.909,
+"a": [
+"Georgian",
+"georgian kieli"
+]
+},
+{
+"n": "azeri",
+"s": 88.235,
+"a": [
+"Azerbaijani",
+"azerin kieli",
+"azerbaidžani",
+"azerbaidžan"
+]
+},
+{
+"n": "malta",
+"s": 85.714,
+"a": [
+"Maltese",
+"maltan kieli"
+]
+},
+{
+"n": "iiri",
+"s": 83.333,
+"a": [
+"Irish",
+"iirin kieli",
+"irlanti",
+"gaeli"
+]
+},
+{
+"n": "unkari",
+"s": 81.081,
+"a": [
+"Hungarian",
+"unkarin kieli"
+]
+},
+{
+"n": "tšekki",
+"s": 78.947,
+"a": [
+"Czech",
+"tšekkin kieli",
+"tsekki"
+]
+},
+{
+"n": "slovakki",
+"s": 76.923,
+"a": [
+"Slovak",
+"slovakkin kieli",
+"slovakia"
+]
+},
+{
+"n": "bulgaria",
+"s": 75.0,
+"a": [
+"Bulgarian",
+"bulgarian kieli"
+]
+},
+{
+"n": "makedonia",
+"s": 73.171,
+"a": [
+"Macedonian",
+"makedonian kieli"
+]
+},
+{
+"n": "bosnia",
+"s": 71.429,
+"a": [
+"Bosnian",
+"bosnian kieli"
+]
+},
+{
+"n": "montenegro",
+"s": 69.767,
+"a": [
+"Montenegrin",
+"montenegron kieli"
+]
+},
+{
+"n": "serbokroatia",
+"s": 68.182,
+"a": [
+"Serbo-Croatian",
+"serbokroatian kieli"
+]
+},
+{
+"n": "valkovenäjä",
+"s": 66.667,
+"a": [
+"Belarusian",
+"valkovenäjän kieli",
+"valko-venäjä"
+]
+},
+{
+"n": "katalaani",
+"s": 65.217,
+"a": [
+"Catalan",
+"katalaanin kieli",
+"katalonia"
+]
+},
+{
+"n": "luxemburg",
+"s": 63.83,
+"a": [
+"Luxembourgish",
+"luxemburgn kieli"
+]
+},
+{
+"n": "swahili",
+"s": 62.5,
+"a": [
+"swahilin kieli"
+]
+},
+{
+"n": "sanskrit",
+"s": 61.224,
+"a": [
+"sanskritn kieli"
+]
+},
+{
+"n": "romani",
+"s": 60.0,
+"a": [
+"romanin kieli",
+"romanikieli"
+]
+},
+{
+"n": "bretoni",
+"s": 58.824,
+"a": [
+"Breton",
+"bretonin kieli"
+]
+},
+{
+"n": "korsika",
+"s": 57.692,
+"a": [
+"Corsican",
+"korsikan kieli"
+]
+},
+{
+"n": "napoli",
+"s": 56.604,
+"a": [
+"Neapolitan",
+"napolin kieli",
+"napolin murre"
+]
+},
+{
+"n": "retoromaani",
+"s": 55.556,
+"a": [
+"Romansh",
+"retoromaanin kieli",
+"romanssi"
+]
+},
+{
+"n": "udmurtti",
+"s": 54.545,
+"a": [
+"Udmurt",
+"udmurttin kieli"
+]
+},
+{
+"n": "võro",
+"s": 53.571,
+"a": [
+"võron kieli"
+]
+},
+{
+"n": "karjala",
+"s": 52.632,
+"a": [
+"Karelian",
+"karjalan kieli",
+"karjalan murre"
+]
+},
+{
+"n": "krimintataari",
+"s": 51.724,
+"a": [
+"Crimean Tatar",
+"krimintataarin kieli",
+"tataari"
+]
+},
+{
+"n": "abhaasi",
+"s": 50.847,
+"a": [
+"Abkhaz",
+"abhaasin kieli"
+]
+},
+{
+"n": "aramea",
+"s": 50.0,
+"a": [
+"Aramaic",
+"aramean kieli"
+]
+},
+{
+"n": "havaiji",
+"s": 49.18,
+"a": [
+"Hawaiian",
+"havaijin kieli"
+]
+},
+{
+"n": "tahiti",
+"s": 48.387,
+"a": [
+"Tahitian",
+"tahitin kieli"
+]
+},
+{
+"n": "kreoli",
+"s": 47.619,
+"a": [
+"French Creole",
+"kreolin kieli",
+"ranskankreoli",
+"creole"
+]
+},
+{
+"n": "sranan",
+"s": 46.875,
+"a": [
+"Sranan Tongo",
+"sranann kieli"
+]
+},
+{
+"n": "kantaslaavi",
+"s": 46.154,
+"a": [
+"Proto-Slavic",
+"kantaslaavin kieli"
+]
+},
+{
+"n": "yankunytjatjara",
+"s": 45.455,
+"a": [
+"yankunytjatjaran kieli"
+]
+},
+{
+"n": "samogiitti",
+"s": 44.776,
+"a": [
+"Samogitian",
+"samogiittin kieli"
+]
+},
+{
+"n": "keksitty kieli",
+"s": 44.118,
+"a": [
+"siansaksa",
+"mielikuvituskieli",
+"tekokieli",
+"imaginary"
+]
+}
+],
+"paikat-hittikieli": [
+{
+"n": "englanti",
+"s": 1000.0,
+"a": [
+"English"
+]
+},
+{
+"n": "suomi",
+"s": 750.0,
+"a": [
+"Finnish"
+]
+},
+{
+"n": "espanja",
+"s": 600.0,
+"a": [
+"Spanish"
+]
+},
+{
+"n": "ruotsi",
+"s": 500.0,
+"a": [
+"Swedish"
+]
+},
+{
+"n": "korea",
+"s": 428.571,
+"a": [
+"Korean"
+]
+},
+{
+"n": "ranska",
+"s": 375.0,
+"a": [
+"French"
+]
+},
+{
+"n": "saksa",
+"s": 333.333,
+"a": [
+"German"
+]
+},
+{
+"n": "italia",
+"s": 300.0,
+"a": [
+"Italian"
+]
+},
+{
+"n": "japani",
+"s": 272.727,
+"a": [
+"Japanese"
+]
+},
+{
+"n": "portugali",
+"s": 250.0,
+"a": [
+"Portuguese"
+]
+},
+{
+"n": "venäjä",
+"s": 230.769,
+"a": [
+"Russian"
+]
+},
+{
+"n": "viro",
+"s": 214.286,
+"a": [
+"Estonian",
+"eesti"
+]
+},
+{
+"n": "latina",
+"s": 200.0,
+"a": [
+"Latin"
+]
+},
+{
+"n": "ukraina",
+"s": 187.5,
+"a": [
+"Ukrainian"
+]
+},
+{
+"n": "norja",
+"s": 176.471,
+"a": [
+"Norwegian"
+]
+},
+{
+"n": "kiina",
+"s": 166.667,
+"a": [
+"Chinese",
+"mandariini",
+"mandarin",
+"kantoninkiina"
+]
+},
+{
+"n": "arabia",
+"s": 157.895,
+"a": [
+"Arabic"
+]
+},
+{
+"n": "heprea",
+"s": 150.0,
+"a": [
+"Hebrew"
+]
+},
+{
+"n": "tanska",
+"s": 142.857,
+"a": [
+"Danish"
+]
+},
+{
+"n": "islanti",
+"s": 136.364,
+"a": [
+"Icelandic"
+]
+},
+{
+"n": "zulu",
+"s": 130.435,
+"a": [
+"isiZulu"
+]
+},
+{
+"n": "swahili",
+"s": 125.0
+},
+{
+"n": "romania",
+"s": 120.0,
+"a": [
+"Romanian",
+"moldova"
+]
+},
+{
+"n": "hindi",
+"s": 115.385
+},
+{
+"n": "kreikka",
+"s": 111.111,
+"a": [
+"Greek"
+]
+},
+{
+"n": "kroatia",
+"s": 107.143,
+"a": [
+"Croatian"
+]
+},
+{
+"n": "serbia",
+"s": 103.448,
+"a": [
+"Serbian"
+]
+},
+{
+"n": "hollanti",
+"s": 100.0,
+"a": [
+"Dutch",
+"flaami",
+"Flemish"
+]
+},
+{
+"n": "puola",
+"s": 96.774,
+"a": [
+"Polish"
+]
+},
+{
+"n": "turkki",
+"s": 93.75,
+"a": [
+"Turkish"
+]
+},
+{
+"n": "latvia",
+"s": 90.909,
+"a": [
+"Latvian"
+]
+},
+{
+"n": "liettua",
+"s": 88.235,
+"a": [
+"Lithuanian"
+]
+},
+{
+"n": "albania",
+"s": 85.714,
+"a": [
+"Albanian"
+]
+},
+{
+"n": "armenia",
+"s": 83.333,
+"a": [
+"Armenian"
+]
+},
+{
+"n": "sloveeni",
+"s": 81.081,
+"a": [
+"Slovene",
+"slovenia"
+]
+},
+{
+"n": "saame",
+"s": 78.947,
+"a": [
+"Sámi",
+"pohjoissaame",
+"Sami",
+"Northern Sami"
+]
+},
+{
+"n": "georgia",
+"s": 76.923,
+"a": [
+"Georgian"
+]
+},
+{
+"n": "azeri",
+"s": 75.0,
+"a": [
+"Azerbaijani",
+"azerbaidžani",
+"azerbaidžan"
+]
+},
+{
+"n": "malta",
+"s": 73.171,
+"a": [
+"Maltese"
+]
+},
+{
+"n": "iiri",
+"s": 71.429,
+"a": [
+"Irish",
+"irlanti",
+"gaeli"
+]
+},
+{
+"n": "unkari",
+"s": 69.767,
+"a": [
+"Hungarian"
+]
+},
+{
+"n": "tšekki",
+"s": 68.182,
+"a": [
+"Czech",
+"tsekki"
+]
+},
+{
+"n": "slovakki",
+"s": 66.667,
+"a": [
+"Slovak",
+"slovakia"
+]
+},
+{
+"n": "bulgaria",
+"s": 65.217,
+"a": [
+"Bulgarian"
+]
+},
+{
+"n": "makedonia",
+"s": 63.83,
+"a": [
+"Macedonian"
+]
+},
+{
+"n": "bosnia",
+"s": 62.5,
+"a": [
+"Bosnian"
+]
+},
+{
+"n": "montenegro",
+"s": 61.224,
+"a": [
+"Montenegrin"
+]
+},
+{
+"n": "serbokroatia",
+"s": 60.0,
+"a": [
+"Serbo-Croatian"
+]
+},
+{
+"n": "valkovenäjä",
+"s": 58.824,
+"a": [
+"Belarusian",
+"valko-venäjä"
+]
+},
+{
+"n": "katalaani",
+"s": 57.692,
+"a": [
+"Catalan",
+"katalonia"
+]
+},
+{
+"n": "luxemburg",
+"s": 56.604,
+"a": [
+"Luxembourgish"
+]
+},
+{
+"n": "sanskrit",
+"s": 55.556
+},
+{
+"n": "romani",
+"s": 54.545,
+"a": [
+"romanikieli"
+]
+},
+{
+"n": "bretoni",
+"s": 53.571,
+"a": [
+"Breton"
+]
+},
+{
+"n": "korsika",
+"s": 52.632,
+"a": [
+"Corsican"
+]
+},
+{
+"n": "napoli",
+"s": 51.724,
+"a": [
+"Neapolitan",
+"napolin murre"
+]
+},
+{
+"n": "retoromaani",
+"s": 50.847,
+"a": [
+"Romansh",
+"romanssi"
+]
+},
+{
+"n": "udmurtti",
+"s": 50.0,
+"a": [
+"Udmurt"
+]
+},
+{
+"n": "võro",
+"s": 49.18
+},
+{
+"n": "karjala",
+"s": 48.387,
+"a": [
+"Karelian",
+"karjalan murre"
+]
+},
+{
+"n": "krimintataari",
+"s": 47.619,
+"a": [
+"Crimean Tatar",
+"tataari"
+]
+},
+{
+"n": "abhaasi",
+"s": 46.875,
+"a": [
+"Abkhaz"
+]
+},
+{
+"n": "aramea",
+"s": 46.154,
+"a": [
+"Aramaic"
+]
+},
+{
+"n": "havaiji",
+"s": 45.455,
+"a": [
+"Hawaiian"
+]
+},
+{
+"n": "tahiti",
+"s": 44.776,
+"a": [
+"Tahitian"
+]
+},
+{
+"n": "kreoli",
+"s": 44.118,
+"a": [
+"French Creole",
+"ranskankreoli",
+"creole"
+]
+},
+{
+"n": "sranan",
+"s": 43.478,
+"a": [
+"Sranan Tongo"
+]
+},
+{
+"n": "yankunytjatjara",
+"s": 42.857
+},
+{
+"n": "samogiitti",
+"s": 42.254,
+"a": [
+"Samogitian"
+]
+},
+{
+"n": "punjabi",
+"s": 41.667
+},
+{
+"n": "tamili",
+"s": 41.096,
+"a": [
+"Tamil"
+]
+},
+{
+"n": "bengali",
+"s": 40.541
+},
+{
+"n": "urdu",
+"s": 40.0
+},
+{
+"n": "persia",
+"s": 39.474,
+"a": [
+"Persian",
+"farsi"
+]
+},
+{
+"n": "thai",
+"s": 38.961
+},
+{
+"n": "vietnam",
+"s": 38.462,
+"a": [
+"Vietnamese"
+]
+},
+{
+"n": "indonesia",
+"s": 37.975,
+"a": [
+"Indonesian"
+]
+},
+{
+"n": "tagalog",
+"s": 37.5,
+"a": [
+"filipino"
+]
+},
+{
+"n": "lingala",
+"s": 37.037
+},
+{
+"n": "wolof",
+"s": 36.585
+},
+{
+"n": "yoruba",
+"s": 36.145
+},
+{
+"n": "xhosa",
+"s": 35.714
+},
+{
+"n": "amhara",
+"s": 35.294,
+"a": [
+"Amharic"
+]
+},
+{
+"n": "afrikaans",
+"s": 34.884
+},
+{
+"n": "kurdi",
+"s": 34.483,
+"a": [
+"Kurdish"
+]
+},
+{
+"n": "jiddiš",
+"s": 34.091,
+"a": [
+"Yiddish",
+"jiddish"
+]
+},
+{
+"n": "galicia",
+"s": 33.708,
+"a": [
+"Galician"
+]
+},
+{
+"n": "baski",
+"s": 33.333,
+"a": [
+"Basque"
+]
+},
+{
+"n": "kymri",
+"s": 32.967,
+"a": [
+"Welsh",
+"wales"
+]
+},
+{
+"n": "mongoli",
+"s": 32.609,
+"a": [
+"Mongolian"
+]
+},
+{
+"n": "nepali",
+"s": 32.258
+},
+{
+"n": "esperanto",
+"s": 31.915
+},
+{
+"n": "jamaikan patois",
+"s": 31.579,
+"a": [
+"patois",
+"patwa"
+]
+},
+{
+"n": "meänkieli",
+"s": 31.25
+}
+],
+"paikat-artistimaa": [
+{
+"n": "Yhdysvallat",
+"s": 1000.0,
+"a": [
+"USA",
+"Amerikka",
+"United States",
+"America",
+"Jenkit"
+]
+},
+{
+"n": "Iso-Britannia",
+"s": 750.0,
+"a": [
+"Britannia",
+"UK",
+"United Kingdom",
+"Yhdistynyt kuningaskunta",
+"Great Britain"
+]
+},
+{
+"n": "Suomi",
+"s": 600.0,
+"a": [
+"Finland"
+]
+},
+{
+"n": "Ruotsi",
+"s": 500.0,
+"a": [
+"Sweden"
+]
+},
+{
+"n": "Englanti",
+"s": 428.571,
+"a": [
+"England"
+]
+},
+{
+"n": "Kanada",
+"s": 375.0,
+"a": [
+"Canada"
+]
+},
+{
+"n": "Saksa",
+"s": 333.333,
+"a": [
+"Germany"
+]
+},
+{
+"n": "Italia",
+"s": 300.0,
+"a": [
+"Italy"
+]
+},
+{
+"n": "Ranska",
+"s": 272.727,
+"a": [
+"France"
+]
+},
+{
+"n": "Norja",
+"s": 250.0,
+"a": [
+"Norway"
+]
+},
+{
+"n": "Australia",
+"s": 230.769
+},
+{
+"n": "Espanja",
+"s": 214.286,
+"a": [
+"Spain"
+]
+},
+{
+"n": "Irlanti",
+"s": 200.0,
+"a": [
+"Ireland"
+]
+},
+{
+"n": "Jamaika",
+"s": 187.5,
+"a": [
+"Jamaica"
+]
+},
+{
+"n": "Etelä-Korea",
+"s": 176.471,
+"a": [
+"Korea",
+"South Korea"
+]
+},
+{
+"n": "Japani",
+"s": 166.667,
+"a": [
+"Japan"
+]
+},
+{
+"n": "Venäjä",
+"s": 157.895,
+"a": [
+"Russia"
+]
+},
+{
+"n": "Tanska",
+"s": 150.0,
+"a": [
+"Denmark"
+]
+},
+{
+"n": "Viro",
+"s": 142.857,
+"a": [
+"Estonia"
+]
+},
+{
+"n": "Islanti",
+"s": 136.364,
+"a": [
+"Iceland"
+]
+},
+{
+"n": "Alankomaat",
+"s": 130.435,
+"a": [
+"Hollanti",
+"Netherlands",
+"Holland"
+]
+},
+{
+"n": "Brasilia",
+"s": 125.0,
+"a": [
+"Brazil"
+]
+},
+{
+"n": "Kolumbia",
+"s": 120.0,
+"a": [
+"Colombia"
+]
+},
+{
+"n": "Kuuba",
+"s": 115.385,
+"a": [
+"Cuba"
+]
+},
+{
+"n": "Meksiko",
+"s": 111.111,
+"a": [
+"Mexico"
+]
+},
+{
+"n": "Puerto Rico",
+"s": 107.143
+},
+{
+"n": "Barbados",
+"s": 103.448
+},
+{
+"n": "Belgia",
+"s": 100.0,
+"a": [
+"Belgium"
+]
+},
+{
+"n": "Argentiina",
+"s": 96.774,
+"a": [
+"Argentina"
+]
+},
+{
+"n": "Puola",
+"s": 93.75,
+"a": [
+"Poland"
+]
+},
+{
+"n": "Itävalta",
+"s": 90.909,
+"a": [
+"Austria"
+]
+},
+{
+"n": "Kreikka",
+"s": 88.235,
+"a": [
+"Greece"
+]
+},
+{
+"n": "Nigeria",
+"s": 85.714
+},
+{
+"n": "Etelä-Afrikka",
+"s": 83.333,
+"a": [
+"South Africa"
+]
+},
+{
+"n": "Ukraina",
+"s": 81.081,
+"a": [
+"Ukraine"
+]
+},
+{
+"n": "Skotlanti",
+"s": 78.947,
+"a": [
+"Scotland"
+]
+},
+{
+"n": "Sveitsi",
+"s": 76.923,
+"a": [
+"Switzerland"
+]
+},
+{
+"n": "Uusi-Seelanti",
+"s": 75.0,
+"a": [
+"New Zealand"
+]
+},
+{
+"n": "Israel",
+"s": 73.171
+},
+{
+"n": "Kiina",
+"s": 71.429,
+"a": [
+"China"
+]
+},
+{
+"n": "Intia",
+"s": 69.767,
+"a": [
+"India"
+]
+},
+{
+"n": "Turkki",
+"s": 68.182,
+"a": [
+"Turkey"
+]
+},
+{
+"n": "Tšekki",
+"s": 66.667,
+"a": [
+"Czech Republic"
+]
+},
+{
+"n": "Unkari",
+"s": 65.217,
+"a": [
+"Hungary"
+]
+},
+{
+"n": "Serbia",
+"s": 63.83
+},
+{
+"n": "Portugali",
+"s": 62.5,
+"a": [
+"Portugal"
+]
+},
+{
+"n": "Slovenia",
+"s": 61.224
+},
+{
+"n": "Liettua",
+"s": 60.0,
+"a": [
+"Lithuania"
+]
+},
+{
+"n": "Kroatia",
+"s": 58.824,
+"a": [
+"Croatia"
+]
+},
+{
+"n": "Bulgaria",
+"s": 57.692
+},
+{
+"n": "Latvia",
+"s": 56.604
+},
+{
+"n": "Romania",
+"s": 55.556
+},
+{
+"n": "Chile",
+"s": 54.545
+},
+{
+"n": "Slovakia",
+"s": 53.571
+},
+{
+"n": "Wales",
+"s": 52.632
+},
+{
+"n": "Pohjois-Irlanti",
+"s": 51.724,
+"a": [
+"Northern Ireland"
+]
+},
+{
+"n": "Kongon demokraattinen tasavalta",
+"s": 50.847,
+"a": [
+"Kongo",
+"DR Congo",
+"Congo"
+]
+},
+{
+"n": "Albania",
+"s": 50.0
+},
+{
+"n": "Georgia",
+"s": 49.18
+},
+{
+"n": "Moldova",
+"s": 48.387
+},
+{
+"n": "Thaimaa",
+"s": 47.619,
+"a": [
+"Thailand"
+]
+},
+{
+"n": "Armenia",
+"s": 46.875
+},
+{
+"n": "Egypti",
+"s": 46.154,
+"a": [
+"Egypt"
+]
+},
+{
+"n": "Valko-Venäjä",
+"s": 45.455,
+"a": [
+"Belarus"
+]
+},
+{
+"n": "Mali",
+"s": 44.776
+},
+{
+"n": "Iran",
+"s": 44.118
+},
+{
+"n": "Azerbaidžan",
+"s": 43.478,
+"a": [
+"Azerbaijan"
+]
+},
+{
+"n": "Venezuela",
+"s": 42.857
+},
+{
+"n": "Bosnia ja Hertsegovina",
+"s": 42.254,
+"a": [
+"Bosnia and Herzegovina"
+]
+},
+{
+"n": "Libanon",
+"s": 41.667,
+"a": [
+"Lebanon"
+]
+},
+{
+"n": "Taiwan",
+"s": 41.096
+},
+{
+"n": "Malta",
+"s": 40.541
+},
+{
+"n": "Indonesia",
+"s": 40.0
+},
+{
+"n": "Filippiinit",
+"s": 39.474,
+"a": [
+"Philippines"
+]
+},
+{
+"n": "Pohjois-Makedonia",
+"s": 38.961,
+"a": [
+"North Macedonia"
+]
+},
+{
+"n": "Uruguay",
+"s": 38.462
+},
+{
+"n": "Algeria",
+"s": 37.975
+},
+{
+"n": "Kypros",
+"s": 37.5,
+"a": [
+"Cyprus"
+]
+},
+{
+"n": "Marokko",
+"s": 37.037,
+"a": [
+"Morocco"
+]
+},
+{
+"n": "Senegal",
+"s": 36.585
+},
+{
+"n": "Peru",
+"s": 36.145
+},
+{
+"n": "Ghana",
+"s": 35.714
+},
+{
+"n": "Mosambik",
+"s": 35.294,
+"a": [
+"Mozambique"
+]
+},
+{
+"n": "Montenegro",
+"s": 34.884
+},
+{
+"n": "Malesia",
+"s": 34.483,
+"a": [
+"Malaysia"
+]
+},
+{
+"n": "Pakistan",
+"s": 34.091
+},
+{
+"n": "Tansania",
+"s": 33.708,
+"a": [
+"Tanzania"
+]
+},
+{
+"n": "Etiopia",
+"s": 33.333,
+"a": [
+"Ethiopia"
+]
+},
+{
+"n": "Kazakstan",
+"s": 32.967,
+"a": [
+"Kazakhstan"
+]
+},
+{
+"n": "Kamerun",
+"s": 32.609,
+"a": [
+"Cameroon"
+]
+},
+{
+"n": "Zimbabwe",
+"s": 32.258
+},
+{
+"n": "Kongon tasavalta",
+"s": 31.915,
+"a": [
+"Congo-Brazzaville"
+]
+},
+{
+"n": "Vietnam",
+"s": 31.579
+},
+{
+"n": "Luxemburg",
+"s": 31.25,
+"a": [
+"Luxembourg"
+]
+},
+{
+"n": "Trinidad ja Tobago",
+"s": 30.928,
+"a": [
+"Trinidad and Tobago"
+]
+},
+{
+"n": "Syyria",
+"s": 30.612,
+"a": [
+"Syria"
+]
+},
+{
+"n": "Kosovo",
+"s": 30.303
+},
+{
+"n": "Kenia",
+"s": 30.0,
+"a": [
+"Kenya"
+]
+},
+{
+"n": "Singapore",
+"s": 29.703
+},
+{
+"n": "Bangladesh",
+"s": 29.412
+},
+{
+"n": "Tunisia",
+"s": 29.126
+},
+{
+"n": "Uganda",
+"s": 28.846
+},
+{
+"n": "Sudan",
+"s": 28.571
+},
+{
+"n": "Guinea",
+"s": 28.302
+},
+{
+"n": "Norsunluurannikko",
+"s": 28.037,
+"a": [
+"Ivory Coast",
+"Côte d'Ivoire"
+]
+},
+{
+"n": "Saudi-Arabia",
+"s": 27.778
+},
+{
+"n": "Andorra",
+"s": 27.523
+},
+{
+"n": "Monaco",
+"s": 27.273
+},
+{
+"n": "Benin",
+"s": 27.027
+},
+{
+"n": "Uzbekistan",
+"s": 26.786
+},
+{
+"n": "Pohjois-Korea",
+"s": 26.549,
+"a": [
+"North Korea"
+]
+},
+{
+"n": "Haiti",
+"s": 26.316
+},
+{
+"n": "Afganistan",
+"s": 26.087,
+"a": [
+"Afghanistan"
+]
+},
+{
+"n": "Angola",
+"s": 25.862
+},
+{
+"n": "Namibia",
+"s": 25.641
+},
+{
+"n": "Kap Verde",
+"s": 25.424,
+"a": [
+"Cape Verde"
+]
+},
+{
+"n": "Mongolia",
+"s": 25.21
+},
+{
+"n": "Paraguay",
+"s": 25.0
+},
+{
+"n": "Guatemala",
+"s": 24.793
+},
+{
+"n": "Dominikaaninen tasavalta",
+"s": 24.59,
+"a": [
+"Dominican Republic"
+]
+},
+{
+"n": "Irak",
+"s": 24.39,
+"a": [
+"Iraq"
+]
+},
+{
+"n": "Panama",
+"s": 24.194
+},
+{
+"n": "Nepal",
+"s": 24.0
+},
+{
+"n": "Togo",
+"s": 23.81
+},
+{
+"n": "Niger",
+"s": 23.622
+},
+{
+"n": "Somalia",
+"s": 23.438
+},
+{
+"n": "Gambia",
+"s": 23.256,
+"a": [
+"The Gambia"
+]
+},
+{
+"n": "Liechtenstein",
+"s": 23.077
+},
+{
+"n": "Tšad",
+"s": 22.901,
+"a": [
+"Chad"
+]
+},
+{
+"n": "Fidži",
+"s": 22.727,
+"a": [
+"Fiji"
+]
+},
+{
+"n": "Ecuador",
+"s": 22.556
+},
+{
+"n": "Bolivia",
+"s": 22.388
+},
+{
+"n": "Yhdistyneet arabiemiraatit",
+"s": 22.222,
+"a": [
+"United Arab Emirates"
+]
+},
+{
+"n": "San Marino",
+"s": 22.059
+},
+{
+"n": "Mauritania",
+"s": 21.898
+},
+{
+"n": "Sambia",
+"s": 21.739,
+"a": [
+"Zambia"
+]
+},
+{
+"n": "Gabon",
+"s": 21.583
+},
+{
+"n": "Palestiina",
+"s": 21.429,
+"a": [
+"Palestine"
+]
+},
+{
+"n": "Kambodža",
+"s": 21.277,
+"a": [
+"Cambodia"
+]
+},
+{
+"n": "Suriname",
+"s": 21.127
+},
+{
+"n": "Bahama",
+"s": 20.979,
+"a": [
+"The Bahamas"
+]
+},
+{
+"n": "El Salvador",
+"s": 20.833
+},
+{
+"n": "Costa Rica",
+"s": 20.69
+},
+{
+"n": "Jemen",
+"s": 20.548,
+"a": [
+"Yemen"
+]
+},
+{
+"n": "Jordania",
+"s": 20.408,
+"a": [
+"Jordan"
+]
+},
+{
+"n": "Laos",
+"s": 20.27
+},
+{
+"n": "Sri Lanka",
+"s": 20.134
+},
+{
+"n": "Tadžikistan",
+"s": 20.0,
+"a": [
+"Tajikistan"
+]
+},
+{
+"n": "Belize",
+"s": 19.868
+},
+{
+"n": "Bhutan",
+"s": 19.737
+},
+{
+"n": "Liberia",
+"s": 19.608
+},
+{
+"n": "Keski-Afrikan tasavalta",
+"s": 19.481,
+"a": [
+"Central African Republic"
+]
+},
+{
+"n": "Burkina Faso",
+"s": 19.355
+},
+{
+"n": "Ruanda",
+"s": 19.231,
+"a": [
+"Rwanda"
+]
+},
+{
+"n": "Komorit",
+"s": 19.108,
+"a": [
+"Comoros"
+]
+},
+{
+"n": "Päiväntasaajan Guinea",
+"s": 18.987,
+"a": [
+"Equatorial Guinea"
+]
+},
+{
+"n": "Eritrea",
+"s": 18.868
+},
+{
+"n": "Färsaaret",
+"s": 18.75,
+"a": [
+"Faroe Islands"
+]
+},
+{
+"n": "Salomoninsaaret",
+"s": 18.634,
+"a": [
+"Solomon Islands"
+]
+},
+{
+"n": "Vanuatu",
+"s": 18.519
+},
+{
+"n": "Papua-Uusi-Guinea",
+"s": 18.405,
+"a": [
+"Papua New Guinea"
+]
+},
+{
+"n": "Guyana",
+"s": 18.293
+},
+{
+"n": "Grenada",
+"s": 18.182
+},
+{
+"n": "Honduras",
+"s": 18.072
+},
+{
+"n": "Nicaragua",
+"s": 17.964
+},
+{
+"n": "Kirgisia",
+"s": 17.857,
+"a": [
+"Kyrgyzstan"
+]
+},
+{
+"n": "Oman",
+"s": 17.751
+},
+{
+"n": "Qatar",
+"s": 17.647
+},
+{
+"n": "Grönlanti",
+"s": 17.544,
+"a": [
+"Greenland"
+]
+},
+{
+"n": "Turkmenistan",
+"s": 17.442
+},
+{
+"n": "Lesotho",
+"s": 17.341
+},
+{
+"n": "Malawi",
+"s": 17.241
+},
+{
+"n": "Madagaskar",
+"s": 17.143,
+"a": [
+"Madagascar"
+]
+},
+{
+"n": "Etelä-Sudan",
+"s": 17.045,
+"a": [
+"South Sudan"
+]
+},
+{
+"n": "Botswana",
+"s": 16.949
+},
+{
+"n": "Sierra Leone",
+"s": 16.854
+},
+{
+"n": "Swazimaa",
+"s": 16.76,
+"a": [
+"Eswatini"
+]
+},
+{
+"n": "Hongkong",
+"s": 16.667,
+"a": [
+"Hong Kong"
+]
+},
+{
+"n": "Guinea-Bissau",
+"s": 16.575
+},
+{
+"n": "Mansaari",
+"s": 16.484,
+"a": [
+"Isle of Man"
+]
+},
+{
+"n": "Aruba",
+"s": 16.393
+},
+{
+"n": "Saharan demokraattinen arabitasavalta",
+"s": 16.304,
+"a": [
+"Sahrawi Arab Democratic Republic"
+]
+}
+]
+},
+"kysymykset": [
+{
+"id": "paikat-biisi-kaupunki",
+"k": "Nimeä kaupunki, joka mainitaan jonkin biisin nimessä",
+"l": "paikat-biisi-kaupunki",
+"p": "lajit"
+},
+{
+"id": "paikat-biisi-suomipaikka",
+"k": "Nimeä suomalainen paikkakunta tai kaupunginosa, joka mainitaan jonkin biisin nimessä",
+"l": "paikat-biisi-suomipaikka",
+"p": "lajit"
+},
+{
+"id": "paikat-biisi-maa",
+"k": "Nimeä maa, joka mainitaan jonkin biisin nimessä",
+"l": "paikat-biisi-maa",
+"p": "lajit"
+},
+{
+"id": "paikat-nainen",
+"k": "Nimeä naisen etunimi, joka on jonkin biisin nimessä",
+"l": "paikat-nainen",
+"p": "lajit"
+},
+{
+"id": "paikat-mies",
+"k": "Nimeä miehen etunimi, joka on jonkin biisin nimessä",
+"l": "paikat-mies",
+"p": "lajit"
+},
+{
+"id": "paikat-elain",
+"k": "Nimeä eläin, joka on jonkin biisin tai artistin nimessä",
+"l": "paikat-elain",
+"p": "lajit"
+},
+{
+"id": "paikat-vari",
+"k": "Nimeä väri, joka on jonkin biisin nimessä",
+"l": "paikat-vari",
+"p": "lajit"
+},
+{
+"id": "paikat-ruoka",
+"k": "Nimeä ruoka tai juoma, joka on jonkin biisin nimessä",
+"l": "paikat-ruoka",
+"p": "lajit"
+},
+{
+"id": "paikat-ammatti",
+"k": "Nimeä ammatti tai arvonimi, joka on jonkin biisin nimessä",
+"l": "paikat-ammatti",
+"p": "lajit"
+},
+{
+"id": "paikat-automerkki",
+"k": "Nimeä automerkki, joka on jonkin biisin nimessä",
+"l": "paikat-automerkki",
+"p": "lajit"
+},
+{
+"id": "paikat-numero",
+"k": "Nimeä luku, joka on jonkin biisin nimessä",
+"l": "paikat-numero",
+"p": "lajit"
+},
+{
+"id": "paikat-keho",
+"k": "Nimeä kehonosa, joka on jonkin biisin nimessä",
+"l": "paikat-keho",
+"p": "lajit"
+},
+{
+"id": "paikat-festaripaikka",
+"k": "Nimeä suomalainen paikkakunta, jossa järjestetään musiikkifestivaali",
+"l": "paikat-festaripaikka",
+"p": "tapahtumat"
+},
+{
+"id": "paikat-viisukaupunki",
+"k": "Nimeä kaupunki, jossa on järjestetty Euroviisut",
+"l": "paikat-viisukaupunki",
+"p": "tapahtumat"
+},
+{
+"id": "paikat-viisufinaali",
+"k": "Nimeä maa, joka on ollut Euroviisujen finaalissa 2020-luvulla",
+"l": "paikat-viisufinaali",
+"p": "tapahtumat"
+},
+{
+"id": "paikat-viisukieli",
+"k": "Nimeä kieli, jolla on laulettu Euroviisuissa",
+"l": "paikat-viisukieli",
+"p": "tapahtumat"
+},
+{
+"id": "paikat-hittikieli",
+"k": "Nimeä kieli, jolla on tehty hittibiisi",
+"l": "paikat-hittikieli",
+"p": "lajit"
+},
+{
+"id": "paikat-artistimaa",
+"k": "Nimeä maa, josta tulee tunnettu artisti tai yhtye",
+"l": "paikat-artistimaa",
+"p": "lajit"
+}
+]
+}

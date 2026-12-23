@@ -316,7 +316,7 @@ KERAYS_POIS = {"klassinen-ooppera-fr", "klassinen-ooppera-de", "klassinen-oopper
                "ihmiset-yli80", "ihmiset-puoliso", "ihmiset-laulaja-yhtyeessa"}
 KERAYS_SUOSIO = {("klassinen-teokset-mozart", "Land der Berge"): 1, ("klassinen-teokset-mozart", "Land am Strome"): 1}
 KOODI = (HAK / "nimet.py").read_bytes() + re.search(rb"def tunniste.*?# -{5,} Listat.*?LISTAT\[lid\] = out", (HAK / "tee_peli.py").read_bytes(), re.S)[0]
-KESKEN = {"sanat.json"}      # keräys on vielä työn alla, ei peliin
+KESKEN = set()      # keräys on vielä työn alla, ei peliin
 for polku in sorted((DATA / "kerays").glob("*.json")):
     if polku.name in KESKEN:
         continue
@@ -500,7 +500,7 @@ K[:] = [q for q in K if _paras[q["k"]] is q]
 # Kirjainkysymyksiä olisi liikaa: "artisti alkaen A" riittää, eikä samaa
 # kysytä erikseen ulkomaisista, naisista ja miehistä. Muutama kysymys on
 # vaikea ilman alan harrastusta.
-LIIKAA = re.compile(r"^(ulkomaiset-alku-|suomi-(nainen|mies)-alku-|suomi-ykkos(single|albumi)(-yhtye|-nainen|-mies)?$|suomi-ykkosalbumi-ulkomainen$|thrash-yhtye$|lajit-tempo$|suomalainen-kapellimestari$)")
+LIIKAA = re.compile(r"^(ulkomaiset-alku-|suomi-(nainen|mies)-alku-|suomi-ykkos(single|albumi)(-yhtye|-nainen|-mies)?$|suomi-ykkosalbumi-ulkomainen$|thrash-yhtye$|lajit-tempo$|levyt-(live|nimikko|suomiyhtye|2020|1970|suomi-1980|suomimetalli)$|suomalainen-kapellimestari$)")
 K[:] = [q for q in K if not LIIKAA.match(q["id"])]
 # Käsin tarkistetut taivutukset: keruu kiersi epävarmat muodolla "biisi, jonka
 # esittää X" ja taivutti osan monisanaisista nimistä väärin.

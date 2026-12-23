@@ -23,7 +23,7 @@ def nrm(s):
 def monikot(s):
     """Todennäköiset monikon nominatiivit. Väärät muodot eivät haittaa, koska niitä ei kirjoita kukaan."""
     alku, _, w = s.rpartition(" ")
-    if len(w) < 3 or not w.islower() and not w.istitle() or w[-1] in "0123456789":
+    if len(w) < 3 or not w.islower() and not w.istitle() or w[-1] in "0123456789t":
         return []
     a = "ä" if not re.search("[aou]", w.split("-")[-1][-5:]) else "a"
     m = []
@@ -69,7 +69,111 @@ def monikot(s):
     return [(alku + " " if alku else "") + x for x in m]
 
 
-def rivit(osat):
+def harmonia(w):
+    return "a" if re.search("[aou]", w.split("-")[-1][-6:]) else "ä"
+
+
+# Sanat, joiden taivutus ei seuraa loppukirjaimia: partitiivi, genetiivi, monikon partitiivi.
+POIKKEUS = {w: m.split(",") for w, m in (x.split(":") for x in """
+kieli:kieltä,kielen,kieliä; järvi:järveä,järven,järviä; meri:merta,meren,meriä; kivi:kiveä,kiven,kiviä; lumi:lunta,lumen,lumia
+tuli:tulta,tulen,tulia; tähti:tähteä,tähden,tähtiä; ääni:ääntä,äänen,ääniä; uni:unta,unen,unia; pieni:pientä,pienen,pieniä
+mies:miestä,miehen,miehiä; lapsi:lasta,lapsen,lapsia; vesi:vettä,veden,vesiä; käsi:kättä,käden,käsiä; suuri:suurta,suuren,suuria
+nuori:nuorta,nuoren,nuoria; lehti:lehteä,lehden,lehtiä; onni:onnea,onnen,onnia; nimi:nimeä,nimen,nimiä; ovi:ovea,oven,ovia
+sää:säätä,sään,säitä; yö:yötä,yön,öitä; työ:työtä,työn,töitä; tie:tietä,tien,teitä; suu:suuta,suun,suita; puu:puuta,puun,puita
+kuu:kuuta,kuun,kuita; maa:maata,maan,maita; kengät:kenkiä,kenkien,kenkiä; hiki:hikeä,hien,hikiä; koski:koskea,kosken,koskia
+saari:saarta,saaren,saaria; kuusi:kuusta,kuusen,kuusia; susi:sutta,suden,susia; hiiri:hiirtä,hiiren,hiiriä; hirvi:hirveä,hirven,hirviä
+""".replace("\n", ";").split(";") if ":" in x for x in [x.strip()])}
+
+
+def heikko(w):
+    """Vartalo heikossa asteessa: teltta -> telta (genetiivin ja paikallissijojen pohja)."""
+    r, v = w[:-1], w[-1]
+    for h, h2 in (("kk", "k"), ("pp", "p"), ("tt", "t"), ("nk", "ng"), ("mp", "mm"), ("nt", "nn"),
+                  ("lt", "ll"), ("rt", "rr"), ("ht", "hd"), ("k", ""), ("p", "v"), ("t", "d")):
+        if r.endswith(h) and not r.endswith(("st", "sk", "sp", "tk")):
+            return r[: -len(h)] + h2 + v
+    return w
+
+
+def sijat(s, paikka=False):
+    """(yksikön muodot, monikon partitiivi, verbimuodot) viimeisestä sanasta."""
+    alku, _, w = s.rpartition(" ")
+    if len(w) < 3 or not re.fullmatch(r"[a-zåäö-]+", w):
+        return [], [], []
+    a = harmonia(w)
+    o = "o" if a == "a" else "ö"
+    yks, mon, verbi = [], [], []
+    viimeinen = w.split("-")[-1]
+    if viimeinen in POIKKEUS or any(w.endswith(k) and len(k) >= 4 for k in POIKKEUS):
+        k = viimeinen if viimeinen in POIKKEUS else next(k for k in POIKKEUS if len(k) >= 4 and w.endswith(k))
+        e = w[: -len(k)]
+        yks, mon = [e + POIKKEUS[k][0], e + POIKKEUS[k][1]], [e + POIKKEUS[k][2]]
+    elif w.endswith("minen"):
+        yks = [w[:-3] + "st" + a, w[:-3] + "sen"]
+        v = w[:-5]
+        if v and v[-1] in VOKAALIT:
+            verbi = [v + a]
+    elif w.endswith("nen"):
+        yks, mon = [w[:-3] + "st" + a, w[:-3] + "sen"], [w[:-3] + "si" + a]
+    elif w.endswith(("us", "ys")):
+        yks, mon = [w + "t" + a, w[:-1] + "ksen", w[:-1] + "den"], [w[:-1] + "ksi" + a]
+    elif w.endswith(("as", "äs", "is", "os", "ös", "es")):
+        yks = [w + "t" + a]
+        m = [x for x in monikot(w) if x.endswith("t")]
+        yks += [x[:-1] + "n" for x in m[:1]]
+    elif w[-1] == "n":
+        yks = [w + "t" + a]
+    elif w[-1] == "t":
+        return [], [], []  # monikkosanat (häät, kuulokkeet): muodot annetaan käsin
+    elif w[-1] not in VOKAALIT:
+        yks, mon = [w + "i" + a, w + "in"], [w + "ej" + a]
+    elif len(w) > 1 and w[-2] == w[-1]:
+        yks = [w + "t" + a, w + "n"]
+    elif w[-1] == "e":
+        yks, mon = [w + "tt" + a], [w + "it" + a]
+        yks += [x[:-1] + "n" for x in monikot(w) if x.endswith("eet")][:1]
+    else:
+        yks = [w + a, heikko(w) + "n"]
+        if w[-1] in "oöuy":
+            mon = [w + "j" + a]
+        elif w[-1] == "i":
+            mon = [w[:-1] + "ej" + a]
+            if len(w) >= 5 and w.endswith(("ari", "äri", "uri", "yri", "eri", "ori", "uli", "ali")):
+                mon.append(w[:-1] + "eit" + a)
+        elif w[-1] in "aä" and w[-2] not in VOKAALIT:
+            eka = re.search("[aeiouyäö]", w)
+            mon = [w[:-1] + ("i" + a if eka and eka.group() in "ouyö" else o + "j" + a)]
+            if len(re.findall("[aeiouyäö]+", w)) >= 3:
+                mon += [w[:-1] + o + "it" + a, w[:-1] + "i" + a]
+    if paikka and w[-1] in VOKAALIT and not w.endswith("minen"):
+        yks += [heikko(w) + "ss" + a, heikko(w) + "ll" + a]
+    etu = (alku + " ") if alku else ""
+    return [etu + x for x in yks], [etu + x for x in mon], [etu + x for x in verbi]
+
+
+PUHEKIELI = {w.split("|")[0]: w.split("|")[1:] for w in """
+olut|kalja|bisse|bisseä|bisseen|keppana|olvi; bajamaja|bajis|baja-maja; makkara|makkis|nakki; puhelin|puhelin|kännykkä|känny|luuri
+televisio|telkkari|telkku|töllö; kitara|skitta|kitsa; rummut|rumpali setti; kuulokkeet|luurit|nappikset; vahvistin|vahvari
+aurinkolasit|arskat; kumisaappaat|kumpparit; korkokengät|korkkarit; synttärit|synttäri
+häät|hää; festarit|festari; lenkkarit|lenkkari
+hampurilainen|burgeri|hampparia|hamppari; ranskalaiset|ranskikset|ranskiksia; jäätelö|jätski|jätskiä; limu|limppari; vessa|veski|huussi
+lompakko|lompsa; raha|fyrkka|massi|hillo; auto|kiesi; polkupyörä|fillari; kaveri|kamu|frendi; musiikki|musa|musiikkia; laulaja|laulajatar; opettaja|ope|maikka
+""".replace("\n", ";").split(";") for w in [w.strip()] if w}
+
+
+# Monikkomuotoisten hakusanojen yksikkö ja partitiivi (koneellinen taivutus ohittaa t-loppuiset).
+MONIKKOSANAT = {w.split("|")[0]: w.split("|")[1:] for w in """
+farkut|farkku|farkkuja; sukat|sukka|sukkia; eväät|eväs|eväitä; niitit|niitti|niittejä; maiharit|maihari|maihareita; lenkkarit|lenkkareita
+korvatulpat|korvatulppa|korvatulppia; kuulokkeet|kuulokkeita; aurinkolasit|aurinkolaseja; kumisaappaat|kumisaapas|kumisaappaita; housut|housu|housuja
+kengät|kenkä|kenkiä; rummut|rumpuja; juomat|juomia; kielet|kieliä; lahjat|lahjoja; korut|koruja; valot|valoja; sanat|sanoja; nuotit|nuotteja
+häät|häitä|häissä; hautajaiset|hautajaisia; synttärit|synttäreitä; festarit|festareita; ketjut|ketjuja; hupparit|huppareita; tanssijat|tanssijoita
+kynttilät|kynttilöitä; muistot|muistoja; kulkuset|kulkusia; lapset|lapsia; linnut|lintuja; kukat|kukkia; vaatteet|vaatteita; rahat|rahoja
+puhtaat vaatteet|puhtaita vaatteita; lasit|laseja; liput|lippuja; tähdet|tähtiä; silmät|silmiä; huulet|huulia; kyyneleet|kyyneleitä; unet|unia
+saappaat|saappaita; hanskat|hanskoja; korvikset|korviksia; kalsarit|kalsareita; shortsit|shortseja; verkkarit|verkkareita; bileet|bileitä; tanssit|tansseja
+""".replace("\n", ";").split(";") for w in [w.strip()] if w}
+
+
+def rivit(osat, paikka=False):
     r, hae = [], {}
     for osa in osat:
         for kohta in re.split(r"[;\n]", osa):
@@ -87,8 +191,19 @@ def rivit(osat):
                     hae[nrm(a)] = k
                     r[k]["a"].append(a)
     for k, v in enumerate(r):
-        for x in [v["n"]] + list(v["a"]):
-            for m in monikot(x):
+        for x in PUHEKIELI.get(v["n"], []) + [m for y in [v["n"]] + v["a"] for m in MONIKKOSANAT.get(y, [])]:
+            if nrm(x) not in hae:
+                hae[nrm(x)] = k
+                v["a"].append(x)
+    # Koneelliset muodot kierroksittain, jotta toisen rivin varmempi muoto ei jää arvatun alle.
+    pohjat = [[v["n"]] + list(v["a"]) for v in r]
+    muodot = [[sijat(x, paikka) for x in p] for p in pohjat]
+    for kierros in (lambda k: [m for x in pohjat[k] for m in monikot(x)],
+                    lambda k: [m for t in muodot[k] for m in t[0]],
+                    lambda k: [m for t in muodot[k] for m in t[2]],
+                    lambda k: [m for t in muodot[k] for m in t[1]]):
+        for k, v in enumerate(r):
+            for m in kierros(k):
                 if nrm(m) not in hae:
                     hae[nrm(m)] = k
                     v["a"].append(m)
@@ -140,6 +255,19 @@ ilo|iloisuus|riemu|iloinen; suru|surullisuus|surumielisyys|surullinen; nostalgia
 KYSYMYKSET = []
 
 
+TANSSIVAATE = """
+tanssimekko|kesämekko|mekko; hame|kellohame; juhlapuku|puku; kauluspaita; solmio|kravatti; tanssikengät; korkokengät|korkkarit; nahkapohjaiset kengät|popot; pikkutakki|bleiseri; housut|suorat housut; liivi; sukkahousut; paita; huivi|hartiahuivi; koru|korut|korvakorut; hajuvesi|partavesi|tuoksu; meikki|huulipuna; kampaus|hiukset; lippis|hattu|lierihattu; farkut; t-paita; pusero; vyö; henkselit; rusetti; kukka hiuksissa; käsilaukku|laukku; nenäliina
+"""
+
+DISKOLISA = """
+drinkit|juomat|booli; viini|kuohuviini|skumppa|samppanja; viina|vodka|viski|rommi|gini; limu|limsa|kokis; long drink|gt; tequila; jallu|jaloviina; salmiakkikossu|salmari; bilepaita; bilemekko; toppi; farkut; lenkkarit; nahkatakki; t-paita; hiuslakka|hiusgeeli; hajuvesi|partavesi; korut|korvakorut; huulipuna|ripsiväri; hyvä fiilis|fiilis; kaverit|porukka; tyttöjen ilta|poikien ilta; perjantai|lauantai|viikonloppu; yö; keskiyö; neonvärit; kynttilät; sohvat; peilit; rappuset|portaat; ovi; kyltti; dj-pöytä; soittolista|toivebiisi|toivekappale; kuulokkeet; mikrofoni; hikikarpalot; jalkakipu|rakkulat
+"""
+
+BANDIVAKI = """
+laulusolisti; soolokitaristi|komppikitaristi; kosketinsoittaja|pianisti; taustalaulaja; säveltäjä|biisintekijä|biisinikkari; sanoittaja; tuottaja; miksaaja|äänimies|ääniteknikko; roudari; keikkamyyjä|buukkari|ohjelmatoimisto; levy-yhtiö; kuski|autokuski; solisti; viulisti; saksofonisti; haitaristi; valomies; sovittaja; bändikämppä; soitonopettaja|soittotunnit; kuuntelijat|kuulijat; kriitikko; järjestäjä
+"""
+
+
 def q(tunnus, teksti, *osat, paikka="lajit"):
     KYSYMYKSET.append(("sanat-" + tunnus, teksti, paikka, osat))
 
@@ -150,7 +278,7 @@ cd-levy|cd|cd-levyt|levy|levyt|cedet; vinyyli|vinyylilevy|lp|lp-levy|älppäri|v
 
 q("bandin-perustaminen", "Nimeä asia, jota tarvitset bändin perustamiseen", """
 kitara|skitta|sähkökitara; rummut|rumpusetti|setti; basso|bassokitara; laulaja|solisti|vokalisti; soittajat|muusikot|jäsenet|jäsen|jäseniä|bändikaverit|kaverit|ystävät|porukka|ihmiset|soittaja; mikrofoni|mikki; treenikämppä|harjoitustila|treenis|treenitila|autotalli|kellari; vahvistin|vahvari; nimi|bändin nimi|bändinimi; rumpali; kitaristi; basisti; koskettimet|syntikka|piano|kiipparit; biisit|kappaleet|laulut|omat biisit|biisi|kappale|musiikki; soittotaito|taito|osaaminen|lahjakkuus|lahjat; raha|rahaa|rahoitus; aikaa|aika; innostus|innostusta|into|motivaatio|intohimo|halu; soittimet|soitin|instrumentit; treenit|treenaus|harjoittelu|harjoitukset; kaiuttimet|kaiutin|pa; johdot|piuhat|kaapelit; auto|paku|keikka-auto; sanoitukset|sanat|lyriikat; melodia; rytmitaju|sävelkorva|korva; kärsivällisyys|pitkäjänteisyys; yhteishenki|kemia; idea|visio; tyyli|genre|musiikkityyli; logo; imago|ulkonäkö; keikka|keikat; manageri; levytyssopimus|levysopimus; some|somekanavat|some-tili|instagram|tiktok; nettisivut|kotisivut; demo|demonauha|äänite; fanit|yleisö; korvatulpat|kuulosuojaimet; olut|kalja; nuotit; kalenteri|aikataulu; whatsapp-ryhmä|ryhmächat; lupa|naapurin lupa; vuokra|treenikämpän vuokra; uskallus|rohkeus; unelma|haave
-""", IHMISET, LAITTEISTO, SOITTIMET)
+""", BANDIVAKI, LAITTEISTO, SOITTIMET)
 
 q("musiikkipaikka", "Nimeä paikka, jossa kuulee musiikkia", PAIKAT_M)
 
@@ -166,11 +294,11 @@ mikrofoni|mikki; laulaminen|laulu|laulaja|laulajat; baari|pubi|kapakka|karaokeba
 
 q("tanssilava", "Nimeä asia, joka liittyy tanssilavoihin", """
 tango; humppa; orkesteri|tanssiorkesteri|bändi|tanssibändi|yhtye; paritanssi|parit|pari|tanssiminen|tanssit|tanssi; kesä|kesäilta|kesäyö; lavatanssit; hakeminen|tanssiin haku|naistenhaku|miestenhaku|haku; jenkka; valssi; iskelmä|iskelmämusiikki|iskelmät; solisti|laulaja; foksi|foxtrot|hidas foksi; tanssilattia|lattia|parketti; tanssiparketti; makkara|grillimakkara; järvi|lampi|järvenranta; hyttyset|hyttynen; lippu|pääsylippu|lipunmyynti; kahvio|kahvi|kahvila|kioski; limu|limsa|olut|kalja; juhannus|juhannustanssit; hidas|hitaat|slouvari; polkka; tanssikengät|kengät|korkokengät; mekko|hame|kesämekko; puku|solmio|kauluspaita; hiki|hikoilu; romantiikka|romanssi|rakkaus|flirtti; saattaminen|saatto; haitari|harmonikka; rumpali; paviljonki|katos|lavarakennus; pelti|puulattia; penkki|penkit|seinäruusu|seinäruusut; rivi|naisten rivi|miesten rivi; pakit|rukkaset; vanhukset|eläkeläiset; mummo|pappa; nostalgia; jive; rock and roll|rokki|buggi; bugg; salsa; fusku; samba; rumba; cha cha|chacha; letkajenkka|letkis; wienervalssi; hyppyjuoksu; masurkka; narikka; parkkipaikka|auto|polkupyörä; valot|lyhdyt|valosarja; juontaja|lavaemäntä; järjestyksenvalvoja|järkkäri; vihellys; sauna; uiminen; koivu|koivut; suomi|perinne|suomalaisuus; taksi|linja-auto; väliaika|tauko; viimeinen valssi|viimeinen tanssi
-""", VAATTEET)
+""", TANSSIVAATE)
 
 q("disko", "Nimeä asia, joka liittyy diskoon tai yökerhoon", """
 diskopallo|discopallo|peilipallo; dj|tiskijukka|deejii; tanssiminen|tanssi|bailaus|bilettäminen; tanssilattia|lattia; valot|diskovalot|värivalot|vilkkuvalot|strobovalo|strobo|välkkyvalot; musiikki|jumputus|bassot|jytke; drinkki|juoma|alkoholi|viina|cocktail; portsari|poke|järkkäri|järjestyksenvalvoja|vartija; jono; narikka|narikkamaksu; baaritiski|tiski|baari; olut|kalja|siideri|lonkero; shotti|shotit; iskeminen|iskurepliikki|flirtti|pokaaminen; meteli|melu|kova ääni|volyymi; kaiuttimet|kaiutin; savukone|savu; laser|laserit; sisäänpääsy|pääsymaksu|lippu; henkkarit|ikäraja|henkilöllisyystodistus|passi; hiki|hikoilu; pilkku|valomerkki|sulkemisaika; humala|känni|kännissä; krapula; taksi|taksijono; snägäri|grilli|yöpala|kebab; meikki; korkokengät|korot; minihame|mekko|bilevaatteet|juhlavaatteet; kauluspaita; leimasin|leima; ranneke; vip|vip-alue|kabinetti|looshi|looge; vesi; energiajuoma; vessa|vessajono; tupakkakoppi|tupakka|tupakkapaikka; suudelma|pussailu; tappelu; poistaminen|ulosheitto; hitaat|hidas; 70-luku|seitsenkytluku; abba; paljetti|paljetit|glitter|kimallus; leveälahkeiset housut|trumpettihousut|samettihousut; afro|afrotukka; john travolta|travolta; saturday night fever; levysoitin|vinyylit; teknobileet|tekno|house|edm; neonvalot|neon|uv-valo|ultravalo; vaahto|vaahtobileet; podium|koroke|tanssitaso|tanko; go go -tanssija|tanssijat; after party|jatkot; korvatulpat
-""", VAATTEET, JUOMAT)
+""", DISKOLISA)
 
 q("ooppera", "Nimeä asia, joka liittyy oopperaan", """
 laulaja|oopperalaulaja|solisti|diiva|primadonna; sopraano; tenori; orkesteri|sinfoniaorkesteri; lava|näyttämö; kapellimestari; esirippu|verho; puku|puvut|iltapuku|juhlapuku|roolivaatteet; aaria; kiikarit|oopperakiikarit|teatterikiikarit; baritoni; basso; oopperatalo|kansallisooppera; korkea ääni|korkeat äänet|huutaminen|vibrato; lavasteet|lavastus; väliaika; samppanja|kuohuviini|skumppa|shampanja; aplodit|taputukset|suosionosoitukset|bravo|bravo-huudot; orkesterimonttu|monttu; kuoro; italia|italian kieli|italialaisuus; kuolema|traagisuus|tragedia|draama; rakkaus; baletti|tanssija|balettitanssija; lihava nainen|viikinkikypärä|viikinkinainen; mozart; verdi; wagner; puccini; carmen; taikahuilu; la traviata|traviata; tosca; aida; figaro|figaron häät; madama butterfly|butterfly; mezzosopraano|mezzo; altto; libretto; tekstityslaite|tekstitys; yleisö|katsomo|parveke|aitio|permanto|parvi; lippu|liput|käsiohjelma|ohjelmalehtinen; narikka; alkusoitto|uvertyyri; näytös|kohtaus; rooli|näytteleminen; maskeeraus|meikki|maski; peruukki; viulu|viulut; harppu; huilu; musiikki; klassinen musiikki; savonlinna|olavinlinna|oopperajuhlat|savonlinnan oopperajuhlat; la scala; sydney|sydneyn oopperatalo; ohjaaja; säveltäjä; kuiskaaja; tahtipuikko; korut|helmet; smokki|frakki; pitkä esitys|tylsyys|nukahtaminen; kumarrus|kukat|kukkakimppu; lasin särkyminen|särkyvä lasi; pavarotti; callas|maria callas; karita mattila; topelius|soile isokoski; matti salminen|salminen; phantom of the opera|oopperan kummitus
@@ -190,13 +318,9 @@ laulu|laulaminen|biisi|kappale|laulukilpailu|kilpailu; pisteet|pisteiden anto|pi
 
 q("fanituote", "Nimeä asia, jonka fani voi ostaa keikalta tai artistin fanikaupasta", """
 bändipaita|t-paita|paita|keikkapaita|fanipaita|teepaita; huppari|college; levy|cd|cd-levy|levyt; vinyyli|vinyylilevy|lp; juliste|julisteet|posteri; lippis|lippalakki|lakki; pipo; muki|kahvimuki; kangaskassi|kassi|olkalaukku; rintamerkki|rintanappi|pinssi|nappi|pinssit; tarra|tarrat; avaimenperä; kangasmerkki|hihamerkki|selkämerkki; ranneke|rannekoru; huivi|fanihuivi|kaulaliina; lippu|fanilippu|banderolli; kiertuekirja|ohjelmalehtinen|kirja|valokuvakirja; kortti|fanikortti|postikortti|valokuva|kuva; nimmari|nimikirjoitus; plektra; rumpukapula|kapula; valotikku|hehkutikku|lightstick; sukat; kalsarit|bokserit|alushousut|stringit; hikinauha; kaulakoru|koru|riipus; korvakorut; sormus; kynttilä; juomapullo|vesipullo|termospullo; olutlasi|tuoppi|lasi|snapsilasi; pullonavaaja; sytkäri|sytytin; magneetti|jääkaappimagneetti; kalenteri; peitto|viltti; tyyny|tyynyliina; pyyhe|rantapyyhe; kengät|tennarit; takki|farkkutakki|tuulitakki; housut|collegehousut|verkkarit; hame|mekko; hansikkaat|lapaset|hanskat; maski|naamari; aurinkolasit; keikkalippu|seuraavan keikan lippu; kasetti|c-kasetti; dvd|blu-ray; heijastin; puhelimen kuoret|kuoret; pelikortit; palapeli; lautapeli; figuuri|nukke|pehmolelu|nalle; viini|olut|bändiolut|nimikko-olut|siideri|viina; karkki|salmiakki|kahvi; hot sauce|kastike|maustekastike; esiliina; grillikinnas; skeittilauta; kitara; hattu; lompakko; vyö|solki; solmio; tatuointitarra|siirtokuva; hajuvesi|tuoksu; korvatulpat; sateenvarjo|sadetakki; t-shirt; kiertuepaita
-""", VAATTEET)
+""")
 
 q("hevivaate", "Nimeä vaate tai asuste, jonka näet hevikeikalla", VAATTEET)
-
-q("rokkityyli", "Nimeä kampaus, asuste tai muu tyylikeino, joka kuuluu rokkiin", """
-pitkä tukka|pitkät hiukset|pitkä letti|hevitukka; nahkatakki|rotsi|nahkarotsi; irokeesi|irokeesikampaus; tatuointi|tatskat|tatuoinnit; niitit|niittivyö|niittiranneke|piikit; lävistys|lävistykset; rasvaletti|rasvattu tukka|elvis-tukka|elvistukka|tötterötukka|kiehkura|pompadour; bändipaita|t-paita; takatukka|piikkitukka; mustat vaatteet|musta|mustat; farkut|pillifarkut|repaleiset farkut|rikkinäiset farkut; maiharit|bootsit|nahkasaappaat; aurinkolasit|mustat lasit|arskat; parta|viikset|pulisongit; permanentti|pöyheä tukka|tupeerattu tukka|tupeeraus; värjätty tukka|värjätyt hiukset|pinkki tukka|musta tukka; otsatukka|otsis; kalju|kaljupää; rastat|rastatukka; poninhäntä; huivi|bandana|otsapanta; silinteri|hattu; kajaali|silmämeikki|meikki|naamamaali; mustat kynnet|kynsilakka; nahkahousut; ketjut|ketju|lompakkoketju; sormukset|pääkallosormus|pääkallot|pääkallo; kaulakoru|risti; hihaton paita|hihaton; farkkuliivi|liivi|merkkiliivi; kangasmerkit; hikinauha; vyö|iso vyönsolki|solki; pyyhe; savuke|tupakka|rööki; kitara; sarvimerkki|sormimerkki|pirunsarvet|rock-merkki|devil horns; kieli ulkona; headbanging|hevipäänheiluttelu|pään heiluttaminen; ilmakitara; crowd surfing|stagediving|lavasukellus
-""", VAATTEET)
 
 q("tunne", "Nimeä tunne, jonka musiikki voi herättää", TUNTEET)
 
@@ -253,12 +377,237 @@ LISA["lahto"] = """kaveri haluaa pois; puoliso haluaa pois; lippu loppu; rahat l
 LISA["rumpusetti"] = """kaiutin; vahvistin; sordiino|vaimennin|teippi; kiinnike|klemmu; jalat; räikkä; triangeli; clap stack|stack; symbaalin nuppi|huopa; kapulalaukku; harjoituspädi|pädi"""
 LISA["elainaani"] = """lintuparvi; käki; kirahvi; tikli; vuorileijona|puuma; pantteri; gorilla; simpanssi; kojootti; sakaali; bambi; laama; alpakka; ankanpoikanen; kananpoikanen|tipu; koiranpentu|pentu; kissanpentu; käärme; krokotiili; merileijona; pingviini; flamingo; kondori; kotka|merikotka; haukka; pähkinähakki; närhi; rautiainen; sirittäjä; satakielinen"""
 
+# ---------------------------------------------------------------- laajat aihepiirit
+
+B = {}
+B["genre"] = """pop|popmusiikki; rock|rokki|rock-musiikki; iskelmä|iskelmämusiikki; metalli|metal|heavy|hevi|raskas musiikki; rap|räppi|hiphop|hip hop; klassinen|klassinen musiikki; jazz|jatsi; blues; country|kantri; reggae; disco|diskomusiikki; tekno|techno; house; trance; edm|elektroninen musiikki|konemusiikki; punk|punkrock; soul; funk; r&b|rnb; gospel; kansanmusiikki|folk; tango; humppa; jenkka; polkka; valssi; schlager; k-pop|kpop; indie; grunge; hard rock|hardrock; death metal|kuolometalli; black metal; thrash; power metal; progressiivinen rock|proge; suomirock|suomi-rock; suomipop; lastenmusiikki; joulumusiikki; ooppera; musikaali; elokuvamusiikki|soundtrack; dubstep; drum and bass|dnb; ambient; lo-fi|lofi; trap; latino|latinomusiikki; salsa; reggaeton; ska; swing; bossa nova; flamenco; hengellinen musiikki; marssimusiikki; puhallinmusiikki; a cappella; new age; synthpop; eurodance|eurodisco; hardstyle; rockabilly; rock and roll|rock n roll; emo; hardcore; nu metal; folk metal; sinfoninen metalli; instrumentaalimusiikki|instrumentaali"""
+B["soitin2"] = """rumpukapula; symbaali; ksylofoni; kellopeli; nokkahuilu; tamburiini; triangeli; rytmimunat; kapulat; djembe; bongorummut; harppu; urut; klarinetti; oboe; fagotti; pasuuna; tuuba; käyrätorvi; baritonitorvi; kornetti; piccolo; alttohuilu; bassoklarinetti; englannintorvi; cembalo; klavikordi; kanteleet; jouhikko; virsikantele; munniharppu; huiluharmonikka|melodica; kaksirivinen; sello; kontrabasso; alttoviulu; viola; balalaikka; sitraa|sitra; lyyra; luuttu; banjo; mandoliini; ukulele; säkkipilli; panhuilu; okariina; didgeridoo; sitar; tabla; kalimba|peukalopiano; vibrafoni; marimba; kongarumpu; timbale; guiro; claves|klavesit; marakassit; kastanjetit; gongi; patarumpu; lautaset; tuubakello|putkikellot; vihellyspilli; kazoo; teremin; sahasoitto|laulava saha; lusikat; pesulauta; urkuharmoni; midi-kosketin|midikoskettimet; rumpukone; launchpad"""
+B["tekniikka"] = """radio; televisio|telkkari|tv; puhelin|kännykkä|älypuhelin|luuri; tietokone|kone|pc; läppäri|kannettava tietokone; tabletti|ipad; kuulokkeet|luurit; nappikuulokkeet|napit|airpodsit|airpods; kaiutin|kajari; bluetooth-kaiutin|bluetooth kaiutin|bt-kaiutin; soundbar; stereot|stereolaitteet; vahvistin|vahvari; levysoitin; cd-soitin; kasettisoitin|kasettinauhuri|mankka; korvalappustereot|walkman; mp3-soitin|mp3|ipod; minidisc; kelanauhuri; gramofoni; jukebox; autoradio|autostereot; dvd-soitin; blu-ray-soitin; videot|videonauhuri|vhs; pelikonsoli|playstation|xbox|nintendo; projektori|videotykki; näyttö|screeni|ruutu; kamera; videokamera; gopro; drooni|drone|kopteri; kaukosäädin|kapula; laturi; akku; paristo|patteri; johto|piuha; jatkojohto; jakorasia|haaroitin; adapteri; muistitikku|usb-tikku|tikku; muistikortti; kovalevy; netti|internet|wifi; bluetooth; spotify; youtube; tiktok; suoratoistopalvelu|striimaus|striimi; sovellus|äppi; soittolista; mikseri; mikrofoni|mikki; studiomonitorit; äänikortti; synteettinen ääni|autotune|viritysohjelma; tekoäly; satelliitti; antenni; nappula|nappi; volyyminuppi|volyymi|äänenvoimakkuus; älykello; älykaiutin|alexa|google home; vinkki; printteri|tulostin; kopiokone; laskin; herätyskello; subwoofer|subbari|bassokaiutin; equalizer|taajuuskorjain; megafoni; kuulutusjärjestelmä|kuulutukset; langaton mikki; dj-pöytä|dj-kontrolleri"""
+B["esine"] = """tuoli; pöytä; sohva; nojatuoli; penkki; jakkara; hylly; kaappi; laatikko; matto; verho; peili; ikkuna; ovi; lamppu|valaisin; kynttilä; kello; taulu; juliste; valokuva; kukka|kukat; maljakko; kirja; lehti; vihko; kynä; paperi; sakset; teippi; liima; avaimet|avain; lompakko; käsilaukku; reppu; kassi; muovipussi; laukku; sateenvarjo; silmälasit|rillit; kampa; hiusharja; hammasharja; pyyhe; tyyny; peitto|viltti; lakana; muki; lasi; tuoppi; pullo; tölkki|tölkit; kuppi; lautanen; haarukka; veitsi; lusikka; kattila; pannu; roskakori|roskis; ämpäri; luuta|harja; sytkäri|sytytin; tulitikut; tupakka|savuke; nuuska; purkka; nenäliina|nessu; käsidesi; laastari; lääke|lääkkeet; rahat|raha; kolikko|kolikot; seteli; pankkikortti|luottokortti|kortti; kuitti; lippu; kirje; postikortti; lahja|paketti; rusetti|nauha; ilmapallo; konfetti; serpentiini; koriste|koristeet; lelu; nalle|pehmolelu; pallo; noppa; pelikortit; vaasi; naru|köysi; vasara; naula; ruuvi; tikkaat|tikapuut; kyltti; lippu lipputangossa|lippusalko; aita; porras|portaat; matkalaukku; kangas; neula; lanka; nappi; vetoketju; kirjekuori; tarra; magneetti; avaimenperä"""
+B["vaate2"] = """t-paita|teepaita; paita; kauluspaita; pusero; villapaita|neule; huppari; college|collegepaita; toppi; hihaton paita; liivi; takki; nahkatakki|rotsi; farkkutakki; tuulitakki; talvitakki|toppatakki; sadetakki; villakangastakki; bleiseri|pikkutakki; puku; frakki; smokki; iltapuku; hääpuku; mekko; hame; minihame; housut; farkut; shortsit; verkkarit|verryttelyhousut; legginsit|leggarit; haalarit; uikkarit|uimapuku; bikinit; alushousut|kalsarit|pikkarit; boxerit|bokserit; rintaliivit|rintsikat; sukat; villasukat; sukkahousut|sukkikset; verkkosukat; korsetti; kengät; lenkkarit; tennarit; saappaat; maiharit; kumisaappaat|kumpparit; korkokengät|korkkarit; sandaalit; crocsit; varvastossut; aamutossut|tossut; mokkasiinit; cowboy-bootsit|bootsit; lippis; pipo; hattu; baretti; silinteri; cowboyhattu|stetson; kypärä; huivi; kaulahuivi|kaulaliina; bandana; panta|otsapanta; hikinauha; hiusdonitsi|hiuslenkki; pinni|hiuspinni; peruukki; solmio|kravatti; rusetti; vyö; henkselit; hansikkaat|hanskat; lapaset|tumput; kintaat; rannekoru|ranneke; kaulakoru; korvakorut|korvikset; sormus; kello|rannekello; riipus; kettinki|ketju; rintaneula|rintakoru; pinssi|rintanappi; aurinkolasit; silmälasit; naamio|maski; vyölaukku; olkalaukku; reppu; käsilaukku; viitta; kaapu; kilt|kiltti; kansallispuku; univormu; turkki|turkis; poncho; kimono; tutu; tiara|kruunu; höyhenboa|boa; kauluri; säärystimet; kalvosinnapit; taskuliina; lävistys; tatuointi; meikki; huulipuna; kajaali; ripsiväri|maskara; luomiväri; kynsilakka; glitter|kimalle; tekoripset; hiusväri|värjätyt hiukset; parta; viikset; partakoru"""
+B["ihminen2"] = """äiti|mutsi; isä|faija; vanhemmat; lapsi|lapset; vauva; sisko; veli; mummo|mummi|isoäiti; pappa|vaari|ukki|isoisä; täti; setä; eno; serkku; puoliso; vaimo; mies; tyttöystävä; poikaystävä; kumppani; eksä; kaveri|ystävä; naapuri; työkaveri; pomo|esimies; opettaja|ope; oppilas; rehtori; lääkäri; hoitaja; poliisi; palomies; vartija; järjestyksenvalvoja|järkkäri; portsari; baarimikko; tarjoilija; kokki; myyjä; asiakas; taksikuski|kuski; bussikuski; siivooja; vahtimestari; talkoolainen|vapaaehtoinen; pappi; kanttori; urkuri; juontaja; toimittaja; kuvaaja; meikkaaja; stylisti; kampaaja; puvustaja; lavastaja; ohjaaja; koreografi; tanssija; näyttelijä; koomikko; taikuri; klovni|pelle; akrobaatti; tuottaja; manageri; sanoittaja; säveltäjä; sovittaja; äänittäjä; miksaaja; valomies; roudari; dj; laulaja; kitaristi; basisti; rumpali; kosketinsoittaja; viulisti; saksofonisti; trumpetisti; haitaristi; huilisti; kapellimestari; kuoronjohtaja; taustalaulaja; räppäri; yleisö; fani; bändäri; turisti; humalainen|känniläinen; häirikkö; juhlakalu|sankari; vieras; isäntä; emäntä; kuuluttaja; tuomari; kilpailija; voittaja; julkkis|julkisuuden henkilö; vaikuttaja|somevaikuttaja|tubettaja; presidentti; kuningas; prinsessa; sotilas; merimies; opiskelija; eläkeläinen|vanhus; nuori|teini"""
+B["paikka2"] = """koti; olohuone; keittiö; makuuhuone; lastenhuone; kylpyhuone; vessa|wc; eteinen; parveke; terassi; piha|takapiha; puutarha; autotalli; kellari; ullakko|vintti; rappukäytävä; hissi; naapuri; kesämökki|mökki; sauna; ranta|uimaranta; laituri; järvi; meri; vene; laiva|risteily; satama; lentokone; lentokenttä; juna; rautatieasema; metro; raitiovaunu|ratikka|spora; bussi; bussipysäkki|pysäkki; taksi; auto; pyörätie|lenkkipolku; katu; tori; kauppatori; puisto; metsä; tunturi|lappi; laskettelukeskus; luistinrata|jäähalli; urheiluhalli|liikuntasali; kuntosali; stadion; uimahalli; kylpylä; keilahalli; biljardisali; kasino; huvipuisto|tivoli; sirkus; eläintarha; museo; taidegalleria; kirjasto; teatteri; elokuvateatteri; ooppera; konserttisali|konserttitalo; musiikkitalo; kesäteatteri; laululava; tanssilava; klubi|keikkapaikka; yökerho|disko; baari|pubi; karaokebaari; ravintola; kahvila; pikaruokaravintola|hesburger|mcdonalds; grilli|snägäri; kauppa; ruokakauppa|marketti; kauppakeskus|ostoskeskus; tavaratalo; vaatekauppa; kirpputori|kirppis; apteekki; alko; pankki; posti; kioski; huoltoasema; parkkihalli|parkkipaikka; hotelli; hostelli; leirintäalue; koulu; luokka|luokkahuone; päiväkoti; yliopisto; työpaikka|toimisto; tehdas; työmaa; maatila; navetta; korjaamo; sairaala; terveyskeskus; hammaslääkäri; kampaamo|parturi; hieronta; vanhainkoti|palvelutalo; kirkko; kappeli; hautausmaa; seurakuntatalo; työväentalo|seurantalo; nuorisotalo; kylätalo; armeija|kasarmi; vankila; eduskunta; linna; studio; treenikämppä; musiikkiopisto|konservatorio; festarialue|festarit; messukeskus; markkinat"""
+B["teko"] = """laulaminen|laulaa|laulu; tanssiminen|tanssia|tanssi; kuunteleminen|kuunnella|kuuntelu; soittaminen|soittaa|soitto; hyräileminen|hyräillä|hyräily; viheltäminen|viheltää|vihellys; taputtaminen|taputtaa|taputus|taputukset; hurraaminen|hurrata; huutaminen|huutaa|huuto; kiljuminen|kiljua|kiljunta; hyppiminen|hyppiä|hyppiminen; heiluminen|heilua; nyökyttely|nyökytellä|pään nyökyttely; jalan naputtaminen|jalalla naputtaminen|naputella|taputtaa jalalla; sormien napsuttelu|napsutella; rummuttaminen|rummuttaa; ilmakitara|soittaa ilmakitaraa; juominen|juoda; syöminen|syödä; jonottaminen|jonottaa|jono; istuminen|istua; seisominen|seistä; käveleminen|kävellä|kävely; juokseminen|juosta|juokseminen|lenkkeily|lenkillä käynti; pyöräily|pyöräillä; ajaminen|ajaa|autoilu; siivoaminen|siivota|siivous; tiskaaminen|tiskata|tiskaus; imurointi|imuroida; pyykinpesu|pestä pyykkiä; ruoanlaitto|kokata|kokkaus|leipominen; nukkuminen|nukkua|torkkuminen; rentoutuminen|rentoutua|chillailu|chillata; lukeminen|lukea; opiskelu|opiskella|läksyt|läksyjen teko; työnteko|työskennellä; pelaaminen|pelata; neulominen|neuloa; piirtäminen|piirtää|maalaaminen|maalata; suihkussa käynti|peseytyminen; saunominen|saunoa; kylpeminen|kylpeä; meikkaaminen|meikata; pukeutuminen|pukeutua; treenaaminen|treenata|kuntoilu|jumppa; venyttely|venytellä; jooga|joogata; meditointi|meditoida; itkeminen|itkeä|itku; nauraminen|nauraa|nauru; hymyileminen|hymyillä; haaveilu|haaveilla|päiväunelmointi; muisteleminen|muistella; ajatteleminen|ajatella|miettiä; juttelu|jutella|puhuminen; halaaminen|halata|halaus; suuteleminen|suudella|pussailu; flirttailu|flirttailla; kuvaaminen|kuvata|valokuvaus|videokuvaus; somettaminen|somettaa|selailu|puhelimen selailu; matkustaminen|matkustaa; kalastus|kalastaa; puutarhanhoito|puutarhatyöt; lumityöt; remontointi|remontoida"""
+B["adj"] = """hyvä; huono; iloinen; surullinen; nopea; hidas; rauhallinen; menevä; tarttuva; kaunis; ruma; haikea; kova; hiljainen; äänekäs; rento; energinen; tylsä; ärsyttävä; mahtava|mahtipontinen; upea; ihana; kamala; hirveä; loistava; erinomainen; keskinkertainen; rytmikäs; melodinen; herkkä; raskas; kevyt; romanttinen; nostalginen; melankolinen; synkkä; valoisa|pirteä; pirteä; reipas; hauska; koominen; vakava; koskettava; liikuttava; tunteikas; tunteellinen; dramaattinen; juhlava; harras; villi; raju; aggressiivinen; vihainen; pehmeä; kovaääninen; tanssittava; bailattava; groovy|svengaava; letkeä; jumputtava|jumputus; monotoninen; yksitoikkoinen; toistava; monipuolinen; monimutkainen; yksinkertainen; helppo; vaikea; erikoinen; omaperäinen; tavallinen; geneerinen|hengetön; kaupallinen; underground; klassikko|klassinen; ajaton; vanha; uusi; tuore; vanhanaikaisen|vanhanaikainen; moderni; retro; trendikäs; suosittu; tuntematon; kuuluisa; legendaarinen; ikoninen; lapsellinen; aikuismainen; rohkea; härski; kiltti; positiivinen; negatiivinen; toiveikas; lohduttava; rauhoittava; uneliaaksi|unettava; herättävä; voimaannuttava; inspiroiva; hypnoottinen; psykedeelinen; kokeellinen; akustinen; elektroninen; instrumentaalinen; suomalainen; englanninkielinen; pitkä; lyhyt; korkea; matala; kirkas; samea; puhdas; säröinen; rosoinen; siisti|cool; makea; imelä; siirappinen; juustoinen|cheesy; nolo; mauton; tyylikäs; laadukas; taidokas; mestarillinen; eeppinen; massiivinen; minimalistinen; kesäinen; talvinen; jouluinen; seksikäs; intiimi; pelottava; jännittävä; outo; hullu; tajunnanräjäyttävä; koukuttava; unohtumaton; mitäänsanomaton; vangitseva"""
+B["aani"] = """musiikki; laulu; puhe; huuto; kuiskaus; nauru; itku; taputukset; vihellys; hyräily; rummutus; basso|bassot|jytke; melu|meteli; kohina; surina; humina; pauke; räjähdys; kilinä; kolina; narina; natina; kahina; rapina; ropina; tikitys; piippaus; pirinä; soitto|soittoääni; hälytys|sireeni; kellonsoitto|kirkonkellot; torven töötötys|töötti; moottorin hurina|hurina; kaiku; kierto|mikin kierto|vinkuna|ulvonta; särö; hiljaisuus; yskiminen|yskä; aivastus; kuorsaus; askeleet; ovien paukunta|pauke; lasien kilinä; puheensorina|sorina|mölinä; bravo-huuto; buuaus; encore-huuto|we want more|lisää-huudot"""
+B["haju"] = """hiki|hien haju; olut|kaljan haju; tupakka|tupakansavu; savu|savukoneen savu; hajuvesi|parfyymi; deodorantti; makkaran tuoksu|grillin tuoksu; ruoan tuoksu; kahvin tuoksu; nahka|nahan tuoksu; ruoho; sade|sateen tuoksu; bajamajan haju|bajamaja; vanha paperi; muovi|uuden muovin tuoksu; suitsuke; kynttilä|steariini; kuusi|joulukuusen tuoksu; meri-ilma; aurinkorasva|aurinkorasvan tuoksu"""
+B["saa"] = """aurinko|auringonpaiste|paiste; sade|vesisade; kaatosade|rankkasade; tihku; ukkonen|myrsky; salama; tuuli|viima; pakkanen|kylmyys; helle|kuumuus; lumi|lumisade; räntä; rakeet; sumu; pilvet|pilvinen; sateenkaari; muta|kura|lätäkkö; jää|liukkaus; pölyä|pöly"""
+B["aika"] = """ilta; yö; aamu; päivä; iltapäivä; keskiyö; aamuyö; perjantai; lauantai; sunnuntai; maanantai; viikonloppu; kesä; talvi; kevät; syksy; juhannus; joulu; vappu; uusivuosi; loma; syntymäpäivä; auringonlasku; auringonnousu; puolenyön aika; pilkkuaika; lapsuus; nuoruus; vanhuus; tulevaisuus; menneisyys; 70-luku; 80-luku; 90-luku; 2000-luku"""
+B["luonto"] = """puu; koivu; kuusi; mänty; pihlaja; omenapuu; metsä; järvi; meri; joki; puro; koski; vesiputous; ranta; hiekka; kivi; kallio; vuori; tunturi; saari; suo; niitty; pelto; heinä; ruoho|nurmikko; kukka; ruusu; kielo; voikukka; sieni; marja; mustikka; mansikka; lehti; oksa; juuri; taivas; aurinko; kuu; tähti; pilvi; sateenkaari; revontulet; horisontti; aalto; jää; lumi; nuotio; polku; luola; laguuni; aavikko; palmu; viidakko"""
+B["kulku"] = """auto; moottoripyörä|mopo|motskari; mopedi; polkupyörä|pyörä|fillari; bussi; juna; laiva; vene; lentokone; helikopteri; limusiini|limu-auto; taksi; traktori; hevonen ja kärryt|vankkurit; reki; kuorma-auto|rekka; pakettiauto|paku; avoauto; urheiluauto; raketti; ilmapallo|kuumailmapallo; skeittilauta; rullaluistimet; potkulauta|skuutti; suksi"""
+B["ruoka2"] = """leipä; voileipä; puuro; keitto; lihapullat; makaronilaatikko; pasta|spagetti; riisi; peruna; muusi|perunamuusi; salaatti; pihvi; kana; kala; lohi; silakka; sushi; pizza; hampurilainen; kebab; ranskalaiset; nakit; makkara; letut; vohveli; pulla; kakku|täytekakku; piirakka|piiras; keksi|pikkuleipä; suklaa; karkki; sipsit; popcorn; pähkinät; jäätelö; vanukas; jogurtti; juusto; kinkku; muna; omena; banaani; appelsiini; mansikka; vesimeloni; viinirypäleet; kurkku; tomaatti; porkkana; dippi; cocktailpalat|naposteltavat; voileipäkakku; karjalanpiirakka; lihapiirakka; hernekeitto; kaalikääryle; mämmi; rosolli; salmiakki; lakritsi; purkka; tikkari; hattara"""
+B["juoma2"] = """vesi; maito; piimä; mehu; limu|limsa; kahvi; tee; kaakao; olut|kalja|bisse; siideri; lonkero; viini; kuohuviini|skumppa; samppanja; viina; vodka; viski; konjakki; rommi; gini; likööri; drinkki; booli; sima; glögi; energiajuoma; urheilujuoma; smoothie; pirtelö; jäätee; vissy"""
+B["tunne2"] = """ilo; suru; rakkaus; viha; pelko; jännitys; onni; kaipaus; ikävä; nostalgia; haikeus; toivo; yksinäisyys; mustasukkaisuus; kateus; häpeä; ylpeys; helpotus; kiitollisuus; pettymys; raivo; ärsytys; innostus; väsymys; tylsyys; rauha; onnellisuus; ihastus; intohimo; lohtu; vapaus; katumus; ahdistus; huoli; yllätys; hämmennys; liikutus; riemu; euforia; melankolia; nolous; myötätunto; ystävyys; unelmat|haaveet; muistot"""
+B["juhla2"] = """häät; synttärit; hautajaiset; ristiäiset; rippijuhlat; ylioppilasjuhlat; valmistujaiset; kihlajaiset; polttarit; läksiäiset; tuparit; pikkujoulut; joulu; juhannus; vappu; uusivuosi; pääsiäinen; halloween; itsenäisyyspäivä; äitienpäivä; isänpäivä; ystävänpäivä; kevätjuhla; penkkarit; vanhojen tanssit; festarit; konsertti; keikka; gaala; kilpailu; ottelu; olympialaiset; paraati; markkinat; messut; illanistujaiset; kotibileet; vuosipäivä; hääpäivä; kesäloma"""
+B["kauppa"] = """kassa; myyjä; asiakas; hylly; teline; tiski; hintalappu; alennus|ale; tarjous; kuitti; maksupääte; lahjakortti; muovikassi; kangaskassi; ostoskori|kori; jono; näyteikkuna; mainos; kyltti; aukioloajat; ovi; valot; matto; peili; tuoli; sohva; pahvilaatikko|laatikko; varasto; hälytinportit; valvontakamera; vartija; taustamusiikki; kahvikone; vaihtorahat|kolikot; setelit; pankkikortti; kanta-asiakaskortti; lahjapaperi; rusetti; esittelypiste; uutuudet; bestseller|myydyimmät; suosittelut"""
+B["elain2"] = """lintu; koira; kissa; hevonen; lehmä; sika; lammas; vuohi; kana; kukko; ankka; hanhi; joutsen; kurki; haikara; flamingo; pingviini; papukaija; kanarialintu; pöllö; kotka; haukka; korppi; varis; harakka; lokki; kyyhky; pääsky; varpunen; tiainen; käki; satakieli; leivonen; peippo; rastas; tikka; sorsa; kalkkuna; riikinkukko; strutsi; susi; karhu; kettu; ilves; ahma; hirvi; peura; poro; jänis|pupu; orava; siili; mäyrä; majava; saukko; hylje; valas; delfiini; hai; kala; sammakko; käärme; lisko; kilpikonna; krokotiili; leijona; tiikeri; norsu; kirahvi; seepra; virtahepo; sarvikuono; kameli; apina; gorilla; panda; koala; kenguru; lepakko; hiiri; rotta; marsu; hamsteri; kani; mehiläinen; ampiainen; kimalainen; kärpänen; hyttynen; sirkka; perhonen; hämähäkki; muurahainen; mato; etana; lohikäärme; yksisarvinen; dinosaurus"""
+
+# Mitkä aihepiirit kunkin kysymyksen häntään liitetään (vain kysymykseen sopivat).
+
+# ---------------------------------------------------------------- uudet kysymykset
+
+q("videolla", "Nimeä asia, jonka näet musiikkivideolla", """
+laulaja|artisti|solisti; tanssija|tanssijat|taustatanssijat; auto|urheiluauto|avoauto; bändi|yhtye; soittimet|soitin|kitara; tanssiminen|tanssi|koreografia; nainen|naiset|kaunis nainen; mies|miehet; raha|rahaa|setelit; savu|savukone; valot|värivalot; kaupunki|katu; ranta|meri|hiekkaranta; tuli|liekit|räjähdys; mikrofoni|mikki; rummut; bileet|juhlat; sade; koira; uima-allas; korut|kultaketju|ketjut; aurinkolasit; huulisynkka|playback; lähikuva; hidastus; suudelma|pussailu; rakkaustarina|pariskunta; itku|kyyneleet; juoksu|juokseminen; autio maasto|aavikko; metsä; vuoret; auringonlasku; sänky|makuuhuone; peili; puhelin; moottoripyörä; hevonen; vene|jahti; helikopteri; yksityiskone|lentokone; katto|kattoterassi; graffiti; animaatio|piirroshahmo; erikoistehosteet|tehosteet; green screen; mustavalkokuva; tekstit|sanat ruudulla; logo; tuotesijoittelu|mainos; samppanja|skumppa; bikinit|uimapuku; paljas pinta; puvut|asut; naamio|maski; kamera; lava|keikka; yleisö|fanit; tarina|juoni
+""")
+
+q("korvamato", "Nimeä syy, miksi biisi jää soimaan päähän", """
+tarttuva kertosäe|tarttuvuus|kertosäe|kerts|kertsi; toisto|toistuvuus|toisteisuus|se toistuu; tarttuva melodia|melodia|sävel; radiosoitto|soi radiossa|radio|soi koko ajan|soitetaan koko ajan|jatkuva soitto; helpot sanat|yksinkertaiset sanat|sanat|sanoitus|lyriikat; rytmi|biitti|komppi|poljento; yksinkertaisuus|yksinkertainen|helppo; muisto|muistot|siihen liittyy muisto; hyvä biisi|hyvä|se on hyvä; ärsyttävyys|ärsyttävä; hokema|koukku|hoilotus|na na na|la la la; tiktok|somehitti|some|trendi; mainos|mainosbiisi|tv-mainos; elokuva|leffa|sarja|tunnari|tunnusmusiikki; kuuntelin sen monta kertaa|luuppi|repeat|uudelleenkuuntelu; tunne|tunteet|tunnelma; nostalgia; rakkaus|ihastus; ero|sydänsuru; tanssittavuus|tanssittava; iloisuus|iloinen; surullisuus|surullinen; erikoisuus|outo ääni|erikoinen; huumori|hauskat sanat|hauska; basso|bassolinja; riffi|kitarariffi; laulajan ääni|ääni; lapset laulavat sitä|lapsi; kaveri laulaa sitä|joku hyräilee|hyräily|vihellys; aamulla ensimmäisenä|herätyskello|soittoääni; karaoke; keikka|konsertti; festarit; kauppa|taustamusiikki; väsymys|univaje; tylsyys; stressi; samaistuttavuus|samaistuttavat sanat; suomenkielisyys; nopea tempo|tempo; hidas tempo; sävellajin vaihto|nousu; riimit|riimi; kirosana; tanssiliike|tanssi; musiikkivideo; suosio|hitti|hittibiisi; euroviisut; joulu|joululaulu; lastenlaulu; aivot|aivojen toiminta|psykologia; kesken jäänyt biisi|biisi jäi kesken; artisti|lempiartisti|fanitus
+""")
+
+q("rap", "Nimeä asia, joka liittyy rap-musiikkiin", """
+riimit|riimi|riimittely; biitti|beat|tausta; räppäri|rap-artisti|mc; mikrofoni|mikki; flow; sanat|sanoitukset|lyriikat; kultaketju|ketju|ketjut|kettingit|korut|bling; lippis|lippalakki; huppari; lenkkarit|tennarit; raha|rahaa|massi|setelit; auto; hiphop|hip hop; dj|skrätsäys|levysoitin; graffiti; freestyle; battle|rap battle|räppitaisto; katu|lähiö|getto|katu-uskottavuus; löysät housut|roikkuvat housut|säkkihousut; puhelaulu|puhuminen|nopea puhe; kirosanat|kiroilu; diss|dissaus|beef|riita; breakdance|breikki; autotune; sample; trap; usa|amerikka|new york; eminem; cheek; jvg; elastinen; petri nygård; fintelligens; paleface; asa; gettomasa; pyhimys; ruudolf; mikael gabriel; behm; 2pac|tupac; snoop dogg; drake; kanye west|kanye; jay-z; 50 cent; kendrick lamar; travis scott; nicki minaj; cardi b; dr. dre; ice cube; notorious b.i.g.|biggie; lil wayne; post malone; cledos; william; sexmane; ege zulu; kuningas pähkinä; heikki kuula; julma-henri; steen1; redrama; pikku g; mc taakibörsta; asiat|yhteiskuntakritiikki|kantaaottavuus; uho|uhoaminen|kehuskelu|itsekehu; huumeet; aseet; naiset; aurinkolasit; tatuoinnit; kultahampaat; kaveriporukka|crew|jengi; käsimerkit|kädet ilmassa|käden heiluttelu; bassot|basso; studio; mixtape; keikka; nuoriso|nuoret; boom bap; lähiöt; pipo; collegehousut|verkkarit; urheilupaita|pelipaita
+""")
+
+q("haamusiikki", "Nimeä asia, joka liittyy musiikkiin suomalaisissa häissä", """
+häävalssi|valssi|ensitanssi; häämarssi|mendelssohn; urut|urkuri; bändi|hääbändi|orkesteri; dj; tanssi|tanssiminen|häätanssit; kanttori; yksinlaulu|solisti|laulaja; morsiusmarssi|wagner; hääpari|morsian|sulhanen; kirkko; maa on niin kaunis|suvivirsi|virsi|virret; häävalssin soittaja; ystävän lauluesitys|laulu|häälaulu|yllätysesitys; soittolista|spotify|toivebiisit|toivekappaleet; isä-tytär-tanssi|morsiamen isä; kimpun heitto|kimpun heitto -biisi; sukkanauhan heitto; kakun leikkaus; polonaise|poloneesi; letkajenkka; humppa; tango|satumaa; jenkka; polkka; hidas|hitaat; karaoke; juhlapaikka; puheet; mikrofoni; kaiuttimet; haitari|harmonikka; viulu; piano; kitara; kantele; pelimanni|pelimannit; häärock; akustinen; rakkauslaulu|rakkauslaulut; kaunis pieni elämäni; häissä|petri nygård; canon|pachelbel; a thousand years; perfect; all of me; marry you; ryöstö|morsiamen ryöstö; ilta|yöpala; teosto; kuoro; ave maria; hääsoitto; musiikkitoive; seremonia|vihkiminen|vihkitilaisuus
+""")
+
+q("kuunnellessa", "Nimeä asia, jonka voit tehdä musiikkia kuunnellessa", """
+tanssiminen|tanssia|tanssi; laulaminen|laulaa mukana|laulaa; siivoaminen|siivota|siivous; ajaminen|ajaa autoa|autoilu; lenkkeily|juokseminen|juosta|lenkki; ruoanlaitto|kokata|kokkaus|ruoan laitto; tiskaaminen|tiskata|tiskit; nukkuminen|nukkua|nukahtaminen; opiskelu|opiskella|läksyt; työnteko|työt; rentoutuminen|rentoutua|levätä|lepo; lukeminen|lukea; kuntoilu|treenata|treeni|salitreeni|punttisali
+""")
+
+q("adjektiivi", "Nimeä adjektiivi, jolla voi kuvailla biisiä", """
+hyvä; tarttuva; iloinen; surullinen; huono; kaunis; menevä; rauhallinen; nopea; hidas; haikea; rento; energinen; tylsä; ärsyttävä
+""")
+
+q("musiikkitunti", "Nimeä asia, joka liittyy koulun musiikintuntiin", """
+laulaminen|laulaa|laulu; nokkahuilu|huilu; opettaja|musiikin opettaja|musaope|ope|musiikinopettaja; piano|flyygeli|säestys; kantele; rytmikapulat|kapulat|rytmisoittimet; laulukirja|musiikin kirja|oppikirja; nuotit|nuotti|nuottiviivasto|viivasto; rummut; kitara; basso; tamburiini; triangeli; marakassit; ksylofoni|laattasoitin|laattasoittimet; g-avain|nuottiavain; kuuntelu|kuuntelutehtävä|musiikin kuuntelu; taputtaminen|taputus|rytmin taputtaminen; koe|musiikin koe|laulukoe; arvosana|numero; säveltäjä|säveltäjät|mozart|sibelius; liitutaulu|taulu; pulpetti|tuoli; soittaminen|soittaminen yhdessä; bändisoitto|bändi; djembe|bongorummut; ukulele; koskettimet|syntikka; boomwhackerit|soittoputket; kellopeli; kevätjuhla|joulujuhla|juhlaharjoitukset|esitys; suvivirsi|maamme-laulu; musiikkiluokka|luokka; kuoro; äänenavaus; do re mi|solmisaatio; soinnut|sointu; tahtilaji; tauko|taukomerkki; kaiutin|levysoitin|cd; video|elokuva; ujous|nolous|jännitys; nauru|pelleily; musiikkiliikunta|tanssi|leikki|laululeikki
+""")
+
+q("keikkamoka", "Nimeä asia, joka voi mennä pieleen keikalla", """
+kitaran kieli katkeaa|kieli katkeaa|kieli; mikrofoni ei toimi|mikki|mikki hajoaa|mikki ei toimi|mikrofoni; sähkökatko|sähköt katkeavat|sähkö; sanat unohtuvat|sanat unohtuu|unohdus|sanat; äänentoisto|huonot äänet|huono soundi|miksaus|äänet; soittovirhe|väärä sävel|väärä nuotti|moka|soittaa väärin; laulaja kaatuu|kaatuminen|kompastuminen|putoaminen lavalta; ääni lähtee|ääni pettää|käheys|kurkku kipeä; mikin kierto|kierto|vinkuminen|ujellus; rumpukapula putoaa|kapula tippuu|kapula katkeaa; vahvistin hajoaa|vahvari; soitin hajoaa|soitin rikki; epävire|soittimet epävireessä|nuotin vierestä laulaminen; känni|artisti humalassa|solisti kännissä|humala; artisti myöhästyy|myöhässä|myöhästyminen; keikka peruuntuu|peruutus; yleisöä ei tule|tyhjä sali|ei yleisöä; tappelu|häiriköt; tulipalo|pyrot sytyttävät; sade|myrsky|ukkonen|sää; lava romahtaa; valot sammuvat|valot; johto irtoaa|piuha|johto; playback jumittaa|taustanauha|tausta lakkaa; väärä kaupunki|väärä kaupungin nimi; housut repeävät|vaate repeää|housut; sairastuminen|sairaskohtaus|pyörtyminen; rytmi karkaa|väärä tahti|tahti hukassa; biisi alkaa väärin|väärä biisi|väärä sävellaji; bändi riitelee|riita; esineen heitto lavalle|esine lentää lavalle|olut lentää; bussi hajoaa|auto hajoaa|keikkabussi jää tielle; soittimet unohtuvat|unohtunut soitin; monitorit eivät kuulu|monitori; paristo loppuu|akku loppuu; liian kova ääni|volyymi; savukone liikaa|savu; yleisö buuaa|buuaus; vuoto|juoma kaatuu laitteille
+""")
+
+q("lahja", "Nimeä lahja, jonka voi antaa musiikin ystävälle", """
+levy|cd; konserttiliput|keikkaliput|lippu|liput; vinyyli|vinyylilevy; kuulokkeet; kaiutin|bluetooth-kaiutin; levysoitin|vinyylisoitin; bändipaita|t-paita; festarilippu|festariranneke; lahjakortti; soitin|soittimet; kitara; elämäkerta|kirja|musiikkikirja; spotify-tilaus|spotify premium|suoratoistotilaus; soittotunnit|laulutunnit|soittotunti; juliste; muki; radio; karaokelaite|karaoke; huppari; fanituote|fanituotteet; korvatulpat; plektra|plektrat; kitaran kielet|kielet; nuottikirja|nuotit; rumpukapulat; ukulele; huuliharppu; nimikirjoitus; dvd; lehtitilaus|musiikkilehti; kalenteri; avaimenperä; soittorasia; pinssi; sukat; lippis; kangaskassi; risteily|hotellipaketti; oopperaliput|teatteriliput|musikaaliliput; soittolista|oma kokoelma; palapeli; lautapeli|musiikkivisa|tietovisa
+""")
+
+q("lastenlaulu", "Nimeä asia, josta lastenlauluissa lauletaan", """
+kissa; koira; hämähäkki|hämä-hämä-häkki; karhu|nalle; jänis|pupu; hiiri; ankka; lehmä; sika|possu; hevonen|heppa; sammakko; lintu; varpunen; orava; kettu; susi; norsu|elefantti; krokotiili; kala; etana; mato|täi; porsas; lammas; kana|kukko; auto; juna; laiva; bussi; lentokone; traktori; paloauto; äiti; isä; mummo; vauva; lapsi; leikki; uni|nukkuminen; iltatähti|tähti; kuu; aurinko; sade; lumi; peikko; tonttu; prinsessa; merirosvo; muumi|muumit; dinosaurus; pallo; nukke; puuro; leipä; porkkana; mansikka; jäätelö; karkki; kakku; synttärit; joulu; koulu; päiväkoti; kädet|sormet; varpaat; nenä; korvat; silmät; pää olkapää peppu; hampaat; pissa|kakka|pieru; värit; numerot; aakkoset; viikonpäivät
+""")
+
+LISA2 = {}
+LISA2["tilaisuus"] = """koiranäyttely; muotinäytös; hääpäivä; hääyö; adventtikirkko; joulukonsertti; kevätkonsertti; vappukonsertti; uudenvuoden konsertti; itsenäisyyspäivän juhla; juhannuskokko|kokko; tyttärenpäivät; nimipäivä|nimipäivät; koulun päättäjäiset|päättäjäiset; koulun aloitus; avajaiset|kaupan avajaiset; näyttelyn avajaiset; sotilasvala|vala; lipunjuhla; marsalkan päivä; kansallinen veteraanipäivä; vainajien muistopäivä; kaatuneiden muistopäivä; urkuilta; hengelliset kesäjuhlat; heimojuhlat; kyläjuhla|kyläjuhlat; kotiseutujuhla|kotiseutupäivät; maatalousnäyttely; venetsialaiset; rapujuhlat|rapukestit; simajuhlat; sadonkorjuujuhla; glögi-ilta; saunailta; grillijuhlat; puutarhajuhlat; naapurijuhla|naapuripäivä; luokkakokous; sukukokous|sukujuhla; kotiinpaluu; ylennysjuhla; promootio; väitöskaronkka|karonkka; vuosikokous; iltamat; elokuvan ensi-ilta|ensi-ilta; tv-ohjelma; radiolähetys; jääshow; ralli; hiihtokilpailut; yleisurheilukisat|kisat; nyrkkeilyottelu; mm-kisat; kultajuhlat; cheerleading-kisat; tanssikilpailut; missikisat; huutokauppa; hyväntekeväisyysgaala|hyväntekeväisyys; vaalitilaisuus|vaalikampanja; lakko|mielenosoitus; vappumarssi; joulunavaus; kauden avajaiset; ankkurinpudotus; laivan ristiäiset; peruskiven muuraus; harjakaiset; tupakaiset; baby shower|vauvakutsut; valaistuskarnevaali|karnevaalit; samba-karnevaali; sirkusesitys; lastenkonsertti; päiväkodin joulujuhla; seurakunnan myyjäiset|myyjäiset; arpajaiset; bingo"""
+LISA2["kuunnellessa"] = """puutarhatyöt|puutarhanhoito; haravointi|haravoida; lumityöt|lumen kolaaminen; remontointi|remontoida|maalaaminen; pelaaminen|pelata; neulominen|neuloa|käsityöt|virkkaus; piirtäminen|piirtää; suihkussa käynti|suihku; saunominen|saunoa; meikkaaminen|meikata|laittautuminen; pukeutuminen|pukeutua; hampaiden pesu|harjata hampaat; aamutoimet; kävely|kävellä; pyöräily|pyöräillä; hiihtäminen|hiihtää; uiminen|uida; luistelu; matkustaminen|matkustaa|bussimatka; odottaminen|odottaa|jonottaa; syöminen|syödä; juominen|juoda kahvia; juttelu|jutella; surffaaminen|netin selaus|somettaminen|somettaa; kalastus|kalastaa; marjastus|sienestys; metsästys; itkeminen|itkeä; nauraminen; haaveilu|haaveilla; muisteleminen; ajatteleminen|miettiä; meditointi|meditoida|jooga; venyttely; seksi|rakastelu; suuteleminen|suudella|pussailu; halaaminen|halata; hyräileminen|hyräillä; viheltäminen|viheltää; ilmakitara|soittaa ilmakitaraa; rummuttaminen|rummuttaa; naputtaminen|jalan naputus; nyökyttely|heiluminen; hoivata lasta|lapsen nukuttaminen|leikkiä lasten kanssa; koiran ulkoilutus|ulkoiluttaa koiraa; silittäminen|silittää; pyykinpesu|pyykin viikkaus; imurointi|imuroida; leipominen|leipoa; ompelu; puutyöt|nikkarointi; auton korjaus|auton pesu; soittaminen; kirjoittaminen|kirjoittaa; laskeminen; koodaaminen; ostoksilla käyminen|shoppailu; kylpeminen|kylpy; loikoilu|sohvalla makaaminen; istuminen; juhliminen|bilettäminen; juominen"""
+LISA2["adjektiivi"] = """rytmikäs; melodinen; herkkä; raskas; kevyt; romanttinen; nostalginen; upea; mahtava; loistava; ihana"""
+LISA2["keikkamoka"] = """kengännauha; hikoilu; kuumuus; kylmyys; jännitys|ramppikuume; yskä; nenäverenvuoto; hikka; vessahätä; nukahtaminen; rumpu rikki|rumpukalvo puhkeaa; koskettimet; efektit|pedaali hajoaa; järjestelmä kaatuu|tietokone kaatuu; liput myyty kahteen kertaan; aikataulu|aikataulu pettää"""
+LISA2["korvamato"] = """nimi mainitaan; joku mainitsi biisin; lauloin sitä; kuulin sen ohimennen; radio päällä töissä; alkusoitto|intro; tauko|yllätys; taustalaulu; efektit; autotune; murre; puhekieli; lyhyys"""
+LISA2["lastenlaulu"] = """pingviini; leijona; tiikeri; apina; kirahvi; seepra; hylje; valas; hai; perhonen; mehiläinen; leppäkerttu; muurahainen; siili; hirvi; poro; pöllö; käki; joutsen; lokki; kengät; hattu; lapaset; haalari; reppu; kello; kirja; kynä; sänky; tuoli; talo|koti; ikkuna; sateenvarjo; ilmapallo; lelu; keinu; liukumäki; hiekkalaatikko; polkupyörä; kelkka; sukset; ystävä|kaveri; rakkaus; ilo; itku; kiukku; pelko|mörkö|pimeä; kummitus; noita; kuningas; kuningatar; ritari; lohikäärme; robotti; avaruus|raketti; meri; metsä; puu; kukka; sateenkaari; kevät; kesä; syksy; talvi"""
+LISA2["musiikkitunti"] = """pilli; soittovuoro; soitinvarasto; koulun soittimet; mikrofoni; karaoke; levyraati; musiikkivisa; esitelmä; lempimusiikki; rytmi; melodia; harmonia; sävel; duuri; molli; kertosäe; säkeistö; kaanon; stemmat; pianotuoli; nuottiteline; korvatulpat; melu"""
+LISA2["lahja"] = """paita; kynttilä; suklaa; tuoppi; levyhylly; levyharja|puhdistussetti; kitarateline; kitarahihna; viritysmittari; metronomi; cajon; djembe; kalimba; melodika; kantele; harmonikka; kuunteluhetki; matka festareille; vip-liput; meet and greet; aikakauslehti; taulu; valokuva; tyyny; peitto; korut; rannekoru; solmio; esiliina; puhelinkuori; powerbank; korvalappustereot; c-kasetti; kasettisoitin; mp3-soitin; vahvistin; mikrofoni; karaokeilta; bänditreenit; studioaika|oman biisin äänitys"""
+LISA2["haamusiikki"] = """pianisti; trumpetti; jousikvartetto; häämenot; ringtone; sormukset; vaihtaminen; poistumismarssi; alttari; hääjuhla; tanssilattia; valot; yöllinen tanssi; bilebiisit; iskelmä; humppabändi; lauluryhmä; runo"""
+LISA2["rap"] = """nopeus; rytmi; punchline|kärkevä riimi; verse|säkeistö; hook|kertosäe; feat|featuring|yhteistyö; levy-yhtiö; rääväsuu; kaiuttimet; boombox|mankka; kulttuuri; katutanssi; skeittaus; bucket-hattu; lenkkarikeräily; merkkivaatteet; gucci; kultakello|rolex; mersu|bmw; samppanja; lonkero; olut; pilvi; poliisi; vankila; äiti; tarinankerronta; rehellisyys"""
+LISA2["videolla"] = """koreografi; näyttelijä; taustalaulaja; kuvaaja; huoneisto; asunto; hotellihuone; koulu; baari; yökerho; kirkko; varasto; tehdas; parkkihalli; juna; silta; vesi; kukat; kynttilät; konfetti; ilmapallot; vauvan kuva; lapsi; vanhus; alaston; tappelu; takaa-ajo; poliisi; vankila; aseet; uni; tähtitaivas; avaruus; robotti; zombie|zombit; naamiaisasu"""
+LISA2["lahto"] = """väsymys iskee; lapsi sairastuu; koti jäi auki; liesi jäi päälle|hella päällä; silitysrauta päällä; avaimet hukassa; lompakko hukassa; kaveri sammuu; joku oksentaa; läikkynyt olut; kastuminen; sotkuinen vessa|vessajono; pitkä jono baaritiskille; paikka huono; istumapaikka puuttuu; liian nuori yleisö; liian vanha yleisö; vanha heila; työpuhelu; sähköt poikki; savukone; strobovalot; migreeni; kuume; flunssa|yskä; krapula; jalkaan sattuu; kengät hiertävät; vaatteet märät; raskaus; lääkkeet unohtuivat; saunavuoro; tv-ohjelma; seuraava keikka; ikävä kotiin; hotellin sulkeutuminen; laivan lähtö; lautta lähtee; lento lähtee"""
+LISA2["festarijuoma"] = """gambina; jaloviina; leijona; fernet; baileys; amaretto; tonic|tonic-vesi; vodka energiajuomalla|vodkabattery|jägerbomb; gin lonkero; hapan omena; hernekeppi; marjasiideri; päärynäsiideri; omenasiideri; lager; ipa|pienpanimo-olut; portteri|stout; vehnäolut; kolmosolut; nelosolut; alkoholiton siideri; holiton drinkki|mocktail; sumppi; espresso; jääkahvi; suklaamaito|kaakao; palautusjuoma; proteiinijuoma; lähdevesi; soda; appelsiinilimu; sitruunalimu; inkivääriolut|ginger beer; piimä; kurkkumehu"""
+LISA2["fanituote"] = """kierrätyskassi; jumppakassi; reppu; penaali; vihko; kynä; postimerkki; kolikkomitali|keräilykolikko; lippukotelo; kaulanauha|lanyard|avainnauha; silikoniranneke; banaanitakki; kylpytakki; aamutossut; villasukat; neule|joulupaita; uikkarit; vauvan body|body; lasten paita; koiran paita|koiran panta; tuoksukynttilä; kuulokkeet; powerbank; muistitikku; hiiri­matto|hiirimatto; lasinaluset; tarjotin; leikkuulauta; pullo; taskumatti; tuhkakuppi; rullaluistimet; pyöräilypaita; pelipaita|jalkapallopaita; joulukoriste|joulupallo; seinäkello; lakana|pussilakana; suihkuverho; kahvipaketti; suklaalevy; purukumi"""
+LISA2["kitaranosa"] = """kielistö; kielten pidike; viritystappien nupit; kaulan pää; kaulan raudoitus; kaulan selkä; kopan kylki; ylärunko; alarunko; kaiverrus; puukuvio; koristelu; helmiäisupotus|upotukset; otemerkki; nollanauha; tallaluu; kielinupit; kielten päät; kielitappi; ruuvit; jousi|jouset; kolo; lokero|paristolokero; tonesäädin|tone; hihnalukko; kitarakotelo; pussi; teline; vahvistin; efektipedaali; viritysavain; sormi|sormet; sointu; sävel"""
+LISA2["rumpusetti"] = """rumpuräkki|räkki; symbaalin teline; hi-hat-teline; virvelin matto; rummun vanne; jousisto; basarin kalvo; etukalvo; lyöntikalvo|lyöntipinta; ilmareikä; viritysruuvi; siipimutteri|mutteri; huopapala; tyyny basarin sisällä|tyyny; kapulapidike; monitori; korvamonitorit; lautasen kupu|kupu; splash-symbaali; stack; kongat; bongot; rototom; rumpukone; triggeri; kaapeli; matto"""
+LISA2["hevivaate"] = """niittitakki; bändihuppari; armeijahousut|maastohousut; camo; trikoot; spandex; nahkaliivi; rannerauta; piikkiranneke; panosvyö; ketjupaita; rautapaita; haarniska; viikinkikypärä; turkisliivi; sarvi|juomasarvi; korsetti; platform-kengät; pääkallopaita; pääkallohuivi; kiertuepaita; musta huppari"""
+LISA2["tunne"] = """sekavuus; kiihko; riemu; liikuttuneisuus; hilpeys; tyyneys; levottomuus; voimattomuus; epävarmuus; rohkeus; uljaus; juhlavuus; ylevyys; kauneus; pahuus; uhka; turva|turvallisuus; kodikkuus; lämpö; kylmyys; tyhjyys; keveys; paino; vauhti; bilefiilis; tanssifiilis; kesäfiilis; joulumieli; matkakuume; romantiikka; seksikkyys; itsevarmuus; uho; kapina; suuttumus; turhautuminen; pettymys; luovuttaminen; päättäväisyys"""
+
+
+LISA2["musiikkipaikka"] = LISA2.get("musiikkipaikka", "") + """
+tatuointiliike; lelukauppa; rautakauppa; huonekalukauppa|ikea; kirjakauppa; levykauppa; soitinliike|musiikkiliike; kenkäkauppa; urheilukauppa; eläinkauppa; kukkakauppa; optikko; kultasepänliike; pizzeria; kebab-pizzeria|kebabravintola; kiinalainen ravintola; jäätelökioski; huoltamo; autokauppa; autopesula; pysäköintihalli; porraskäytävä; neuvola; kela; verotoimisto; vaalikopit; ruokala|työpaikkaruokala|kouluruokala; opiskelijaravintola; sairaalan aula; hammashoitola; kauneushoitola; solarium; jalkahoito; päivystys; koiranäyttely; ravirata|ravit; golfkenttä; minigolf; tennishalli; sisäleikkipuisto|hoplop; leikkipuisto; nuorisoleiri; rippileiri; partioleiri; asuntovaunu|karavaani; teltta; autolautta; hiihtohissi; rinneravintola; terassi; laivan tanssisali|yökerho laivalla; hotellin baari; lentokentän lounge; saunaosasto; kokoustila; luentosali; juhlasali; liikennevalot|naapuriauto; tietokonepeli|pelit; unet|oma pää"""
+
+LISA2["laulupaikka"] = LISA2.get("laulupaikka", "") + """
+ruokala; neuvola; sairaalan aula; golfkenttä; leikkipuisto|hiekkalaatikko; rippileiri; partioleiri; teltta; asuntovaunu; juhlasali; hotellin baari; kebab-pizzeria; taksijono; snägärin jono|grillijono; rappu; vessa|wc; eteinen; autotalli; sirkus; tivoli; laskettelurinne; hiihtolatu; kalareissu|kalastus; marjametsä; sieniretki; vuorenhuippu; lentoasema; satama"""
+
+LISA2["tilaisuus"] = LISA2.get("tilaisuus", "") + """
+hopeahäät; kultahäät; kuparihäät; 18-vuotisjuhla|täysi-ikäisyysjuhla; 60-vuotisjuhla|kuusikymppiset; 40-vuotisjuhla|nelikymppiset; 30-vuotisjuhla|kolmikymppiset; 100-vuotisjuhla; lastenkutsut; yökyläily; pihajuhlat; mökkibileet; saunabileet; after work; työhyvinvointipäivä|tyky-päivä; jäsentilaisuus; asiakasilta; tuotejulkistus|julkistustilaisuus; muistokonsertti; uruistokonsertti; kauneimmat joululaulut; joulukirkko; aamunavaus|aamuhartaus; ehtoollinen; kaste; hautaan siunaaminen|siunaustilaisuus; jalkapallo-ottelu; koripallo-ottelu; salibandyottelu; pesäpallo-ottelu; formulakisat; kalakilpailu; tanssiesitys; baletti-ilta; runoilta; taidetapahtuma; teemailta; 70-luvun bileet|teemabileet; naamiaiset; vaahtobileet; foam party; laivabileet; pikkujouluristeily; kouluristeily; abiristeily; abiajelu|penkkariajelu; fuksiaiset; opiskelijavappu; wappuriemu; kaupunginjuhlat; satamajuhla|satamapäivät; rock-festivaali; jazz-festivaali; oopperajuhlat; kansanmusiikkijuhlat|kaustinen; tangomarkkinat; seinäjoen tangomarkkinat; laulujuhlat; puhallinorkesteripäivät; soittajaiset; oppilaskonsertti|oppilasilta; matinea; iltapäivätanssit|päivätanssit; eläkeläisten tanssit; senioritanssit"""
+
+LISA2["kuoro"] = LISA2.get("kuoro", "") + """
+kirkkokuoro; kamarikuoro; työpaikkakuoro; veteraanikuoro; kansalaisopisto; harjoitussali; urkuparvi|parvi; tekstit; käsiala; korvakuulolta laulaminen|korvakuulo; prima vista; nuottien lukeminen; puhdas sävel|puhtaus; epävire; dynamiikka; forte; piano; crescendo; fraasi; vokaali|vokaalit; konsonantti; pallea|palleahengitys; ääniala; korkeat äänet; matalat äänet; kuoronuotit; soolopaikka; kuorokaveri; järjestys; kumarrus; kukat; levy; kuorolaulu; tenavat; messu; oratorio; messias; joulukirkko"""
+
+LISA2["joululaulun-aihe"] = LISA2.get("joululaulun-aihe", "") + """
+joulupöytä|ateria; joulupuu; kuusenoksa; tähdenlento; kirkonmäki; kylätie; järvenjää; tupa; mökki; akkuna; liesi; sydämen lämpö; rakkaus lähimmäiseen; antaminen; lahjojen jako|jakaminen; joululoma; lahjalista|toive|toiveet|toivelista; kirje joulupukille; tonttuovi; tontun vakoilu|tonttujen kurkkiminen; jouluyön ihme; sota; kotimaa|suomi|isänmaa; merimies; sirpale; yksinäisyys; vanhus; orpo|köyhä lapsi; taivaan isä; armo; synnit; lupaus; profeetta; daavidin kaupunki; itämaa; aasi ja härkä|aasi|härkä"""
+
+LISA2["fanituote"] = LISA2.get("fanituote", "") + """
+kestokassi; urheilukassi; meikkipussi; penaali; kännykkäteline; korttikotelo; rahapussi|lompakko; vyölaukku; kaulapanta; hiuspanta; hiusdonitsi; rannenauha; silikoniranneke; tekotatuointi; heiluteltava lippu|käsilippu; vaahtomuovikäsi|sormikäsi; ilmapallo; torvi; valokaulakoru; hehkurenkaat; sadeviitta; istuinalusta; retkituoli; termosmuki; shottilasi; viinilasi; keksipurkki; säästöpossu; avaaja; korkkiruuvi; lasten body; ruokalappu; tutti; koiran kaulapanta; auton hajustekuusi|ilmanraikastin; rekisterikilven kehys; hiirimatto; pelipaita; näytönpyyhe; puhelimen pidike|popsocket; muistikirja; kirjanmerkki; jouluvillapaita; joulupallo; adventtikalenteri|joulukalenteri; rintakoru; taulu; canvas-taulu; lippu kehyksissä; settilista|biisilista; allekirjoitettu levy|signeerattu levy|nimmarilevy; rumpukalvo; keräilykortti; tarra-arkki; vinyylisingle; boxi; levypaketti; etkot|vip-paketti|meet and greet"""
+
+LISA2["hevivaate"] = LISA2.get("hevivaate", "") + """
+hevipaita; bändihuivi; pitkähihainen; hupparitakki; anorakki; armeijatakki|maihinnousutakki; pusakka; pilottitakki|bomber; samettitakki; pitkä nahkatakki|nahkaulsteri|ulsteri; lierihattu; myssy; virkattu pipo; korvaläpät; kuulosuojaimet; korvatulpat; nahkalippis; reisitaskuhousut; kameleonttihousut; leopardikuosi|leopardihousut; raitahousut; polvisuojat; säärisuojat; rannesuojat; käsivarsisuojat; verkkopaita; pitsipaita; samettimekko; gootti|goottiasu; viikinkiasu; hevimekko; kengännauhat; teräskärkikengät; tekonahkatakki; kurkkupanta|choker; ristikoru; thorin vasara; pentagrammi; luukoru; hammaskoru; kynsisormus; nahkahihna; vyötaskut; takkiin ommellut merkit; selkäreppu; verkkosukkahihat"""
+
+LISA2["tunne"] = LISA2.get("tunne", "") + """
+mielenrauha; seesteisyys; autuus; hurmaantuminen; lumoutuminen; vaikuttuneisuus; järkytys; tyrmistys; kummastus; epäusko; luottamus; varmuus; turvattomuus; suojattomuus; haavoittuvuus; kaipuu menneeseen; ikävöinti; sydänsuru; rakkaudentuska; tuska; kipu; murhe; alavireisyys; lannistuminen; toivottomuus; synkkyys; tympääntyminen; kyllästyminen; närkästys; loukkaantuminen; katkera; vahingonilo; myötäeläminen; hellittely; kiintymys; ystävällisyys; rakastettuna olemisen tunne; onnenpuuska; hilpeä; pirteys; reippaus; vireys; sisu; taistelutahto; voitontahto; mahtavuus; suuruuden tunne; pienuuden tunne; ajattomuus; haltioitunut; harmonia; tasapaino"""
+
+LISA2["elainaani"] = LISA2.get("elainaani", "") + """
+sinirinta; lehtokurppa; taivaanvuohi; liro; metsäviklo; suopöllö; viirupöllö; sarvipöllö; varpuspöllö; käenpiika; närhi; naakka; kalalokki; naurulokki; kalatiira; laulujoutsen; kyhmyjoutsen; metsähanhi; merihanhi; telkkä; sinisorsa; tavi; haapana; kaakkuri; silkkiuikku|uikku; nokikana; kaulushaikara; kiuru; niittykirvinen; metsäkirvinen; keltavästäräkki; tilhi; käpylintu; punavarpunen; järripeippo; vihervarpunen; urpiainen; kuusitiainen; töyhtötiainen; puukiipijä; tervapääsky; räystäspääsky; harmaasieppo; leppälintu; kivitasku; pensastasku; ruokokerttunen; luhtakerttunen; hernekerttu; tiltaltti; sirittäjä; mustakurkku-uikku; merikotka; maakotka; sääski|kalasääski; kanahaukka; varpushaukka; tuulihaukka; riekko; kiiruna; kolibri; kakadu; beo; tukaani; lyyralintu; kilpikonna; gekko; rupikonna|konna; kaiman; kettuapina; ulvoja-apina|mölyapina; laiskiainen; sirkkahylje; mursu; kärppä; lumikko; näätä; minkki; supikoira; villisika; biisoni; puhveli; antilooppi; gaselli; leopardi; gepardi; jaguaari; lumileopardi; jääkarhu; dingo; sakaali; mangusti; surikaatti; fretti; chinchilla; gerbiili; broileri; helmikana"""
+
+LISA2["lava-ihminen"] = LISA2.get("lava-ihminen", "") + """
+kitarateknikko; rumputeknikko; backline-teknikko|backline; monitorimiksaaja; lavamanageri|lavapäällikkö|stage manager; tuotantopäällikkö; kiertuepäällikkö; somevastaava|somettaja; kokemusvastaava; varusteiden kantaja|kantaja; kapellimestari; konserttimestari; urkuri; harpisti; sellisti; basisti; puhaltaja|puhallinsektio|torvisektio; jousisoittaja|jouset; lyömäsoittaja|perkussionisti; beatboxaaja; mc; hypemies; illan isäntä; arpoja; sponsori; kuvausryhmä|tv-ryhmä; ohjaaja; kuiskaaja; lavamies; rakentaja|lavanrakentaja; sähkömies|sähköasentaja; riggeri; ompelija; hieroja; lääkäri; terapeutti; personal trainer; kuljetusliike; vuokraaja; järjestelijä; promoottorin edustaja; tekninen tuottaja; valokuvaaja; livekuvaaja; viittomakielen tulkki; striptease-tanssija|go go -tanssija; tulitaiteilija; jongleeraaja; lapsikuoro; gospelkuoro; kunniavieras; yllätysvieras; ex-jäsen; tuuraaja|sijainen|korvaava soittaja"""
+
+LISA2["lahto"] = LISA2.get("lahto", "") + """
+väärä bändi; bändi ei soita hittejä|ei hittejä; vanhat biisit; uudet biisit; liikaa puhetta|artisti puhuu liikaa|välispiikit; poliittinen puhe; loukkaava käytös; ahdistelu|häirintä; kähmintä; varkaus; hajonneet silmälasit; hukattu takki; narikka sulkeutuu; puhelin akku loppu; kaveri hukassa; deitti peruuntui; huono seura; seuralainen kyllästynyt; lapsi soittaa; äiti soittaa; vanhemmat hakevat; kotiintuloaika; ikäraja; vessa rikki; baari kiinni; juomat kalliita; ei istumapaikkoja; huono ilmanvaihto|ilma loppuu; haisee; kuulovaurion pelko; hyttyset; muta; jäässä; auringonpistos; nestehukka; pyörryttää; huimaus; mahakipu|vatsakipu|ripuli; hammassärky; nyrjähtänyt nilkka|loukkaantuminen; allerginen reaktio; univelka; seuraava päivä töitä; koulu aamulla; pitkä kotimatka; lumimyrsky; liukas keli"""
+
+LISA2["festarijuoma"] = LISA2.get("festarijuoma", "") + """
+karhu; koff; karjala; lapin kulta; olvi; sandels; heineken; corona; somersby; upcider; kopparberg; hartwall original|hartwall; garage; breezer; shaker; jäävesi; pullovesi; vichy; bonaqua; novelle; battery energy|battery; monster; ed energy|ed; burn; hart sport; gatorade; powerade; trip mehu|trip|pillimehu; fanta; pommac; pepsi max; kokis zero|coca cola zero; sitruunasooda; mansikkalimu; muumilimu; omenamehu; mustikkakeitto; kiisseli; vadelmasiideri; puolukkalonkero; karpalolonkero; greippilonkero; aperol spritz|aperol; hugo; cosmopolitan; cuba libre; daiquiri; white russian; black russian; bloody mary; irish coffee; lumumba; kahvijuoma; cappuccino; latte; americano; kuuma mehu; kanelitee; vihreä tee; aperitiivi; snapsit; absintti; brandy; sambuca; ouzo; sake; soju; calvados; armanjakki; shampanja"""
+
+LISA2["festariruoka"] = LISA2.get("festariruoka", "") + """
+grillimaisa; nyhtöpossuburgeri; vegeburgeri; falafelrulla; kebabranskalaiset; makkaraperunat; nakkiperunat; lihaperunat; kanapasta; broileriwrappi; pinaattilettu; hillolettu; letut ja hillo; kermavaahto; mansikkaleivos; leivos; suklaabanaani; paahdetut mantelit|mantelit; vaahtokarkki; pehmis strösseleillä; mehujää|mehujäätelö|jäämehu; tuutti; smoothiekulho|acai; hedelmäsalaatti; poke|poke bowl; ramen; bao|bao bun; dumplingit|dumpling; kevätkääryle|kevätrulla; curry; tikka masala; naan; gyros|gyro; souvlaki; arepa; empanada; quesadilla; taquito; pretzel|suolarinkeli; valkosipulileipä; focaccia; patonki|täytetty patonki; panini; toast|lämmin voileipä; karjalanpaisti; poronmakkara; hirvimakkara; silakkapihvi; savukala|savustettu lohi; paistetut silakat; graavilohi; ahvenfilee; ostereita; katkaravut|rapu; grillivartaat|varras; possunniska; brisket; kanankoivet; nugetit|kananugetit; halloumi; tofu; sienet; kasvispyörykät; couscous; bataattiranskalaiset; juustohampurilainen; porilaisen puolikas; vety|höyryvety; atomi; lihamuki; lindströmin pihvi; rinkeli; korvapuustit; berliininmunkki; possumunkki; mustikkapiirakka; omenapiirakka"""
+
+LISA2["korvamato"] = LISA2.get("korvamato", "") + """
+toistuva sana; toistuva rivi; vihellyskohta; taputuskohta; laulettavuus|helppo laulaa; yhteislaulu; mukana laulaminen; radion kertosäe; hissimusiikki; puhelinjonon musiikki; pelin musiikki|pelimusiikki; jäätelöauton sävel|jäätelöauto; lastenohjelma|piirretty; urheiluottelu; baari|yökerho; häät; koulu; työpaikka; bussi|auto; naapuri soittaa; puoliso soittaa sitä; youtube|suositus; spotify|soittolista; algoritmi; haaste|tanssihaaste; meemi; parodia; väärin kuullut sanat; kieli jota ei ymmärrä; englanti; lempinimi laulussa|oma nimi; paikka laulussa; vahva tunnelataus; yllättävä kohta; taukokohta; kaiku; synasoundi|soundi; kitarasoolo|soolo; rumpufilli; saksofoni; laulajan korkea ääni|korkea ääni; matala ääni; lapsen ääni; outo aksentti|aksentti; kesä; loma; juhannus; ensirakkaus; nuoruus; ikävä; unettomuus; yksin oleminen|hiljaisuus; liikunta; flow-tila|keskittyminen"""
+
+LISA2["kuunnellessa"] = LISA2.get("kuunnellessa", "") + """
+imeä tikkaria; lakata kynnet|kynsien lakkaus; ajella parta|parranajo; kuivata hiukset; järjestellä kaappeja|järjestely; pakata|pakkaaminen; lajitella pyykkiä; vaihtaa lakanat; pestä ikkunoita|ikkunoiden pesu; mattojen pesu; kastella kukkia; grillata|grillaaminen; hakata halkoja; maalata taloa; korjata pyörää; virittää soitinta; tehdä palapeliä|palapeli; ratkoa ristikoita|ristikko; värittää|värityskirja; askarrella|askartelu; korttien pelaaminen; shakki; videopelit; sudoku; selata lehtiä; järjestää valokuvia; kirjoittaa päiväkirjaa; suunnitella; laskea laskuja; siivota autoa; odottaa bussia; istua junassa; lentää; souta|soutaminen; meloa|melonta; ratsastaa|ratsastus; kiipeillä; luistella; lasketella|laskettelu; lumilautailu; skeitata; rullaluistella; golfata; nostaa painoja; vatsalihakset|lihasliikkeet; juoksumatto; kuntopyörä; aerobic; zumba; baletti; hengitellä; ottaa aurinkoa|auringonotto; kylvyssä lilluminen; hieronta; parturissa istuminen; hammaslääkärissä; synnyttää|synnytys; imettää|imetys; vaihtaa vaippaa; ruokkia lemmikkiä; harjata koiraa; tallityöt; lypsäminen"""
+
+LISA2["adjektiivi"] = LISA2.get("adjektiivi", "") + """
+rempseä; riehakas; leppoisa; levollinen; utuinen; unenomainen; lumoava; henkeäsalpaava; sykähdyttävä; sydämellinen; sydäntäsärkevä; kyynelehtivä; kaihoisa; surumielinen; alakuloinen; lohduton; toivoton; riemukas; riemullinen; hilpeä; veikeä; leikkisä; ironinen; satiirinen; kantaaottava; poliittinen; uskonnollinen; hengellinen; isänmaallinen; runollinen; lyyrinen; tarinallinen; syvällinen; pinnallinen; typerä; fiksu; nokkela; kekseliäs; mielikuvitukseton; kliseinen; ennalta-arvattava; yllättävä; virkistävä; raikas; freesi; tunkkainen; pölyinen; kulunut; puhkisoitettu; yliarvostettu; aliarvostettu; rakastettu; vihattu; ajankohtainen; kesäbiisimäinen; radioystävällinen; soljuva; rullaava; potkiva; jyräävä; tykittävä; pauhaava; kumiseva; helisevä; kuiskaava; särisevä; vaimea; voimakas; räväkkä; säkenöivä; hehkuva; lämmin; kylmä; viileä; synkeä; aavemainen; kummallinen; kaoottinen; sekava; selkeä; tasapainoinen; hiottu; raakile; amatöörimäinen; ammattimainen; taiteellinen; fantastinen; hieno; kiva; mukava; ok; paska; surkea; luokaton; korni; rasittava; pitkäveteinen; puuduttava; jees; timanttinen; kultainen"""
+
+LISA2["keikkamoka"] = LISA2.get("keikkamoka", "") + """
+lippujärjestelmä kaatuu; portit myöhässä; narikka täynnä; jono liian pitkä; vessat loppuvat; juomat loppuvat; ensiapu; väentungos; aita kaatuu; teltta kaatuu; näyttö pimenee; taustavideo väärä; laser ei toimi; pyrot eivät syty; konfettitykki ei laukea; korvamonitori hajoaa; langaton mikki pätkii; taajuushäiriö|häiriö; soittaja puuttuu; rumpali sairastuu; laulaja ei tule; vaatteet hukassa; settilista hukassa; sama biisi kahdesti; spiikki menee väärin; loukkaava vitsi; artisti suuttuu; artisti lähtee kesken; fani ryntää lavalle; mikki lyö hampaisiin; johtoon kompastuminen; kitara putoaa|hihna irtoaa; hanhenmuna|ääni särkyy; lunttilappu lentää; tuuli vie nuotit"""
+
+LISA2["hevivaate"] = LISA2.get("hevivaate", "") + """
+;aluspaita; pitkät kalsarit|kalsongit; lämpökerrasto; villatakki|neuletakki; liivipuku; nahkarannekoru; nahkahattu; lakki; kypärähuppu|kommandopipo; kauhtana; munkinkaapu; toga; haalarimerkit; opiskelijahaalari; työhousut; työtakki; huomioliivi; järkkäriliivi; nimikyltti|kulkulupa|pass; kaulanauha; avainketju; lompakko; taskumatti; puhelinkotelo; kangasranneke|festariranneke; paperiranneke; leima kädessä; korvalävistys|venytetty korva|tunneli; kulmakorulävistys|kulmakoru; huulikoru; napakoru; vannekorvakorut|renkaat; turvapiikki|hakaneula|hakaneulat; ketjukoru; nahkaremmi; piikkikypärä; kallomaski; lasten kuulosuojaimet; silmälappu; suurennetut rillit|rillit; lenkkeilytakki; fleecetakki|fleece; softshell; vanha bändipaita|haalistunut paita; repeytynyt paita|risa paita; verkkohanskat; pitsihanskat; sarvipanta; kissankorvat; jouluhattu|tonttulakki; peruukki; keinotukka; hevitukka|pitkä tukka; letti|letit; poninhäntä; kalju; parta; rastat; irokeesi"""
+
+LISA2["tunne"] = LISA2.get("tunne", "") + """
+;intoutuminen; hurlumhei; riehaantuminen; rauhoittuminen; herkistyminen; vilpittömyys; nöyryys; hartaus; kunnioitus; juhlallisuus; isänmaallisuus; kotiseuturakkaus; lapsenmielisyys; leikkisyys; hassuttelu; nauru; itku; hymy; väristys; puistatus; iho kananlihalla; sydämentykytys|sydän pamppailee; pala kurkussa; kyynel silmäkulmassa; tanssijalan vipatus; päänyökyttely; irtiotto; unohdus; läsnäolo; meditatiivisuus; transsi; lentäminen|leijuminen; turruminen; herääminen; motivaatio; päättäväisyys; uskallus; itsevarmuuden puute|arkuus; ujous; kaiho; alakulo; kaipuu; yhteys; kuuluminen joukkoon; ulkopuolisuus; merkityksellisyys; kiitos"""
+
+LISA2["fanituote"] = LISA2.get("fanituote", "") + """
+;hiusklipsi; kampa; peili|taskupeili; hammasharja; saippua; pyyhe; sukkahousut; bikinit; paitamekko; yöpaita; pyjama; tossut; crocsit; aamutakki; kaulahuivi; tuubihuivi|buffi; otsanauha; vyö; taskukello; rannekello; solmioneula; kalvosinnapit; kultakoru; hopeakoru; korurasia; kirjekuori; muistilappu; pyyhekumi; viivain; reppumerkki; laukkumerkki; pyöränkello; auton tarra|autotarra; kypärätarra; lumilauta; surffilauta; jalkapallo; frisbee|frisbeekiekko; rantapallo; ilmapatja; mökkituoli; grilliessu; patakinnas; keittiöpyyhe; astiat|lautanen; kulho; juomalasi|lasit; kahvikuppi; teepussit; mauste"""
+
+LISA2["lahto"] = LISA2.get("lahto", "") + """
+;lippu repesi; väärä päivä; väärä paikka; portit kiinni; ikävöi kotiin; kiire; toinen meno; synttärit; treffit; sauna odottaa; nälkäinen lapsi; koira yksin kotona; auton lainaaja; parkkimaksu; viimeinen lautta; bussilakko; taksin saanti; aikainen lento; työvuoro alkaa; päivystys; hälytyskeikka; puoliso soittaa; riita puolison kanssa; kaveri loukkaantui; näki tutun jota välttelee; nolo tilanne; housut repesivät; juoma kaatui päälle; joku tönii; joku polttaa vieressä; joku puhuu koko ajan|juttelevat ihmiset; puhelimet edessä|kaikki kuvaavat; liian pimeää; liian kirkkaat valot; savu häiritsee; bassot liian kovalla; laulu kuulostaa huonolta; artisti ei laula itse; kallis; ei jaksa; ei huvita; mieli muuttui; masennus; paha mieli; itkettää; krapula painaa; nuha; kurkkukipu; vatsatauti; korona; pyörtymisen tunne"""
+
+LISA2["festarijuoma"] = LISA2.get("festarijuoma", "") + """
+;a. le coq|a le coq; budweiser; carlsberg; tuborg; staropramen; pilsner urquell|urquell; guinness; krusovice; saku; sol; desperados; golden cap; crowmoor; happy joe; original long drink; otto; gin long drink; karpalovodka; vodkapommi|vodka battery; sourz; turkinpippuri|turkkari; salmiakkijuoma; vaniljavodka; koskenkorva mehulla|kossumehu; kossuvissy; jallukokis; rommikola; viskikola; piña colada; sex on the beach; tequila sunrise; blue lagoon; caipirinha; negroni; bellini; mimosa; kylmä olut; hanaolut|tuoppi; tölkkiolut|tölkki|kalja tölkissä; muovituoppi; pienet|pieni olut; iso tuoppi|isot; kylmä vesi; kuuma kaakao; kuuma glögi; energialimu; sitruunavesi; kurkkuvesi; marjamehu; luumumehu; tomaattimehu; kvass|kalja ilman alkoholia; alkoholiton viini; alkoholiton lonkero; kombucha; kookosvesi; maitojuoma; jääkahvi"""
+
+LISA2["festariruoka"] = LISA2.get("festariruoka", "") + """
+;kanaburgeri; kalaburgeri; tuplaburgeri; pekoni|pekoniburgeri; jauheliha; hotwingsit; kanavartaat; lihavartaat; nakkimakkara; raakamakkara|siskonmakkara; mustamakkara; chorizo; grillattu juusto; sienipasta; nuudeliboxi|nuudelirasia; riisiannos; kasvispasta; vegaanipizza; pizzaslice|pizzapala; ananaspizza; lihapizza; tortillalastut; guacamole; salsa; juustokastike|dippikastike; ketsuppi; majoneesi; sinappi; kurkkusalaatti; sipuli|paistettu sipuli; suolakurkku; lettukestit; suklaalettu; nutellacrepe|nutella; hillomunkki; sokerimunkki; jäätelöannos; jäätelötötterö; mehutikku|mehujäätikku; smoothie; rahka; jogurttiannos; maissilastut; juustonaksut; suolapähkinät; popkorni; pirtelö; toffee; salmiakkipussi; irtokarkkipussi; lakupiippu; purukumi; sorbetti; gelato; hedelmätikut"""
+
+LISA2["korvamato"] = LISA2.get("korvamato", "") + """
+;biisi on uusi|uutuus; vanha klassikko|klassikko; kuulin juuri ennen nukkumaanmenoa; lauloin karaokessa; soitin sitä itse|soittoharjoittelu; koulussa opittu; lapsuuden biisi|lapsuus; kesähitti; vuoden hitti; listaykkönen|listahitti; artisti on suosittu; keikalla kuultu; tanssitunti; jumppatunti|kuntosali; puhelimen soittoääni; ovikello; mainosjingle|jingle; radiokanavan tunnus; uutisten tunnari; televisio-ohjelma; vain elämää; putous; pelin voitto|urheiluhymni|maalilaulu; jääkiekkohymni; kannustushuuto; sanaleikki; outo sana; naurettavuus; häiritsevyys; vihaan sitä; rakastan sitä|tykkään siitä; koska se on tehty niin|hittikaava|tuottaja"""
+
+LISA2["kuunnellessa"] = LISA2.get("kuunnellessa", "") + """
+;silmien sulkeminen; hymyileminen|hymyillä; itsekseen puhuminen; keinua|keinuminen; heilua|heiluminen; hyppiä|hyppiminen; pyöriä; taputtaa|taputtaminen; napsutella sormia; soittaa mukana; säveltää; sanoittaa; miksata; tehdä soittolistaa; lukea sanoituksia; katsella ikkunasta|ikkunasta katselu; katsella maisemia; tuijottaa kattoon; sytytellä kynttilöitä; juoda viiniä; juoda olutta; polttaa tupakkaa; viettää iltaa|illanvietto; pitää bileet; seurustella; lukea uutisia; lähettää viestejä|viestittely; soittaa puhelua; tehdä ostoksia; tilata ruokaa; kattaa pöytä; sisustaa; tuulettaa; lämmittää saunaa; sytyttää takka; kerätä roskia; vaihtaa renkaita; pestä auto"""
+
+LISA2["keikkamoka"] = LISA2.get("keikkamoka", "") + """
+;säkeistö unohtuu; kertosäe väärässä kohdassa; laulaja yskii; hengästyminen|henki loppuu; falsetti ei onnistu|korkea ääni ei nouse; kitara väärässä vireessä|viritys; kapo väärässä kohdassa; plektra putoaa|plektra; lasit putoavat; peruukki putoaa; housunnappi aukeaa|vetoketju auki; kompurointi; lavasukellus epäonnistuu|kukaan ei ota kiinni; yleisö ei laula mukana|hiljainen yleisö; kännykät pystyssä; keikka alkaa liian aikaisin; keikka loppuu kesken; järjestyshäiriö; pommiuhka; evakuointi; bändi eksyy|navigointivirhe; liikenneruuhka|ruuhka; lento peruttu; soittimet rikkoutuvat matkalla; palkkio maksamatta|raha; varkaus|soitin varastetaan"""
+
+LISA2["lava-ihminen"] = LISA2.get("lava-ihminen", "") + """
+;turvallisuuspäällikkö; lipunmyyjä; keikkabussin kuljettaja; lavatekniikko; valo-operaattori; videotekniikko|videomiksaaja; screenioperaattori; kuvasihteeri; leikkaaja; toimitusjohtaja; keikkajärjestäjän apulainen; harjoittelija; juoksija|runner; ruokalähetti|lähetti; isä|äiti; puoliso; lapsi; kaveri; vip-vieras; kilpailun voittaja; toimittajaryhmä; radiojuontaja; tubettaja; bloggaaja; taikuri; koomikko; räppäri; hevari; diiva; laulusolisti; yksinlaulaja; duettopari; stemmalaulaja; a cappella -laulaja; kazoonsoittaja; munniharpisti; banjisti; mandolinisti; ukulelisti; sähköviulisti; klarinetisti; pasunisti; tuubisti; oboisti; fagotisti; käyrätorvisti; marimbisti; patarumpali; kontrabasisti; alttoviulisti; kanteleensoittaja; säkkipillinsoittaja"""
+
+def data(tiedosto, lista, n):
+    """Toisen keruun n suosituinta vastausta samassa rivimuodossa."""
+    d = json.load(open(os.path.join(os.path.dirname(ULOS), tiedosto + ".json")))
+    rr = sorted(d["listat"][lista], key=lambda r: -r["s"])[:n]
+    puhdas = lambda x: re.sub(r"[;|\n]", " ", x)
+    return "\n".join("|".join(puhdas(x) for x in [r["n"]] + r.get("a", [])) for r in rr)
+
+
+def B_(*avaimet):
+    return tuple(B[a] for a in avaimet)
+
+
+HANTA = {
+    "levykauppa": lambda: B_("kauppa", "genre", "soitin2", "tekniikka") + (data("arki", "arki-audiomerkit", 60),),
+    "bandin-perustaminen": lambda: B_("soitin2", "tekniikka"),
+    "musiikkipaikka": lambda: B_("paikka2", "juhla2", "kulku"),
+    "laulupaikka": lambda: B_("paikka2", "juhla2", "kulku"),
+    "tilaisuus": lambda: B_("juhla2"),
+    "karaoke": lambda: (data("lajit", "lajit-tyylit", 90),) + B_("genre", "juoma2", "tunne2"),
+    "tanssilava": lambda: (data("lajit", "lajit-tanssit", 150),) + B_("soitin2", "saa"),
+    "disko": lambda: (data("lajit", "lajit-tanssit", 60), data("lajit", "lajit-tyylit", 90)) + B_("genre"),
+    "ooppera": lambda: (data("klassinen", "klassinen-oopperat", 80), data("klassinen", "klassinen-saveltajat", 50),
+                        data("klassinen", "klassinen-oopperalaulajat", 40), data("lajit", "lajit-orkesteri", 63)),
+    "kuoro": lambda: (data("lajit", "lajit-aanityypit", 40),) + B_("genre"),
+    "joululaulun-aihe": lambda: B_("saa", "luonto", "tunne2"),
+    "euroviisut": lambda: (data("euroviisut", "euroviisut-maat", 52), data("euroviisut", "euroviisut-esittajat", 200),
+                           data("euroviisut", "euroviisut-kappaleet", 150)),
+    "fanituote": lambda: (),
+    "hevivaate": lambda: B_("vaate2"),
+    "tunne": lambda: B_("tunne2"),
+    "iskelma-aihe": lambda: B_("luonto", "saa", "aika", "ihminen2", "tunne2", "paikka2", "juoma2", "kulku", "elain2"),
+    "rakkauslaulu-aihe": lambda: B_("luonto", "saa", "aika", "ihminen2", "paikka2", "kulku", "juoma2"),
+    "kotiaani": lambda: B_("tekniikka", "aani", "esine"),
+    "elainaani": lambda: B_("elain2"),
+    "luontoaani": lambda: B_("elain2", "aani", "saa", "luonto"),
+    "lava-ihminen": lambda: B_("ihminen2"),
+    "festarijuoma": lambda: B_("juoma2"),
+    "festariruoka": lambda: B_("ruoka2"),
+    "pakkaus": lambda: B_("vaate2", "esine", "ruoka2", "juoma2", "tekniikka"),
+    "videolla": lambda: B_("ihminen2", "vaate2", "paikka2", "kulku", "elain2", "luonto", "saa", "esine", "tekniikka", "soitin2"),
+    "rap": lambda: (B["teko"], B["genre"]),
+    "haamusiikki": lambda: B_("soitin2", "genre"),
+    "kuunnellessa": lambda: B_("teko"),
+    "adjektiivi": lambda: B_("adj"),
+    "musiikkitunti": lambda: B_("soitin2", "genre"),
+    "lahja": lambda: B_("soitin2", "tekniikka"),
+    "lastenlaulu": lambda: B_("elain2", "ruoka2", "kulku", "saa", "luonto", "ihminen2"),
+}
+
+
+def hanta(tunnus):
+    return HANTA.get(tunnus, lambda: ())() + (LISA2.get(tunnus, ""),)
+
+
 def main():
     listat, kys = {}, []
     for qid, teksti, paikka, osat in KYSYMYKSET:
-        listat[qid] = rivit(osat + (LISA.get(qid[6:], ""),))
+        listat[qid] = rivit(osat + (LISA.get(qid[6:], ""),) + hanta(qid[6:]), paikka=qid.endswith("paikka"))
         kys.append({"id": qid, "k": teksti, "l": qid, "p": paikka, "vajaa": True})
-    json.dump({"aihe": "sanat", "lahteet": ["käsin koottu yleissanasto"], "listat": listat, "kysymykset": kys},
+    json.dump({"aihe": "sanat", "lahteet": ["käsin koottu yleissanasto", "muut keruut: tanssit, tyylit, oopperat, säveltäjät, Euroviisut"], "listat": listat, "kysymykset": kys},
               open(ULOS, "w"), ensure_ascii=False, separators=(",", ":"))
 
 

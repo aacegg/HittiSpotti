@@ -200,6 +200,22 @@ for s in KAT:
             KATG[k][s.get("g")] += 1
             KATV[k].append(s.get("year"))
 
+# ---------------------------------------------------------------- täydennys ehdokkaista
+
+# Ehdokas hyväksytään vain, jos en.wikipedian artikkeli vahvistaa asian (säännöllinen lauseke).
+EHDOKKAAT = {
+    "huumori": (r"humou?r|comic|comed|parod|satir", "Irwin Goodman|M. A. Numminen|Jaakko Teppo|Juha Vainio|Teemu Keisteri|Kummeli|Turo's Hevi Gee|Solistiyhtye Suomi|Frederik|Matti ja Teppo|Alivaltiosihteeri|Kari Tapio|Martti Servo|Sepi Kumpulainen|Mertaranta|Aki Sirkesalo|Gösta Sundqvist|Tuomari Nurmio|Pertti Kurikan Nimipäivät|Vesa-Matti Loiri|Spede Pasanen|Reino Helismaa|Matti Jurva|Pikku G|Armi Aavikko|Elmo (singer)"),
+    "lasten": (r"children|kids", "M. A. Numminen|Mimmit|Fröbelin Palikat|Hevisaurus|Ti-Ti Nalle|Pikku Kakkonen|Soili Perkiö|Mikko Alatalo|Mikko Perkoila|Marjatta Pokela|Ella ja Aleksi|Arttu Wiskari|Benny Törnroos|Simo Salminen|Pentti Rasinkangas"),
+    "sanoittaja": (r"lyricist|lyrics (for|by)|wrote (the )?lyrics|songwriter", "Vexi Salmi|Gösta Sundqvist|Sinikka Svärd|Heikki Salo|Pertti Reponen|J. Karjalainen|Tuomas Holopainen|Turkka Mali|Saukki|Liisa Akimof|Orvokki Itä|Jukka Itkonen|Raul Reiman|Anna-Leena Härkönen"),
+    "lahti": (r"\bLahti\b|Heinola|Hollola", "Uniikki|Elonkerjuu|Kymppilinja|Pelle Miljoona|Teräsbetoni|Lapinlahden Linnut|Tommi Läntinen"),
+    "pori": (r"\bPori\b", "Pate Mustajärvi|Frederik"),
+    "kuopio": (r"Kuopio", "Kari Tapio|Ruudolf"),
+    "jkl": (r"Jyväskylä", "Ressu Redford|Jukka Poika|Pekka Ruuska"),
+    "pohjanmaa": (r"Ostrobothnia|Vaasa|Seinäjoki|Kokkola", "Jaakko Teppo|Jukka Kuoppamäki|Komiat|Suvi Teräsniska"),
+    "karjala": (r"Joensuu|Lappeenranta|Imatra|Kitee|Karelia|Vyborg", "Pekka Ruuska|Anna Hanski"),
+    "englanti": (r"English", "Disco Ensemble|Indica (Finnish band)|The 69 Eyes|Lovex|Reckless Love|Battle Beast|Negative (band)|Softengine|Amorphis|Saara Aalto"),
+}
+
 # ---------------------------------------------------------------- ryhmät
 
 J = {}
@@ -238,8 +254,36 @@ J["lasten"] = nimista(tyyli({"Q2389651"}) | LUOKAT["Finnish children's musicians
 
 J["tanssi"] = tyylilista("tyylit-artistit-iskelma") | tyylilista("tyylit-artistit-tango") \
     | {x for x in map(mb_avain, MBT["tanssi"]) if x} \
-    | nimista({k for k, d in KUV.items() if re.search(r"tanssiorkest|tanssiyhty|dance band|dansband|iskelmä|schlager|tango singer", d)}
-              | {k for k, c in KATG.items() if c.get("Iskelmä")})
+    | nimista({k for k, d in KUV.items() if re.search(r"tanssiorkest|tanssiyhty|dance band|dansband|iskelmä|schlager|tango singer", d)})
+
+# Lasten kokoelmalevyjen esittäjät (MusicBrainz).
+def mb_haku(polku, **kw):
+    try:
+        return wd.hae("https://musicbrainz.org/ws/2/" + polku + "?" + urllib.parse.urlencode({**kw, "fmt": "json"}), odota=1.2)
+    except SystemExit:
+        print("MusicBrainz ohitettu:", polku, kw)
+        return {}
+
+
+ei_lasten = re.compile(r"joulu|hautausmaa|vitsi|rock|disco|limu|käsiin|tv-", re.I)
+levyt = [g for g in mb_haku("release-group", query="releasegroup:(lastenlaulut OR lastenlauluja OR lasten)", limit=100).get("release-groups", [])
+         if re.search(r"lasten", g["title"], re.I) and re.search(r"laulu|leikki|suosik|toive|sävel|hitti", g["title"], re.I)
+         and not ei_lasten.search(g["title"])]
+for g in levyt[:30]:
+    for c in g.get("artist-credit", []):
+        if c["name"] not in ("Various Artists", "[unknown]", "Piritta", "Reima", "Jussi"):
+            J["lasten"].add(rivi(c["name"]))
+    if any(c["name"] == "Various Artists" for c in g.get("artist-credit", [])):
+        julk = mb_haku("release", **{"release-group": g["id"], "limit": 1}).get("releases", [])
+        if julk:
+            d = mb_haku("release/" + julk[0]["id"], inc="recordings+artist-credits")
+            for m in d.get("media", []):
+                for t in m.get("tracks", []):
+                    for c in t.get("artist-credit", []):
+                        n = c["artist"]["name"]
+                        # vain suomalaisiksi jo tunnetut, ettei ulkomaisia tai säveltäjiä livahda
+                        if nrm(n) in R or nrm(n) in ALIASNIMI:
+                            J["lasten"].add(rivi(n))
 
 # Julkaisuvuodet: iTunes (biisivuodet), Wikidatan teokset ja HittiSpotin katalogi.
 for d in range(1960, 2030, 10):
@@ -247,9 +291,11 @@ for d in range(1960, 2030, 10):
 for k in list(R):
     v = [x[0] for x in BV.get(k, {}).values()] + [y for y, _ in VUODET.get(k, ())] + [y for y in KATV.get(k, ()) if y]
     loppu = KUOLI.get(k)
+    aikaisin = max([int(t[4:]) + 10 for t in R[k]["t"] if t.startswith("syn-")]
+                   + [int(t[4:]) for t in R[k]["t"] if t.startswith("per-")] + [0])
     for y in v:
         d = y // 10 * 10
-        if "v%d" % d in J and not (loppu and d > loppu):
+        if "v%d" % d in J and d >= aikaisin and not (loppu and d > loppu):
             J["v%d" % d].add(k)
     for t in R[k]["t"]:  # yhtyeen perustamisvuosikymmen
         if t.startswith("per-") and "v" + t[4:] in J:
@@ -259,8 +305,10 @@ for k in list(R):
 # (sama nimeen perustuva tunnistus kuin perinne.py:ssä).
 puu = ast.parse((HAK / "kerays" / "perinne.py").read_text())
 osat = [n for n in puu.body if (isinstance(n, ast.FunctionDef) and n.name in ("sanat", "kieli"))
-        or (isinstance(n, ast.Assign) and getattr(n.targets[0], "id", "") in ("FI_SANA", "EN", "EN_VAHVA", "MOLEMMAT", "FI_PAATE", "RUOTSI"))]
-ns = {"re": re, "nrm": nrm}
+        or (isinstance(n, ast.Assign) and getattr(n.targets[0], "id", "") in ("FI_SANA", "EN", "EN_VAHVA", "MOLEMMAT", "FI_PAATE", "RUOTSI", "en_laskuri"))
+        or (isinstance(n, ast.For) and "en_laskuri" in ast.unparse(n))]
+import collections
+ns = {"re": re, "nrm": nrm, "collections": collections, "BM": lue("kerays/biisit-maailma.json"), "ulk": {}, "ulk_slug": {}}
 exec(compile(ast.Module(body=osat, type_ignores=[]), "perinne", "exec"), ns)
 J["englanti"] = set()
 for k in R:
@@ -283,6 +331,7 @@ def taiteilija(k):
 
 J["taiteilija"] = {k for k in R if taiteilija(k)}
 J["yksinimi"] = {k for k, r in R.items() if not on_yhtye(k) and {"mies", "nainen"} & r["t"] and len(r["n"].split()) == 1}
+J["taiteilija"] |= {k for k in J["yksinimi"] if R[k]["s"] > 20}
 J["sanoittaja"] = nimista(LUOKAT["Finnish lyricists"] | {k for k, o in OM.items() if "Q822146" in o.get("P106", ())}
                           | {k for k, d in KUV.items() if re.search(r"sanoittaja|lyricist", d)})
 
@@ -293,6 +342,24 @@ J["metallilaulaja"] = nimista(LUOKAT["Finnish heavy metal singers"]
                               | {k for k, o in OM.items() if o.get("P463", set()) & bandiq and "Q177220" in o.get("P106", ())}
                               | {k for k, o in OM.items() if o.get("P136", set()) & METALLI and "Q177220" in o.get("P106", ())})
 J["metallilaulaja"] = {k for k in J["metallilaulaja"] if not on_yhtye(k)}
+
+# Sanoittajat myös Wikidatan teosten tekijätiedoista (P676).
+for osa in paloina(QS, 800):
+    for r in suomi.sparql("SELECT DISTINCT ?x WHERE { VALUES ?x { %s } ?w wdt:P676 ?x. }" % arvot(osa)):
+        J["sanoittaja"] |= nimista({QNIMI[qid(r["x"])]})
+
+for ryhma, (lauseke, nimet) in EHDOKKAAT.items():
+    for nimi in nimet.split("|"):
+        t = suomi.wp({"title": nimi.replace(" ", "_").replace("'", "’") if nimi.startswith("Turo") else nimi.replace(" ", "_"), "action": "raw"}, raw=True)
+        m = re.match(r"#REDIRECT\s*\[\[([^\]#|]+)", t, re.I)
+        if m:
+            t = suomi.wp({"title": m.group(1).replace(" ", "_"), "action": "raw"}, raw=True)
+        n = re.sub(r" \(.*\)$", "", nimi)
+        k = nrm(n) if nrm(n) in R else ALIASNIMI.get(nrm(n))
+        if k and re.search(r"Finn|Finland", t) and re.search(lauseke, t, 0 if ryhma not in ("huumori", "lasten", "sanoittaja") else re.I):
+            J[ryhma].add(k)
+        else:
+            print("ei vahvistunut:", ryhma, nimi, bool(k), bool(t))
 
 # ---------------------------------------------------------------- järjestys
 
@@ -347,7 +414,8 @@ ALIAKSET = {
 }
 POIS = {"sotilasmusiikkikoulu", "teatteri vanha juko", "pikku kakkonen", "various artists", "unknown"}
 # Ryhmässä selvästi väärät (tarkistettu käsin).
-EI = {"maailmalla": {"Matti Nykänen", "Tove Jansson"}}
+EI = {"maailmalla": {"Matti Nykänen", "Tove Jansson"}, "huumori": {"Finntroll", "Kari Tapio"},
+      "metallilaulaja": {"Emppu Vuorinen", "Tuomas Holopainen", "Leena Peisa", "Costello Hautamäki", "Mikko Lindström"}}
 
 
 def viimeistele(ryhma, joukko):

@@ -40,6 +40,14 @@ for (const [avain, [n, huonot]] of Object.entries(tulos)) {
   vaita(`kappaleluettelon biisi kelpaa: ${avain} (${n - huonot.length}/${n})`, n > 1000 && huonot.length <= n * 0.005, huonot.slice(0, 15).join("; "));
 }
 
+// Aiemmin puuttuneita suomalaisia biisejä (kerays/deezer.py).
+const K = Object.fromEntries(kysymykset.map((k) => [k.id, k]));
+const pitaa = [["biisit-kari-tapio", "Kaipuun kotimaa"], ["biisit-katri-helena", "Avaruuslaiva 109"], ["biisit-dingo", "Musta leski"],
+  ["biisit-paula-koivuniemi", "Eilisen äänet"], ["perinne-tango", "Tango nuoruudesta"], ["laulut-kansanlaulu", "Istun järven rannalla"],
+  ["teema-valssi", "Itämaan ruusuja"], ["perinne-suomibiisi", "Kylmä yö"], ["uudet-fi-biisi-s", "Särkyneiden sydänten pöytä"],
+  ["nimet-sydan", "Särkyneiden sydänten pöytä"]].filter(([id, t]) => K[id] && !kelpaa(K[id], t));
+vaita("aiemmin puuttuneet suomalaiset biisit kelpaavat", !pitaa.length, JSON.stringify(pitaa));
+
 const liikaa = [];
 for (const k of kysymykset) {
   const tiedostot = jaetut[k.l] ? Array.from({ length: jaetut[k.l] }, (_, i) => `${k.l}/${i}.json`) : [`${k.l}.json`];

@@ -151,6 +151,10 @@ ROSKA = re.compile(r"\b(intro|outro|skit|interlude|medley|karaoke|playback|instr
                    r"commentary|remix|megamix|mix|live|demo|radio edit|osa \d+|part \d+|pt|trailer|äänitys|vip)\b|medley|sikermä|Pt\.", re.I)
 
 
+# Saksaa, romaniaa, espanjaa, hollantia ja ruotsia: samannimisten artistien biisejä.
+VIERAS = set("nicht ich und der das ist zu von vom mein meine dein voor ik ogen sterren de dor drag dragostea ochii nu pune pentru "
+             "el los las que tengo soy playa sexo noche corazon amor amo grande um uma sua sorte sinta casa todo mundo vai carona di "
+             "il che non fuori som och pa mig dig jag ar du det ett vill hai haide fir vino le les des est je mon tu mi".split()) - {"vai"}
 FI_MUOTO = re.compile(r"(ssa|lla|sta|lta|lle|ksi|nen|mme|tte|kaan|aan|een|iin|uun|inen|uus|ton|lee|vat|taa|kaa|jat|set)$|(.)\\2.*(.)\\3|uo|ie[ln]|yy|aa|uu")
 
 
@@ -181,6 +185,8 @@ def raidat(aid, nimi, albumeista):
         if i >= len(top) and r.get("artist", {}).get("id") != aid:
             continue
         n = siisti(r)
+        if n and re.search(r":|\bop\b|\bno\b\. ?\d|\b(sonata|concerto|symphony|violin|hidden track|version|soundtrack|movement|suite)\b", n, re.I):
+            continue
         if n and nrm(n) not in ulos:
             ulos[nrm(n)] = (n, r.get("rank", 0), len(ulos) if i < len(top) else None, r["album"]["id"])
     return list(ulos.values())
@@ -196,11 +202,18 @@ def ilman_the(n):
 
 def tee():
     lisaa = collections.defaultdict(dict)
+    # Peli sisältää jo edellisen ajon lisäykset, joten ne eivät näy enää
+    # puuttuvina: uusi ajo täydentää tiedostoa. Alusta: poista tiedosto,
+    # rakenna peli ja aja uudestaan.
+    vanha = HAK / "data" / "korjaukset" / "deezer.json"
+    if vanha.exists():
+        for lid, rivit in json.loads(vanha.read_text())["lisaa"].items():
+            lisaa[lid] = {nrm(r["n"]): r for r in rivit}
     suomi = {nrm(r["nimi"]): r for r in reversed(pelin_lista("suomalaiset"))}
     kaikki_fi = pelin_lista("perinne-biisit-fi")
     tutut_fi = {nrm(r["nimi"]): r for r in kaikki_fi}
     fi_al = aliakset(kaikki_fi)
-    osalistat = {lid: aliakset(pelin_lista(lid)) for lid in ("perinne-fi-nainen", "perinne-fi-metalli", "perinne-iskelma")}
+    osalistat = {lid: aliakset(pelin_lista(lid)) for lid in ("perinne-fi-nainen", "perinne-fi-metalli", "perinne-iskelma", "perinne-fi-rock", "perinne-fi-rap", "perinne-fi-pop")}
     kysytyt = biisikysymykset()
 
     # Kieli sanoista: kummassa joukossa sana on yleisempi.
@@ -214,12 +227,15 @@ def tee():
         if re.search(r"[^a-zåäöéü0-9 ',.!?&:-]", n.lower()):
             return []
         w = nrm(n).split()
+        if VIERAS & set(w) or "schw" in n.lower():
+            return []
         # Vähintään puolet sanoista pitää olla ennestään tuttua suomea.
         if not re.search("[äö]", n) and sum(sanat["suomeksi"][x] > sanat["englanniksi"][x] for x in w) < len(w) / 2:
-            return ["englanniksi"] if all(sanat["englanniksi"][x] > sanat["suomeksi"][x] for x in w) else []
+            return ["englanniksi"] if all(sanat["englanniksi"][x] >= 3 and sanat["englanniksi"][x] > sanat["suomeksi"][x] for x in w) else []
         p = sum(math.log((sanat["suomeksi"][w] + .5) / (sanat["englanniksi"][w] + .5) / 5) if sanat["suomeksi"][w] + sanat["englanniksi"][w]
                 else (0.6 if FI_MUOTO.search(w) else -0.8) for w in nrm(n).split()) + (2 if re.search("[äö]", n) else 0)
-        return ["suomeksi"] if p > 0.5 else ["englanniksi"] if p < -1.5 else []
+        en = all(sanat["englanniksi"][x] >= 3 and sanat["englanniksi"][x] > sanat["suomeksi"][x] for x in w)
+        return ["suomeksi"] if p > 0.5 else ["englanniksi"] if en else []
 
     # Deezerin suosio -> pelin suosio niistä biiseistä, jotka ovat jo listalla.
     parit, valitut, raportti = [], [], []
@@ -317,6 +333,34 @@ def tee():
                 continue
             # usealla levyllä = tutumpi
             lisaa[lid][k] = {"n": nimet[k], "sijalle": int(len(lista) * (0.25 if m >= 4 else 0.45 if m >= 2 else 0.75))}
+
+    # Samat biisit myös kysymyksiin nimen muodosta: alkukirjain, kaksi sanaa
+    # ja "nimessä on sana X". Sana tarkistetaan listan nykyisistä biiseistä.
+    omat_biisit = {nrm(n): n for *_, rt in valitut for n, _, _ in rt}
+    kaikki_k = json.loads((PELI / "kysymykset.json").read_text())["kysymykset"]
+    kirjaimet = {x["e"].get("a") for x in kaikki_k if x["l"] == "uudet-kirjain-fi"}
+    muodot = {"uudet-kirjain-fi": lambda n: [] if n[0] in kirjaimet else None, "uudet-kaksisanaa-fi": lambda n: [] if len(n.split()) == 2 else None}
+    for lid, ehto in muodot.items():
+        lista = pelin_lista(lid)
+        al = aliakset(lista)
+        for n, nimi in omat_biisit.items():
+            if n not in al and ehto(n) is not None:
+                lisaa[lid][n] = {"n": nimi, "sijalle": int(len(lista) * 0.8)}
+    kaikki_k = json.loads((PELI / "kysymykset.json").read_text())["kysymykset"]
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import biisinimet as b1
+    import biisinimet2 as b2
+    fikaup = re.compile(r"(?<![^\W\d_])(?:" + "|".join(b1.FI_KAUPUNGIT.values()) + r")(?![^\W\d_])")
+    tagittajat = {"nimet-biisit": lambda n: b1.tagit(n, {}, {}, set(), set(), fikaup, True),
+                  "nimet2-biisit": lambda n: b2.tagit(n, True, False)}
+    for lid, tagita in tagittajat.items():
+        lista = pelin_lista(lid)
+        al = aliakset(lista)
+        kaytossa = {t for x in kaikki_k if x["l"] == lid for ryhma in x["e"].get("t", []) for t in ryhma}
+        for n, nimi in omat_biisit.items():
+            t = sorted(set(tagita(nimi)) & kaytossa) if n not in al else []
+            if t:
+                lisaa[lid][n] = {"n": nimi, "sijalle": int(len(lista) * 0.8), "t": t}
 
     ulos = {"lisaa": {lid: sorted(d.values(), key=lambda x: nrm(x["n"])) for lid, d in sorted(lisaa.items())}}
     (HAK / "data" / "korjaukset" / "deezer.json").write_text(json.dumps(ulos, ensure_ascii=False, indent=0) + "\n")

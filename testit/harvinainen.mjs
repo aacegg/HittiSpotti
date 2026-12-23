@@ -72,6 +72,11 @@ for (const k of kaikki) {
 }
 vaita("kärjen vastaukset tunnistetaan omalla nimellään", puuttuu.length <= kaikki.length * 0.05, `${puuttuu.length}: ${puuttuu.slice(0, 5).join("; ")}`);
 
+// Ääntämisen mukaan kirjoitetut nimet ehdotetaan oikealle artistille.
+const aantamys = { "nirwana": "Nirvana", "metalica": "Metallica", "kolplay": "Coldplay", "skorpions": "Scorpions", "rolling stouns": "The Rolling Stones" };
+const vaarin = Object.entries(aantamys).filter(([v, n]) => { const o = tunnista(K["ulkomainen-yhtye"], v); return !o || !o.sopii || o.rivi.nimi !== n; });
+vaita("ääntämisen mukaan kirjoitettu nimi löytyy", !vaarin.length, JSON.stringify(vaarin));
+
 // 3. Päivän kysymykset
 const sarjat = Array.from({ length: 400 }, (_, i) => H.paivanKysymykset(kaikki, lisaa("2026-12-22", i)).map((k) => k.id));
 vaita(`joka päivä ${H.PAIVASSA} eri kysymystä`, sarjat.every((s) => s.length === H.PAIVASSA && new Set(s).size === s.length));

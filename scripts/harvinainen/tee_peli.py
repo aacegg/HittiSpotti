@@ -43,7 +43,7 @@ sys.path.insert(0, str(HAK))
 sys.path.insert(0, str(JUURI / "scripts" / "harvinainen"))
 os.chdir(DATA)          # koonti.py:n välimuisti data/-hakemistoon
 import koonti
-from nimet import nrm, slug
+from nimet import nrm, pala, slug
 
 KARKI = 0.2
 
@@ -562,11 +562,6 @@ def alfa(pop):
 
 def pyorista(p):
     return round(p, 4) if p < 10 else round(p, 1)
-
-
-def pala(alias):
-    """Sama kuin palvelin/harvinainen.js:n pala()."""
-    return (re.sub(r"^the ", "", alias) + "__")[:2].replace(" ", "_")
 
 
 import shutil

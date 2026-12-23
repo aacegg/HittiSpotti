@@ -14,6 +14,25 @@ def nrm(s):
     return " ".join("ja" if x in ("and", "n") else x for x in s.split(" "))
 
 
+AANNE = [("ph", "f"), ("ck", "k"), ("qu", "kv"), ("th", "t"), ("sch", "s"), ("sh", "s"), ("ch", "k")]
+
+
+@functools.lru_cache(maxsize=None)
+def aanne(n):
+    """Ääntämisen mukainen muoto normalisoidusta nimestä: nirwana = nirvana.
+    Sama kuin palvelin/harvinainen.js:n aanne()."""
+    for a, b in AANNE:
+        n = n.replace(a, b)
+    n = re.sub(r"c(?=[eiy])", "s", n)
+    n = n.translate(str.maketrans({"c": "k", "q": "k", "w": "v", "z": "s", "x": "ks", "y": "i"}))
+    return re.sub(r"([a-z])\1+", r"\1", n)
+
+
+def pala(alias):
+    """Ison listan palan avain: ääntämismuodon kaksi ensimmäistä merkkiä."""
+    return (aanne(re.sub(r"^the ", "", alias)) + "__")[:2].replace(" ", "_")
+
+
 def slug(s):
     """Listojen tunnisteissa käytetty muoto (biisit-guns-n-roses)."""
     s = unicodedata.normalize("NFD", str(s).lower().replace("&", " ja "))

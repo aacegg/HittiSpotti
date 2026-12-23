@@ -39,10 +39,19 @@ export function normalize(s) {
 }
 const ilmanThe = (s) => s.replace(/^the /, "");
 
-/* Palan nimi: vastauksen kaksi ensimmäistä merkkiä, välilyönti on "_".
- * Sama kuin tee_peli.py:n pala(). */
+/* Ääntämisen mukainen muoto normalisoidusta nimestä: nirwana = nirvana,
+ * metalica = metallica. Sama kuin scripts/harvinainen/nimet.py:n aanne(). */
+const AANNE = [[/ph/g, "f"], [/ck/g, "k"], [/qu/g, "kv"], [/th/g, "t"], [/sch/g, "s"], [/sh/g, "s"], [/ch/g, "k"],
+  [/c(?=[eiy])/g, "s"], [/[cq]/g, "k"], [/w/g, "v"], [/z/g, "s"], [/x/g, "ks"], [/y/g, "i"], [/([a-z])\1+/g, "$1"]];
+export function aanne(n) {
+  for (const [mika, tilalle] of AANNE) n = n.replace(mika, tilalle);
+  return n;
+}
+
+/* Palan nimi: ääntämismuodon kaksi ensimmäistä merkkiä, välilyönti on "_".
+ * Sama kuin nimet.py:n pala(). */
 export function pala(alias) {
-  return (ilmanThe(alias) + "__").slice(0, 2).replace(/ /g, "_");
+  return (aanne(ilmanThe(alias)) + "__").slice(0, 2).replace(/ /g, "_");
 }
 
 /* Tiedosto, josta vastaus etsitään: pala isoille listoille, koko lista
@@ -225,6 +234,20 @@ export function tunnista(rivit, teksti, e = {}) {
     lahin.push(r);
   }
   if (lahin.length) return paras(lahin, "lahin");
+  // Ei löytynyt kirjoitusasulla: sama ääntämisen mukaan (varmistetaan pelaajalta).
+  const ta = aanne(t);
+  if (ta.length >= 3) {
+    let samat = [], samaD = Infinity;
+    for (const r of rivit) {
+      const ra = aanne(r[0]);
+      const raja = ra === ta ? 0 : Math.min(sallittu(ta.length), sallittu(ra.length));
+      const d = ra === ta ? 0 : raja ? etaisyys(ta, ra, raja) : Infinity;
+      if (d > raja || d > samaD) continue;
+      if (d < samaD) { samat = []; samaD = d; }
+      samat.push(r);
+    }
+    if (samat.length) return paras(samat, "lahin");
+  }
   if (t.length >= 6) {
     const alut = new Map();
     for (const r of rivit) if (r[0].startsWith(t + " ")) alut.set(r[1], r);

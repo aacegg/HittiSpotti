@@ -1,0 +1,734 @@
+{
+ "lisaa": {
+  "kisat-festarit-asia": [
+   {
+    "n": "muta",
+    "a": [
+     "mutta",
+     "mutaa"
+    ],
+    "sijalle": 12
+   }
+  ]
+ },
+ "alias": {
+  "arki-soitinmerkit": {
+   "Tama": [
+    "Tama Seisakusho"
+   ],
+   "Martin": [
+    "C. F. Martin & Company"
+   ],
+   "DW": [
+    "Drum Workshop"
+   ]
+  },
+  "arki-kitaramerkit": {
+   "Martin": [
+    "C. F. Martin & Company"
+   ],
+   "Schecter": [
+    "Schecter Guitar Research"
+   ],
+   "Burns": [
+    "Burns London"
+   ],
+   "Tokai": [
+    "Tokai Gakki"
+   ],
+   "National": [
+    "National String Instrument Corporation"
+   ]
+  },
+  "arki-audiomerkit": {
+   "Koss": [
+    "Koss Corporation"
+   ]
+  },
+  "arki-sovellukset": {
+   "Wynk Music": [
+    "Wynk Limited"
+   ]
+  },
+  "alb-the-beatles": {
+   "Beatlemania! With the Beatles (1963)": [
+    "Beatlemania! With the Beatles (1966)"
+   ],
+   "Yellow Submarine (Remastered 2009)": [
+    "Yellow Submarine"
+   ]
+  },
+  "alb-nightwish": {
+   "Imaginaerum": [
+    "Imaginaerum by Nightwish"
+   ]
+  },
+  "levyt-albumit": {
+   "Led Zeppelin IV": [
+    "Led Zeppelin 4"
+   ],
+   "Animals": [
+    "Animals (Pink Floyd album)",
+    "Pink Floyd Animals"
+   ]
+  },
+  "suomi-ykkossinglet": {
+   "Justin Timberlake": [
+    "Justin<br />Timberlake"
+   ]
+  },
+  "tapahtumat-emma-artistit": {
+   "The Rasmus": [
+    "Rasmus"
+   ],
+   "Don Johnson Big Band": [
+    "DJBB"
+   ],
+   "Stam1na": [
+    "Stamina"
+   ]
+  },
+  "tapahtumat-emma-biisit": {
+   "Jättiläinen": [
+    "Jättiläinen (Väinö Wallenius; Riku Mattila; Mikko Kuoppala; Heikki Salo)"
+   ]
+  },
+  "tapahtumat-umk": {
+   "Annica Milán and Kimmo Blom": [
+    "Annica MilánKimmo Blom"
+   ],
+   "Aksel Kankaanranta": [
+    "Aksel"
+   ]
+  }
+ },
+ "pois": {
+  "soittimet": [
+   "kosketinsoitin",
+   "hälytys",
+   "Näppäily",
+   "Kieli (kello)",
+   "trumpettisoitin",
+   "klaviatuuri",
+   "kitkalaattasarjat",
+   "tuulisauvasarjat",
+   "tuulilaattasarjat",
+   "konkussiosauvat",
+   "konkussiolaatat",
+   "konkussioastiat",
+   "konkussiokellot",
+   "perkussiiviset putkisarjat",
+   "yksikieliset heteroglottiset munniharput",
+   "kuolinsoitto",
+   "kehyshelistimet",
+   "riippuhelistimet"
+  ],
+  "lajit-tyylit": [
+   "Metallimessu",
+   "Black metalin ensimmäinen aalto"
+  ],
+  "saveltajat": [
+   "Eva Green",
+   "Adrian Grenier"
+  ],
+  "suomalaiset": [
+   "Kansan Uutiset",
+   "Anna Vyrubova",
+   "Anna Falchi",
+   "Minna Haapkylä"
+  ],
+  "ulkomaiset": [
+   "Marie Luise Kaschnitz",
+   "Katherine Dunham",
+   "Thich Nhat Hanh",
+   "Franz Werfel",
+   "George Takei",
+   "Michael Keaton",
+   "Tom Hanks",
+   "David Spade",
+   "David Koechner",
+   "David Costabile",
+   "David Geffen",
+   "David Fury",
+   "John de Lancie",
+   "John Mahoney",
+   "Michael Richards",
+   "Michael Gough",
+   "Michael Schmidt-Salomon",
+   "Michael Ende",
+   "Äiti Teresa"
+  ],
+  "artnimi-artistit": [
+   "Michael Keaton",
+   "Tom Hanks",
+   "George Takei",
+   "Äiti Teresa",
+   "David Spade",
+   "David Koechner",
+   "David Costabile",
+   "David Geffen",
+   "David Fury",
+   "John de Lancie",
+   "John Mahoney",
+   "Michael Richards",
+   "Michael Gough",
+   "Michael Schmidt-Salomon",
+   "Michael Ende"
+  ],
+  "arki-radiot": [
+   "Nashe Radio",
+   "Dorožnoje radio",
+   "Radio Sputnik",
+   "Navahang",
+   "Aunuksen Radio",
+   "Eazy 101"
+  ],
+  "arki-soitinmerkit": [
+   "torban maker",
+   "Tama Seisakusho",
+   "C. F. Martin & Company",
+   "Drum Workshop"
+  ],
+  "arki-kitaramerkit": [
+   "C. F. Martin & Company",
+   "Schecter Guitar Research",
+   "Burns London",
+   "Tokai Gakki",
+   "National String Instrument Corporation"
+  ],
+  "arki-audiomerkit": [
+   "Koss Corporation"
+  ],
+  "arki-musiikkielokuvat": [
+   "Rööperi",
+   "Teräsleidit"
+  ],
+  "arki-musikaalielokuvat": [
+   "Amadeus",
+   "Whiplash"
+  ],
+  "arki-artistielokuvat": [
+   "Tom of Finland",
+   "Runoilijan veri",
+   "Adelen tarina",
+   "Colette",
+   "Musta Orfeus",
+   "Orfeus"
+  ],
+  "arki-tanssielokuvat": [
+   "Silvia Seidel",
+   "Anna Karenina"
+  ],
+  "arki-tvohjelmat": [
+   "Putous",
+   "Victorious",
+   "Barney ja ystävät",
+   "Lazy Town",
+   "The Fairly OddParents: Fairly Odder",
+   "Dutch Top 40"
+  ],
+  "arki-musiikkipelit": [
+   "Kingdom Hearts"
+  ],
+  "arki-sovellukset": [
+   "Wynk Limited"
+  ],
+  "alb-the-beatles": [
+   "Beatlemania! With the Beatles (1966)"
+  ],
+  "alb-queen": [
+   "Bohemian Rhapsody: The Original Soundtrack",
+   "Highlander"
+  ],
+  "alb-madonna": [
+   "Who’s That Girl: Original Motion Picture Soundtrack"
+  ],
+  "alb-nightwish": [
+   "Imaginaerum by Nightwish"
+  ],
+  "alb-popeda": [
+   "Live at the BBC"
+  ],
+  "ihmiset-kuolleet": [
+   "Edward Said",
+   "Sirikit",
+   "Marjane Satrapi",
+   "Madame du Barry",
+   "Sondra Locke",
+   "Vanessa Marquez",
+   "Kâtip Çelebi",
+   "Vera Molnár",
+   "Robin Williams",
+   "Bobbi Kristina Brown"
+  ],
+  "ihmiset-idat": [
+   "Dolly Parton"
+  ],
+  "ihmiset-nayttelijat": [
+   "Dana Hussein Abdul-Razzaq",
+   "Anna Falchi"
+  ],
+  "kisat-festarit-asia": [
+   "mutta"
+  ],
+  "klassinen-baletit": [
+   "Adams Violin Concerto",
+   "We Fresh choreography",
+   "Baddie choreography",
+   "PrincessesJeux de princess"
+  ],
+  "lajit-vaski": [
+   "King 3B",
+   "Olifant of Gaston IV, Viscount of Béarn",
+   "Soprano saxhorn-E 2211",
+   "Russian bassoon-084 bis",
+   "Ophicleide-05.547",
+   "Olifante of Saint-Arnoul de Metz",
+   "Swahili olifant counterweigth",
+   "Rørlykken lurit",
+   "Lommelevin lurit"
+  ],
+  "levyt-albumit": [
+   "Led Zeppelin 4",
+   "Animals (Pink Floyd album)"
+  ],
+  "maat-artistit": [
+   "Nena (saksalainen yhtye)",
+   "King Diamond (tanskalainen yhtye)"
+  ],
+  "perinne-tangot": [
+   "La Cumparsita",
+   "Kasatshok"
+  ],
+  "levyt-kokoelma": [
+   "The Doors",
+   "Black Sabbath",
+   "Michael"
+  ],
+  "levyt-live": [
+   "Homework",
+   "SWRMXS",
+   "Remixed & Revisited",
+   "The Remix",
+   "You Can Dance",
+   "Risk",
+   "Reanimation",
+   "A Thousand Suns",
+   "Delirium Cordia",
+   "Americana"
+  ],
+  "levyt-soundtrack": [
+   "The Slim Shady LP",
+   "Demi",
+   "Cross Road",
+   "Hounds of Love",
+   "From Under the Cork Tree",
+   "Mercury Falling",
+   "The Dreaming",
+   "Aerial",
+   "Tour de France Soundtracks",
+   "Before the Bleeding Sun"
+  ],
+  "suomi-ykkossinglet": [
+   "Justin<br />Timberlake"
+  ],
+  "perinne-fi-rap": [
+   "Levoton Tuhkimo"
+  ],
+  "perinne-fi-rock": [
+   "Sininen ja valkoinen"
+  ],
+  "perinne-biisit-ulk": [
+   "Always On My Mind",
+   "Suspicious Minds",
+   "In the Ghetto",
+   "Holiday",
+   "For Whom the Bell Tolls",
+   "Heartbreak Hotel",
+   "Stir It Up",
+   "Stand By Me",
+   "Winter Wonderland"
+  ],
+  "suomi-artistit": [
+   "Anna Falchi",
+   "Kansan Uutiset",
+   "Anna Vyrubova"
+  ],
+  "tapahtumat-emma-artistit": [
+   "www.latauslista.fi",
+   "Warner Music Finland",
+   "Spinefarm",
+   "Jenni Vartiainen (95 394 kpl",
+   "kapellimestari Dima Slobodeniouk",
+   "Video Vortex  Disco Ensemble",
+   "Rasmus",
+   "DJBB",
+   "Stamina"
+  ],
+  "tapahtumat-emma-biisit": [
+   "Jättiläinen (Väinö Wallenius; Riku Mattila; Mikko Kuoppala; Heikki Salo)"
+  ],
+  "tapahtumat-grammy-artistit": [
+   "Rohkeus toivoa"
+  ],
+  "tapahtumat-festarit-suomi": [
+   "Elämä lapselle"
+  ],
+  "tapahtumat-festarit-ulko": [
+   "Lapset laulavat lapsille"
+  ],
+  "tapahtumat-levyyhtiot": [
+   "Fundació Joan Miró",
+   "SK Telecom",
+   "Live Nation",
+   "Belteleradyjokampanija"
+  ],
+  "tapahtumat-masked": [
+   "Comedian and S1 Winner"
+  ],
+  "tapahtumat-umk": [
+   "Annica MilánKimmo Blom",
+   "Aksel"
+  ],
+  "teema-eurodance-biisi": [
+   "Sandstorm by Mike-T 2026",
+   "We Are the World"
+  ],
+  "tyylit-artistit-hiphop": [
+   "Red Hot Chili Peppers",
+   "Destiny’s Child",
+   "Alvin and the Chipmunks",
+   "Marcus & Martinus",
+   "Eiffel 65",
+   "Uverworld",
+   "Wonder Girls",
+   "Papa Roach"
+  ],
+  "tyylit-artistit-punk": [
+   "U2",
+   "Babylon Whores",
+   "The Black League",
+   "Cemetery Skyline",
+   "Kansan Uutiset"
+  ],
+  "tyylit-artistit-reggae": [
+   "Ricky Martin",
+   "Doja Cat",
+   "Boney M."
+  ],
+  "tyylit-artistit-grunge": [
+   "Poets of the Fall",
+   "Counting Crows",
+   "Eels"
+  ],
+  "tyylit-artistit-blues": [
+   "Bhumibol Adulyadej"
+  ],
+  "tyylit-artistit-disko": [
+   "Vera Lynn"
+  ],
+  "tyylit-artistit-elektroninen": [
+   "Britney Spears",
+   "Samantha Fox",
+   "Sabrina Salerno",
+   "Julia Michaels"
+  ],
+  "tyylit-artistit-dj": [
+   "Damian Marley"
+  ],
+  "tyylit-artistit-rumpali": [
+   "Lady Gaga",
+   "Debi Derryberry"
+  ]
+ },
+ "tagi_pois": {
+  "soittimet": {
+   "huuliharppu": [
+    "kosketin"
+   ]
+  },
+  "hitit-biisit": {
+   "Without You": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "Shine On You Crazy Diamond": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "Knockin' on Heaven's Door": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "Always On My Mind": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "Love Story": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "Eviva Espanja": [
+    "v-1960",
+    "ulko-1960",
+    "suomi-1960"
+   ],
+   "Hengaillaan": [
+    "v-1970",
+    "suomi-1970"
+   ],
+   "Blue (Da Ba Dee)": [
+    "v-1970",
+    "ulko-1970"
+   ],
+   "Toxic": [
+    "v-1980",
+    "v-1990",
+    "ulko-1980",
+    "ulko-1990"
+   ],
+   "Delilah": [
+    "v-1990",
+    "suomi-1990"
+   ],
+   "Stairway to Heaven": [
+    "v-1990",
+    "suomi-1990"
+   ],
+   "Lähtisitkö": [
+    "v-1990",
+    "v-2000",
+    "suomi-1990",
+    "suomi-2000"
+   ],
+   "Poker Face": [
+    "v-1990",
+    "ulko-1990"
+   ],
+   "Last Christmas": [
+    "v-1990",
+    "v-2000",
+    "v-2010",
+    "v-2020",
+    "ulko-1990",
+    "ulko-2000",
+    "ulko-2010",
+    "ulko-2020"
+   ],
+   "Flowers": [
+    "v-2000",
+    "suomi-2000",
+    "ulko-2000"
+   ],
+   "Let It Go": [
+    "v-2000",
+    "ulko-2000",
+    "suomi-2000",
+    "duetto"
+   ],
+   "Macarena": [
+    "v-2000",
+    "ulko-2000"
+   ],
+   "Nahkatakkinen tyttö": [
+    "v-2000",
+    "suomi-2000"
+   ],
+   "Levoton Tuhkimo": [
+    "v-2010",
+    "suomi-2010"
+   ],
+   "Vasten auringon siltaa": [
+    "v-2010",
+    "suomi-2010"
+   ],
+   "Sata salamaa": [
+    "v-2010",
+    "suomi-2010",
+    "v-1990",
+    "suomi-1990"
+   ],
+   "Paratiisi": [
+    "v-2010",
+    "suomi-2010"
+   ],
+   "I Will Survive": [
+    "v-2010",
+    "ulko-2010"
+   ],
+   "Imagine": [
+    "v-2010",
+    "ulko-2010",
+    "v-2020",
+    "ulko-2020",
+    "duetto"
+   ],
+   "My Way": [
+    "v-2010",
+    "ulko-2010",
+    "duetto"
+   ],
+   "Mamma Mia": [
+    "v-2010",
+    "ulko-2010"
+   ],
+   "Cha Cha Cha": [
+    "ulko",
+    "ulko-2020"
+   ],
+   "Silkkii": [
+    "ulko",
+    "ulko-2020"
+   ],
+   "Waterloo": [
+    "suomi",
+    "suomi-1970"
+   ],
+   "Refrain": [
+    "ulko-2000",
+    "v-2000"
+   ],
+   "Yesterday": [
+    "duetto"
+   ],
+   "Oh, Pretty Woman": [
+    "duetto"
+   ],
+   "Happy": [
+    "duetto"
+   ],
+   "Careless Whisper": [
+    "duetto"
+   ],
+   "Liekinheitin": [
+    "duetto"
+   ],
+   "Hello": [
+    "duetto"
+   ],
+   "Like a Prayer": [
+    "duetto"
+   ],
+   "Music": [
+    "duetto"
+   ],
+   "Believe": [
+    "duetto"
+   ],
+   "Walking in the Air": [
+    "duetto"
+   ]
+  },
+  "laulut-joulu": {
+   "As With Gladness Men of Old": [
+    "suom"
+   ]
+  },
+  "maat-artistit": {
+   "Avril Lavigne": [
+    "Q142"
+   ],
+   "Goran Bregović": [
+    "Q142"
+   ],
+   "Demis Roussos": [
+    "Q142"
+   ],
+   "Yo-Yo Ma": [
+    "Q142"
+   ],
+   "György Kurtág": [
+    "Q142"
+   ],
+   "Varg Vikernes": [
+    "Q142"
+   ],
+   "Artur Rubinstein": [
+    "Q142"
+   ],
+   "Lil Peep": [
+    "Q34",
+    "pohjola"
+   ],
+   "Razorlight": [
+    "Q34",
+    "pohjola"
+   ],
+   "Ingrid Bergman": [
+    "Q34",
+    "pohjola"
+   ],
+   "Post Malone": [
+    "Q145"
+   ],
+   "Bryan Adams": [
+    "Q145"
+   ],
+   "Frank Sinatra": [
+    "Q38"
+   ],
+   "Michael Bublé": [
+    "Q38"
+   ],
+   "Alessia Cara": [
+    "Q38"
+   ],
+   "Amy Adams": [
+    "Q38"
+   ],
+   "Colin Firth": [
+    "Q38"
+   ],
+   "LP": [
+    "Q38"
+   ],
+   "Shakira": [
+    "Q29"
+   ],
+   "Natalia Oreiro": [
+    "Q29"
+   ],
+   "Ricky Martin": [
+    "Q29"
+   ],
+   "Sebastián Yatra": [
+    "Q29"
+   ],
+   "Andrés Calamaro": [
+    "Q29"
+   ],
+   "Ronaldinho": [
+    "Q29"
+   ],
+   "Tom Morello": [
+    "Q27"
+   ],
+   "Tomi Ungerer": [
+    "Q27"
+   ],
+   "Peter O’Toole": [
+    "Q27"
+   ],
+   "Rebecca Black": [
+    "Q16"
+   ],
+   "Najwa Karam": [
+    "Q16"
+   ],
+   "Valeri Leontjev": [
+    "Q30"
+   ],
+   "Thalía": [
+    "Q30"
+   ],
+   "Harry Belafonte": [
+    "Q766"
+   ]
+  }
+ },
+ "suosio": {
+  "levyt-albumit": {
+   "Animals": 14
+  }
+ }
+}

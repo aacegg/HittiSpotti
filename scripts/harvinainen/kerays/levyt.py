@@ -110,7 +110,7 @@ def mb_url(haku, off):
 
 # MusicBrainzin haku antaa enintään 500 tulosta, joten suomenkieliset albumit
 # haetaan vuosi kerrallaan ja isot vuodet vielä formaateittain.
-MB_PERUS = "lang:fin AND primarytype:album AND status:official AND date:{}*"
+MB_PERUS = "lang:fin AND primarytype:album AND status:official AND date:{}"
 MB_FORMAATIT = ['format:CD', 'format:vinyl', 'format:"Digital Media"', 'format:cassette']
 MB_VUODET = range(1965, 2027)
 

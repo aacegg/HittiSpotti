@@ -18,7 +18,7 @@ DATA = os.path.join(os.path.dirname(TAMA), "data")
 ULOS = os.path.join(DATA, "kerays", "teemat.json")
 JUURI = os.path.dirname(os.path.dirname(os.path.dirname(TAMA)))
 EI_MB = "--ei-mb" in sys.argv
-LEVYJA = 90
+LEVYJA = 50
 
 
 def avain(x):

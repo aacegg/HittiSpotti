@@ -25,7 +25,7 @@ for osa in re.split(r"^@", teksti, flags=re.M)[1:]:
     paa, _, loput = osa.partition("\n")
     lid, _, ehto = paa.strip().partition(" ")
     d = {}
-    for m in re.finditer(r"^(karki|muut|pois|tagit):(.*?)(?=^(?:karki|muut|pois|tagit):|\Z)", loput, re.M | re.S):
+    for m in re.finditer(r"^(karki|muut|pois|tagit|tagi_pois):(.*?)(?=^(?:karki|muut|pois|tagit|tagi_pois):|\Z)", loput, re.M | re.S):
         d[m[1]] = [x.strip() for x in m[2].replace("\n", " ").split(";") if x.strip()]
     kaikki = LISTAT.setdefault(lid, rivit(lid))
     vakiotagit = d.get("tagit", [])
@@ -45,6 +45,9 @@ for osa in re.split(r"^@", teksti, flags=re.M)[1:]:
         for a in r["a"]:
             alias.setdefault(ilman(a), r)
     L, A, S, P = (ulos[k].setdefault(lid, z) for k, z in (("lisaa", []), ("alias", {}), ("suosio", {}), ("pois", [])))
+    for x in d.get("tagi_pois", []):
+        n, _, tt = x.partition("=")
+        ulos["tagi_pois"].setdefault(lid, {})[nimella[ilman(n)]["n"]] = tt.split(",")
     uudet = []
     def hae(x):
         x, _, tg = x.partition("[") if re.search(r"\[[^\]]*\]", x) else (x, "", "")
@@ -125,6 +128,7 @@ for osa in re.split(r"^@", teksti, flags=re.M)[1:]:
 muuta = {"kysymys_pois": [], "teksti": {
     "r8-biisi-helvetti": "Nimeä biisi, jonka nimessä on helvetti, piru, saatana, hell tai devil",
     "r8-biisi-kaunis": "Nimeä biisi, jonka nimessä on kaunis, beautiful tai beauty",
+    "r8-yli70-naislaulaja": "Nimeä elossa oleva yli 70-vuotias naislaulaja (suomalainen tai ulkomainen)",
     "r8-biisi-aina": "Nimeä biisi, jonka nimessä on aina, ikuinen, always, forever tai eternal"}}
 ulos = {k: {l: v for l, v in d.items() if v} for k, d in ulos.items()}
 for l in ulos["lisaa"].values():

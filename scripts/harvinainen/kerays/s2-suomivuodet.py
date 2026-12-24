@@ -232,3 +232,107 @@ def karki(tiedosto):
         elif l.strip() and not l.startswith("#"):
             ulos.setdefault(osio, []).extend(tuple(y.strip() for y in x.strip().split("|")) for x in l.split(";") if x.strip())
     return ulos
+
+
+# ---------------------------------------------------------------- Albumin vuosi: raidan albumi Deezeristä, albumin vuosi MusicBrainzista
+
+ETSITTAVAT = {"vicky rosti": "Vicky Rosti", "marion rung": "Marion", "armi ja danny": "Danny & Armi", "topi sorsakoski ja agents": "Topi Sorsakoski",
+              "bomfunk": "Bomfunk MC's", "lauri tahka": "Lauri Tähkä & Elonkerjuu"}
+
+
+def albumivuodet(k, artistit):
+    """{nrm(artisti): {puhdas(albumi): [varhaisin vuosi, kokoelma]}} MusicBrainzin julkaisuryhmistä."""
+    tun = tunnukset(k, artistit)
+    ulos = {}
+    nimet = [a for a in dict.fromkeys(nrm(a) for a in artistit) if a in tun]
+    kenen = {t: a for a in nimet for t in tun[a]}
+    for i in range(0, len(nimet), 8):
+        idt = [t for a in nimet[i:i + 8] for t in sorted(tun[a])[:3]]
+        q = "arid:(" + " OR ".join(idt) + ")"
+        o, d = 0, ryhmat(k, q, 0)
+        while d:
+            for nimi, pvm, lajit, ids in d["r"]:
+                if pvm[:4].isdigit():
+                    for t in ids:
+                        if t in kenen:
+                            x = ulos.setdefault(kenen[t], {}).setdefault(puhdas(nimi), [9999, False])
+                            x[0], x[1] = min(x[0], int(pvm[:4])), x[1] or "Compilation" in lajit or "Live" in lajit
+            o += 100
+            d = ryhmat(k, q, o) if o < min(d["n"], 1500) else None
+        print("albumit", i, len(ulos), flush=True)
+    return ulos
+
+
+def ryhmat(k, q, offset):
+    avain = f"release-group|{q}#{offset}"
+    r = k.execute("SELECT data FROM vm WHERE avain=?", (avain,)).fetchone()
+    if r:
+        return json.loads(r[0])
+    u = "https://musicbrainz.org/ws/2/release-group?" + urllib.parse.urlencode({"fmt": "json", "limit": 100, "offset": offset, "query": q})
+    for yritys in range(60):
+        time.sleep(1.3 if yritys < 10 else 3)
+        try:
+            d = json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40))
+        except Exception:
+            continue
+        ulos = {"n": d["count"], "r": [[y["title"], y.get("first-release-date", ""), [y.get("primary-type", "")] + y.get("secondary-types", []),
+                                        [a["artist"]["id"] for a in y.get("artist-credit", []) if isinstance(a, dict)]] for y in d["release-groups"]]}
+        k.execute("INSERT OR REPLACE INTO vm VALUES (?,?)", (avain, json.dumps(ulos, ensure_ascii=False)))
+        k.commit()
+        return ulos
+    return None
+
+
+# ---------------------------------------------------------------- Tulos
+
+def lue(nimi, oletus):
+    p = HAK / "valimuisti" / nimi
+    return json.loads(p.read_text()) if p.exists() else oletus
+
+
+def esittajat(a):
+    osat = [x.strip(" ()") for x in re.split(r"\s*(?:\(?\bfeat(?:uring|\.)?\s|\bft\.?\s|\band\b|&|,|\bvs\.?\b|\bx\b|\bwith\b|/|\()\s*", a, flags=re.I)]
+    return {a, *[x for x in osat if x]}
+
+
+def todisteet():
+    """{(artisti, biisi): {lähde: vuosi}}"""
+    e = paikalliset()
+    def lisaa(a, b, v, mista):
+        x = e.setdefault((a, b), {})
+        x[mista] = min(v, x.get(mista, 9999))
+    for t in ("s2-mb.json", "s2-mb2.json", "s2-mb3.json"):
+        for a, b, v in lue(t, []):
+            lisaa(a, b, v, "mb")
+    for ryhma in lue("s2-wikivuodet.json", []):
+        for v, a, b in ryhma:
+            for x in esittajat(a):
+                lisaa(nrm(x), nrm(b), v, "wiki")
+    for avain, (v, _, kokoelma) in lue("s2-alb.json", {}).items():
+        a, b = avain.split("|", 1)
+        lisaa(a, b, v, "koko" if kokoelma else "alb")
+    for avain, (n, v) in lue("s2-deezer.json", {}).items():
+        a, b = avain.split("|", 1)
+        if n:
+            lisaa(nrm(a), nrm(b), v if v and v >= 2015 else 9999, "dz")
+    for uusi, vanha in SAMAT.items():       # sama artisti kahdella nimellä
+        for (a, b), x in list(e.items()):
+            if a == vanha:
+                for s, v in x.items():
+                    lisaa(uusi, b, v, s)
+    return e
+
+
+kym = lambda v: v // 10 * 10
+VARMAT = ("kat", "mb", "wd", "wiki", "alb")
+
+
+def vuosikymmenet(x):
+    """Vuosikymmenet, jotka lähde vahvistaa: varhaisin varma vuosi ja jokainen katalogin tai listaykkösen vuosi."""
+    ulos = {kym(x[s]) for s in ("kat", "wiki") if s in x}
+    v = [x[s] for s in VARMAT + ("bv",) if s in x and x[s] < 9999]
+    if v:
+        ulos.add(kym(min(v)))
+    elif x.get("dz", 9999) < 9999:
+        ulos.add(kym(x["dz"]))
+    return ulos

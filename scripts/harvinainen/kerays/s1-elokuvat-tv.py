@@ -20,7 +20,7 @@ def lista(l):
     return list(o.values())
 
 # ---- luetaan tekstit ----
-karki, hanta, pois, aliakset, tagit, teksti, uusi = {}, {}, {}, {}, {}, {}, set()
+karki, hanta, alas, pois, aliakset, tagit, teksti, paikat, uusi = {}, {}, {}, {}, {}, {}, {}, {}, set()
 for osa in OSAT:
     kohde = None
     for rivi in osa.read_text().splitlines():
@@ -28,19 +28,22 @@ for osa in OSAT:
         if not rivi or rivi.startswith("# "): continue
         if rivi.startswith("##"):
             laji, _, l = rivi.lstrip("#").strip().rpartition(" ")
-            kohde = (laji or "karki", l); continue
+            kohde = (laji.strip() or "karki", l); continue
         if kohde[0] == "teksti":
             teksti[kohde[1]] = rivi; continue
         for x in rivi.split(";"):
             x = x.strip()
             if not x or x.endswith("~"): continue
-            n, *a = [y.strip() for y in x.split("=")]
+            x, _, paikka = x.partition("@")                   # Nimi=alias@40 = uusi vastaus sijalle 40
+            n, *a = [y.strip() for y in x.split("=") if not y.endswith("~")]
             t = []
-            pakko = n.startswith("+"); n = n.lstrip("+")      # + = oma uusi vastaus, vaikka nimi olisi jonkin alias
+            pakko = n.startswith("+"); n = n.lstrip("+")
+            if paikka: paikat[(kohde[1], n)] = int(paikka)
+            # + = oma uusi vastaus, vaikka nimi olisi jonkin alias
             if pakko: uusi.add(nrm(n))
             if "#" in n and "tapahtumat" in kohde[1]: n, _, tt = n.partition("#"); n = n.strip(); t = tt.split(",")
             if kohde[0] == "pois": pois.setdefault(kohde[1], []).append(n); continue
-            d = {"karki": karki, "hanta": hanta}[kohde[0]].setdefault(kohde[1], [])
+            d = {"karki": karki, "hanta": hanta, "alas": alas}[kohde[0]].setdefault(kohde[1], [])
             if n not in d: d.append(n)
             # elokuvalistojen aliakset ovat yhteisiä, muiden omia
             yht = "elo" if "elokuvat" in kohde[1] else kohde[1]
@@ -50,7 +53,7 @@ for osa in OSAT:
 
 out = {"lisaa": {}, "alias": {}, "suosio": {}, "pois": {}, "teksti": teksti}
 uusia = 0
-for l in {**karki, **hanta, **pois}:
+for l in {**karki, **hanta, **alas, **pois}:
     rivit = lista(l)
     oma = {nrm(r["n"]): r for r in sorted(rivit, key=lambda r: r["s"])}
     al = {}
@@ -105,10 +108,18 @@ for l in {**karki, **hanta, **pois}:
         for r in yli:
             if r["s"] < pop(i): break
             s[r["n"]] = pop(i); i += 1
+    ss = sorted((r["s"] for r in rivit), reverse=True)
+    for n in hanta.get(l, []):          # Nimi@40 nostaa myös vanhan vastauksen sijalle 40
+        r, _ = ratkaise(n); k = paikat.get((l, n))
+        if r and k and r["n"] not in s and r["s"] < ss[min(k, len(ss) - 1)]: s[r["n"]] = ss[min(k, len(ss) - 1)]
+    for n in alas.get(l, []):
+        r, _ = ratkaise(n)
+        if r: s[r["n"]] = ss[int(len(ss) * 0.6)]
+        else: print("ALAS ei listalla:", l, n)
     for x, laji in uudet:
         if laji == "karki": x["s"] = s.pop(x["n"])
         else:
-            ss = sorted((r["s"] for r in rivit), reverse=True); x["s"] = ss[min(int(len(ss) * 0.4), len(ss) - 1)]
+            x["s"] = ss[min(paikat.get((l, x["n"]), int(len(ss) * 0.4)), len(ss) - 1)]
     if s: out["suosio"][l] = s
     print(f"{l}: listalla {len(rivit)}, kärki {len(jarj)}, uusia {len(uudet)}, aliaksia {sum(map(len, out['alias'].get(l, {}).values()))}, pois {len(out['pois'].get(l, []))}")
     if v: print("  UUDET:", "; ".join(x["n"] for x, _ in uudet))

@@ -419,14 +419,20 @@
   },
   "hitit-biisit": {
    "In the Shadows": [
-    "v-1990"
+    "v-1990",
+    "suomi-1990"
    ],
    "Final Countdown": [
-    "suomi"
+    "suomi",
+    "suomi-1980",
+    "suomi-2000",
+    "v-2000"
    ],
    "Get On": [
     "v-1980",
-    "v-1990"
+    "v-1990",
+    "suomi-1980",
+    "suomi-1990"
    ]
   }
  }

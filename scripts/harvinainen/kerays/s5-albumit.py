@@ -110,7 +110,7 @@ YHTEEN = {
         "Bad": ["Bad 25"],
         "Sgt. Pepper's Lonely Hearts Club Band": ["Sgt. Pepper's Lonely Hearts Club Band: 50th Anniversary Edition", "Sgt. Pepper's"],
         "OK Computer": ["OK Computer OKNOTOK 1997 2017"],
-        "Joshua Tree": ["The Joshua Tree"],
+        "The Joshua Tree": ["Joshua Tree"],
         "Gold": ["ABBA Gold", "Abba Gold Anniversary Edition", "Gold – Greatest Hits"],
         "Greatest Hits": ["The Greatest Hits", "Whitney The Greatest Hits", "Al Green's Greatest Hits", "Elton John's Greatest Hits"],
         "Legend": ["The Legend"],
@@ -124,6 +124,7 @@ YHTEEN = {
         "Tuulten viemää": ["Tuulten Viemää - 1994 Juhlapainos"],
         "The Marshall Mathers LP 2": ["The Marshall Mathers LP2"],
         "Before the Storm": ["Before the Storm, Special Edition"],
+        "The River": ["The Ties That Bind: The River Collection"],
         "Music": ["Music (Songs From And Inspired By The Motion Picture)"],
     },
     "levyt-kokoelma": {
@@ -231,6 +232,9 @@ My Fair Lady;;46.4
 Fiddler on the Roof|Viulunsoittaja katolla;;41.2
 """,
     "levyt-albumit": """
+Number Ones;numero
+Raskasta joulua;suomi-2010 v-2010;29.5
+3. aste|Kolmas aste
 Vain elämää|Vain elämää kausi 1|Vain elämää 1;suomi suomi-2010 v-2010 suomi-2020 v-2020
 """,
     "levyt-kokoelma": """
@@ -309,11 +313,12 @@ ALIAS = {
         "The Princess and the Frog – Original Songs and Score": ["prinsessa ja sammakko", "the princess and the frog"],
         "Tangled": ["kaksin karkuteillä", "tähkäpää"], "Home Alone": ["yksin kotona"], "Frozen": ["jäätynyt"],
     },
-    "levyt-albumit": {"Human. :II: Nature.": ["human", "human nature"], "Kolme": ["3"], "The Fame": ["fame"], "808s & Heartbreak": ["808s"],
+    "levyt-albumit": {"Human. :II: Nature.": ["human", "human nature"], "Kolme": ["3"], "The Fame": ["fame"], "The Rise and Fall of a Midwest Princess": ["midwest princess"], "808s & Heartbreak": ["808s"],
                       "Greatest Lovesongs Vol. 666": ["vol 666"], "Listen Without Prejudice Vol. 1": ["listen without prejudice"],
                       "Thank U, Next": ["thankunext"], "Number Ones": ["numbers ones"]},
     "alb-queen": {"A Night at the Opera": ["opera", "yö oopperassa", "night at opera"], "A Kind of Magic": ["magic"]},
-    "alb-the-beatles": {"Sgt. Pepper’s Lonely Hearts Club Band": ["kersantti pepper", "lonely hearts club band"]},
+    "alb-the-beatles": {"Sgt. Pepper’s Lonely Hearts Club Band": ["kersantti pepper", "lonely hearts club band"],
+                        "Yellow Submarine (Remastered 2009)": ["keltainen sukellusvene"]},
     "alb-metallica": {"Metallica": ["musta levy", "musta"], "Hardwired… to Self‐Destruct": ["hardwired"]},
 }
 SUOSIO = {
@@ -451,6 +456,10 @@ def tee():
             r = A.get(k) or A.get("the " + k) or A.get(re.sub("^the ", "", k))
             if r:
                 kk = nrm(r["n"])
+                if kk in EI_JAETA:
+                    if fi:
+                        lis("levyt-albumit", f"{r['n']} ({a})", tg | nimitagit(r["n"], fi), (), 2.5)
+                    continue
                 if kk in karki and n0(karki[kk][0]) != n0(a):
                     if not tg & {t for t in tg if t[:2] == "v-" or t == "suomi"} <= r["t"] and "live" not in ty:
                         lis("levyt-albumit", f"{r['n']} ({a})", tg | nimitagit(r["n"], fi), (), pop(a, fi))

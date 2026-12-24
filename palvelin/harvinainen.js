@@ -443,7 +443,12 @@ export function tunnista(rivit, teksti, e = {}, { taivuta = false, nimi = false,
     if (!osa) return s;
     // Oma nimi kelpaa sellaisenaan, paitsi jos samanniminen on paljon tunnetumpi.
     // Jos oma nimi ei sovi kysymykseen ("pink" yhtyeeksi), tunnetumpi riittää.
-    if (s.oma) return nimi && osa.rivi.pop >= (s.sopii ? 10 : 1) * s.rivi.pop ? osa : s;
+    if (s.oma) {
+      // Samalla lempinimellä tunnetumpi: "virtanen" on Toni Wirtanen eikä yhtye Virtanen.
+      const muu = suora.filter((r) => r[1] !== s.rivi.id && r[3] > osa.rivi.pop && taytyy(olio(r), e)).sort((a, b) => b[3] - a[3])[0];
+      const paremmin = muu ? { ...osa, rivi: olio(muu) } : osa;
+      return nimi && paremmin.rivi.pop >= (s.sopii ? 10 : 1) * s.rivi.pop ? paremmin : s;
+    }
     if (!s.sopii || osa.rivi.pop > s.rivi.pop) return osa;
     const muita = [...osat.values()].some((r) => r[1] !== s.rivi.id && r[3] >= s.rivi.pop / 10);
     return muita ? { ...s, tapa: "alku", arvo: Infinity } : s;

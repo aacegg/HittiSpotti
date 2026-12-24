@@ -11,33 +11,6 @@
     "sijalle": 3000
    },
    {
-    "n": "Hetki lyö",
-    "t": [
-     "v-1980",
-     "suomi-1980",
-     "suomi"
-    ],
-    "sijalle": 3000
-   },
-   {
-    "n": "Surun pyyhit silmistäni",
-    "t": [
-     "v-1970",
-     "suomi-1970",
-     "suomi"
-    ],
-    "sijalle": 3000
-   },
-   {
-    "n": "Ingalsin Laura",
-    "t": [
-     "v-1990",
-     "suomi-1990",
-     "suomi"
-    ],
-    "sijalle": 3000
-   },
-   {
     "n": "Mä haluun viihdyttää",
     "t": [
      "v-1990",
@@ -60,33 +33,6 @@
     "t": [
      "v-2000",
      "suomi-2000",
-     "suomi"
-    ],
-    "sijalle": 3000
-   },
-   {
-    "n": "Ota Lähellesi",
-    "t": [
-     "v-1970",
-     "suomi-1970",
-     "suomi"
-    ],
-    "sijalle": 3000
-   },
-   {
-    "n": "Pyydä Vain",
-    "t": [
-     "v-1970",
-     "suomi-1970",
-     "suomi"
-    ],
-    "sijalle": 3000
-   },
-   {
-    "n": "Totuutta Ja Tehtävää",
-    "t": [
-     "v-1990",
-     "suomi-1990",
      "suomi"
     ],
     "sijalle": 3000
@@ -146,28 +92,10 @@
     "sijalle": 3000
    },
    {
-    "n": "Tallahassee Lassie",
-    "t": [
-     "v-1990",
-     "suomi-1990",
-     "suomi"
-    ],
-    "sijalle": 3000
-   },
-   {
     "n": "Walk This Way",
     "t": [
      "v-2010",
      "suomi-2010",
-     "suomi"
-    ],
-    "sijalle": 3000
-   },
-   {
-    "n": "Kaksin Rannalla Yksinäiset",
-    "t": [
-     "v-1970",
-     "suomi-1970",
      "suomi"
     ],
     "sijalle": 3000
@@ -258,6 +186,96 @@
     "t": [
      "v-1980",
      "suomi-1980",
+     "suomi"
+    ],
+    "sijalle": 3000
+   },
+   {
+    "n": "Surun pyyhit silmistäni",
+    "t": [
+     "v-1980",
+     "suomi-1980",
+     "suomi"
+    ],
+    "sijalle": 3000
+   },
+   {
+    "n": "Ota Lähellesi",
+    "t": [
+     "v-1990",
+     "suomi-1990",
+     "suomi"
+    ],
+    "sijalle": 3000
+   },
+   {
+    "n": "Pyydä Vain",
+    "t": [
+     "v-1990",
+     "suomi-1990",
+     "suomi"
+    ],
+    "sijalle": 3000
+   },
+   {
+    "n": "Kaksin Rannalla Yksinäiset",
+    "t": [
+     "v-1980",
+     "suomi-1980",
+     "suomi"
+    ],
+    "sijalle": 3000
+   },
+   {
+    "n": "Kaikkea on",
+    "t": [
+     "v-1970",
+     "suomi-1970",
+     "suomi"
+    ],
+    "sijalle": 3000
+   },
+   {
+    "n": "Leijat",
+    "t": [
+     "v-1960",
+     "suomi-1960",
+     "suomi"
+    ],
+    "sijalle": 3000
+   },
+   {
+    "n": "Tallahassee Lassie",
+    "t": [
+     "v-1970",
+     "suomi-1970",
+     "suomi"
+    ],
+    "sijalle": 3000
+   },
+   {
+    "n": "Hetki lyö",
+    "t": [
+     "v-1960",
+     "suomi-1960",
+     "suomi"
+    ],
+    "sijalle": 3000
+   },
+   {
+    "n": "Ingalsin Laura",
+    "t": [
+     "v-2000",
+     "suomi-2000",
+     "suomi"
+    ],
+    "sijalle": 3000
+   },
+   {
+    "n": "Totuutta Ja Tehtävää",
+    "t": [
+     "v-2000",
+     "suomi-2000",
      "suomi"
     ],
     "sijalle": 3000

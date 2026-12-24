@@ -1,0 +1,5061 @@
+{
+"teksti": {
+"nimet-hullu": "Nimeä biisi, jonka nimessä on hullu, crazy tai mad",
+"nimet-onni": "Nimeä biisi, jonka nimessä on onni, onnellinen, happy tai lucky"
+},
+"alias": {
+"s8-biisi-mitta": {
+"2 Minutes to Midnight": [
+"Two Minutes to Midnight"
+]
+},
+"s8-biisi-paiva": {
+"A Hard Day's Night": [
+"Hard Day's Night"
+],
+"Those Were the Days": [
+"Those Were the Days My Friend"
+]
+},
+"r8-biisi-ystava": {
+"You've Got a Friend": [
+"You Got a Friend"
+]
+},
+"r8-biisi-aamu-ilta": {
+"Morning Glory": [
+"What's the Story Morning Glory"
+]
+},
+"nimet2-biisit": {
+"You Can Call Me Al": [
+"Call Me Al"
+]
+}
+},
+"lisaa": {
+"nimet-biisit": [
+{
+"n": "Pelkkää rakkautta",
+"s": 1.1,
+"t": [
+"rakkaus"
+]
+},
+{
+"n": "Rakkaus on sokea",
+"s": 1.1,
+"t": [
+"rakkaus"
+]
+},
+{
+"n": "Rakkautta ensi silmäyksellä",
+"s": 1.1,
+"t": [
+"rakkaus"
+]
+},
+{
+"n": "Tää on rakkautta",
+"s": 1.1,
+"t": [
+"rakkaus"
+]
+},
+{
+"n": "Kuutamoyö",
+"s": 2.3,
+"t": [
+"kuu",
+"yo"
+]
+},
+{
+"n": "Joka yö",
+"s": 1.0,
+"t": [
+"yo"
+]
+},
+{
+"n": "Kaksi yötä",
+"s": 1.0,
+"t": [
+"yo"
+]
+},
+{
+"n": "Kuuma yö",
+"s": 1.0,
+"t": [
+"yo"
+]
+},
+{
+"n": "Sydän sydäntä vasten",
+"s": 1.0,
+"t": [
+"sydan"
+]
+},
+{
+"n": "Kivinen sydän",
+"s": 1.0,
+"t": [
+"sydan"
+]
+},
+{
+"n": "Särkyneiden sydänten kerho",
+"s": 2.3,
+"t": [
+"sydan"
+]
+},
+{
+"n": "Villi sydän",
+"s": 1.0,
+"t": [
+"sydan"
+]
+},
+{
+"n": "Yksinäinen sydän",
+"s": 1.0,
+"t": [
+"sydan"
+]
+},
+{
+"n": "Be Still My Heart",
+"s": 9.5,
+"t": [
+"heart"
+]
+},
+{
+"n": "Kesän jälkeen",
+"s": 1.0,
+"t": [
+"kesa"
+]
+},
+{
+"n": "Kesä ja kärpäset",
+"s": 7.7,
+"t": [
+"elain",
+"kesa"
+]
+},
+{
+"n": "Kesäfiilis",
+"s": 1.0,
+"t": [
+"kesa"
+]
+},
+{
+"n": "Ikuinen kesä",
+"s": 1.0,
+"t": [
+"kesa"
+]
+},
+{
+"n": "Kesätyttö",
+"s": 11.3,
+"t": [
+"kesa",
+"tytto"
+]
+},
+{
+"n": "Summer Dreaming",
+"s": 2.3,
+"t": [
+"dream",
+"summer"
+]
+},
+{
+"n": "Tanssiaiset",
+"s": 6.2,
+"t": [
+"tanssi"
+]
+},
+{
+"n": "Bette Davis Eyes",
+"s": 24.0,
+"t": [
+"naisennimi"
+]
+},
+{
+"n": "Hannah",
+"s": 14.9,
+"t": [
+"naisennimi"
+]
+},
+{
+"n": "Reetta",
+"s": 14.9,
+"t": [
+"naisennimi"
+]
+},
+{
+"n": "Stacy's Mom",
+"s": 24.0,
+"t": [
+"naisennimi"
+]
+},
+{
+"n": "Pikku Matti",
+"s": 11.3,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Pekka Töpöhäntä",
+"s": 11.3,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Sulo Vilen",
+"s": 11.3,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Buddy Holly",
+"s": 17.6,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Moves Like Jagger",
+"s": 16.7,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Bennie and the Jets",
+"s": 16.7,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Levon",
+"s": 11.3,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Puukko-Mackie",
+"s": 11.3,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Mannerheim",
+"s": 16.7,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Kekkonen",
+"s": 11.3,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Ukko Nooa",
+"s": 11.3,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Jorma",
+"s": 11.3,
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Rovaniemi",
+"s": 9.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Joensuu",
+"s": 18.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Rio",
+"s": 18.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Ich bin ein Berliner",
+"s": 9.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "L.A. Woman",
+"s": 16.7,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Tallinna",
+"s": 9.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Seinäjoki",
+"s": 9.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Hanko",
+"s": 9.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Jyväskylä",
+"s": 9.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Philadelphia Freedom",
+"s": 9.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Houston",
+"s": 9.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Miami Beach",
+"s": 9.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Leningrad",
+"s": 14.9,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Forssa",
+"s": 9.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Hämeenlinna",
+"s": 9.5,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Moskau",
+"s": 14.9,
+"t": [
+"kaupunki"
+]
+},
+{
+"n": "Suomi on hyvä maa",
+"s": 4.1,
+"t": [
+"maa"
+]
+},
+{
+"n": "From Russia with Love",
+"s": 4.1,
+"t": [
+"love",
+"maa"
+]
+},
+{
+"n": "Viva España",
+"s": 4.1,
+"t": [
+"maa"
+]
+},
+{
+"n": "Turning Japanese",
+"s": 4.1,
+"t": [
+"maa"
+]
+},
+{
+"n": "Sweden",
+"s": 7.7,
+"t": [
+"maa"
+]
+},
+{
+"n": "Thaimaa",
+"s": 4.1,
+"t": [
+"maa"
+]
+},
+{
+"n": "Amerika",
+"s": 7.7,
+"t": [
+"maa"
+]
+},
+{
+"n": "Anarchy In the U.K.",
+"s": 7.7,
+"t": [
+"maa"
+]
+},
+{
+"n": "Norja",
+"s": 4.1,
+"t": [
+"maa"
+]
+},
+{
+"n": "Viro",
+"s": 4.1,
+"t": [
+"maa"
+]
+},
+{
+"n": "Eesti",
+"s": 7.7,
+"t": [
+"maa"
+]
+},
+{
+"n": "Suomen lapsi",
+"s": 4.1,
+"t": [
+"maa"
+]
+},
+{
+"n": "Made in Finland",
+"s": 4.1,
+"t": [
+"maa"
+]
+},
+{
+"n": "Lilac Wine",
+"s": 25.7,
+"t": [
+"vari"
+]
+},
+{
+"n": "Keltaiset ruusut",
+"s": 14.0,
+"t": [
+"vari"
+]
+},
+{
+"n": "Punatukkaiselle tytölleni",
+"t": [
+"tytto",
+"vari"
+]
+},
+{
+"n": "A Whiter Shade of Pale",
+"s": 23.9,
+"t": [
+"vari"
+]
+},
+{
+"n": "Blueberry Hill",
+"s": 14.0,
+"t": [
+"vari"
+]
+},
+{
+"n": "Ebony and Ivory",
+"s": 23.9,
+"t": [
+"vari"
+]
+},
+{
+"n": "Rakkaus on lumivalkoinen",
+"t": [
+"rakkaus",
+"vari"
+]
+},
+{
+"n": "Paint It Red",
+"s": 14.0,
+"t": [
+"vari"
+]
+},
+{
+"n": "Ruskeat silmät",
+"s": 14.0,
+"t": [
+"vari"
+]
+},
+{
+"n": "Yhdentoista virran maa",
+"s": 24.0,
+"t": [
+"numero"
+]
+},
+{
+"n": "Kahdeksas ihme",
+"s": 24.0,
+"t": [
+"numero"
+]
+},
+{
+"n": "Kolme kaunista",
+"s": 24.0,
+"t": [
+"numero"
+]
+},
+{
+"n": "Seven Seconds",
+"s": 24.0,
+"t": [
+"numero"
+]
+},
+{
+"n": "Sata",
+"s": 24.0,
+"t": [
+"numero"
+]
+},
+{
+"n": "Seitsemäs taivas",
+"t": [
+"numero",
+"taivas"
+]
+},
+{
+"n": "Villihevosia",
+"s": 7.7,
+"t": [
+"elain"
+]
+},
+{
+"n": "Musta Lammas.",
+"t": [
+"elain"
+]
+},
+{
+"n": "Buffalo Soldier",
+"s": 25.7,
+"t": [
+"elain"
+]
+},
+{
+"n": "Kissanpäivät",
+"s": 18.5,
+"t": [
+"elain"
+]
+},
+{
+"n": "Kissa vieköön",
+"s": 7.7,
+"t": [
+"elain"
+]
+},
+{
+"n": "Karhunpoika sairastaa",
+"s": 7.7,
+"t": [
+"elain",
+"poika"
+]
+},
+{
+"n": "Hämähäkki",
+"s": 18.5,
+"t": [
+"elain"
+]
+},
+{
+"n": "Pieni ankanpoikanen",
+"s": 7.7,
+"t": [
+"elain",
+"poika"
+]
+},
+{
+"n": "Porsaita Äidin Oomme Kaikki",
+"s": 18.5,
+"t": [
+"elain"
+]
+},
+{
+"n": "Rockin' Robin",
+"t": [
+"elain",
+"rock"
+]
+},
+{
+"n": "Oravanpyörä",
+"s": 7.7,
+"t": [
+"elain"
+]
+},
+{
+"n": "Lintunen",
+"s": 7.7,
+"t": [
+"elain"
+]
+},
+{
+"n": "Kärpänen",
+"s": 7.7,
+"t": [
+"elain"
+]
+},
+{
+"n": "Buffalo Stance",
+"s": 14.9,
+"t": [
+"elain"
+]
+},
+{
+"n": "Hey Bulldog",
+"s": 7.7,
+"t": [
+"elain"
+]
+},
+{
+"n": "I Am The Walrus",
+"t": [
+"elain"
+]
+},
+{
+"n": "Octopus's Garden",
+"t": [
+"elain"
+]
+},
+{
+"n": "When Doves Cry",
+"s": 14.9,
+"t": [
+"elain"
+]
+},
+{
+"n": "Little Red Rooster",
+"t": [
+"elain"
+]
+},
+{
+"n": "Bat Out of Hell",
+"s": 7.7,
+"t": [
+"elain"
+]
+},
+{
+"n": "Etänä",
+"s": 7.7,
+"t": [
+"elain"
+]
+},
+{
+"n": "Sudenmorsian",
+"s": 7.7,
+"t": [
+"elain"
+]
+},
+{
+"n": "Keskiviikko",
+"s": 1.2,
+"t": [
+"viikonpaiva"
+]
+},
+{
+"n": "Perjantai-ilta",
+"s": 1.2,
+"t": [
+"viikonpaiva"
+]
+},
+{
+"n": "Another Sunday",
+"s": 1.2,
+"t": [
+"viikonpaiva"
+]
+},
+{
+"n": "Syypää sun hymyyn",
+"s": 25.1,
+"t": [
+"aurinko"
+]
+},
+{
+"n": "Aurinkolasit",
+"s": 4.1,
+"t": [
+"aurinko"
+]
+},
+{
+"n": "Don't Let the Sun Go Down On Me",
+"s": 14.9,
+"t": [
+"aurinko"
+]
+},
+{
+"n": "Sunglasses at Night",
+"t": [
+"aurinko",
+"night"
+]
+},
+{
+"n": "Punainen aurinko",
+"s": 4.1,
+"t": [
+"aurinko"
+]
+},
+{
+"n": "Pink Moon",
+"s": 6.2,
+"t": [
+"kuu"
+]
+},
+{
+"n": "Kuun valossa",
+"s": 2.3,
+"t": [
+"kuu"
+]
+},
+{
+"n": "Moonlight Sonata",
+"s": 5.9,
+"t": [
+"kuu"
+]
+},
+{
+"n": "Moonage Daydream",
+"s": 9.5,
+"t": [
+"dream",
+"kuu"
+]
+},
+{
+"n": "Kuun poika",
+"s": 2.3,
+"t": [
+"kuu",
+"poika"
+]
+},
+{
+"n": "Vincent (Starry Starry Night)",
+"t": [
+"night",
+"tahti"
+]
+},
+{
+"n": "Wish Upon a Star",
+"s": 4.1,
+"t": [
+"tahti"
+]
+},
+{
+"n": "Starry Eyed",
+"s": 4.1,
+"t": [
+"tahti"
+]
+},
+{
+"n": "Joulutähti",
+"s": 4.1,
+"t": [
+"tahti"
+]
+},
+{
+"n": "Jesus Christ Superstar",
+"s": 4.1,
+"t": [
+"tahti"
+]
+},
+{
+"n": "Yön tähdet",
+"s": 4.1,
+"t": [
+"tahti",
+"yo"
+]
+},
+{
+"n": "Starfish",
+"s": 4.1,
+"t": [
+"tahti"
+]
+},
+{
+"n": "Skyscraper",
+"s": 4.6,
+"t": [
+"taivas"
+]
+},
+{
+"n": "Matkalla taivaaseen",
+"s": 4.6,
+"t": [
+"taivas"
+]
+},
+{
+"n": "Sininen taivas",
+"s": 4.6,
+"t": [
+"taivas"
+]
+},
+{
+"n": "Skyline Pigeon",
+"s": 11.3,
+"t": [
+"taivas"
+]
+},
+{
+"n": "Pie in the Sky",
+"s": 4.6,
+"t": [
+"taivas"
+]
+},
+{
+"n": "Tie taivaaseen",
+"s": 4.6,
+"t": [
+"taivas"
+]
+},
+{
+"n": "Taivas ja helvetti",
+"s": 4.6,
+"t": [
+"taivas"
+]
+},
+{
+"n": "Kun sataa",
+"s": 2.9,
+"t": [
+"sade"
+]
+},
+{
+"n": "Rainbow",
+"s": 2.9,
+"t": [
+"sade"
+]
+},
+{
+"n": "Rain Dance",
+"s": 2.9,
+"t": [
+"sade",
+"tanssi"
+]
+},
+{
+"n": "Over the Rainbow",
+"s": 7.7,
+"t": [
+"sade"
+]
+},
+{
+"n": "Meripihkahuone",
+"s": 5.9,
+"t": [
+"meri"
+]
+},
+{
+"n": "Meripoika",
+"t": [
+"meri",
+"poika"
+]
+},
+{
+"n": "Tähti ja meripoika",
+"t": [
+"meri",
+"poika",
+"tahti"
+]
+},
+{
+"n": "My Bonnie Lies over the Ocean",
+"s": 1.0,
+"t": [
+"meri"
+]
+},
+{
+"n": "Itämeri",
+"s": 1.0,
+"t": [
+"meri"
+]
+},
+{
+"n": "Seven Seas of Rhye",
+"t": [
+"meri"
+]
+},
+{
+"n": "Seven Seas",
+"t": [
+"meri"
+]
+},
+{
+"n": "Meren aallot",
+"s": 1.0,
+"t": [
+"meri"
+]
+},
+{
+"n": "Jäämeri",
+"s": 1.0,
+"t": [
+"meri"
+]
+},
+{
+"n": "Meri ja tuuli",
+"s": 1.0,
+"t": [
+"meri"
+]
+},
+{
+"n": "By the Sea",
+"s": 1.0,
+"t": [
+"meri"
+]
+},
+{
+"n": "Merenneito",
+"s": 1.0,
+"t": [
+"meri"
+]
+},
+{
+"n": "Meritähti",
+"s": 1.0,
+"t": [
+"meri",
+"tahti"
+]
+},
+{
+"n": "Across the Sea",
+"s": 2.3,
+"t": [
+"meri"
+]
+},
+{
+"n": "This Girl Is on Fire",
+"s": 4.1,
+"t": [
+"tuli",
+"tytto"
+]
+},
+{
+"n": "Liekit",
+"s": 4.1,
+"t": [
+"tuli"
+]
+},
+{
+"n": "Ikuinen liekki",
+"s": 4.1,
+"t": [
+"tuli"
+]
+},
+{
+"n": "Sydän liekeissä",
+"s": 4.1,
+"t": [
+"sydan",
+"tuli"
+]
+},
+{
+"n": "Surullinen tyttö",
+"s": 11.3,
+"t": [
+"tytto"
+]
+},
+{
+"n": "Tyttö ja poika",
+"s": 11.3,
+"t": [
+"poika",
+"tytto"
+]
+},
+{
+"n": "Big Girl You Are Beautiful",
+"s": 11.3,
+"t": [
+"tytto"
+]
+},
+{
+"n": "Cowboy",
+"s": 16.7,
+"t": [
+"poika"
+]
+},
+{
+"n": "Cowboys from Hell",
+"s": 13.3,
+"t": [
+"poika"
+]
+},
+{
+"n": "Kaunis poika",
+"s": 5.9,
+"t": [
+"poika"
+]
+},
+{
+"n": "Karjalan Poikia",
+"s": 5.9,
+"t": [
+"poika"
+]
+},
+{
+"n": "Merimiespoika",
+"s": 5.9,
+"t": [
+"meri",
+"poika"
+]
+},
+{
+"n": "Poikabändi",
+"s": 5.9,
+"t": [
+"poika"
+]
+},
+{
+"n": "Poika ja ilves",
+"s": 5.9,
+"t": [
+"poika"
+]
+},
+{
+"n": "Starboy",
+"t": [
+"poika",
+"tahti"
+]
+},
+{
+"n": "Crazy Baby",
+"s": 5.9,
+"t": [
+"baby"
+]
+},
+{
+"n": "Real Love Baby",
+"s": 11.3,
+"t": [
+"baby",
+"love"
+]
+},
+{
+"n": "Pieni maailma",
+"s": 7.7,
+"t": [
+"maailma"
+]
+},
+{
+"n": "Hullu maailma",
+"s": 7.7,
+"t": [
+"maailma"
+]
+},
+{
+"n": "Muuttuva maailma",
+"s": 7.7,
+"t": [
+"maailma"
+]
+},
+{
+"n": "Tää maailma",
+"s": 7.7,
+"t": [
+"maailma"
+]
+},
+{
+"n": "Elämäni biisi",
+"s": 7.7,
+"t": [
+"elama"
+]
+},
+{
+"n": "Tää on elämää",
+"s": 7.7,
+"t": [
+"elama"
+]
+},
+{
+"n": "Hetki elämää",
+"s": 7.7,
+"t": [
+"elama"
+]
+},
+{
+"n": "Uusi elämä",
+"s": 7.7,
+"t": [
+"elama"
+]
+},
+{
+"n": "Tätä elämä on",
+"s": 14.3,
+"t": [
+"elama"
+]
+},
+{
+"n": "Party Life",
+"s": 7.7,
+"t": [
+"elama"
+]
+},
+{
+"n": "Kotimatka",
+"s": 4.1,
+"t": [
+"koti"
+]
+},
+{
+"n": "Kotiinpaluu",
+"s": 4.1,
+"t": [
+"koti"
+]
+},
+{
+"n": "Oma koti kullan kallis",
+"s": 4.1,
+"t": [
+"koti"
+]
+},
+{
+"n": "Kun tulen kotiin",
+"s": 4.1,
+"t": [
+"koti"
+]
+},
+{
+"n": "Homecoming",
+"s": 8.0,
+"t": [
+"koti"
+]
+},
+{
+"n": "Kotini",
+"s": 4.1,
+"t": [
+"koti"
+]
+},
+{
+"n": "Homeless",
+"s": 7.7,
+"t": [
+"koti"
+]
+},
+{
+"n": "Unelmissa",
+"s": 5.9,
+"t": [
+"dream"
+]
+},
+{
+"n": "Daydream",
+"s": 11.3,
+"t": [
+"dream"
+]
+},
+{
+"n": "Unelmien kesä",
+"s": 5.9,
+"t": [
+"dream",
+"kesa"
+]
+},
+{
+"n": "Unelmanainen",
+"s": 5.9,
+"t": [
+"dream"
+]
+},
+{
+"n": "Dream Is Collapsing",
+"s": 5.9,
+"t": [
+"dream"
+]
+},
+{
+"n": "Unelmajuna",
+"s": 5.9,
+"t": [
+"dream"
+]
+},
+{
+"n": "Rockstar",
+"t": [
+"rock",
+"tahti"
+]
+},
+{
+"n": "Rockaway Beach",
+"s": 4.1,
+"t": [
+"rock"
+]
+},
+{
+"n": "Rocks",
+"s": 4.1,
+"t": [
+"rock"
+]
+},
+{
+"n": "Rock and Roll Never Forgets",
+"s": 4.1,
+"t": [
+"rock"
+]
+},
+{
+"n": "Helsingin yö",
+"s": 1.0,
+"t": [
+"helsinki",
+"yo"
+]
+},
+{
+"n": "Helsingin yöt",
+"s": 1.0,
+"t": [
+"helsinki",
+"yo"
+]
+},
+{
+"n": "Hei Helsinki",
+"s": 1.0,
+"t": [
+"helsinki"
+]
+},
+{
+"n": "Hyvää yötä Helsinki",
+"s": 1.0,
+"t": [
+"helsinki",
+"yo"
+]
+},
+{
+"n": "Helsinki 1952",
+"s": 1.0,
+"t": [
+"helsinki"
+]
+},
+{
+"n": "Helsinki City",
+"s": 1.0,
+"t": [
+"helsinki"
+]
+},
+{
+"n": "Uncle Albert/Admiral Halsey",
+"s": 9.5,
+"a": [
+"Uncle Albert"
+],
+"t": [
+"miehennimi"
+]
+},
+{
+"n": "Island of Dreams",
+"s": 4.1,
+"t": [
+"dream"
+]
+}
+],
+"nimet2-biisit": [
+{
+"n": "Karkkipäivä",
+"t": [
+"ruoka",
+"yksisana"
+]
+},
+{
+"n": "Mansikkamäki",
+"t": [
+"kasvi",
+"ruoka",
+"yksisana"
+]
+},
+{
+"n": "Sokerihumala",
+"s": 0.33,
+"t": [
+"alkoholi",
+"ruoka",
+"yksisana"
+]
+},
+{
+"n": "Espresso",
+"t": [
+"ruoka",
+"yksisana"
+]
+},
+{
+"n": "Suklaata",
+"s": 0.33,
+"t": [
+"ruoka",
+"yksisana"
+]
+},
+{
+"n": "Suklaasydän",
+"t": [
+"ruoka",
+"yksisana"
+]
+},
+{
+"n": "Jäätelökesä",
+"t": [
+"ruoka",
+"yksisana"
+]
+},
+{
+"n": "Savoy Truffle",
+"s": 0.33,
+"t": [
+"ruoka"
+]
+},
+{
+"n": "Omenapuu",
+"t": [
+"kasvi",
+"ruoka",
+"yksisana"
+]
+},
+{
+"n": "Viski",
+"s": 0.33,
+"t": [
+"alkoholi",
+"ruoka",
+"yksisana"
+]
+},
+{
+"n": "Gin ja tonic",
+"s": 0.33,
+"t": [
+"ruoka"
+]
+},
+{
+"n": "Lonkero",
+"s": 0.33,
+"t": [
+"alkoholi",
+"ruoka",
+"yksisana"
+]
+},
+{
+"n": "Leipuri Hiiva",
+"t": [
+"ammatti",
+"ruoka"
+]
+},
+{
+"n": "Piparminttu",
+"s": 0.33,
+"t": [
+"ruoka",
+"yksisana"
+]
+},
+{
+"n": "Peppermint Twist",
+"s": 0.33,
+"t": [
+"ruoka"
+]
+},
+{
+"n": "Shoulders",
+"s": 0.741,
+"t": [
+"keho",
+"yksisana"
+]
+},
+{
+"n": "Pää ja olkapää",
+"s": 0.741,
+"t": [
+"keho"
+]
+},
+{
+"n": "Baby Got Back",
+"s": 0.741,
+"t": [
+"keho"
+]
+},
+{
+"n": "Heartbreak Hotel",
+"s": 1.538,
+"t": [
+"keho"
+]
+},
+{
+"n": "Lipstick",
+"t": [
+"keho",
+"yksisana"
+]
+},
+{
+"n": "Iho",
+"s": 0.741,
+"t": [
+"keho",
+"yksisana"
+]
+},
+{
+"n": "Barefoot",
+"t": [
+"keho",
+"yksisana"
+]
+},
+{
+"n": "Punainen auto",
+"s": 0.209,
+"t": [
+"kulkuneuvo",
+"punainen"
+]
+},
+{
+"n": "Avaimet mun kiesiin",
+"t": [
+"kulkuneuvo"
+]
+},
+{
+"n": "Jumbo Jet",
+"s": 0.209,
+"t": [
+"kulkuneuvo"
+]
+},
+{
+"n": "Rekkamies",
+"t": [
+"ammatti",
+"kulkuneuvo",
+"yksisana"
+]
+},
+{
+"n": "Yöjuna",
+"t": [
+"kulkuneuvo",
+"yksisana"
+]
+},
+{
+"n": "Ilmalaiva Italia",
+"s": 0.209,
+"t": [
+"kulkuneuvo"
+]
+},
+{
+"n": "Ilmapallo",
+"s": 0.209,
+"t": [
+"kulkuneuvo",
+"yksisana"
+]
+},
+{
+"n": "Lada",
+"s": 0.209,
+"t": [
+"kulkuneuvo",
+"yksisana"
+]
+},
+{
+"n": "Volvo",
+"t": [
+"kulkuneuvo",
+"yksisana"
+]
+},
+{
+"n": "Space Truckin'",
+"s": 0.209,
+"t": [
+"kulkuneuvo"
+]
+},
+{
+"n": "Fillari",
+"s": 0.209,
+"t": [
+"kulkuneuvo",
+"yksisana"
+]
+},
+{
+"n": "Mopoauto",
+"s": 0.209,
+"t": [
+"kulkuneuvo",
+"yksisana"
+]
+},
+{
+"n": "Punaiset kengät",
+"s": 0.109,
+"t": [
+"punainen",
+"vaate"
+]
+},
+{
+"n": "Raspberry Beret",
+"t": [
+"vaate"
+]
+},
+{
+"n": "Farkut",
+"s": 0.109,
+"t": [
+"vaate",
+"yksisana"
+]
+},
+{
+"n": "Nahkatakki",
+"s": 0.109,
+"t": [
+"vaate",
+"yksisana"
+]
+},
+{
+"n": "Punainen mekko",
+"s": 0.109,
+"t": [
+"punainen",
+"vaate"
+]
+},
+{
+"n": "Kumisaappaat",
+"s": 0.109,
+"t": [
+"vaate",
+"yksisana"
+]
+},
+{
+"n": "Villasukat",
+"s": 0.109,
+"t": [
+"vaate",
+"yksisana"
+]
+},
+{
+"n": "Villapaita",
+"s": 0.109,
+"t": [
+"vaate",
+"yksisana"
+]
+},
+{
+"n": "Vanhat kengät",
+"s": 0.109,
+"t": [
+"vaate"
+]
+},
+{
+"n": "Lippalakki",
+"s": 0.109,
+"t": [
+"vaate",
+"yksisana"
+]
+},
+{
+"n": "Pipo",
+"s": 0.195,
+"t": [
+"vaate",
+"yksisana"
+]
+},
+{
+"n": "Tossut",
+"s": 0.109,
+"t": [
+"vaate",
+"yksisana"
+]
+},
+{
+"n": "Pumped Up Kicks",
+"s": 0.195,
+"t": [
+"vaate"
+]
+},
+{
+"n": "Kuningaskobra",
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Taxman",
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Kulkukauppias",
+"s": 0.378,
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Dr. Feelgood",
+"s": 0.82,
+"t": [
+"ammatti"
+]
+},
+{
+"n": "Trubaduuri",
+"s": 0.378,
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Mr. Postman",
+"s": 0.378,
+"t": [
+"ammatti"
+]
+},
+{
+"n": "Palomies",
+"s": 0.378,
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Tohtori Sykerö",
+"s": 0.378,
+"t": [
+"ammatti"
+]
+},
+{
+"n": "Wichita Lineman",
+"s": 0.378,
+"t": [
+"ammatti"
+]
+},
+{
+"n": "Kreivi",
+"s": 0.378,
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Paroni",
+"s": 0.378,
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Kaivosmies",
+"s": 0.378,
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Merirosvo",
+"s": 0.378,
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Pirate",
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Näyttelijä",
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Supermodel",
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Rappari",
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Tanssija",
+"s": 0.378,
+"t": [
+"ammatti",
+"yksisana"
+]
+},
+{
+"n": "Koivu",
+"s": 0.527,
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Ruusutarha",
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Vanha tammi",
+"s": 0.212,
+"t": [
+"kasvi"
+]
+},
+{
+"n": "Keltaiset ruusut",
+"s": 0.212,
+"t": [
+"kasvi"
+]
+},
+{
+"n": "Ruusunen",
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Syreeni",
+"s": 0.212,
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Syreenit",
+"s": 0.479,
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Pihlaja",
+"s": 0.212,
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Pihlajanmarjat",
+"s": 0.212,
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Lumikukka",
+"s": 0.212,
+"t": [
+"kasvi",
+"lumi",
+"yksisana"
+]
+},
+{
+"n": "Lilies",
+"s": 0.212,
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Kesäkukka",
+"s": 0.212,
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Päivänkakkara",
+"s": 0.212,
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Kukkameri",
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Tree",
+"s": 0.212,
+"t": [
+"kasvi",
+"yksisana"
+]
+},
+{
+"n": "Syysilta",
+"s": 0.09,
+"t": [
+"vuodenaika",
+"yksisana"
+]
+},
+{
+"n": "Talvi-ilta",
+"s": 0.09,
+"t": [
+"vuodenaika"
+]
+},
+{
+"n": "Sydäntalvi",
+"s": 0.09,
+"t": [
+"vuodenaika",
+"yksisana"
+]
+},
+{
+"n": "Kevät on tullut",
+"s": 0.09,
+"t": [
+"vuodenaika"
+]
+},
+{
+"n": "Syksyn lehdet",
+"s": 0.09,
+"t": [
+"vuodenaika"
+]
+},
+{
+"n": "Talven jälkeen",
+"s": 0.09,
+"t": [
+"vuodenaika"
+]
+},
+{
+"n": "Springtime",
+"s": 0.09,
+"t": [
+"vuodenaika",
+"yksisana"
+]
+},
+{
+"n": "Kevätjuhla",
+"s": 0.095,
+"t": [
+"juhla",
+"vuodenaika",
+"yksisana"
+]
+},
+{
+"n": "Kevättuuli",
+"s": 0.09,
+"t": [
+"tuuli",
+"vuodenaika",
+"yksisana"
+]
+},
+{
+"n": "Talvi yllätti autoilijat",
+"s": 0.09,
+"t": [
+"vuodenaika"
+]
+},
+{
+"n": "Syksyisin",
+"s": 0.09,
+"t": [
+"vuodenaika",
+"yksisana"
+]
+},
+{
+"n": "Talvitakki",
+"s": 0.09,
+"t": [
+"vuodenaika",
+"yksisana"
+]
+},
+{
+"n": "Kevätaamu",
+"s": 0.09,
+"t": [
+"vuodenaika",
+"yksisana"
+]
+},
+{
+"n": "Winter's Tale",
+"s": 0.09,
+"t": [
+"vuodenaika"
+]
+},
+{
+"n": "Syysaamu",
+"s": 0.09,
+"t": [
+"vuodenaika",
+"yksisana"
+]
+},
+{
+"n": "Winter Bird",
+"s": 0.09,
+"t": [
+"vuodenaika"
+]
+},
+{
+"n": "Joulukuu",
+"s": 0.1,
+"t": [
+"joulu",
+"kuukausi",
+"yksisana"
+]
+},
+{
+"n": "Maaliskuu",
+"s": 0.1,
+"t": [
+"kuukausi",
+"yksisana"
+]
+},
+{
+"n": "Helmikuu",
+"s": 0.1,
+"t": [
+"kuukausi",
+"yksisana"
+]
+},
+{
+"n": "First of May",
+"s": 0.1,
+"t": [
+"kuukausi"
+]
+},
+{
+"n": "Maggie May",
+"s": 0.154,
+"t": [
+"kuukausi"
+]
+},
+{
+"n": "Sweet November",
+"s": 0.1,
+"t": [
+"kuukausi"
+]
+},
+{
+"n": "May",
+"t": [
+"kuukausi",
+"yksisana"
+]
+},
+{
+"n": "June Hymn",
+"s": 0.1,
+"t": [
+"kuukausi"
+]
+},
+{
+"n": "March",
+"t": [
+"kuukausi",
+"yksisana"
+]
+},
+{
+"n": "1. toukokuuta",
+"s": 0.1,
+"t": [
+"kuukausi"
+]
+},
+{
+"n": "We Are Family",
+"s": 0.578,
+"t": [
+"perhe"
+]
+},
+{
+"n": "Family",
+"t": [
+"perhe",
+"yksisana"
+]
+},
+{
+"n": "Family Affair",
+"s": 0.57,
+"t": [
+"perhe"
+]
+},
+{
+"n": "Mummola",
+"t": [
+"perhe",
+"yksisana"
+]
+},
+{
+"n": "Soul Sister",
+"s": 0.298,
+"t": [
+"perhe"
+]
+},
+{
+"n": "Oi äiti",
+"s": 0.298,
+"t": [
+"perhe"
+]
+},
+{
+"n": "Anoppi",
+"t": [
+"perhe",
+"yksisana"
+]
+},
+{
+"n": "Perhe",
+"s": 0.298,
+"t": [
+"perhe",
+"yksisana"
+]
+},
+{
+"n": "Mommy",
+"s": 0.298,
+"t": [
+"perhe",
+"yksisana"
+]
+},
+{
+"n": "Bills, Bills, Bills",
+"s": 0.503,
+"t": [
+"raha"
+]
+},
+{
+"n": "Miljonääri",
+"t": [
+"raha",
+"yksisana"
+]
+},
+{
+"n": "Dirty Money",
+"s": 0.092,
+"t": [
+"raha"
+]
+},
+{
+"n": "Ei oo rahaa",
+"s": 0.092,
+"t": [
+"raha"
+]
+},
+{
+"n": "Rent Money",
+"s": 0.092,
+"t": [
+"raha"
+]
+},
+{
+"n": "Rahamies",
+"t": [
+"raha",
+"yksisana"
+]
+},
+{
+"n": "KRUUNU",
+"t": [
+"raha",
+"yksisana"
+]
+},
+{
+"n": "Brother Can You Spare a Dime",
+"t": [
+"kysymys",
+"perhe",
+"raha",
+"you"
+]
+},
+{
+"n": "Mä haluun rahaa",
+"s": 0.092,
+"t": [
+"raha"
+]
+},
+{
+"n": "Rahaa ja rakkautta",
+"s": 0.092,
+"t": [
+"raha"
+]
+},
+{
+"n": "Puhelinkoppi",
+"s": 0.119,
+"t": [
+"puhelin",
+"yksisana"
+]
+},
+{
+"n": "Soittakaa Paranoid",
+"s": 0.119,
+"t": [
+"puhelin"
+]
+},
+{
+"n": "Missed Call",
+"s": 0.119,
+"t": [
+"puhelin"
+]
+},
+{
+"n": "Kun puhelin soi",
+"s": 0.119,
+"t": [
+"puhelin"
+]
+},
+{
+"n": "Mr. Telephone Man",
+"s": 0.119,
+"t": [
+"puhelin"
+]
+},
+{
+"n": "Telefon",
+"t": [
+"puhelin",
+"yksisana"
+]
+},
+{
+"n": "iPhone",
+"t": [
+"puhelin",
+"yksisana"
+]
+},
+{
+"n": "Yöpuhelu",
+"t": [
+"puhelin",
+"yksisana"
+]
+},
+{
+"n": "Long Distance Call",
+"s": 0.119,
+"t": [
+"puhelin"
+]
+},
+{
+"n": "Get off My Phone",
+"s": 0.119,
+"t": [
+"puhelin"
+]
+},
+{
+"n": "Langennut enkeli",
+"s": 0.118,
+"t": [
+"enkeli"
+]
+},
+{
+"n": "Black Angel",
+"s": 0.155,
+"t": [
+"enkeli",
+"musta"
+]
+},
+{
+"n": "Enkelten Kaupunki",
+"s": 0.291,
+"t": [
+"enkeli"
+]
+},
+{
+"n": "Concrete Angel",
+"s": 0.118,
+"t": [
+"enkeli"
+]
+},
+{
+"n": "Enkelikello",
+"s": 0.244,
+"t": [
+"enkeli",
+"yksisana"
+]
+},
+{
+"n": "Angel with a Shotgun",
+"s": 0.244,
+"t": [
+"enkeli"
+]
+},
+{
+"n": "Lost Angel",
+"s": 0.244,
+"t": [
+"enkeli"
+]
+},
+{
+"n": "Jumalauta",
+"t": [
+"jumala",
+"yksisana"
+]
+},
+{
+"n": "Jeesus lapsi",
+"s": 0.188,
+"t": [
+"jumala"
+]
+},
+{
+"n": "Jeesus meitä rakastaa",
+"s": 0.188,
+"t": [
+"jumala"
+]
+},
+{
+"n": "Tears of God",
+"s": 0.188,
+"t": [
+"itku",
+"jumala"
+]
+},
+{
+"n": "Plastic Jesus",
+"s": 0.188,
+"t": [
+"jumala"
+]
+},
+{
+"n": "Jumalan kiitos",
+"s": 0.188,
+"t": [
+"jumala"
+]
+},
+{
+"n": "Jumalainen näytelmä",
+"s": 0.188,
+"t": [
+"jumala"
+]
+},
+{
+"n": "Hullu maailma",
+"s": 0.116,
+"t": [
+"hullu"
+]
+},
+{
+"n": "Crazy Frog",
+"s": 0.116,
+"t": [
+"hullu"
+]
+},
+{
+"n": "You Make Me Crazy",
+"s": 0.116,
+"t": [
+"hullu",
+"you"
+]
+},
+{
+"n": "Stir Crazy",
+"s": 0.116,
+"t": [
+"hullu"
+]
+},
+{
+"n": "Hullu rakkaus",
+"s": 0.116,
+"t": [
+"hullu"
+]
+},
+{
+"n": "Hullunmylly",
+"s": 0.116,
+"t": [
+"hullu",
+"yksisana"
+]
+},
+{
+"n": "Crazy Baby",
+"s": 0.116,
+"t": [
+"hullu"
+]
+},
+{
+"n": "Kuuhullu",
+"t": [
+"hullu",
+"yksisana"
+]
+},
+{
+"n": "Hullu poika",
+"s": 0.116,
+"t": [
+"hullu"
+]
+},
+{
+"n": "Don't Call Me Crazy",
+"s": 0.116,
+"t": [
+"ala",
+"hullu",
+"puhelin"
+]
+},
+{
+"n": "S.I.N.Ä.",
+"t": [
+"sina",
+"yksisana"
+]
+},
+{
+"n": "Minä ja sinä",
+"s": 0.202,
+"t": [
+"sina"
+]
+},
+{
+"n": "Mä ja sä",
+"s": 0.275,
+"t": [
+"mina",
+"sina"
+]
+},
+{
+"n": "Vain sinua",
+"s": 0.202,
+"t": [
+"sina"
+]
+},
+{
+"n": "Sä tiedät sen",
+"s": 0.202,
+"t": [
+"sina"
+]
+},
+{
+"n": "Sinä olet kaikki",
+"s": 0.202,
+"t": [
+"sina"
+]
+},
+{
+"n": "Haluan sinut",
+"s": 0.202,
+"t": [
+"sina"
+]
+},
+{
+"n": "Tarvitsen sinua",
+"s": 0.202,
+"t": [
+"sina"
+]
+},
+{
+"n": "Mä oon täällä",
+"s": 0.275,
+"t": [
+"mina"
+]
+},
+{
+"n": "Mä rakastan sua",
+"s": 0.275,
+"t": [
+"mina"
+]
+},
+{
+"n": "Nothing Compares 2 U",
+"s": 7.317,
+"t": [
+"you"
+]
+},
+{
+"n": "thank u, next",
+"s": 1.511,
+"t": [
+"you"
+]
+},
+{
+"n": "Hit Me Baby One More Time",
+"s": 0.838,
+"t": [
+"aika",
+"me"
+]
+},
+{
+"n": "Teach Me",
+"s": 1.279,
+"t": [
+"me"
+]
+},
+{
+"n": "Treat Me Like Somebody",
+"s": 0.838,
+"t": [
+"me"
+]
+},
+{
+"n": "Trouble Me",
+"s": 0.838,
+"t": [
+"me"
+]
+},
+{
+"n": "Should I Stay or Should I Go",
+"s": 3.188,
+"t": [
+"kysymys"
+]
+},
+{
+"n": "Do You Really Want to Hurt Me",
+"t": [
+"kysymys",
+"you"
+]
+},
+{
+"n": "Minne tuulet vie",
+"t": [
+"kysymys",
+"tuuli"
+]
+},
+{
+"n": "Minne mennä",
+"s": 0.823,
+"t": [
+"kysymys"
+]
+},
+{
+"n": "Do You Love Me",
+"t": [
+"kysymys",
+"you"
+]
+},
+{
+"n": "Quando Quando Quando",
+"s": 1.443,
+"t": [
+"kysymys"
+]
+},
+{
+"n": "Miltä Tuntuu",
+"s": 0.823,
+"t": [
+"kysymys"
+]
+},
+{
+"n": "Kuuletko",
+"s": 0.823,
+"t": [
+"kysymys",
+"yksisana"
+]
+},
+{
+"n": "Are You Gonna Go My Way",
+"t": [
+"kysymys",
+"you"
+]
+},
+{
+"n": "Are You Gonna Be My Girl",
+"t": [
+"kysymys",
+"you"
+]
+},
+{
+"n": "Party All Night",
+"s": 0.095,
+"t": [
+"juhla"
+]
+},
+{
+"n": "Juhlitaan",
+"s": 0.095,
+"t": [
+"juhla",
+"yksisana"
+]
+},
+{
+"n": "Party Train",
+"s": 0.095,
+"t": [
+"juhla"
+]
+},
+{
+"n": "Search Party",
+"s": 0.095,
+"t": [
+"juhla"
+]
+},
+{
+"n": "Juhlien jälkeen",
+"s": 0.095,
+"t": [
+"juhla"
+]
+},
+{
+"n": "Party, Party",
+"s": 0.095,
+"t": [
+"juhla"
+]
+},
+{
+"n": "Pool Party",
+"s": 0.095,
+"t": [
+"juhla"
+]
+},
+{
+"n": "Beer",
+"s": 0.11,
+"t": [
+"alkoholi",
+"yksisana"
+]
+},
+{
+"n": "Streams of Whiskey",
+"s": 0.11,
+"t": [
+"alkoholi"
+]
+},
+{
+"n": "Whisky",
+"s": 0.11,
+"t": [
+"alkoholi",
+"yksisana"
+]
+},
+{
+"n": "Gin",
+"s": 0.11,
+"t": [
+"alkoholi",
+"yksisana"
+]
+},
+{
+"n": "Mojito",
+"t": [
+"alkoholi",
+"yksisana"
+]
+},
+{
+"n": "Tie taivaaseen",
+"s": 0.231,
+"t": [
+"tie"
+]
+},
+{
+"n": "Maantiekiitäjä",
+"s": 0.231,
+"t": [
+"tie",
+"yksisana"
+]
+},
+{
+"n": "Matkamies",
+"t": [
+"tie",
+"yksisana"
+]
+},
+{
+"n": "Matkamies maan",
+"s": 0.231,
+"t": [
+"tie"
+]
+},
+{
+"n": "Omalla tiellä",
+"s": 0.231,
+"t": [
+"tie"
+]
+},
+{
+"n": "Kahden tie",
+"s": 0.231,
+"t": [
+"tie"
+]
+},
+{
+"n": "Tuntematon tie",
+"s": 0.231,
+"t": [
+"tie"
+]
+},
+{
+"n": "Matka maailman ympäri",
+"s": 0.231,
+"t": [
+"tie"
+]
+},
+{
+"n": "Bon Voyage",
+"s": 0.231,
+"t": [
+"tie"
+]
+},
+{
+"n": "Mieron tiellä",
+"s": 0.231,
+"t": [
+"tie"
+]
+},
+{
+"n": "Eyes On Fire",
+"s": 0.377,
+"t": [
+"silmat"
+]
+},
+{
+"n": "Sun silmät",
+"s": 0.17,
+"t": [
+"silmat"
+]
+},
+{
+"n": "Jealous Eyes",
+"s": 0.17,
+"t": [
+"silmat"
+]
+},
+{
+"n": "Katso silmiin",
+"s": 0.17,
+"t": [
+"silmat"
+]
+},
+{
+"n": "Lapsen silmin",
+"s": 0.17,
+"t": [
+"silmat"
+]
+},
+{
+"n": "Ruskeat silmät",
+"s": 0.17,
+"t": [
+"silmat"
+]
+},
+{
+"n": "Ensimmäinen suudelma",
+"s": 0.098,
+"t": [
+"suudelma"
+]
+},
+{
+"n": "Hot Kiss",
+"s": 0.098,
+"t": [
+"suudelma"
+]
+},
+{
+"n": "Kiss Kiss Bang Bang",
+"s": 0.098,
+"t": [
+"suudelma"
+]
+},
+{
+"n": "Your Kiss",
+"s": 0.098,
+"t": [
+"suudelma"
+]
+},
+{
+"n": "Don't Cry Tonight",
+"s": 0.191,
+"t": [
+"ala",
+"itku"
+]
+},
+{
+"n": "Arrivederci",
+"s": 0.211,
+"t": [
+"hyvasti",
+"yksisana"
+]
+},
+{
+"n": "Hasta La Vista",
+"s": 0.205,
+"t": [
+"hyvasti"
+]
+},
+{
+"n": "Hasta la Vista Baby",
+"s": 0.099,
+"t": [
+"hyvasti"
+]
+},
+{
+"n": "Sayonara",
+"t": [
+"hyvasti",
+"yksisana"
+]
+},
+{
+"n": "Adiós",
+"t": [
+"hyvasti",
+"yksisana"
+]
+},
+{
+"n": "Hyvästi maailma",
+"s": 0.099,
+"t": [
+"hyvasti"
+]
+},
+{
+"n": "So long",
+"s": 0.191,
+"t": [
+"hyvasti"
+]
+},
+{
+"n": "So Long, Marianne",
+"s": 0.099,
+"t": [
+"hyvasti"
+]
+},
+{
+"n": "Hyvästijättö",
+"t": [
+"hyvasti",
+"yksisana"
+]
+},
+{
+"n": "Hyvästi selvä päivä",
+"s": 0.099,
+"t": [
+"hyvasti"
+]
+},
+{
+"n": "Moi moi",
+"s": 0.099,
+"t": [
+"hyvasti",
+"tervehdys"
+]
+},
+{
+"n": "Heippalappu",
+"s": 0.099,
+"t": [
+"hyvasti",
+"yksisana"
+]
+},
+{
+"n": "Ciao",
+"t": [
+"hyvasti",
+"tervehdys",
+"yksisana"
+]
+},
+{
+"n": "Moi",
+"t": [
+"tervehdys",
+"yksisana"
+]
+},
+{
+"n": "Hei hulinaa",
+"s": 0.123,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Haloo Helsinki!",
+"s": 0.526,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Hyvää huomenta",
+"s": 0.123,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Hyvää huomenta Suomi",
+"s": 0.123,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Hyvää iltaa",
+"s": 0.123,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Good Morning",
+"s": 0.289,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Good Morning Good Morning",
+"s": 0.123,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Buenos Dias",
+"s": 0.123,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Hello Darlin'",
+"s": 0.123,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Hyvää päivää",
+"s": 0.123,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Hola",
+"t": [
+"tervehdys",
+"yksisana"
+]
+},
+{
+"n": "Tervehdys",
+"s": 0.123,
+"t": [
+"tervehdys",
+"yksisana"
+]
+},
+{
+"n": "Haloo",
+"t": [
+"tervehdys",
+"yksisana"
+]
+},
+{
+"n": "Hei Mambo",
+"s": 0.123,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Huomenta",
+"t": [
+"tervehdys",
+"yksisana"
+]
+},
+{
+"n": "Huomenta Suomi",
+"s": 0.123,
+"t": [
+"tervehdys"
+]
+},
+{
+"n": "Mustalainen",
+"t": [
+"musta",
+"yksisana"
+]
+},
+{
+"n": "Mustalaisviulu",
+"t": [
+"musta",
+"yksisana"
+]
+},
+{
+"n": "Musta tuntuu",
+"t": [
+"musta"
+]
+},
+{
+"n": "Musta madonna",
+"s": 0.155,
+"t": [
+"musta"
+]
+},
+{
+"n": "Mustasukkainen",
+"s": 0.155,
+"t": [
+"musta",
+"yksisana"
+]
+},
+{
+"n": "Mustasukkaisuutta",
+"t": [
+"musta",
+"yksisana"
+]
+},
+{
+"n": "Black Lodge",
+"s": 0.155,
+"t": [
+"musta"
+]
+},
+{
+"n": "Valkoinen joulu",
+"s": 0.175,
+"t": [
+"joulu",
+"valkoinen"
+]
+},
+{
+"n": "Valkoiset ruusut",
+"s": 0.085,
+"t": [
+"valkoinen"
+]
+},
+{
+"n": "Valkoinen laiva",
+"s": 0.085,
+"t": [
+"valkoinen"
+]
+},
+{
+"n": "Valkea talo",
+"s": 0.085,
+"t": [
+"valkoinen"
+]
+},
+{
+"n": "Valkoinen hevonen",
+"s": 0.085,
+"t": [
+"valkoinen"
+]
+},
+{
+"n": "Valkolakki",
+"s": 0.085,
+"t": [
+"valkoinen",
+"yksisana"
+]
+},
+{
+"n": "Valkoiset linnut",
+"s": 0.085,
+"t": [
+"valkoinen"
+]
+},
+{
+"n": "Valkoinen yö",
+"s": 0.085,
+"t": [
+"valkoinen"
+]
+},
+{
+"n": "The White Cliffs of Dover",
+"s": 0.085,
+"t": [
+"valkoinen"
+]
+},
+{
+"n": "Whites",
+"s": 0.085,
+"t": [
+"valkoinen",
+"yksisana"
+]
+},
+{
+"n": "Blue Hotel",
+"s": 0.148,
+"t": [
+"sininen"
+]
+},
+{
+"n": "Sininen rakkaus",
+"s": 0.148,
+"t": [
+"sininen"
+]
+},
+{
+"n": "Sininen taivas",
+"s": 0.148,
+"t": [
+"sininen"
+]
+},
+{
+"n": "Blue Skied an' Clear",
+"s": 0.148,
+"t": [
+"sininen"
+]
+},
+{
+"n": "Blue Spanish Eyes",
+"s": 0.148,
+"t": [
+"silmat",
+"sininen"
+]
+},
+{
+"n": "Kind of Blue",
+"s": 0.148,
+"t": [
+"sininen"
+]
+},
+{
+"n": "Blue Blood",
+"s": 0.148,
+"t": [
+"sininen"
+]
+},
+{
+"n": "Punakuono",
+"s": 0.1,
+"t": [
+"punainen",
+"yksisana"
+]
+},
+{
+"n": "Punainen tupa ja perunamaa",
+"s": 0.1,
+"t": [
+"punainen"
+]
+},
+{
+"n": "Punaista ja mustaa",
+"s": 0.1,
+"t": [
+"musta",
+"punainen"
+]
+},
+{
+"n": "Punainen aurinko",
+"s": 0.1,
+"t": [
+"punainen"
+]
+},
+{
+"n": "Red Moon",
+"s": 0.1,
+"t": [
+"punainen"
+]
+},
+{
+"n": "Punaista samettia",
+"s": 0.1,
+"t": [
+"punainen"
+]
+},
+{
+"n": "Red Red Robin",
+"s": 0.1,
+"t": [
+"punainen"
+]
+},
+{
+"n": "Aikakone",
+"t": [
+"aika",
+"yksisana"
+]
+},
+{
+"n": "Aika parantaa",
+"s": 0.312,
+"t": [
+"aika"
+]
+},
+{
+"n": "Vanhaan hyvään aikaan",
+"s": 0.312,
+"t": [
+"aika"
+]
+},
+{
+"n": "Nothing But Time",
+"s": 0.312,
+"t": [
+"aika"
+]
+},
+{
+"n": "Summertime Sadness",
+"s": 0.648,
+"t": [
+"aika"
+]
+},
+{
+"n": "Most Wonderful Time of the Year",
+"s": 0.312,
+"t": [
+"aika"
+]
+},
+{
+"n": "Wonderful Christmastime",
+"s": 0.59,
+"t": [
+"aika",
+"joulu"
+]
+},
+{
+"n": "Kaikella on aikansa",
+"s": 0.312,
+"t": [
+"aika"
+]
+},
+{
+"n": "Joulun aika",
+"s": 0.526,
+"t": [
+"aika",
+"joulu"
+]
+},
+{
+"n": "Aikalisä",
+"s": 0.312,
+"t": [
+"aika",
+"yksisana"
+]
+},
+{
+"n": "Do They Know It's Christmas Time",
+"s": 0.312,
+"t": [
+"aika",
+"joulu"
+]
+},
+{
+"n": "Bad Times",
+"s": 0.526,
+"t": [
+"aika"
+]
+},
+{
+"n": "Aikapommi",
+"s": 0.312,
+"t": [
+"aika",
+"yksisana"
+]
+},
+{
+"n": "Aika kuluu",
+"s": 0.312,
+"t": [
+"aika"
+]
+},
+{
+"n": "Aikansa kutakin",
+"s": 0.312,
+"t": [
+"aika"
+]
+},
+{
+"n": "Itkisitkö Onnesta?",
+"t": [
+"onni"
+]
+},
+{
+"n": "Oon onnellinen",
+"s": 0.137,
+"t": [
+"onni"
+]
+},
+{
+"n": "Onneksi olkoon",
+"s": 0.137,
+"t": [
+"onni"
+]
+},
+{
+"n": "Onneksi",
+"s": 0.137,
+"t": [
+"onni",
+"yksisana"
+]
+},
+{
+"n": "Onnen avaimet",
+"s": 0.137,
+"t": [
+"onni"
+]
+},
+{
+"n": "Onnensoturi",
+"s": 0.137,
+"t": [
+"onni",
+"yksisana"
+]
+},
+{
+"n": "Onnenpekka",
+"t": [
+"onni",
+"yksisana"
+]
+},
+{
+"n": "Onnentyttö",
+"t": [
+"onni",
+"yksisana"
+]
+},
+{
+"n": "Onnellisten tähtien alla",
+"s": 0.137,
+"t": [
+"onni"
+]
+},
+{
+"n": "Onnenpoika",
+"t": [
+"onni",
+"yksisana"
+]
+},
+{
+"n": "Yksin oot sinä ihminen",
+"s": 0.151,
+"t": [
+"yksin"
+]
+},
+{
+"n": "Yksin jäänyt",
+"s": 0.151,
+"t": [
+"yksin"
+]
+},
+{
+"n": "Yksin yössä",
+"s": 0.151,
+"t": [
+"yksin"
+]
+},
+{
+"n": "Yksinäinen nainen",
+"s": 0.151,
+"t": [
+"yksin"
+]
+},
+{
+"n": "Yksinäinen poika",
+"s": 0.151,
+"t": [
+"yksin"
+]
+},
+{
+"n": "Being Alone",
+"s": 0.151,
+"t": [
+"yksin"
+]
+},
+{
+"n": "Stand Alone",
+"s": 0.151,
+"t": [
+"yksin"
+]
+},
+{
+"n": "I Want to Be Alone",
+"s": 0.151,
+"t": [
+"yksin"
+]
+},
+{
+"n": "Yksinäinen matkustaja",
+"s": 0.151,
+"t": [
+"yksin"
+]
+},
+{
+"n": "Peli on pelattu",
+"s": 0.098,
+"t": [
+"peli"
+]
+},
+{
+"n": "LoveGame",
+"t": [
+"peli",
+"yksisana"
+]
+},
+{
+"n": "Rakkauden peli",
+"s": 0.098,
+"t": [
+"peli"
+]
+},
+{
+"n": "Leikkikalu",
+"s": 0.098,
+"t": [
+"peli",
+"yksisana"
+]
+},
+{
+"n": "Korttipeli",
+"s": 0.098,
+"t": [
+"peli",
+"yksisana"
+]
+},
+{
+"n": "Shell Game",
+"s": 0.098,
+"t": [
+"peli"
+]
+},
+{
+"n": "Dirty Game",
+"s": 0.098,
+"t": [
+"peli"
+]
+},
+{
+"n": "Skin Game",
+"s": 0.098,
+"t": [
+"peli"
+]
+},
+{
+"n": "Tuuli käy",
+"s": 0.102,
+"t": [
+"tuuli"
+]
+},
+{
+"n": "Merituuli",
+"s": 0.102,
+"t": [
+"tuuli",
+"yksisana"
+]
+},
+{
+"n": "Tuulen huminaa",
+"s": 0.102,
+"t": [
+"tuuli"
+]
+},
+{
+"n": "Pohjoistuuli",
+"s": 0.102,
+"t": [
+"tuuli",
+"yksisana"
+]
+},
+{
+"n": "Tuulesta temmattu",
+"s": 0.102,
+"t": [
+"tuuli"
+]
+},
+{
+"n": "Myötätuuli",
+"s": 0.102,
+"t": [
+"tuuli",
+"yksisana"
+]
+},
+{
+"n": "Tuulessa",
+"s": 0.102,
+"t": [
+"tuuli",
+"yksisana"
+]
+},
+{
+"n": "Kylmä tuuli",
+"s": 0.102,
+"t": [
+"tuuli"
+]
+},
+{
+"n": "Second Wind",
+"s": 0.102,
+"t": [
+"tuuli"
+]
+},
+{
+"n": "Free as the Wind",
+"s": 0.102,
+"t": [
+"tuuli"
+]
+},
+{
+"n": "Tuulispää",
+"s": 0.102,
+"t": [
+"tuuli",
+"yksisana"
+]
+},
+{
+"n": "Tuulen lapsi",
+"s": 0.102,
+"t": [
+"tuuli"
+]
+},
+{
+"n": "Written in the Wind",
+"s": 0.102,
+"t": [
+"tuuli"
+]
+},
+{
+"n": "Written on the Wind",
+"s": 0.102,
+"t": [
+"tuuli"
+]
+},
+{
+"n": "Lumikki",
+"s": 0.088,
+"t": [
+"lumi",
+"yksisana"
+]
+},
+{
+"n": "Sometimes It Snows in April",
+"t": [
+"kuukausi",
+"lumi"
+]
+},
+{
+"n": "Lumikuningatar",
+"s": 0.088,
+"t": [
+"lumi",
+"yksisana"
+]
+},
+{
+"n": "Lumisade",
+"s": 0.088,
+"t": [
+"lumi",
+"yksisana"
+]
+},
+{
+"n": "Lumessa",
+"s": 0.088,
+"t": [
+"lumi",
+"yksisana"
+]
+},
+{
+"n": "Snowblind",
+"t": [
+"lumi",
+"yksisana"
+]
+},
+{
+"n": "Lumitanssi",
+"s": 0.088,
+"t": [
+"lumi",
+"yksisana"
+]
+},
+{
+"n": "Winter Snow",
+"s": 0.129,
+"t": [
+"lumi",
+"vuodenaika"
+]
+},
+{
+"n": "Snowed Under",
+"s": 0.088,
+"t": [
+"lumi"
+]
+},
+{
+"n": "Merry Christmas Everybody",
+"s": 0.175,
+"t": [
+"joulu"
+]
+},
+{
+"n": "Joulutähti",
+"s": 0.175,
+"t": [
+"joulu",
+"yksisana"
+]
+},
+{
+"n": "Joulukirkko",
+"s": 0.357,
+"t": [
+"joulu",
+"yksisana"
+]
+},
+{
+"n": "Jouluaamu",
+"s": 0.329,
+"t": [
+"joulu",
+"yksisana"
+]
+},
+{
+"n": "Joulu tullut on",
+"s": 0.175,
+"t": [
+"joulu"
+]
+},
+{
+"n": "Lonely This Christmas",
+"s": 0.329,
+"t": [
+"joulu",
+"yksin"
+]
+},
+{
+"n": "Pikkujoulu",
+"s": 0.175,
+"t": [
+"joulu",
+"yksisana"
+]
+},
+{
+"n": "Mökin joulu",
+"s": 0.175,
+"t": [
+"joulu"
+]
+},
+{
+"n": "Älä valehtele",
+"s": 0.451,
+"t": [
+"ala"
+]
+},
+{
+"n": "Älä tapa",
+"s": 0.451,
+"t": [
+"ala"
+]
+},
+{
+"n": "Älä ammu",
+"s": 0.451,
+"t": [
+"ala"
+]
+},
+{
+"n": "Rakastuin",
+"s": 951500.0,
+"t": [
+"yksisana"
+]
+},
+{
+"n": "Vaaleanpunainen",
+"s": 951500.0,
+"t": [
+"punainen",
+"yksisana"
+]
+},
+{
+"n": "Viva",
+"s": 951500.0,
+"t": [
+"yksisana"
+]
+},
+{
+"n": "Bohemian",
+"s": 951500.0,
+"t": [
+"yksisana"
+]
+},
+{
+"n": "Mistä tunnet sä ystävän",
+"s": 0.823,
+"t": [
+"kysymys",
+"sina"
+]
+},
+{
+"n": "Silly Games",
+"s": 0.114,
+"t": [
+"peli"
+]
+}
+],
+"perinne-biisit-fi": [
+{
+"n": "Viisi pientä ankkaa",
+"s": 11.11,
+"t": [
+"suomalainen",
+"suomeksi"
+]
+},
+{
+"n": "Vaka vanha Väinämöinen",
+"s": 11.11,
+"t": [
+"suomalainen",
+"suomeksi"
+]
+},
+{
+"n": "Vanhaan hyvään aikaan",
+"s": 11.11,
+"t": [
+"suomalainen",
+"suomeksi"
+]
+},
+{
+"n": "Valkoinen joulu",
+"s": 11.11,
+"t": [
+"suomalainen",
+"suomeksi"
+]
+},
+{
+"n": "Johanna",
+"s": 7.67,
+"t": [
+"suomalainen",
+"suomeksi"
+]
+},
+{
+"n": "Juice",
+"s": 12.55,
+"t": [
+"suomalainen",
+"suomeksi"
+]
+},
+{
+"n": "Elämäni biisi",
+"s": 10.1,
+"t": [
+"suomalainen",
+"suomeksi"
+]
+},
+{
+"n": "Euroviisu",
+"s": 10.1,
+"t": [
+"suomalainen",
+"suomeksi"
+]
+},
+{
+"n": "Oh!",
+"s": 7.614,
+"t": [
+"suomalainen",
+"suomeksi"
+]
+},
+{
+"n": "Oravanpyörä",
+"s": 7.614,
+"t": [
+"suomalainen",
+"suomeksi"
+]
+}
+],
+"r8-biisi-aamu-ilta": [
+{
+"n": "Jouluaamu",
+"s": 32.3
+},
+{
+"n": "Syysilta",
+"s": 13.274
+},
+{
+"n": "Perjantai-ilta",
+"s": 13.274
+},
+{
+"n": "Talvi-ilta",
+"s": 13.274
+}
+],
+"r8-biisi-helvetti": [
+{
+"n": "Hellraiser",
+"s": 33.3
+},
+{
+"n": "Hellfire",
+"s": 13.825
+},
+{
+"n": "Taivas ja helvetti",
+"s": 13.825
+}
+],
+"r8-biisi-hyva-paha": [
+{
+"n": "Goodbye",
+"s": 57.7
+},
+{
+"n": "Hyvä mieli",
+"s": 13.453
+}
+],
+"r8-biisi-kaunis": [
+{
+"n": "Big Girl You Are Beautiful",
+"s": 13.575
+}
+],
+"r8-biisi-koko": [
+{
+"n": "Pieni ankanpoikanen",
+"s": 13.699
+},
+{
+"n": "Pieni maailma",
+"s": 13.699
+},
+{
+"n": "Pieni nokipoika",
+"s": 13.699
+}
+],
+"r8-biisi-kulta": [
+{
+"n": "Good As Gold",
+"s": 13.453
+},
+{
+"n": "Going for Gold",
+"s": 14.778
+}
+],
+"r8-biisi-laulu-song": [
+{
+"n": "Escape (The Piña Colada Song)",
+"s": 13.699
+}
+],
+"r8-biisi-lyhyt": [
+{
+"n": "Tuli",
+"s": 13.825
+},
+{
+"n": "Sata",
+"s": 13.825
+},
+{
+"n": "Viva",
+"s": 13.825
+},
+{
+"n": "Raha",
+"s": 13.825
+}
+],
+"r8-biisi-rakennus": [
+{
+"n": "Satu meni saunaan",
+"s": 13.216
+},
+{
+"n": "Kotini on linnani",
+"s": 13.216
+},
+{
+"n": "Pilvilinnoja",
+"s": 13.216
+},
+{
+"n": "Valkea talo",
+"s": 13.216
+},
+{
+"n": "The Room",
+"s": 13.216
+},
+{
+"n": "Sininen huvimaja",
+"s": 26.549
+},
+{
+"n": "Mylly",
+"s": 13.216
+},
+{
+"n": "Latotanssit",
+"s": 13.216
+},
+{
+"n": "Lentokenttä",
+"s": 13.216
+}
+],
+"r8-biisi-toisto": [
+{
+"n": "Boom Boom Boom Boom !!",
+"s": 13.333
+}
+],
+"r8-biisi-vapaa": [
+{
+"n": "Free Again",
+"s": 13.699
+},
+{
+"n": "Free Nelson Mandela",
+"s": 41.1,
+"a": [
+"Nelson Mandela"
+]
+}
+],
+"r8-biisi-vesi": [
+{
+"n": "The Lake",
+"s": 13.158
+},
+{
+"n": "Jokilaiva",
+"s": 13.158
+},
+{
+"n": "Under The Water",
+"s": 13.158
+},
+{
+"n": "Red River Valley",
+"s": 13.158
+},
+{
+"n": "Backwater",
+"s": 13.158
+},
+{
+"n": "Underwater",
+"s": 13.158
+},
+{
+"n": "Deep River",
+"s": 19.6
+}
+],
+"r8-biisi-viimeinen": [
+{
+"n": "Ensimmäinen suudelma",
+"s": 13.636
+},
+{
+"n": "Last of the Mohicans",
+"s": 13.636
+}
+],
+"r8-biisi-viisi-sanaa": [
+{
+"n": "Sweet Dreams (Are Made of This)",
+"s": 36.6
+}
+],
+"r8-biisi-ystava": [
+{
+"n": "Never Had A Friend Like Me",
+"s": 13.514
+},
+{
+"n": "Mistä tunnet sä ystävän",
+"s": 62.5
+}
+],
+"s8-biisi-ase": [
+{
+"n": "Bulletproof",
+"s": 13.453
+},
+{
+"n": "Aikapommi",
+"s": 13.453
+},
+{
+"n": "Rocket",
+"s": 13.453
+}
+],
+"s8-biisi-ei": [
+{
+"n": "N.E.V.E.R.L.A.N.D.",
+"s": 13.453
+}
+],
+"s8-biisi-ilmansuunta": [
+{
+"n": "Pohjoistuuli",
+"s": 13.453
+},
+{
+"n": "The West",
+"s": 13.453
+},
+{
+"n": "Pohjanmaa",
+"s": 13.453
+},
+{
+"n": "Pohjanmaalla",
+"s": 26.549
+},
+{
+"n": "East of Eden",
+"s": 32.258
+}
+],
+"s8-biisi-kaikki": [
+{
+"n": "Once and for All",
+"s": 13.453
+},
+{
+"n": "Sinä olet kaikki",
+"s": 13.453
+}
+],
+"s8-biisi-lento": [
+{
+"n": "Yölento",
+"s": 13.453
+}
+],
+"s8-biisi-metsa": [
+{
+"n": "Mansikkamäki",
+"s": 65.217
+},
+{
+"n": "Viinamäki",
+"s": 13.453
+},
+{
+"n": "Hill Street Blues",
+"s": 24.39,
+"a": [
+"Hill Street Blues Theme"
+]
+}
+],
+"s8-biisi-mitta": [
+{
+"n": "Neljä vuodenaikaa",
+"s": 26.549
+}
+],
+"s8-biisi-ranta": [
+{
+"n": "Rantaviiva",
+"s": 13.453
+},
+{
+"n": "Miami Beach",
+"s": 13.453
+},
+{
+"n": "Saaressa",
+"s": 13.453
+},
+{
+"n": "Hiekkarannalla",
+"s": 13.453
+},
+{
+"n": "Island of Dreams",
+"s": 24.39
+}
+],
+"s8-biisi-saa": [
+{
+"n": "Rajuilma",
+"s": 13.453
+},
+{
+"n": "Stormbringer",
+"s": 13.453
+},
+{
+"n": "Kun sataa",
+"s": 13.453
+},
+{
+"n": "Lumisade",
+"s": 13.453
+}
+],
+"s8-biisi-soitin": [
+{
+"n": "Huuliharppu",
+"s": 13.453
+},
+{
+"n": "Boogie Woogie Bugle Boy",
+"s": 13.453
+},
+{
+"n": "Paimenhuilu",
+"s": 13.453
+}
+],
+"s8-biisi-tanssilaji": [
+{
+"n": "Hustle",
+"s": 13.453
+},
+{
+"n": "Valse Triste",
+"s": 13.453
+}
+],
+"s8-biisi-taru": [
+{
+"n": "Hämähäkkimies",
+"s": 68.182
+},
+{
+"n": "Lumikki",
+"s": 13.453
+},
+{
+"n": "Prinsessa Ruusunen",
+"s": 13.453
+},
+{
+"n": "Ruusunen",
+"s": 13.453
+},
+{
+"n": "Demons",
+"s": 26.549
+},
+{
+"n": "Demon",
+"s": 13.453
+},
+{
+"n": "Lepakkomies",
+"s": 13.453
+},
+{
+"n": "Batdance",
+"s": 13.453
+},
+{
+"n": "Robin Hood",
+"s": 13.453
+},
+{
+"n": "Väinämöinen",
+"s": 13.453
+},
+{
+"n": "Nukkumatti",
+"s": 13.453
+},
+{
+"n": "Lumiukko",
+"s": 13.453
+},
+{
+"n": "Beast",
+"s": 13.453
+},
+{
+"n": "The Number of the Beast",
+"s": 26.549
+},
+{
+"n": "Wonder Woman",
+"s": 13.453
+}
+],
+"s8-biisi-tule": [
+{
+"n": "Tuu",
+"s": 13.453
+},
+{
+"n": "Joulupukki tulee",
+"s": 13.453
+},
+{
+"n": "Tulkoon Mitä Vaan",
+"s": 13.453
+},
+{
+"n": "Tulkoon rakkaus",
+"s": 26.549
+},
+{
+"n": "Tuu tänne",
+"s": 13.453
+}
+],
+"s8-biisi-tunne": [
+{
+"n": "Kaipaan Sua",
+"s": 13.453
+},
+{
+"n": "Toivo",
+"s": 13.453
+},
+{
+"n": "Hope",
+"s": 13.453
+},
+{
+"n": "Pain",
+"s": 13.453
+},
+{
+"n": "Rohkeus",
+"s": 13.453
+},
+{
+"n": "PRIDE.",
+"s": 26.549
+},
+{
+"n": "Kateus",
+"s": 26.549
+},
+{
+"n": "Kateellinen",
+"s": 13.453
+},
+{
+"n": "Kipua",
+"s": 26.549
+},
+{
+"n": "Kiitollinen",
+"s": 13.453
+},
+{
+"n": "Intohimo",
+"s": 13.453
+},
+{
+"n": "The Rage",
+"s": 13.453
+},
+{
+"n": "Regret",
+"s": 13.453
+},
+{
+"n": "Riemu",
+"s": 13.453
+}
+],
+"s8-biisi-valo": [
+{
+"n": "Sateenvarjo",
+"s": 13.453
+},
+{
+"n": "Valkoinen valo",
+"s": 13.453
+},
+{
+"n": "Punainen valo",
+"s": 13.453
+},
+{
+"n": "Kuun valossa",
+"s": 13.453
+}
+],
+"s8-biisi-want": [
+{
+"n": "Haluan sinut",
+"s": 13.453
+}
+]
+},
+"suosio": {
+"nimet-biisit": {
+"Rakkauden Jälkeen": 13.0,
+"Love On Top": 47.3,
+"I'm Outta Love": 42.2,
+"Love Runs Out": 35.6,
+"O Holy Night": 27.8,
+"Sunglasses at Night": 20.3,
+"Kesäillan valssi": 14.0,
+"Laura": 40.0,
+"Ave Maria": 28.7,
+"Emma": 27.5,
+"Kaunis Veera": 24.0,
+"Rosvo Roope": 36.5,
+"Väinö": 25.7,
+"Helsinki": 40.0,
+"Rovaniemen markkinoilla": 25.2,
+"Kotkan ruusu": 24.0,
+"Istanbul": 20.3,
+"Stadin kundi": 14.9,
+"Living in America": 25.3,
+"Italia": 13.0,
+"Mustaa kahvia": 944300.0,
+"Vihreät Niityt": 32.9,
+"Sininen uni": 30.8,
+"Vihreän joen rannalla": 23.9,
+"24K Magic": 956000.0,
+"Tuhat yötä": 43.7,
+"Miljoona ruusua": 40.0,
+"Kaksi Vanhaa Tukkijätkää": 40.0,
+"1973": 36.5,
+"One Moment in Time": 36.5,
+"Kaksi Sisarta": 36.5,
+"505": 36.5,
+"Blackbird": 14.9,
+"Maanantai": 11.3,
+"Täysikuu": 9.5,
+"Starships": 18.5,
+"Taivaan Tuuliin": 14.9,
+"Punatukkaiselle tytölleni": 40.0,
+"Material Girl": 37.7,
+"World on Fire": 13.1,
+"Live Is Life": 31.4,
+"Elämä On Juhla": 30.1,
+"Vain Elämää": 14.3,
+"Elämältä kaiken sain": 14.3,
+"Kotiin": 16.8
+},
+"nimet2-biisit": {
+"Mustaa kahvia": 2.502,
+"Bette Davis Eyes": 933700.0,
+"Sydän": 5.906,
+"Mustat silmät": 4.399,
+"I've Got You Under My Skin": 2.318,
+"Leipuri Hiiva": 0.704,
+"Captain Jack": 0.704,
+"Miljoona ruusua": 1.987,
+"Villiruusu": 0.479,
+"Isä": 1.374,
+"Jesus of Suburbia": 0.499,
+"Sinua, sinua rakastan": 3.769,
+"Sinun Kanssasi": 2.994,
+"Minä Ja Hän": 5.034,
+"Minä Suojelen Sinua Kaikelta": 4.934,
+"Mä jään": 1.479,
+"Ja Mä Laulan": 1.286,
+"I Want You Back": 971800.0,
+"You're the One That I Want": 955400.0,
+"When You Believe": 5.556,
+"Love You Like a Love Song": 5.217,
+"Before You Go": 1.8,
+"I Got You Babe": 1.528,
+"Killing Me Softly": 2.433,
+"Me!": 1.887,
+"Me Too": 1.845,
+"Take Me Out": 1.295,
+"Hold Me Now": 1.279,
+"Heal Me": 1.279,
+"Mitä mä teen": 1.443,
+"Ciao": 0.244,
+"If I Could Turn Back Time": 1.456,
+"Good Riddance (Time of Your Life)": 0.894,
+"Tuulen Viemää": 0.499,
+"Tuulten Viemää": 0.228,
+"Tuuliajolla": 0.157,
+"Varpunen Jouluaamuna": 0.329,
+"Lautturi": 981300.0,
+"Halo": 980700.0,
+"Diamonds": 979800.0,
+"Creep": 979100.0,
+"Titanium": 978500.0,
+"Royals": 977000.0,
+"Radioactive": 976600.0,
+"Fernando": 975800.0,
+"Maniac": 975200.0,
+"Lintu": 974600.0,
+"Ikuisesti": 974400.0,
+"Matkalaulu": 973400.0,
+"Rusketusraidat": 973100.0,
+"Perhonen": 972500.0,
+"Joutsenet": 972500.0,
+"Finlandia": 972500.0,
+"Metsäkukkia": 972500.0,
+"Kipua": 972500.0,
+"Frozen": 972500.0,
+"Vogue": 972500.0,
+"Stay": 972500.0,
+"Clocks": 972500.0,
+"Problem": 972500.0
+},
+"perinne-biisit-fi": {
+"Vielä on kesää jäljellä": 833500.0,
+"Juhannusyö": 16.89,
+"Juppihippipunkkari": 12.63,
+"Jääkukkia": 12.07,
+"Jatkot": 11.75,
+"Eilen kun mä tiennyt en": 841400.0,
+"Elämä on laiffii": 803500.0,
+"En Haluu Kuolla Helsinkiin": 802400.0,
+"Erilainen": 763800.0,
+"Elefantin paino": 21.0,
+"Ei elämästä selviä hengissä": 19.58,
+"Elli": 17.8,
+"Elämän Nälkä": 17.5,
+"Ohikiitävää": 20.72,
+"Oot voimani mun": 13.64
+},
+"r8-biisi-aamu-ilta": {
+"Kesäillan valssi": 71.4
+},
+"r8-biisi-hyva-paha": {
+"Good Morning": 31.2,
+"Bad Idea Right?": 27.8
+},
+"r8-biisi-kaunis": {
+"Kaunis Veera": 48.4
+},
+"r8-biisi-koko": {
+"Suuri salaisuus": 55.6
+},
+"r8-biisi-kulta": {
+"Timantti": 53.6
+},
+"r8-biisi-lyhyt": {
+"Iris": 68.2,
+"Isä": 42.9,
+"Torn": 27.3,
+"Emma": 26.5,
+"Work": 26.5,
+"No": 26.5,
+"Moi": 26.5,
+"High": 26.5,
+"Ice": 26.5,
+"Pop!": 26.5,
+"Rude": 26.5
+},
+"r8-biisi-nainen-mies": {
+"Rocket Man": 57.7
+},
+"r8-biisi-toisto": {
+"Gimme, Gimme, Gimme": 83.3,
+"Sinua, Sinua Rakastan": 45.5,
+"Bills, Bills, Bills": 26.5,
+"Hush Hush": 26.5,
+"Quando, Quando, Quando": 26.5
+},
+"r8-biisi-viisi-sanaa": {
+"Another Brick in the Wall": 75.0,
+"I Wanna Dance with Somebody": 55.6,
+"Don't Look Back in Anger": 53.6,
+"Eilen kun mä tiennyt en": 42.9,
+"You Give Love a Bad Name": 37.5,
+"Can You Feel the Love Tonight": 31.9,
+"Welcome To The Black Parade": 28.8,
+"Do You Really Want to Hurt Me": 27.8,
+"I Bet You Look Good on the Dancefloor": 26.5,
+"Don't Let the Sun Go Down on Me": 26.5,
+"How Much Is the Fish?": 26.5,
+"If I Could Turn Back Time": 26.5
+},
+"s8-biisi-ei": {
+"En Haluu Kuolla Helsinkiin": 78.947,
+"No Surprises": 38.462,
+"Never Enough": 27.778,
+"No Matter What": 26.549,
+"En Etsi Valtaa Loistoa": 26.549
+},
+"s8-biisi-kaikki": {
+"Everybody": 65.217,
+"All Too Well": 27.778,
+"Porsaita Äidin Oomme Kaikki": 26.549
+},
+"s8-biisi-my": {
+"My Humps": 28.302,
+"My Oh My": 26.549,
+"My House": 26.549,
+"My Hero": 26.549
+},
+"s8-biisi-paiva": {
+"Kesäpäivä Kangasalla": 50.0
+},
+"s8-biisi-saa": {
+"Tuulen Viemää": 26.549
+},
+"s8-biisi-tanssilaji": {
+"Tango Merellä": 88.235,
+"Kesäillan valssi": 78.947,
+"Mambo No. 5": 26.549
+},
+"s8-biisi-tule": {
+"Et voi tulla rajan taa": 26.549
+},
+"s8-biisi-tunne": {
+"Sad!": 75.0,
+"Shame": 26.549,
+"Good Feeling": 26.549,
+"Freed from Desire": 26.549
+},
+"s8-biisi-valo": {
+"The Dark Side": 26.549
+}
+},
+"tagi_pois": {
+"nimet-biisit": {
+"Rakastaa ei rakasta": [
+"rakkaus"
+],
+"Summertime": [
+"yo",
+"kesa"
+],
+"Good Luck, Babe!": [
+"baby"
+],
+"I Got You Babe": [
+"baby"
+],
+"Babe I'm Gonna Leave You": [
+"baby"
+],
+"Babe": [
+"baby"
+],
+"Rise Like a Phoenix": [
+"kaupunki"
+],
+"Gröna Lund": [
+"kaupunki"
+],
+"Cold Turkey": [
+"maa"
+],
+"Sweet Georgia Brown": [
+"maa"
+],
+"Rim Tim Tagi Dim": [
+"miehennimi"
+],
+"Cha Cha Cha / Rim Tim Tagi Dim (Battle Mashup)": [
+"miehennimi"
+],
+"Candy Shop": [
+"naisennimi"
+]
+},
+"nimet2-biisit": {
+"Ihmisenpyörä": [
+"kulkuneuvo"
+],
+"In Bloom": [
+"kasvi"
+],
+"Veikko Nieminen": [
+"perhe"
+],
+"Murhaaja soittaa pasuunaa": [
+"puhelin"
+],
+"Livin' la Vida Loca": [
+"hullu"
+],
+"Sekaisin": [
+"hullu"
+],
+"Loca": [
+"hullu"
+],
+"The Loco-Motion": [
+"hullu"
+],
+"Psycho": [
+"hullu"
+],
+"Bläkie, Loco & Luchi Lover": [
+"hullu"
+],
+"Loco": [
+"hullu"
+],
+"Insane": [
+"hullu"
+],
+"Path": [
+"tie"
+],
+"Näitä Polkuja Tallaan": [
+"tie"
+],
+"Love Will Tear Us Apart": [
+"itku"
+],
+"Rocket Man": [
+"aika"
+],
+"Rewind": [
+"tuuli"
+],
+"Hey Ya!": [
+"you"
+]
+}
+},
+"pois": {
+"r8-biisi-tanaan": [
+"Hyvää yötä ja huomenta",
+"Hyvää huomenta Suomi (City of New Orleans)",
+"En haluu kuolla tänä yönä",
+"Tänä yönä taivaaseen"
+],
+"r8-biisi-hyva-paha": [
+"Parempi mies"
+],
+"s8-biisi-ranta": [
+"West Coast"
+],
+"s8-biisi-han": [
+"Killing Me Softly with His Song"
+],
+"s8-biisi-metsa": [
+"Welcome to the Jungle",
+"Norwegian Wood (This Bird Has Flown)",
+"Asfalttiviidakko",
+"Jungle Drum",
+"Knock on Wood",
+"Jungle Boogie",
+"Concrete Jungle"
+],
+"s8-biisi-mitta": [
+"7 Seconds",
+"Oo vielä sekunnin mun",
+"Eight Days a Week"
+]
+}
+}

@@ -17,9 +17,11 @@ Aiheet tärkeysjärjestyksessä (merkitse tehdyksi):
 - [x] s8-uusia: 40 uutta helppoa kysymystä (data/kerays/s8-uudet.json, id:t s8-, lisää s8- HELPOT- ja SANAKYSYMYS-ehtoihin)
 
 Aamun kierros (kopio valimuisti/peli2, otettu 4. rakennuksesta):
-- [ ] t1-biisinimet: nimet-*, r8-biisi-*, s8-biisi-*: tutut suomalaiset ja ulkomaiset biisit, joilta puuttuu tagi
-- [ ] t2-tyylibiisit: ulkom-*, hitit-ulko-*, hitit-suomi-*: 60 tutuinta biisiä kysymystä kohti, puuttuvat ja järjestys
-- [ ] t3-ihmiset: ihmiset-*, yhtye-*, maat-*, suomart-*, tyylien artistit: kuolleet, iät, kansalaisuudet, puuttuvat tutut nimet
+- [x] t1-biisinimet: nimet-*, r8-biisi-*, s8-biisi-*: tutut suomalaiset ja ulkomaiset biisit, joilta puuttuu tagi
+- [x] t2-tyylibiisit: ulkom-*, hitit-ulko-*, hitit-suomi-*: 60 tutuinta biisiä kysymystä kohti, puuttuvat ja järjestys
+- [x] t3-ihmiset: ihmiset-*, yhtye-*, maat-*, suomart-*, tyylien artistit: kuolleet, iät, kansalaisuudet, puuttuvat tutut nimet
+
+t3:sta jäivät käymättä suomart-, artnimi- ja tyylien artistit (käyttöraja). Kun t3-ihmiset.py ajetaan, aja sen jälkeen t3-maat.py.
 
 Jokaisen kierroksen jälkeen: tee_peli.py, testit, swarmi/vertaa.mjs, commit, push ja palvelimen julkaisu
 TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.

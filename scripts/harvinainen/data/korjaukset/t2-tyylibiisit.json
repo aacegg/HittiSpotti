@@ -1,0 +1,8067 @@
+{
+"lisaa": {
+"ulkom-reggaebiisi": [
+{
+"n": "All That She Wants",
+"s": 998599.9972
+},
+{
+"n": "Do You Really Want to Hurt Me",
+"s": 997699.996
+},
+{
+"n": "Close to You",
+"s": 997499.9956
+},
+{
+"n": "Don't Turn Around",
+"s": 997499.9955
+},
+{
+"n": "So Lonely",
+"s": 996999.9949
+},
+{
+"n": "Walking on the Moon",
+"s": 996999.9948
+},
+{
+"n": "Legalize It",
+"s": 996899.9946
+},
+{
+"n": "Pon de Replay",
+"s": 996699.9943
+},
+{
+"n": "Man Down",
+"s": 996699.9942
+},
+{
+"n": "Locked Out of Heaven",
+"s": 996299.9935
+},
+{
+"n": "My Boy Lollipop",
+"s": 995899.9924
+},
+{
+"n": "Bam Bam",
+"s": 995799.9923
+},
+{
+"n": "Police and Thieves",
+"s": 995799.9922
+},
+{
+"n": "Funky Kingston",
+"s": 995599.992
+},
+{
+"n": "Marcus Garvey",
+"s": 995399.9916
+},
+{
+"n": "Johnny Too Bad",
+"s": 995399.9915
+},
+{
+"n": "Turn Me On",
+"s": 995399.9914
+},
+{
+"n": "No Letting Go",
+"s": 995199.9913
+},
+{
+"n": "Strength of a Woman",
+"s": 995199.9912
+},
+{
+"n": "Good Thing Going",
+"s": 995199.9911
+},
+{
+"n": "Here I Am (Come and Take Me)",
+"s": 994899.9908
+},
+{
+"n": "Everything I Own",
+"s": 994899.9907
+},
+{
+"n": "Lovers Rock",
+"s": 994799.9906
+},
+{
+"n": "Under Me Sleng Teng",
+"s": 994799.9905
+},
+{
+"n": "Love Is All Is Alright",
+"s": 994399.9903
+},
+{
+"n": "Boom Shack-A-Lack",
+"s": 994399.9901
+},
+{
+"n": "Cherry Oh Baby",
+"s": 993799.99
+},
+{
+"n": "Who Am I (Sim Simma)",
+"s": 993799.9899
+},
+{
+"n": "Trench Town Rock",
+"s": 993799.9897
+},
+{
+"n": "Crazy Baldheads",
+"s": 993699.9896
+}
+],
+"ulkom-diskobiisi": [
+{
+"n": "D.I.S.C.O.",
+"s": 997699.9958,
+"a": [
+"Disco"
+]
+},
+{
+"n": "Play That Funky Music",
+"s": 997699.9957
+},
+{
+"n": "Cuba",
+"s": 996299.9942
+},
+{
+"n": "Hands Up (Give Me Your Heart)",
+"s": 996099.9941,
+"a": [
+"Hands Up"
+]
+},
+{
+"n": "Shake Your Groove Thing",
+"s": 995699.9936
+},
+{
+"n": "Rock the Boat",
+"s": 995299.9925
+},
+{
+"n": "Rapper's Delight",
+"s": 995299.9924
+},
+{
+"n": "Another One Bites the Dust",
+"s": 995199.9923
+},
+{
+"n": "Give Me Love",
+"s": 995099.992
+},
+{
+"n": "Don't Start Now",
+"s": 994399.9909
+},
+{
+"n": "Levitating",
+"s": 994399.9908
+},
+{
+"n": "Say So",
+"s": 994399.9907
+},
+{
+"n": "Shame, Shame, Shame",
+"s": 993999.9905
+},
+{
+"n": "I Love the Nightlife",
+"s": 993899.9901
+},
+{
+"n": "Instant Replay",
+"s": 993799.99
+},
+{
+"n": "El Bimbo",
+"s": 993799.9899
+},
+{
+"n": "Kiss You All Over",
+"s": 993799.9898
+},
+{
+"n": "Use It Up and Wear It Out",
+"s": 993599.9896
+},
+{
+"n": "Souvenirs",
+"s": 993499.9892
+},
+{
+"n": "Hit and Run Lover",
+"s": 993299.9886
+},
+{
+"n": "Disco Lady",
+"s": 993299.9885
+},
+{
+"n": "Working My Way Back to You",
+"s": 993299.9884
+},
+{
+"n": "December, 1963 (Oh, What a Night)",
+"s": 993099.9883
+},
+{
+"n": "Miss You",
+"s": 992999.9877
+},
+{
+"n": "Copacabana (At the Copa)",
+"s": 992899.9876,
+"a": [
+"Copacabana"
+]
+},
+{
+"n": "Disco Duck",
+"s": 992899.9875
+},
+{
+"n": "Hung Up",
+"s": 992799.9872
+},
+{
+"n": "Dance the Night",
+"s": 992699.9868
+},
+{
+"n": "Cake by the Ocean",
+"s": 992699.9867
+},
+{
+"n": "Can't Stop the Feeling!",
+"s": 992599.9866
+}
+],
+"ulkom-saksa-biisi": [
+{
+"n": "Lili Marleen",
+"s": 998199.9966
+},
+{
+"n": "Ein bisschen Frieden",
+"s": 997799.996,
+"a": [
+"Ein bißchen Frieden"
+]
+},
+{
+"n": "Nur geträumt",
+"s": 997699.9958
+},
+{
+"n": "Auf uns",
+"s": 997499.9954,
+"a": [
+"Hoch auf uns"
+]
+},
+{
+"n": "Er gehört zu mir",
+"s": 996499.9931
+},
+{
+"n": "Marmor, Stein und Eisen bricht",
+"s": 996399.993
+},
+{
+"n": "Über sieben Brücken mußt du gehn",
+"s": 996399.9929
+},
+{
+"n": "Verdammt, ich lieb' dich",
+"s": 996399.9927
+},
+{
+"n": "Get-A-Way",
+"s": 996299.9924,
+"a": [
+"Get Away"
+]
+},
+{
+"n": "Tränen lügen nicht",
+"s": 996199.9923
+},
+{
+"n": "Herz an Herz",
+"s": 995999.9915
+},
+{
+"n": "Get Up and Boogie",
+"s": 995899.9912
+}
+],
+"ulkom-italia-biisi": [
+{
+"n": "Sharazan",
+"s": 997399.995
+},
+{
+"n": "Libertà!",
+"s": 997299.9949
+},
+{
+"n": "Nessun dorma",
+"s": 996599.9936
+},
+{
+"n": "La donna è mobile",
+"s": 996599.9935
+},
+{
+"n": "Arrivederci Roma",
+"s": 996599.9934
+},
+{
+"n": "Rumore",
+"s": 996299.993
+},
+{
+"n": "Torna a Surriento",
+"s": 996199.9924
+},
+{
+"n": "Mattinata",
+"s": 996099.9923
+},
+{
+"n": "Una donna per amico",
+"s": 996099.9922
+},
+{
+"n": "Balla balla",
+"s": 995599.9911
+},
+{
+"n": "Easy Lady",
+"s": 995499.991
+},
+{
+"n": "Happy Children",
+"s": 995499.9909
+},
+{
+"n": "Figli delle stelle",
+"s": 995499.9908
+},
+{
+"n": "Come prima",
+"s": 995399.9906
+},
+{
+"n": "Fuori dal tunnel",
+"s": 995099.9902
+},
+{
+"n": "Gelato al cioccolato",
+"s": 995099.9901
+},
+{
+"n": "Ancora tu",
+"s": 994999.9899
+},
+{
+"n": "Per Elisa",
+"s": 994999.9897
+}
+],
+"ulkom-norja-biisi": [
+{
+"n": "Ambitions",
+"s": 997599.9953
+},
+{
+"n": "When Susannah Cries",
+"s": 997499.9952
+},
+{
+"n": "In the Hall of the Mountain King",
+"s": 996999.9942,
+"a": [
+"I Dovregubbens hall",
+"Vuorenkuninkaan luolassa",
+"Vuorenpeikkojen luola"
+]
+},
+{
+"n": "Morning Mood",
+"s": 996899.9941,
+"a": [
+"Aamutunnelma",
+"Morgenstemning"
+]
+},
+{
+"n": "Solveigs sang",
+"s": 996799.994,
+"a": [
+"Solveig's Song",
+"Solveigin laulu"
+]
+},
+{
+"n": "Ja, vi elsker dette landet",
+"s": 996799.9939,
+"a": [
+"Ja vi elsker"
+]
+},
+{
+"n": "Kathy's Song",
+"s": 996799.9938
+},
+{
+"n": "I'd Rather Dance with You",
+"s": 996599.9933
+},
+{
+"n": "Funeral Fog",
+"s": 996499.9929
+},
+{
+"n": "Mourning Palace",
+"s": 996499.9928
+},
+{
+"n": "All My Friends Are Dead",
+"s": 996299.9925
+},
+{
+"n": "Stonehenge",
+"s": 996199.9922
+},
+{
+"n": "Barn av regnbuen",
+"s": 996199.9921
+}
+],
+"ulkom-kanada-biisi": [
+{
+"n": "Born to Be Wild",
+"s": 998799.9975
+},
+{
+"n": "The Safety Dance",
+"s": 994999.9884,
+"a": [
+"Safety Dance"
+]
+},
+{
+"n": "Magic Carpet Ride",
+"s": 994199.9858
+},
+{
+"n": "1234",
+"s": 994199.9857
+},
+{
+"n": "Ahead by a Century",
+"s": 994099.9856
+}
+],
+"ulkom-australia-biisi": [
+{
+"n": "Flame Trees",
+"s": 996499.9933
+},
+{
+"n": "Straight Lines",
+"s": 996299.9925
+},
+{
+"n": "Amazing",
+"s": 996299.9924
+},
+{
+"n": "Throw Your Arms Around Me",
+"s": 995099.9886
+},
+{
+"n": "Bow River",
+"s": 995099.9885
+},
+{
+"n": "Khe Sanh",
+"s": 995099.9884
+},
+{
+"n": "To Her Door",
+"s": 994999.9883
+}
+],
+"ulkom-irlanti-biisi": [
+{
+"n": "When You Say Nothing at All",
+"s": 997699.9957
+},
+{
+"n": "Rosalie",
+"s": 996599.9936
+},
+{
+"n": "Have I Told You Lately",
+"s": 996599.9934
+},
+{
+"n": "Into the Mystic",
+"s": 996499.9932
+},
+{
+"n": "Dirty Old Town",
+"s": 996499.9931
+},
+{
+"n": "Danny Boy",
+"s": 996399.9929
+},
+{
+"n": "The Wild Rover",
+"s": 996399.9928
+},
+{
+"n": "Rocky Road to Dublin",
+"s": 996399.9927
+},
+{
+"n": "Seven Drunken Nights",
+"s": 996299.9926
+},
+{
+"n": "Galway Girl",
+"s": 996299.9925
+},
+{
+"n": "I Useta Lover",
+"s": 996299.9924
+},
+{
+"n": "Teenage Kicks",
+"s": 996199.9923
+},
+{
+"n": "Parisienne Walkways",
+"s": 996099.9919
+},
+{
+"n": "Still Got the Blues (For You)",
+"s": 996099.9918,
+"a": [
+"Still Got the Blues"
+]
+},
+{
+"n": "Over the Hills and Far Away",
+"s": 996099.9917
+},
+{
+"n": "Empty Rooms",
+"s": 995799.9915
+},
+{
+"n": "Nice to Meet You",
+"s": 995699.9912
+},
+{
+"n": "Chasing Cars",
+"s": 992299.988
+},
+{
+"n": "Boys in the Better Land",
+"s": 992199.9876
+},
+{
+"n": "Starburster",
+"s": 992199.9874
+},
+{
+"n": "Don't Believe a Word",
+"s": 992099.9871
+}
+],
+"ulkom-ranska-biisi": [
+{
+"n": "Frère Jacques",
+"s": 998099.9964,
+"a": [
+"Jaakko kulta"
+]
+},
+{
+"n": "Alouette",
+"s": 997999.9963
+},
+{
+"n": "Sur le pont d'Avignon",
+"s": 997999.9962
+},
+{
+"n": "Love Is Blue",
+"s": 996699.994
+},
+{
+"n": "Playground Love",
+"s": 995699.9913
+},
+{
+"n": "Ma philosophie",
+"s": 995499.9905
+},
+{
+"n": "Jimmy",
+"s": 995399.9901
+},
+{
+"n": "Je t'aimais, je t'aime, je t'aimerai",
+"s": 995299.99
+},
+{
+"n": "Volare",
+"s": 995199.9895
+},
+{
+"n": "Baila me",
+"s": 995099.9893
+},
+{
+"n": "Foule sentimentale",
+"s": 994799.9883
+},
+{
+"n": "Tchikita",
+"s": 994699.988
+},
+{
+"n": "Bande organisée",
+"s": 994699.9879
+},
+{
+"n": "Au DD",
+"s": 994699.9878
+},
+{
+"n": "Réseaux",
+"s": 994699.9877
+},
+{
+"n": "White and Black Blues",
+"s": 994499.9873
+}
+],
+"perinne-biisit-ulk": [
+{
+"n": "Sign",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Vem kan segla förutan vind",
+"s": 175.2969,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "The Symphony",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Diggi-Loo Diggi-Ley",
+"s": 157.195,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Hooked on a Feeling",
+"s": 152.7949,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Main Titles (You’ve Been Called Back to Top Gun)",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Lovefool",
+"s": 150.094,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Young Folks",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Heartbeats",
+"s": 150.0935,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Sommartider",
+"s": 150.0934,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Gå och fiska!",
+"s": 149.9933,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "När vi två blir en",
+"s": 149.9932,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Flickorna på TV2",
+"s": 149.9931,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "(Kom så ska vi) Leva livet",
+"s": 147.293,
+"t": [
+"ruotsi",
+"ulk"
+],
+"a": [
+"Leva livet"
+]
+},
+{
+"n": "Här kommer alla känslorna (på en och samma gång)",
+"s": 147.2929,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Tro",
+"s": 147.2928,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Öppna din dörr",
+"s": 144.2925,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Ängeln i rummet",
+"s": 144.2924,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Crying at the Discoteque",
+"s": 142.5923,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Sexual Guarantee",
+"s": 142.5922,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Not a Sinner Nor a Saint",
+"s": 142.5921,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Undo",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "If I Were Sorry",
+"s": 141.3918,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "I Can't Go On",
+"s": 141.3917,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Too Late for Love",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Unforgettable",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "La Dolce Vita",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Vem é dé du vill ha",
+"s": 139.6907,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Save Tonight",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Manchild",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "I Follow Rivers",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Little Bit",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Ride the Sky",
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Raise Your Horns",
+"s": 123.1876,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Bleed",
+"s": 123.1875,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Dum da dum",
+"s": 113.6843,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Det gör ont",
+"s": 113.6842,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Dansa pausa",
+"s": 113.6841,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Från och med du",
+"s": 113.084,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Dur och moll",
+"s": 111.3835,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Caramelldansen",
+"s": 109.6831,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Hockeyfrillan",
+"s": 109.283,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Vintersaga",
+"s": 109.2829,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Sol, vind och vatten",
+"s": 109.2828,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Bara få va mig själv",
+"s": 109.2827,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Hej hej Monika",
+"s": 109.1826,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "I natt är jag din",
+"s": 109.1825,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Jag vill vara din, Margareta",
+"s": 109.1824,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Idas sommarvisa",
+"s": 109.1821,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Här kommer Pippi Långstrump",
+"s": 107.882,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Kung för en dag",
+"s": 107.8819,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Genom eld och vatten",
+"s": 107.8818,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Det börjar verka kärlek, banne mig",
+"s": 107.8817,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Fyra Bugg och en Coca Cola",
+"s": 107.7816,
+"t": [
+"ruotsi",
+"ulk"
+]
+},
+{
+"n": "Hon har blommor i sitt hår",
+"s": 107.7815,
+"t": [
+"ruotsi",
+"ulk"
+]
+}
+],
+"uudet-kieli-ruotsi": [
+{
+"n": "Nu är det jul igen",
+"s": 333.2986
+},
+{
+"n": "Sankta Lucia",
+"s": 249.9981
+},
+{
+"n": "Vårt land",
+"s": 230.798
+},
+{
+"n": "Gå och fiska!",
+"s": 176.4971
+},
+{
+"n": "Flickorna på TV2",
+"s": 149.9968
+},
+{
+"n": "Dom andra",
+"s": 119.996
+},
+{
+"n": "Hockeyfrillan",
+"s": 107.0953
+},
+{
+"n": "Bara få va mig själv",
+"s": 99.995
+},
+{
+"n": "Bä, bä, vita lamm",
+"s": 78.8932
+},
+{
+"n": "Imse vimse spindel",
+"s": 76.893
+},
+{
+"n": "Vi äro musikanter",
+"s": 74.9926
+},
+{
+"n": "Midnatt råder",
+"s": 74.9925
+},
+{
+"n": "Staffan var en stalledräng",
+"s": 74.9924
+},
+{
+"n": "Bereden väg för Herran",
+"s": 73.1922
+},
+{
+"n": "Härlig är jorden",
+"s": 73.1921
+},
+{
+"n": "Ut i vida världen",
+"s": 71.3919
+},
+{
+"n": "Säg det igen",
+"s": 68.1911
+},
+{
+"n": "Broder Jakob",
+"s": 62.49
+},
+{
+"n": "Under ytan",
+"s": 62.4899
+},
+{
+"n": "Bort allt vad oro gör",
+"s": 62.4898
+},
+{
+"n": "Oj, oj, oj",
+"s": 62.4897
+},
+{
+"n": "Jag är så glad var julekväll",
+"s": 61.1895
+},
+{
+"n": "Får jag lämna några blommor",
+"s": 59.9893
+},
+{
+"n": "Jungfru, jungfru, jungfru, jungfru skär",
+"s": 59.9892,
+"a": [
+"Jungfru skär"
+]
+},
+{
+"n": "Var ska vi sova inatt?",
+"s": 58.7887
+},
+{
+"n": "Hur gör djur?",
+"s": 56.5881
+},
+{
+"n": "Vart jag mig i världen vänder",
+"s": 55.5878
+},
+{
+"n": "Jag ger dig min morgon",
+"s": 54.4876
+},
+{
+"n": "Att angöra en brygga",
+"s": 52.587
+},
+{
+"n": "Tryggare kan ingen vara",
+"s": 52.5869
+},
+{
+"n": "Gläns över sjö och strand",
+"s": 52.5868
+}
+],
+"uudet-kieli-saksa": [
+{
+"n": "Bruder Jakob",
+"s": 230.798
+},
+{
+"n": "Ode an die Freude",
+"s": 136.3963,
+"a": [
+"An die Freude"
+]
+},
+{
+"n": "O du fröhliche",
+"s": 130.3961
+},
+{
+"n": "Vom Himmel hoch, da komm ich her",
+"s": 124.996,
+"a": [
+"Vom Himmel hoch"
+]
+},
+{
+"n": "O du lieber Augustin",
+"s": 124.9959,
+"a": [
+"Oh du lieber Augustin"
+]
+},
+{
+"n": "Zeig dich",
+"s": 111.0954
+},
+{
+"n": "Puppe",
+"s": 111.0953
+},
+{
+"n": "Das Boot",
+"s": 107.0952
+},
+{
+"n": "Panzerlied",
+"s": 103.395
+},
+{
+"n": "Auf der Reeperbahn nachts um halb eins",
+"s": 99.9949
+},
+{
+"n": "Zehn nackte Frisösen",
+"s": 99.9948
+},
+{
+"n": "Nein, Mann!",
+"s": 96.7947,
+"a": [
+"Nein Mann"
+]
+},
+{
+"n": "Perfekte Welle",
+"s": 96.7946
+},
+{
+"n": "Drei Tage wach",
+"s": 93.7945
+},
+{
+"n": "Tier",
+"s": 90.8943
+},
+{
+"n": "Wollt ihr das Bett in Flammen sehen?",
+"s": 90.8942
+},
+{
+"n": "Laichzeit",
+"s": 88.1941
+},
+{
+"n": "Bestrafe mich",
+"s": 85.694
+},
+{
+"n": "Spiel mit mir",
+"s": 85.6939
+},
+{
+"n": "Alle meine Entchen",
+"s": 81.0931
+},
+{
+"n": "Ein Prosit",
+"s": 78.8929
+},
+{
+"n": "Ihr Kinderlein, kommet",
+"s": 78.8928
+},
+{
+"n": "Muss i denn",
+"s": 76.8925
+},
+{
+"n": "Edelweiss",
+"s": 74.9923
+},
+{
+"n": "Wadde hadde dudde da?",
+"s": 73.192
+},
+{
+"n": "Verdammt, ich lieb' dich",
+"s": 73.1919
+},
+{
+"n": "Schnappi, das kleine Krokodil",
+"s": 71.3916,
+"a": [
+"Schnappi"
+]
+},
+{
+"n": "Herz an Herz",
+"s": 66.6904
+},
+{
+"n": "Wahnsinn",
+"s": 65.1902
+},
+{
+"n": "Hölle, Hölle, Hölle",
+"s": 65.1901
+},
+{
+"n": "Spring nicht",
+"s": 63.7899
+},
+{
+"n": "An deiner Seite (Ich bin da)",
+"s": 63.7898
+},
+{
+"n": "Vom selben Stern",
+"s": 63.7897
+},
+{
+"n": "Stark",
+"s": 62.4896
+},
+{
+"n": "Ein Kompliment",
+"s": 62.4895
+},
+{
+"n": "Symphonie",
+"s": 62.4894
+},
+{
+"n": "Leichtes Gepäck",
+"s": 61.1893
+},
+{
+"n": "Zu spät",
+"s": 61.1891
+},
+{
+"n": "Männer sind Schweine",
+"s": 59.989
+},
+{
+"n": "Alles aus Liebe",
+"s": 59.9889
+},
+{
+"n": "An Tagen wie diesen",
+"s": 59.9887
+},
+{
+"n": "Goldener Reiter",
+"s": 58.7885
+},
+{
+"n": "Zehn kleine Jägermeister",
+"s": 58.7884
+},
+{
+"n": "Eins, zwei, Polizei",
+"s": 57.6883
+},
+{
+"n": "Der Erlkönig",
+"s": 56.5879,
+"a": [
+"Erlkönig"
+]
+},
+{
+"n": "Die Gedanken sind frei",
+"s": 55.5874
+},
+{
+"n": "Du, du liegst mir im Herzen",
+"s": 54.4873
+},
+{
+"n": "Westerland",
+"s": 54.4871
+},
+{
+"n": "Was wollen wir trinken",
+"s": 53.587
+},
+{
+"n": "Junge, komm bald wieder",
+"s": 53.5869
+},
+{
+"n": "Tausendmal berührt",
+"s": 53.5868,
+"a": [
+"Tausendmal du"
+]
+},
+{
+"n": "Tausend und eine Nacht",
+"s": 53.5867
+},
+{
+"n": "Ruf Teddybär eins-vier",
+"s": 52.5866
+},
+{
+"n": "Ich bin wie du",
+"s": 51.6862
+},
+{
+"n": "Ich liebe das Leben",
+"s": 51.6861
+},
+{
+"n": "Dich zu lieben",
+"s": 50.786
+},
+{
+"n": "Mit 66 Jahren",
+"s": 50.7857
+},
+{
+"n": "Anita",
+"s": 49.9855
+},
+{
+"n": "Tränen lügen nicht",
+"s": 49.1853
+},
+{
+"n": "Schöne Maid",
+"s": 49.1852
+},
+{
+"n": "Wer hat an der Uhr gedreht?",
+"s": 49.1851
+},
+{
+"n": "Cello",
+"s": 48.3849
+},
+{
+"n": "Augenbling",
+"s": 48.3847
+},
+{
+"n": "Bilder im Kopf",
+"s": 46.1843
+},
+{
+"n": "Wolke 4",
+"s": 46.1841
+},
+{
+"n": "Wildberry Lillet",
+"s": 45.4838
+}
+],
+"ulkom-rapbiisi": [
+{
+"n": "Shook Ones (Part II)",
+"s": 995499.9911,
+"a": [
+"Shook Ones"
+]
+},
+{
+"n": "(You Gotta) Fight for Your Right (To Party!)",
+"s": 995499.9908,
+"a": [
+"Fight for Your Right"
+]
+},
+{
+"n": "Mo Bamba",
+"s": 993799.9866
+},
+{
+"n": "Boom! Shake the Room",
+"s": 992099.9835
+},
+{
+"n": "They Reminisce Over You",
+"s": 991099.9814
+},
+{
+"n": "O.P.P.",
+"s": 990899.9809
+},
+{
+"n": "Bad Boys for Life",
+"s": 990799.9804
+}
+],
+"ulkom-metallibiisi": [
+{
+"n": "Raise Your Horns",
+"s": 996199.9917
+},
+{
+"n": "Guardians of Asgaard",
+"s": 996099.9916
+},
+{
+"n": "Mourning Palace",
+"s": 993999.9851
+},
+{
+"n": "Refuse/Resist",
+"s": 993799.9849
+},
+{
+"n": "Caught in a Mosh",
+"s": 993599.9843
+},
+{
+"n": "Thunderstruck",
+"s": 992999.9825
+},
+{
+"n": "Back in Black",
+"s": 992999.9824
+}
+],
+"ulkom-punkbiisi": [
+{
+"n": "Borstal Breakout",
+"s": 996599.9945
+},
+{
+"n": "Sex & Violence",
+"s": 996599.9944
+},
+{
+"n": "Alternative Ulster",
+"s": 996299.9943
+},
+{
+"n": "Suspect Device",
+"s": 996299.9942
+},
+{
+"n": "Sound of the Suburbs",
+"s": 996199.9941
+},
+{
+"n": "Oh Bondage Up Yours!",
+"s": 996099.994
+},
+{
+"n": "Rise Above",
+"s": 993999.9897
+},
+{
+"n": "TV Party",
+"s": 993899.9896
+},
+{
+"n": "My War",
+"s": 993899.9895
+},
+{
+"n": "Minor Threat",
+"s": 993799.9893
+},
+{
+"n": "Drunken Lullabies",
+"s": 991199.988
+},
+{
+"n": "If I Ever Leave This World Alive",
+"s": 991199.9879
+},
+{
+"n": "The Impression That I Get",
+"s": 991199.9878
+},
+{
+"n": "Ça plane pour moi",
+"s": 991099.9875
+},
+{
+"n": "Astro Zombies",
+"s": 990999.9872
+},
+{
+"n": "Last Caress",
+"s": 990999.9871
+},
+{
+"n": "Skulls",
+"s": 990899.987
+},
+{
+"n": "Where Eagles Dare",
+"s": 990899.9868
+},
+{
+"n": "brutal",
+"s": 990599.9858
+},
+{
+"n": "good 4 u",
+"s": 990599.9857
+}
+],
+"ulkom-kantribiisi": [
+{
+"n": "Convoy",
+"s": 996999.9952
+},
+{
+"n": "Teddy Bear",
+"s": 996999.9951
+},
+{
+"n": "I Hope You Dance",
+"s": 993599.9884
+},
+{
+"n": "Blue Moon of Kentucky",
+"s": 992799.9869
+},
+{
+"n": "Boot Scootin' Boogie",
+"s": 992599.9862
+},
+{
+"n": "T for Texas",
+"s": 991399.986
+},
+{
+"n": "In the Pines",
+"s": 991399.9859
+},
+{
+"n": "Keep on the Sunny Side",
+"s": 991399.9857
+},
+{
+"n": "Behind Closed Doors",
+"s": 991099.9854
+},
+{
+"n": "Don't It Make My Brown Eyes Blue",
+"s": 990999.9852
+}
+],
+"ulkom-hardrockbiisi": [
+{
+"n": "Bad to the Bone",
+"s": 994299.9863
+},
+{
+"n": "Like a Stone",
+"s": 993199.9833
+},
+{
+"n": "Cochise",
+"s": 993199.9832
+},
+{
+"n": "Show Me How to Live",
+"s": 993199.9831
+},
+{
+"n": "Headstrong",
+"s": 992899.9826
+},
+{
+"n": "Run to You",
+"s": 991999.9804
+}
+],
+"ulkom-soulbiisi": [
+{
+"n": "Ignition (Remix)",
+"s": 996399.993,
+"a": [
+"Ignition"
+]
+},
+{
+"n": "Hotline Bling",
+"s": 994899.9877
+},
+{
+"n": "Land of 1000 Dances",
+"s": 994399.9866
+},
+{
+"n": "Tears of a Clown",
+"s": 994199.9857,
+"a": [
+"The Tears of a Clown"
+]
+},
+{
+"n": "Just the Two of Us",
+"s": 993299.9832
+},
+{
+"n": "(They Long to Be) Close to You",
+"s": 992299.9805
+},
+{
+"n": "Don't Let Go (Love)",
+"s": 991599.9781
+},
+{
+"n": "Water Runs Dry",
+"s": 990799.9761
+}
+],
+"ulkom-poikabandibiisi": [
+{
+"n": "All About You",
+"s": 995799.991
+},
+{
+"n": "Everybody Get Up",
+"s": 995799.9907
+},
+{
+"n": "Slam Dunk (Da Funk)",
+"s": 995699.9906
+},
+{
+"n": "Motownphilly",
+"s": 995499.9898
+},
+{
+"n": "I Swear",
+"s": 995499.9897
+},
+{
+"n": "All 4 Love",
+"s": 995399.9896
+},
+{
+"n": "Big Time Rush",
+"s": 995199.9888
+},
+{
+"n": "Worldwide",
+"s": 995199.9887
+},
+{
+"n": "Bang Bang Bang",
+"s": 994799.9876
+},
+{
+"n": "Fantastic Baby",
+"s": 994799.9875
+},
+{
+"n": "Haru Haru",
+"s": 994799.9874
+},
+{
+"n": "Candy Girl",
+"s": 994699.9873
+},
+{
+"n": "Cool It Now",
+"s": 994699.9872
+},
+{
+"n": "8 Letters",
+"s": 994599.9869
+},
+{
+"n": "Love Is Everywhere",
+"s": 994599.9868
+}
+],
+"ulkom-tyttobandibiisi": [
+{
+"n": "Hazy Shade of Winter",
+"s": 997499.9953
+},
+{
+"n": "Under the Bridge",
+"s": 996199.993
+},
+{
+"n": "Will You Love Me Tomorrow",
+"s": 995299.9903
+},
+{
+"n": "Don't Let Go (Love)",
+"s": 994699.9882
+},
+{
+"n": "Weak",
+"s": 994599.988
+},
+{
+"n": "Whiplash",
+"s": 993399.9864
+},
+{
+"n": "C'est la vie",
+"s": 990699.9848
+},
+{
+"n": "Rollercoaster",
+"s": 990699.9847
+},
+{
+"n": "To You I Belong",
+"s": 990599.9846
+},
+{
+"n": "Our Lips Are Sealed",
+"s": 990499.9841
+},
+{
+"n": "Vacation",
+"s": 990399.984
+},
+{
+"n": "Cherry Bomb",
+"s": 990399.9839
+}
+],
+"ulkom-espanjankielinen": [
+{
+"n": "Libertango",
+"s": 578.755
+},
+{
+"n": "Solamente una vez",
+"s": 556.9146
+},
+{
+"n": "Un beso",
+"s": 535.074
+},
+{
+"n": "Waka Waka (Esto es África)",
+"s": 513.2333
+},
+{
+"n": "Mi primer millón",
+"s": 435.0863
+},
+{
+"n": "La Flaca",
+"s": 435.0862
+},
+{
+"n": "Rayando el sol",
+"s": 219.0296
+},
+{
+"n": "Matador",
+"s": 186.7863
+},
+{
+"n": "Cómo te voy a olvidar",
+"s": 141.0841
+},
+{
+"n": "Dos gardenias",
+"s": 117.1774
+},
+{
+"n": "El cuarto de Tula",
+"s": 117.1773
+},
+{
+"n": "Reggaetón Lento (Bailemos)",
+"s": 117.1772,
+"a": [
+"Reggaetón Lento"
+]
+},
+{
+"n": "Échame la culpa",
+"s": 116.2396
+},
+{
+"n": "Baila me",
+"s": 106.9578
+},
+{
+"n": "La Chona",
+"s": 106.9573
+},
+{
+"n": "Ella baila sola",
+"s": 106.9572
+},
+{
+"n": "LALA",
+"s": 106.957
+},
+{
+"n": "La Bachata",
+"s": 106.9569
+},
+{
+"n": "Quevedo: Bzrp Music Sessions, Vol. 52",
+"s": 106.9568
+},
+{
+"n": "Tú vuelves",
+"s": 105.6904
+},
+{
+"n": "Hey",
+"s": 105.6902
+},
+{
+"n": "Me olvidé de vivir",
+"s": 102.9714
+},
+{
+"n": "Me va, me va",
+"s": 102.9713
+},
+{
+"n": "Rosas en el mar",
+"s": 102.9711
+},
+{
+"n": "Los pollitos dicen",
+"s": 99.9865
+},
+{
+"n": "Las mañanitas",
+"s": 99.9864
+}
+],
+"hitit-biisit": [
+{
+"n": "Killing Me Softly with His Song",
+"t": [
+"ulko",
+"ulko-1970",
+"v-1970"
+]
+},
+{
+"n": "Hurricane",
+"t": [
+"ulko",
+"ulko-1970",
+"v-1970"
+]
+},
+{
+"n": "Wild Horses",
+"t": [
+"ulko",
+"ulko-1970",
+"v-1970"
+]
+},
+{
+"n": "Heartbreaker",
+"t": [
+"ulko",
+"ulko-1970",
+"v-1970"
+]
+},
+{
+"n": "Una paloma blanca",
+"s": 933699.9799,
+"t": [
+"ulko",
+"ulko-1970",
+"v-1970"
+]
+},
+{
+"n": "Mississippi",
+"t": [
+"ulko",
+"ulko-1970",
+"v-1970"
+]
+},
+{
+"n": "Painter Man",
+"t": [
+"ulko",
+"ulko-1970",
+"v-1970"
+]
+},
+{
+"n": "One Way or Another (Teenage Kicks)",
+"t": [
+"ulko",
+"ulko-1970",
+"v-1970"
+]
+},
+{
+"n": "Cruel Summer",
+"t": [
+"ulko",
+"ulko-1980",
+"ulko-2020",
+"v-1980",
+"v-2020"
+]
+},
+{
+"n": "There Is a Light That Never Goes Out",
+"t": [
+"ulko",
+"ulko-1980",
+"v-1980"
+]
+},
+{
+"n": "Jealous Guy",
+"t": [
+"ulko",
+"ulko-1980",
+"v-1980"
+]
+},
+{
+"n": "Don't Leave Me This Way",
+"t": [
+"ulko",
+"ulko-1980",
+"v-1980"
+]
+},
+{
+"n": "The Chicken Song",
+"s": 942199.9754,
+"t": [
+"ulko",
+"ulko-1980",
+"v-1980"
+]
+},
+{
+"n": "Lemon Tree",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "How Deep Is Your Love",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Unforgiven",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Sabotage",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Maria (I Like It Loud)",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Life (Sun luo)",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Where the Wild Roses Grow",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Narcotic",
+"s": 936099.9755,
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Stayin' Alive",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Tragedy",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Love Me for a Reason",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Words",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "C'est la vie",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Gypsy Woman (She's Homeless)",
+"s": 935199.9733,
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Runaway",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Jump",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "Poison",
+"t": [
+"ulko",
+"ulko-1990",
+"v-1990"
+]
+},
+{
+"n": "She's the One",
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "Angel",
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "Freestyler",
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "Suerte",
+"s": 966999.9908,
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "(I Can't Get No) Satisfaction",
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "Sandstorm",
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "Groovejet (If This Ain't Love)",
+"s": 965999.9891,
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+],
+"a": [
+"Groovejet"
+]
+},
+{
+"n": "Trouble",
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "Piece of Me",
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "Music",
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "Pure Shores",
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "Every Way That I Can",
+"s": 953199.9733,
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "My Way",
+"t": [
+"ulko",
+"ulko-2000",
+"v-2000"
+]
+},
+{
+"n": "What Does the Fox Say?",
+"s": 982299.9957,
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Alejandro",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Telephone",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "22",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Party in the U.S.A.",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Sun Is Shining",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Turn Me On",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Stereo Love",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Alors on danse",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Little Lion Man",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Cave",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "The Man Who Can't Be Moved",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Dicke Titten",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Friday",
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "F**kin' Perfect",
+"s": 943199.9644,
+"t": [
+"ulko",
+"ulko-2010",
+"v-2010"
+]
+},
+{
+"n": "Don't Start Now",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Bara bada bastu",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Running Up That Hill",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Jerusalema",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Pedro",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Shake It to the Max",
+"s": 934499.9933,
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Say So",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Mood",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Rockstar",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Edge of Night",
+"s": 924699.9887,
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Everything I Wanted",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Sweet but Psycho",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "In Your Eyes",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Business",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "feelslikeimfallinginlove",
+"s": 914699.9797,
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Mary on a Cross",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Husavik",
+"s": 905199.9749,
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Blue (Da Ba Dee)",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+},
+{
+"n": "Lush Life",
+"t": [
+"ulko",
+"ulko-2020",
+"v-2020"
+]
+}
+]
+},
+"alias": {
+"ulkom-reggaebiisi": {
+"Three Little Birds": [
+"Don't Worry About a Thing",
+"Every Little Thing Gonna Be Alright",
+"Everything's Gonna Be Alright"
+],
+"Jamming": [
+"Jammin"
+]
+},
+"ulkom-diskobiisi": {
+"You Make Me Feel (Mighty Real)": [
+"Mighty Real"
+],
+"(Shake, Shake, Shake) Shake Your Booty": [
+"(Shake, Shake, Shake) Shake Your Booty"
+]
+},
+"ulkom-saksa-biisi": {
+"Mambo No. 5 (A Little Bit Of...)": [
+"Mambo No 5"
+],
+"Das Model": [
+"The Model"
+],
+"Da Da Da": [
+"Da Da Da Ich lieb dich nicht du liebst mich nicht",
+"Dadada"
+],
+"Weekend!": [
+"Weekend"
+],
+"Move Your Ass!": [
+"Move Your Ass"
+],
+"The Robots": [
+"Die Roboter"
+],
+"Trans-Europe Express": [
+"Trans Europa Express"
+]
+},
+"ulkom-italia-biisi": {
+"Volare": [
+"Nel blu dipinto di blu"
+],
+"Con Te Partiro": [
+"Time to say goodbye con te partiro"
+],
+"Boys (Summertime Love)": [
+"Boys Boys Boys"
+],
+"Baila morena": [
+"Baila"
+],
+"Piove (Ciao ciao bambina)": [
+"Ciao ciao bambina",
+"Piove"
+],
+"HONEY (ARE U COMING?)": [
+"Honey"
+]
+},
+"ulkom-norja-biisi": {
+"A Monster Like Me": [
+"Monster Like Me"
+]
+},
+"ulkom-kanada-biisi": {
+"(Everything I Do) I Do It For You": [
+"Everything I Do"
+],
+"Rebellion (Lies)": [
+"Rebellion"
+],
+"Chelsea Hotel #2": [
+"Chelsea Hotel"
+],
+"Powerless (Say What You Want)": [
+"Powerless"
+]
+},
+"ulkom-australia-biisi": {
+"It's a Long Way to the Top (If You Wanna Rock 'N' Roll)": [
+"It's a Long Way to the Top"
+],
+"For Those About to Rock (We Salute You)": [
+"For Those About to Rock"
+],
+"The Animal Song": [
+"The Animal Song"
+]
+},
+"ulkom-irlanti-biisi": {
+"Pride (In the Name of Love)": [
+"Pride"
+],
+"Stuck in a Moment You Can't Get Out Of": [
+"Stuck in a Moment"
+],
+"Dancing in the Moonlight (It's Caught Me in Its Spotlight)": [
+"Dancing in the Moonlight"
+],
+"Sweetest Thing": [
+"Sweetest Thing"
+],
+"Why Me?": [
+"Why Me"
+]
+},
+"ulkom-ranska-biisi": {
+"Aux Champs-Élysées": [
+"Champs-Elysées",
+"Les Champs-Élysées"
+],
+"Je t'aime... moi non plus": [
+"Je t'aime"
+],
+"Sexy Bitch": [
+"Sexy Chick"
+],
+"Moi… Lolita": [
+"Moi Lolita"
+],
+"Les Feuilles mortes": [
+"Autumn Leaves"
+],
+"Parole parole": [
+"Paroles, paroles"
+],
+"World, Hold On": [
+"World Hold On"
+]
+},
+"perinne-biisit-ulk": {
+"Wake Me Up": [
+"Wake Me Up!"
+],
+"SOS": [
+"S.O.S."
+],
+"Cotton-Eyed Joe": [
+"Cotton Eye Joe"
+],
+"Fading Like a Flower (Every Time You Leave)": [
+"Fading Like a Flower"
+],
+"How Do You Do!": [
+"How Do You Do"
+],
+"Sing Hallelujah!": [
+"Sing Hallelujah"
+],
+"Angel Eyes": [
+"Angeleyes"
+]
+},
+"uudet-kieli-ruotsi": {
+"(Kom så ska vi) Leva livet": [
+"Kom så ska vi leva livet"
+],
+"En vänlig grönskas rika dräkt": [
+"Sommarpsalm"
+],
+"Tomtarnas julnatt": [
+"Tipp tapp"
+],
+"Små grodorna": [
+"Små grodorna små grodorna"
+],
+"Ja, må du leva": [
+"Ja må han leva",
+"Ja må hon leva"
+]
+},
+"uudet-kieli-saksa": {
+"Stille Nacht": [
+"Stille Nacht, heilige Nacht"
+],
+"Sonne": [
+"Hier kommt die Sonne"
+],
+"Atemlos durch die Nacht": [
+"Atemlos"
+],
+"Da Da Da": [
+"Dadada"
+],
+"Major Tom (Völlig losgelöst)": [
+"Major Tom"
+],
+"Das Lied der Deutschen": [
+"Deutschland über alles",
+"Deutschlandlied"
+],
+"Auf uns": [
+"Hoch auf uns"
+],
+"Autobahn": [
+"Wir fahren auf der Autobahn"
+],
+"Westerwaldlied": [
+"Westerwald"
+],
+"Der Hölle Rache kocht in meinem Herzen": [
+"Der Hölle Rache",
+"Königin der Nacht"
+]
+},
+"ulkom-brittibiisi": {
+"Sweet Dreams (Are Made of This)": [
+"Sweet Dreams"
+],
+"Feel Good Inc": [
+"Feel Good Inc"
+],
+"Running Up That Hill": [
+"Running Up That Hill"
+]
+},
+"ulkom-rapbiisi": {
+"'Till I Collapse": [
+"'Till I Collapse"
+],
+"FE!N": [
+"Fein"
+],
+"Montero (Call Me by Your Name)": [
+"Montero"
+],
+"Hard Knock Life (Ghetto Anthem)": [
+"Hard Knock Life"
+],
+"Young, Wild & Free": [
+"Young Wild and Free"
+],
+"Country Grammar (Hot Shit)": [
+"Country Grammar"
+],
+"Swimming Pools (Drank)": [
+"Swimming Pools"
+]
+},
+"ulkom-metallibiisi": {
+"Holy Wars...The Punishment Due": [
+"Holy Wars"
+],
+"Rollin' (Air Raid Vehicle)": [
+"Rollin"
+],
+"Welcome Home (Sanitarium)": [
+"Sanitarium"
+],
+"...And Justice for All": [
+"And Justice for All"
+]
+},
+"ulkom-punkbiisi": {
+"Blitzkrieg Bop": [
+"Hey Ho Let's Go"
+],
+"Good Riddance (Time of Your Life)": [
+"Good Riddance",
+"Time of Your Life"
+],
+"Ever Fallen in Love": [
+"Ever Fallen in Love"
+],
+"I'm Not Okay (I Promise)": [
+"I'm Not Okay"
+]
+},
+"ulkom-kantribiisi": {
+"Take Me Home, Country Roads": [
+"Country Roads"
+],
+"Jambalaya (On the Bayou)": [
+"Jambalaya"
+],
+"(Ghost) Riders In the Sky": [
+"(Ghost) Riders in the Sky"
+],
+"Sunday Mornin' Comin' Down": [
+"Sunday Morning Coming Down"
+]
+},
+"ulkom-hardrockbiisi": {
+"God Gave Rock 'N' Roll to You II": [
+"God Gave Rock and Roll to You"
+],
+"Separate Ways (Worlds Apart)": [
+"Separate Ways"
+],
+"(Don't Fear) The Reaper": [
+"(Don't Fear) The Reaper"
+]
+},
+"ulkom-soulbiisi": {
+"I Got You (I Feel Good)": [
+"I Feel Good"
+],
+"Killing Me Softly With His Song": [
+"Killing Me Softly"
+],
+"Signed, Sealed, Delivered (I'm Yours)": [
+"Signed, Sealed, Delivered"
+],
+"(You Make Me Feel Like) A Natural Woman": [
+"A Natural Woman"
+],
+"Sex Machine (Pt. 1 & 2)": [
+"Get Up (I Feel Like Being a) Sex Machine"
+],
+"All Night Long (All Night)": [
+"All Night Long"
+],
+"Theme from Shaft": [
+"Shaft"
+]
+},
+"ulkom-poikabandibiisi": {
+"Everybody (Backstreet's Back)": [
+"Everybody"
+],
+"Quit Playing Games": [
+"Quit Playing Games"
+],
+"Get Down (You're the One for Me)": [
+"Get Down"
+]
+},
+"ulkom-tyttobandibiisi": {
+"Jai Ho! (You Are My Destiny)": [
+"Jai Ho"
+],
+"Independent Women, Pt. 1": [
+"Independent Women"
+]
+},
+"ulkom-espanjankielinen": {
+"Aserejé": [
+"Ketchup song",
+"The Ketchup Song"
+],
+"Cielito lindo": [
+"Ay ay ay ay"
+],
+"Maria": [
+"Un, dos, tres"
+],
+"El pueblo unido jamás será vencido": [
+"El pueblo unido"
+]
+},
+"hitit-biisit": {
+"Life on Mars?": [
+"Life on Mars"
+],
+"Killing Me Softly with His Song": [
+"Killing Me Softly"
+],
+"Oxygène, Pt. 4": [
+"Oxygene",
+"Oxygène"
+],
+"El Condor Pasa (If I Could)": [
+"El Condor Pasa"
+],
+"Copacabana (At the Copa)": [
+"Copacabana"
+],
+"(They Long to Be) Close to You": [
+"Close to You"
+],
+"All Night Long (All Night)": [
+"All Night Long"
+],
+"Boys (Summertime Love)": [
+"Boys",
+"Boys Boys Boys"
+],
+"The Lady in Red": [
+"Lady in Red"
+],
+"Ein bißchen Frieden": [
+"Ein bisschen Frieden"
+],
+"Touch Me (I Want Your Body)": [
+"Touch Me"
+],
+"The Safety Dance": [
+"Safety Dance"
+],
+"Live Is Life": [
+"Life Is Life"
+],
+"Major Tom (Völlig losgelöst)": [
+"Major Tom"
+],
+"Da Da Da": [
+"Da da da ich lieb dich nicht du liebst mich nicht aha aha aha"
+],
+"Mambo No. 5 (A Little Bit Of...)": [
+"Mambo No. 5"
+],
+"Scatman (Ski-Ba-Bop-Ba-Dop-Bop)": [
+"Scatman"
+],
+"Everybody (Backstreet's Back)": [
+"Everybody"
+],
+"(Everything I Do) I Do It for You": [
+"Everything I Do"
+],
+"We Like to Party! (The Vengabus)": [
+"We Like to Party"
+],
+"We're Going to Ibiza": [
+"We're Going to Ibiza"
+],
+"Quit Playing Games (With My Heart)": [
+"Quit Playing Games"
+],
+"Good Riddance (Time of Your Life)": [
+"Good Riddance"
+],
+"Fading Like a Flower (Every Time You Leave)": [
+"Fading Like a Flower"
+],
+"How Do You Do": [
+"How Do You Do"
+],
+"Sweat": [
+"Sweat"
+],
+"Axel F": [
+"Axel F"
+],
+"Aserejé (The Ketchup Song)": [
+"Ketchup song",
+"The Ketchup Song"
+],
+"Around the World (La La La La La)": [
+"Around the World"
+],
+"Crank That": [
+"Crank That"
+],
+"Wake Me Up!": [
+"Wake Me Up"
+],
+"PPAP (Pen-Pineapple-Apple-Pen)": [
+"PPAP"
+],
+"Montero (Call Me by Your Name)": [
+"Montero"
+],
+"Savage Love (Laxed – Siren Beat)": [
+"Savage Love"
+],
+"We Can't Be Friends (Wait for Your Love)": [
+"We Can't Be Friends"
+]
+}
+},
+"suosio": {
+"ulkom-reggaebiisi": {
+"Get Up, Stand Up": 999599.9991,
+"Jamming": 999499.999,
+"Jammin'": 999499.999,
+"Redemption Song": 999399.9989,
+"I Shot the Sheriff": 999399.9988,
+"Boombastic": 999299.9986,
+"Angel": 999199.9984,
+"I Can See Clearly Now": 998999.998,
+"Iron Lion Zion": 998999.9979,
+"Informer": 998899.9978,
+"Here Comes the Hotstepper": 998899.9977,
+"Dreadlock Holiday": 998699.9974,
+"The Tide Is High": 998699.9973,
+"Israelites": 998599.9971,
+"Waiting In Vain": 998499.997,
+"Work": 998399.9968,
+"Pass the Dutchie": 998299.9967,
+"Sun Is Shining": 998099.9965,
+"Exodus": 998099.9964,
+"Reggae Night": 997999.9963,
+"Games People Play": 997899.9961,
+"Tease Me": 997699.9959,
+"Rivers of Babylon": 997599.9958,
+"Wild World": 997599.9957,
+"Mr. Loverman": 997299.9954,
+"Electric Avenue": 997299.9953,
+"The Harder They Come": 997199.9952,
+"You Can Get It If You Really Want": 997199.9951,
+"Many Rivers to Cross": 997099.995,
+"Natural Mystic": 996899.9947,
+"Baby Come Back": 996799.9945,
+"Hey Sexy Lady": 996799.9944,
+"Rude Boy": 996599.9941,
+"I'm Still in Love with You": 996499.994,
+"Oh Carolina": 996499.9939,
+"We Be Burnin'": 996499.9938,
+"Gimme the Light": 996499.9937,
+"Like Glue": 996299.9936,
+"Africa Unite": 996199.9932,
+"Rat Race": 996199.9931,
+"Murder She Wrote": 995999.993,
+"Welcome to Jamrock": 995999.9929,
+"Pressure Drop": 995999.9928,
+"Santeria": 995999.9927,
+"What I Got": 995899.9926,
+"54-46 That's My Number": 995899.9925,
+"Monkey Man": 995799.9921,
+"Natty Dread": 995599.9919,
+"Burnin' and Lootin'": 995599.9918,
+"Who the Cap Fit": 995599.9917,
+"Badfish": 994899.991,
+"Uptown Top Ranking": 994799.9904,
+"Night Nurse": 994399.9902,
+"Roots, Rock, Reggae": 993799.9898,
+"Rebel Music": 993699.9895
+},
+"ulkom-diskobiisi": {
+"It's Raining Men": 998899.998,
+"Kung Fu Fighting": 998799.9978,
+"Don't Stop 'Til You Get Enough": 998799.9977,
+"Yes Sir, I Can Boogie": 998699.9976,
+"Sunny": 998699.9975,
+"Disco Inferno": 998599.9973,
+"Voulez-Vous": 998499.9972,
+"You Should Be Dancing": 998499.9971,
+"Car Wash": 998399.997,
+"Good Times": 998299.9969,
+"Lady Marmalade": 998299.9968,
+"Get Down on It": 998199.9967,
+"Ladies' Night": 998199.9966,
+"Let's Groove": 998099.9965,
+"That's the Way (I Like It)": 998099.9964,
+"Upside Down": 997999.9963,
+"Blame It on the Boogie": 997999.9962,
+"Never Can Say Goodbye": 997899.9961,
+"More Than A Woman": 997799.9959,
+"Go West": 997599.9956,
+"Bad Girls": 997599.9955,
+"Ring My Bell": 997499.9954,
+"Rock Your Baby": 997499.9953,
+"Got to Be Real": 997199.9952,
+"Don't Leave Me This Way": 997199.9951,
+"Summer Night City": 996899.995,
+"Tragedy": 996699.9949,
+"Knock on Wood": 996699.9948,
+"Moskau": 996599.9947,
+"Dschinghis Khan": 996599.9946,
+"The Hustle": 996399.9945,
+"You Sexy Thing": 996399.9944,
+"I'm Coming Out": 996299.9943,
+"One Way Ticket": 995999.994,
+"Lay All Your Love On Me": 995999.9938,
+"Murder on the Dancefloor": 995999.9937,
+"Belfast": 995699.9935,
+"Painter Man": 995699.9934,
+"Everybody Dance": 995499.9933,
+"I'm Every Woman": 995499.9932,
+"Ain't Nobody": 995499.9931,
+"Can't Take My Eyes Off You": 995399.993,
+"Jive Talkin'": 995399.9929,
+"Love To Love You Baby": 995399.9928,
+"On the Radio": 995399.9927,
+"Can You Feel It": 995299.9926,
+"Relight My Fire": 995199.9922,
+"You Make Me Feel (Mighty Real)": 995199.9921,
+"Fly, Robin, Fly": 995099.9919,
+"Get Down Tonight": 995099.9918,
+"Boogie Shoes": 995099.9917,
+"(Shake, Shake, Shake) Shake Your Booty": 994699.9916,
+"Young Hearts Run Free": 994699.9915,
+"Love Train": 994699.9914,
+"Best of My Love": 994599.9913,
+"He's the Greatest Dancer": 994599.9912,
+"Lost in Music": 994599.9911,
+"Cosmic Girl": 994399.991,
+"Crying at the Discoteque": 993999.9906,
+"MacArthur Park": 993999.9904,
+"If I Can't Have You": 993899.9903,
+"Turn the Beat Around": 993899.9902,
+"Spacer": 993799.9897,
+"Bahama Mama": 993599.9895,
+"Gotta Go Home": 993599.9894,
+"Hooray! Hooray! It's a Holi-Holiday": 993499.9893,
+"No More Tears (Enough Is Enough)": 993499.9891,
+"Dim All the Lights": 993399.989,
+"I Want Your Love": 993399.9889,
+"Ain't No Stoppin' Us Now": 993399.9888,
+"Contact": 993399.9887,
+"Angeleyes": 993099.9882,
+"Does Your Mother Know": 993099.9881,
+"Rock Me Baby": 992999.9879,
+"Da Ya Think I'm Sexy?": 992999.9878,
+"Copacabana": 992899.9876,
+"Fantasy": 992899.9874,
+"Holiday": 992799.9873,
+"Spinning Around": 992799.9871,
+"Love at First Sight": 992699.987,
+"Padam Padam": 992699.9869,
+"Magic": 992599.9865,
+"Jungle Boogie": 992599.9864,
+"Fame": 992499.9863,
+"Xanadu": 992499.9862
+},
+"ulkom-saksa-biisi": {
+"Ma Baker": 999199.9984,
+"Atemlos durch die Nacht": 999099.9982,
+"Rhythm Is a Dancer": 998899.998,
+"Coco Jamboo": 998899.9979,
+"Mambo No. 5 (A Little Bit Of...)": 998799.9978,
+"Mambo No. 5": 998799.9978,
+"Major Tom (Völlig losgelöst)": 998799.9977,
+"Das Model": 998699.9976,
+"The Model": 998699.9976,
+"How Much Is The Fish?": 998599.9974,
+"Mr. Vain": 998499.9972,
+"Everytime We Touch": 998499.9971,
+"The Power": 998199.9967,
+"Autobahn": 998099.9964,
+"Belfast": 997999.9963,
+"Lady in Black": 997999.9962,
+"Da Da Da": 997899.9961,
+"The Logical Song": 997799.9959,
+"Supergirl": 997699.9957,
+"Tage wie diese": 997599.9956,
+"Haus am See": 997599.9955,
+"Weekend!": 997499.9953,
+"Nessaja": 997399.9952,
+"Fuck the Millennium": 997399.9951,
+"Prayer in C": 997299.995,
+"I Want Out": 997199.9949,
+"Dr. Stein": 997199.9948,
+"Fire": 997099.9947,
+"Monsoon": 997099.9946,
+"You Can Win If You Want": 996999.9945,
+"Brown Girl In the Ring": 996999.9944,
+"Somewhere Over the Rainbow": 996899.9943,
+"Easy": 996899.9942,
+"Dicke Titten": 996799.9941,
+"Balls to the Wall": 996699.994,
+"Future World": 996699.9939,
+"Eagle Fly Free": 996699.9938,
+"I'm Alive": 996699.9937,
+"Move Your Ass!": 996599.9936,
+"Summer Jam": 996599.9935,
+"Endless Summer": 996599.9934,
+"Fly, Robin, Fly": 996499.9933,
+"Fata Morgana": 996499.9932,
+"Princess of the Dawn": 996399.9928,
+"Schrei": 996299.9926,
+"Ready, Set, Go!": 996299.9925,
+"Be My Lover": 996199.9922,
+"Obsession": 996099.992,
+"Gotta Go Home": 996099.9918,
+"Bahama Mama": 996099.9917,
+"Painter Man": 995999.9916,
+"Wadde hadde dudde da?": 995899.9913,
+"The Robots": 995899.9911,
+"Die Roboter": 995899.9911,
+"Trans-Europe Express": 995799.991,
+"Trans-Europa Express": 995799.991
+},
+"ulkom-italia-biisi": {
+"Nel blu dipinto di blu": 1000000.0,
+"Bella Ciao": 999599.9992,
+"Azzurro": 999399.9988,
+"'O Sole Mio": 999299.9986,
+"Boys (Summertime Love)": 999099.9982,
+"Time to Say Goodbye": 998999.9981,
+"Senza una donna": 998899.998,
+"Mamma Maria": 998899.9979,
+"Santa Lucia": 998699.9974,
+"Marina": 998699.9973,
+"Quando, Quando, Quando": 998599.9972,
+"Tu vuò fà l'americano": 998599.9971,
+"Che sarà": 998499.997,
+"Vivo Per Lei": 998399.9969,
+"Un'altra Te": 998399.9968,
+"Adesso Tu": 998299.9967,
+"Baila morena": 998299.9966,
+"Funiculì, Funiculà": 998099.9963,
+"Self Control": 998099.9962,
+"Tarzan Boy": 997999.9961,
+"Children": 997899.996,
+"Vamos a la playa": 997899.9959,
+"I Like Chopin": 997799.9958,
+"Dolce Vita": 997799.9957,
+"Occidentali's Karma": 997699.9956,
+"Mammamia": 997699.9955,
+"Grande amore": 997499.9952,
+"Ci sarà": 997499.9951,
+"Il mondo": 997299.9948,
+"Parole parole": 997199.9947,
+"Gente di mare": 997199.9946,
+"Laura non c'è": 997099.9945,
+"Bla Bla Bla": 997099.9944,
+"Move Your Body": 996999.9943,
+"The Riddle": 996999.9942,
+"Ride on Time": 996899.9941,
+"Satisfaction": 996799.9939,
+"Va, Pensiero": 996799.9937,
+"Piove (Ciao ciao bambina)": 996499.9933,
+"Tanti auguri": 996499.9932,
+"A far l'amore comincia tu": 996499.9931,
+"Sapore di sale": 996299.9929,
+"Una lacrima sul viso": 996299.9928,
+"Tornerò (con calma si vedrà)": 996299.9927,
+"La Cura": 996199.9926,
+"Pop Corn": 996199.9925,
+"Il Cielo In Una Stanza": 996099.9921,
+"La noia": 995999.992,
+"Volevo essere un duro": 995999.9919,
+"HONEY (ARE U COMING?)": 995999.9918,
+"Diamante": 995799.9916,
+"Ma quale idea": 995799.9915,
+"Storie di tutti i giorni": 995799.9914,
+"Buonasera signorina": 995599.9913,
+"Senza fine": 995499.9907,
+"Voglio vederti danzare": 995399.9904,
+"Perdere l'amore": 995099.9903,
+"Amarti e' l'immenso per me (con Antonella Bucci)": 994999.99,
+"La bambola": 994999.9898
+},
+"ulkom-norja-biisi": {
+"Beggin'": 999799.9995,
+"Runaway": 999299.9987,
+"Summer Moved On": 999099.9983,
+"Foot of the Mountain": 998999.9981,
+"La det swinge": 998899.998,
+"Spirit in the Sky": 998899.9979,
+"Give That Wolf a Banana": 998799.9978,
+"Queen of Kings": 998799.9977,
+"Minor Earth Major Sky": 998699.9976,
+"I Feed You My Love": 998699.9975,
+"Am I Wrong": 998599.9974,
+"You Raise Me Up": 998599.9973,
+"Fallen Angel": 998499.9972,
+"Haba Haba": 998499.9971,
+"My Heart Is Yours": 998399.997,
+"Ulveham": 998299.9969,
+"A Monster Like Me": 998299.9968,
+"Cure for Me": 998199.9967,
+"Lighter": 998199.9966,
+"Playing with Fire": 998199.9965,
+"Silent Storm": 998199.9964,
+"Icebreaker": 998099.9963,
+"Grab the Moment": 998099.9962,
+"Freaky Like Me": 997899.996,
+"Sitting Down Here": 997899.9959,
+"Unforgivable Sinner": 997799.9958,
+"Where I'm Headed": 997799.9957,
+"Don't Say You Love Me": 997699.9956,
+"In My Dreams": 997699.9955,
+"If a Song Could Get Me You": 997599.9954,
+"Born to Be Yours": 997499.9951,
+"Happy Now": 997399.995,
+"Whatever": 997299.9949,
+"Queendom": 997299.9948,
+"Don't Kill My Vibe": 997199.9947,
+"Strangers": 997199.9946,
+"Sucker Punch": 997099.9945,
+"High Five": 997099.9944,
+"Mirror": 996999.9943,
+"Solveig's Song": 996799.994,
+"Eple": 996799.9937,
+"What Else Is There?": 996699.9936,
+"Poor Leno": 996699.9935,
+"Remind Me": 996699.9934,
+"Misread": 996599.9932,
+"Mother North": 996599.9931,
+"Freezing Moon": 996499.993,
+"Progenies of the Great Apocalypse": 996499.9927,
+"I Got Erection": 996299.9926,
+"Sunrise": 996299.9924,
+"Alvedansen": 996199.9923,
+"Darkside": 995999.992,
+"Angel": 995999.9918
+},
+"ulkom-kanada-biisi": {
+"Man! I Feel Like A Woman!": 999299.9986,
+"That Don't Impress Me Much": 999199.9985,
+"Heaven": 999199.9984,
+"Call Me Maybe": 999099.9983,
+"You're Still The One": 998899.9977,
+"Heart of Gold": 998799.9976,
+"Wavin' Flag": 998699.9974,
+"Rockstar": 998699.9973,
+"Photograph": 998599.9972,
+"Save Your Tears": 998599.9971,
+"What Do You Mean?": 998499.997,
+"Treat You Better": 998399.9968,
+"All By Myself": 998299.9966,
+"Because You Loved Me": 998199.9965,
+"It's All Coming Back to Me Now": 998199.9964,
+"You Oughta Know": 998099.9963,
+"Hand in My Pocket": 998099.9962,
+"Thank U": 997999.9961,
+"Run To You": 997899.996,
+"Please Forgive Me": 997899.9959,
+"My Happy Ending": 997799.9957,
+"I'm with You": 997699.9956,
+"Rockin' In the Free World": 997699.9955,
+"Suzanne": 997599.9954,
+"Dance Me to the End of Love": 997599.9953,
+"I'm Your Man": 997499.9952,
+"First We Take Manhattan": 997499.9951,
+"So Long, Marianne": 997399.995,
+"Peaches": 997299.9949,
+"Boyfriend": 997199.9947,
+"Never Say Never": 997099.9945,
+"Mistletoe": 997099.9944,
+"The Hills": 996999.9943,
+"Can't Feel My Face": 996999.9942,
+"I Feel It Coming": 996899.9941,
+"Die For You": 996799.994,
+"Say It Right": 996799.9939,
+"Promiscuous": 996799.9938,
+"All Good Things (Come to an End)": 996799.9937,
+"Turn Off the Light": 996699.9936,
+"When You're Gone": 996699.9935,
+"Nobody's Home": 996699.9934,
+"Think Twice": 996599.9933,
+"Far Away": 996599.9931,
+"Someday": 996499.993,
+"Informer": 996499.9929,
+"Rude": 996499.9928,
+"Haven't Met You Yet": 996499.9927,
+"Feeling Good": 996299.9926,
+"Home": 996299.9925,
+"Everything": 996299.9924,
+"Old Man": 996199.9923,
+"Harvest Moon": 996199.9922,
+"Hey Hey, My My (Into the Black)": 996199.9921,
+"Down by the River": 996099.992,
+"Cinnamon Girl": 996099.9919,
+"Diana": 996099.9918,
+"Put Your Head On My Shoulder": 996099.9917,
+"Big Yellow Taxi": 995999.9916,
+"Both Sides Now": 995999.9915,
+"A Case of You": 995999.9914,
+"Perfect": 995899.9913,
+"Welcome to My Life": 995899.9912,
+"I'm Just a Kid": 995899.9911,
+"Fat Lip": 995699.9909,
+"Still Waiting": 995699.9908,
+"Pieces": 995699.9907,
+"I Hate Everything About You": 995599.9906,
+"Animal I Have Become": 995599.9905,
+"Never Too Late": 995599.9904,
+"Wake Up": 995499.9903,
+"Rebellion (Lies)": 995499.9902,
+"Ready to Start": 995499.9901,
+"In My Feelings": 995399.99,
+"Hold On, We're Going Home": 995399.9899,
+"Passionfruit": 995399.9898,
+"Nice for What": 995399.9897,
+"Started from the Bottom": 995299.9896,
+"Earned It": 995299.9895,
+"There's Nothing Holdin' Me Back": 995299.9894,
+"In My Blood": 995199.9893,
+"Intentions": 995199.9892,
+"Yummy": 995199.9891,
+"Ghost": 995099.989,
+"Bird on the Wire": 995099.9888,
+"Everybody Knows": 995099.9887,
+"Famous Blue Raincoat": 994999.9886,
+"Chelsea Hotel #2": 994999.9885,
+"Chelsea Hotel": 994999.9885,
+"Sunglasses at Night": 994899.9883,
+"Black Velvet": 994899.9882,
+"American Woman": 994899.9881,
+"You Ain't Seen Nothing Yet": 994799.988,
+"Takin' Care of Business": 994799.9879,
+"Mmm Mmm Mmm Mmm": 994799.9878,
+"If You Could Read My Mind": 994799.9877,
+"Sundown": 994699.9876,
+"Snowbird": 994699.9875,
+"Tom Sawyer": 994699.9874,
+"Closer to the Heart": 994599.9873,
+"Lonely Boy": 994599.9872,
+"One Week": 994599.9871,
+"Steal My Sunshine": 994499.987,
+"Pour que tu m'aimes encore": 994499.9869,
+"S'il suffisait d'aimer": 994499.9868,
+"Destin": 994499.9867,
+"A New Day Has Come": 994399.9865,
+"The Reason": 994299.9863,
+"Powerless (Say What You Want)": 994299.9862,
+"The Weight": 994299.9861,
+"The Night They Drove Old Dixie Down": 994199.986,
+"Up on Cripple Creek": 994199.9859,
+"18 til I Die": 994099.9855,
+"Cuts Like a Knife": 994099.9854,
+"Back to You": 993999.9853,
+"Can't Stop This Thing We Started": 993999.9852,
+"Have You Ever Really Loved a Woman?": 993999.9851,
+"Here I Am": 993899.985
+},
+"ulkom-australia-biisi": {
+"Dance Monkey": 999699.9993,
+"Love Is in the Air": 999199.9984,
+"The Loco-Motion": 999099.9982,
+"Elastic Heart": 998699.9976,
+"Unstoppable": 998699.9975,
+"It's a Long Way to the Top (If You Wanna Rock 'N' Roll)": 998499.9971,
+"Whole Lotta Rosie": 998399.997,
+"Dirty Deeds Done Dirt Cheap": 998299.9969,
+"Let There Be Rock": 998299.9968,
+"For Those About to Rock (We Salute You)": 998199.9967,
+"Shoot to Thrill": 998199.9966,
+"Where the Wild Roses Grow": 998099.9965,
+"Red Right Hand": 998099.9964,
+"Into My Arms": 997999.9963,
+"Spinning Around": 997999.9962,
+"Padam Padam": 997899.9961,
+"Love at First Sight": 997699.9958,
+"Come into My World": 997699.9957,
+"Especially for You": 997599.9956,
+"Better the Devil You Know": 997599.9955,
+"Hand on Your Heart": 997499.9954,
+"Never Tear Us Apart": 997499.9953,
+"Suicide Blonde": 997399.9952,
+"New Sensation": 997399.9951,
+"Who Can It Be Now?": 997299.995,
+"She Looks So Perfect": 997199.9948,
+"Black Widow": 997099.9947,
+"I Want You": 997099.9946,
+"Break Me Shake Me": 996999.9945,
+"To the Moon and Back": 996999.9944,
+"The Animal Song": 996899.9943,
+"Better Be Home Soon": 996899.9942,
+"Don't Dream It's Over": 996799.9941,
+"Weather with You": 996699.994,
+"You're the Voice": 996699.9939,
+"Hopelessly Devoted to You": 996699.9938,
+"Xanadu": 996699.9937,
+"You're The One That I Want": 996599.9936,
+"Summer Nights": 996599.9935,
+"Shiver": 996599.9934,
+"Friday on My Mind": 996499.9932,
+"Jolene": 996499.9931,
+"I'll Never Find Another You": 996399.993,
+"Georgy Girl": 996399.9929,
+"Tie Me Kangaroo Down, Sport": 996399.9928,
+"Untouched": 996399.9927,
+"Scar": 996299.9926,
+"Are You Gonna Be My Girl": 996199.9923,
+"Let It Happen": 996199.9922,
+"The Less I Know the Better": 996199.9921,
+"Elephant": 996099.992,
+"Feels Like We Only Go Backwards": 996099.9919,
+"Never Be Like You": 996099.9918,
+"Rush": 996099.9917,
+"My My My!": 995999.9916,
+"Youth": 995999.9915,
+"Stay": 995999.9914,
+"Without You": 995899.9913,
+"Tonight Again": 995899.9912,
+"Zero Gravity": 995799.991,
+"Stiff Upper Lip": 995699.9904,
+"Girls Got Rhythm": 995599.9903,
+"Jailbreak": 995599.9902,
+"Problem Child": 995599.9901,
+"Rock or Bust": 995499.99,
+"What You Need": 995499.9898,
+"Mystify": 995499.9897,
+"Original Sin": 995399.9896,
+"Devil Inside": 995399.9895,
+"Tension": 995299.9892,
+"Sweet Disposition": 995199.9888,
+"Big Jet Plane": 995199.9887,
+"Blue Sky Mine": 994999.9882,
+"Power and the Passion": 994999.9881,
+"Freak": 994899.9877,
+"Breathe Me": 994799.9876,
+"Alive": 994799.9875,
+"Bird Set Free": 994699.9873,
+"Courage to Change": 994699.9872,
+"Together": 994699.9871,
+"Clap Your Hands": 994599.987
+},
+"ulkom-irlanti-biisi": {
+"Where the Streets Have No Name": 999599.9991,
+"Pride (In the Name of Love)": 999099.9982,
+"New Year's Day": 998999.9981,
+"Vertigo": 998899.998,
+"Elevation": 998899.9979,
+"Desire": 998799.9978,
+"Hall of Fame": 998699.9976,
+"Breakeven": 998599.9974,
+"Molly Malone": 998599.9973,
+"Mysterious Ways": 998299.9969,
+"Stuck in a Moment You Can't Get Out Of": 998299.9968,
+"Hold Me, Thrill Me, Kiss Me, Kill Me": 998199.9967,
+"My Love": 998199.9966,
+"World of Our Own": 998099.9965,
+"You Raise Me Up": 998099.9964,
+"Swear It Again": 997999.9963,
+"If I Let You Go": 997999.9962,
+"Fool Again": 997899.9961,
+"When You're Looking Like That": 997799.996,
+"Seasons In the Sun": 997799.9959,
+"Life Is a Rollercoaster": 997599.9956,
+"No Matter What": 997599.9955,
+"Love Me for a Reason": 997499.9954,
+"Words": 997499.9953,
+"All Kinds of Everything": 997399.9952,
+"Rock 'n' Roll Kids": 997399.9951,
+"Ode To My Family": 997299.995,
+"Animal Instinct": 997199.9949,
+"Salvation": 997199.9948,
+"Just My Imagination": 997099.9947,
+"Ridiculous Thoughts": 997099.9946,
+"Promises": 996999.9945,
+"Runaway": 996999.9944,
+"Breathless": 996899.9943,
+"Only When I Sleep": 996899.9942,
+"What Can I Do?": 996799.9941,
+"So Young": 996699.994,
+"Radio": 996699.9939,
+"Jailbreak": 996699.9938,
+"Dancing in the Moonlight (It's Caught Me in Its Spotlight)": 996699.9937,
+"Days Like This": 996499.9933,
+"The Irish Rover": 996399.993,
+"I Don't Like Mondays": 996199.9922,
+"Rat Trap": 996199.9921,
+"Banana Republic": 996099.992,
+"Out in the Fields": 995799.9916,
+"This Town": 995699.9913,
+"Black and White": 995699.9911,
+"Power Over Me": 995599.9909,
+"Giants": 995599.9908,
+"For the First Time": 995599.9907,
+"Superheroes": 995499.9906,
+"Cherry Wine": 995499.9905,
+"Work Song": 995499.9904,
+"May It Be": 995399.9903,
+"Book of Days": 995399.9901,
+"Magnificent": 994999.9889,
+"The Blower's Daughter": 994799.9883,
+"Falling Slowly": 994799.9882,
+"Run": 994799.9881,
+"The Voice": 992299.9879,
+"In Your Eyes": 992299.9878,
+"Why Me?": 992299.9877,
+"Favourite": 992199.9875,
+"Emerald": 992099.9873,
+"Cowboy Song": 992099.9872,
+"Waiting for an Alibi": 991999.987,
+"Doomsday Blue": 991999.9869,
+"The Emperor's New Clothes": 991999.9868,
+"Mandinka": 991999.9867,
+"Troy": 991899.9866,
+"Theme from Harry's Game": 991899.9865
+},
+"ulkom-ranska-biisi": {
+"Aux Champs-Élysées": 999599.9992,
+"Les Champs-Élysées": 999599.9992,
+"Je t'aime... moi non plus": 999499.999,
+"Je t'aime": 999499.999,
+"Sexy Bitch": 999399.9988,
+"Sexy Chick": 999399.9988,
+"Lambada": 999199.9985,
+"Without You": 999099.9983,
+"Hymne à l'amour": 998999.9981,
+"La bohème": 998899.9979,
+"Milord": 998799.9978,
+"Sous le ciel de Paris": 998699.9976,
+"La foule": 998699.9975,
+"Oxygène (Part IV)": 998499.9972,
+"Oxygène": 998499.9972,
+"I'm Good (Blue)": 998499.9971,
+"Alane": 998199.9967,
+"Désenchantée": 998199.9966,
+"La Marseillaise": 998099.9965,
+"Turn Me On": 997799.996,
+"Where Them Girls At": 997799.9959,
+"Play Hard": 997699.9957,
+"Bad": 997599.9956,
+"Lovers on the Sun": 997599.9955,
+"Right Now": 997499.9953,
+"Tous les garçons et les filles": 997399.9952,
+"Ne me quitte pas": 997399.9951,
+"Et si tu n’existais pas": 997299.995,
+"Les Feuilles mortes": 997199.9949,
+"Autumn Leaves": 997199.9949,
+"La Mer": 997199.9948,
+"Boum !": 997099.9947,
+"Que je t'aime": 996999.9945,
+"Laisse tomber les filles": 996899.9943,
+"Bonnie and Clyde": 996899.9942,
+"L'Aigle noir": 996799.9941,
+"Un homme et une femme": 996699.9939,
+"Parole parole": 996699.9938,
+"Paroles paroles": 996699.9938,
+"Voilà": 996699.9937,
+"Mon amour": 996499.9936,
+"Mourir sur scène": 996499.9935,
+"J'attendrai": 996499.9934,
+"Laissez-moi danser": 996399.9933,
+"Gigi l'amoroso": 996399.9932,
+"Emmenez-moi": 996399.9931,
+"She": 996299.993,
+"Hier encore": 996299.9929,
+"Da Funk": 996199.9926,
+"Digital Love": 996199.9925,
+"Aerodynamic": 996199.9924,
+"Technologic": 996099.9923,
+"Robot Rock": 996099.9922,
+"Lose Yourself to Dance": 996099.9921,
+"Music Sounds Better with You": 995999.992,
+"Lady (Hear Me Tonight)": 995999.9919,
+"Love Generation": 995999.9918,
+"World, Hold On": 995999.9917,
+"Sexy Boy": 995899.9916,
+"Kelly Watch the Stars": 995899.9915,
+"All I Need": 995899.9914,
+"D.A.N.C.E.": 995699.9912,
+"We Are Your Friends": 995699.9911,
+"Genesis": 995599.991,
+"Midnight City": 995599.9909,
+"Lisztomania": 995599.9908,
+"1901": 995599.9907,
+"Prayer in C": 995499.9906,
+"Djadja": 995499.9904,
+"Copines": 995399.9903,
+"Pookie": 995399.9902,
+"Clandestino": 995299.9899,
+"Me Gustas Tú": 995299.9898,
+"Bongo Bong": 995299.9897,
+"Bamboléo": 995199.9896,
+"Djobi Djoba": 995199.9894,
+"Rendez-vous": 995099.9892,
+"Équinoxe, Pt. 4": 995099.9891,
+"Zoolook": 994999.989,
+"Supernature": 994999.9889,
+"Flat Beat": 994999.9888,
+"Mon Dieu": 994899.9886,
+"Pull marine": 994899.9884,
+"Requiem": 994599.9876,
+"Allez Ola Olé": 994599.9874,
+"L'oiseau et l'enfant": 994499.9872,
+"Un, deux, trois": 994499.9871,
+"Tom Pillibi": 994299.987,
+"Dors, mon amour": 994299.9869
+},
+"perinne-biisit-ulk": {
+"Waterloo": 597.6998,
+"The Final Countdown": 329.9995,
+"Money, Money, Money": 280.0993,
+"Euphoria": 239.9992,
+"Levels": 229.9988,
+"Fernando": 229.9987,
+"Fångad av en stormvind": 229.9986,
+"All That She Wants": 220.6985,
+"Sign": 220.6984,
+"It Must Have Been Love": 216.1983,
+"Joyride": 201.398,
+"Thank You for the Music": 201.3979,
+"Super Trouper": 195.1978,
+"Chiquitita": 195.1977,
+"SOS": 192.0976,
+"Knowing Me, Knowing You": 192.0975,
+"Take a Chance On Me": 179.9974,
+"Happy New Year": 177.2972,
+"Cotton-Eyed Joe": 176.797,
+"Waiting For Love": 169.9964,
+"Without You": 169.8963,
+"Sleeping In My Car": 162.2961,
+"Fading Like a Flower (Every Time You Leave)": 159.996,
+"Fading Like A Flower": 159.996,
+"Dressed For Success": 159.9959,
+"How Do You Do!": 159.0958,
+"Rock the Night": 158.9956,
+"Cherokee": 158.9955,
+"Superstitious": 157.1954,
+"Beautiful Life": 157.1952,
+"Heroes": 157.1951,
+"Dancing on My Own": 152.7948,
+"Call Your Girlfriend": 152.7947,
+"With Every Heartbeat": 152.7946,
+"Don't You Worry Child": 150.6945,
+"Save The World": 150.6944,
+"Greyhound": 150.6942,
+"Main Titles (You’ve Been Called Back to Top Gun)": 150.0941,
+"My Favourite Game": 150.0939,
+"Hate to Say I Told You So": 150.0938,
+"Tick Tick Boom": 150.0937,
+"Young Folks": 150.0936,
+"Himlen i min famn": 147.2927,
+"Popular": 141.392,
+"Undo": 141.3919,
+"Dance You Off": 139.7916,
+"Too Late for Love": 139.7915,
+"MOVE": 139.7914,
+"Unforgettable": 139.6913,
+"La Dolce Vita": 139.6912,
+"Cara Mia": 139.6911,
+"Sing Hallelujah!": 139.6909,
+"Hello Afrika": 139.6908,
+"Life": 135.7906,
+"Save Tonight": 135.7905,
+"Buffalo Stance": 135.7904,
+"Habits (Stay High)": 135.4902,
+"Stay High": 135.4901,
+"Cool Girl": 132.99,
+"Talking Body": 132.9899,
+"I Follow Rivers": 132.9898,
+"Little Bit": 132.9897,
+"Never Forget You": 130.5896,
+"Dreamer": 129.0891,
+"MORE THAN YOU KNOW": 128.589,
+"Silhouettes": 128.5888,
+"Fade Into Darkness": 128.5887,
+"Addicted To You": 128.5886,
+"Primo Victoria": 128.5885,
+"Bismarck": 128.5884,
+"Carolus Rex": 127.1883,
+"Ghost Division": 127.1882,
+"Swedish Pagans": 127.1881,
+"To Hell and Back": 125.588,
+"The Last Stand": 125.5879,
+"Ride the Sky": 125.5878,
+"Twilight of the Thunder God": 125.5877,
+"Take This Life": 123.1874,
+"Only for the Weak": 122.7873,
+"Cirice": 122.7872,
+"Square Hammer": 122.7871,
+"Mary On A Cross": 119.987,
+"Dance Macabre": 119.9869,
+"He Is": 119.9868,
+"Year Zero": 119.9867,
+"Eagle": 119.9866,
+"Does Your Mother Know": 119.9865,
+"I Have a Dream": 119.9864,
+"Ring Ring": 118.3863,
+"Honey, Honey": 118.3862,
+"I Do, I Do, I Do, I Do, I Do": 118.3861,
+"Our Last Summer": 118.1859,
+"Summer Night City": 118.1857,
+"One of Us": 117.9856,
+"Under Attack": 117.9855,
+"The Day Before You Came": 117.9854,
+"When All Is Said and Done": 117.8853,
+"The Name of the Game": 117.8852,
+"The Visitors": 117.8851,
+"I Still Have Faith In You": 116.6849,
+"Head Over Heels": 116.6848,
+"Just A Notion": 116.6847,
+"I'm a Marionette": 115.7846,
+"Hasta Mañana": 115.7845,
+"Bang-A-Boomerang": 115.7844,
+"Dom andra": 113.0839,
+"Vill Ha Dig": 113.0838,
+"Utan dina andetag": 113.0837,
+"Sverige": 111.3836,
+"Vi Sitter I Ventrilo Och Spelar DotA": 109.6833,
+"Vifta Med Händerna": 109.6832,
+"Teddybjörnen Fredriksson": 109.1823,
+"Tänd Ett Ljus": 109.1822
+},
+"uudet-kieli-ruotsi": {
+"Boten Anna": 999.9997,
+"Vi sitter i Ventrilo och spelar DotA": 749.9996,
+"Fångad av en stormvind": 499.9992,
+"Himlen i min famn": 374.9988,
+"Helan går": 333.2987,
+"Nu tändas tusen juleljus": 299.9985,
+"När det lider mot jul": 299.9984,
+"Den blomstertid nu kommer": 272.6983,
+"Modersmålets sång": 272.6982,
+"Björneborgarnas marsch": 230.7979,
+"Hej tomtegubbar": 214.2978,
+"Tre pepparkaksgubbar": 214.2977,
+"Räven raskar över isen": 199.9976,
+"(Kom så ska vi) Leva livet": 157.897,
+"Leva livet": 157.897,
+"När vi två blir en": 149.9969,
+"Tro": 142.8967,
+"Caramelldansen": 142.8966,
+"Vifta med händerna": 136.3965,
+"Bara bada bastu": 136.3964,
+"Det gör ont": 130.3963,
+"Dansa pausa": 130.3962,
+"Från och med du": 124.9961,
+"Jag vill vara din, Margareta": 115.3958,
+"I natt är jag din": 115.3957,
+"Vem é dé du vill ha": 111.0955,
+"Tomten, jag vill ha en riktig jul": 107.0954,
+"Vintersaga": 96.7949,
+"Sol, vind och vatten": 96.7948,
+"Kom igen Lena!": 93.7946,
+"Snart kommer änglarna att landa": 90.8944,
+"Visa vid vindens ängar": 88.1943,
+"Så skimrande var aldrig havet": 88.1942,
+"Lyckliga gatan": 83.294,
+"Judy min vän": 83.2938,
+"En kväll i juni": 83.2937,
+"Sjösala vals": 81.0936,
+"Calle Schewens vals": 81.0935,
+"Fritiof och Carmencita": 81.0934,
+"Blinka lilla stjärna": 78.8931,
+"Björnen sover": 76.8929,
+"Ekorrn satt i granen": 76.8928,
+"Mors lilla Olle": 76.8927,
+"Stilla natt": 73.1923,
+"O helga natt": 71.392,
+"Fjäriln vingad syns på Haga": 71.3918,
+"Ack Värmeland, du sköna": 71.3917,
+"Kristallen den fina": 69.7916,
+"Uti vår hage": 69.7915,
+"Vem kan man lita på?": 69.7914,
+"Ängeln i rummet": 68.1913,
+"Tänd ett ljus": 68.1912,
+"Hej hej Monika": 65.1906,
+"Fyra Bugg & en Coca Cola": 65.1905,
+"Höstvisa": 63.7903,
+"Barfotavisan": 63.7902,
+"Lucia": 63.7901,
+"I folkviseton": 61.1896,
+"En vänlig grönskas rika dräkt": 61.1894,
+"Tomtarnas julnatt": 59.9891,
+"Morsgrisar": 58.789,
+"Kyss mig": 58.7889,
+"Jag är en astronaut": 58.7888,
+"Hon har blommor i sitt hår": 57.6885,
+"Balladen om herr Fredrik Åkare och den söta fröken Cecilia Lind": 57.6884,
+"Så länge skutan kan gå": 56.5883,
+"Sånt är livet": 56.5882,
+"Höga berg och djupa dalar": 55.588,
+"Lille katt": 55.5879,
+"Sång till friheten": 55.5877,
+"Visa från Utanmyra": 54.4875,
+"Jag har bott vid en landsväg": 54.4874,
+"Vår bästa tid är nu": 53.5873,
+"Regntunga skyar": 53.5872,
+"Som stormen river öppet hav": 53.5871
+},
+"uudet-kieli-saksa": {
+"Stille Nacht": 999.9998,
+"Stille Nacht, heilige Nacht": 999.9998,
+"O Tannenbaum": 999.9997,
+"Hier kommt die Sonne": 749.9995,
+"Moskau": 499.9991,
+"Durch den Monsun": 428.599,
+"Dschinghis Khan": 374.9989,
+"Major Tom (Völlig losgelöst)": 333.2987,
+"Lili Marleen": 333.2986,
+"Das Model": 272.6983,
+"Ich komme": 230.7979,
+"Das Lied der Deutschen": 214.2978,
+"Pussy": 187.4974,
+"Radio": 187.4973,
+"Mutter": 176.4972,
+"Erika": 176.4971,
+"Jeanny": 157.8968,
+"Haus am See": 142.8964,
+"An die Freude": 136.3963,
+"Autobahn": 136.3962,
+"Heirate mich": 119.9958,
+"Bück dich": 119.9957,
+"Ich tu dir weh": 115.3956,
+"Mein Land": 115.3955,
+"Westerwaldlied": 107.0951,
+"Tanz mit Laibach": 93.7944,
+"Hoch auf dem gelben Wagen": 85.6938,
+"Schwarzbraun ist die Haselnuss": 85.6937,
+"Es ist ein Ros entsprungen": 83.2936,
+"Merci Chérie": 81.0933,
+"Schrei": 81.0932,
+"Hänschen klein": 78.893,
+"Kling, Glöckchen, klingelingeling": 78.8927,
+"Leise rieselt der Schnee": 76.8926,
+"Mein Hut, der hat drei Ecken": 76.8924,
+"Dicke Titten": 74.9922,
+"Über sieben Brücken mußt du gehn": 71.3915,
+"Feuer frei!": 69.7913,
+"Du riechst so gut": 69.7911,
+"Seemann": 68.1907,
+"Zeit": 66.6905,
+"Hier kommt Alex": 59.9888,
+"Eisbär": 58.7886,
+"Mein kleiner grüner Kaktus": 57.6882,
+"Der Hölle Rache kocht in meinem Herzen": 57.6881,
+"Die Forelle": 56.588,
+"Erlkönig": 56.5879,
+"Heidenröslein": 56.5878,
+"Der Lindenbaum": 56.5877,
+"Guten Abend, gut’ Nacht": 55.5875,
+"Die Moritat von Mackie Messer": 54.4872,
+"Ohne dich (schlaf ich heut Nacht nicht ein)": 52.5865,
+"Trans-Europa Express": 52.5864,
+"Die Roboter": 51.6863,
+"Ich war noch niemals in New York": 50.7859,
+"Aber bitte mit Sahne": 50.7858,
+"Ein Bett im Kornfeld": 49.9856,
+"Fiesta Mexicana": 49.9854,
+"Dickes B": 48.3848,
+"Friesenjung": 47.5844,
+"Lieblingsmensch": 46.1842,
+"80 Millionen": 45.484,
+"Baller": 45.4839,
+"Asche zu Asche": 44.7836,
+"Angst": 44.7834
+},
+"ulkom-brittibiisi": {
+"Imagine": 999599.9992,
+"Hello": 999399.9988,
+"Last Christmas": 999099.9982,
+"Stairway to Heaven": 998999.9981,
+"Smoke on the Water": 998899.998,
+"I'm Still Standing": 998699.9975,
+"Rocket Man": 998599.9974,
+"Tiny Dancer": 998599.9973,
+"Crocodile Rock": 998499.9972,
+"Skyfall": 998499.9971,
+"Never Gonna Give You Up": 998399.997,
+"Money for Nothing": 998299.9968,
+"Brothers In Arms": 998199.9967,
+"Walk Of Life": 998199.9966,
+"Roxanne": 998099.9964,
+"Another Day in Paradise": 997999.9962,
+"Sweet Dreams (Are Made of This)": 997799.996,
+"Sweet Dreams": 997799.996,
+"Total Eclipse of the Heart": 997799.9959,
+"Holding Out for a Hero": 997699.9958,
+"Feel": 997699.9957,
+"Rock DJ": 997599.9956,
+"Let Me Entertain You": 997599.9955,
+"Back for Good": 997499.9954,
+"It's a Sin": 997499.9953,
+"West End Girls": 997399.9952,
+"Go West": 997399.9951,
+"Relax": 997299.995,
+"The Power of Love": 997199.9949,
+"Smooth Operator": 997199.9948,
+"Tainted Love": 997099.9947,
+"Just Can't Get Enough": 997099.9946,
+"Personal Jesus": 996999.9945,
+"Enjoy the Silence": 996999.9944,
+"Don't You Want Me": 996899.9943,
+"Karma Chameleon": 996899.9942,
+"Do You Really Want to Hurt Me": 996799.9941,
+"Rio": 996699.994,
+"The Wild Boys": 996699.9939,
+"Ordinary World": 996699.9938,
+"A View to a Kill": 996699.9937,
+"Boys Don't Cry": 996599.9936,
+"Friday I'm In Love": 996599.9935,
+"Lovesong": 996599.9934,
+"Blue Monday": 996499.9933,
+"Love Will Tear Us Apart": 996499.9932,
+"Should I Stay or Should I Go": 996499.9931,
+"London Calling": 996399.993,
+"God Save the Queen": 996399.9929,
+"Anarchy In the U.K.": 996399.9928,
+"Creep": 996399.9927,
+"Karma Police": 996299.9926,
+"No Surprises": 996299.9925,
+"Song 2": 996299.9924,
+"Parklife": 996199.9923,
+"Girls and Boys": 996199.9922,
+"Common People": 996199.9921,
+"Bitter Sweet Symphony": 996099.992,
+"Don't Look Back in Anger": 996099.9919,
+"Champagne Supernova": 996099.9918,
+"Supersonic": 996099.9917,
+"Clocks": 995999.9916,
+"The Scientist": 995999.9915,
+"Fix You": 995999.9914,
+"Paradise": 995899.9913,
+"Something Just Like This": 995899.9911,
+"Hymn for the Weekend": 995799.991,
+"Photograph": 995799.9909,
+"Thinking Out Loud": 995799.9907,
+"Castle on the Hill": 995699.9906,
+"Bad Habits": 995699.9905,
+"Shivers": 995699.9904,
+"The A Team": 995599.9903,
+"Easy on Me": 995599.9901,
+"Rehab": 995499.99,
+"Back to Black": 995499.9899,
+"Valerie": 995499.9898,
+"You Know I'm No Good": 995499.9897,
+"Rolling Stone": 995399.9896,
+"New Rules": 995399.9895,
+"Levitating": 995399.9894,
+"Don't Start Now": 995299.9893,
+"Dance The Night": 995299.9892,
+"One Kiss": 995299.9891,
+"Houdini": 995199.989,
+"Training Season": 995199.9889,
+"As It Was": 995199.9888,
+"Watermelon Sugar": 995199.9887,
+"Sign of the Times": 995099.9886,
+"Adore You": 995099.9885,
+"What Makes You Beautiful": 995099.9884,
+"Story of My Life": 994999.9883,
+"Drag Me Down": 994999.9882,
+"Night Changes": 994999.9881,
+"Stay with Me": 994899.988,
+"I'm Not the Only One": 994899.9879,
+"Unholy": 994899.9878,
+"Someone You Loved": 994899.9877,
+"Before You Go": 994799.9876,
+"Forget Me": 994799.9875,
+"Budapest": 994799.9874,
+"Shotgun": 994699.9873,
+"You're Beautiful": 994699.9872,
+"Goodbye My Lover": 994699.9871,
+"Chelsea Dagger": 994599.9869,
+"Take Me Out": 994599.9868,
+"Do I Wanna Know?": 994599.9867,
+"I Bet You Look Good on the Dancefloor": 994499.9866,
+"Supermassive Black Hole": 994499.9865,
+"Uprising": 994499.9864,
+"Starlight": 994399.9863,
+"Time Is Running Out": 994399.9862,
+"Firestarter": 994399.9861,
+"Feel Good Inc": 994299.986,
+"Clint Eastwood": 994299.9859,
+"Rather Be": 994299.9858,
+"Symphony": 994299.9857,
+"Bleeding Love": 994199.9856,
+"Spice Up Your Life": 994199.9855,
+"2 Become 1": 994199.9854,
+"Stop": 994099.9853,
+"Viva Forever": 994099.9852,
+"Dog Days Are Over": 994099.9851,
+"Running Up That Hill": 993999.985,
+"Wuthering Heights": 993999.9849,
+"Babooshka": 993999.9848,
+"Another Love": 993999.9847,
+"Escapism": 993899.9846,
+"Messy": 993899.9845
+},
+"ulkom-usa-biisi": {
+"...Baby One More Time": 999099.9982,
+"Enter Sandman": 998899.9979,
+"Livin' On a Prayer": 998799.9978,
+"I Want It That Way": 998799.9977,
+"Girls Just Want to Have Fun": 998699.9976,
+"It's My Life": 998699.9975,
+"You Give Love a Bad Name": 998599.9974,
+"Paradise City": 998599.9973,
+"Welcome to the Jungle": 998499.9972,
+"November Rain": 998499.9971,
+"Knockin' on Heaven's Door": 998399.997,
+"Blowin' in the Wind": 998299.9969,
+"Like a Rolling Stone": 998299.9968,
+"The Sound of Silence": 998199.9967,
+"Bridge Over Troubled Water": 998199.9966,
+"Mrs. Robinson": 998099.9965,
+"Sweet Home Alabama": 998099.9964,
+"Take Me Home, Country Roads": 997999.9963,
+"Ring of Fire": 997999.9962,
+"9 to 5": 997699.996,
+"Hurt": 997699.9959,
+"Eye of the Tiger": 997599.9958,
+"Don't Stop Believin'": 997599.9957,
+"Africa": 997499.9956,
+"Hold the Line": 997499.9955,
+"The Star-Spangled Banner": 997399.9954,
+"Let It Go": 997399.9953,
+"White Christmas": 997299.9952,
+"All I Want for Christmas Is You": 997299.9951,
+"Jingle Bells": 997199.995,
+"Material Girl": 997099.9949,
+"Firework": 996999.9947,
+"Roar": 996999.9946,
+"I Kissed a Girl": 996899.9945,
+"California Gurls": 996899.9944,
+"Hot n Cold": 996799.9943,
+"Dark Horse": 996799.9942,
+"Party in the U.S.A.": 996699.9941,
+"Flowers": 996599.994,
+"Wrecking Ball": 996599.9939,
+"bad guy": 996599.9938,
+"BIRDS OF A FEATHER": 996599.9937,
+"Espresso": 996499.9936,
+"Please Please Please": 996499.9935,
+"Good Luck, Babe!": 996499.9934,
+"Pink Pony Club": 996399.9933,
+"Beautiful Things": 996399.9932,
+"Lose Control": 996399.9931,
+"Apt.": 996299.993,
+"Just the Way You Are": 996299.9929,
+"Grenade": 996299.9928,
+"Locked Out of Heaven": 996299.9927,
+"Cruel Summer": 996199.9926,
+"I Gotta Feeling": 996199.9924,
+"Where Is the Love?": 996099.9923,
+"Tik Tok": 996099.9922,
+"Crazy in Love": 996099.9921,
+"If I Were a Boy": 995999.992,
+"No One": 995999.9919,
+"Girl On Fire": 995999.9918,
+"Fallin'": 995999.9917,
+"Empire State of Mind": 995899.9916,
+"Gold Digger": 995899.9915,
+"Stronger": 995899.9914,
+"Heartless": 995799.9913,
+"In da Club": 995799.9912,
+"Gangsta's Paradise": 995799.9911,
+"Still D.R.E.": 995699.991,
+"California Love": 995699.9909,
+"Without Me": 995699.9908,
+"The Real Slim Shady": 995699.9907,
+"Rap God": 995599.9906,
+"Ice Ice Baby": 995599.9905,
+"U Can't Touch This": 995599.9904,
+"Hey Ya!": 995499.9903,
+"Old Town Road": 995499.9902,
+"Thrift Shop": 995499.9901,
+"Sicko Mode": 995499.99,
+"HUMBLE.": 995499.9899,
+"Not Like Us": 995499.9898,
+"In the End": 995499.9897,
+"Numb": 995399.9896,
+"Boulevard of Broken Dreams": 995399.9895,
+"American Idiot": 995399.9894,
+"Basket Case": 995299.9893,
+"Wake Me Up When September Ends": 995299.9892,
+"All The Small Things": 995299.9891,
+"Californication": 995199.989,
+"Under the Bridge": 995199.9889,
+"Can't Stop": 995199.9888,
+"Scar Tissue": 995199.9887,
+"Otherside": 995099.9886,
+"Snow (Hey Oh)": 995099.9885,
+"Seven Nation Army": 995099.9884,
+"Everlong": 994999.9883,
+"Best of You": 994999.9882,
+"The Pretender": 994999.9881,
+"Radioactive": 994899.988,
+"Believer": 994899.9879,
+"Demons": 994899.9878,
+"Thunder": 994899.9877,
+"Counting Stars": 994799.9876,
+"Ride": 994799.9875,
+"Stressed Out": 994799.9874,
+"Heathens": 994699.9873,
+"Chop Suey!": 994699.9872,
+"Toxicity": 994699.9871,
+"Bring Me To Life": 994599.987,
+"My Immortal": 994599.9869,
+"The Unforgiven": 994599.9867,
+"I Was Made for Lovin' You": 994499.9866,
+"Rock And Roll All Nite": 994499.9865,
+"Poison": 994499.9864,
+"School's Out": 994399.9863,
+"I Love Rock 'n' Roll": 994399.9862,
+"Y.M.C.A.": 994399.9861,
+"I Will Survive": 994299.986,
+"September": 994299.9859,
+"Le Freak": 994299.9858,
+"Funkytown": 994299.9857,
+"We Are Family": 994199.9856,
+"Hot Stuff": 994199.9854,
+"I Just Called To Say I Love You": 994099.9852,
+"Isn't She Lovely": 994099.9851,
+"Hello": 993999.985,
+"All Night Long (All Night)": 993999.9849,
+"Kiss": 993999.9848,
+"When Doves Cry": 993999.9847,
+"Time After Time": 993899.9846,
+"True Colors": 993899.9845,
+"The Best": 993899.9844,
+"What's Love Got to Do with It": 993799.9843,
+"Proud Mary": 993799.9842,
+"Have You Ever Seen The Rain": 993799.9841,
+"Bad Moon Rising": 993699.984,
+"Fortunate Son": 993699.9839,
+"Surfin' U.S.A.": 993699.9838,
+"Good Vibrations": 993699.9837,
+"California Dreamin'": 993599.9836,
+"San Francisco": 993599.9835,
+"Hit the Road Jack": 993599.9834,
+"Stand by Me": 993499.9833,
+"I Got You (I Feel Good)": 993499.9831,
+"Johnny B. Goode": 993399.983,
+"Tutti Frutti": 993399.9829,
+"Rock Around the Clock": 993399.9828,
+"Great Balls of Fire": 993399.9827,
+"Blue Suede Shoes": 993299.9826,
+"Suspicious Minds": 993199.9823,
+"In the Ghetto": 993199.9822,
+"Oh, Pretty Woman": 993199.9821,
+"Fly Me to the Moon": 993099.982,
+"New York, New York": 993099.9819,
+"Strangers In the Night": 993099.9818,
+"These Boots Are Made for Walkin'": 993099.9817,
+"Sweet Caroline": 992999.9816,
+"Piano Man": 992999.9815,
+"Uptown Girl": 992999.9814,
+"Summertime": 992899.9813,
+"Losing My Religion": 992899.9812,
+"Everybody Hurts": 992899.9811
+},
+"ulkom-rapbiisi": {
+"Rap God": 999699.9993,
+"Not Afraid": 999599.9991,
+"My Name Is": 999499.999,
+"Houdini": 999399.9989,
+"'Till I Collapse": 999399.9988,
+"Godzilla": 999299.9987,
+"Superman": 999299.9986,
+"The Next Episode": 999199.9984,
+"changes": 999099.9982,
+"P.I.M.P.": 998899.998,
+"21 Questions": 998899.9979,
+"Just a Lil Bit": 998799.9978,
+"Not Like Us": 998599.9974,
+"goosebumps": 998499.9972,
+"FE!N": 998499.9971,
+"Fein": 998499.9971,
+"Highest in the Room": 998399.997,
+"Heartless": 998199.9967,
+"Power": 998199.9966,
+"Black Skinhead": 998099.9965,
+"All of the Lights": 998099.9964,
+"Can't Tell Me Nothing": 997999.9963,
+"Flashing Lights": 997999.9962,
+"Runaway": 997899.9961,
+"Famous": 997799.996,
+"Industry Baby": 997599.9956,
+"Montero (Call Me by Your Name)": 997599.9955,
+"99 Problems": 997399.9951,
+"Hard Knock Life (Ghetto Anthem)": 997299.995,
+"Hard Knock Life": 997299.995,
+"Big Pimpin'": 997199.9949,
+"Circles": 996999.9945,
+"Congratulations": 996999.9944,
+"Sunflower": 996899.9943,
+"Lucid Dreams": 996899.9942,
+"SAD!": 996799.9941,
+"Moonlight": 996699.994,
+"Look At Me!": 996699.9939,
+"Drop It Like It's Hot": 996699.9938,
+"Gin And Juice": 996699.9937,
+"Young, Wild & Free": 996599.9936,
+"See You Again": 996599.9935,
+"Black and Yellow": 996599.9934,
+"Insane in the Brain": 996499.9932,
+"Hits from the Bong": 996499.9931,
+"It's Like That": 996399.9929,
+"It's Tricky": 996399.9928,
+"The Message": 996299.9926,
+"Fight the Power": 996299.9925,
+"Express Yourself": 996299.9924,
+"Straight Outta Compton": 996199.9923,
+"Fuck tha Police": 996199.9922,
+"Juicy": 996199.9921,
+"Hypnotize": 995899.992,
+"Big Poppa": 995899.9919,
+"Mo Money Mo Problems": 995899.9918,
+"I'll Be Missing You": 995899.9917,
+"Hit 'Em Up": 995599.9916,
+"Dear Mama": 995599.9915,
+"Ambitionz Az A Ridah": 995599.9914,
+"N.Y. State of Mind": 995499.9913,
+"C.R.E.A.M.": 995499.9912,
+"Shook Ones": 995499.9911,
+"Intergalactic": 995499.991,
+"Sabotage": 995499.9909,
+"No Sleep till Brooklyn": 995499.9907,
+"Starships": 995299.9905,
+"Anaconda": 995299.9904,
+"Bodak Yellow": 995199.9903,
+"I Like It": 995199.9902,
+"WAP": 995199.9901,
+"Up": 995099.99,
+"Say So": 995099.9899,
+"Savage": 995099.9898,
+"Paint The Town Red": 995099.9897,
+"Get Ur Freak On": 994999.9896,
+"Work It": 994999.9895,
+"Right Round": 994899.9892,
+"Good Feeling": 994899.9891,
+"Yeah!": 994799.989,
+"Temperature": 994799.9889,
+"Get Low": 994799.9888,
+"Lean Back": 994799.9887,
+"Hot in Herre": 994499.9886,
+"Dilemma": 994499.9885,
+"Ride wit Me": 994499.9884,
+"Country Grammar (Hot Shit)": 994399.9883,
+"Kiss Kiss": 994399.9882,
+"Lollipop": 994399.9881,
+"A Milli": 994299.988,
+"Love Me": 994299.9879,
+"Bad and Boujee": 994299.9878,
+"Mask Off": 994299.9877,
+"Life Is Good": 994099.9876,
+"Laugh Now Cry Later": 994099.9875,
+"In My Feelings": 994099.9874,
+"Nice for What": 993999.9873,
+"Started from the Bottom": 993999.9872,
+"XO Tour Llif3": 993899.987,
+"Drip Too Hard": 993899.9869,
+"The Box": 993899.9868,
+"Roxanne": 993899.9867,
+"Panda": 993799.9865,
+"Black Beatles": 993799.9864,
+"Gucci Gang": 993599.9863,
+"Gummo": 993599.9862,
+"Money Trees": 993599.9861,
+"Swimming Pools (Drank)": 993399.986,
+"Alright": 993399.9859,
+"DNA.": 993399.9858,
+"m.A.A.d city": 993399.9857,
+"Bitch, Don’t Kill My Vibe": 993299.9856,
+"luther": 993299.9855,
+"tv off": 993299.9854,
+"squabble up": 993199.9853,
+"All The Stars": 993199.9852,
+"N95": 993199.9851,
+"No Role Modelz": 992699.985,
+"Middle Child": 992699.9849,
+"Rich Flex": 992699.9848,
+"Jimmy Cooks": 992699.9847,
+"First Class": 992499.9846,
+"Lovin on Me": 992499.9845,
+"Airplanes": 992299.9842,
+"Nothin' on You": 992299.9841,
+"Whatcha Say": 992199.984,
+"Turn Down for What": 992199.9839,
+"This Is America": 992199.9838,
+"Clint Eastwood": 992099.9836,
+"Gettin' Jiggy wit It": 992099.9834,
+"Miami": 991999.9833,
+"Men in Black": 991999.9832,
+"Wild Wild West": 991999.9831,
+"Regulate": 991699.983,
+"It Was a Good Day": 991699.9829,
+"Nuthin' But A \"G\" Thang": 991699.9828,
+"Forgot About Dre": 991699.9827,
+"Kill You": 991499.9826,
+"Like Toy Soldiers": 991299.9823,
+"Just Lose It": 991299.9822,
+"Ass Like That": 991299.9821,
+"Venom": 991199.982,
+"Killshot": 991199.9819,
+"Bonita Applebum": 991099.9816,
+"Can I Kick It?": 991099.9815,
+"Me, Myself & I": 990999.9813,
+"Shoop": 990999.9812,
+"Push It": 990999.9811,
+"Baby Got Back": 990899.981,
+"Informer": 990899.9808,
+"Astronaut": 990799.9805,
+"Shake Ya Tailfeather": 990699.9803
+},
+"ulkom-metallibiisi": {
+"Paranoid": 999899.9997,
+"Iron Man": 999799.9996,
+"Ace of Spades": 999599.9991,
+"Sonne": 999399.9989,
+"Breaking the Law": 999399.9988,
+"Painkiller": 999299.9987,
+"Holy Diver": 999299.9986,
+"Sad but True": 999099.9983,
+"For Whom the Bell Tolls": 998999.9981,
+"Fade to Black": 998999.998,
+"Seek & Destroy": 998999.9979,
+"The Unforgiven": 998899.9978,
+"Whiskey in the Jar": 998899.9977,
+"Black Sabbath": 998699.9974,
+"Children of the Grave": 998699.9973,
+"Raining Blood": 998599.9972,
+"Angel of Death": 998599.9971,
+"Hallowed Be Thy Name": 998499.997,
+"2 Minutes to Midnight": 998399.9969,
+"Aces High": 998399.9968,
+"Wasted Years": 998299.9967,
+"Can I Play with Madness": 998299.9966,
+"Symphony of Destruction": 998199.9965,
+"Peace Sells": 998199.9964,
+"Hangar 18": 998099.9963,
+"Holy Wars...The Punishment Due": 998099.9962,
+"Holy Wars": 998099.9962,
+"Cowboys from Hell": 997999.9961,
+"Walk": 997899.996,
+"Cemetery Gates": 997899.9959,
+"Fucking Hostile": 997799.9958,
+"Psychosocial": 997699.9956,
+"Wait and Bleed": 997699.9955,
+"Before I Forget": 997499.9954,
+"(Sic)": 997499.9953,
+"People = Shit": 997399.9952,
+"Freak on a Leash": 997399.9951,
+"Blind": 997299.995,
+"My Immortal": 997199.9948,
+"Going Under": 997099.9947,
+"Down with the Sickness": 996899.9943,
+"Indestructible": 996899.9942,
+"Killing in the Name": 996799.9941,
+"Rollin' (Air Raid Vehicle)": 996799.994,
+"Rollin'": 996799.994,
+"Break Stuff": 996799.9939,
+"Nookie": 996799.9938,
+"My Way": 996799.9937,
+"Last Resort": 996699.9936,
+"B.Y.O.B.": 996699.9935,
+"Aerials": 996699.9934,
+"Lonely Day": 996599.9933,
+"Sugar": 996599.9932,
+"Hail to the King": 996599.9931,
+"Nightmare": 996499.993,
+"Bat Country": 996499.9929,
+"Afterlife": 996499.9928,
+"So Far Away": 996499.9927,
+"In Waves": 996399.9926,
+"Tears Don't Fall": 996399.9925,
+"Primo Victoria": 996399.9924,
+"Bismarck": 996299.9923,
+"Ghost Division": 996299.9922,
+"Carolus Rex": 996299.9921,
+"To Hell and Back": 996199.992,
+"Swedish Pagans": 996199.9919,
+"Twilight of the Thunder God": 996199.9918,
+"Square Hammer": 996099.9915,
+"Cirice": 996099.9914,
+"Mary on a Cross": 995999.9913,
+"Dance Macabre": 995999.9912,
+"Through the Fire and Flames": 995999.9911,
+"I Want Out": 995899.991,
+"Eagle Fly Free": 995899.9909,
+"Future World": 995899.9908,
+"Balls to the Wall": 995899.9907,
+"Fast as a Shark": 995799.9906,
+"Living After Midnight": 995799.9905,
+"You've Got Another Thing Comin'": 995799.9904,
+"Electric Eye": 995699.9903,
+"The Hellion": 995699.9902,
+"Mr. Crowley": 995699.9901,
+"Bark at the Moon": 995599.99,
+"No More Tears": 995599.9899,
+"Mama, I'm Coming Home": 995599.9898,
+"N.I.B.": 995599.9897,
+"Heaven and Hell": 995499.9896,
+"Neon Knights": 995499.9895,
+"Rainbow in the Dark": 995499.9894,
+"Overkill": 995399.9893,
+"Killed by Death": 995399.9892,
+"Bomber": 995399.9891,
+"Motörhead": 995299.989,
+"Mein Teil": 995199.9885,
+"Ohne dich": 995199.9884,
+"Feuer frei!": 995099.9883,
+"Links 2 3 4": 995099.9882,
+"Mein Herz brennt": 995099.9881,
+"Battery": 994899.9879,
+"Welcome Home (Sanitarium)": 994899.9877,
+"The Call of Ktulu": 994699.9876,
+"Orion": 994699.9875,
+"Blackened": 994699.9874,
+"...And Justice for All": 994599.9873,
+"Wherever I May Roam": 994599.9872,
+"Hero of the Day": 994499.9868,
+"Turn the Page": 994399.9866,
+"Moth into Flame": 994299.9863,
+"Hardwired": 994299.9862,
+"Atlas, Rise!": 994299.9861,
+"Lux Æterna": 994199.986,
+"72 Seasons": 994199.9859,
+"The Four Horsemen": 994199.9857,
+"Am I Evil?": 994099.9855,
+"Countess Bathory": 994099.9854,
+"Mother North": 993999.9853,
+"Freezing Moon": 993999.9852,
+"Roots Bloody Roots": 993799.985,
+"Territory": 993799.9848,
+"South of Heaven": 993799.9847,
+"Seasons In the Abyss": 993699.9846,
+"Disciple": 993699.9845,
+"Madhouse": 993699.9844,
+"Schism": 993599.9842,
+"Lateralus": 993599.9841,
+"Sober": 993499.984,
+"Forty Six & 2": 993499.9839,
+"Stinkfist": 993499.9838,
+"Pull Me Under": 993499.9837,
+"Warriors of the World United": 993399.9836,
+"Kings Of Metal": 993399.9835,
+"Hail And Kill": 993399.9834,
+"Heart of Steel": 993299.9833,
+"Highway to Hell": 992999.9826
+},
+"ulkom-punkbiisi": {
+"I Wanna Be Sedated": 999399.9988,
+"Sheena Is a Punk Rocker": 999299.9987,
+"Holiday in Cambodia": 999199.9983,
+"Pretty Vacant": 999199.9982,
+"21 Guns": 998999.9979,
+"When I Come Around": 998899.9978,
+"Good Riddance (Time of Your Life)": 998899.9977,
+"Welcome to Paradise": 998799.9976,
+"Longview": 998799.9975,
+"She": 998699.9974,
+"Minority": 998699.9973,
+"Rock the Casbah": 998599.9972,
+"Teenage Kicks": 998599.9971,
+"Ever Fallen in Love": 998499.997,
+"California Über Alles": 998399.9969,
+"Kill the Poor": 998399.9968,
+"Too Drunk to Fuck": 998299.9967,
+"Nazi Punks Fuck Off": 998299.9966,
+"Rockaway Beach": 998199.9965,
+"Pet Sematary": 998199.9964,
+"Do You Remember Rock 'N' Roll Radio?": 998099.9963,
+"Judy Is a Punk": 998099.9962,
+"Beat On the Brat": 997999.9961,
+"Poison Heart": 997899.996,
+"White Riot": 997899.9959,
+"I Fought the Law": 997799.9958,
+"Train In Vain": 997799.9957,
+"Police & Thieves": 997699.9956,
+"Police On My Back": 997699.9955,
+"Bodies": 997499.9954,
+"Holidays In the Sun": 997499.9953,
+"My Way": 997399.9952,
+"Submission": 997399.9951,
+"New Rose": 997299.995,
+"Smash It Up": 996899.9949,
+"Neat Neat Neat": 996899.9948,
+"If the Kids Are United": 996799.9947,
+"Hurry Up Harry": 996799.9946,
+"Lust for Life": 996099.9939,
+"The Passenger": 996099.9938,
+"Search and Destroy": 996099.9937,
+"I Wanna Be Your Dog": 995899.9936,
+"Rebel Yell": 995899.9935,
+"White Wedding": 995899.9934,
+"Dancing with Myself": 995799.9933,
+"Come Out and Play (Keep 'Em Separated)": 995799.9932,
+"Come Out and Play": 995799.9932,
+"Why Don't You Get a Job?": 995799.9931,
+"Original Prankster": 995599.993,
+"You're Gonna Go Far, Kid": 995599.9929,
+"Gone Away": 995599.9928,
+"Want You Bad": 995599.9927,
+"Hit That": 995299.9926,
+"First Date": 995299.9925,
+"I Miss You": 995299.9924,
+"The Rock Show": 995199.9923,
+"Dammit": 995199.9922,
+"Adam's Song": 995199.9921,
+"Stay Together for the Kids": 994999.992,
+"I'm Not Okay (I Promise)": 994899.9915,
+"Teenagers": 994899.9914,
+"Helena": 994599.9913,
+"Famous Last Words": 994599.9912,
+"Sugar, We're Goin Down": 994599.9911,
+"Dance Dance": 994499.991,
+"Thnks fr th Mmrs": 994499.9909,
+"I'm Just a Kid": 994499.9908,
+"Welcome to My Life": 994499.9907,
+"Pieces": 994399.9904,
+"Ruby Soho": 993999.99,
+"Time Bomb": 993999.9899,
+"Fall Back Down": 993999.9898,
+"Straight Edge": 993899.9894,
+"Linoleum": 993799.9892,
+"Don't Call Me White": 993799.9891,
+"American Jesus": 993699.989,
+"Infected": 993699.9889,
+"Sorrow": 993699.9888,
+"Punk Rock Song": 993699.9887,
+"21st Century (Digital Boy)": 992199.9886,
+"Swing Life Away": 992199.9885,
+"Savior": 992199.9884,
+"Prayer of the Refugee": 991299.9883,
+"I'm Shipping Up to Boston": 991299.9882,
+"Rose Tattoo": 991299.9881,
+"Start Wearing Purple": 991199.9877,
+"Kick Out the Jams": 991099.9874,
+"Personality Crisis": 990999.9873,
+"Die, Die My Darling": 990899.9869,
+"Bro Hymn": 990899.9867,
+"Fuck Authority": 990799.9866,
+"The Anthem": 990799.9865,
+"Lifestyles of the Rich and Famous": 990799.9864,
+"The Middle": 990699.9863,
+"All Star": 990699.9862,
+"Hier kommt Alex": 990599.986,
+"Stacy's Mom": 990599.9859,
+"Bad Reputation": 990499.9856,
+"I Love Rock 'n' Roll": 990499.9855,
+"Cherry Bomb": 990499.9854,
+"One Way or Another": 990399.9851,
+"Hanging on the Telephone": 990299.985
+},
+"ulkom-kantribiisi": {
+"Country Roads": 1000000.0,
+"Folsom Prison Blues": 999599.9992,
+"Lucille": 999499.999,
+"Coward of the County": 999399.9989,
+"Rhinestone Cowboy": 999399.9988,
+"Always On My Mind": 999299.9987,
+"On the Road Again": 999299.9986,
+"Islands In the Stream": 999199.9984,
+"Jambalaya (On the Bayou)": 999099.9982,
+"Jambalaya": 999099.9982,
+"Tennessee Waltz": 998899.998,
+"Sixteen Tons": 998699.9975,
+"King of the Road": 998599.9974,
+"Your Cheatin' Heart": 998599.9973,
+"Hey, Good Lookin'": 998499.9972,
+"I'm So Lonesome I Could Cry": 998499.9971,
+"Crazy": 998399.997,
+"Stand by Your Man": 998299.9969,
+"D-I-V-O-R-C-E": 998299.9968,
+"Coal Miner's Daughter": 998199.9967,
+"Harper Valley PTA": 998199.9966,
+"Rose Garden": 998099.9965,
+"Annie's Song": 998099.9964,
+"Leaving on a Jet Plane": 997999.9963,
+"Sunshine on My Shoulders": 997999.9962,
+"Rocky Mountain High": 997899.9961,
+"Thank God I'm a Country Boy": 997699.996,
+"That Don't Impress Me Much": 997599.9958,
+"From This Moment On": 997599.9957,
+"Any Man Of Mine": 997499.9956,
+"Ruby Don't Take Your Love to Town": 997499.9955,
+"She Believes In Me": 997099.9954,
+"Lady": 997099.9953,
+"El Paso": 996899.995,
+"Big Iron": 996699.9949,
+"(Ghost) Riders In the Sky": 996699.9948,
+"A Boy Named Sue": 996599.9947,
+"Jackson": 996599.9946,
+"Man in Black": 996299.9945,
+"The Man Comes Around": 996299.9944,
+"Sunday Mornin' Comin' Down": 996199.9943,
+"Sunday Morning Coming Down": 996199.9943,
+"Me and Bobby McGee": 996199.9942,
+"Help Me Make It Through the Night": 996099.9941,
+"For the Good Times": 995999.994,
+"Mammas Don't Let Your Babies Grow Up to Be Cowboys": 995999.9939,
+"Luckenbach, Texas (Back to the Basics of Love)": 995999.9938,
+"Good Hearted Woman": 995999.9937,
+"Highwayman": 995899.9936,
+"Blue Eyes Crying In the Rain": 995899.9935,
+"Pancho and Lefty": 995899.9934,
+"Okie from Muskogee": 995799.9933,
+"Mama Tried": 995799.9932,
+"He Stopped Loving Her Today": 995799.9931,
+"Act Naturally": 995599.993,
+"Wichita Lineman": 995599.9929,
+"Gentle on My Mind": 995599.9928,
+"Galveston": 995599.9927,
+"By the Time I Get to Phoenix": 995499.9926,
+"The Thunder Rolls": 995399.9923,
+"Jesus, Take the Wheel": 995299.9919,
+"Cowboy Take Me Away": 995299.9918,
+"Goodbye Earl": 995299.9917,
+"Not Ready to Make Nice": 995099.9916,
+"Travelin' Soldier": 995099.9915,
+"Landslide": 995099.9914,
+"Chattahoochee": 994899.9913,
+"It's Five O'Clock Somewhere": 994899.9912,
+"Cruise": 994899.9911,
+"Body Like a Back Road": 994699.991,
+"Beautiful Crazy": 994699.9908,
+"I Had Some Help": 994399.9906,
+"Wasted on You": 994399.9905,
+"Something in the Orange": 994399.9904,
+"I Remember Everything": 994299.9903,
+"Austin": 994299.9902,
+"Try That in a Small Town": 994299.9901,
+"Whiskey Glasses": 994199.99,
+"Girl Crush": 994199.9899,
+"The House That Built Me": 994199.9898,
+"Merry Go 'Round": 994199.9897,
+"Follow Your Arrow": 993999.9896,
+"Space Cowboy": 993999.9895,
+"Amazed": 993599.9885,
+"How Do I Live": 993399.9883,
+"I Swear": 993399.9882,
+"Live Like You Were Dying": 993399.9881,
+"Humble and Kind": 993199.988,
+"This Kiss": 993199.9878,
+"Kiss an Angel Good Mornin'": 993199.9877,
+"The Devil Went Down to Georgia": 993099.9876,
+"Take It Easy": 993099.9875,
+"Dueling Banjos": 993099.9874,
+"Foggy Mountain Breakdown": 992899.9873,
+"Will the Circle Be Unbroken?": 992899.9872,
+"I Saw the Light": 992899.9871,
+"You Are My Sunshine": 992799.987,
+"Coat of Many Colors": 992799.9868,
+"Love Is Like a Butterfly": 992799.9867,
+"Here You Come Again": 992699.9866,
+"Walkin' After Midnight": 992699.9865,
+"I Fall to Pieces": 992699.9864,
+"Wayfaring Stranger": 992599.9863,
+"Cowboy Casanova": 992599.9861,
+"Wildwood Flower": 991399.9858,
+"(I Heard That) Lonesome Whistle": 991099.9856,
+"Hello Darlin'": 991099.9855,
+"The Most Beautiful Girl": 990999.9853,
+"Queen of Hearts": 990999.9851,
+"Desperado": 990899.985
+},
+"ulkom-hardrockbiisi": {
+"Welcome to the Jungle": 999599.9991,
+"November Rain": 999499.999,
+"T.N.T.": 999399.9988,
+"Rock And Roll All Nite": 999199.9984,
+"Jump": 999099.9983,
+"Here I Go Again": 999099.9982,
+"You Give Love a Bad Name": 998999.9981,
+"It's My Life": 998899.998,
+"Always": 998899.9979,
+"Bad Medicine": 998799.9978,
+"Wanted Dead or Alive": 998799.9977,
+"Black Night": 998699.9976,
+"Highway Star": 998699.9975,
+"Child in Time": 998599.9974,
+"Iron Man": 998499.9972,
+"Poison": 998499.9971,
+"I Don't Want to Miss a Thing": 998299.9968,
+"Walk This Way": 998199.9967,
+"Crazy": 998199.9966,
+"Cryin'": 998099.9965,
+"Janie's Got a Gun": 998099.9964,
+"Love in an Elevator": 997999.9963,
+"Hells Bells": 997799.996,
+"Dirty Deeds Done Dirt Cheap": 997699.9958,
+"Let There Be Rock": 997699.9957,
+"Whole Lotta Rosie": 997599.9956,
+"It's a Long Way to the Top (If You Wanna Rock 'N' Roll)": 997599.9955,
+"For Those About to Rock (We Salute You)": 997499.9954,
+"Shoot to Thrill": 997499.9953,
+"Love Gun": 997399.9951,
+"God Gave Rock 'N' Roll to You II": 997299.995,
+"Lick It Up": 997199.9949,
+"Heaven's On Fire": 997199.9948,
+"Beth": 997099.9947,
+"Shout It Out Loud": 997099.9946,
+"Strutter": 996999.9945,
+"Carrie": 996999.9944,
+"Rock the Night": 996899.9943,
+"Superstitious": 996899.9942,
+"Cherokee": 996799.9941,
+"Don't Cry": 996699.994,
+"Patience": 996699.9939,
+"Knockin' On Heaven's Door": 996699.9938,
+"Nightrain": 996699.9937,
+"You Could Be Mine": 996599.9936,
+"Civil War": 996599.9935,
+"Live And Let Die": 996599.9934,
+"Estranged": 996499.9933,
+"Eye of the Tiger": 996499.9932,
+"Don't Stop Believin'": 996499.9931,
+"Separate Ways (Worlds Apart)": 996399.993,
+"Separate Ways": 996399.993,
+"Cum on Feel the Noize": 996399.9929,
+"We're Not Gonna Take It": 996399.9928,
+"I Wanna Rock": 996399.9927,
+"Pour Some Sugar On Me": 996299.9926,
+"Hysteria": 996299.9925,
+"Photograph": 996299.9924,
+"Love Bites": 996199.9923,
+"Animal": 996199.9922,
+"Is This Love": 996199.9921,
+"Still Of The Night": 996099.992,
+"Fool For Your Loving": 996099.9919,
+"The Boys Are Back in Town": 996099.9918,
+"Jailbreak": 996099.9917,
+"Panama": 995899.9913,
+"Runnin' with the Devil": 995899.9912,
+"Ain't Talkin' 'Bout Love": 995899.9911,
+"Eruption": 995799.991,
+"Hot for Teacher": 995799.9909,
+"Why Can't This Be Love": 995799.9908,
+"Black Dog": 995799.9907,
+"Immigrant Song": 995699.9906,
+"Kashmir": 995699.9905,
+"Rock and Roll": 995699.9904,
+"Heartbreaker": 995599.9903,
+"Ramble On": 995599.9902,
+"Dazed and Confused": 995599.9901,
+"Girls Girls Girls": 995499.99,
+"Kickstart My Heart": 995499.9899,
+"Dr. Feelgood": 995499.9898,
+"Home Sweet Home": 995499.9897,
+"Shout at the Devil": 995399.9896,
+"Every Rose Has Its Thorn": 995399.9895,
+"Nothin' But a Good Time": 995399.9894,
+"Cherry Pie": 995299.9893,
+"Round And Round": 995299.9892,
+"18 and Life": 995299.9891,
+"I Remember You": 995199.989,
+"Youth Gone Wild": 995199.9889,
+"More Than Words": 995199.9888,
+"Holy Diver": 995199.9887,
+"Rainbow in the Dark": 995099.9886,
+"Since You Been Gone": 995099.9885,
+"Long Live Rock N Roll": 995099.9884,
+"Stargazer": 994999.9883,
+"Man on the Silver Mountain": 994999.9882,
+"Lady in Black": 994999.9881,
+"Easy Livin'": 994899.988,
+"Gypsy": 994899.9879,
+"July Morning": 994899.9878,
+"Tie Your Mother Down": 994799.9876,
+"Stone Cold Crazy": 994799.9875,
+"Hammer to Fall": 994699.9873,
+"One Vision": 994699.9872,
+"Purple Haze": 994699.9871,
+"Sunshine of Your Love": 994499.987,
+"(Don't Fear) The Reaper": 994499.9869,
+"Godzilla": 994499.9868,
+"Barracuda": 994499.9867,
+"Crazy on You": 994399.9866,
+"Alone": 994399.9865,
+"Slow Ride": 994399.9864,
+"Cat Scratch Fever": 994299.9862,
+"All Right Now": 994299.9861,
+"Can't Get Enough": 994199.986,
+"Feel Like Makin' Love": 994199.9859,
+"Mississippi Queen": 994199.9858,
+"More Than a Feeling": 994199.9857,
+"I Love Rock 'n' Roll": 994099.9856,
+"I Hate Myself for Loving You": 994099.9855,
+"Cherry Bomb": 994099.9854,
+"Perfect Strangers": 993999.9853,
+"Burn": 993999.9852,
+"Speed King": 993999.9851,
+"Woman from Tokyo": 993899.985,
+"Strange Kind of Woman": 993899.9849,
+"Fireball": 993899.9848,
+"Hush": 993899.9847,
+"Soldier of Fortune": 993699.9846,
+"Mistreated": 993699.9845,
+"Big City Nights": 993699.9844,
+"No One Like You": 993499.9843,
+"Send Me an Angel": 993499.9842,
+"Balls to the Wall": 993499.9841,
+"Slither": 993399.984,
+"Fall to Pieces": 993399.9839,
+"Interstate Love Song": 993399.9838,
+"Plush": 993399.9837,
+"Man in the Box": 993299.9836,
+"Black Hole Sun": 993299.9835,
+"Spoonman": 993299.9834,
+"Burn It to the Ground": 993099.9828,
+"Animals": 993099.9827,
+"Second Chance": 992899.9825,
+"Monkey Wrench": 992899.9824,
+"Everlong": 992799.9823,
+"Best of You": 992799.9822,
+"The Pretender": 992799.9821,
+"Stiff Upper Lip": 992699.982,
+"Big Gun": 992699.9819,
+"Moneytalks": 992699.9818,
+"Who Made Who": 992699.9817,
+"Rock or Bust": 992599.9816,
+"No More Tears": 992599.9815,
+"Mama, I'm Coming Home": 992599.9814,
+"I Believe in a Thing Called Love": 992399.9812,
+"Highway Tune": 992399.9811,
+"Woman": 992299.981,
+"I'm Eighteen": 992299.9809,
+"No More Mr. Nice Guy": 992299.9808,
+"Feed My Frankenstein": 992299.9807,
+"Hey Stoopid": 991999.9806,
+"Bed of Nails": 991999.9805,
+"Keep the Faith": 991899.9803,
+"Runaway": 991899.9802,
+"Have a Nice Day": 991899.9801,
+"Blaze of Glory": 991799.98,
+"Bed of Roses": 991799.9799,
+"These Days": 991799.9798
+},
+"ulkom-soulbiisi": {
+"I Feel Good": 999999.9999,
+"When a Man Loves a Woman": 999699.9994,
+"Back to Black": 999599.9991,
+"Georgia On My Mind": 999499.9989,
+"My Girl": 999499.9988,
+"What's Going On": 999399.9987,
+"Let's Stay Together": 999399.9986,
+"I Heard It Through the Grapevine": 999299.9985,
+"Ain't No Mountain High Enough": 999299.9984,
+"Lovely Day": 999199.9983,
+"Lean on Me": 999199.9982,
+"Sexual Healing": 999099.9981,
+"Let's Get It On": 998999.998,
+"Single Ladies (Put a Ring on It)": 998899.9977,
+"If I Were a Boy": 998799.9975,
+"Irreplaceable": 998699.9974,
+"Killing Me Softly With His Song": 998599.9972,
+"Killing Me Softly": 998599.9972,
+"No Scrubs": 998599.9971,
+"Waterfalls": 998499.997,
+"Hello": 998299.9967,
+"Someone Like You": 998299.9966,
+"Purple Rain": 998099.9963,
+"I Just Called To Say I Love You": 998099.9962,
+"Isn't She Lovely": 997999.9961,
+"Sir Duke": 997899.996,
+"Signed, Sealed, Delivered (I'm Yours)": 997899.9959,
+"Signed, Sealed, Delivered": 997899.9959,
+"For Once In My Life": 997799.9958,
+"You Are the Sunshine of My Life": 997799.9957,
+"I Say a Little Prayer": 997699.9956,
+"(You Make Me Feel Like) A Natural Woman": 997699.9955,
+"Think": 997599.9954,
+"Chain of Fools": 997599.9953,
+"I Wanna Dance With Somebody": 997499.9952,
+"Greatest Love of All": 997499.9951,
+"Saving All My Love for You": 997399.995,
+"I Have Nothing": 997299.9949,
+"How Will I Know": 997299.9948,
+"Hero": 997199.9947,
+"Fantasy": 997199.9946,
+"We Belong Together": 997099.9945,
+"Emotions": 997099.9944,
+"Always Be My Baby": 996999.9943,
+"Fallin'": 996899.9941,
+"No One": 996799.994,
+"If I Ain't Got You": 996799.9939,
+"Girl On Fire": 996799.9938,
+"Yeah!": 996799.9937,
+"U Got It Bad": 996699.9936,
+"Burn": 996699.9935,
+"DJ Got Us Fallin' In Love": 996699.9934,
+"With You": 996499.9933,
+"Forever": 996499.9932,
+"Kiss Kiss": 996499.9931,
+"Ignition": 996399.993,
+"I Believe I Can Fly": 996399.9929,
+"End of the Road": 996399.9928,
+"I'll Make Love to You": 996399.9927,
+"Un-Break My Heart": 996299.9926,
+"He Wasn't Man Enough": 996299.9925,
+"You're Makin' Me High": 996299.9924,
+"Are You That Somebody?": 996199.9923,
+"Try Again": 996199.9922,
+"More Than A Woman": 996199.9921,
+"Rock The Boat": 996099.992,
+"The Boy Is Mine": 996099.9919,
+"Real Love": 996099.9918,
+"Family Affair": 996099.9917,
+"No More Drama": 995999.9916,
+"So Sick": 995999.9915,
+"Because of You": 995999.9914,
+"Closer": 995899.9913,
+"Miss Independent": 995899.9912,
+"Sexy Love": 995899.9911,
+"Unfaithful": 995799.9907,
+"Take a Bow": 995699.9906,
+"Work": 995699.9905,
+"Leave the Door Open": 995599.9903,
+"Grenade": 995599.9901,
+"That's What I Like": 995499.99,
+"24K Magic": 995499.9899,
+"Locked Out of Heaven": 995499.9898,
+"All of Me": 995399.9895,
+"Ordinary People": 995399.9894,
+"Can't Feel My Face": 995299.9892,
+"Earned It": 995299.9891,
+"The Hills": 995199.989,
+"Starboy": 995199.9889,
+"I Feel It Coming": 995199.9888,
+"Kill Bill": 995199.9887,
+"Snooze": 995099.9886,
+"Good Days": 995099.9885,
+"The Weekend": 995099.9884,
+"Best Part": 994999.9883,
+"Location": 994999.9882,
+"Talk": 994999.9881,
+"Redbone": 994899.988,
+"Thinkin Bout You": 994899.9879,
+"Pyramids": 994899.9878,
+"Papa's Got a Brand New Bag": 994699.9876,
+"Sex Machine (Pt. 1 & 2)": 994699.9875,
+"Get Up I Feel Like Being a Sex Machine": 994699.9875,
+"It's a Man's, Man's, Man's World": 994699.9874,
+"Try a Little Tenderness": 994599.9873,
+"These Arms of Mine": 994599.9872,
+"Soul Man": 994599.9871,
+"Hold On, I'm Comin'": 994499.987,
+"Knock on Wood": 994499.9869,
+"In the Midnight Hour": 994499.9868,
+"Mustang Sally": 994499.9867,
+"A Change Is Gonna Come": 994399.9865,
+"Wonderful World": 994399.9864,
+"Cupid": 994299.9863,
+"Bring It On Home to Me": 994299.9862,
+"Twistin' the Night Away": 994299.9861,
+"I Can't Stop Loving You": 994199.986,
+"What'd I Say": 994199.9859,
+"Unchain My Heart": 994199.9858,
+"The Tracks of My Tears": 993999.9856,
+"Dancing in the Street": 993999.9855,
+"Baby Love": 993999.9854,
+"Stop! In the Name of Love": 993899.9853,
+"You Can't Hurry Love": 993899.9852,
+"Where Did Our Love Go": 993899.9851,
+"You Keep Me Hangin' On": 993799.985,
+"I Want You Back": 993799.9849,
+"ABC": 993799.9848,
+"I'll Be There": 993799.9847,
+"Papa Was a Rollin' Stone": 993699.9846,
+"Ain't Too Proud to Beg": 993699.9845,
+"Just My Imagination": 993699.9844,
+"War": 993599.9843,
+"Reach Out I'll Be There": 993599.9842,
+"I Can't Help Myself (Sugar Pie Honey Bunch)": 993599.9841,
+"Rescue Me": 993499.984,
+"Midnight Train To Georgia": 993499.9839,
+"Me and Mrs. Jones": 993499.9838,
+"You'll Never Find Another Love Like Mine": 993499.9837,
+"Love Train": 993399.9836,
+"If You Don't Know Me by Now": 993399.9835,
+"Betcha By Golly Wow!": 993399.9834,
+"You Make Me Feel Brand New": 993299.9833,
+"Grandma's Hands": 993299.9831,
+"Feeling Good": 993199.983,
+"I Put a Spell On You": 993199.9829,
+"My Baby Just Cares for Me": 993199.9828,
+"At Last": 993199.9827,
+"I'd Rather Go Blind": 992999.9826,
+"Son of a Preacher Man": 992999.9825,
+"Private Dancer": 992899.9823,
+"What's Love Got to Do with It": 992899.9822,
+"Easy": 992899.9821,
+"Three Times a Lady": 992799.982,
+"Endless Love": 992799.9819,
+"All Night Long (All Night)": 992799.9818,
+"All Night Long": 992799.9818,
+"Never Too Much": 992799.9817,
+"Ain't Nobody": 992699.9816,
+"I Feel for You": 992699.9815,
+"I'm Every Woman": 992699.9814,
+"September": 992499.9813,
+"Boogie Wonderland": 992499.9812,
+"After the Love Has Gone": 992499.9811,
+"Move On Up": 992399.981,
+"People Get Ready": 992399.9809,
+"Superfly": 992399.9808,
+"Theme from Shaft": 992399.9807,
+"Walk On By": 992299.9806,
+"Higher Love": 992199.9803,
+"Mercy": 992199.9802,
+"Warwick Avenue": 992199.9801,
+"Stop!": 992099.98,
+"Super Duper Love (Are You Diggin' on Me)": 992099.9799,
+"Impossible": 992099.9798,
+"Cry Me a River": 992099.9797,
+"Rock Your Body": 991999.9795,
+"The Way I Are": 991999.9794,
+"My Boo": 991899.9793,
+"Foolish": 991899.9792,
+"Hot in Herre": 991899.9791,
+"Dilemma": 991799.979,
+"Love on the Brain": 991799.9789,
+"Needed Me": 991799.9788,
+"Bootylicious": 991799.9787,
+"Survivor": 991699.9786,
+"Jumpin', Jumpin'": 991699.9785,
+"Bills, Bills, Bills": 991699.9784,
+"Creep": 991599.9783,
+"My Lovin' (You're Never Gonna Get It)": 991599.9782,
+"This Is How We Do It": 991499.978,
+"Return of the Mack": 991499.9779,
+"No Diggity": 991499.9778,
+"Poison": 991499.9777,
+"Every Little Step": 991299.9776,
+"My Prerogative": 991299.9775,
+"Rhythm Nation": 991299.9774,
+"That's the Way Love Goes": 991099.9773,
+"Ex-Factor": 991099.9772,
+"Doo Wop (That Thing)": 991099.9771,
+"On and On": 990999.977,
+"Tyrone": 990999.9769,
+"Brown Sugar": 990999.9768,
+"Untitled (How Does It Feel)": 990999.9767,
+"Smooth Operator": 990899.9766,
+"No Ordinary Love": 990899.9765,
+"By Your Side": 990899.9764,
+"The Sweetest Taboo": 990799.9763,
+"Kiss of Life": 990799.9762
+},
+"ulkom-poikabandibiisi": {
+"Everybody (Backstreet's Back)": 999899.9998,
+"Everybody": 999899.9998,
+"Larger Than Life": 999599.9992,
+"Quit Playing Games": 999599.9991,
+"Shape of My Heart": 999499.999,
+"Show Me the Meaning of Being Lonely": 999399.9989,
+"Incomplete": 999399.9988,
+"Drowning": 999299.9987,
+"We've Got It Goin' On": 999299.9986,
+"I'll Never Break Your Heart": 999199.9985,
+"It's Gonna Be Me": 999199.9984,
+"Tearin' Up My Heart": 999099.9983,
+"Pop": 999099.9982,
+"This I Promise You": 998899.9979,
+"One Thing": 998699.9975,
+"Little Things": 998599.9974,
+"Live While We're Young": 998599.9973,
+"Kiss You": 998499.9972,
+"You & I": 998499.9971,
+"Steal My Girl": 998399.997,
+"Midnight Memories": 998299.9969,
+"History": 998199.9967,
+"More than This": 998199.9966,
+"One Way or Another (Teenage Kicks)": 998099.9965,
+"Fake Love": 997999.9962,
+"Permission to Dance": 997899.9961,
+"Spring Day": 997799.996,
+"DNA": 997799.9959,
+"Life Goes On": 997699.9957,
+"Mic Drop": 997599.9956,
+"My Universe": 997599.9955,
+"I'll Be There": 997499.9953,
+"Pray": 997399.9951,
+"Patience": 997199.9948,
+"Shine": 997099.9947,
+"These Days": 997099.9946,
+"The Flood": 996999.9945,
+"Everything Changes": 996999.9944,
+"A Million Love Songs": 996899.9943,
+"Could It Be Magic": 996899.9942,
+"Babe": 996799.9941,
+"Rule The World": 996699.994,
+"Greatest Day": 996699.9939,
+"My Love": 996599.9936,
+"World of Our Own": 996599.9935,
+"Swear It Again": 996599.9934,
+"If I Let You Go": 996499.9932,
+"Fool Again": 996499.9931,
+"When You're Looking Like That": 996399.993,
+"Seasons In the Sun": 996399.9929,
+"Love Me for a Reason": 996399.9927,
+"Words": 996299.9926,
+"Picture of You": 996299.9925,
+"Father and Son": 996299.9924,
+"Hangin' Tough": 996199.9922,
+"You Got It (The Right Stuff)": 996199.9921,
+"I'll Be Loving You (Forever)": 996099.992,
+"Lovebug": 995999.9914,
+"When You Look Me in the Eyes": 995899.9913,
+"Only Human": 995899.9912,
+"Waffle House": 995899.9911,
+"5 Colours in Her Hair": 995799.9909,
+"If Ya Gettin' Down": 995699.9905,
+"Amnesia": 995599.9902,
+"I'll Make Love to You": 995499.99,
+"One Sweet Day": 995499.9899,
+"All or Nothing": 995399.9895,
+"Glad You Came": 995399.9894,
+"Chasing the Sun": 995299.9893,
+"I Found You": 995299.9892,
+"All Time Low": 995299.9891,
+"Beat Again": 995199.989,
+"Everybody in Love": 995199.9889,
+"God's Menu": 995099.9886,
+"Maniac": 995099.9885,
+"MIROH": 995099.9884,
+"Lalalala": 994999.9883,
+"S-Class": 994999.9882,
+"Sorry, Sorry": 994999.9881,
+"Growl": 994899.988,
+"Love Shot": 994899.9879,
+"CALL ME BABY": 994899.9877,
+"Get Down (You're the One for Me)": 994699.9871
+},
+"ulkom-tyttobandibiisi": {
+"2 Become 1": 999799.9996,
+"Stop": 999699.9994,
+"Who Do You Think You Are": 999699.9993,
+"Say You'll Be There": 999599.9992,
+"Goodbye": 999599.9991,
+"Holler": 999499.999,
+"Too Much": 999399.9989,
+"Mama": 999399.9988,
+"Headlines (Friendship Never Ends)": 999299.9987,
+"Buttons": 999199.9985,
+"Stickwitu": 999199.9984,
+"When I Grow Up": 999099.9983,
+"Hush Hush": 999099.9982,
+"Jai Ho! (You Are My Destiny)": 998999.9981,
+"Jai Ho!": 998999.9981,
+"Bills, Bills, Bills": 998799.9978,
+"Jumpin', Jumpin'": 998799.9977,
+"Lose My Breath": 998699.9976,
+"Creep": 998599.9973,
+"Unpretty": 998499.9972,
+"Kill This Love": 998299.9969,
+"Pink Venom": 998299.9968,
+"Shut Down": 998199.9967,
+"Ice Cream": 998199.9966,
+"Lovesick Girls": 998099.9965,
+"BOOMBAYAH": 998099.9964,
+"As If It's Your Last": 997999.9963,
+"All About Us": 997699.9958,
+"Manic Monday": 997499.9954,
+"Love in the First Degree": 997299.995,
+"I Heard a Rumour": 997199.9949,
+"Robert De Niro's Waiting": 997199.9948,
+"Touch": 996899.9944,
+"Woman Like Me": 996699.9943,
+"Sweet Melody": 996699.9942,
+"Move": 996599.9941,
+"DNA": 996499.994,
+"Salute": 996499.9939,
+"Power": 996499.9938,
+"Work from Home": 996399.9936,
+"That's My Girl": 996399.9935,
+"Pure Shores": 996299.9933,
+"Black Coffee": 996299.9932,
+"Bootie Call": 996299.9931,
+"The Tide Is High (Get the Feeling)": 996199.9928,
+"Round Round": 996099.9926,
+"Overload": 996099.9925,
+"Hole in the Head": 995899.9923,
+"About You Now": 995899.9922,
+"Ugly": 995899.9921,
+"Sound of the Underground": 995799.992,
+"Love Machine": 995799.9919,
+"Call the Shots": 995799.9918,
+"The Promise": 995799.9917,
+"Biology": 995699.9916,
+"I'll Stand By You": 995699.9915,
+"You Can't Hurry Love": 995599.9911,
+"You Keep Me Hangin' On": 995499.991,
+"Come See About Me": 995499.9909,
+"Be My Baby": 995499.9908,
+"Baby, I Love You": 995499.9907,
+"Da Doo Ron Ron": 995399.9906,
+"Then He Kissed Me": 995399.9905,
+"Chapel of Love": 995399.9904,
+"Please Mr. Postman": 995299.9902,
+"Leader of the Pack": 995299.9901,
+"Mr. Sandman": 995199.99,
+"He's the Greatest Dancer": 995199.9898,
+"Lost in Music": 995199.9897,
+"I'm So Excited": 995099.9896,
+"Jump (For My Love)": 995099.9895,
+"Slow Hand": 995099.9894,
+"Neutron Dance": 994999.9893,
+"Lady Marmalade": 994999.9892,
+"Sorry, I'm a Lady": 994899.9889,
+"Let's Talk About Sex": 994899.9887,
+"Shoop": 994799.9886,
+"Whatta Man": 994799.9885,
+"My Lovin' (You're Never Gonna Get It)": 994799.9884,
+"Free Your Mind": 994699.9883,
+"Hold On": 994699.9881,
+"Up": 994599.9879,
+"TT": 994299.9875,
+"Feel Special": 993999.9873,
+"The Feels": 993999.9872,
+"The Boys": 993599.987,
+"I Got a Boy": 993599.9869,
+"Psycho": 993599.9868,
+"Red Flavor": 993599.9867,
+"Next Level": 993399.9866,
+"Supernova": 993399.9865,
+"Spicy": 993299.9863,
+"Black Mamba": 993299.9862,
+"Dalla Dalla": 993299.9861,
+"Loco": 990999.986,
+"OMG": 990999.9859,
+"Ditto": 990999.9858,
+"Super Shy": 990999.9857,
+"Hype Boy": 990899.9856,
+"ETA": 990899.9855,
+"Antifragile": 990899.9854,
+"Unforgiven": 990799.9853,
+"Perfect Night": 990799.9852,
+"Easy": 990799.9851,
+"Gnarly": 990699.985,
+"Gabriela": 990699.9849,
+"Daylight in Your Eyes": 990599.9845,
+"Still in Love with You": 990599.9844,
+"Something About Us": 990499.9843
+},
+"ulkom-espanjankielinen": {
+"La Cucaracha": 851.7596,
+"Feliz Navidad": 851.7595,
+"The Ketchup Song": 840.8393,
+"Cielito lindo": 808.0789,
+"Bamboléo": 786.2384,
+"Volare": 775.3182,
+"Clandestino": 753.4779,
+"Oye Como Va": 742.5577,
+"El cóndor pasa": 731.6376,
+"Tití Me Preguntó": 720.7174,
+"Me porto bonito": 720.7173,
+"Ojitos Lindos": 709.7972,
+"Monaco": 709.7971,
+"DTMF": 698.877,
+"Baile Inolvidable": 687.9569,
+"NUEVAYoL": 687.9568,
+"Despechá": 611.5155,
+"Por una cabeza": 589.6752,
+"El choclo": 589.6751,
+"Historia de un amor": 567.8349,
+"Quizás, quizás, quizás": 567.8348,
+"Perfidia": 556.9147,
+"¿Quién será?": 556.9145,
+"Eres tú": 545.9943,
+"Porque te vas": 545.9941,
+"Bichota": 524.1535,
+"Provenza": 524.1534,
+"Antología": 435.0866,
+"Shakira: Bzrp Music Sessions, Vol. 53": 435.0864,
+"Corazón Espinado": 219.0298,
+"De Música Ligera": 186.7864,
+"Gracias a la vida": 186.7862,
+"Volver": 186.7861,
+"Alfonsina y el mar": 177.1166,
+"El Día Que Me Quieras": 177.1165,
+"Mi Buenos Aires querido": 177.1164,
+"Caminito": 177.1162,
+"El pueblo unido jamás será vencido": 177.1161,
+"Venceremos": 175.5144,
+"La Mordidita": 175.5143,
+"Vente Pa ca": 175.5142,
+"La Copa de la Vida (La Canción Oficial de la Copa Mundial, Francia '98)": 175.5141,
+"Bailamos": 141.0844,
+"Experiencia Religiosa": 141.0843,
+"El Perdedor": 141.0842,
+"La Vida Es Un Carnaval": 141.084,
+"Quimbara": 141.0839,
+"Chan Chan": 117.1775,
+"Criminal": 116.2395,
+"China": 116.2394,
+"La Gozadera": 106.958,
+"Djobi Djoba": 106.9579,
+"No Me Ames": 106.9577,
+"Amor Prohibido": 106.9576,
+"Como La Flor": 106.9574,
+"Un x100to": 106.9571,
+"Ram Pam Pam": 106.9567,
+"Zorra": 106.9566,
+"Esa diva": 106.9565,
+"SloMo": 105.6907,
+"Quédate conmigo": 105.6906,
+"Vuelve": 105.6905,
+"Abrázame": 105.6903,
+"El Amor": 102.9712
+},
+"hitit-biisit": {
+"Stayin' Alive": 997099.9998,
+"We Will Rock You": 995799.9995,
+"Y.M.C.A.": 992899.9987,
+"Rasputin": 992899.9986,
+"Daddy Cool": 992599.9985,
+"Fernando": 992499.9983,
+"Money, Money, Money": 992499.9982,
+"Gimme! Gimme! Gimme! (A Man After Midnight)": 990999.9981,
+"Another Brick in the Wall": 990899.998,
+"Paranoid": 990899.9979,
+"No Woman, No Cry": 986999.9976,
+"Your Song": 986999.9975,
+"Jolene": 986899.9974,
+"Take Me Home, Country Roads": 986899.9973,
+"Night Fever": 986499.9971,
+"Chiquitita": 985399.997,
+"SOS": 981999.9969,
+"Take a Chance on Me": 981999.9968,
+"Knowing Me, Knowing You": 976399.9967,
+"Rivers of Babylon": 976399.9966,
+"Ma Baker": 975299.9965,
+"Roxanne": 975299.9963,
+"I Was Made for Lovin' You": 975299.9962,
+"Hold the Line": 974399.9961,
+"Sweet home Alabama": 974099.996,
+"You're the One That I Want": 974099.9959,
+"Summer Nights": 970999.9958,
+"September": 970999.9957,
+"Hot Stuff": 969699.9956,
+"Thank You for the Music": 967199.9952,
+"Voulez-Vous": 967199.9951,
+"Living Next Door to Alice": 965699.995,
+"Superstition": 965099.9949,
+"Heart of Glass": 963799.9946,
+"Kung Fu Fighting": 962299.9945,
+"Lady in Black": 960699.9942,
+"Black Night": 959599.9941,
+"Gambler": 957899.994,
+"My Sharona": 957899.9939,
+"In the Navy": 957899.9938,
+"Le Freak": 957899.9937,
+"We Are Family": 957399.9936,
+"I Feel Love": 957399.9935,
+"Boogie Wonderland": 957399.9934,
+"Born to Be Alive": 956899.9933,
+"Love Is in the Air": 956899.9932,
+"Video Killed the Radio Star": 956899.9931,
+"London Calling": 956299.993,
+"Anarchy in the U.K.": 956299.9929,
+"Killer Queen": 956299.9927,
+"Somebody to Love": 955099.9926,
+"Whole Lotta Rosie": 955099.9925,
+"Child in Time": 954299.9923,
+"Life on Mars?": 954299.9922,
+"Starman": 954299.9921,
+"Changes": 953799.992,
+"Goodbye Yellow Brick Road": 953799.9919,
+"Tiny Dancer": 953799.9918,
+"Crocodile Rock": 953799.9917,
+"Dream On": 952599.9916,
+"Walk This Way": 952599.9915,
+"Rock and Roll All Nite": 952599.9914,
+"School's Out": 952399.9913,
+"Kashmir": 952399.9912,
+"Rock and Roll": 952399.9911,
+"Money": 949799.991,
+"Time": 949799.9909,
+"Comfortably Numb": 949799.9908,
+"Message in a Bottle": 949799.9907,
+"Go Your Own Way": 949699.9906,
+"The Chain": 949699.9904,
+"Born to Run": 949399.9903,
+"Annie's Song": 949399.9902,
+"Lucille": 949399.9901,
+"Rhinestone Cowboy": 948999.99,
+"Killing Me Softly with His Song": 948999.9899,
+"Killing Me Softly": 948999.9899,
+"Lean on Me": 948999.9898,
+"Ain't No Sunshine": 948999.9897,
+"What's Going On": 948899.9896,
+"Let's Get It On": 948899.9895,
+"Good Times": 948899.9894,
+"More Than A Woman": 948599.9892,
+"Tragedy": 948599.9891,
+"Hopelessly Devoted to You": 947699.989,
+"Grease": 947699.9889,
+"Don't Play Your Rock 'n' Roll to Me": 947699.9888,
+"I'll Meet You at Midnight": 947699.9887,
+"The Ballroom Blitz": 947599.9886,
+"Fox on the Run": 947599.9885,
+"Detroit Rock City": 947599.9884,
+"Sweet Emotion": 946999.9883,
+"Free Bird": 946999.9882,
+"Lola": 946999.9881,
+"Cocaine": 946299.988,
+"Wonderful Tonight": 946299.9879,
+"I Shot the Sheriff": 946299.9878,
+"Brown Sugar": 946099.9875,
+"Miss You": 946099.9874,
+"Hurricane": 945399.9873,
+"Wild Horses": 945399.9872,
+"Maggie May": 945399.9871,
+"Sailing": 945299.987,
+"Da Ya Think I'm Sexy?": 945299.9869,
+"Baker Street": 945299.9868,
+"More Than a Feeling": 945299.9867,
+"Carry On Wayward Son": 944699.9866,
+"Dust in the Wind": 944699.9865,
+"Jamming": 944599.9863,
+"Get Up, Stand Up": 944599.9861,
+"Macho Man": 944299.986,
+"Mull of Kintyre": 944299.9859,
+"Band on the Run": 944299.9858,
+"Live and Let Die": 944299.9857,
+"My Sweet Lord": 944199.9856,
+"Happy Xmas (War Is Over)": 944199.9855,
+"Merry Xmas Everybody": 944199.9854,
+"I Wish It Could Be Christmas Every Day": 943999.9853,
+"Wonderful Christmastime": 943999.9852,
+"Vincent": 943999.9851,
+"Tubular Bells": 943299.985,
+"Oxygène, Pt. 4": 943299.9849,
+"Yes Sir, I Can Boogie": 943299.9848,
+"Dschinghis Khan": 943299.9847,
+"Moskau": 942599.9846,
+"Bennie and the Jets": 942599.9845,
+"Hooked on a Feeling": 942499.9842,
+"Love Hurts": 942499.9841,
+"Easy": 942399.984,
+"Three Times a Lady": 942399.9839,
+"Isn't She Lovely": 942399.9838,
+"Sir Duke": 942399.9837,
+"Don't Go Breaking My Heart": 941799.9836,
+"The Boys Are Back in Town": 941799.9835,
+"Ça plane pour moi": 941399.9833,
+"Porque te vas": 941399.9832,
+"Ring Ring": 941399.9831,
+"Gypsy": 939899.983,
+"Easy Livin'": 939899.9829,
+"July Morning": 939899.9828,
+"Black Betty": 939899.9827,
+"All Right Now": 938799.9826,
+"Bat Out of Hell": 938799.9825,
+"Paradise by the Dashboard Light": 938799.9824,
+"Blitzkreig Bop": 938199.9823,
+"Sheena Is a Punk Rocker": 938199.9822,
+"Cum on Feel the Noize": 938199.9821,
+"Sunny": 937399.982,
+"Summer Night City": 937399.9819,
+"It's a Heartache": 937399.9818,
+"I'll Be There": 936599.9816,
+"Ti Amo": 934799.9813,
+"Dancing in the Moonlight": 934799.9812,
+"Bad Girls": 934799.9811,
+"Car Wash": 934499.981,
+"Lady Marmalade": 965099.9879,
+"That's the Way (I Like It)": 934499.9808,
+"Heartbreaker": 934499.9807,
+"Barracuda": 934399.9806,
+"Highway Star": 934399.9805,
+"War Pigs": 934399.9804,
+"El Condor Pasa (If I Could)": 934099.9803,
+"Autobahn": 934099.9802,
+"Seasons in the Sun": 934099.9801,
+"Save Your Kisses for Me": 933699.98,
+"Mississippi": 933699.9798,
+"Tie a Yellow Ribbon Round the Ole Oak Tree": 933699.9797,
+"Mandy": 933699.9796,
+"Copacabana (At the Copa)": 933699.9795,
+"Copacabana": 933699.9795,
+"Rainy Days and Mondays": 933699.9794,
+"(They Long to Be) Close to You": 933199.9793,
+"Top of the World": 933199.9792,
+"Yesterday Once More": 933199.9791,
+"You've Got a Friend": 932699.979,
+"It's Too Late": 932699.9789,
+"Can the Can": 932699.9788,
+"48 Crash": 932699.9787,
+"If You Can't Give Me Love": 932199.9786,
+"Stumblin' In": 932199.9785,
+"Beautiful Sunday": 932199.9784,
+"Popcorn": 932099.9783,
+"Hocus Pocus": 932099.9782,
+"Belfast": 932099.9781,
+"Painter Man": 931999.978,
+"El Bimbo": 931999.9779,
+"I Lost My Heart to a Starship Trooper": 931999.9778,
+"Lay Down Sally": 931999.9777,
+"The Joker": 931999.9776,
+"You Sexy Thing": 931999.9775,
+"Blame It on the Boogie": 931999.9774,
+"Don't Stop 'Til You Get Enough": 931799.9773,
+"Off the Wall": 931799.9772,
+"Rock with You": 931799.9771,
+"Ben": 928899.977,
+"We Don't Talk Anymore": 948599.9722,
+"Baby Come Back": 928899.9768,
+"Cold as Ice": 928899.9767,
+"Hot Blooded": 928899.9766,
+"Boogie Nights": 928899.9765,
+"Pop Muzik": 928899.9764,
+"Are 'Friends' Electric?": 927999.9763,
+"Cars": 927999.9762,
+"Because the Night": 927999.9761,
+"Psycho Killer": 925999.976,
+"The Passenger": 925999.9759,
+"Lust for Life": 925999.9758,
+"One Way or Another (Teenage Kicks)": 925999.9757,
+"One Way or Another": 925999.9757,
+"I Don't Like Mondays": 925299.9756,
+"Thriller": 997599.9998,
+"Beat It": 995299.9994,
+"Livin' on a Prayer": 994699.9992,
+"Sweet Child o' Mine": 994699.9991,
+"Girls Just Want to Have Fun": 992299.9989,
+"Never Gonna Give You Up": 992299.9988,
+"Every Breath You Take": 992199.9986,
+"Africa": 991999.9985,
+"La Isla Bonita": 991399.9983,
+"Lambada": 988999.9981,
+"Purple Rain": 988599.998,
+"Radio Ga Ga": 988399.9978,
+"Jump": 988399.9977,
+"Sweet Dreams (Are Made of This)": 987999.9976,
+"99 Luftballons": 987999.9975,
+"Cheri, Cheri Lady": 987699.9974,
+"You're My Heart, You're My Soul": 987699.9973,
+"Born in the U.S.A.": 986799.9972,
+"Total Eclipse of the Heart": 985699.9968,
+"With or Without You": 983999.9967,
+"Paradise City": 983999.9966,
+"Summer of '69": 981499.9965,
+"Here I Go Again": 981499.9964,
+"Poison": 979699.9963,
+"Back in Black": 979699.9962,
+"Time After Time": 978599.9961,
+"Flashdance... What a Feeling": 977999.996,
+"Footloose": 977999.9959,
+"Ghostbusters": 976699.9958,
+"The Winner Takes It All": 976699.9957,
+"I Wanna Dance with Somebody": 972199.9956,
+"Down Under": 971999.9954,
+"The Power of Love": 971999.9953,
+"Big in Japan": 971499.9952,
+"Forever Young": 971499.9951,
+"Felicità": 971399.995,
+"Rock Me Amadeus": 969199.9949,
+"The Look": 968799.9947,
+"Listen to Your Heart": 968799.9946,
+"You Give Love a Bad Name": 968299.9944,
+"It's Raining Men": 967599.9943,
+"Material Girl": 967599.9942,
+"Don't Worry, Be Happy": 965699.994,
+"Walk Like an Egyptian": 965699.9939,
+"Eternal Flame": 965699.9938,
+"Welcome to the Jungle": 965699.9937,
+"Patience": 964899.9936,
+"Red Red Wine": 964899.9935,
+"Tainted Love": 964899.9934,
+"I Just Called to Say I Love You": 964499.9933,
+"Papa Don't Preach": 964499.9931,
+"Into the Groove": 963899.9929,
+"A Kind of Magic": 963899.9928,
+"Who Wants to Live Forever": 963899.9927,
+"Under Pressure": 963499.9926,
+"Bad Medicine": 963499.9925,
+"You Shook Me All Night Long": 963499.9924,
+"Hells Bells": 962499.9923,
+"Panama": 962499.9922,
+"Is This Love": 962499.9921,
+"Rock You Like a Hurricane": 960799.992,
+"Big City Nights": 960799.9918,
+"Rosanna": 960799.9917,
+"Kiss": 959499.9916,
+"When Doves Cry": 959499.9915,
+"Dancing in the Dark": 959499.9914,
+"Walk of Life": 959399.9913,
+"Brothers in Arms": 959399.9912,
+"Holding Out for a Hero": 959399.9911,
+"Maniac": 958899.991,
+"Danger Zone": 958899.9908,
+"Take My Breath Away": 958899.9907,
+"The Greatest Love of All": 958799.9906,
+"What's Love Got to Do with It": 958799.9905,
+"The Best": 958799.9904,
+"Private Dancer": 958199.9903,
+"Xanadu": 958199.9901,
+"All Night Long (All Night)": 957699.99,
+"All Night Long": 957699.99,
+"Say You, Say Me": 957699.9899,
+"Do They Know It's Christmas?": 957699.9898,
+"Blue Monday": 957699.9897,
+"Just Can't Get Enough": 957099.9896,
+"West End Girls": 957099.9894,
+"It's a Sin": 956899.9893,
+"Always On My Mind": 956899.9892,
+"Relax": 956899.9891,
+"Smalltown Boy": 956499.989,
+"Brother Louie": 956499.9889,
+"Sarà perché ti amo": 956499.9888,
+"Self Control": 956499.9886,
+"L'italiano": 956499.9885,
+"Boys (Summertime Love)": 956499.9884,
+"Vamos a la playa": 955999.9883,
+"Tarzan Boy": 955999.9882,
+"Voyage, voyage": 955999.9881,
+"Joe le taxi": 955999.988,
+"Ella, elle l'a": 955999.9879,
+"Buffalo Soldier": 955999.9878,
+"Could You Be Loved": 955999.9877,
+"Bad Boys": 955099.9876,
+"Kids in America": 955099.9875,
+"You Keep Me Hangin' On": 955099.9874,
+"The Loco-Motion": 954999.9873,
+"Venus": 954999.9872,
+"Karma Chameleon": 954899.987,
+"Do You Really Want to Hurt Me": 954899.9869,
+"Shout": 954899.9867,
+"Don't You (Forget About Me)": 954899.9866,
+"Sunday Bloody Sunday": 954899.9865,
+"I Still Haven't Found What I'm Looking For": 954899.9864,
+"Where the Streets Have No Name": 954299.9863,
+"Heaven": 954299.9862,
+"Run to You": 954299.9861,
+"Manic Monday": 953799.986,
+"The Trooper": 953799.9857,
+"The Number of the Beast": 953499.9855,
+"Ace of Spades": 953499.9854,
+"Crazy Train": 952999.9853,
+"Holy Diver": 952999.9852,
+"Breaking the Law": 952999.9851,
+"Ghost Town": 951999.985,
+"Come On Eileen": 951999.9849,
+"Don't Stop Believin'": 951999.9848,
+"Any Way You Want It": 951999.9847,
+"Start Me Up": 951499.9845,
+"Let's Dance": 951499.9844,
+"China Girl": 951399.9843,
+"Ashes to Ashes": 951399.9842,
+"I'm Still Standing": 951399.9841,
+"Sacrifice": 951399.984,
+"Nikita": 951399.9839,
+"In the Air Tonight": 951399.9838,
+"Another Day in Paradise": 951399.9837,
+"You Can't Hurry Love": 950799.9836,
+"Invisible Touch": 950799.9835,
+"Super Trouper": 950799.9834,
+"Lay All Your Love on Me": 949899.9833,
+"Happy New Year": 949899.9832,
+"One of Us": 949899.9831,
+"Upside Down": 949899.9829,
+"Man in the Mirror": 949899.9828,
+"The Way You Make Me Feel": 949899.9827,
+"Dirty Diana": 949299.9826,
+"Say Say Say": 949299.9825,
+"Ebony and Ivory": 949299.9824,
+"Beds Are Burning": 949299.9823,
+"The Lady in Red": 949299.9822,
+"Nothing's Gonna Change My Love for You": 949299.9821,
+"Moonlight Shadow": 949199.9819,
+"What's Another Year": 949199.9817,
+"Ein bißchen Frieden": 948899.9816,
+"Wind Beneath My Wings": 948899.9815,
+"(I've Had) The Time of My Life": 948899.9814,
+"Boys Don't Cry": 948599.9812,
+"Just Like Heaven": 948599.9811,
+"Love Song": 948399.981,
+"There Is a Light That Never Goes Out": 948399.9809,
+"This Charming Man": 948399.9808,
+"Should I Stay or Should I Go": 948399.9807,
+"Rock the Casbah": 948099.9806,
+"White Wedding": 948099.9805,
+"Rebel Yell": 948099.9804,
+"Eyes Without a Face": 948099.9803,
+"Pour Some Sugar on Me": 948099.9802,
+"Carrie": 948099.9801,
+"Cherokee": 947999.98,
+"Rock the Night": 947999.9799,
+"Heaven Is a Place on Earth": 947999.9798,
+"Touch Me (I Want Your Body)": 947999.9797,
+"Faith": 946399.9796,
+"Father Figure": 946399.9795,
+"Push It": 946399.9794,
+"Fast Car": 945399.9792,
+"Luka": 945399.9791,
+"Simply Irresistible": 945399.979,
+"Addicted to Love": 945399.9789,
+"Need You Tonight": 945399.9788,
+"Orinoco Flow": 945399.9787,
+"Buffalo Stance": 944399.9786,
+"Dressed for Success": 944399.9785,
+"Pump Up the Jam": 944399.9784,
+"Ride on Time": 944299.9783,
+"Pump Up the Volume": 944299.9782,
+"Fairytale of New York": 944299.9781,
+"Driving Home for Christmas": 944199.978,
+"The Wild Boys": 944199.9779,
+"A View to a Kill": 944199.9778,
+"Hungry Like the Wolf": 944199.9777,
+"Rio": 944199.9776,
+"Gold": 944199.9775,
+"True": 944199.9774,
+"The Safety Dance": 943299.9772,
+"Eye in the Sky": 943299.977,
+"Live Is Life": 943299.9769,
+"Woman": 943299.9768,
+"(Just Like) Starting Over": 943299.9767,
+"Jealous Guy": 942599.9766,
+"Everything Counts": 942599.9765,
+"Never Let Me Down Again": 942599.9764,
+"Sunglasses at Night": 942399.9763,
+"Electric Avenue": 942399.9762,
+"Kayleigh": 942399.9761,
+"I Know Him So Well": 942399.976,
+"One Night in Bangkok": 942399.9759,
+"The Riddle": 942399.9758,
+"Wouldn't It Be Good": 942399.9757,
+"Don't Leave Me This Way": 942199.9756,
+"Star Trekkin'": 942199.9755,
+"Agadoo": 941999.9753,
+"Jeanny": 941999.9752,
+"Major Tom (Völlig losgelöst)": 941999.9751,
+"Da Da Da": 941799.975,
+"Der Kommissar": 941799.9749,
+"Dolce Vita": 941799.9748,
+"I Like Chopin": 941799.9747,
+"Ne partez pas sans moi": 941799.9746,
+"Diggi-Loo Diggi-Ley": 941799.9745,
+"La det swinge": 941799.9744,
+"Making Your Mind Up": 941499.9743,
+"Smooth Operator": 941499.9742,
+"Never Too Much": 941499.9741,
+"Sexual Healing": 941099.974,
+"Straight from the Heart": 941099.9739,
+"Óscar de Jesús zagarra pantoja": 941099.9738,
+"Heaven´s On Fire": 941099.9738,
+"Lick It Up": 941099.9737,
+"Dr. Feelgood": 940599.9736,
+"Girls Girls Girls": 940599.9735,
+"Kickstart My Heart": 940599.9734,
+"Every Rose Has Its Thorn": 940599.9733,
+"Love in an Elevator": 940599.9732,
+"Janie's Got a Gun": 940599.9731,
+"Dude (Looks Like a Lady)": 940399.973,
+"Rag Doll": 940399.9729,
+"I Drove All Night": 940399.9728,
+"You Got It": 940399.9727,
+"(You Gotta) Fight for Your Right": 940099.9726,
+"Hot Hot Hot!!!": 940099.9725,
+"I Want It That Way": 993899.9991,
+"I Will Always Love You": 993099.999,
+"What Is Love": 991199.9988,
+"Blue (Da Ba Dee)": 990599.9987,
+"Losing My Religion": 990599.9986,
+"It Must Have Been Love": 989699.9983,
+"Wind of Change": 989699.9982,
+"Coco Jamboo": 989199.9981,
+"Cotton Eye Joe": 987199.998,
+"Thunderstruck": 983099.9978,
+"November Rain": 983099.9977,
+"Angels": 982999.9976,
+"Livin' la Vida Loca": 982999.9975,
+"Mambo No. 5 (A Little Bit Of...)": 982599.9974,
+"Mambo No. 5": 982599.9974,
+"Scatman (Ski-Ba-Bop-Ba-Dop-Bop)": 982599.9973,
+"Scatman": 982599.9973,
+"Rhythm Is a Dancer": 981999.9972,
+"Mr. Vain": 981999.9971,
+"All That She Wants": 981499.997,
+"No Limit": 980199.9968,
+"Everybody (Backstreet's Back)": 979899.9967,
+"Everybody": 979899.9967,
+"Come as You Are": 979599.9965,
+"U Can't Touch This": 974899.9962,
+"Ice Ice Baby": 974399.9961,
+"Californication": 974199.996,
+"Under the Bridge": 974199.9959,
+"Torn": 970799.9958,
+"Lemon Tree": 970799.9957,
+"MMMBop": 970099.9956,
+"Freed from Desire": 970099.9955,
+"Killing in the Name": 969899.9954,
+"Basket Case": 969899.9953,
+"Man! I Feel Like a Woman!": 967499.995,
+"What's Up?": 966799.9949,
+"Earth Song": 965999.9946,
+"Heal the World": 965799.9945,
+"They Don't Care About Us": 965799.9944,
+"Hyper Hyper": 965199.9943,
+"Informer": 965199.9942,
+"Bitter Sweet Symphony": 962799.994,
+"Children": 961399.9936,
+"Insomnia": 961399.9935,
+"The Rhythm of the Night": 961399.9934,
+"Around the World": 966299.9898,
+"Boom, Boom, Boom, Boom!!": 960599.9932,
+"We Like to Party! (The Vengabus)": 960599.9931,
+"We Like to Party": 960599.9931,
+"We're Going to Ibiza": 960099.993,
+"Doctor Jones": 960099.9929,
+"Spice Up Your Life": 960099.9928,
+"2 Become 1": 960099.9927,
+"Stop!": 959899.9926,
+"Viva Forever": 959899.9925,
+"As Long as You Love Me": 959899.9924,
+"Quit Playing Games (With My Heart)": 955399.9923,
+"Larger than Life": 955399.9922,
+"Back for Good": 955399.9921,
+"Relight My Fire": 954499.992,
+"It's All Coming Back to Me Now": 953099.9916,
+"All by Myself": 953099.9915,
+"I Have Nothing": 953099.9914,
+"Sometimes": 952799.9913,
+"Let Me Entertain You": 952799.9912,
+"Millennium": 952799.9911,
+"Champagne Supernova": 951799.9909,
+"Song 2": 951799.9908,
+"Parklife": 951799.9907,
+"Girls & Boys": 951299.9906,
+"Karma Police": 951299.9905,
+"Paranoid Android": 951299.9904,
+"No Surprises": 951299.9903,
+"Ode to My Family": 951099.99,
+"Everybody Hurts": 951099.9899,
+"Shiny Happy People": 951099.9898,
+"Otherside": 950499.9896,
+"Give It Away": 950499.9895,
+"Lithium": 950499.9894,
+"Heart-Shaped Box": 950099.9893,
+"Unforgiven": 950099.9892,
+"Sad but True": 950099.9891,
+"Fuel": 949999.9889,
+"Black Hole Sun": 949999.9888,
+"Jeremy": 949999.9887,
+"Alive": 949899.9886,
+"Even Flow": 949899.9885,
+"When I Come Around": 949899.9884,
+"Good Riddance (Time of Your Life)": 949899.9883,
+"Self Esteem": 949899.9882,
+"Come Out and Play": 949899.9881,
+"Why Don't You Get a Job?": 949499.988,
+"All the Small Things": 949499.9879,
+"What's My Age Again?": 949499.9878,
+"Freak on a Leash": 948999.9876,
+"Don't Cry": 948999.9874,
+"You Could Be Mine": 948899.9873,
+"Hard as a Rock": 948899.9872,
+"Always": 948899.9871,
+"Bed of Roses": 948899.9869,
+"Have You Ever Really Loved a Woman?": 948899.9868,
+"All for Love": 948899.9867,
+"Send Me an Angel": 947399.9866,
+"Remember the Time": 947399.9865,
+"Jam": 947399.9864,
+"Vogue": 946399.9863,
+"Frozen": 946399.9862,
+"Justify My Love": 945399.986,
+"Don't Cry for Me Argentina": 945399.9859,
+"Take a Bow": 950399.9698,
+"Beautiful Stranger": 945399.9857,
+"Joyride": 945099.9853,
+"Fading Like a Flower (Every Time You Leave)": 945099.9852,
+"Spending My Time": 945099.9851,
+"Sleeping in My Car": 945099.985,
+"How Do You Do": 945099.9849,
+"Wish I Could Fly": 945099.9848,
+"Happy Nation": 945099.9847,
+"Beautiful Life": 944899.9846,
+"Don't Turn Around": 944899.9845,
+"Power": 944899.9844,
+"Twilight Zone": 943799.9843,
+"Get Ready for This": 943799.9842,
+"How Much Is the Fish?": 943799.9841,
+"Be My Lover": 943799.984,
+"God Is a DJ": 943799.9839,
+"Breathe": 943799.9838,
+"Smack My Bitch Up": 943799.9837,
+"Born Slippy": 943299.9836,
+"Da Funk": 943299.9835,
+"Music Sounds Better with You": 943299.9834,
+"Strong Enough": 943099.9833,
+"Maria (I Like It Loud)": 980199.9957,
+"Maria": 943099.9832,
+"Bailamos": 943099.9831,
+"Lovefool": 942699.983,
+"My Favourite Game": 942699.9829,
+"Life (Sun luo)": 942699.9828,
+"Life": 942699.9828,
+"7 Seconds": 942699.9827,
+"California Love": 942599.9826,
+"Hit 'Em Up": 942599.9824,
+"Juicy": 942399.9823,
+"Hypnotize": 942399.9822,
+"I'll Be Missing You": 942399.9821,
+"Nuthin' but a 'G' Thang": 942199.9819,
+"Jump Around": 942199.9818,
+"Insane in the Brain": 942199.9817,
+"My Name Is": 940799.9816,
+"Gettin' Jiggy wit It": 940799.9815,
+"Men in Black": 940799.9814,
+"Ready or Not": 940599.9812,
+"Genie in a Bottle": 940199.9807,
+"That Don't Impress Me Much": 940099.9806,
+"You're Still the One": 940099.9805,
+"Hand in My Pocket": 939499.9802,
+"Kiss from a Rose": 939499.9801,
+"Cryin'": 939299.9799,
+"Streets of Philadelphia": 939299.9798,
+"Circle of Life": 938999.9796,
+"Hakuna Matata": 938999.9795,
+"Candle in the Wind 1997": 938999.9794,
+"Time to Say Goodbye": 938299.9792,
+"Sweat": 938299.9791,
+"Sweat (A La La La La Long)": 938299.9791,
+"Boombastic": 937999.979,
+"Mr. Loverman": 937999.9789,
+"Saturday Night": 937999.9788,
+"Two Princes": 937999.9787,
+"Mmm Mmm Mmm Mmm": 937399.9786,
+"Runaway Train": 937399.9785,
+"More Than Words": 937399.9784,
+"Iris": 937399.9783,
+"Kiss Me": 937399.9782,
+"You Get What You Give": 937399.9781,
+"Semi-Charmed Life": 937299.978,
+"Bitch": 937299.9779,
+"Mysterious Ways": 937299.9777,
+"Discothèque": 937299.9776,
+"Go West": 937099.9773,
+"Friday I'm in Love": 937099.9772,
+"Where the Wild Roses Grow": 937099.9771,
+"Hurt": 965099.9876,
+"Tubthumping": 936899.9769,
+"Hello Afrika": 936899.9767,
+"Fields of Gold": 936799.9766,
+"Shape of My Heart": 950499.9703,
+"Virtual Insanity": 936799.9764,
+"Ordinary World": 936599.9763,
+"Come Undone": 968499.9919,
+"Laura non c'è": 936599.9761,
+"Unforgivable Sinner": 936399.976,
+"Alane": 936399.9759,
+"Samba de Janeiro": 936399.9757,
+"Better Off Alone": 936099.9756,
+"Sitting Down Here": 936099.9753,
+"No Matter What": 935999.9749,
+"Love Me for a Reason": 935999.9748,
+"Words": 935999.9747,
+"Doo Wop (That Thing)": 935899.9746,
+"Intergalactic": 935899.9745,
+"Nookie": 935899.9744,
+"Bawitdaba": 935599.9743,
+"Drinking in L.A.": 935599.9742,
+"Bring It All Back": 935599.9741,
+"C'est la vie": 935599.974,
+"Never Ever": 935599.9739,
+"Kiss the Rain": 935599.9738,
+"Barrel of a Gun": 935599.9737,
+"Free Your Mind": 935299.9736,
+"Finally": 935299.9735,
+"Show Me Love": 935199.9732,
+"What Can I Do?": 935199.9731,
+"Runaway": 934599.973,
+"Only When I Sleep": 934599.9729,
+"Turn Back Time": 934599.9728,
+"Love Is All Around": 934599.9727,
+"Think Twice": 934499.9726,
+"Fly Away": 934499.9725,
+"Are You Gonna Go My Way": 934499.9724,
+"It Ain't Over 'til It's Over": 934099.9723,
+"American Woman": 934099.9722,
+"Cannonball": 934099.9721,
+"Loser": 933799.972,
+"Where It's At": 933799.9719,
+"Buddy Holly": 933799.9718,
+"Everlong": 933799.9717,
+"My Hero": 933699.9716,
+"Learn to Fly": 933699.9715,
+"Big Me": 933699.9714,
+"Un-Break My Heart": 933699.9713,
+"I Believe I Can Fly": 933699.9712,
+"End of the Road": 933699.9711,
+"I'll Make Love to You": 933699.971,
+"Bump n' Grind": 933699.9709,
+"Hyperballad": 933699.9706,
+"It's Oh So Quiet": 933699.9705,
+"Army of Me": 933699.9704,
+"Hips Don't Lie": 993399.9993,
+"Crazy in Love": 991899.9992,
+"Numb": 991899.9991,
+"Can't Get You Out of My Head": 991799.999,
+"Viva la Vida": 989899.9989,
+"Boten Anna": 989299.9987,
+"Dragostea din tei": 989299.9986,
+"Beautiful Day": 988999.9985,
+"Whenever, Wherever": 988999.9984,
+"Bring Me to Life": 988299.9983,
+"Boulevard of Broken Dreams": 988299.9982,
+"Seven Nation Army": 986499.9981,
+"Mr. Brightside": 986299.998,
+"It's My Life": 986099.9978,
+"Complicated": 986099.9977,
+"Sk8er Boi": 985199.9976,
+"Without Me": 985199.9975,
+"The Real Slim Shady": 985099.9974,
+"Stan": 985099.9973,
+"In da Club": 982199.9967,
+"Rehab": 982199.9966,
+"You're Beautiful": 981499.9964,
+"Clocks": 981099.9963,
+"Yellow": 981099.9962,
+"The Scientist": 980799.9961,
+"Fix You": 980399.996,
+"Oops!... I Did It Again": 980399.9959,
+"Axel F": 980199.9958,
+"Hey Ya!": 978199.9956,
+"Where Is the Love": 978199.9955,
+"SexyBack": 977699.9952,
+"Cry Me a River": 977699.9951,
+"Bye Bye Bye": 977299.995,
+"Candy Shop": 975799.9949,
+"Love Story": 975799.9948,
+"Without You": 974699.9947,
+"Chop Suey!": 974699.9946,
+"My Immortal": 973699.9945,
+"Wake Me Up When September Ends": 973699.9944,
+"American Idiot": 973699.9943,
+"Mein Teil": 973699.9942,
+"Moi… Lolita": 972999.9941,
+"How You Remind Me": 972699.994,
+"Rockstar": 982299.9958,
+"All the Things She Said": 972699.9938,
+"Let's Get It Started": 972699.9937,
+"My Humps": 971999.9936,
+"Pump It": 971999.9935,
+"Bleeding Love": 971599.9933,
+"You Belong with Me": 971599.9931,
+"Sex on Fire": 970199.993,
+"Use Somebody": 970199.9929,
+"Somebody Told Me": 970199.9928,
+"Take Me Out": 970199.9927,
+"Chelsea Dagger": 970099.9926,
+"Goodbye My Lover": 970099.9925,
+"Bad Day": 970099.9924,
+"How to Save a Life": 969999.9923,
+"Chasing Cars": 969999.9922,
+"Feel": 969999.9921,
+"Rock DJ": 968499.992,
+"She's the One": 968499.9918,
+"Supreme": 968499.9917,
+"Angel": 968199.9916,
+"It Wasn't Me": 968199.9915,
+"Get Busy": 968199.9914,
+"Who Let the Dogs Out?": 967899.9913,
+"Aserejé (The Ketchup Song)": 967899.9911,
+"The Ketchup Song": 967899.9911,
+"Gasolina": 966999.991,
+"La Camisa Negra": 966999.9909,
+"La Tortura": 966999.9907,
+"Sexy Bitch": 966499.9906,
+"When Love Takes Over": 966499.9905,
+"World, Hold On": 966499.9904,
+"Love Generation": 966499.9903,
+"Call on Me": 966499.9902,
+"Satisfaction": 966499.9901,
+"One More Time": 966299.99,
+"Harder, Better, Faster, Stronger": 966299.9899,
+"Around the World (La La La La La)": 966299.9898,
+"Everytime We Touch": 966299.9897,
+"Evacuate the Dancefloor": 966299.9896,
+"Now You're Gone": 966299.9895,
+"Crying at the Discoteque": 965999.9893,
+"Murder on the Dancefloor": 965999.9892,
+"Groovejet": 965999.9891,
+"Lady (Hear Me Tonight)": 965999.989,
+"Fallin'": 965999.9889,
+"No One": 965999.9888,
+"If I Ain't Got You": 965999.9887,
+"If I Were a Boy": 965699.9886,
+"Baby Boy": 965699.9884,
+"Beautiful Liar": 965599.9883,
+"Survivor": 965599.9882,
+"Bootylicious": 965599.9881,
+"Independent Women Part I": 965099.988,
+"Independent Women": 965099.988,
+"Dirrty": 965099.9878,
+"Beautiful": 965099.9877,
+"Fighter": 965099.9875,
+"Candyman": 965099.9874,
+"Get the Party Started": 964399.9873,
+"Just Like a Pill": 964399.9872,
+"Sober": 964199.987,
+"Please Don't Leave Me": 964199.9869,
+"Trouble": 964199.9868,
+"Dear Mr. President": 964199.9867,
+"Don't Cha": 963599.9866,
+"Buttons": 963599.9865,
+"Hollaback Girl": 963599.9864,
+"Cool": 963599.9863,
+"The Sweet Escape": 963599.9862,
+"Promiscuous": 963299.986,
+"Say It Right": 963299.9859,
+"I'm Like a Bird": 963299.9858,
+"All Good Things (Come to an End)": 963299.9857,
+"Pon de Replay": 962899.9853,
+"Unfaithful": 962899.9852,
+"Yeah!": 962899.9851,
+"Hot in Herre": 962499.985,
+"Dilemma": 962499.9849,
+"Gold Digger": 962499.9848,
+"Stronger": 962499.9847,
+"Heartless": 962499.9846,
+"Ms. Jackson": 962499.9845,
+"Mockingbird": 962499.9844,
+"Cleanin' Out My Closet": 961799.9843,
+"Like Toy Soldiers": 961799.9842,
+"Just Lose It": 961799.9841,
+"When I'm Gone": 961799.984,
+"P.I.M.P.": 961799.9839,
+"21 Questions": 961799.9838,
+"Drop It Like It's Hot": 961799.9837,
+"Temperature": 961699.9836,
+"Low": 961699.9835,
+"Crank That": 961699.9834,
+"Crank That (Soulja Boy)": 961699.9834,
+"Paper Planes": 961699.9833,
+"Feel Good Inc.": 961699.9832,
+"Clint Eastwood": 961699.9831,
+"Duality": 961599.983,
+"Psychosocial": 961599.9829,
+"Toxicity": 961599.9828,
+"B.Y.O.B.": 961599.9827,
+"Aerials": 961499.9826,
+"Down with the Sickness": 961499.9825,
+"Last Resort": 961499.9824,
+"What I've Done": 961499.9822,
+"One Step Closer": 961499.9821,
+"Somewhere I Belong": 961399.982,
+"Breaking the Habit": 961399.9819,
+"Faint": 961399.9818,
+"St. Anger": 961399.9817,
+"The Day That Never Comes": 960999.9816,
+"Ich will": 960999.9815,
+"Sonne": 960999.9814,
+"Mutter": 959999.9813,
+"Amerika": 959999.9812,
+"Keine Lust": 959999.9811,
+"Rosenrot": 958699.981,
+"Benzin": 958699.9809,
+"Mein Herz brennt": 958699.9808,
+"Pussy": 958699.9807,
+"Durch den Monsun": 958399.9806,
+"Schrei": 958399.9805,
+"By the Way": 958399.9804,
+"Can't Stop": 958399.9803,
+"Snow (Hey Oh)": 958399.9802,
+"Dani California": 958399.9801,
+"Best of You": 958299.98,
+"The Pretender": 958299.9799,
+"Times like These": 958299.9798,
+"Welcome To The Black Parade": 958299.9797,
+"Misery Business": 957899.9796,
+"Decode": 957899.9795,
+"Fat Lip": 957899.9794,
+"In Too Deep": 957499.9793,
+"Still Waiting": 957499.9792,
+"Girlfriend": 957499.9791,
+"My Happy Ending": 956899.9789,
+"When You're Gone": 956899.9788,
+"Vertigo": 956899.9787,
+"Elevation": 956899.9786,
+"With You": 956899.9785,
+"Everytime": 956899.9784,
+"I'm a Slave 4 U": 956599.9783,
+"Gimme More": 956599.9782,
+"Piece of Me": 956599.9781,
+"Circus": 956499.978,
+"3": 956499.9779,
+"Music": 956499.9778,
+"Don't Tell Me": 956499.9777,
+"DIE ANOTHER DAY": 956499.9776,
+"4 Minutes": 956499.9775,
+"Slow": 956499.9772,
+"In Your Eyes": 956499.9771,
+"Love at First Sight": 956199.977,
+"Spinning Around": 956199.9769,
+"Black Coffee": 956199.9768,
+"Pure Shores": 956199.9767,
+"Whole Again": 955999.9766,
+"That's What You Get": 955999.9765,
+"I Don't Feel Like Dancin'": 955999.9764,
+"Take Your Mama": 955999.9763,
+"Human": 955999.9762,
+"When You Were Young": 955999.9761,
+"Supermassive Black Hole": 955999.976,
+"Starlight": 955999.9759,
+"Uprising": 955999.9758,
+"Time Is Running Out": 955999.9757,
+"I Bet You Look Good on the Dancefloor": 955599.9756,
+"Fluorescent Adolescent": 955599.9755,
+"Ruby": 955599.9754,
+"Standing in the Way of Control": 955599.9753,
+"Young Folks": 955599.9752,
+"Valerie": 955599.9751,
+"Back to Black": 955499.975,
+"You Know I'm No Good": 955499.9749,
+"Chasing Pavements": 955499.9748,
+"Hometown Glory": 955499.9747,
+"Warwick Avenue": 955299.9746,
+"Mercy": 955299.9745,
+"Smile": 955299.9744,
+"The Fear": 955299.9743,
+"1973": 955299.9742,
+"Dance with My Father": 954899.974,
+"Whatever You Like": 954899.9739,
+"Live Your Life": 954899.9738,
+"My Number One": 954899.9737,
+"Molitva": 954299.9735,
+"Fly on the Wings of Love": 953199.9731,
+"This Love": 951899.973,
+"She Will Be Loved": 951899.9729,
+"Makes Me Wonder": 951899.9728,
+"Sunday Morning": 951899.9727,
+"A Thousand Miles": 951699.9726,
+"Drops of Jupiter": 951699.9725,
+"Kryptonite": 951699.9724,
+"Here Without You": 951699.9723,
+"The Reason": 951699.9722,
+"Wherever You Will Go": 951699.9721,
+"Wake Up": 951599.9719,
+"You Raise Me Up": 951599.9717,
+"Uptown Girl": 951399.9716,
+"World of Our Own": 951399.9715,
+"The Climb": 951399.9714,
+"7 Things": 951299.9712,
+"Burnin' Up": 951299.9711,
+"Mad World": 950599.971,
+"Such Great Heights": 950599.9709,
+"Kids": 950599.9708,
+"Time to Pretend": 950599.9707,
+"Electric Feel": 950499.9706,
+"Fireflies": 950499.9705,
+"Bulletproof": 950499.9704,
+"Rollin' (Air Raid Vehicle)": 950499.9702,
+"Take a Look Around": 950399.97,
+"Not Fair": 950399.9699,
+"Russian Roulette": 950399.9697,
+"Meet Me Halfway": 950199.9696,
+"Imma Be": 950199.9694,
+"Rolling in the Deep": 997499.9996,
+"Someone Like You": 997499.9995,
+"Waka Waka (This Time for Africa)": 996399.9992,
+"Skyfall": 996399.9991,
+"Wake Me Up!": 993199.9989,
+"Somebody That I Used to Know": 991599.9987,
+"Get Lucky": 990199.9984,
+"Baby": 989599.9982,
+"Firework": 988799.998,
+"Roar": 988799.9979,
+"Shake It Off": 988599.9978,
+"Just the Way You Are": 987799.9973,
+"Grenade": 987399.9972,
+"Party Rock Anthem": 986399.997,
+"Titanium": 985899.9969,
+"Levels": 985899.9968,
+"Hey Brother": 985399.9967,
+"Thinking Out Loud": 984599.9964,
+"Timber": 984299.9962,
+"Counting Stars": 983499.9961,
+"Old Town Road": 983299.9959,
+"Set Fire to the Rain": 981699.9956,
+"Wrecking Ball": 981699.9955,
+"Chandelier": 981499.9954,
+"Royals": 981499.9953,
+"Take Me to Church": 981299.9952,
+"All of Me": 981299.9951,
+"Stay with Me": 980799.995,
+"Let Her Go": 980599.9949,
+"What Makes You Beautiful": 980599.9948,
+"Story of My Life": 979699.9947,
+"Radioactive": 979699.9946,
+"Believer": 979399.9945,
+"Thunder": 979399.9944,
+"A Sky Full of Stars": 979099.9943,
+"Paradise": 979099.9942,
+"Danza Kuduro": 978699.994,
+"Bailando": 978699.9939,
+"Lean On": 978699.9938,
+"Sorry": 978699.9937,
+"Love Yourself": 977699.9935,
+"Havana": 977299.9933,
+"New Rules": 977299.9932,
+"One Kiss": 977299.9931,
+"Side to Side": 977199.9928,
+"Problem": 977199.9927,
+"Dark Horse": 976899.9926,
+"California Gurls": 976899.9925,
+"Teenage Dream": 976899.9924,
+"Last Friday Night (T.G.I.F.)": 976899.9923,
+"E.T.": 976899.9922,
+"Part of Me": 976899.9921,
+"Unconditionally": 976599.992,
+"Born This Way": 976599.9919,
+"Telephone": 976599.9917,
+"Judas": 976399.9916,
+"The Edge of Glory": 976399.9915,
+"Applause": 976399.9914,
+"Bad Blood": 975999.9913,
+"We Are Never Ever Getting Back Together": 975999.9912,
+"I Knew You Were Trouble": 975999.9911,
+"22": 975999.991,
+"Look What You Made Me Do": 975999.9909,
+"Style": 975999.9908,
+"Wildest Dreams": 975999.9907,
+"Delicate": 975799.9906,
+"Me!": 975799.9905,
+"Lover": 975799.9904,
+"Cruel Summer": 975499.9903,
+"You Need to Calm Down": 975499.9902,
+"Can't Feel My Face": 975099.99,
+"The Hills": 975099.9899,
+"I Feel It Coming": 975099.9898,
+"Hotline Bling": 975099.9897,
+"One Dance": 973499.9896,
+"God's Plan": 973499.9895,
+"In My Feelings": 973499.9894,
+"Started from the Bottom": 973299.9893,
+"Humble": 973299.9892,
+"Alright": 973299.9891,
+"Swimming Pools (Drank)": 972999.989,
+"Sicko Mode": 972999.9889,
+"Goosebumps": 972999.9888,
+"Not Afraid": 972999.9887,
+"Rap God": 971999.9886,
+"The Monster": 971999.9885,
+"Headlights": 971999.9884,
+"Walk on Water": 971699.9883,
+"Killshot": 971699.9882,
+"Can't Hold Us": 970899.988,
+"See You Again": 970899.9879,
+"Black and Yellow": 970899.9878,
+"Young, Wild & Free": 970899.9877,
+"Super Bass": 970399.9876,
+"Starships": 970399.9875,
+"Anaconda": 970399.9874,
+"Pound the Alarm": 969899.9873,
+"Price Tag": 969899.9872,
+"Domino": 969899.9871,
+"Bang Bang": 968899.987,
+"Flashlight": 968899.9869,
+"Treasure": 968899.9867,
+"When I Was Your Man": 968699.9866,
+"That's What I Like": 968699.9865,
+"24K Magic": 968699.9864,
+"The Lazy Song": 968099.9863,
+"Marry You": 968099.9862,
+"Give Me Everything": 968099.9861,
+"International Love": 967799.986,
+"Fireball": 967799.9859,
+"Time of Our Lives": 967799.9858,
+"Only Girl (In the World)": 967799.9857,
+"What's My Name?": 967499.9856,
+"S&M": 967499.9855,
+"Where Have You Been": 967499.9854,
+"Stay": 979099.9975,
+"Work": 965999.9852,
+"This Is What You Came For": 965999.9851,
+"Bitch Better Have My Money": 965799.985,
+"Run the World": 965799.9849,
+"Love On Top": 965799.9848,
+"Best Thing I Never Had": 965799.9847,
+"Formation": 965399.9846,
+"We Can't Stop": 965399.9845,
+"Party in the U.S.A.": 965399.9844,
+"Malibu": 964499.9843,
+"Die Young": 964499.9842,
+"We R Who We R": 964499.9841,
+"Elastic Heart": 964199.9839,
+"Unstoppable": 964199.9838,
+"Snowman": 964199.9837,
+"The Greatest": 963099.9836,
+"Feel So Close": 963099.9834,
+"Sweet Nothing": 962599.9832,
+"We'll Be Coming Back": 962599.9831,
+"Animals": 962099.983,
+"Don't You Worry Child": 962099.9829,
+"Save The World": 962099.9828,
+"Waiting for Love": 962099.9827,
+"The Nights": 961899.9826,
+"Addicted to You": 961899.9824,
+"Clarity": 960699.9823,
+"Stay the Night": 960699.9822,
+"Rather Be": 960699.9821,
+"Sun Is Shining": 960299.982,
+"I Follow Rivers": 960299.9819,
+"Prayer in C": 960299.9818,
+"Waves": 960299.9817,
+"Cheerleader": 959099.9816,
+"Rude": 959099.9815,
+"Am I Wrong": 959099.9814,
+"Stole the Show": 958899.9813,
+"Firestone": 958899.9812,
+"It Ain't Me": 958899.9811,
+"Alone": 958099.981,
+"Sing Me to Sleep": 958099.9809,
+"Symphony": 958099.9808,
+"Lush Life": 958099.9807,
+"Ain't My Fault": 957899.9806,
+"Dancing on My Own": 957899.9805,
+"Hey Mama": 957899.9804,
+"Memories": 957299.9802,
+"Turn Me On": 957299.9801,
+"Where Them Girls At": 956899.98,
+"Who's That Chick?": 956899.9799,
+"Barbra Streisand": 956899.9798,
+"Mr. Saxobeat": 956899.9797,
+"Stereo Love": 956899.9796,
+"Loca People": 956899.9795,
+"Tacata'": 956899.9794,
+"Ai Se Eu Te Pego": 956599.9793,
+"Alors on danse": 956599.9792,
+"Papaoutai": 956599.9791,
+"Budapest": 956499.979,
+"Riptide": 956499.9789,
+"Shut Up and Dance": 956499.9788,
+"Pompeii": 956499.9787,
+"Little Talks": 956299.9786,
+"Ho Hey": 956299.9785,
+"I Will Wait": 956299.9784,
+"Little Lion Man": 955999.9783,
+"Cave": 955999.9782,
+"Demons": 955999.9781,
+"Stressed Out": 954699.978,
+"Ride": 954699.9779,
+"Heathens": 954699.9778,
+"Do I Wanna Know?": 954699.9777,
+"R U Mine?": 954299.9776,
+"Why'd You Only Call Me When You're High?": 954299.9775,
+"Pumped Up Kicks": 954299.9774,
+"Tongue Tied": 954099.9773,
+"We Are Young": 954099.9772,
+"Some Nights": 954099.9771,
+"Hall of Fame": 952599.977,
+"The Man Who Can't Be Moved": 952599.9769,
+"Sing": 952599.9767,
+"The A Team": 952199.9766,
+"Lego House": 952199.9765,
+"Castle on the Hill": 952199.9764,
+"Galway Girl": 951699.9763,
+"I Don't Care": 951699.9762,
+"Beautiful People": 951699.9761,
+"Something Just Like This": 951599.976,
+"Hymn for the Weekend": 951599.9759,
+"Adventure of a Lifetime": 951599.9758,
+"Magic": 951599.9757,
+"Every Teardrop Is a Waterfall": 951499.9756,
+"Closer": 951499.9755,
+"Don't Let Me Down": 951499.9754,
+"Roses": 951299.9753,
+"#SELFIE": 951299.9752,
+"Circles": 950999.975,
+"Better Now": 950999.9749,
+"Congratulations": 950999.9748,
+"Psycho": 950999.9747,
+"Lucid Dreams": 950999.9746,
+"Sad!": 950999.9745,
+"Someone You Loved": 950999.9744,
+"Before You Go": 949699.9743,
+"Sign of the Times": 949699.9741,
+"Best Song Ever": 949699.974,
+"Night Changes": 949699.9739,
+"Drag Me Down": 949699.9738,
+"Steal My Girl": 949699.9737,
+"One Thing": 949499.9736,
+"Too Good at Goodbyes": 949499.9735,
+"I'm Not the Only One": 949499.9734,
+"Writing's on the Wall": 949199.9733,
+"When We Were Young": 949199.9732,
+"Send My Love (To Your New Lover)": 949199.9731,
+"Video Games": 948899.973,
+"Summertime Sadness": 948899.9729,
+"Young and Beautiful": 948899.9728,
+"Born to Die": 948899.9727,
+"Stitches": 948699.9726,
+"Treat You Better": 948699.9725,
+"There's Nothing Holdin' Me Back": 948699.9724,
+"Attention": 948599.9723,
+"Marvin Gaye": 948599.9721,
+"Maps": 948499.9719,
+"Payphone": 948499.9718,
+"Girls Like You": 948499.9717,
+"One More Night": 948499.9716,
+"Let Me Love You": 948499.9715,
+"Cold Water": 948499.9714,
+"Boyfriend": 948299.9713,
+"Beauty and a Beat": 948299.9712,
+"Where Are Ü Now": 948099.971,
+"Safe and Sound": 948099.9709,
+"Fuego": 947899.9705,
+"Arcade": 947899.9704,
+"Soldi": 947799.9703,
+"Satellite": 947799.9702,
+"Only Teardrops": 947799.9701,
+"Undo": 947399.97,
+"Amar pelos dois": 947399.9699,
+"Boy with Luv": 947399.9698,
+"DNA": 947399.9697,
+"Fake Love": 947399.9696,
+"Kill This Love": 947399.9695,
+"When the Party's Over": 946999.9693,
+"Bury a Friend": 946999.9692,
+"Everything I Wanted": 946999.969,
+"Holocene": 946999.9688,
+"Midnight City": 946999.9687,
+"Deutschland": 946999.9686,
+"Dicke Titten": 946999.9685,
+"Hardwired": 946999.9684,
+"Moth into Flame": 946899.9683,
+"Square Hammer": 946899.9682,
+"Dance Macabre": 946899.9681,
+"Juice": 946399.9679,
+"Truth Hurts": 946399.9678,
+"Juju on That Beat (TZ Anthem)": 945899.9676,
+"Juju on That Beat": 945899.9676,
+"Harlem Shake": 945899.9675,
+"Turn Down for What": 945899.9674,
+"Friday": 945599.9673,
+"PPAP (Pen-Pineapple-Apple-Pen)": 945599.9672,
+"Baby Shark": 945599.9671,
+"Tusa": 944799.967,
+"Mi Gente": 944799.9669,
+"Taki Taki": 944799.9668,
+"Calma": 944799.9667,
+"Con Calma": 943799.9666,
+"I Like It": 943799.9665,
+"Bodak Yellow": 943799.9664,
+"Finesse": 943299.9663,
+"No Tears Left to Cry": 943299.9662,
+"God Is a Woman": 943299.9661,
+"Into You": 943299.966,
+"Dangerous Woman": 943299.9659,
+"Break Free": 943299.9658,
+"Love Me like You Do": 943299.9657,
+"Burn": 943299.9656,
+"On My Mind": 943299.9655,
+"Lights": 943299.9654,
+"Hold Back the River": 943299.9652,
+"Renegades": 943299.9651,
+"Jealous": 943199.965,
+"Jar of Hearts": 943199.9649,
+"A Thousand Years": 943199.9648,
+"Just Give Me a Reason": 943199.9647,
+"Try": 943199.9646,
+"Raise Your Glass": 943199.9645,
+"Blow Me (One Last Kiss)": 943099.9643,
+"What About Us": 943099.9642,
+"Die with a Smile": 998199.9997,
+"Espresso": 997499.9996,
+"Bad Habits": 997499.9995,
+"Good 4 U": 996599.9993,
+"Levitating": 993999.9992,
+"Watermelon Sugar": 993999.9991,
+"APT.": 993999.999,
+"Anti-Hero": 987599.9989,
+"Birds of a Feather": 987599.9988,
+"Beautiful Things": 986799.9987,
+"A Bar Song (Tipsy)": 983399.9985,
+"Texas Hold 'Em": 983399.9984,
+"I Wanna Be Your Slave": 982499.9981,
+"Butter": 980399.9979,
+"Easy on Me": 979699.9978,
+"Shivers": 979699.9977,
+"Heat Waves": 979099.9976,
+"Peaches": 972199.9974,
+"Save Your Tears": 972199.9973,
+"Don't Start Now": 966699.9971,
+"Dance the Night": 964699.997,
+"Houdini": 962499.9969,
+"Padam Padam": 962499.9968,
+"Good Luck, Babe!": 960299.9967,
+"Pink Pony Club": 960299.9966,
+"Golden": 957599.9961,
+"The Code": 954899.9956,
+"Wasted Love": 954899.9955,
+"Stefania": 953399.9954,
+"Unholy": 953399.9953,
+"Stick Season": 947799.9951,
+"Not Like Us": 943299.9949,
+"WAP": 943299.9948,
+"Montero (Call Me by Your Name)": 942099.9947,
+"Industry Baby": 942099.9946,
+"Jerusalema": 938499.9945,
+"Pedro": 938499.9944,
+"Happier Than Ever": 938199.9943,
+"What Was I Made For?": 938199.9942,
+"Therefore I Am": 937599.9941,
+"I'm Good (Blue)": 936599.994,
+"Vampire": 936599.9939,
+"Kill Bill": 936599.9938,
+"Cardigan": 936299.9936,
+"Willow": 936299.9935,
+"Fortnight": 936299.9934,
+"Karma": 934499.9932,
+"Lavender Haze": 934499.9931,
+"Is It Over Now?": 934099.993,
+"All Too Well": 934099.9929,
+"Ordinary": 934099.9928,
+"Too Sweet": 934099.9927,
+"Messy": 933899.9926,
+"That's So True": 933899.9925,
+"Sailor Song": 933899.9924,
+"Escapism": 933699.9923,
+"Snooze": 933699.9922,
+"Paint the Town Red": 933699.9921,
+"Say So": 933699.992,
+"Kiss Me More": 933699.9919,
+"Need to Know": 933699.9918,
+"Savage": 933699.9917,
+"Up": 933199.9916,
+"Super Gremlin": 933199.9915,
+"Luther": 933199.9914,
+"TV Off": 932299.9913,
+"Godzilla": 932299.9912,
+"Mood": 932299.9911,
+"Savage Love (Laxed – Siren Beat)": 928899.991,
+"Toosie Slide": 928899.9909,
+"Rich Flex": 928899.9908,
+"First Class": 928899.9907,
+"Lovin on Me": 928899.9906,
+"The Box": 928899.9905,
+"Whoopty": 928899.9903,
+"Astronaut in the Ocean": 928899.9902,
+"Beggin'": 928899.9901,
+"Coraline": 927999.99,
+"The Loneliest": 927999.9898,
+"Due vite": 927999.9897,
+"Fai rumore": 926499.9896,
+"Brividi": 926499.9895,
+"Think About Things": 926499.9894,
+"Voilà": 926499.9893,
+"Je me casse": 926499.9892,
+"Embers": 926499.9891,
+"Queen of Kings": 924699.989,
+"Unicorn": 924699.9889,
+"My Sister's Crown": 924699.9888,
+"Doomsday Blue": 924699.9886,
+"We Will Rave": 924699.9885,
+"Zari": 924699.9884,
+"Teresa & Maria": 924699.9883,
+"Mon amour": 924699.9882,
+"Snap": 924699.9881,
+"Give That Wolf a Banana": 923099.988,
+"Spaceman": 923099.9879,
+"Trenulețul": 923099.9878,
+"Shum": 923099.9877,
+"Bird of Pray": 922199.9876,
+"Milkshake Man": 922199.9875,
+"New Day Will Rise": 922199.9874,
+"Bur man laimi": 921999.9873,
+"Ice Cream": 921999.9872,
+"How You Like That": 921999.9871,
+"Pink Venom": 921999.987,
+"Shut Down": 921999.9869,
+"Permission to Dance": 921999.9867,
+"Life Goes On": 921999.9866,
+"My Universe": 921999.9865,
+"Seven": 921999.9864,
+"Standing Next to You": 921999.9863,
+"Like Crazy": 921999.9862,
+"Super Shy": 921999.9861,
+"Cupid": 921599.986,
+"Magnetic": 921599.9858,
+"Soda Pop": 921599.9857,
+"How It's Done": 921199.9856,
+"Your Idol": 921199.9855,
+"Takedown": 921199.9854,
+"What It Sounds Like": 920299.9853,
+"Manchild": 920299.9852,
+"Feather": 919599.985,
+"Lunch": 919599.9848,
+"Your Power": 919299.9846,
+"My Future": 919299.9844,
+"Guess": 918599.9843,
+"360": 918599.9842,
+"Apple": 918599.9841,
+"Von Dutch": 918599.984,
+"Speed Drive": 918599.9839,
+"Sweet but Psycho": 918599.9838,
+"Kings and Queens": 918599.9837,
+"Head & Heart": 918599.9836,
+"Business": 918599.9834,
+"Where Did You Go?": 918599.9833,
+"Bad Memories": 918599.9832,
+"Prada": 918599.9831,
+"Miracle": 918399.983,
+"Rush": 918399.9829,
+"Creepin": 918399.9828,
+"Cry for Me": 916799.9826,
+"Take My Breath": 916799.9824,
+"Positions": 915899.9823,
+"34+35": 915899.9822,
+"Yes, And?": 915899.9821,
+"We Can't Be Friends (Wait for Your Love)": 915599.982,
+"We Can't Be Friends": 915599.982,
+"Rain on Me": 915599.9819,
+"Stupid Love": 915599.9818,
+"Midnight Sky": 915599.9817,
+"Used to Be Young": 914699.9816,
+"Angels like You": 914699.9815,
+"Late Night Talking": 914699.9814,
+"Music for a Sushi Restaurant": 914699.9813,
+"Azizam": 914699.9811,
+"Sapphire": 914699.981,
+"Celestial": 914699.9809,
+"Visiting Hours": 914699.9808,
+"Overpass Graffiti": 914699.9807,
+"Forget Me": 914699.9804,
+"Wish You the Best": 914699.9803,
+"Pointless": 914699.9802,
+"Bones": 914699.9801,
+"Enemy": 914699.98,
+"Sharks": 914699.9799,
+"Higher Power": 914699.9798,
+"We Pray": 913799.9796,
+"Sunroof": 913799.9795,
+"Until I Found You": 913799.9794,
+"Glimpse of Us": 910799.9793,
+"I Ain't Worried": 910799.9792,
+"Hold My Hand": 910799.9791,
+"Under the Influence": 910099.979,
+"About Damn Time": 910099.9789,
+"Break My Soul": 910099.9788,
+"Cuff It": 910099.9787,
+"Calm Down": 909899.9785,
+"Water": 909899.9784,
+"Tití Me Preguntó": 909099.9783,
+"Dakiti": 909099.9782,
+"Despechá": 909099.9781,
+"Shakira: Bzrp Music Sessions, Vol. 53": 908699.978,
+"TQG": 908699.9779,
+"Pepas": 908699.9778,
+"Bichota": 908699.9777,
+"DTMF": 908499.9776,
+"Nuevayol": 908499.9775,
+"Gata Only": 908499.9774,
+"Si no estás": 908099.9773,
+"Last Night": 908099.9772,
+"I Had Some Help": 908099.9771,
+"I Remember Everything": 908099.9769,
+"Something in the Orange": 908099.9768,
+"Austin": 908099.9767,
+"Love Somebody": 908099.9766,
+"Lux Æterna": 908099.9765,
+"72 Seasons": 908099.9764,
+"Zeit": 907699.9763,
+"Zick Zack": 907699.9761,
+"Adieu": 907499.976,
+"Angst": 907499.9759,
+"Mary on a Cross": 907499.9758,
+"Angry": 907499.9757,
+"Now and Then": 907399.9756,
+"I Still Have Faith in You": 907399.9755,
+"Don't Shut Me Down": 907399.9754,
+"Soon May the Wellerman Come": 905799.9753,
+"We Don't Talk About Bruno": 905799.9752,
+"Surface Pressure": 905799.9751,
+"I'm Just Ken": 905199.975,
+"Traitor": 904999.9746,
+"Brutal": 904999.9745,
+"Déjà Vu": 904999.9744,
+"Get Him Back!": 904999.9743,
+"Bad Idea Right?": 904999.9742,
+"Obsessed": 904999.9741,
+"Belong Together": 904999.9739,
+"Undressed": 904999.9738,
+"Back to Friends": 904999.9737,
+"Love Me Not": 904599.9736,
+"Sports Car": 904599.9735,
+"Nokia": 904599.9734,
+"Revolving Door": 904599.9733,
+"Man I Need": 904599.9732,
+"Where Is My Husband!": 904599.9731,
+"Opalite": 904599.973,
+"Folded": 904599.9729,
+"Bloodline": 904599.9728,
+"Mystical Magical": 904599.9727,
+"Just Keep Watching": 904599.9726,
+"Midnight Sun": 904599.9724,
+"Stateside": 901299.9723,
+"Dracula": 901299.9722
+}
+},
+"tagi_pois": {
+"perinne-biisit-ulk": {
+"Enter Sandman": [
+"ruotsi"
+],
+"Perfect": [
+"ruotsi"
+],
+"Satisfaction": [
+"ruotsi"
+],
+"Beautiful Things": [
+"ruotsi"
+],
+"While My Guitar Gently Weeps": [
+"ruotsi"
+],
+"Bones": [
+"ruotsi"
+],
+"Patient Zero": [
+"ruotsi"
+],
+"Sunflower": [
+"ruotsi"
+],
+"Circles": [
+"ruotsi"
+],
+"Help!": [
+"ruotsi"
+],
+"All I Want for Christmas Is You": [
+"ruotsi"
+],
+"Wish You Were Here": [
+"ruotsi"
+],
+"Sign of the Times": [
+"ruotsi"
+],
+"Don't Stop the Music": [
+"ruotsi"
+],
+"Waiting On a Friend": [],
+"DNA": [
+"ruotsi"
+],
+"Karma": [
+"ruotsi"
+],
+"Hurt": [
+"ruotsi"
+],
+"Judas": [
+"ruotsi"
+],
+"Radioactive": [
+"ruotsi"
+],
+"Just the Way You Are": [
+"ruotsi"
+],
+"Somebody To Love": [
+"ruotsi"
+],
+"Better Now": [
+"ruotsi"
+],
+"Touch Me": [
+"ruotsi"
+],
+"Close To You": [
+"ruotsi"
+],
+"Russia Privjet": [
+"ruotsi"
+],
+"Save ME": [
+"ruotsi"
+],
+"Memories": [
+"ruotsi"
+],
+"Paradise": [
+"ruotsi"
+],
+"Wolves": [
+"ruotsi"
+]
+},
+"hitit-biisit": {
+"Happy": [
+"ulko-1970",
+"ulko-2000",
+"v-1970",
+"v-2000"
+],
+"Light My Fire": [
+"ulko-1970",
+"ulko-1980",
+"ulko-1990",
+"v-1970",
+"v-1980",
+"v-1990"
+],
+"Dynamite": [
+"ulko-1970",
+"ulko-1990",
+"ulko-2000",
+"v-1970",
+"v-1990",
+"v-2000"
+],
+"Love": [
+"ulko-1970",
+"ulko-1980",
+"ulko-2000",
+"ulko-2010",
+"ulko-2020"
+],
+"Holiday": [
+"ulko-1970",
+"ulko-1990",
+"ulko-2010",
+"v-1970",
+"v-1990",
+"v-2010"
+],
+"I Don't Want to Miss a Thing": [
+"ulko-1970",
+"ulko-1980",
+"v-1970",
+"v-1980"
+],
+"Time After Time": [
+"ulko-1970",
+"ulko-1990",
+"ulko-2020",
+"v-1970",
+"v-2020"
+],
+"Call on Me": [
+"ulko-1970",
+"ulko-2020",
+"v-1970",
+"v-2020"
+],
+"Radioactive": [
+"ulko-1970",
+"ulko-1980",
+"v-1970",
+"v-1980"
+],
+"I Got You Babe": [
+"ulko-1970",
+"ulko-1990",
+"v-1970",
+"v-1990"
+],
+"Big in Japan": [
+"ulko-1970",
+"ulko-1990",
+"v-1970",
+"v-1990"
+],
+"Sweet Dreams (Are Made of This)": [
+"ulko-1970",
+"ulko-2020",
+"v-1970",
+"v-2020"
+],
+"Love Me Tender": [
+"ulko-1970"
+],
+"Valerie": [
+"ulko-1970",
+"v-1970"
+],
+"Don't Stop Believin'": [
+"ulko-1970",
+"v-1970"
+],
+"Kiss": [
+"ulko-1970",
+"v-1970"
+],
+"Hound Dog": [
+"ulko-1970",
+"v-1970"
+],
+"Waterfalls": [
+"ulko-1970",
+"v-1970"
+],
+"Brothers in Arms": [
+"ulko-1970",
+"v-1970"
+],
+"Brown Eyed Girl": [],
+"Wonderful World": [],
+"All You Need Is Love": [
+"ulko-1980",
+"v-1980"
+],
+"Get Lucky": [
+"ulko-1980",
+"v-1980"
+],
+"Layla": [
+"ulko-1980",
+"v-1980"
+],
+"You Are Not Alone": [
+"ulko-1980",
+"v-1980"
+],
+"Knockin' on Heaven's Door": [
+"ulko-1980",
+"v-1980"
+],
+"Proud Mary": [
+"ulko-1980",
+"v-1980"
+],
+"ABC": [
+"ulko-1980",
+"v-1980"
+],
+"Satisfaction": [
+"ulko-1980",
+"v-1980"
+],
+"Have You Ever Seen the Rain?": [
+"ulko-1980",
+"ulko-1990",
+"v-1980",
+"v-1990"
+],
+"One Love": [
+"ulko-1980",
+"ulko-1990",
+"v-1980",
+"v-1990"
+],
+"Imagine": [
+"ulko-2010",
+"v-2010"
+],
+"Yesterday": [
+"ulko-1990",
+"ulko-2000",
+"ulko-2010",
+"v-1990",
+"v-2000",
+"v-2010"
+],
+"Let It Go": [
+"ulko-1990",
+"v-1990"
+],
+"We Are the World": [
+"ulko-1990",
+"v-1990"
+],
+"Paparazzi": [
+"ulko-1990",
+"ulko-2010",
+"v-1990",
+"v-2010"
+],
+"Celebration": [
+"ulko-1990",
+"ulko-2010",
+"ulko-2020",
+"v-1990",
+"v-2010",
+"v-2020"
+],
+"Timber": [
+"ulko-1990",
+"v-1990"
+],
+"Stan": [
+"ulko-1990",
+"v-1990"
+],
+"I Love Rock 'n' Roll": [
+"ulko-1990",
+"v-1990"
+],
+"In da Club": [
+"ulko-1990",
+"v-1990"
+],
+"Wake Me Up When September Ends": [
+"ulko-1990",
+"v-1990"
+],
+"Here I Go Again": [
+"ulko-1990",
+"v-1990"
+],
+"Beautiful": [
+"ulko-1990",
+"v-1990"
+],
+"Respect": [
+"ulko-1990",
+"v-1990"
+],
+"Whistle": [
+"ulko-1990",
+"ulko-2020",
+"v-1990",
+"v-2020"
+],
+"Now You're Gone": [
+"ulko-1990",
+"v-1990"
+],
+"Hold Me Now": [
+"ulko-1990",
+"v-1990"
+],
+"Where Is the Love": [
+"ulko-1990",
+"v-1990"
+],
+"Together Forever": [
+"ulko-1990",
+"v-1990"
+],
+"Poker Face": [
+"ulko-2010",
+"v-2010"
+],
+"Smells Like Teen Spirit": [
+"ulko-2000",
+"v-2000"
+],
+"Roadrunner": [
+"ulko-2000",
+"v-2000"
+],
+"Abracadabra": [
+"ulko-2000",
+"v-2000"
+],
+"Never Gonna Give You Up": [
+"ulko-2000",
+"v-2000"
+],
+"Shallow": [
+"ulko-2000",
+"v-2000"
+],
+"Creep": [
+"ulko-2000",
+"v-2000"
+],
+"La Bamba": [
+"ulko-2000",
+"v-2000"
+],
+"Fly Me to the Moon": [
+"ulko-2000",
+"v-2000"
+],
+"Africa": [
+"ulko-2000",
+"v-2000"
+],
+"Bring Me to Life": [
+"ulko-2010",
+"v-2010"
+],
+"Purple Rain": [
+"ulko-2010",
+"v-2010"
+],
+"Apologize": [
+"ulko-2010",
+"v-2010"
+],
+"Losing My Religion": [
+"ulko-2010",
+"v-2010"
+],
+"Love Story": [
+"ulko-2010",
+"v-2010"
+],
+"Please Please Please": [
+"ulko-2010",
+"v-2010"
+],
+"Somebody Told Me": [
+"ulko-2010",
+"v-2010"
+],
+"Take Me Out": [
+"ulko-2010",
+"v-2010"
+],
+"Enjoy the Silence": [
+"ulko-2010",
+"v-2010"
+],
+"Firestarter": [
+"ulko-2010",
+"ulko-2020",
+"v-2010",
+"v-2020"
+],
+"Bad Day": [
+"ulko-2010",
+"v-2010"
+],
+"Nothing Else Matters": [
+"ulko-2020",
+"v-2020"
+],
+"Last Christmas": [
+"ulko-2020",
+"v-2020"
+],
+"My Way": [
+"ulko-2020",
+"v-2020"
+],
+"Wannabe": [
+"ulko-2020",
+"v-2020"
+],
+"Diamonds": [
+"ulko-2020",
+"v-2020"
+],
+"Enter Sandman": [
+"ulko-2020",
+"v-2020"
+],
+"One": [
+"ulko-2020",
+"v-2020"
+],
+"Counting Stars": [
+"ulko-2020",
+"v-2020"
+],
+"Beautiful Day": [
+"ulko-2020",
+"v-2020"
+],
+"Hero": [
+"ulko-2020",
+"v-2020"
+],
+"Poison": [
+"ulko-2020",
+"v-2020"
+],
+"Sorry": [
+"ulko-2020",
+"v-2020"
+],
+"With or Without You": [
+"ulko-2020",
+"v-2020"
+],
+"Hallelujah": [
+"ulko-2020",
+"v-2020"
+],
+"Complicated": [
+"ulko-2020",
+"v-2020"
+],
+"Everybody": [
+"ulko-2020",
+"v-2020"
+],
+"Dreams": [
+"ulko-2020",
+"v-2020"
+],
+"Forever Young": [
+"ulko-2020"
+],
+"Paradise": [
+"ulko-2020",
+"v-2020"
+],
+"Heart of Gold": [
+"ulko-2020",
+"v-2020"
+],
+"One More Time": [
+"ulko-2020",
+"v-2020"
+],
+"Rude": [
+"ulko-2020",
+"v-2020"
+],
+"Sugar": [
+"ulko-2020",
+"v-2020"
+],
+"What's Up?": [
+"ulko-2020",
+"v-2020"
+],
+"Story of My Life": [
+"ulko-2020",
+"v-2020"
+],
+"Thank You": [
+"ulko-2020",
+"v-2020"
+],
+"Girlfriend": [
+"ulko-2020",
+"v-2020"
+],
+"Black Magic": [
+"ulko-2020",
+"v-2020"
+],
+"Venus": [
+"ulko-2020",
+"v-2020"
+],
+"Rollin": [
+"ulko-2020",
+"v-2020"
+]
+}
+},
+"pois": {
+"ulkom-reggaebiisi": [
+"4 In the Morning",
+"All of Me",
+"Around The World",
+"Arrasando",
+"Baby",
+"Beat It",
+"Beautiful",
+"Beggin'",
+"Believer",
+"Boys Don't Cry",
+"CAFé CON RON",
+"Crazy in Love",
+"Dallas Major",
+"Dancing Queen",
+"Danger Zone",
+"Danza Kuduro",
+"Demons",
+"Despacito",
+"Drop It Like It's Hot",
+"Dynamite",
+"Feel So Different",
+"Feel This Moment",
+"Forever Young",
+"Fuck You",
+"Gasolina",
+"Golden",
+"Happy",
+"Havana",
+"Hello",
+"Heroes",
+"Hey Baby (Drop It to the Floor)",
+"Hips Don't Lie",
+"House of the Rising Sun",
+"How Deep Is Your Love",
+"I Like It",
+"I Like To Move It",
+"Imagine",
+"International Love",
+"Jingle Bells",
+"Just A Girl",
+"La vie en rose",
+"Last Christmas",
+"Lento",
+"Light My Fire",
+"Mr Blue Sky",
+"Mujer Latina",
+"MÍA",
+"On the Floor",
+"One",
+"One More Time",
+"Our House",
+"Rich Girl",
+"Ride",
+"Riders On the Storm",
+"Right Now (Na Na Na)",
+"SORRY",
+"Snoop Dogg",
+"Somewhere Only We Know",
+"Still D.R.E.",
+"Take Me to Church",
+"The Last Day of Our Acquaintance",
+"The Next Episode",
+"Three Babies",
+"Walking on Sunshine",
+"We Are One (Ole Ola)",
+"We Don't Care",
+"West End Girl",
+"What You Waiting For?",
+"Wind It Up",
+"Wish You Were Here",
+"Woman",
+"Womanizer"
+],
+"ulkom-diskobiisi": [
+"Africa",
+"Ain't No Sunshine",
+"Alors on danse",
+"Bad",
+"Beat It",
+"Black or White",
+"Call Me Maybe",
+"Careless Whisper",
+"Chiquitita",
+"Dancing Lasha Tumbai",
+"Delilah",
+"Down Under",
+"Earth Song",
+"Faith",
+"Fernando",
+"Fly Me to the Moon",
+"Forever Young",
+"Golden",
+"Good Vibrations",
+"Happy",
+"Happy New Year",
+"Have You Ever Seen the Rain",
+"Heal the World",
+"Help",
+"Hero",
+"Hold the Line",
+"I Will Always Love You",
+"Imagine",
+"Insomnia",
+"Jambalaya (On the Bayou)",
+"La Bamba",
+"Mr. Blue Sky",
+"No Woman No Cry",
+"Nothing Compares 2 U",
+"Photograph",
+"Purple Rain",
+"Rock Around The Clock",
+"Roxanne",
+"Sailing",
+"Say Say Say",
+"Shout",
+"Smooth Criminal",
+"Stand by Me",
+"Starboy",
+"Summer Nights",
+"Surfin' U.S.A.",
+"Tainted Love",
+"Thank You for the Music",
+"The Gambler",
+"The One",
+"Waterloo",
+"When a Man Loves a Woman",
+"Wish You Were Here"
+],
+"ulkom-saksa-biisi": [
+"Axel F",
+"Break Free",
+"But The Best For You",
+"Dancing In the Dark",
+"Dreams",
+"Euphoria",
+"Faded",
+"Hallelujah",
+"Happy",
+"Have You Ever Seen the Rain",
+"Heart of Gold",
+"Hold the Line",
+"Hot and Cold",
+"How Deep Is Your Love",
+"I Was Made For Lovin' You",
+"I Will Survive",
+"It's My Life",
+"Last Christmas",
+"Monster",
+"One More Time",
+"Paint It Black",
+"Poison",
+"Skyfall",
+"Stripped",
+"Sugar",
+"The Rhythm Of The Night",
+"The Summer",
+"Truly Madly Deeply",
+"Unholy",
+"Waka Waka (This Time for Africa)",
+"Yellow",
+"Yesterday",
+"You Are Not Alone"
+],
+"ulkom-italia-biisi": [
+"Africa",
+"Angels We Have Heard On High",
+"Can't Help Falling In Love",
+"Chez Keith et Anita",
+"Cruel Summer",
+"DNA",
+"DNA (More Than A Game)",
+"Diamonds",
+"Dolce francia",
+"End of Time",
+"FEEL",
+"Gravity",
+"Hallelujah",
+"Happy",
+"Hasta Siempre",
+"Highway To Hell",
+"J'arrive à toi",
+"Jailhouse Rock",
+"La vie en rose",
+"Le pingouin",
+"Lose Control",
+"Love Me Tender",
+"OFF MY FACE",
+"One More Time",
+"Our Truth",
+"Oxygen",
+"Paradise",
+"Perfect",
+"Plaisir d'amour",
+"Quelqu'un m'a dit",
+"Raphael",
+"September",
+"Señorita",
+"Stay with Me",
+"The Power of Love",
+"The Scientist",
+"The Show Must Go On",
+"The Winner Takes It All",
+"Thunder",
+"When I Fall In Love"
+],
+"ulkom-norja-biisi": [
+"9 to 5",
+"Forever Young",
+"Hot Stuff",
+"KOTIK",
+"Monday Mourning",
+"Umbrella",
+"Yesterday"
+],
+"ulkom-kanada-biisi": [
+"Bad Guy",
+"Come as You Are",
+"Everybody Hurts",
+"Heart of Glass",
+"Imagine",
+"Jump",
+"Knockin' on Heaven's Door",
+"La vie en rose",
+"One",
+"Shape Of You",
+"So What",
+"Somebody That I Used to Know",
+"Summer",
+"The Show Must Go On",
+"Wake Me Up",
+"What a Wonderful World",
+"Where Is the Love",
+"Wish You Were Here",
+"numb"
+],
+"ulkom-australia-biisi": [
+"American Idiot",
+"Celebration",
+"Diamonds",
+"Don't Stop Believin'",
+"Don't Worry Be Happy",
+"Halo",
+"Hello",
+"Jump",
+"Living Next Door to Alice",
+"Lola",
+"Numb",
+"One",
+"One More Time",
+"Paradise",
+"Perfect",
+"Saturday Night",
+"Take Me Home Country Roads",
+"Timber!",
+"What a Wonderful World",
+"Whistle",
+"Wind of Change",
+"Wish You Were Here",
+"Wrecking Ball"
+],
+"ulkom-irlanti-biisi": [
+"As It Was",
+"Dancing Queen",
+"Delilah",
+"Demons",
+"Do I Wanna Know?",
+"Driving Home for Christmas",
+"Dynamite",
+"Fairytale",
+"Fire",
+"Fly Me to the Moon",
+"Fortunate Son",
+"Go Your Own Way",
+"Highway to Hell",
+"House of the Rising Sun",
+"In the End",
+"Just the Way You Are",
+"Money, Money, Money",
+"More Than Words",
+"Nothing Else Matters",
+"Story Of My Life",
+"Sugar",
+"Super Trouper",
+"The Lady in Red",
+"Total Eclipse of the Heart",
+"What a Wonderful World",
+"Whole Lotta Love"
+],
+"ulkom-ranska-biisi": [
+"Abracadabra",
+"Africa",
+"Baby",
+"Be My Baby",
+"Big in Japan",
+"Complicated",
+"Danza Kuduro",
+"Diamonds",
+"Everytime We Touch",
+"Hello",
+"Highway To Hell",
+"Is This Love?",
+"Jump",
+"Love Story",
+"New-York, New-York",
+"September",
+"She Wolf",
+"Sorry",
+"The Winner Takes It All",
+"Tutti Frutti",
+"Wake Me Up",
+"Yesterday"
+],
+"uudet-kieli-ruotsi": [
+"Christum wir sollen loben schon",
+"Honey, Honey",
+"Waterloo"
+],
+"uudet-kieli-saksa": [
+"3. Sinfonie",
+"5. Klavierkonzert",
+"9. Sinfonie",
+"Violinkonzert"
+],
+"ulkom-brittibiisi": [
+"(Everything I Do) I Do It For You",
+"Happy"
+],
+"ulkom-usa-biisi": [
+"Blinding Lights"
+],
+"ulkom-rapbiisi": [
+"All of Me",
+"Apt.",
+"BAD!",
+"Bad Blood",
+"Blue (Da Ba Dee)",
+"Cheap Thrills",
+"Crawling",
+"Get Lucky",
+"Happy",
+"I'm Like a Bird",
+"Killing In the Name (Just a Tune Flip)",
+"Maneater",
+"My Way",
+"No Woman, No Cry",
+"On the Floor",
+"Paranoid",
+"Poison",
+"Shake It Off",
+"Tik Tok",
+"Umbrella",
+"Uptown Funk"
+],
+"ulkom-metallibiisi": [
+"Africa",
+"Enjoy the Silence",
+"Hello",
+"Hero",
+"Hold the Line",
+"Hurt",
+"Killing In the Name (Just a Tune Flip)",
+"Knockin' On Heaven's Door",
+"Losing My Religion",
+"Personal Jesus",
+"Photograph",
+"Somebody That I Used to Know",
+"Sweet Dreams (Are Made of This)",
+"Tattoo",
+"Wind of Change"
+],
+"ulkom-punkbiisi": [
+"99 Luftballons",
+"Alive",
+"BAD!",
+"Baby",
+"Blue Monday",
+"Bohemian Rhapsody",
+"Born to Be Wild",
+"Boys Don't Cry",
+"Breathe",
+"Don't Tell Me",
+"Don't You (Forget About Me)",
+"Durch den Monsun",
+"Everybody Hurts",
+"Everybody Wants to Rule the World",
+"Feel",
+"Firestarter",
+"Friday I'm In Love",
+"Gloria",
+"Heart-Shaped Box",
+"Hey Joe",
+"How You Remind Me",
+"Johnny B Goode",
+"Killing In the Name (Just a Tune Flip)",
+"Killing in the Name",
+"Lola",
+"Low",
+"My Generation",
+"NUMB",
+"ONE MORE TIME",
+"One",
+"One Love",
+"Poison",
+"Rim Tim Tagi Dim",
+"Rock Around The Clock",
+"Shotgun",
+"The One",
+"The Pretender",
+"Whiskey in the Jar",
+"You Really Got Me",
+"changes"
+],
+"ulkom-kantribiisi": [
+"American Pie",
+"As Long as You Love Me",
+"Best",
+"Bridge Over Troubled Water",
+"Delilah",
+"Espresso",
+"Fairytale",
+"Girls Just Want to Have Fun",
+"Great Balls of Fire",
+"Hello",
+"Holding Out for a Hero",
+"How You Remind Me",
+"I Want It That Way",
+"Message in a Bottle",
+"One",
+"Paranoid",
+"Patient Zero",
+"Personal Jesus",
+"Please Please Please",
+"Rockstar",
+"Shake It Off",
+"Sweet Caroline",
+"Take My Breath Away",
+"The Best",
+"This Love",
+"Tik Tok",
+"Timber",
+"Time After Time",
+"Total Eclipse of the Heart",
+"What's Love Got to Do with It",
+"What's Up?",
+"Wrecking Ball"
+],
+"ulkom-hardrockbiisi": [
+"Africa",
+"Dancing In the Dark",
+"Do I Wanna Know?",
+"Du hast",
+"Friends Will Be Friends",
+"Hero",
+"Personal Jesus",
+"Somebody That I Used to Know",
+"Sweet Dreams",
+"Sweet Dreams (Are Made of This)",
+"Tears in Heaven"
+],
+"ulkom-soulbiisi": [
+"Bad Guy",
+"Bailando",
+"Delilah",
+"NUMB",
+"On the Floor",
+"Stayin' Alive",
+"Summertime Sadness"
+],
+"ulkom-poikabandibiisi": [
+"American Idiot",
+"Around the World",
+"Baby",
+"Believe",
+"Don't Speak",
+"Fly Me to the Moon",
+"Forever Young",
+"HURT",
+"Hello",
+"Jump",
+"Kiss",
+"LOVE STORY",
+"Last Christmas",
+"More Than Words",
+"Paradise",
+"Paranoid",
+"Respect",
+"Sailing",
+"Sign",
+"Sorry",
+"Sugar",
+"Summer",
+"Thunder",
+"Total Eclipse of the Heart",
+"West End Girls"
+],
+"ulkom-tyttobandibiisi": [
+"Abracadabra",
+"All I Want for Christmas Is You",
+"BELIEVER",
+"Barbie Girl",
+"Bye Bye Bye!",
+"Call Me",
+"Celebration",
+"Dancing Queen",
+"Don't Stop the Music",
+"FIREWORK",
+"Fairytale",
+"HELLO",
+"Halo",
+"Heroes",
+"Hold The Line",
+"Honey",
+"Hurt",
+"Kiss",
+"La Vie en Rose",
+"Mamma Mia",
+"More Than Words",
+"Nothing Else Matters",
+"One More Time",
+"Paparazzi",
+"Paradise",
+"Perfect",
+"Poison",
+"Rude!",
+"SCIENTIST",
+"Senorita",
+"Sign",
+"Umbrella",
+"Wake Me Up"
+]
+},
+"teksti": {
+"ulkom-reggaebiisi": "Nimeä ulkomainen reggaebiisi",
+"ulkom-diskobiisi": "Nimeä ulkomainen diskobiisi",
+"ulkom-punkbiisi": "Nimeä ulkomainen punkbiisi",
+"ulkom-kantribiisi": "Nimeä ulkomainen kantribiisi",
+"ulkom-hardrockbiisi": "Nimeä ulkomainen hard rock -biisi",
+"ulkom-soulbiisi": "Nimeä ulkomainen soul- tai R&B-biisi",
+"ulkom-poikabandibiisi": "Nimeä ulkomaisen poikabändin biisi",
+"ulkom-tyttobandibiisi": "Nimeä ulkomaisen tyttöbändin biisi"
+}
+}

@@ -1,0 +1,92 @@
+// Ks. s6-tarkistus.py. Lähde sulkeissa kommenttina, kun se ei ole Wikidata.
+
+[tapahtumat-festarit-suomi]
+// Härmärockia ja Alandia Jazzia ei löydy mistään lähteestä (WebSearch, Songkick, Wikidata)
+pois: Härmärock;Alandia Jazz
+// festivals.fi, musicfinland.com (kesä 2026), Yle, Kaleva, setlist.fm, visitfinland
+uusi 62: +Yle Kesäfestivaali|ylen kesäfestivaali|yle festivaali|ylen kesäfestarit|radio suomen kesäkonsertti #x;+Radio Nova Festivaali|radio nova festival|nova festivaali #x
+uusi 66: +Festivaali|festivaali tampere|festivaali ratina #x;+Hiljaisuus-festivaali|hiljaisuus festivaali|hiljaisuus|silence festival|hiljaisuusfestivaali #x;+Helsinki City Festival #x
+uusi 80: +Turku Sea Jazz|sea jazz turku #x;+Finnish Rock Week|suomirock viikko|suomalaisen rockin viikko #x;+Nättepop|nättepop picnic #x;+Jytäkesä Go-Go|jytäkesä #x;+LankaFest #x;+Karjurock #x;+Härkärock #x
+uusi 100: +Tervafest #x;+Kyröfest|kyrofest #x;+Åland Sea Jazz #x;+Archipelago Sea Jazz|saaristojazz #x;+Fiskars Summer Festival|fiskarsin kesäfestivaali|fiskars festivaali #x;+Ihmemaa #x;+SaltFest #x;+Baltic Metal Storm #x;+Helsinki Music Week #x;+ODDfest #x;+Lutakon Lippa #x
+uusi 140: +BRQ Vantaa|brq vantaa festival|vantaan barokki|brq #x;+Luosto Soi|luosto classic|sounds of luosto #x;+Pellingen musiikkijuhlat|pellinge music festival|pellinki #x;+Lohtajan kirkkomusiikkijuhlat|lohtajan kirkkomusiikki|lohtaja #x;+Musiikkia Ruovedellä|ruoveden musiikkijuhlat #x;+Musiikkia meren äärellä|music by the sea|inkoon musiikkijuhlat #x;+Helsinki Contemporary Opera Festival #x;+Aulanko Blues #x;+Harjufest #x
+alias: Suomipop Festivaali=suomipop, suomipop festarit;Iskelmä Festivaali=iskelmä festarit, himoksen iskelmä;Seinäjoen Tangomarkkinat=tangomarkkinat, seinäjoki tango;Provinssi=provinssi rock;Kuopiorock=rockcock, rock cock, kuopio rockcock;Ruisrock=ruissalo rock, ruisrokki, turun ruisrock;Ilosaarirock=ilosaarirokki, joensuun ilosaarirock;Aura Fest=aurafest;RUSK=rusk kamarimusiikki, pietarsaaren kamarimusiikki;Turku Jazz=turun jazz, turku jazz festival;Oulun Juhlaviikot=oulu august festivals;Tampereen sävel=tampere vocal music festival
+
+[kisat-keikkapaikka-suomi]
+// songkick.com: jokainen paikka on siellä Suomen kohdalla
+uusi 60: +Huvilateltta|huvila-teltta|huvila|juhlaviikkojen huvilateltta;+Viihdemaailma Ilona|ilona|ilona klubi|viihdemaailma;+Töölön kisahalli|kisahalli|töölön kisis
+uusi 85: +The Tiger|tiger;+Molly Malone's|molly malones|mollys;+Koko Jazz Club|koko jazz|koko;+Kattilahalli|suvilahden kattilahalli;+Tiivistämö|suvilahden tiivistämö;+Rauhalahti|kylpylähotelli rauhalahti;+Aulanko|aulanko areena;+Desibeli;+Boothill;+Kouvola-talo;+Bar Ihku|ihku
+uusi 110: +Tarkastamo;+Tullisali;+Circus Live Kuopio|circus live;+Kulttuuriareena 44|areena 44;+Kåren;+Gong;+Bar Kotelo;+Bar Ö;+Lepakkomies;+TTT-klubi;+Uittamon paviljonki|uittamo|uittamon lava|uittamo paviljonki;+Alandica;+Keuda-talo;+Kulttuuritalo Virta;+Nite Train|nitetrain
+uusi 140: +Tähti|yökerho tähti|nightclub tähti;+Poppari;+Vakiopaine;+Freetime;+Bar 68;+Musta Kynnys;+Ravintola Tirra|tirra;+Snooker Time;+Nuclear Nightclub|nuclear;+Kehruuhuone;+Fontana Club|fontana;+Giggling Marlin|gigglin marlin;+Playground;+Maxine;+Milliklubi;+Kirjakahvila;+Vimma;+Kulttuurikasarmi;+Lasipalatsi;+Ravintola Sointula|sointula
+pois: Validi Karkelo;Tiketti Galleria
+uusi 200: +Validi Karkia|validi karkia klubi
+alias: Oulun teatteri=oulun kaupunginteatteri;Hiekkasärkät Areena=kalajoen hiekkasärkät, hiekkasärkät;Himos=himospark, himos park, himos areena;45 Special=ravintola 45 special, 45 spessu, spessu;Wanha Satama=vanha satama;Kuudes Linja=kutosen linja;Tampereen messukeskus=tampereen messut, pirkkahalli;UMO Jazz House=umo;Turun ruotsalainen teatteri=åbo svenska teater;Kuopion Musiikkikeskus=musiikkikeskus;Suisto-klubi=suisto, suistoklubi;Ostrobotnia=botta 8, bottatanssit;Martinus=martinussali;Ruma=ruma tampere;Bolt Arena=sonera stadium, telia 5g areena, finnair stadium;Kaarle XII=kaarle, kalle;Lappi-areena=rovaniemen lappi areena
+
+[arki-radiot]
+// Ruotsalaisia kanavia, eivät suomalaisia
+pois: Mix Megapol;Rockklassiker;Sveriges Radio Finska
+uusi 100: +Radio Sputnik|sputnik|russkoje radio
+alias: Yle X3M=extrem;Yle Vega=riksradion;Radio Mafia=mafia, radiomafia;Radio Moreeni=moreeni;Radio Kaleva=kaleva;Radio Mega=mega;Loveradio=love radio;Radio Helsinki=helsinki;Radio Rock=radiorock, rokki;Basso=basso fm, bassoradio;Yle Tampere=radio tampere;Radio Nova=nova fm;Yle Radio 1=yleykkönen;Groove FM=groove;Helmiradio=helmi radio;Radio Pori=pori
+
+[tapahtumat-festarit-ulko]
+karki: Glastonburyn festivaali;Tomorrowland;Coachella Valley Music and Arts Festival;Roskilde Festival;Woodstock;Wacken Open Air;Sweden Rock Festival;Lollapalooza;Sziget;Rock am Ring;Montreux Jazz Festival;San Remon musiikkifestivaalit;Download Festival;Primavera Sound;Burning Man;Way Out West;Hellfest;Copenhell;Hultsfred Festival;Reading and Leeds Festivals;+Live Aid|live aid konsertti;Rock in Rio;Ozzfest;Love Parade;Ultra Music Festival;South by Southwest;Isle of Wight Festival;Monsters of Rock;Proms-festivaali;Salzburger Festspiele;Bayreuthin musiikkijuhlat;Warped Tour;Defqon 1;Rolling Loud;Electric Daisy Carnival;Graspop Metal Meeting;Rock Werchter;Pinkpop;Positivus Festival;Viljandi Folk Music Festival;+Tallinnan laulujuhlat|laulupidu|viron laulujuhlat|tallinna laulupidu|tallinn laulupidu|üldlaulupidu|viron yleislaulujuhlat;Knotfest;Bonnaroo;North Sea Jazz Festival;Newport Folk Festival;Newport Jazz Festival;Øyafestivalen;Creamfields;Tons of Rock;Exit;Bråvalla festival;Altamont Speedway Free Festival;Fuji Rock;+Sonisphere|sonisphere festival;Wireless Festival;Mysteryland
+uusi 60: +Fyre Festival|fyre;+Live 8|live8;+Monterey Pop|monterey pop festival|montereyn popfestivaali;+Woodstock '99|woodstock 1999|woodstock 99;+Open'er Festival|opener|open'er;+Melodifestivalen|melodifestival|mello|ruotsin viisukarsinta;+Malmöfestivalen|malmö festivaali|malmön festivaali;+Weekend Festival Baltic|weekend baltic|weekend pärnu
+uusi 110: +Storsjöyran;+Putte i Parken;+Summerburst;+Metaltown;+Getaway Rock Festival|getaway rock;+Emmabodafestivalen|emmaboda;+FM4 Frequency Festival|frequency;+Festival Internacional de Benicàssim|benicassim|fib;+Smukfest|skanderborg;+By:Larm|bylarm;+Desert Trip|oldchella;+Openair Frauenfeld|frauenfeld;+Gurtenfestival|gurten;+Hard Rock Laager;+Rabarock;+Jazzkaar;+Birgitta Festival|birgitta;+Off Festival;+Rosendal Garden Party;+Brännbollsyran;+Õllesummer
+alias: Pol'and'Rock Festival=woodstock poland, puolan woodstock;Glastonburyn festivaali=glasto;Coachella Valley Music and Arts Festival=coachella festivaali, kouchella;Hultsfred Festival=hultsfredsfestivalen, hultsfredin festivaali;Edinburgh Festival=edinburghin festivaali;Woodstock=woodstock 69, woodstock festivaali;Wacken Open Air=wacken festivaali;Salzburger Festspiele=salzburg, salzburgin musiikkijuhlat;Bayreuthin musiikkijuhlat=bayreuth, bayreuthin oopperajuhlat, bayreuthin wagner-juhlat
+
+[kisat-areena-maailma]
+karki: @59;Broadway;Wembley Arena;Lincoln Center;+Tivoli|tivoli kööpenhamina|kööpenhaminan tivoli|tivoli gardens;Tukholman ooppera;Dolby Theatre;Malmö Arena;Oslo Spektrum;+West End|lontoon west end;+Times Square;Grand Ole Opry;Shea Stadium;Dodger Stadium;Alexandra Palace;Barclays Arena Hampuri;Concertgebouw;Walt Disney Concert Hall;Waldbühne;Ziggo Dome;Accor Arena;Mercedes-Benz Arena;Lanxess Arena;Musikverein;Kremlin palatsi;Debaser;Nalen;Berns;Slane Castle;Croke Park;House of Blues;Annexet;Vega;Rockefeller;Ullevaal Stadion;Allegiant Stadium;Malmö Live;Estonia Concert Hall;Pompejin amfiteatteri;The Roxy;Fryshuset;Münchenbryggeriet;Södra Teatern;Chinateatern;Kultuurikatel;Noblessner;OVO Hydro;Co-op Live;K.B. Hallen;Pumpehuset;Blå;John Dee;Herodes Atticuksen teatteri;Epidauroksen teatteri
+uusi 100: +Fenway Park;+Bellagio;+Olympiahalle|münchenin olympiahalle|olympiahalle münchen;+Murrayfield;+Holmenkollen;+A. Le Coq Arena|lilleküla|a le coq areena;+Dalhalla
+uusi 130: +Estadio Metropolitano|wanda metropolitano|metropolitano|civitas metropolitano;+Bayreuthin juhlanäytäntötalo|bayreuth|bayreuth festspielhaus|bayreuthin oopperatalo;+Circus Maximus|circo massimo;+Punainen tori|red square|moskovan punainen tori;+Taj Mahal;+Finsbury Park;+Knebworth|knebworth park|knebworth house;+Pacha|pacha ibiza;+Bluebird Cafe;+Soldier Field;+Rotterdam Ahoy|ahoy|ahoy rotterdam;+Sportpaleis|antwerps sportpaleis|antwerpenin sportpaleis;+Puskás Aréna|puskas arena;+Olimpijski|olimpiyskiy|olympic stadium moscow;+Pulan amfiteatteri|pula|pula arena;+Foro Sol;+Estadio Monumental|river plate;+Kaiserkeller;+O2 Arena Praha|o2 arena prague|prahan o2 arena;+Fasching;+Göteborgin konserttitalo|göteborgs konserthus|göteborg konserthus
+alias: Kööpenhaminan ooppera=operaen, kööpenhaminan oopperatalo;Tele2 Arena=tele2, 3arena, tele 2 arena;Crypto.com Arena=crypto arena, staples center;Metropolitan-ooppera=metropolitan, met, the met, new yorkin ooppera;Royal Opera House=covent garden, lontoon ooppera, lontoon oopperatalo;Tukholman konserttitalo=konserthuset, stockholms konserthus, stockholm concert hall;Oslon oopperatalo=oslon ooppera, oslo opera house, operahuset;Manchester Arena=ao arena;Millennium Stadium=principality stadium;Amsterdam ArenA=johan cruijff arena, ajax arena, johan cruyff arena;Saku Suurhall=saku arena, unibet arena, tondiraba;Wiener Stadthalle=stadthalle, wienin stadthalle;Volksparkstadion=hampurin stadion;Riika-areena=riika arena, arena riga;Arena di Verona=verona, veronan amfiteatteri;Musikverein=wienin musiikkitalo;Lužniki=luzhniki, luzniki;Forum di Milano=milanon forum
+
+[tapahtumat-levyyhtiot]
+karki: Universal Music;Sony Music;Warner Music;EMI;Poko Rekords;Columbia Records;Love Records;Fazer Music;Spinefarm Records;Johanna Kustannus;Rähinä Records;PME Records;Atlantic Records;Motown;Monsp Records;Virgin Records;RCA Records;Capitol Records;Polydor Records;Def Jam Recordings;Apple Records;Decca Records;Island Records;Epic Records;Nuclear Blast;Sub Pop;Playground Music;Finnlevy;Parlophone;Geffen Records;Interscope Records;Sakara Records;Sonet Records;Mercury Records;Megamania;Amigo Musik Finland;Svart Records;Fullsteam Records;Republic Records;PolyGram;Stupido Records;Texicalli Records;Ratas Music Group;Etenee Records;Arista Records;Elektra Records;Stax;Sun Records;Blue Note;Deutsche Grammophon;Roc Nation;Death Row Records;Reprise Records;A&M Records;Jive Records;Bad Boy Records;Roadrunner Records;Napalm Records;Century Media Records;HMC;Ondine;Odeon;Metal Blade Records;Aftermath Entertainment;Suomen Musiikki;Ranka Kustannus;Edel;BMG;Scandia
+uusi 70: +K-tel|ktel|k tel;+Levytuottajat;+Polar Music|polar|polar records|polar music international
+alias: Edel=edel finland;Universal Music=universal music finland, universal finland;Sony Music=sony finland;Warner Music=varner music;Deutsche Grammophon=dg;Motown=motown records, hitsville;Love Records=lovelevyt, love-levyt;Poko Rekords=poko records, poko-rekords;Scandia=scandia records
+
+[klassinen-oopperat]
+karki: Taikahuilu;Carmen;La Traviata;Figaron häät;Aida;Tosca;La bohème;Don Giovanni;Madama Butterfly;Pohjalaisia;Sevillan parturi;Rigoletto;Nibelungin sormus;Turandot;Nabucco;Lentävä hollantilainen;Punainen viiva;Viimeiset kiusaukset;Pajatso;Trubaduuri;Jevgeni Onegin;Così fan tutte;Fidelio;Tristan ja Isolde;Ratsumies;Faust;Lepakko;Iloinen leski;Don Carlos;Parsifal;Lohengrin;Kaukainen rakkaus;Otello;Porgy ja Bess;Cavalleria rusticana;Macbeth;Norma;Hannu ja Kerttu;Jesus Christ Superstar;Naamiohuvit;Lemmenjuoma;Kohtalon voima;Salome;Valkyyria;Tannhäuser;Orfeus ja Eurydike;Aleksis Kivi;Kullervo;Juha;Innocence;Tuhkimo;Romeo ja Julia;Taika-ampuja;Ruusuritari;Ovela kettu;Kuningas lähtee Ranskaan;Patarouva;Siegfried;Jumalten tuho;Wilhelm Tell;Lucia di Lammermoor;Jää;Tuntematon sotilas
+uusi 70: +Tommy|the who tommy|rockooppera tommy
+uusi 110: +Seitsemän veljestä|launiksen seitsemän veljestä;+Koirien Kalevala|the canine kalevala
+alias: The House of the Sun=auringon talo;Pajatso=pajazzo, pagliacci, pajatzo;Lemmenjuoma=rakkausjuoma, rakkaudenjuoma, l'elisir d'amore;Nibelungin sormus=ring, ringen, nibelungen, der ring, nibelungin sormukset;Naamiohuvit=naamiaiset, un ballo in maschera;Lepakko=die fledermaus;Madama Butterfly=madame butterfly, butterfly, perhonen;Pohjalaisia=pohjalaiset;Mustalaisruhtinatar=csardasruhtinatar;Figaron häät=figaro;Lentävä hollantilainen=lentävä hollanti
+
+[klassinen-elokuvasaveltajat]
+uusi 90: +Daft Punk;+Goblin
+
+[saveltajat]
+karki: Wolfgang Amadeus Mozart;Ludwig van Beethoven;Johann Sebastian Bach;Jean Sibelius;Antonio Vivaldi;Frédéric Chopin;Pjotr Tšaikovski;Richard Wagner;Giuseppe Verdi;Franz Schubert;Georg Friedrich Händel;Joseph Haydn;Johannes Brahms;Edvard Grieg;Johann Strauss;John Lennon;Hans Zimmer;Franz Liszt;Paul McCartney;Igor Stravinsky;Gustav Mahler;Giacomo Puccini;Antonín Dvořák;Claude Debussy;Robert Schumann;Freddie Mercury;John Williams;Felix Mendelssohn Bartholdy;Gioachino Rossini;Niccolò Paganini;Bob Dylan;Ennio Morricone;Georges Bizet;Maurice Ravel;Sergei Rahmaninov;Michael Jackson;Dmitri Šostakovitš;Elton John;David Bowie;George Gershwin;Hector Berlioz;Erik Satie;Leonard Bernstein;Andrew Lloyd Webber;Benny Andersson;Sergei Prokofjev;Béla Bartók;Bedřich Smetana;Jacques Offenbach;Nikolai Rimski-Korsakov;Modest Musorgski;Prince;Stevie Wonder;George Harrison;Anton Bruckner;Richard Strauss;Björn Ulvaeus;Antonio Salieri;Philip Glass;Arnold Schönberg;Brian May;Jimi Hendrix;Claudio Monteverdi;Clara Schumann;Johann Pachelbel;Arvo Pärt
+// Pop-tähdet, joita harva suomalainen sanoisi säveltäjäksi
+arvo 76: Taylor Swift
+arvo 60: Beyoncé;Adele;Charles Aznavour;Hildegard Bingeniläinen;Giovanni Pierluigi da Palestrina
+arvo 55: Shakira;Katy Perry;Mariah Carey;Johnny Cash;Frank Zappa;Mick Jagger;Keith Richards
+arvo 40: Snoop Dogg;Jay Z;Dr. Dre;Chester Bennington;John Cale;Jacques Brel;Ravi Shankar;Jean-Jacques Rousseau
+arvo 62: +Zoltán Kodály|kodaly #ulk
+// Suomalaiset. Näiden sävellystyö on Wikidatassa (säveltäjä tai lauluntekijä) tai yhtyeen tunnettu tosiasia.
+arvo 104: +Hector|heikki harma|hector harma #Q33;+Juice Leskinen|juice|juhani leskinen #Q33
+arvo 96: +Kassu Halonen|kasperi halonen #Q33
+arvo 94: +J. Karjalainen|j karjalainen|jukka karjalainen|jii karjalainen #Q33
+arvo 90: +Juha Vainio|junnu vainio|juha watt vainio|junnu #Q33;Bernhard Henrik Crusell;Lasse Mårtenson
+arvo 86: Tuomas Kantelinen;Magnus Lindberg;Ville Valo;+Dave Lindholm|dave #Q33;+Pave Maijanen #Q33;+Ismo Alanko #Q33;+Gösta Sundqvist #Q33
+arvo 80: Jukka Kuoppamäki;Reino Helismaa;George de Godzinsky;Uuno Klami;Rauli Badding Somerjoki;Lauri Ylönen;Mr. Lordi;+Mikko Alatalo #Q33;+Irwin Goodman|antti hammarberg #Q33;+Anssi Kela #Q33;+Hiski Salomaa #Q33;+Pantse Syrjä #Q33
+arvo 72: Esa Nieminen;Jaakko Salo;Kalevi Aho;Selim Palmgren;Leif Segerstam;Tuomari Nurmio;Chisu;Samu Haber;Olavi Virta;Tapio Rautavaara;Aarre Merikanto;+Jaakko Teppo #Q33;+Kauko Röyhkä #Q33;+Edu Kettunen #Q33;+Samuli Putro #Q33;+Toni Wirtanen #Q33;+Maija Vilkkumaa #Q33;+Paula Vesala #Q33;+Veikko Lavi #Q33;+Petri Laaksonen #Q33;+Mikko Kuustonen #Q33;+Olavi Uusivirta #Q33;+Lauri Tähkä|jarkko suo #Q33;+Heikki Salo #Q33;+Tommi Läntinen #Q33
+arvo 40: Konsta Jylhä;Juha Tapio;Kerkko Koskinen;Pekka Simojoki;Jukka Immonen;Teemu Brunila;Aki Sirkesalo;Matti Jurva;Erkki Melartin;Yrjö Kilpinen;Armas Järnefelt;Alexi Laiho;Darude;Iiro Rantala;+Jaakko Löytty #Q33;+Jussi Hakulinen #Q33;+Pekka Ruuska #Q33;+Pekka Streng #Q33;+Ilkka Vainio #Q33;+Arttu Wiskari #Q33;+Jonne Aaron #Q33;+Timo Rautiainen #Q33;+Käärijä|jere pöyhönen #Q33;+Antti Tuisku #Q33
+alias: John Cage=cage;Aram Hatšaturjan=khatsaturjan, hatsaturjan, khachaturian;Johann Sebastian Bach=js bach, j s bach, bach;Wolfgang Amadeus Mozart=v a mozart, w a mozart, wa mozart, amadeus;Jean Sibelius=janne sibelius, sibbe;Arvo Pärt=pärt;Lemmy Kilmister=lemmy;Franz Schubert=schubertti;Modest Musorgski=mussorgski, mussorgsky
+
+[euroviisut-kappaleet]
+alias: Cha Cha Cha=chachacha, cha-cha-cha, tsa tsa tsa;Insieme: 1992=insieme;Save Your Kisses for Me=save your kisses;Hard Rock Hallelujah=hardrock halleluja;Ich komme=ish komme, erikan ich komme;Rim Tim Tagi Dim=rim tim, rimtimtagidim;Bara bada bastu=bada bastu, bastu;Espresso Macchiato=macchiato;Zitti e buoni=zitti
+
+[euroviisut-esittajat]
+alias: Go_A=goa, go a;The Common Linnets=ilse delange, waylon ja ilse;Conchita Wurst=conchita, tom neuwirth;Kalush Orchestra=kalush;Verka Serduchka=verka, serduchka;Pertti Kurikan Nimipäivät=pertti kurikka, kurikka;Joost Klein=joost;Lordi=mr lordi, herra lordi;Buranovskiye Babushki=venäjän mummot, babushkat;KAJ=kaj, kai;Sertab Erener=sertab;Katrina and the Waves=katrina
+
+[soittimet]
+uusi 75: +perkussiot|perkussio|lyömäsoittimet|lyömäsoitin|perkat #lyomä
+uusi 170: +otamatone;+lasiharppu|lasiurut #lyomä
+alias: bassorumpu=basari;käyrätorvi=ranskantorvi, french horn;kazoo=kazuu;saha=soiva saha, laulusaha, soittosaha, sahansoitto, musiikkisaha
+
+[lajit-tyylit]
+alias: lavatanssimusiikki=lavatanssi, lavamusiikki;kuoromusiikki=kuoro, kuorolaulu;viihdemusiikki=kevyt musiikki, kevytmusiikki, viihde;metalli=heviä, hevirock;kokeellinen musiikki=kokeellinen;minimalistinen musiikki=minimalismi, minimalistinen;latinomusiikki=latino, latin;goottimetalli=gootti metalli;goottirock=goottirokki
+
+[lajit-tanssit]
+uusi 80: +kilpatanssi|kilpatanssit;+sylitanssi|lap dance;+cheertanssi|cheer|cheerleading|cheerdance
+uusi 130: +Renegade|renegade-tanssi;+Carlton-tanssi|carlton|carlton dance;+Thriller-tanssi|thriller
+alias: Irlantilainen tanssi=irkkutanssi, irlantilainen, riverdance;Hiphop-tanssi=hip hop tanssi;Moderni tanssi=moderni;Kontakti-improvisaatio=contact improvisaatio

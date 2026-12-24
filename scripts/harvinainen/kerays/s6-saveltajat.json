@@ -1,0 +1,9476 @@
+[
+{
+"n": "Unto Jutila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Joseph Meikle",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mikko Rintanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tapani Puranen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Thomas Katter",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Samppa Uimonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Tero Civill",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Aarni Varjonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Aaron Tenkanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Matti Juva",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Matti Kontio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kaj-Erik Gustafsson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Taito Vainio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Eerik Semlek",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jarmo Jylhä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Teuvo Ihanus",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kauko Muje",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Orma",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Teppo Salakka",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jarmo Myllyvirta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Samuli Mikkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Affe Forsman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Aija Puurtinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Aija Roivas",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aili Runne",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Arvo Räikkönen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aki Tykki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Väisänen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Urho Seppälä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jone Ullakko",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Johnny Liebkind",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Lasse Sakara",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aki Louhela",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jaakko Manninen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "T. T. Oksala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Pekka Rechardt",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Robert von Essen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Pirjo Bergström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Petri Pettersson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antero Gustafsson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Riku Mattila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Alfred Anderssén",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Viktor Drobysh",
+"a": [
+"Victor Drobysh"
+],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Juha Lagström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aimo Huttunen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aimo Jaara",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aimo Känkänen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aimo Mustonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Aki Virtanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aki Yli-Salomäki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Albin Öfverlund",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Allan Palmgren",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Altti Uhlenius",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Alwar Niklander",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Anna Kuoppamäki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Anne Taskinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Annukka Ahola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Claes Cedercreutz",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "RoopeK",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Tapani Länsiö",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Ilmari Florell von Delwig",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Hannu Honkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Antero Jakoila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antero Vartia",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antti Hänninen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antti Lautala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ville Juhani Liimatainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Heikki L",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jarkko Hartikainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Antti Nykänen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antti Telenius",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ari Hukkanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ari Kettunen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ari Laaksonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Ari Varjus",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juha Hämäläinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Alexis af Enehjelm",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Bengt Johansson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Gottfrid Gräsbeck",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Fredrik Furu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Arto Tarkkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Arto Tuunela",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Arttu Takalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Arvi Karvonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Arvo Koskimaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Arvo Vehviläinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Asko Hyvärinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Asko Raivio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jack Mattsson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Lasse Eerola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Risto Pulkkinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Caleb Daniel Lit",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Carl Hirn",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Charles Plogman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Christer Nuutinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Costi Snellman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Daffy Terävä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jack Smack",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Antti Järvelä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Dani Strömbäck",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juhani Komulainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "John Sundberg",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Reinhold Felix von Willebrand",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Daping Qin",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Eeka Mäkynen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Eero Erkkilä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Eero Lupari",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Eero Pekkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Einari Marvia",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kristian Meurman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Eino Virtanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Elias Kivilahti",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Elias Kiianmies",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Ensio Kosta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "A. P. Sarjanto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Keijo Johannes Laitinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markku Viitasaari",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Erkki Friman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Erkki Jokinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Erkki Pärtty",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Erkki Suomaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Urho Sipponen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Timo Forsström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Esa Pyöriä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Esko Heikkinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sasse",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jukka-Pekka Lehto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Felix Jungell",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Frans Linnavuori",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Fredrik Isacsson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hannu Pohjannoro",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hannu Perälä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Axel von Kothen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Antti Sakari Saario",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ari Poutiainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Paul Ailus",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lasse Paasikko",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Harri Marstio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Petri Kaivanto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Heikki Koskinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Heikki Saari",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Raine Ampuja",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Hannu Saha",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hannu Takala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Harri Kinnunen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Harri Saksala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Harri Viitanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Harriet Hägglund",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hartsa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Heikki Mäenpää",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Viitasaari",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Henry Haapalainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hillel Tokazier",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hjalmar Backman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ilkka Mattila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Pekka Tonttila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Arto Lönnfors",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Maria Hänninen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ahti Marja-aho",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pekka Savijoki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jukka Pääkkönen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Rami Tapper",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Timo Kalaoja",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juha Holma",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pekka Virtanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ilkka Mäkitalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ilkka Vesterinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ilpo Rossi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Asko Kallonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Janne Halmela",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Janne Louhivuori",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jari Kekäle",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jari Vanha",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jarkko Eve",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jartse Tuominen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jiri Nikkinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jiri Kuronen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jo Angel",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Johannes Tolonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Joonas Pohjonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Joonas Widenius",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jore Marjaranta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jorma Styng",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Josef Kaartinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jouko Linjama",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jouko Lumme",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jouko Mäki-Lohiluoma",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jouko Saari",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juha Junttu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juha Lanu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Annala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Hakoköngäs",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Koskinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Lewis",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Nykänen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Sakari Välimaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Syrenius",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Törmä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jussi Asu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jussi Ala-Kuha",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jussi Niemi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jussi Rasinkangas",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "K. W. Blomqvist",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kai Hyttinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kai Jämsä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kaisa Ranta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kalevi Olli",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kalevi Ukkola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kari Hillo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kari Lehtonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kari Pesonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Karl Hällström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Katriina Honkanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kullervo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Keijo Minerva",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kicke Paananen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Knipi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Knut Kangas",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kristian Pihlajaharju",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kristiina Ronimus",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lasse Könönen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lasse Pihlajamaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Lauri-Matti Parppei",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kurt Westerlund",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kustaa Kantelinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kyösti Haatanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mai-Lis Könönen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Maija Kaunismaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Maire Pohjanheimo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Make Tommila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Manfred Gräsbeck",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Marita Antsola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markku Laamanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Marko Timonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Martti Innanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Martti Piha",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Marko Aho",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Marzi Nyman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mats Lillrank",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Matti Inkinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Max Krook",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mika Piiparinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Mikael Anreot",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mikko Löytty",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mikko Nisula",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mikko Jokela",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Nacke Johansson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Nathan B. Emanuel",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Nils Rinkama",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Ninni Poijärvi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Olli Helenius",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Olli Virtaperko",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Onni Laihanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Osmo Honkanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ossi Elokas",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Paavo Sarkkama",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Paul Norrback",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Pekka Hedkrok",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pekka Tapani Laine",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pentti Viherluoto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pepa Päivinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Pertti Haverinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Perttu Haapanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Petra Lampinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Petri Nieminen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Petri Somer",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Petteri Sariola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Primus Leppänen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Päiviö Kangas",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Raimo Henriksson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Raimo Inkinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Rami Renko",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Reijo Anttila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Reijo Hirvelä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Rexi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Risto Laitinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Risto Vähäsarja",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Robert Engstrand",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Rocka Merilahti",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Saana",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Saima Haapanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sakari Pesola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sakke Aalto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sammy Aaltonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sampo Lassila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Samuli Sirviö",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sari Kaasinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Seppo Alajoki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Seppo Hakasalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Seppo Leino",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Seppo Nissilä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Seppo Sillanpää",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Simo Salminen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Simo Silmu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Stefan Stanciu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Suvi Isotalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Taito Hoffrén",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Teho Majamäki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Terhi Dostal",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Teuvo Laine",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Timo Rainio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Timo Tuhkanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Timo Tikkanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Timo Tervo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Toivo Elovaara",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Tommi Lindell",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tytti Jäppinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Unto Haapa-aho",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Upi Sorvali",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "V. Arti",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Veikko Ahvenainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Veikko Huuskonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Veikko Juntunen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Vesa Alare",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Vesa Lattunen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ville Kangas",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ville Riippa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Viola Uotila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pauli Riihivaara",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Vuokko Piironen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Yrjö Hjelt",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Åke Granholm",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Åke Grandell",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Juha T. Koskinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Veli-Matti Järvenpää",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Reino Markkula",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Uuno Aarto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Ruta Vintule",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Yrjö Karanko",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tommi Sirkiä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Susi-Käynty Latvainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Reijo Jyrkiäinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Juhani Eriksson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jukka Heino",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Otto J. S. Ehrström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Lasse Heikkilä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sami Hurmerinta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Tommy Huovinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Merja Ikkelä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markku Impiö",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markku Johansson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tapani Jalkanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Harju",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lotta Jääskelä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kaj Harju",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tero Kaikkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mikko Kangasjärvi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka-Pekka Kervinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Petri Keskitalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Leif Kiviharju",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mikko Koivusalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markku Kopisto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Riitta Korpela",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kaj Kuittinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Veli Kujala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Veli-Sakari Kukkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Vellu Halkosalmi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markku Suominen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Mikko Kosonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Juha Tapaninen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ippe Kätkä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Tarvo Laakso",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kikka Laitinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Heikki Laurila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Pirjo Lehti",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Veikko Lehtiranta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Leppilampi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Liisa Matveinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Leif Lindeman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Herbert Lindholm",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kosti Linna",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kirmo Lintinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jaska Lukkarinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kalle Löfström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mia Makaroff",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Matti Mikkola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jorma Markos",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ville Matvejeff",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Petri Möller",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jarmo Nikku",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jan Noponen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markus Nordenstreng",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Matti Nurro",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Sven Nygård",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Olli Orrenmaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Matti Rag Paananen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jari Perkiömäki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Soili Perkiö",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sisko Poikkipuoli",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Timo Pratskin",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Merja Raski",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Teemu Rajamäki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ressu Redford",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Petri Saarela",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pauli Saarinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tapani Siirtola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hannu Syrjälahti",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Johan Tallgren",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Seppo Tammilehto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lulu Tanhuanpää",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Joona Tena",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Tapani Tamminen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jani Uhlenius",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kristian Maukonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ari Vakkilainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Maike Valanne",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Timo Vakkilainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Henri Virsell",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sauli Zinovjev",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Väinö I. Haapalainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Olavi Ingman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Aatto Jurvelius",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juha Kela",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Oskari Kiiras",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Martti Koskinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Matti Kurkinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Reijo Lehtovirta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hannu Lehtoranta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Martti Lukka",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Friiti Ojala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Oskar Nyström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Viljami Niittykoski",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Toivo Manninen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Yrjö Saarnio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Oscar Pahlman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Juhani Pohjanmies",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Väinö Pesola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ilmari Raekallio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Juho Ranta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Raimo Roiha",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Paul Salminen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Teemu Roivainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Wilho Siukonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Paola Livorsi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Paavo Sjöberg",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Antti Syrjäniemi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Matti T. Tuominen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "J. N. Vainio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Rauno Tuuna",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ape Anttila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Netta Laurenne",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Virpi Eroma",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tommi Micklin",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mikko Hassinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Aili Ikonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Otso Lähdeoja",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ilkka Niemeläinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Eeppi Ursin",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kirsti Puhtila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kyösti Roth",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Onni Salomaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juha Vartiainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Pekka Hartonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pauliina Isomäki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kalle Salonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Joonathan Kettunen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Roni Martin",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Tobias Granbacka",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Joona Toivanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Anna-Kaarina Kiviniemi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Paul Fagerlund",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Annika Tello",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kari Aalto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Nina J. Hedkrok",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ilpo Mansnerus",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Miikka Kari",
+"a": [
+"Miikka Mwamba"
+],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jari Kokkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Pauli Impivaara",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Juri Seppä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Sergei Kulanko",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Martti Vuorinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Erkki Palola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Niklas Winter",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jussi Ollila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Heinz-Juhani Hofmann",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jussi Isokoski",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jaakko Kettunen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Toivo Lehtelä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "George Sonata",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Timo Metsola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lyyli Wartiovaara-Kallioniemi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jori Huhtala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Paul Troupp",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Klaus Salmi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jorma Tapio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hemmo Louhivuori",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Väinö Tuominen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jaakko Tuuri",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Olli Leppänen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ako Kiiski",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Nils Lerche",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Gunnar Calenius",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kape Rüster",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Elis Palander",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Martti Parkkari",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aatto A. Liljeström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ilona Korhonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Make Lievonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Timo Ruottinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Sonja Vectomov",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Laura Airola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Eero Nallinmaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hannu Sopanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Richard Järnefelt",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pertti Jalonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tuomas Kesälä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ina Forsman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Jaakko Pulli",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Helvi Mäkinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Eero Sipilä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Soila Sariola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Kalevi Rothberg",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ville Ojanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Lasse Piirainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Timo-Juhani Kyllönen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Anni-Maija Koskinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Selma Savolainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ilari Hämäläinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Mikko Sidoroff",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jennah Vainio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Erkka Korhonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lasse Enersen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Miro Palokallio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Martti-Mikael Järvinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mirkka Paajanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hannu Seppänen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tapio Lipponen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antti Hernesniemi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Joonas Koto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Asta Hyvärinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markku Perttilä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lauri Kilpiö",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Patrik Vidjeskog",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Juan Antonio Muro",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Tomi Salesvuo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "William Syrjälä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Eero Grundström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kristian Suninen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tuomas Nikkanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pauli Lyytinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juho Angervo",
+"a": [
+"J. M. Angervo"
+],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antti Martikainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Markus Malmgren",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jarno Kukkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Rainer Holmgård",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Merzi Rajala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Sigurd Snåre",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Aleksi Ranta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lauri Hannu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Vesa Tuomi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Patrick Kosk",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Olavi Marttiini",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jarno Vanhanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Erkki Vuokila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Sanna Ruohoniemi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kimmo Tuuri",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukio Kallio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Petri Makkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juhani Haapasalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Papu Haro",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juhani Hakopuro",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Matilda Seppälä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markus Virtanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Johan Willgrén",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antti Hakkarainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "L. J. G. Stråhle",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Marko Utriainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Tuomo Nikkola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sanna Ahvenjärvi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Maija Hynninen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mika Lammassaari",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juha Leinonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Heikki Ruokangas",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Adele Sauros",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Esko Grundström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kirka Sainio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jouni Järvelä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jussi Reijonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Ville Raasakka",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Hanna Hagbom",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juho Nurmela",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Pinja Mustajoki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Tapio Lappalainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Johanna Eränkö",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Hanna Hyvärinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Maija Koskenalusta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Matti Kallio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Juuso Mustonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Minna Leinonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mika Rännäli",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Tiina Myllärinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Karl Sinkkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antonio García",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Antti Nenonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Heikki Keskinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Peter Hägerstrand",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Ilkka Aaltonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Rebecka Sofia Ahvenniemi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Satu Sopanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aili Järvelä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Tuomas Norvio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Johan Sundström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Iina Karttunen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Einari Halme",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markku Kanerva",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Miikka Huttunen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Ari Romppanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Amanda Martikainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Joel Järventausta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Mari Sainio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Diana Ringo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.65
+},
+{
+"n": "Pekka Koivisto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Frank Lindroos",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Markus Laakso",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Janne Lappalainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Jarmo Parviainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jouko Törmälä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Säde Bartling",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Juhani Silvola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jussi Aronen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Vesa-Matti Mattsson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Aleksi Eeben",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Nico Hartonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Aino Ruotanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Aleksi Trygg",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Iivari Suosalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Petri Virtanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Jonttu Luhtavaara",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Mirja Mäkelä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Erkki Ahlström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Emma Johansson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jari Kuusi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Arvo Vikman-Lahdensuu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Liisa Karhilo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Antto Varilo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jussi Kannaste",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Petri Puolitaival",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sam Fröjdö",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Niilo Saraste",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antti Luode",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "DJVI",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hannu Sinnemäki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Leo Laker",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pasi Ketola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Toivo Hyyryläinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kitty Fredén",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tuomas Kannisto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Rainer Kuisma",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Esko Solasaari",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Leija Lautamaja",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mikko Renfors",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Elena Mady",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Maija Karhinen-Ilo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Seppo Vanhatalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Sami Kujala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Markus Pesonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Jarkko Saapunki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Matti Laitinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Aarne Jokela",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Jouko Tekoniemi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Kimmo Ihanus",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Anni Elif",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Henri Vartio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Teemu Mastovaara",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Anne-Mari Kivimäki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Esko Nieminen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Antti Nissilä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Timo Löyvä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Josef Rauttenbacher",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Heidi Gauriloff",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markus Bergfors",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Nebi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Teemu Javanainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jukka Vuolle",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "B. J. Salminen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jonna Tervomaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 2.25
+},
+{
+"n": "Ilari Ainiala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Janne Laurila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kalle Nyström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kisu Jernström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lasse Wikman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Liisa Akimof",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Marja Mattlar",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mika Sundqvist",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Okko Laru",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kyösti Salokorpi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Pepe Ahlqvist",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Pertti Neumann",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Petri Laaksonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Petri Tuunainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Anssi Kela",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Matthau Mikojan",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Saara Suvanto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Shadou",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Toni Wirtanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.5
+},
+{
+"n": "Terho A. Könönen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Leena Peisa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 3.45
+},
+{
+"n": "Veikka Erkola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Janita",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Juice Leskinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 3.3
+},
+{
+"n": "Kassu Halonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kari Heiskari",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jani Hölli",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mikko Björk",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sami Joensuu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jimmy Westerlund",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Jonne Aaron",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 2.7
+},
+{
+"n": "Johnny Spunky",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Olavi Uusivirta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.65
+},
+{
+"n": "Barbara Helsingius",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Laura Sippola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Timo Rautiainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.95
+},
+{
+"n": "Waldo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Paula Vesala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 2.55
+},
+{
+"n": "Cheek",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.95
+},
+{
+"n": "Maki Kolehmainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Mikael Konttinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "VeePee Lehto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Toni Lähteenmäki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Samuli Putro",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Sirkka-Liisa Sass",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Saara Törmä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Liisa Tavi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kevin Holmström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.2
+},
+{
+"n": "Minna Hokka",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Susanna Hast",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aarni Soivio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Tero Vesterinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Erik Kraemer",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Harri Laakso",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Joel Attila",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Kaisa Korhonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Aimo Huikka",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hannu Virtanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Irina Björklund",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 2.55
+},
+{
+"n": "Islaja",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.5
+},
+{
+"n": "Sami Lopakka",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Juha Mäkkeli",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pekka Kujala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Harri Merilahti",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lido Salonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kaisa Vala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Janne Hyöty",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ainoa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Eeva Vaija",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Suzi Sabotage",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sälliswag",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Piia Viitanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Lauri Halavaara",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "JP Leppäluoto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.8
+},
+{
+"n": "Kristian Ranta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.95
+},
+{
+"n": "Pehmoaino",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Pekka Ruuska",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Helka Hynninen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Emmi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Mariska",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Marko Saaresto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.95
+},
+{
+"n": "Hiski Salomaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.95
+},
+{
+"n": "Lauri Tähkä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.2
+},
+{
+"n": "Heidi Parviainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.8
+},
+{
+"n": "Timo Koivusalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.5
+},
+{
+"n": "Setä Tamu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Pyhimys",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Veikko Lavi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.65
+},
+{
+"n": "Antti Koivumäki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Viljo Rantanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Mikko Alatalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.5
+},
+{
+"n": "Maini Sorri",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Dave Lindholm",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Milja Kaunisto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Lasse Kiehelä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Venior",
+"a": [
+"Emelie Sederholm"
+],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Katrin Johansson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Eero Ainesmaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Anssi Neuvonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Vilma Alina",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Patrick Linman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Ilta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.2
+},
+{
+"n": "Daniel Okas",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Alma",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 3.9
+},
+{
+"n": "Désirée Saarela",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Antti Autio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Käärijä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 6.45
+},
+{
+"n": "Sami Itkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Rickard Eklund",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antti Hynninen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Costee",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Henna Sarriola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Erika Sirola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Nikolai Blad",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Terttu Suni",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Rafael Elivuo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Joonas Parkkonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Aki Roukala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sami Pirkola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hildá Länsman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.2
+},
+{
+"n": "Pete Ahonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Erkki Mäkinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Esa Kaartamo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Isa-Eerika Lehto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pekka Streng",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Sami Pitkämö",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Juha Metsäperä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Bosse Österberg",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Janne Westerlund",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kauko Röyhkä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Janna",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Anna Timgren",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Joa Korhonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Jann Wilde",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Helmi Mäkeläinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jaakko Löytty",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Aaro Airola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Oona Kapari",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Eeva Kiviharju",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Susanna Alexandra",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Niila Perkkiö",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Joonas Angeria",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Jooseppi Mustakallio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Markojuhani Rautavaara",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ismo Alanko",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Jukka Karppinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "SANNA",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Konsta Hietanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Nina Tapio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Uniikki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Sanni",
+"a": [
+"Sanni Kurkisuo"
+],
+"t": [
+"Q33"
+],
+"s": 2.4
+},
+{
+"n": "Sanni Orasmaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Aino Venna",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Elbe Häkkinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tuomas Palonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jussu Pöyhönen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Annika Nord",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Tero-Petri Suovanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Louna Widenius",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Anna Näkkäläjärvi-Länsman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Kelja",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Axel Åhman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Heikki Salo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Erkki Liikanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Esko Mustonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hannu Sepponen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Harri Rinne",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Renée Böök",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Saga Mast",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Helena Haaparanta",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Markus Venehsalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ilkka Ihamäki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Lxandra",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Behm",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.5
+},
+{
+"n": "Olivera",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Maija Vilkkumaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 2.1
+},
+{
+"n": "Nina Åström",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 3.15
+},
+{
+"n": "J. Karjalainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Pave Maijanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 2.1
+},
+{
+"n": "Ilon",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Lyyti",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Sara Siipola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Toivo Susi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juha Vainio",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 2.7
+},
+{
+"n": "Allan Cotterill",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Saara Aalto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 6.3
+},
+{
+"n": "Irwin Goodman",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.8
+},
+{
+"n": "Tuure Kilpeläinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Jake Adele",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Vilma Talvitie",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Elsa Brotherus",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ulpu Hozjajenok",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jutta Annala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sam Shingler",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Anton Kettunen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Olli Halonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Rebekka Holi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Neea River",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Olga Wilhelmiina",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Goldielocks",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Scharliina",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Ari Närhi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Merita Berg",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Niko Tiuraniemi",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Johanna von Hertzen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Katja Esle",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Max Vola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hector",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.65
+},
+{
+"n": "Jaakko Teppo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Tracy Lipp",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Tommi Läntinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Tapani Suonto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Arttu Wiskari",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Kanerva",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Ville Eetvartti",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mikko Kuustonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Jippu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Hanna Silvennoinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Paajanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Isac Elliot",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 2.55
+},
+{
+"n": "Aleksi Ojala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ali Alikoski",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Antti Kleemola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Elviira",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Emilia Suhonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Emily Handley",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Hannu Leidén",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sansa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mirel Wagner",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.5
+},
+{
+"n": "Puppa J",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Ilpo Salo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ismo Haavisto",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Janne Mellin",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Joose Keskitalo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Salomo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Yona",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.2
+},
+{
+"n": "Mad Ice",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Tommi Kalenius",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Topi Saha",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ville Ahonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Nicklas Grönholm",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jussi Hakulinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.05
+},
+{
+"n": "Iisa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kari Tapiiri",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Timo Kiiskinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Edu Kettunen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Tommy Lindgren",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Lauri Mikkola",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Cinta Hermo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sakari Löytty",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Jingo Viitala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Sara Vilander",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Elias Gould",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Antti Ketonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Kiureli Sammallahti",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "John McGregor",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Evelina",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.65
+},
+{
+"n": "Ellinoora",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.2
+},
+{
+"n": "Nelli Milan",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Anna Inginmaa",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Faarao Pirttikangas",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Elias Kaskinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Juha Mieskonen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Sini Yasemin",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kimmo Härmä",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Mikko Joensuu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Johannes Raitjoki",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ida Paul",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Niko Ailamo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Heikki Yrttiaho",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Ollie",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Mikko Harju",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Pekka Rokala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Leo",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Juhani Valkama",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pihlaja",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Tom Gardberg",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Paul Elias",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Eetu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Michael Bleu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Paroni Paakkunainen",
+"a": [
+"Seppo Paakkunainen"
+],
+"t": [
+"Q33"
+],
+"s": 0.9
+},
+{
+"n": "Jussi Huhtala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.6
+},
+{
+"n": "Kalevi Hartti",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pekka Marjanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Nils-Erik Ekblom",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Pekka Karjalainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Ronnie Österberg",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Olavi Karu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.75
+},
+{
+"n": "Kepa Lehtinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Allu Tuppurainen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 1.35
+},
+{
+"n": "Ville Tanttu",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Patrick Lax",
+"a": [
+"finnish musician"
+],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Stefan Backas",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Eero Paalanen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Asko Mänttäri",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Salla Luhtala",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.45
+},
+{
+"n": "Poppe Johansson",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Andrea Eklund",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Ilmari Myllynen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Rainer Pekkinen",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Hasse Lundqvist",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Ralf Nyqvist",
+"a": [],
+"t": [
+"Q33"
+],
+"s": 0.3
+},
+{
+"n": "Juan Luis Guerra",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.85
+},
+{
+"n": "Benjamin Biolay",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Theobald Boehm",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Miguel",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Peter Hammill",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Bhimsen Joshi",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Zeca Pagodinho",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.0
+},
+{
+"n": "MakSim",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.85
+},
+{
+"n": "Rudolph von Österreich",
+"a": [
+"Archduke Rudolf of Austria"
+],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Zakir Hussain",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 15.75
+},
+{
+"n": "Jan Kubelík",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Joaquín Sabina",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.85
+},
+{
+"n": "Gioseffo Zarlino",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Sayat-Nova",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 16.8
+},
+{
+"n": "Tom Lehrer",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.95
+},
+{
+"n": "Johann Christoph Bach I",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Jim Hall",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Daniel Johnston",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Peter Hook",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Glen Hansard",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 13.3
+},
+{
+"n": "Duke Maximilian Joseph in Bavaria",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Barış Manço",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.95
+},
+{
+"n": "Consuelo Velázquez",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Julieta Venegas",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.9
+},
+{
+"n": "Roberto Carlos",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.2
+},
+{
+"n": "Lucio Battisti",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Charly García",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Dzjivan Gasparjan",
+"a": [
+"Djivan Gasparyan"
+],
+"t": [
+"ulk"
+],
+"s": 11.9
+},
+{
+"n": "Tansen",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Martha Wainwright",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Jay Chou",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 15.4
+},
+{
+"n": "Tiziano Ferro",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 16.45
+},
+{
+"n": "John Martyn",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.85
+},
+{
+"n": "Jovanotti",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Gustavo Cerati",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "SoKo",
+"a": [
+"Soko"
+],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "India Arie",
+"a": [
+"India.Arie"
+],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Stephen Schwartz",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Jorge Drexler",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Concha Buika",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.85
+},
+{
+"n": "Rita Lee",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.0
+},
+{
+"n": "Sami Yusuf",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 15.05
+},
+{
+"n": "Luciano Ligabue",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Gara Garayev",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 13.3
+},
+{
+"n": "Clara Rockmore",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Arsen Dedić",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Alina Orlova",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Isaak Dunajevski",
+"a": [
+"Isaak Dunayevsky"
+],
+"t": [
+"ulk"
+],
+"s": 12.25
+},
+{
+"n": "Ferdi Tayfur",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Atahualpa Yupanqui",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.9
+},
+{
+"n": "Jerry Reed",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "The Edge",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 16.45
+},
+{
+"n": "Stevan Stojanović Mokranjac",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Pino Daniele",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.2
+},
+{
+"n": "Pablo Alborán",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Ólafur Arnalds",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Anna German",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.6
+},
+{
+"n": "Matvei Blanter",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Bhupen Hazarika",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Toquinho",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Femi Kuti",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Carlos Vives",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Alexander Spendiaryan",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Johann Ambrosius Bach",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.9
+},
+{
+"n": "Masaharu Fukuyama",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Ilaiyaraaja",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Joan Manuel Serrat i Teresa",
+"a": [
+"Joan Manuel Serrat"
+],
+"t": [
+"ulk"
+],
+"s": 13.3
+},
+{
+"n": "Oleg Gazmanov",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Romeo Santos",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Svjatoslav Vakartšuk",
+"a": [
+"Sviatoslav Vakarchuk"
+],
+"t": [
+"ulk"
+],
+"s": 15.4
+},
+{
+"n": "Robert Lopez",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Ziad Rahbani",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Rebecca Sugar",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.85
+},
+{
+"n": "Francis Cabrel",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.85
+},
+{
+"n": "Graham Coxon",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Omar Rodríguez-López",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Alessandro Marcello",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Đorđe Balašević",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.25
+},
+{
+"n": "Arturo Sandoval",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Eric Barone",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "John Lewis",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Lluís Llach",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.6
+},
+{
+"n": "Alan Stivell",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.9
+},
+{
+"n": "Fabrizio De André",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 15.05
+},
+{
+"n": "Billy Idol",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 18.9
+},
+{
+"n": "Amy Lee",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 23.8
+},
+{
+"n": "Christine McVie",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.7
+},
+{
+"n": "Andy Gibb",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.9
+},
+{
+"n": "Marina and the Diamonds",
+"a": [
+"Marina Diamandis"
+],
+"t": [
+"ulk"
+],
+"s": 15.75
+},
+{
+"n": "Paul Stanley",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.0
+},
+{
+"n": "Wanda Jackson",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.85
+},
+{
+"n": "Garth Brooks",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 17.85
+},
+{
+"n": "Roger Glover",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 15.05
+},
+{
+"n": "Brian Molko",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 15.05
+},
+{
+"n": "Bruce Dickinson",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 24.5
+},
+{
+"n": "Kim Gordon",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.25
+},
+{
+"n": "Randy Rhoads",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.0
+},
+{
+"n": "Ian Gillan",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 19.25
+},
+{
+"n": "Zack de la Rocha",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.0
+},
+{
+"n": "Michael Bolton",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 15.05
+},
+{
+"n": "Klaus Meine",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 16.45
+},
+{
+"n": "Tom Araya",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.7
+},
+{
+"n": "Steve Lukather",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Don Henley",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.7
+},
+{
+"n": "Del Shannon",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Ben E. King",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 18.2
+},
+{
+"n": "Igor Fjodorovitš Letov",
+"a": [
+"Yegor Letov"
+],
+"t": [
+"ulk"
+],
+"s": 13.3
+},
+{
+"n": "Jimmie Rodgers",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Phil Ochs",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.95
+},
+{
+"n": "Bobby Womack",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "George Jones",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 16.45
+},
+{
+"n": "Francis Rossi",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Andrew Ridgeley",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.2
+},
+{
+"n": "Rick Parfitt",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Jon Buckland",
+"a": [
+"Jonny Buckland"
+],
+"t": [
+"ulk"
+],
+"s": 14.35
+},
+{
+"n": "Niall Horan",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 19.95
+},
+{
+"n": "Jake Bugg",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Brendon Urie",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.0
+},
+{
+"n": "Harry Styles",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 29.05
+},
+{
+"n": "George Ezra",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.25
+},
+{
+"n": "Dan Reynolds",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 15.4
+},
+{
+"n": "Zayn Malik",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 27.65
+},
+{
+"n": "Charlie Puth",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 21.0
+},
+{
+"n": "Post Malone",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 21.35
+},
+{
+"n": "Daði Freyr Pétursson",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.2
+},
+{
+"n": "Lauv",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Damiano David",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.7
+},
+{
+"n": "Tones and I",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.0
+},
+{
+"n": "Mahmood",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 16.8
+},
+{
+"n": "Jeremy Zucker",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 17.15
+},
+{
+"n": "Gracie Abrams",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 18.9
+},
+{
+"n": "Conan Gray",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 13.3
+},
+{
+"n": "Renaud",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Vladimir Vysotski",
+"a": [
+"Vladimir Vysotsky"
+],
+"t": [
+"ulk"
+],
+"s": 41.3
+},
+{
+"n": "Madonna",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 45
+},
+{
+"n": "Art Garfunkel",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 19.6
+},
+{
+"n": "Kanye West",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 38.5
+},
+{
+"n": "Drake",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 31.5
+},
+{
+"n": "Laura Marling",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Conway Twitty",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Selena Gomez",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 45
+},
+{
+"n": "Joe Strummer",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 15.75
+},
+{
+"n": "Leslie Feist",
+"a": [
+"Feist"
+],
+"t": [
+"ulk"
+],
+"s": 13.65
+},
+{
+"n": "k.d. lang",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.0
+},
+{
+"n": "Violeta Parra",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 17.15
+},
+{
+"n": "Kim Deal",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Joan Jett",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 20.65
+},
+{
+"n": "Sinéad O’Connor",
+"a": [
+"Sinéad O'Connor"
+],
+"t": [
+"ulk"
+],
+"s": 30.45
+},
+{
+"n": "Roger Daltrey",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 16.45
+},
+{
+"n": "Ozzy Osbourne",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 37.1
+},
+{
+"n": "Jay Kay",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Jill Scott",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Meat Loaf",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 21.0
+},
+{
+"n": "Youssou N’Dour",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 20.65
+},
+{
+"n": "Alex Turner",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 18.2
+},
+{
+"n": "Paul Kantner",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 13.65
+},
+{
+"n": "Michael Stipe",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 15.05
+},
+{
+"n": "Leon Russell",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.85
+},
+{
+"n": "Noel Redding",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Bonnie Raitt",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 16.1
+},
+{
+"n": "Alpha Blondy",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.95
+},
+{
+"n": "Johnny Winter",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.6
+},
+{
+"n": "Kenny Rogers",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 26.25
+},
+{
+"n": "Syd Barrett",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 25.9
+},
+{
+"n": "Joe Hill",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.95
+},
+{
+"n": "Nina Simone",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 31.15
+},
+{
+"n": "Otis Redding",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 19.95
+},
+{
+"n": "Seal",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 19.95
+},
+{
+"n": "Greg Lake",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 13.65
+},
+{
+"n": "Pat Smear",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.5
+},
+{
+"n": "Ian Dury",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Eddie Vedder",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 19.95
+},
+{
+"n": "Devendra Banhart",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Dolly Parton",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 44.1
+},
+{
+"n": "Shane MacGowan",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Elmore James",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Etta James",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 23.1
+},
+{
+"n": "Graham Nash",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.9
+},
+{
+"n": "Gloria Estefan",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 25.9
+},
+{
+"n": "Louis Prima",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 12.95
+},
+{
+"n": "Freddie King",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Mike Love",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.2
+},
+{
+"n": "Glenn Frey",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 18.2
+},
+{
+"n": "Gwen Stefani",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 29.05
+},
+{
+"n": "Robert Smith",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 17.85
+},
+{
+"n": "Gregg Allman",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 13.3
+},
+{
+"n": "Huey Lewis",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.2
+},
+{
+"n": "Marty Balin",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.85
+},
+{
+"n": "Bono",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 32.2
+},
+{
+"n": "Sixto Rodriguez",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 13.3
+},
+{
+"n": "Valery Meladze",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 11.55
+},
+{
+"n": "Idir",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Sabrina Carpenter",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 30.8
+},
+{
+"n": "FKA twigs",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 13.65
+},
+{
+"n": "Aurora",
+"a": [
+"AURORA"
+],
+"t": [
+"ulk"
+],
+"s": 16.1
+},
+{
+"n": "Georges Brassens",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 19.25
+},
+{
+"n": "Brigitte Fontaine",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 10.15
+},
+{
+"n": "Leonard Cohen",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 45
+},
+{
+"n": "Julia Michaels",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 14.35
+},
+{
+"n": "Iselin Solheim",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 9.8
+},
+{
+"n": "Lana Del Rey",
+"a": [],
+"t": [
+"ulk"
+],
+"s": 45
+}
+]

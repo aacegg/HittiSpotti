@@ -12,7 +12,7 @@ Aiheet tärkeysjärjestyksessä (merkitse tehdyksi):
 - [x] s3-r8-kysymykset: uusien r8-kysymysten vastaukset: puhekieli, puuttuvat, järjestys, väärät
 - [ ] s4-laulut: laulut-*, teema-*, tilanne-*, kisat-vainelamaa: 40 vastausta kysymystä kohti, järjestys
 - [ ] s5-albumit: loput albumit ja vuodet MusicBrainzista, suomalaiset soundtrackit
-- [ ] s6-tarkistus: r6:n festivaalit ja keikkapaikat lähteistä (Härmärock, Valtteri, Elojazz, Bar Ruma, Brummi, Leipätehdas), levy-yhtiöt, oopperat, säveltäjät
+- [x] s6-tarkistus: r6:n festivaalit ja keikkapaikat lähteistä (Härmärock, Valtteri, Elojazz, Bar Ruma, Brummi, Leipätehdas), levy-yhtiöt, oopperat, säveltäjät
 - [x] s7-tavallinen-pelaaja: pelaa 200 satunnaista kysymystä kuin 15-, 35- ja 70-vuotias, 15 vastausta kuhunkin, korjaa hylätyt
 - [ ] s8-uusia: 40 uutta helppoa kysymystä (data/kerays/s8-uudet.json, id:t s8-, lisää s8- HELPOT- ja SANAKYSYMYS-ehtoihin)
 

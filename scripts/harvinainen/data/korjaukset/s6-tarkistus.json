@@ -1,0 +1,11832 @@
+{
+ "lisaa": {
+  "tapahtumat-festarit-suomi": [
+   {
+    "n": "Yle Kesäfestivaali",
+    "a": [
+     "ylen kesäfestivaali",
+     "yle festivaali",
+     "ylen kesäfestarit",
+     "radio suomen kesäkonsertti"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 110515.0569
+   },
+   {
+    "n": "Radio Nova Festivaali",
+    "a": [
+     "radio nova festival",
+     "nova festivaali"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 112259.5743
+   },
+   {
+    "n": "Festivaali",
+    "a": [
+     "festivaali tampere",
+     "festivaali ratina"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 102547.4385
+   },
+   {
+    "n": "Hiljaisuus-festivaali",
+    "a": [
+     "hiljaisuus festivaali",
+     "hiljaisuus",
+     "silence festival",
+     "hiljaisuusfestivaali"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 104045.5281
+   },
+   {
+    "n": "Helsinki City Festival",
+    "t": [
+     "x"
+    ],
+    "s": 105586.3672
+   },
+   {
+    "n": "Turku Sea Jazz",
+    "a": [
+     "sea jazz turku"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 81415.8886
+   },
+   {
+    "n": "Finnish Rock Week",
+    "a": [
+     "suomirock viikko",
+     "suomalaisen rockin viikko"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 82356.9574
+   },
+   {
+    "n": "Nättepop",
+    "a": [
+     "nättepop picnic"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 83323.7182
+   },
+   {
+    "n": "Jytäkesä Go-Go",
+    "a": [
+     "jytäkesä"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 84312.7252
+   },
+   {
+    "n": "LankaFest",
+    "t": [
+     "x"
+    ],
+    "s": 85324.7174
+   },
+   {
+    "n": "Karjurock",
+    "t": [
+     "x"
+    ],
+    "s": 86360.4604
+   },
+   {
+    "n": "Härkärock",
+    "t": [
+     "x"
+    ],
+    "s": 87420.7574
+   },
+   {
+    "n": "Tervafest",
+    "t": [
+     "x"
+    ],
+    "s": 63198.4768
+   },
+   {
+    "n": "Kyröfest",
+    "a": [
+     "kyrofest"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 63765.6513
+   },
+   {
+    "n": "Åland Sea Jazz",
+    "t": [
+     "x"
+    ],
+    "s": 64342.7655
+   },
+   {
+    "n": "Archipelago Sea Jazz",
+    "a": [
+     "saaristojazz"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 64930.0674
+   },
+   {
+    "n": "Fiskars Summer Festival",
+    "a": [
+     "fiskarsin kesäfestivaali",
+     "fiskars festivaali"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 65527.8107
+   },
+   {
+    "n": "Ihmemaa",
+    "t": [
+     "x"
+    ],
+    "s": 66136.2613
+   },
+   {
+    "n": "SaltFest",
+    "t": [
+     "x"
+    ],
+    "s": 66756.9787
+   },
+   {
+    "n": "Baltic Metal Storm",
+    "t": [
+     "x"
+    ],
+    "s": 67390.37
+   },
+   {
+    "n": "Helsinki Music Week",
+    "t": [
+     "x"
+    ],
+    "s": 68517.3795
+   },
+   {
+    "n": "ODDfest",
+    "t": [
+     "x"
+    ],
+    "s": 69486.4978
+   },
+   {
+    "n": "Lutakon Lippa",
+    "t": [
+     "x"
+    ],
+    "s": 70171.7065
+   },
+   {
+    "n": "BRQ Vantaa",
+    "a": [
+     "brq vantaa festival",
+     "vantaan barokki",
+     "brq"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 46878.1213
+   },
+   {
+    "n": "Luosto Soi",
+    "a": [
+     "luosto classic",
+     "sounds of luosto"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 47189.2666
+   },
+   {
+    "n": "Pellingen musiikkijuhlat",
+    "a": [
+     "pellinge music festival",
+     "pellinki"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 47504.4312
+   },
+   {
+    "n": "Lohtajan kirkkomusiikkijuhlat",
+    "a": [
+     "lohtajan kirkkomusiikki",
+     "lohtaja"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 47823.69
+   },
+   {
+    "n": "Musiikkia Ruovedellä",
+    "a": [
+     "ruoveden musiikkijuhlat"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 48147.1214
+   },
+   {
+    "n": "Musiikkia meren äärellä",
+    "a": [
+     "music by the sea",
+     "inkoon musiikkijuhlat"
+    ],
+    "t": [
+     "x"
+    ],
+    "s": 48475.0985
+   },
+   {
+    "n": "Helsinki Contemporary Opera Festival",
+    "t": [
+     "x"
+    ],
+    "s": 48808.1052
+   },
+   {
+    "n": "Aulanko Blues",
+    "t": [
+     "x"
+    ],
+    "s": 49145.5674
+   },
+   {
+    "n": "Harjufest",
+    "t": [
+     "x"
+    ],
+    "s": 49487.5704
+   }
+  ],
+  "kisat-keikkapaikka-suomi": [
+   {
+    "n": "Huvilateltta",
+    "a": [
+     "huvila-teltta",
+     "huvila",
+     "juhlaviikkojen huvilateltta"
+    ],
+    "s": 12800.1393
+   },
+   {
+    "n": "Viihdemaailma Ilona",
+    "a": [
+     "ilona",
+     "ilona klubi",
+     "viihdemaailma"
+    ],
+    "s": 13004.5863
+   },
+   {
+    "n": "Töölön kisahalli",
+    "a": [
+     "kisahalli",
+     "töölön kisis"
+    ],
+    "s": 13215.9692
+   },
+   {
+    "n": "The Tiger",
+    "a": [
+     "tiger"
+    ],
+    "s": 8420.5066
+   },
+   {
+    "n": "Molly Malone's",
+    "a": [
+     "molly malones",
+     "mollys"
+    ],
+    "s": 8508.6374
+   },
+   {
+    "n": "Koko Jazz Club",
+    "a": [
+     "koko jazz",
+     "koko"
+    ],
+    "s": 8598.5348
+   },
+   {
+    "n": "Kattilahalli",
+    "a": [
+     "suvilahden kattilahalli"
+    ],
+    "s": 8690.6416
+   },
+   {
+    "n": "Tiivistämö",
+    "a": [
+     "suvilahden tiivistämö"
+    ],
+    "s": 8784.8006
+   },
+   {
+    "n": "Rauhalahti",
+    "a": [
+     "kylpylähotelli rauhalahti"
+    ],
+    "s": 8880.9195
+   },
+   {
+    "n": "Aulanko",
+    "a": [
+     "aulanko areena"
+    ],
+    "s": 8979.0517
+   },
+   {
+    "n": "Desibeli",
+    "s": 9079.2527
+   },
+   {
+    "n": "Boothill",
+    "s": 9181.8036
+   },
+   {
+    "n": "Kouvola-talo",
+    "s": 9287.0273
+   },
+   {
+    "n": "Bar Ihku",
+    "a": [
+     "ihku"
+    ],
+    "s": 9394.5703
+   },
+   {
+    "n": "Tarkastamo",
+    "s": 6473.8742
+   },
+   {
+    "n": "Tullisali",
+    "s": 6525.9428
+   },
+   {
+    "n": "Circus Live Kuopio",
+    "a": [
+     "circus live"
+    ],
+    "s": 6578.8128
+   },
+   {
+    "n": "Kulttuuriareena 44",
+    "a": [
+     "areena 44"
+    ],
+    "s": 6632.4979
+   },
+   {
+    "n": "Kåren",
+    "s": 6687.0165
+   },
+   {
+    "n": "Bar Kotelo",
+    "s": 6799.0945
+   },
+   {
+    "n": "Bar Ö",
+    "s": 6856.5228
+   },
+   {
+    "n": "Lepakkomies",
+    "s": 6914.8794
+   },
+   {
+    "n": "TTT-klubi",
+    "s": 6974.18
+   },
+   {
+    "n": "Uittamon paviljonki",
+    "a": [
+     "uittamo",
+     "uittamon lava",
+     "uittamo paviljonki"
+    ],
+    "s": 7034.5391
+   },
+   {
+    "n": "Alandica",
+    "s": 7096.1089
+   },
+   {
+    "n": "Kulttuuritalo Virta",
+    "s": 7222.3635
+   },
+   {
+    "n": "Nite Train",
+    "a": [
+     "nitetrain"
+    ],
+    "s": 7287.1004
+   },
+   {
+    "n": "Tähti",
+    "a": [
+     "yökerho tähti",
+     "nightclub tähti"
+    ],
+    "s": 5061.7128
+   },
+   {
+    "n": "Poppari",
+    "s": 5093.4279
+   },
+   {
+    "n": "Vakiopaine",
+    "s": 5125.5667
+   },
+   {
+    "n": "Freetime",
+    "s": 5158.1556
+   },
+   {
+    "n": "Bar 68",
+    "s": 5191.14
+   },
+   {
+    "n": "Musta Kynnys",
+    "s": 5224.528
+   },
+   {
+    "n": "Ravintola Tirra",
+    "a": [
+     "tirra"
+    ],
+    "s": 5258.3268
+   },
+   {
+    "n": "Snooker Time",
+    "s": 5292.5512
+   },
+   {
+    "n": "Nuclear Nightclub",
+    "a": [
+     "nuclear"
+    ],
+    "s": 5327.319
+   },
+   {
+    "n": "Kehruuhuone",
+    "s": 5362.521
+   },
+   {
+    "n": "Fontana Club",
+    "a": [
+     "fontana"
+    ],
+    "s": 5398.1657
+   },
+   {
+    "n": "Giggling Marlin",
+    "a": [
+     "gigglin marlin"
+    ],
+    "s": 5434.2622
+   },
+   {
+    "n": "Playground",
+    "s": 5470.8192
+   },
+   {
+    "n": "Maxine",
+    "s": 5507.9438
+   },
+   {
+    "n": "Milliklubi",
+    "s": 5545.5907
+   },
+   {
+    "n": "Kirjakahvila",
+    "s": 5583.731
+   },
+   {
+    "n": "Vimma",
+    "s": 5622.3747
+   },
+   {
+    "n": "Kulttuurikasarmi",
+    "s": 5661.5296
+   },
+   {
+    "n": "Lasipalatsi",
+    "s": 5701.2449
+   },
+   {
+    "n": "Ravintola Sointula",
+    "a": [
+     "sointula"
+    ],
+    "s": 5741.6066
+   },
+   {
+    "n": "Validi Karkia",
+    "a": [
+     "validi karkia klubi"
+    ],
+    "s": 4031.5236
+   }
+  ],
+  "arki-radiot": [
+   {
+    "n": "Radio Sputnik",
+    "a": [
+     "sputnik",
+     "russkoje radio"
+    ],
+    "s": 199740.747
+   }
+  ],
+  "tapahtumat-festarit-ulko": [
+   {
+    "n": "Live Aid",
+    "a": [
+     "live aid konsertti"
+    ],
+    "s": 15801.0
+   },
+   {
+    "n": "Tallinnan laulujuhlat",
+    "a": [
+     "laulupidu",
+     "viron laulujuhlat",
+     "tallinna laulupidu",
+     "tallinn laulupidu",
+     "üldlaulupidu",
+     "viron yleislaulujuhlat"
+    ],
+    "s": 10511.6383
+   },
+   {
+    "n": "Sonisphere",
+    "a": [
+     "sonisphere festival"
+    ],
+    "s": 8633.711
+   },
+   {
+    "n": "Fyre Festival",
+    "a": [
+     "fyre"
+    ],
+    "s": 6997.4995
+   },
+   {
+    "n": "Live 8",
+    "a": [
+     "live8"
+    ],
+    "s": 7001.0
+   },
+   {
+    "n": "Monterey Pop",
+    "a": [
+     "monterey pop festival",
+     "montereyn popfestivaali"
+    ],
+    "s": 7022.2766
+   },
+   {
+    "n": "Woodstock '99",
+    "a": [
+     "woodstock 1999",
+     "woodstock 99"
+    ],
+    "s": 7208.9787
+   },
+   {
+    "n": "Open'er Festival",
+    "a": [
+     "opener",
+     "open'er"
+    ],
+    "s": 7485.0426
+   },
+   {
+    "n": "Melodifestivalen",
+    "a": [
+     "melodifestival",
+     "mello",
+     "ruotsin viisukarsinta"
+    ],
+    "s": 7501.0
+   },
+   {
+    "n": "Malmöfestivalen",
+    "a": [
+     "malmö festivaali",
+     "malmön festivaali"
+    ],
+    "s": 7540.3617
+   },
+   {
+    "n": "Smukfest",
+    "a": [
+     "skanderborg"
+    ],
+    "s": 4201.0
+   },
+   {
+    "n": "Off Festival",
+    "s": 4480.786
+   },
+   {
+    "n": "Rosendal Garden Party",
+    "s": 4483.0275
+   },
+   {
+    "n": "Brännbollsyran",
+    "s": 4485.2701
+   },
+   {
+    "n": "Õllesummer",
+    "s": 4487.5139
+   }
+  ],
+  "kisat-areena-maailma": [
+   {
+    "n": "Tivoli",
+    "a": [
+     "tivoli kööpenhamina",
+     "kööpenhaminan tivoli",
+     "tivoli gardens"
+    ],
+    "s": 11817.2357
+   },
+   {
+    "n": "West End",
+    "a": [
+     "lontoon west end"
+    ],
+    "s": 10965.2217
+   },
+   {
+    "n": "Times Square",
+    "s": 10809.0513
+   },
+   {
+    "n": "Fenway Park",
+    "s": 7081.5641
+   },
+   {
+    "n": "Bellagio",
+    "s": 7148.19
+   },
+   {
+    "n": "Olympiahalle",
+    "a": [
+     "münchenin olympiahalle",
+     "olympiahalle münchen"
+    ],
+    "s": 7216.0506
+   },
+   {
+    "n": "Murrayfield",
+    "s": 7285.1825
+   },
+   {
+    "n": "Holmenkollen",
+    "s": 7355.6222
+   },
+   {
+    "n": "Dalhalla",
+    "s": 7500.9647
+   },
+   {
+    "n": "Estadio Metropolitano",
+    "a": [
+     "wanda metropolitano",
+     "metropolitano",
+     "civitas metropolitano"
+    ],
+    "s": 5022.0192
+   },
+   {
+    "n": "Bayreuthin juhlanäytäntötalo",
+    "a": [
+     "bayreuth",
+     "bayreuth festspielhaus",
+     "bayreuthin oopperatalo"
+    ],
+    "s": 5055.4083
+   },
+   {
+    "n": "Circus Maximus",
+    "a": [
+     "circo massimo"
+    ],
+    "s": 5089.2481
+   },
+   {
+    "n": "Punainen tori",
+    "a": [
+     "red square",
+     "moskovan punainen tori"
+    ],
+    "s": 5123.5961
+   },
+   {
+    "n": "Taj Mahal",
+    "s": 5158.4035
+   },
+   {
+    "n": "Finsbury Park",
+    "s": 5193.6768
+   },
+   {
+    "n": "Knebworth",
+    "a": [
+     "knebworth park",
+     "knebworth house"
+    ],
+    "s": 5229.4268
+   },
+   {
+    "n": "Pacha",
+    "a": [
+     "pacha ibiza"
+    ],
+    "s": 5265.6623
+   },
+   {
+    "n": "Bluebird Cafe",
+    "s": 5302.3916
+   },
+   {
+    "n": "Soldier Field",
+    "s": 5339.6261
+   },
+   {
+    "n": "Rotterdam Ahoy",
+    "a": [
+     "ahoy",
+     "ahoy rotterdam"
+    ],
+    "s": 5377.402
+   },
+   {
+    "n": "Sportpaleis",
+    "a": [
+     "antwerps sportpaleis",
+     "antwerpenin sportpaleis"
+    ],
+    "s": 5415.7656
+   },
+   {
+    "n": "Puskás Aréna",
+    "a": [
+     "puskas arena"
+    ],
+    "s": 5454.6697
+   },
+   {
+    "n": "Olimpijski",
+    "a": [
+     "olimpiyskiy",
+     "olympic stadium moscow"
+    ],
+    "s": 5494.1266
+   },
+   {
+    "n": "Foro Sol",
+    "s": 5574.7345
+   },
+   {
+    "n": "Kaiserkeller",
+    "s": 5657.6958
+   },
+   {
+    "n": "O2 Arena Praha",
+    "a": [
+     "o2 arena prague",
+     "prahan o2 arena"
+    ],
+    "s": 5700.1479
+   },
+   {
+    "n": "Fasching",
+    "s": 5743.2752
+   }
+  ],
+  "tapahtumat-levyyhtiot": [
+   {
+    "n": "K-tel",
+    "a": [
+     "ktel",
+     "k tel"
+    ],
+    "s": 10285.5562
+   },
+   {
+    "n": "Levytuottajat",
+    "s": 10290.7016
+   },
+   {
+    "n": "Polar Music",
+    "a": [
+     "polar",
+     "polar records",
+     "polar music international"
+    ],
+    "s": 10295.8495
+   }
+  ],
+  "klassinen-oopperat": [
+   {
+    "n": "Tommy",
+    "a": [
+     "the who tommy",
+     "rockooppera tommy"
+    ],
+    "s": 46.7065
+   },
+   {
+    "n": "Seitsemän veljestä",
+    "a": [
+     "launiksen seitsemän veljestä"
+    ],
+    "s": 37.5495
+   },
+   {
+    "n": "Koirien Kalevala",
+    "a": [
+     "the canine kalevala"
+    ],
+    "s": 37.5682
+   }
+  ],
+  "klassinen-elokuvasaveltajat": [
+   {
+    "n": "Daft Punk",
+    "s": 33.0403
+   },
+   {
+    "n": "Goblin",
+    "s": 33.4032
+   }
+  ],
+  "saveltajat": [
+   {
+    "n": "Zoltán Kodály",
+    "a": [
+     "kodaly"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 62.0
+   },
+   {
+    "n": "Hector",
+    "a": [
+     "heikki harma",
+     "hector harma"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 104.0
+   },
+   {
+    "n": "Juice Leskinen",
+    "a": [
+     "juice",
+     "juhani leskinen"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 104.0
+   },
+   {
+    "n": "Kassu Halonen",
+    "a": [
+     "kasperi halonen"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 96.0
+   },
+   {
+    "n": "J. Karjalainen",
+    "a": [
+     "j karjalainen",
+     "jukka karjalainen",
+     "jii karjalainen"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 94.0
+   },
+   {
+    "n": "Juha Vainio",
+    "a": [
+     "junnu vainio",
+     "juha watt vainio",
+     "junnu"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 90.0
+   },
+   {
+    "n": "Dave Lindholm",
+    "a": [
+     "dave"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 86.0
+   },
+   {
+    "n": "Pave Maijanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 86.0
+   },
+   {
+    "n": "Ismo Alanko",
+    "t": [
+     "Q33"
+    ],
+    "s": 86.0
+   },
+   {
+    "n": "Gösta Sundqvist",
+    "t": [
+     "Q33"
+    ],
+    "s": 86.0
+   },
+   {
+    "n": "Mikko Alatalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 80.0
+   },
+   {
+    "n": "Irwin Goodman",
+    "a": [
+     "antti hammarberg"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 80.0
+   },
+   {
+    "n": "Anssi Kela",
+    "t": [
+     "Q33"
+    ],
+    "s": 80.0
+   },
+   {
+    "n": "Hiski Salomaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 80.0
+   },
+   {
+    "n": "Pantse Syrjä",
+    "t": [
+     "Q33"
+    ],
+    "s": 80.0
+   },
+   {
+    "n": "Jaakko Teppo",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Kauko Röyhkä",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Edu Kettunen",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Samuli Putro",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Toni Wirtanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Maija Vilkkumaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Paula Vesala",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Veikko Lavi",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Petri Laaksonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Mikko Kuustonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Olavi Uusivirta",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Lauri Tähkä",
+    "a": [
+     "jarkko suo"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Heikki Salo",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Tommi Läntinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 72.0
+   },
+   {
+    "n": "Jaakko Löytty",
+    "t": [
+     "Q33"
+    ],
+    "s": 40.0
+   },
+   {
+    "n": "Jussi Hakulinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 40.0
+   },
+   {
+    "n": "Pekka Ruuska",
+    "t": [
+     "Q33"
+    ],
+    "s": 40.0
+   },
+   {
+    "n": "Pekka Streng",
+    "t": [
+     "Q33"
+    ],
+    "s": 40.0
+   },
+   {
+    "n": "Ilkka Vainio",
+    "t": [
+     "Q33"
+    ],
+    "s": 40.0
+   },
+   {
+    "n": "Arttu Wiskari",
+    "t": [
+     "Q33"
+    ],
+    "s": 40.0
+   },
+   {
+    "n": "Jonne Aaron",
+    "t": [
+     "Q33"
+    ],
+    "s": 40.0
+   },
+   {
+    "n": "Timo Rautiainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 40.0
+   },
+   {
+    "n": "Käärijä",
+    "a": [
+     "jere pöyhönen"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 40.0
+   },
+   {
+    "n": "Antti Tuisku",
+    "t": [
+     "Q33"
+    ],
+    "s": 40.0
+   },
+   {
+    "n": "Unto Jutila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Joseph Meikle",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mikko Rintanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tapani Puranen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Thomas Katter",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Samppa Uimonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Tero Civill",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Aarni Varjonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Aaron Tenkanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Matti Juva",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Matti Kontio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kaj-Erik Gustafsson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Taito Vainio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Eerik Semlek",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jarmo Jylhä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Teuvo Ihanus",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kauko Muje",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Orma",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Teppo Salakka",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jarmo Myllyvirta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Samuli Mikkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Affe Forsman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Aija Puurtinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Aija Roivas",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aili Runne",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Arvo Räikkönen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aki Tykki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Väisänen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Urho Seppälä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jone Ullakko",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Johnny Liebkind",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Lasse Sakara",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aki Louhela",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jaakko Manninen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "T. T. Oksala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Pekka Rechardt",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Robert von Essen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Pirjo Bergström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Petri Pettersson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antero Gustafsson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Riku Mattila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Alfred Anderssén",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Viktor Drobysh",
+    "a": [
+     "Victor Drobysh"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 1.35
+   },
+   {
+    "n": "Juha Lagström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aimo Huttunen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aimo Jaara",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aimo Känkänen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aimo Mustonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Aki Virtanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aki Yli-Salomäki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Albin Öfverlund",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Allan Palmgren",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Altti Uhlenius",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Alwar Niklander",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Anna Kuoppamäki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Anne Taskinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Annukka Ahola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Claes Cedercreutz",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "RoopeK",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Tapani Länsiö",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Ilmari Florell von Delwig",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Hannu Honkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Antero Jakoila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antero Vartia",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antti Hänninen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antti Lautala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ville Juhani Liimatainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Heikki L",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jarkko Hartikainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Antti Nykänen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antti Telenius",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ari Hukkanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ari Kettunen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ari Laaksonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Ari Varjus",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juha Hämäläinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Alexis af Enehjelm",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Bengt Johansson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Gottfrid Gräsbeck",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Fredrik Furu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Arto Tarkkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Arto Tuunela",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Arttu Takalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Arvi Karvonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Arvo Koskimaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Arvo Vehviläinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Asko Hyvärinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Asko Raivio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jack Mattsson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Lasse Eerola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Risto Pulkkinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Caleb Daniel Lit",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Carl Hirn",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Charles Plogman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Christer Nuutinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Costi Snellman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Daffy Terävä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jack Smack",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Antti Järvelä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Dani Strömbäck",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juhani Komulainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "John Sundberg",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Reinhold Felix von Willebrand",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Daping Qin",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Eeka Mäkynen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Eero Erkkilä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Eero Lupari",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Eero Pekkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Einari Marvia",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kristian Meurman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Eino Virtanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Elias Kivilahti",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Elias Kiianmies",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Ensio Kosta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "A. P. Sarjanto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Keijo Johannes Laitinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markku Viitasaari",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Erkki Friman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Erkki Jokinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Erkki Pärtty",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Erkki Suomaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Urho Sipponen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Timo Forsström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Esa Pyöriä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Esko Heikkinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sasse",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jukka-Pekka Lehto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Felix Jungell",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Frans Linnavuori",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Fredrik Isacsson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hannu Pohjannoro",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hannu Perälä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Axel von Kothen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Antti Sakari Saario",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ari Poutiainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Paul Ailus",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lasse Paasikko",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Harri Marstio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Petri Kaivanto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Heikki Koskinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Heikki Saari",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Raine Ampuja",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Hannu Saha",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hannu Takala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Harri Kinnunen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Harri Saksala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Harri Viitanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Harriet Hägglund",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hartsa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Heikki Mäenpää",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Viitasaari",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Henry Haapalainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hillel Tokazier",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hjalmar Backman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ilkka Mattila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Pekka Tonttila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Arto Lönnfors",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Maria Hänninen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ahti Marja-aho",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pekka Savijoki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jukka Pääkkönen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Rami Tapper",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Timo Kalaoja",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juha Holma",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pekka Virtanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ilkka Mäkitalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ilkka Vesterinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ilpo Rossi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Asko Kallonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Janne Halmela",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Janne Louhivuori",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jari Kekäle",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jari Vanha",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jarkko Eve",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jartse Tuominen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jiri Nikkinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jiri Kuronen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jo Angel",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Johannes Tolonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Joonas Pohjonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Joonas Widenius",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jore Marjaranta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jorma Styng",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Josef Kaartinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jouko Linjama",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jouko Lumme",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jouko Mäki-Lohiluoma",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jouko Saari",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juha Junttu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juha Lanu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Annala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Hakoköngäs",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Koskinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Lewis",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Nykänen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Sakari Välimaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Syrenius",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Törmä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jussi Asu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jussi Ala-Kuha",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jussi Niemi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jussi Rasinkangas",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "K. W. Blomqvist",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kai Hyttinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kai Jämsä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kaisa Ranta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kalevi Olli",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kalevi Ukkola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kari Hillo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kari Lehtonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kari Pesonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Karl Hällström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Katriina Honkanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kullervo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Keijo Minerva",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kicke Paananen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Knipi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Knut Kangas",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kristian Pihlajaharju",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kristiina Ronimus",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lasse Könönen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lasse Pihlajamaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Lauri-Matti Parppei",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kurt Westerlund",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kustaa Kantelinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kyösti Haatanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mai-Lis Könönen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Maija Kaunismaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Maire Pohjanheimo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Make Tommila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Manfred Gräsbeck",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Marita Antsola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markku Laamanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Marko Timonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Martti Innanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Martti Piha",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Marko Aho",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Marzi Nyman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mats Lillrank",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Matti Inkinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Max Krook",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mika Piiparinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Mikael Anreot",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mikko Löytty",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mikko Nisula",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mikko Jokela",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Nacke Johansson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Nathan B. Emanuel",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Nils Rinkama",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Ninni Poijärvi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Olli Helenius",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Olli Virtaperko",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Onni Laihanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Osmo Honkanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ossi Elokas",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Paavo Sarkkama",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Paul Norrback",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Pekka Hedkrok",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pekka Tapani Laine",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pentti Viherluoto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pepa Päivinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Pertti Haverinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Perttu Haapanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Petra Lampinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Petri Nieminen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Petri Somer",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Petteri Sariola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Primus Leppänen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Päiviö Kangas",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Raimo Henriksson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Raimo Inkinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Rami Renko",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Reijo Anttila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Reijo Hirvelä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Rexi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Risto Laitinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Risto Vähäsarja",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Robert Engstrand",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Rocka Merilahti",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Saana",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Saima Haapanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sakari Pesola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sakke Aalto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sammy Aaltonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sampo Lassila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Samuli Sirviö",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sari Kaasinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Seppo Alajoki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Seppo Hakasalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Seppo Leino",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Seppo Nissilä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Seppo Sillanpää",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Simo Salminen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Simo Silmu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Stefan Stanciu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Suvi Isotalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Taito Hoffrén",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Teho Majamäki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Terhi Dostal",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Teuvo Laine",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Timo Rainio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Timo Tuhkanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Timo Tikkanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Timo Tervo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Toivo Elovaara",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Tommi Lindell",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tytti Jäppinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Unto Haapa-aho",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Upi Sorvali",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "V. Arti",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Veikko Ahvenainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Veikko Huuskonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Veikko Juntunen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Vesa Alare",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Vesa Lattunen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ville Kangas",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ville Riippa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Viola Uotila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pauli Riihivaara",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Vuokko Piironen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Yrjö Hjelt",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Åke Granholm",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Åke Grandell",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Juha T. Koskinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Veli-Matti Järvenpää",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Reino Markkula",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Uuno Aarto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Ruta Vintule",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Yrjö Karanko",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tommi Sirkiä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Susi-Käynty Latvainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Reijo Jyrkiäinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Juhani Eriksson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jukka Heino",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Otto J. S. Ehrström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Lasse Heikkilä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sami Hurmerinta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Tommy Huovinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Merja Ikkelä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markku Impiö",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markku Johansson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tapani Jalkanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Harju",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lotta Jääskelä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kaj Harju",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tero Kaikkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mikko Kangasjärvi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka-Pekka Kervinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Petri Keskitalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Leif Kiviharju",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mikko Koivusalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markku Kopisto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Riitta Korpela",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kaj Kuittinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Veli Kujala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Veli-Sakari Kukkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Vellu Halkosalmi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markku Suominen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Mikko Kosonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Juha Tapaninen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ippe Kätkä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Tarvo Laakso",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kikka Laitinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Heikki Laurila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Pirjo Lehti",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Veikko Lehtiranta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Leppilampi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Liisa Matveinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Leif Lindeman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Herbert Lindholm",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kosti Linna",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kirmo Lintinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jaska Lukkarinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kalle Löfström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mia Makaroff",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Matti Mikkola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jorma Markos",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ville Matvejeff",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Petri Möller",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jarmo Nikku",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jan Noponen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markus Nordenstreng",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Matti Nurro",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Sven Nygård",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Olli Orrenmaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Matti Rag Paananen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jari Perkiömäki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Soili Perkiö",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sisko Poikkipuoli",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Timo Pratskin",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Merja Raski",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Teemu Rajamäki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ressu Redford",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Petri Saarela",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pauli Saarinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tapani Siirtola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hannu Syrjälahti",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Johan Tallgren",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Seppo Tammilehto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lulu Tanhuanpää",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Joona Tena",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Tapani Tamminen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jani Uhlenius",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kristian Maukonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ari Vakkilainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Maike Valanne",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Timo Vakkilainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Henri Virsell",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sauli Zinovjev",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Väinö I. Haapalainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Olavi Ingman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Aatto Jurvelius",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juha Kela",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Oskari Kiiras",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Martti Koskinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Matti Kurkinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Reijo Lehtovirta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hannu Lehtoranta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Martti Lukka",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Friiti Ojala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Oskar Nyström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Viljami Niittykoski",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Toivo Manninen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Yrjö Saarnio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Oscar Pahlman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Juhani Pohjanmies",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Väinö Pesola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ilmari Raekallio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Juho Ranta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Raimo Roiha",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Paul Salminen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Teemu Roivainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Wilho Siukonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Paola Livorsi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Paavo Sjöberg",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Antti Syrjäniemi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Matti T. Tuominen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "J. N. Vainio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Rauno Tuuna",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ape Anttila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Netta Laurenne",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Virpi Eroma",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tommi Micklin",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mikko Hassinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Aili Ikonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Otso Lähdeoja",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ilkka Niemeläinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Eeppi Ursin",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kirsti Puhtila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kyösti Roth",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Onni Salomaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juha Vartiainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Pekka Hartonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pauliina Isomäki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kalle Salonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Joonathan Kettunen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Roni Martin",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Tobias Granbacka",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Joona Toivanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Anna-Kaarina Kiviniemi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Paul Fagerlund",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Annika Tello",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kari Aalto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Nina J. Hedkrok",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ilpo Mansnerus",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Miikka Kari",
+    "a": [
+     "Miikka Mwamba"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jari Kokkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Pauli Impivaara",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Juri Seppä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Sergei Kulanko",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Martti Vuorinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Erkki Palola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Niklas Winter",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jussi Ollila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Heinz-Juhani Hofmann",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jussi Isokoski",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jaakko Kettunen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Toivo Lehtelä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "George Sonata",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Timo Metsola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lyyli Wartiovaara-Kallioniemi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jori Huhtala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Paul Troupp",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Klaus Salmi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jorma Tapio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hemmo Louhivuori",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Väinö Tuominen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jaakko Tuuri",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Olli Leppänen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ako Kiiski",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Nils Lerche",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Gunnar Calenius",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kape Rüster",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Elis Palander",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Martti Parkkari",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aatto A. Liljeström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ilona Korhonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Make Lievonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Timo Ruottinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Sonja Vectomov",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Laura Airola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Eero Nallinmaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hannu Sopanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Richard Järnefelt",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pertti Jalonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tuomas Kesälä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ina Forsman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Jaakko Pulli",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Helvi Mäkinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Eero Sipilä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Soila Sariola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Kalevi Rothberg",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ville Ojanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Lasse Piirainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Timo-Juhani Kyllönen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Anni-Maija Koskinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Selma Savolainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ilari Hämäläinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Mikko Sidoroff",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jennah Vainio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Erkka Korhonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lasse Enersen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Miro Palokallio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Martti-Mikael Järvinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mirkka Paajanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hannu Seppänen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tapio Lipponen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antti Hernesniemi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Joonas Koto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Asta Hyvärinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markku Perttilä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lauri Kilpiö",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Patrik Vidjeskog",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Juan Antonio Muro",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Tomi Salesvuo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "William Syrjälä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Eero Grundström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kristian Suninen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tuomas Nikkanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pauli Lyytinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juho Angervo",
+    "a": [
+     "J. M. Angervo"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antti Martikainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Markus Malmgren",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jarno Kukkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Rainer Holmgård",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Merzi Rajala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Sigurd Snåre",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Aleksi Ranta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lauri Hannu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Vesa Tuomi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Patrick Kosk",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Olavi Marttiini",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jarno Vanhanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Erkki Vuokila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Sanna Ruohoniemi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kimmo Tuuri",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukio Kallio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Petri Makkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juhani Haapasalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Papu Haro",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juhani Hakopuro",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Matilda Seppälä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markus Virtanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Johan Willgrén",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antti Hakkarainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "L. J. G. Stråhle",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Marko Utriainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Tuomo Nikkola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sanna Ahvenjärvi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Maija Hynninen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mika Lammassaari",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juha Leinonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Heikki Ruokangas",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Adele Sauros",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Esko Grundström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kirka Sainio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jouni Järvelä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jussi Reijonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Ville Raasakka",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Hanna Hagbom",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juho Nurmela",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Pinja Mustajoki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Tapio Lappalainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Johanna Eränkö",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Hanna Hyvärinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Maija Koskenalusta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Matti Kallio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Juuso Mustonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Minna Leinonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mika Rännäli",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Tiina Myllärinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Karl Sinkkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antonio García",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Antti Nenonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Heikki Keskinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Peter Hägerstrand",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Ilkka Aaltonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Rebecka Sofia Ahvenniemi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Satu Sopanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aili Järvelä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Tuomas Norvio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Johan Sundström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Iina Karttunen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Einari Halme",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markku Kanerva",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Miikka Huttunen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Ari Romppanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Amanda Martikainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Joel Järventausta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Mari Sainio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Diana Ringo",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.65
+   },
+   {
+    "n": "Pekka Koivisto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Frank Lindroos",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Markus Laakso",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Janne Lappalainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Jarmo Parviainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jouko Törmälä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Säde Bartling",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Juhani Silvola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jussi Aronen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Vesa-Matti Mattsson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Aleksi Eeben",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Nico Hartonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Aino Ruotanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Aleksi Trygg",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Iivari Suosalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Petri Virtanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Jonttu Luhtavaara",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Mirja Mäkelä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Erkki Ahlström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Emma Johansson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jari Kuusi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Arvo Vikman-Lahdensuu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Liisa Karhilo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Antto Varilo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jussi Kannaste",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Petri Puolitaival",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sam Fröjdö",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Niilo Saraste",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antti Luode",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "DJVI",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hannu Sinnemäki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Leo Laker",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pasi Ketola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Toivo Hyyryläinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kitty Fredén",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tuomas Kannisto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Rainer Kuisma",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Esko Solasaari",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Leija Lautamaja",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mikko Renfors",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Elena Mady",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Maija Karhinen-Ilo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Seppo Vanhatalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Sami Kujala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Markus Pesonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Jarkko Saapunki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Matti Laitinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Aarne Jokela",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Jouko Tekoniemi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Kimmo Ihanus",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Anni Elif",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Henri Vartio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Teemu Mastovaara",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Anne-Mari Kivimäki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Esko Nieminen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Antti Nissilä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Timo Löyvä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Josef Rauttenbacher",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Heidi Gauriloff",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markus Bergfors",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Nebi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Teemu Javanainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Vuolle",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "B. J. Salminen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jonna Tervomaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 2.25
+   },
+   {
+    "n": "Ilari Ainiala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Janne Laurila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kalle Nyström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kisu Jernström",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lasse Wikman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Liisa Akimof",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Marja Mattlar",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mika Sundqvist",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Okko Laru",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kyösti Salokorpi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Pepe Ahlqvist",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Pertti Neumann",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Petri Tuunainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Matthau Mikojan",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.05
+   },
+   {
+    "n": "Saara Suvanto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Shadou",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Terho A. Könönen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Leena Peisa",
+    "t": [
+     "Q33"
+    ],
+    "s": 3.45
+   },
+   {
+    "n": "Veikka Erkola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Janita",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.05
+   },
+   {
+    "n": "Kari Heiskari",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jani Hölli",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mikko Björk",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sami Joensuu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jimmy Westerlund",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Johnny Spunky",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Barbara Helsingius",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.35
+   },
+   {
+    "n": "Laura Sippola",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.05
+   },
+   {
+    "n": "Waldo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Cheek",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.95
+   },
+   {
+    "n": "Maki Kolehmainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Mikael Konttinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "VeePee Lehto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Toni Lähteenmäki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sirkka-Liisa Sass",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Saara Törmä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Liisa Tavi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kevin Holmström",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.2
+   },
+   {
+    "n": "Minna Hokka",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Susanna Hast",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aarni Soivio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Tero Vesterinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Erik Kraemer",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Harri Laakso",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Joel Attila",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Kaisa Korhonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aimo Huikka",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hannu Virtanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Irina Björklund",
+    "t": [
+     "Q33"
+    ],
+    "s": 2.55
+   },
+   {
+    "n": "Islaja",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.5
+   },
+   {
+    "n": "Sami Lopakka",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.35
+   },
+   {
+    "n": "Juha Mäkkeli",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pekka Kujala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Harri Merilahti",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lido Salonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kaisa Vala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Janne Hyöty",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ainoa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Eeva Vaija",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Suzi Sabotage",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sälliswag",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Piia Viitanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Lauri Halavaara",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "JP Leppäluoto",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.8
+   },
+   {
+    "n": "Kristian Ranta",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.95
+   },
+   {
+    "n": "Pehmoaino",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Helka Hynninen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Emmi",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.35
+   },
+   {
+    "n": "Mariska",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.35
+   },
+   {
+    "n": "Marko Saaresto",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.95
+   },
+   {
+    "n": "Heidi Parviainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.8
+   },
+   {
+    "n": "Timo Koivusalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.5
+   },
+   {
+    "n": "Setä Tamu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Pyhimys",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.05
+   },
+   {
+    "n": "Antti Koivumäki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Viljo Rantanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Maini Sorri",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.05
+   },
+   {
+    "n": "Milja Kaunisto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Lasse Kiehelä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Venior",
+    "a": [
+     "Emelie Sederholm"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Katrin Johansson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Eero Ainesmaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Anssi Neuvonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Vilma Alina",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Patrick Linman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Ilta",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.2
+   },
+   {
+    "n": "Daniel Okas",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Alma",
+    "t": [
+     "Q33"
+    ],
+    "s": 3.9
+   },
+   {
+    "n": "Désirée Saarela",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Antti Autio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Sami Itkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Rickard Eklund",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antti Hynninen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Costee",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Henna Sarriola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Erika Sirola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Nikolai Blad",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Terttu Suni",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Rafael Elivuo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Joonas Parkkonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Aki Roukala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sami Pirkola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hildá Länsman",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.2
+   },
+   {
+    "n": "Pete Ahonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Erkki Mäkinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Esa Kaartamo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Isa-Eerika Lehto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sami Pitkämö",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Juha Metsäperä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Bosse Österberg",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Janne Westerlund",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Janna",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.05
+   },
+   {
+    "n": "Anna Timgren",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Joa Korhonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Jann Wilde",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Helmi Mäkeläinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Aaro Airola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Oona Kapari",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Eeva Kiviharju",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Susanna Alexandra",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Niila Perkkiö",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Joonas Angeria",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Jooseppi Mustakallio",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Markojuhani Rautavaara",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jukka Karppinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "SANNA",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Konsta Hietanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Nina Tapio",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.05
+   },
+   {
+    "n": "Uniikki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Sanni",
+    "a": [
+     "Sanni Kurkisuo"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 2.4
+   },
+   {
+    "n": "Sanni Orasmaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Aino Venna",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Elbe Häkkinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tuomas Palonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jussu Pöyhönen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Annika Nord",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tero-Petri Suovanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Louna Widenius",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Anna Näkkäläjärvi-Länsman",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Kelja",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Axel Åhman",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.35
+   },
+   {
+    "n": "Erkki Liikanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Esko Mustonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hannu Sepponen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Harri Rinne",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Renée Böök",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Saga Mast",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Helena Haaparanta",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Markus Venehsalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ilkka Ihamäki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Lxandra",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.05
+   },
+   {
+    "n": "Behm",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.5
+   },
+   {
+    "n": "Olivera",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Nina Åström",
+    "t": [
+     "Q33"
+    ],
+    "s": 3.15
+   },
+   {
+    "n": "Ilon",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Lyyti",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Sara Siipola",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.35
+   },
+   {
+    "n": "Toivo Susi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Allan Cotterill",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Saara Aalto",
+    "t": [
+     "Q33"
+    ],
+    "s": 6.3
+   },
+   {
+    "n": "Tuure Kilpeläinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.05
+   },
+   {
+    "n": "Jake Adele",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Vilma Talvitie",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Elsa Brotherus",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ulpu Hozjajenok",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jutta Annala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sam Shingler",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Anton Kettunen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Olli Halonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Rebekka Holi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Neea River",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Olga Wilhelmiina",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Goldielocks",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Scharliina",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Ari Närhi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Merita Berg",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Niko Tiuraniemi",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Johanna von Hertzen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Katja Esle",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Max Vola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tracy Lipp",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Tapani Suonto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kanerva",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Ville Eetvartti",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jippu",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.05
+   },
+   {
+    "n": "Hanna Silvennoinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Paajanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Isac Elliot",
+    "t": [
+     "Q33"
+    ],
+    "s": 2.55
+   },
+   {
+    "n": "Aleksi Ojala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ali Alikoski",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Antti Kleemola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Elviira",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Emilia Suhonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Emily Handley",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Hannu Leidén",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sansa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mirel Wagner",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.5
+   },
+   {
+    "n": "Puppa J",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Ilpo Salo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ismo Haavisto",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Janne Mellin",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Joose Keskitalo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Salomo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Yona",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.2
+   },
+   {
+    "n": "Mad Ice",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Tommi Kalenius",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Topi Saha",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ville Ahonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Nicklas Grönholm",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Iisa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kari Tapiiri",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Timo Kiiskinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Tommy Lindgren",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Lauri Mikkola",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Cinta Hermo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sakari Löytty",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Jingo Viitala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Sara Vilander",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Elias Gould",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Antti Ketonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Kiureli Sammallahti",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "John McGregor",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Evelina",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.65
+   },
+   {
+    "n": "Ellinoora",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.2
+   },
+   {
+    "n": "Nelli Milan",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Anna Inginmaa",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Faarao Pirttikangas",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Elias Kaskinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Juha Mieskonen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Sini Yasemin",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kimmo Härmä",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Mikko Joensuu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Johannes Raitjoki",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ida Paul",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Niko Ailamo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Heikki Yrttiaho",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Ollie",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Mikko Harju",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Pekka Rokala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Leo",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Juhani Valkama",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pihlaja",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Tom Gardberg",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Paul Elias",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Eetu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Michael Bleu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Paroni Paakkunainen",
+    "a": [
+     "Seppo Paakkunainen"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 0.9
+   },
+   {
+    "n": "Jussi Huhtala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.6
+   },
+   {
+    "n": "Kalevi Hartti",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pekka Marjanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Nils-Erik Ekblom",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Pekka Karjalainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Ronnie Österberg",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Olavi Karu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.75
+   },
+   {
+    "n": "Kepa Lehtinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Allu Tuppurainen",
+    "t": [
+     "Q33"
+    ],
+    "s": 1.35
+   },
+   {
+    "n": "Ville Tanttu",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Patrick Lax",
+    "a": [
+     "finnish musician"
+    ],
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Stefan Backas",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Eero Paalanen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Asko Mänttäri",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Salla Luhtala",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.45
+   },
+   {
+    "n": "Poppe Johansson",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Andrea Eklund",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Ilmari Myllynen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Rainer Pekkinen",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Hasse Lundqvist",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Ralf Nyqvist",
+    "t": [
+     "Q33"
+    ],
+    "s": 0.3
+   },
+   {
+    "n": "Juan Luis Guerra",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.85
+   },
+   {
+    "n": "Benjamin Biolay",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Theobald Boehm",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Miguel",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Peter Hammill",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Bhimsen Joshi",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Zeca Pagodinho",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.0
+   },
+   {
+    "n": "MakSim",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.85
+   },
+   {
+    "n": "Rudolph von Österreich",
+    "a": [
+     "Archduke Rudolf of Austria"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Zakir Hussain",
+    "t": [
+     "ulk"
+    ],
+    "s": 15.75
+   },
+   {
+    "n": "Jan Kubelík",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Joaquín Sabina",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.85
+   },
+   {
+    "n": "Gioseffo Zarlino",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Sayat-Nova",
+    "t": [
+     "ulk"
+    ],
+    "s": 16.8
+   },
+   {
+    "n": "Tom Lehrer",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.95
+   },
+   {
+    "n": "Johann Christoph Bach I",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Jim Hall",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Daniel Johnston",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Peter Hook",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Glen Hansard",
+    "t": [
+     "ulk"
+    ],
+    "s": 13.3
+   },
+   {
+    "n": "Duke Maximilian Joseph in Bavaria",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Barış Manço",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.95
+   },
+   {
+    "n": "Consuelo Velázquez",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Julieta Venegas",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.9
+   },
+   {
+    "n": "Roberto Carlos",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.2
+   },
+   {
+    "n": "Lucio Battisti",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Charly García",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Dzjivan Gasparjan",
+    "a": [
+     "Djivan Gasparyan"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 11.9
+   },
+   {
+    "n": "Tansen",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Martha Wainwright",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Jay Chou",
+    "t": [
+     "ulk"
+    ],
+    "s": 15.4
+   },
+   {
+    "n": "Tiziano Ferro",
+    "t": [
+     "ulk"
+    ],
+    "s": 16.45
+   },
+   {
+    "n": "John Martyn",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.85
+   },
+   {
+    "n": "Jovanotti",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Gustavo Cerati",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "SoKo",
+    "a": [
+     "Soko"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "India Arie",
+    "a": [
+     "India.Arie"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Stephen Schwartz",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Jorge Drexler",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Concha Buika",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.85
+   },
+   {
+    "n": "Rita Lee",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.0
+   },
+   {
+    "n": "Sami Yusuf",
+    "t": [
+     "ulk"
+    ],
+    "s": 15.05
+   },
+   {
+    "n": "Luciano Ligabue",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Gara Garayev",
+    "t": [
+     "ulk"
+    ],
+    "s": 13.3
+   },
+   {
+    "n": "Clara Rockmore",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Arsen Dedić",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Alina Orlova",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Isaak Dunajevski",
+    "a": [
+     "Isaak Dunayevsky"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 12.25
+   },
+   {
+    "n": "Ferdi Tayfur",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Atahualpa Yupanqui",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.9
+   },
+   {
+    "n": "Jerry Reed",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Stevan Stojanović Mokranjac",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Pino Daniele",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.2
+   },
+   {
+    "n": "Pablo Alborán",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Ólafur Arnalds",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Anna German",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.6
+   },
+   {
+    "n": "Matvei Blanter",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Bhupen Hazarika",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Toquinho",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Femi Kuti",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Carlos Vives",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Alexander Spendiaryan",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Johann Ambrosius Bach",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.9
+   },
+   {
+    "n": "Masaharu Fukuyama",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Ilaiyaraaja",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Joan Manuel Serrat i Teresa",
+    "a": [
+     "Joan Manuel Serrat"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 13.3
+   },
+   {
+    "n": "Oleg Gazmanov",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Romeo Santos",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Svjatoslav Vakartšuk",
+    "a": [
+     "Sviatoslav Vakarchuk"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 15.4
+   },
+   {
+    "n": "Robert Lopez",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Ziad Rahbani",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Rebecca Sugar",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.85
+   },
+   {
+    "n": "Francis Cabrel",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.85
+   },
+   {
+    "n": "Graham Coxon",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Omar Rodríguez-López",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Alessandro Marcello",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Đorđe Balašević",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.25
+   },
+   {
+    "n": "Arturo Sandoval",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Eric Barone",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "John Lewis",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Lluís Llach",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.6
+   },
+   {
+    "n": "Alan Stivell",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.9
+   },
+   {
+    "n": "Fabrizio De André",
+    "t": [
+     "ulk"
+    ],
+    "s": 15.05
+   },
+   {
+    "n": "Billy Idol",
+    "t": [
+     "ulk"
+    ],
+    "s": 18.9
+   },
+   {
+    "n": "Amy Lee",
+    "t": [
+     "ulk"
+    ],
+    "s": 23.8
+   },
+   {
+    "n": "Christine McVie",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.7
+   },
+   {
+    "n": "Andy Gibb",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.9
+   },
+   {
+    "n": "Marina and the Diamonds",
+    "a": [
+     "Marina Diamandis"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 15.75
+   },
+   {
+    "n": "Paul Stanley",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.0
+   },
+   {
+    "n": "Wanda Jackson",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.85
+   },
+   {
+    "n": "Garth Brooks",
+    "t": [
+     "ulk"
+    ],
+    "s": 17.85
+   },
+   {
+    "n": "Roger Glover",
+    "t": [
+     "ulk"
+    ],
+    "s": 15.05
+   },
+   {
+    "n": "Brian Molko",
+    "t": [
+     "ulk"
+    ],
+    "s": 15.05
+   },
+   {
+    "n": "Bruce Dickinson",
+    "t": [
+     "ulk"
+    ],
+    "s": 24.5
+   },
+   {
+    "n": "Kim Gordon",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.25
+   },
+   {
+    "n": "Randy Rhoads",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.0
+   },
+   {
+    "n": "Ian Gillan",
+    "t": [
+     "ulk"
+    ],
+    "s": 19.25
+   },
+   {
+    "n": "Zack de la Rocha",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.0
+   },
+   {
+    "n": "Michael Bolton",
+    "t": [
+     "ulk"
+    ],
+    "s": 15.05
+   },
+   {
+    "n": "Klaus Meine",
+    "t": [
+     "ulk"
+    ],
+    "s": 16.45
+   },
+   {
+    "n": "Tom Araya",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.7
+   },
+   {
+    "n": "Steve Lukather",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Don Henley",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.7
+   },
+   {
+    "n": "Del Shannon",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Ben E. King",
+    "t": [
+     "ulk"
+    ],
+    "s": 18.2
+   },
+   {
+    "n": "Igor Fjodorovitš Letov",
+    "a": [
+     "Yegor Letov"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 13.3
+   },
+   {
+    "n": "Jimmie Rodgers",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Phil Ochs",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.95
+   },
+   {
+    "n": "Bobby Womack",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "George Jones",
+    "t": [
+     "ulk"
+    ],
+    "s": 16.45
+   },
+   {
+    "n": "Francis Rossi",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Andrew Ridgeley",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.2
+   },
+   {
+    "n": "Rick Parfitt",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Jon Buckland",
+    "a": [
+     "Jonny Buckland"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 14.35
+   },
+   {
+    "n": "Niall Horan",
+    "t": [
+     "ulk"
+    ],
+    "s": 19.95
+   },
+   {
+    "n": "Jake Bugg",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Brendon Urie",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.0
+   },
+   {
+    "n": "Harry Styles",
+    "t": [
+     "ulk"
+    ],
+    "s": 29.05
+   },
+   {
+    "n": "George Ezra",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.25
+   },
+   {
+    "n": "Dan Reynolds",
+    "t": [
+     "ulk"
+    ],
+    "s": 15.4
+   },
+   {
+    "n": "Zayn Malik",
+    "t": [
+     "ulk"
+    ],
+    "s": 27.65
+   },
+   {
+    "n": "Charlie Puth",
+    "t": [
+     "ulk"
+    ],
+    "s": 21.0
+   },
+   {
+    "n": "Post Malone",
+    "t": [
+     "ulk"
+    ],
+    "s": 21.35
+   },
+   {
+    "n": "Daði Freyr Pétursson",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.2
+   },
+   {
+    "n": "Lauv",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Damiano David",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.7
+   },
+   {
+    "n": "Tones and I",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.0
+   },
+   {
+    "n": "Mahmood",
+    "t": [
+     "ulk"
+    ],
+    "s": 16.8
+   },
+   {
+    "n": "Jeremy Zucker",
+    "t": [
+     "ulk"
+    ],
+    "s": 17.15
+   },
+   {
+    "n": "Gracie Abrams",
+    "t": [
+     "ulk"
+    ],
+    "s": 18.9
+   },
+   {
+    "n": "Conan Gray",
+    "t": [
+     "ulk"
+    ],
+    "s": 13.3
+   },
+   {
+    "n": "Renaud",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Vladimir Vysotski",
+    "a": [
+     "Vladimir Vysotsky"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 41.3
+   },
+   {
+    "n": "Madonna",
+    "t": [
+     "ulk"
+    ],
+    "s": 45
+   },
+   {
+    "n": "Art Garfunkel",
+    "t": [
+     "ulk"
+    ],
+    "s": 19.6
+   },
+   {
+    "n": "Kanye West",
+    "t": [
+     "ulk"
+    ],
+    "s": 38.5
+   },
+   {
+    "n": "Drake",
+    "t": [
+     "ulk"
+    ],
+    "s": 31.5
+   },
+   {
+    "n": "Laura Marling",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Conway Twitty",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Selena Gomez",
+    "t": [
+     "ulk"
+    ],
+    "s": 45
+   },
+   {
+    "n": "Joe Strummer",
+    "t": [
+     "ulk"
+    ],
+    "s": 15.75
+   },
+   {
+    "n": "Leslie Feist",
+    "a": [
+     "Feist"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 13.65
+   },
+   {
+    "n": "k.d. lang",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.0
+   },
+   {
+    "n": "Violeta Parra",
+    "t": [
+     "ulk"
+    ],
+    "s": 17.15
+   },
+   {
+    "n": "Kim Deal",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Joan Jett",
+    "t": [
+     "ulk"
+    ],
+    "s": 20.65
+   },
+   {
+    "n": "Sinéad O’Connor",
+    "a": [
+     "Sinéad O'Connor"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 30.45
+   },
+   {
+    "n": "Roger Daltrey",
+    "t": [
+     "ulk"
+    ],
+    "s": 16.45
+   },
+   {
+    "n": "Ozzy Osbourne",
+    "t": [
+     "ulk"
+    ],
+    "s": 37.1
+   },
+   {
+    "n": "Jay Kay",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Jill Scott",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Meat Loaf",
+    "t": [
+     "ulk"
+    ],
+    "s": 21.0
+   },
+   {
+    "n": "Youssou N’Dour",
+    "t": [
+     "ulk"
+    ],
+    "s": 20.65
+   },
+   {
+    "n": "Alex Turner",
+    "t": [
+     "ulk"
+    ],
+    "s": 18.2
+   },
+   {
+    "n": "Paul Kantner",
+    "t": [
+     "ulk"
+    ],
+    "s": 13.65
+   },
+   {
+    "n": "Michael Stipe",
+    "t": [
+     "ulk"
+    ],
+    "s": 15.05
+   },
+   {
+    "n": "Leon Russell",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.85
+   },
+   {
+    "n": "Noel Redding",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Bonnie Raitt",
+    "t": [
+     "ulk"
+    ],
+    "s": 16.1
+   },
+   {
+    "n": "Alpha Blondy",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.95
+   },
+   {
+    "n": "Johnny Winter",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.6
+   },
+   {
+    "n": "Kenny Rogers",
+    "t": [
+     "ulk"
+    ],
+    "s": 26.25
+   },
+   {
+    "n": "Syd Barrett",
+    "t": [
+     "ulk"
+    ],
+    "s": 25.9
+   },
+   {
+    "n": "Joe Hill",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.95
+   },
+   {
+    "n": "Nina Simone",
+    "t": [
+     "ulk"
+    ],
+    "s": 31.15
+   },
+   {
+    "n": "Otis Redding",
+    "t": [
+     "ulk"
+    ],
+    "s": 19.95
+   },
+   {
+    "n": "Seal",
+    "t": [
+     "ulk"
+    ],
+    "s": 19.95
+   },
+   {
+    "n": "Greg Lake",
+    "t": [
+     "ulk"
+    ],
+    "s": 13.65
+   },
+   {
+    "n": "Pat Smear",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.5
+   },
+   {
+    "n": "Ian Dury",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Eddie Vedder",
+    "t": [
+     "ulk"
+    ],
+    "s": 19.95
+   },
+   {
+    "n": "Devendra Banhart",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Dolly Parton",
+    "t": [
+     "ulk"
+    ],
+    "s": 44.1
+   },
+   {
+    "n": "Shane MacGowan",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Elmore James",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Etta James",
+    "t": [
+     "ulk"
+    ],
+    "s": 23.1
+   },
+   {
+    "n": "Graham Nash",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.9
+   },
+   {
+    "n": "Gloria Estefan",
+    "t": [
+     "ulk"
+    ],
+    "s": 25.9
+   },
+   {
+    "n": "Louis Prima",
+    "t": [
+     "ulk"
+    ],
+    "s": 12.95
+   },
+   {
+    "n": "Freddie King",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Mike Love",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.2
+   },
+   {
+    "n": "Glenn Frey",
+    "t": [
+     "ulk"
+    ],
+    "s": 18.2
+   },
+   {
+    "n": "Gwen Stefani",
+    "t": [
+     "ulk"
+    ],
+    "s": 29.05
+   },
+   {
+    "n": "Robert Smith",
+    "t": [
+     "ulk"
+    ],
+    "s": 17.85
+   },
+   {
+    "n": "Gregg Allman",
+    "t": [
+     "ulk"
+    ],
+    "s": 13.3
+   },
+   {
+    "n": "Huey Lewis",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.2
+   },
+   {
+    "n": "Marty Balin",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.85
+   },
+   {
+    "n": "Bono",
+    "t": [
+     "ulk"
+    ],
+    "s": 32.2
+   },
+   {
+    "n": "Sixto Rodriguez",
+    "t": [
+     "ulk"
+    ],
+    "s": 13.3
+   },
+   {
+    "n": "Valery Meladze",
+    "t": [
+     "ulk"
+    ],
+    "s": 11.55
+   },
+   {
+    "n": "Idir",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Sabrina Carpenter",
+    "t": [
+     "ulk"
+    ],
+    "s": 30.8
+   },
+   {
+    "n": "FKA twigs",
+    "t": [
+     "ulk"
+    ],
+    "s": 13.65
+   },
+   {
+    "n": "Aurora",
+    "a": [
+     "AURORA"
+    ],
+    "t": [
+     "ulk"
+    ],
+    "s": 16.1
+   },
+   {
+    "n": "Georges Brassens",
+    "t": [
+     "ulk"
+    ],
+    "s": 19.25
+   },
+   {
+    "n": "Brigitte Fontaine",
+    "t": [
+     "ulk"
+    ],
+    "s": 10.15
+   },
+   {
+    "n": "Leonard Cohen",
+    "t": [
+     "ulk"
+    ],
+    "s": 45
+   },
+   {
+    "n": "Julia Michaels",
+    "t": [
+     "ulk"
+    ],
+    "s": 14.35
+   },
+   {
+    "n": "Iselin Solheim",
+    "t": [
+     "ulk"
+    ],
+    "s": 9.8
+   },
+   {
+    "n": "Lana Del Rey",
+    "t": [
+     "ulk"
+    ],
+    "s": 45
+   }
+  ],
+  "soittimet": [
+   {
+    "n": "perkussiot",
+    "a": [
+     "perkussio",
+     "lyömäsoittimet",
+     "lyömäsoitin",
+     "perkat"
+    ],
+    "t": [
+     "lyomä"
+    ],
+    "s": 131.6374
+   },
+   {
+    "n": "otamatone",
+    "s": 56.387
+   },
+   {
+    "n": "lasiharppu",
+    "a": [
+     "lasiurut"
+    ],
+    "t": [
+     "lyomä"
+    ],
+    "s": 56.7613
+   }
+  ],
+  "lajit-tanssit": [
+   {
+    "n": "kilpatanssi",
+    "a": [
+     "kilpatanssit"
+    ],
+    "s": 8327.634
+   },
+   {
+    "n": "sylitanssi",
+    "a": [
+     "lap dance"
+    ],
+    "s": 8430.4104
+   },
+   {
+    "n": "cheertanssi",
+    "a": [
+     "cheer",
+     "cheerleading",
+     "cheerdance"
+    ],
+    "s": 8535.7562
+   },
+   {
+    "n": "Renegade",
+    "a": [
+     "renegade-tanssi"
+    ],
+    "s": 5173.828
+   },
+   {
+    "n": "Carlton-tanssi",
+    "a": [
+     "carlton",
+     "carlton dance"
+    ],
+    "s": 5213.3039
+   },
+   {
+    "n": "Thriller-tanssi",
+    "a": [
+     "thriller"
+    ],
+    "s": 5253.3895
+   }
+  ]
+ },
+ "alias": {
+  "tapahtumat-festarit-suomi": {
+   "Suomipop Festivaali": [
+    "suomipop",
+    "suomipop festarit"
+   ],
+   "Iskelmä Festivaali": [
+    "himoksen iskelmä",
+    "iskelmä festarit"
+   ],
+   "Seinäjoen Tangomarkkinat": [
+    "seinäjoki tango",
+    "tangomarkkinat"
+   ],
+   "Provinssi": [
+    "provinssi rock"
+   ],
+   "Kuopiorock": [
+    "kuopio rockcock",
+    "rock cock",
+    "rockcock"
+   ],
+   "Ruisrock": [
+    "ruisrokki",
+    "ruissalo rock",
+    "turun ruisrock"
+   ],
+   "Ilosaarirock": [
+    "ilosaarirokki",
+    "joensuun ilosaarirock"
+   ],
+   "Aura Fest": [
+    "aurafest"
+   ],
+   "+RUSK": [
+    "pietarsaaren kamarimusiikki",
+    "rusk kamarimusiikki"
+   ],
+   "Turku Jazz": [
+    "turku jazz festival",
+    "turun jazz"
+   ],
+   "+Oulun Juhlaviikot": [
+    "oulu august festivals"
+   ],
+   "Tampereen sävel": [
+    "tampere vocal music festival"
+   ]
+  },
+  "kisat-keikkapaikka-suomi": {
+   "Oulun teatteri": [
+    "oulun kaupunginteatteri"
+   ],
+   "Hiekkasärkät Areena": [
+    "hiekkasärkät",
+    "kalajoen hiekkasärkät"
+   ],
+   "Himos": [
+    "himos areena",
+    "himos park",
+    "himospark"
+   ],
+   "45 Special": [
+    "45 spessu",
+    "ravintola 45 special",
+    "spessu"
+   ],
+   "Wanha Satama": [
+    "vanha satama"
+   ],
+   "Kuudes Linja": [
+    "kutosen linja"
+   ],
+   "Tampereen messukeskus": [
+    "pirkkahalli",
+    "tampereen messut"
+   ],
+   "UMO Jazz House": [
+    "umo"
+   ],
+   "Turun ruotsalainen teatteri": [
+    "åbo svenska teater"
+   ],
+   "Kuopion Musiikkikeskus": [
+    "musiikkikeskus"
+   ],
+   "+Suisto-klubi": [
+    "suisto",
+    "suistoklubi"
+   ],
+   "+Ostrobotnia": [
+    "botta 8",
+    "bottatanssit"
+   ],
+   "+Martinus": [
+    "martinussali"
+   ],
+   "+Ruma": [
+    "ruma tampere"
+   ],
+   "Bolt Arena": [
+    "finnair stadium",
+    "sonera stadium",
+    "telia 5g areena"
+   ],
+   "Kaarle XII": [
+    "kaarle",
+    "kalle"
+   ],
+   "Lappi-areena": [
+    "rovaniemen lappi areena"
+   ]
+  },
+  "arki-radiot": {
+   "Yle X3M": [
+    "extrem"
+   ],
+   "Yle Vega": [
+    "riksradion"
+   ],
+   "Radio Mafia": [
+    "mafia",
+    "radiomafia"
+   ],
+   "Radio Moreeni": [
+    "moreeni"
+   ],
+   "Radio Kaleva": [
+    "kaleva"
+   ],
+   "Radio Mega": [
+    "mega"
+   ],
+   "Loveradio": [
+    "love radio"
+   ],
+   "Radio Helsinki": [
+    "helsinki"
+   ],
+   "Radio Rock": [
+    "radiorock",
+    "rokki"
+   ],
+   "Basso": [
+    "basso fm",
+    "bassoradio"
+   ],
+   "Yle Tampere": [
+    "radio tampere"
+   ],
+   "Radio Nova": [
+    "nova fm"
+   ],
+   "Yle Radio 1": [
+    "yleykkönen"
+   ],
+   "Groove FM": [
+    "groove"
+   ],
+   "Helmiradio": [
+    "helmi radio"
+   ],
+   "Radio Pori": [
+    "pori"
+   ]
+  },
+  "tapahtumat-festarit-ulko": {
+   "Weekend Festival Baltic": [
+    "weekend baltic",
+    "weekend pärnu"
+   ],
+   "Getaway Rock Festival": [
+    "getaway rock"
+   ],
+   "Emmabodafestivalen": [
+    "emmaboda"
+   ],
+   "FM4 Frequency Festival": [
+    "frequency"
+   ],
+   "Festival Internacional de Benicàssim": [
+    "benicassim",
+    "fib"
+   ],
+   "by:Larm": [
+    "bylarm"
+   ],
+   "Desert Trip": [
+    "oldchella"
+   ],
+   "Openair Frauenfeld": [
+    "frauenfeld"
+   ],
+   "Gurtenfestival": [
+    "gurten"
+   ],
+   "Birgitta Festival": [
+    "birgitta"
+   ],
+   "Pol'and'Rock Festival": [
+    "puolan woodstock",
+    "woodstock poland"
+   ],
+   "Glastonburyn festivaali": [
+    "glasto"
+   ],
+   "Coachella Valley Music and Arts Festival": [
+    "coachella festivaali",
+    "kouchella"
+   ],
+   "Hultsfred Festival": [
+    "hultsfredin festivaali",
+    "hultsfredsfestivalen"
+   ],
+   "Edinburgh Festival": [
+    "edinburghin festivaali"
+   ],
+   "Woodstock": [
+    "woodstock 69",
+    "woodstock festivaali"
+   ],
+   "Wacken Open Air": [
+    "wacken festivaali"
+   ],
+   "Salzburger Festspiele": [
+    "salzburg",
+    "salzburgin musiikkijuhlat"
+   ],
+   "Bayreuthin musiikkijuhlat": [
+    "bayreuth",
+    "bayreuthin oopperajuhlat",
+    "bayreuthin wagner-juhlat"
+   ]
+  },
+  "kisat-areena-maailma": {
+   "A. Le Coq Arena": [
+    "a le coq areena",
+    "lilleküla"
+   ],
+   "Pulan amfiteatteri": [
+    "pula",
+    "pula arena"
+   ],
+   "Estadio Monumental": [
+    "river plate"
+   ],
+   "Göteborgin konserttitalo": [
+    "göteborg konserthus",
+    "göteborgs konserthus"
+   ],
+   "Kööpenhaminan ooppera": [
+    "kööpenhaminan oopperatalo",
+    "operaen"
+   ],
+   "Tele2 Arena": [
+    "3arena",
+    "tele 2 arena",
+    "tele2"
+   ],
+   "Crypto.com Arena": [
+    "crypto arena",
+    "staples center"
+   ],
+   "Metropolitan-ooppera": [
+    "met",
+    "metropolitan",
+    "new yorkin ooppera",
+    "the met"
+   ],
+   "Royal Opera House": [
+    "covent garden",
+    "lontoon ooppera",
+    "lontoon oopperatalo"
+   ],
+   "Tukholman konserttitalo": [
+    "konserthuset",
+    "stockholm concert hall",
+    "stockholms konserthus"
+   ],
+   "Oslon oopperatalo": [
+    "operahuset",
+    "oslo opera house",
+    "oslon ooppera"
+   ],
+   "Manchester Arena": [
+    "ao arena"
+   ],
+   "Millennium Stadium": [
+    "principality stadium"
+   ],
+   "Amsterdam ArenA": [
+    "ajax arena",
+    "johan cruijff arena",
+    "johan cruyff arena"
+   ],
+   "Saku Suurhall": [
+    "saku arena",
+    "tondiraba",
+    "unibet arena"
+   ],
+   "Wiener Stadthalle": [
+    "stadthalle",
+    "wienin stadthalle"
+   ],
+   "Volksparkstadion": [
+    "hampurin stadion"
+   ],
+   "Riika-areena": [
+    "arena riga",
+    "riika arena"
+   ],
+   "Arena di Verona": [
+    "verona",
+    "veronan amfiteatteri"
+   ],
+   "Musikverein": [
+    "wienin musiikkitalo"
+   ],
+   "Lužniki": [
+    "luzhniki",
+    "luzniki"
+   ],
+   "Forum di Milano": [
+    "milanon forum"
+   ]
+  },
+  "tapahtumat-levyyhtiot": {
+   "Edel Records": [
+    "edel finland"
+   ],
+   "Universal Music": [
+    "universal finland",
+    "universal music finland"
+   ],
+   "Sony Music": [
+    "sony finland"
+   ],
+   "Warner Music": [
+    "varner music"
+   ],
+   "Deutsche Grammophon": [
+    "dg"
+   ],
+   "Motown": [
+    "hitsville",
+    "motown records"
+   ],
+   "Love Records": [
+    "love-levyt",
+    "lovelevyt"
+   ],
+   "Poko Rekords": [
+    "poko records",
+    "poko-rekords"
+   ],
+   "Scandia": [
+    "scandia records"
+   ]
+  },
+  "klassinen-oopperat": {
+   "The House of the Sun": [
+    "auringon talo"
+   ],
+   "Pajatso": [
+    "pagliacci",
+    "pajatzo",
+    "pajazzo"
+   ],
+   "Lemmenjuoma": [
+    "l'elisir d'amore",
+    "rakkaudenjuoma",
+    "rakkausjuoma"
+   ],
+   "Nibelungin sormus": [
+    "der ring",
+    "nibelungen",
+    "nibelungin sormukset",
+    "ring",
+    "ringen"
+   ],
+   "Naamiohuvit": [
+    "naamiaiset",
+    "un ballo in maschera"
+   ],
+   "Lepakko": [
+    "die fledermaus"
+   ],
+   "Madama Butterfly": [
+    "butterfly",
+    "madame butterfly",
+    "perhonen"
+   ],
+   "Pohjalaisia": [
+    "pohjalaiset"
+   ],
+   "Mustalaisruhtinatar": [
+    "csardasruhtinatar"
+   ],
+   "Figaron häät": [
+    "figaro"
+   ],
+   "Lentävä hollantilainen": [
+    "lentävä hollanti"
+   ]
+  },
+  "saveltajat": {
+   "John Cage": [
+    "cage"
+   ],
+   "Aram Hatšaturjan": [
+    "hatsaturjan",
+    "khachaturian",
+    "khatsaturjan"
+   ],
+   "Johann Sebastian Bach": [
+    "bach",
+    "j s bach",
+    "js bach"
+   ],
+   "Wolfgang Amadeus Mozart": [
+    "amadeus",
+    "v a mozart",
+    "w a mozart",
+    "wa mozart"
+   ],
+   "Jean Sibelius": [
+    "janne sibelius",
+    "sibbe"
+   ],
+   "Arvo Pärt": [
+    "pärt"
+   ],
+   "Lemmy Kilmister": [
+    "lemmy"
+   ],
+   "Franz Schubert": [
+    "schubertti"
+   ],
+   "Modest Musorgski": [
+    "mussorgski",
+    "mussorgsky"
+   ]
+  },
+  "euroviisut-kappaleet": {
+   "Cha Cha Cha": [
+    "cha-cha-cha",
+    "chachacha",
+    "tsa tsa tsa"
+   ],
+   "Insieme: 1992": [
+    "insieme"
+   ],
+   "Save Your Kisses for Me": [
+    "save your kisses"
+   ],
+   "Hard Rock Hallelujah": [
+    "hardrock halleluja"
+   ],
+   "Ich komme": [
+    "erikan ich komme",
+    "ish komme"
+   ],
+   "Rim Tim Tagi Dim": [
+    "rim tim",
+    "rimtimtagidim"
+   ],
+   "Bara bada bastu": [
+    "bada bastu",
+    "bastu"
+   ],
+   "Espresso Macchiato": [
+    "macchiato"
+   ],
+   "Zitti e buoni": [
+    "zitti"
+   ]
+  },
+  "euroviisut-esittajat": {
+   "Go_A": [
+    "go a",
+    "goa"
+   ],
+   "The Common Linnets": [
+    "ilse delange",
+    "waylon ja ilse"
+   ],
+   "Conchita Wurst": [
+    "conchita",
+    "tom neuwirth"
+   ],
+   "Kalush Orchestra": [
+    "kalush"
+   ],
+   "Verka Serduchka": [
+    "serduchka",
+    "verka"
+   ],
+   "Pertti Kurikan Nimipäivät": [
+    "kurikka",
+    "pertti kurikka"
+   ],
+   "Joost Klein": [
+    "joost"
+   ],
+   "Lordi": [
+    "herra lordi",
+    "mr lordi"
+   ],
+   "Buranovskiye Babushki": [
+    "babushkat",
+    "venäjän mummot"
+   ],
+   "KAJ": [
+    "kai",
+    "kaj"
+   ],
+   "Sertab Erener": [
+    "sertab"
+   ],
+   "Katrina and the Waves": [
+    "katrina"
+   ]
+  },
+  "soittimet": {
+   "bassorumpu": [
+    "basari"
+   ],
+   "käyrätorvi": [
+    "french horn",
+    "ranskantorvi"
+   ],
+   "kazoo": [
+    "kazuu"
+   ],
+   "saha": [
+    "laulusaha",
+    "musiikkisaha",
+    "sahansoitto",
+    "soittosaha",
+    "soiva saha"
+   ]
+  },
+  "lajit-tyylit": {
+   "+lavatanssimusiikki": [
+    "lavamusiikki",
+    "lavatanssi"
+   ],
+   "kuoromusiikki": [
+    "kuoro",
+    "kuorolaulu"
+   ],
+   "viihdemusiikki": [
+    "kevyt musiikki",
+    "kevytmusiikki",
+    "viihde"
+   ],
+   "metalli": [
+    "hevirock",
+    "heviä"
+   ],
+   "kokeellinen musiikki": [
+    "kokeellinen"
+   ],
+   "minimalistinen musiikki": [
+    "minimalismi",
+    "minimalistinen"
+   ],
+   "latinomusiikki": [
+    "latin",
+    "latino"
+   ],
+   "goottimetalli": [
+    "gootti metalli"
+   ],
+   "goottirock": [
+    "goottirokki"
+   ]
+  },
+  "lajit-tanssit": {
+   "Irlantilainen tanssi": [
+    "irkkutanssi",
+    "irlantilainen",
+    "riverdance"
+   ],
+   "Hiphop-tanssi": [
+    "hip hop tanssi"
+   ],
+   "Moderni tanssi": [
+    "moderni"
+   ],
+   "Kontakti-improvisaatio": [
+    "contact improvisaatio"
+   ]
+  }
+ },
+ "suosio": {
+  "tapahtumat-festarit-suomi": {
+   "Provinssi": 2159342.3215,
+   "Ilosaarirock": 1658239.34,
+   "Pori Jazz": 1342084.5119,
+   "Seinäjoen Tangomarkkinat": 1126150.2807,
+   "Tuska": 969698.2543,
+   "Flow Festival": 851252.5871,
+   "Blockfest": 760473.0533,
+   "Qstock": 687907.0725,
+   "Weekend Festival": 627468.083,
+   "Himos Juhannus": 576499.506,
+   "Kuopiorock": 533013.3612,
+   "Savonlinnan Oopperajuhlat": 495516.5481,
+   "Kaustinen Folk Music Festival": 462929.0288,
+   "Nummirock": 434943.6605,
+   "Ankkarock": 410012.2146,
+   "Sideways Festival": 387689.0985,
+   "RMJ": 367603.6809,
+   "Tammerfest": 349447.7739,
+   "Down by the Laituri": 332964.4406,
+   "Rockfest": 318099.9491,
+   "Iskelmä Festivaali": 304560.5306,
+   "Suomipop Festivaali": 292085.2851,
+   "John Smith Rock Festival": 280559.8222,
+   "Puistoblues": 269884.3,
+   "Myötätuulirock": 259971.5077,
+   "Sauna Open Air": 250761.9932,
+   "Kivenlahti Rock": 242272.397,
+   "Vauhtiajot": 234317.3186,
+   "Saapasjalkarock": 226850.5366,
+   "Helsingin juhlaviikot": 219830.5487,
+   "Maailma kylässä": 213220.0877,
+   "Faces": 206985.6679,
+   "Jurassic Rock": 201142.3841,
+   "Kuhmon kamarimusiikki": 195630.8549,
+   "April Jazz": 190402.7362,
+   "Tampere Jazz Happening": 185437.8157,
+   "South Park Tampere": 180717.6052,
+   "Kalajoen Juhannus": 176225.1861,
+   "Kesärauha": 171953.2078,
+   "Hellsinki Metal Festival": 167910.4246,
+   "Steelfest Open Air": 164046.5122,
+   "Solstice Festival": 160350.4784,
+   "Maata näkyvissä -festarit": 156812.1371,
+   "Miljoona Rock": 153422.0506,
+   "Rotuaari Piknik": 150171.4726,
+   "Simerock": 147071.69,
+   "Kotkan Meripäivät": 144100.1087,
+   "We Love the 90's": 141242.0829,
+   "Sata-Häme Soi": 138491.5542,
+   "Naantalin Musiikkijuhlat": 135842.8488,
+   "Turun musiikkijuhlat": 133290.6554,
+   "Pispalan Sottiisi": 130834.7882,
+   "Lappeenrannan humppafestivaalit": 128478.6451,
+   "Työväen Musiikkitapahtuma": 126202.8596,
+   "Jyrock": 124003.6005,
+   "Rakuuna Rock": 121877.2595,
+   "SummerUp": 119820.4328,
+   "Dark River Festival": 117829.9036,
+   "Kaisafest": 115912.9942,
+   "Sataman Yö": 114058.0848,
+   "Sonisphere": 108822.2513,
+   "Tikkurila Festivaali": 107178.9941,
+   "H2Ö": 101090.4401,
+   "Aura Fest": 99672.9467,
+   "Vaasa Festival": 98293.4425,
+   "Kuusrock": 96950.4845,
+   "Koneisto": 95648.9917,
+   "Baltic Jazz": 94381.8893,
+   "Imatra Big Band Festival": 93146.777,
+   "Turku Jazz": 91942.5183,
+   "Hamina Tattoo": 90768.0277,
+   "Jalometalli Festival": 89622.2683,
+   "Puntala-rock": 88506.453,
+   "Wanaja Festival": 80495.7605,
+   "Rock the Beach": 79595.4875,
+   "Pohjoismaiset opiskelijalaulujuhlat": 78714.4712,
+   "YleXPop": 77852.1343,
+   "Kemiönsaaren Musiikkijuhlat": 77007.9126,
+   "Sommelo": 76182.9102,
+   "Rockperry": 75376.8856,
+   "Lux Musicae": 74587.1499,
+   "Kihaus": 73813.2386,
+   "Augustinatten": 73054.7062,
+   "+Sibelius-festivaali": 72311.1232,
+   "+Avantin Suvisoitto": 71582.0714,
+   "+Elojazz": 70870.0751,
+   "+Kallio Block Party": 62641.0553,
+   "+Oulun musiikkivideofestivaalit": 62095.0657,
+   "+Oulun Juhlaviikot": 61558.1831,
+   "+Jyväskylän Kesä": 61030.193,
+   "Heinolassa Jyrää": 60510.8846,
+   "Korsholman musiikkijuhlat": 60000.0556,
+   "Lieksan Vaskiviikko": 59497.5127,
+   "Ristirock": 59004.0465,
+   "Sastamala Gregoriana": 58519.1812,
+   "Satama Open Air": 58041.9445,
+   "Tampere Biennale": 57572.172,
+   "+Helsinki-päivä": 57109.7,
+   "+Yläkaupungin Yö": 56654.365,
+   "+Vaasan kesä": 56206.1536,
+   "+Fishbait Rock Festival": 55341.6524,
+   "+Helsinki Psych Fest": 54828.1077,
+   "+Ahvenanmaan urkufestivaali": 54408.8339,
+   "+Lahden Jazztori": 53995.7133,
+   "+RUSK": 53588.6162,
+   "+Loviisan Sibelius-päivät": 53187.4191,
+   "+PianoEspoo": 52792.7814,
+   "+Lutakko Liekeissä": 52404.2314,
+   "+LouhelaJam": 52021.1612,
+   "+Monsters of Pop": 51643.4648,
+   "+Kalottijazz": 51271.0377,
+   "+Kaamosjazz": 50903.7726,
+   "+Ylläs Soikoon": 50541.734,
+   "+Ylläs Jazz Blues": 50185.5673,
+   "+Valtteri": 49834.2067,
+   "+We Jazz Festival": 46570.9244,
+   "+Viapori Jazz": 46267.7856,
+   "+Etnosoi!": 45969.0861,
+   "+Kuopion viinijuhlat": 45674.0931,
+   "Sea Jazz": 45382.7327,
+   "Haapavesi Folk Music Festival": 45094.94,
+   "Solar Sound Festival": 44810.6581,
+   "Ourvision": 44529.8322,
+   "Kiuruveden Iskelmäviikko": 44252.9433,
+   "Giants of Rock": 43979.5413,
+   "FestiVilla": 43709.3839,
+   "The Irish Festival of Oulu": 43442.4175,
+   "Hetan musiikkipäivät": 43178.5859,
+   "Helsinki Folk Festival": 42917.8333,
+   "Saarihelvetti": 42660.3043,
+   "Ämyrirock": 42406.2157,
+   "Konemetsä": 42155.0323,
+   "Vihreät Niityt": 41906.7061,
+   "Finnish Metal Expo": 41661.1921,
+   "Magic Circle Festival": 41418.4474,
+   "Bättre Folk": 41178.4288,
+   "Lappajärven musiikkipäivät": 40941.5617,
+   "Aitoon kirkastusjuhlat": 40707.4154,
+   "Aurajoki virtaa": 40475.8465,
+   "Crusell-viikko": 40246.8105,
+   "Evankeliset musiikkimessut": 40020.2643,
+   "Firebox Metal Fest": 39796.1713,
+   "Folklandia": 39574.6822,
+   "Hangon Musiikkijuhlat": 39355.9026,
+   "Harvester Rock": 39139.4538,
+   "Hippa-festivaali": 38925.2895,
+   "Iitin musiikkijuhlat": 38713.3747,
+   "Ilovaarirock": 38503.6809,
+   "Immortal Metal Fest": 38296.1757,
+   "Joenrantarock": 38091.2398,
+   "Joensuun laulujuhlat": 37888.4697,
+   "Joroisten Musiikkipäivät": 37687.7733,
+   "Kaavi Blues": 37489.1225,
+   "Kaffilarock": 37292.4878,
+   "Kangasniemen musiikkiviikot": 37097.8382,
+   "Karmarock": 36905.3213,
+   "Kauniaisten musiikkijuhlat": 36714.9722,
+   "Kaustisen kamarimusiikkiviikko": 36526.5115,
+   "Keitelejazz": 36339.9132,
+   "Kerava Jazz": 36155.1503,
+   "Kirkon musiikkijuhlat": 35972.196,
+   "Klustermus": 35791.0237,
+   "Kokkolan Talviharmonikka": 35611.9742,
+   "Kokkolan Oopperakesä": 35434.6689,
+   "Koria-Roll": 35259.0564,
+   "Kotimusiikkiviikko": 35085.1178,
+   "Lappeenranta Festivals": 34912.8346,
+   "Limingan musiikkiviikot": 34742.1846,
+   "Meri-Lapin Country Camp": 34573.3054,
+   "Mike's Monster Jam": 34406.1885,
+   "Muhoksen Musiikkipäivät": 34240.6219,
+   "Music x Media": 34076.5888,
+   "Naamat": 33914.0701,
+   "Nylandia Rock": 33753.0459
+  },
+  "kisat-keikkapaikka-suomi": {
+   "Helsingin olympiastadion": 240987.0656,
+   "Nokia Arena": 185849.5656,
+   "Helsinki-halli": 150723.3591,
+   "Helsingin jäähalli": 126624.6525,
+   "Helsingin Musiikkitalo": 109119.3327,
+   "Finlandia-talo": 96285.3432,
+   "Tampere-talo": 86218.8711,
+   "Nosturi": 77951.7955,
+   "Turkuhalli": 71075.5749,
+   "Kulttuuritalo": 65282.4903,
+   "Logomo": 60382.2394,
+   "Ratinan stadion": 56259.9903,
+   "Sibeliustalo": 52631.9921,
+   "Kaapelitehdas": 49422.323,
+   "Suvilahti": 46567.3105,
+   "Kansallisooppera": 44014.2014,
+   "On the Rocks": 41768.2571,
+   "Pakkahuone": 39737.698,
+   "Klubi": 37885.3767,
+   "Savoy-teatteri": 36190.6335,
+   "G Livelab": 34635.4443,
+   "Apollo Live Club": 33216.9541,
+   "The Circus": 31920.748,
+   "Kirjurinluoto Arena": 30716.4218,
+   "Olavinlinna": 29595.3747,
+   "Tanssisali Lutakko": 28549.8762,
+   "Kaisaniemen puisto": 27573.378,
+   "Himos": 26674.6284,
+   "Semifinal": 25829.3087,
+   "Linnanmäki": 25033.2256,
+   "Kaivopuisto": 24282.5361,
+   "Bolt Arena": 23573.7302,
+   "45 Special": 22909.903,
+   "Messukeskus": 22284.0369,
+   "Rytmikorjaamo": 21689.6608,
+   "Raatin stadion": 21124.6537,
+   "Ruissalo": 20587.0514,
+   "Espoo Metro Areena": 20076.6107,
+   "Kulttuuritehdas Korjaamo": 19594.6255,
+   "Virgin Oil Co.": 19133.9888,
+   "Ääniwalli": 18693.431,
+   "Senaatintori": 18271.7668,
+   "Bar Loose": 17867.8944,
+   "Allas Sea Pool": 17484.518,
+   "Temppeliaukion kirkko": 17117.073,
+   "Kuopion Musiikkikeskus": 16763.9592,
+   "Laulurinne": 16424.4208,
+   "Vanha ylioppilastalo": 16097.7451,
+   "Dynamo": 15784.7238,
+   "Tavara-asema": 15484.8117,
+   "Jyväskylän Paviljonki": 15195.4771,
+   "Verkatehdas": 14916.2182,
+   "YO-talo": 14646.5617,
+   "Gloria": 14386.1682,
+   "Kuudes Linja": 14136.7411,
+   "Vastavirta-klubi": 13895.3508,
+   "Telakka": 13661.6419,
+   "Turun konserttitalo": 13435.2843,
+   "Oulun musiikkikeskus": 12601.6826,
+   "Lepakko": 12408.9827,
+   "Särkänniemi": 12221.8144,
+   "Hakametsä": 12040.3219,
+   "Oulun Energia Areena": 11864.9453,
+   "Lahden Messuhalli": 11694.3275,
+   "Suomenlinna": 11528.3016,
+   "Siltanen": 11366.7011,
+   "Kansalaistori": 11209.3584,
+   "Turun messukeskus": 11057.0881,
+   "Hamburger Börs": 10908.8413,
+   "Teerenpeli": 10764.3111,
+   "Seinäjoki-areena": 10623.3729,
+   "Trio Areena": 10485.9066,
+   "Mikaeli": 10352.219,
+   "Ilokivi": 10222.2165,
+   "Kerubi": 10095.2669,
+   "Ritz": 9971.2719,
+   "Henry's Pub": 9850.1387,
+   "Sellosali": 9731.8321,
+   "Malmitalo": 9616.8984,
+   "Stoa": 9504.503,
+   "Tampereen messukeskus": 8334.0907,
+   "Hullu Poro Areena": 8249.3407,
+   "Hietaniemi": 8166.2122,
+   "Rautatientori": 8085.0546,
+   "Narinkkatori": 8005.4695,
+   "Casino Helsinki": 7927.3545,
+   "Storyville": 7850.6707,
+   "Tullikamari": 7775.3825,
+   "Tullin Pakkahuone": 7701.6385,
+   "Vanajanlinna": 7629.4114,
+   "Rock Cafe": 7558.4565,
+   "Kantakrouvi": 7488.7417,
+   "Tivoli": 7420.2376,
+   "+Flamingo": 7352.9457,
+   "Kerava-sali": 7158.7086,
+   "+Säätämö": 6742.5771,
+   "+Holiday Club Caribia": 6422.5975,
+   "+Ilosaari": 6372.2753,
+   "+Pavi": 6322.7184,
+   "+Bar 15": 6273.8856,
+   "+Amarillo": 6225.7619,
+   "+Suisto-klubi": 6178.335,
+   "+Ravintola Torvi": 6131.695,
+   "+Bio Rex": 6085.8059,
+   "+Promenadisali": 6040.566,
+   "+Kuopio-halli": 5995.9603,
+   "+Kuusankoskitalo": 5951.9742,
+   "+Järvenpää-talo": 5908.6174,
+   "+Martinus": 5866.0082,
+   "+Espoon kulttuurikeskus": 5823.9784,
+   "+Kupittaanpuisto": 5782.5149,
+   "+Kaiku": 5030.3744,
+   "+Bäkkäri": 4999.4031,
+   "+PRKL Club": 4968.7905,
+   "+Lost & Found": 4938.5499,
+   "+Kaivohuone": 4908.7367,
+   "+Ostrobotnia": 4879.2634,
+   "+Kallion kirkko": 4850.1256,
+   "+Johanneksenkirkko": 4821.3191,
+   "+Tampereen tuomiokirkko": 4792.8383,
+   "+Turun tuomiokirkko": 4764.7322,
+   "+Helsingin tuomiokirkko": 4736.9658,
+   "Linnanmäen Peacock-teatteri": 4709.5041,
+   "Aleksanterin teatteri": 4682.3446,
+   "Svenska Teatern": 4655.4834,
+   "+Bomba": 4628.9333,
+   "+Hämeen linna": 4602.7295,
+   "+Turun linna": 4576.8038,
+   "+Pohjankartano": 4551.155,
+   "+Peurunka": 4525.7792,
+   "+Ikaalisten kylpylä": 4500.6678,
+   "+Brummi": 4475.8936,
+   "+Peräniemen Kasino": 4451.3758,
+   "+Leipätehdas": 4427.1143,
+   "+Roy Club": 4403.1054,
+   "+Korundi": 4379.3411,
+   "+Mascot": 4355.8541,
+   "+Pannuhalli": 4332.6386,
+   "+Merikaapelihalli": 4309.6569,
+   "+Konepaja": 4286.9046,
+   "+Hernesaari": 4264.3789,
+   "+Töölönlahti": 4242.0895,
+   "+Alppipuisto": 4220.0678,
+   "+Malmin lentokenttä": 4198.2662,
+   "+Vermon ravirata": 4176.6765,
+   "+Kairo": 4155.2945,
+   "+House of Rock": 4134.1202,
+   "+Törnävänsaari": 4113.1994,
+   "+Tukikohta": 4092.4881,
+   "+Never Grow Old": 4071.9719,
+   "+Hevimesta": 4051.6508,
+   "+Valve": 4011.6048,
+   "+Rotuaari": 3991.9033,
+   "+Kuusisaari": 3972.39,
+   "+Samppalinnan kesäteatteri": 3944.2378,
+   "+Laikku": 3910.6441,
+   "+Tampereen Keskustori": 3891.8842,
+   "+Ratinanniemi": 3873.3423,
+   "+Eteläpuisto": 3854.966,
+   "+Laterna": 3836.7579,
+   "+Varjobaari": 3818.7143,
+   "+Jack the Rooster": 3800.8281,
+   "+Ruma": 3783.1253,
+   "+Doris": 3765.6001,
+   "+Dog's Home": 3748.2269,
+   "+Paapan Kapakka": 3731.0015,
+   "+Olympia-kortteli": 3713.9238,
+   "+Marilyn": 3697.0112,
+   "+Astoria-sali": 3664.3524,
+   "+Ritarihuone": 3643.503,
+   "+Sibelius-Akatemia": 3627.2312,
+   "+Sibelius-museo": 3611.0937,
+   "+Stidilä": 3595.0948,
+   "+Post Bar": 3579.2657,
+   "+Naapurinvaara": 3563.571,
+   "+Valasranta": 3548.007,
+   "+Tanhuhovi": 3532.5692,
+   "+Karhuhalli": 3517.2532,
+   "+Bar Kino": 3502.0841,
+   "+Krapin paja": 3487.0639,
+   "+Kulttuurikeskus Poleeni": 3472.164,
+   "+Caisa": 3457.38,
+   "+Vuotalo": 3442.713,
+   "+Vernissa": 3428.1718,
+   "+Mustikkamaa": 3413.7765,
+   "+Juttutupa": 3399.4953,
+   "+S-Osis": 3385.3273,
+   "+Bar Kuka": 3371.2699,
+   "+Koitto": 3357.3203,
+   "+Monk": 3343.5035,
+   "+Saaristobaari": 3329.7997,
+   "+Utopia": 3316.2071,
+   "+TVO": 3302.721,
+   "+Doo-Bop Club": 3289.3371,
+   "+Kaarlenholvi": 3276.0661,
+   "+Sawohouse Underground": 3262.912,
+   "Tampereen stadion": 3249.8584,
+   "Kupittaan jalkapallostadion": 3236.9054,
+   "Kuopion keskuskenttä": 3224.0509,
+   "Rovaniemen keskuskenttä": 3211.2912,
+   "Lahden stadion": 3198.6556,
+   "OmaSp Stadion": 3186.1136,
+   "Arto Tolsa Areena": 3173.6644,
+   "Töölön pallokenttä": 3161.3068,
+   "Wiklöf Holding Arena": 3149.0383,
+   "Hietalahden jalkapallostadion": 3136.8753,
+   "Saviniemen jalkapallostadion": 3124.816,
+   "Turun ruotsalainen teatteri": 3112.8448,
+   "Lahden kisapuisto": 3100.9581,
+   "Myyrmäen jalkapallostadion": 3089.155,
+   "Porin stadion": 3077.44
+  },
+  "arki-radiot": {
+   "Radio Suomipop": 6436844.867,
+   "NRJ": 4832678.1971,
+   "YleX": 3868160.3774,
+   "Radio Rock": 3224475.8877,
+   "Iskelmä": 2764412.9978,
+   "Yle Radio Suomi": 2419221.6981,
+   "Yle Radio 1": 2150659.5049,
+   "Radio Nostalgia": 1935761.7052,
+   "Loop": 1759905.6604,
+   "Radio Aalto": 1490082.2443,
+   "Kiss FM": 1383647.7987,
+   "Radio City": 1291404.6091,
+   "HitMix": 1210691.8236,
+   "Groove FM": 1139474.6567,
+   "Basso": 1076170.506,
+   "Radio Helsinki": 1019529.9523,
+   "Radio Dei": 968553.4586,
+   "Järviradio": 922431.8687,
+   "Radio Classic": 880503.1451,
+   "Kasari": 842459.6649,
+   "Aito Iskelmä": 807347.2077,
+   "SuomiRäp": 775044.5487,
+   "Yle Puhe": 745227.3865,
+   "Auran Aallot": 717791.9281,
+   "Radio 957": 692144.1877,
+   "Radio Mafia": 668266.1,
+   "The Voice": 645980.6281,
+   "Radio Pooki": 625133.5624,
+   "Yle Vega": 605590.0026,
+   "Yle X3M": 587231.3915,
+   "Sävelradio": 553764.3358,
+   "Radio Ysäri": 538373.5133,
+   "Easy Hits": 523815.0879,
+   "Jouluradio": 510023.3072,
+   "Pop FM": 496939.1589,
+   "Metro Helsinki": 484509.554,
+   "Radio Voima": 472686.5736,
+   "Yle Tampere": 461426.8538,
+   "Yle Turku": 450691.0926,
+   "Yle Oulu": 440443.5429,
+   "Radio Jyväskylä": 430651.6438,
+   "Radio Kajaus": 421285.6623,
+   "Radio Pori": 412318.4053,
+   "Radio Moreeni": 403724.9404,
+   "Radio Robin Hood": 395482.3666,
+   "Yle Sámi Radio": 387569.6307,
+   "Yle Lahti": 379967.32,
+   "Yle Helsinki": 372657.5187,
+   "Yle Rovaniemi": 365623.6619,
+   "Yle Pori": 358850.4103,
+   "Yle Kuopio": 352323.5494,
+   "Yle Joensuu": 346029.8742,
+   "Yle Kotka": 339957.1069,
+   "Yle Hämeenlinna": 334093.8142,
+   "Yle Kajaani": 328429.347,
+   "Yle Pohjanmaa": 322953.7534,
+   "Yle Kokkola": 317657.7466,
+   "Yle Mondo": 312532.6348,
+   "Radio Vaasa": 307570.2779,
+   "Scandinavian Weekend Radio": 302763.0391,
+   "Yle Lappeenranta": 298103.7607,
+   "Finest+FM": 293585.7155,
+   "Helmiradio": 289202.5719,
+   "YLE Capital FM": 284948.3865,
+   "Radio Kaakko": 280817.5467,
+   "Me Naiset Radio": 276804.7592,
+   "Loveradio": 272905.04,
+   "Aito Hitti Pohjanmaa": 269113.6767,
+   "Classic Radio": 265426.2149,
+   "Yle Mikkeli": 261838.4434,
+   "Iskelmä Janne": 258346.3693,
+   "Iskelmä Oulu": 254946.2096,
+   "Aito Iskelmä Oikea Asema": 251634.3908,
+   "Iskelmä Rovaniemi": 248407.514,
+   "Iskelmäradio Pohjanmaa": 245262.3515,
+   "Aito Kajaus Oulu": 242195.8364,
+   "Meriradio": 239205.0523,
+   "Radio 967": 236287.2351,
+   "Radio Alex": 233439.7424,
+   "Radio Etelän ääni": 230660.0627,
+   "Radio Inari": 227945.8036,
+   "Aito Kajaus": 225294.6782,
+   "Radio Keski-Savo": 222704.5131,
+   "Radio Lakeus": 220173.2283,
+   "Radio Manta": 217698.8355,
+   "Radio Melodia": 215279.444,
+   "Radio Lokki": 212913.2398,
+   "Radio Mega": 210598.4823,
+   "Radio On": 208333.5179,
+   "Radio Ramona": 206116.7515,
+   "Radio SUN": 203946.6621,
+   "Radio Syke": 201821.7954,
+   "Radioankkuri": 197702.1801,
+   "Radio Ykkönen": 195704.7993,
+   "Rinnakkaisohjelma": 193747.3766,
+   "Rogmo FM": 191828.7255,
+   "Sea FM Radio": 189947.6993,
+   "Spin FM": 188103.2028,
+   "Sport FM": 186294.1833,
+   "Star FM": 184519.6303,
+   "U103": 182778.5655,
+   "Zoom FM": 181070.0499,
+   "Radio ELVI": 179393.1803,
+   "Savon Aallot": 177747.0826,
+   "Tampereen Kiakkoradio": 176130.9182,
+   "Kantriradio": 172798.7409,
+   "+YleQ": 166982.8981,
+   "+Yle Kemi": 165555.7751,
+   "Radio Kaleva": 164152.8297,
+   "Päijänneradio": 162773.4708,
+   "Top51": 161417.1022,
+   "Classic Hits": 160083.1455,
+   "Kuhan.fm": 158771.056,
+   "Rattoradio": 157480.3041,
+   "Radio Tempo": 156210.3668,
+   "Radio Mega Oulu": 154960.746,
+   "Radio Botnia": 153730.9579,
+   "Radio Kokkola": 152520.539,
+   "Alueradiot Sastamala": 151329.0289,
+   "Radio Foni": 150155.9996,
+   "Aito Iskelmä Pohjanmaa": 149001.0075,
+   "FUN Tampere": 147863.6445,
+   "Karjalainen Syke": 146743.5181,
+   "Iskelmä Sastamala": 145640.2374,
+   "Oi FM": 144553.4234,
+   "Yle Jyväskylä": 143482.7113,
+   "Radio Kompassi": 142427.7362,
+   "HitMix Kuopio": 141388.1698,
+   "Radio Mikkeli": 140363.6632,
+   "Radio Salminen": 139353.8954,
+   "Radio Sata": 138358.5596,
+   "Radio Savonmaa": 137377.3358,
+   "Radio Seinäjoki": 136409.9309,
+   "Radioasema Q": 135456.0592,
+   "Rytmiradio Lahti": 134515.4307,
+   "Yleisohjelma": 133587.7862,
+   "Suviseuraradio": 132672.837,
+   "Play": 131770.3442,
+   "Radio Patmos": 130880.037,
+   "Radio Rapu": 130001.6877,
+   "Radio Sun Classics": 129135.0432,
+   "Korven Radio": 128279.8778,
+   "Maaselän Radio": 127435.9664,
+   "Love FM": 126603.0922,
+   "Spirit FM": 125781.0219,
+   "Radio Musa": 124969.5679,
+   "Radio 88,2": 124168.5151,
+   "Radio Kolme": 123377.6669,
+   "Radio Majakka": 122596.8181
+  },
+  "tapahtumat-festarit-ulko": {
+   "Tomorrowland": 63182.8255,
+   "Coachella Valley Music and Arts Festival": 60663.6511,
+   "Roskilde Festival": 58144.4766,
+   "Wacken Open Air": 55843.7878,
+   "Sweden Rock Festival": 53324.6532,
+   "Lollapalooza": 50805.4787,
+   "Sziget": 47296.1085,
+   "Rock am Ring": 43029.558,
+   "Montreux Jazz Festival": 41063.8,
+   "San Remon musiikkifestivaalit": 40728.8809,
+   "Download Festival": 38093.2128,
+   "Primavera Sound": 33054.8638,
+   "Burning Man": 24109.5106,
+   "Way Out West": 22509.2447,
+   "Hellfest": 20411.6383,
+   "Copenhell": 19297.0106,
+   "Hultsfred Festival": 18170.6809,
+   "Reading and Leeds Festivals": 16652.3298,
+   "Rock in Rio": 15793.0995,
+   "Ozzfest": 15785.203,
+   "Love Parade": 15619.617,
+   "Ultra Music Festival": 14701.0,
+   "South by Southwest": 14693.6495,
+   "Isle of Wight Festival": 13682.9149,
+   "Monsters of Rock": 13601.0,
+   "Proms-festivaali": 13594.1995,
+   "Salzburger Festspiele": 13587.4024,
+   "Bayreuthin musiikkijuhlat": 13580.6087,
+   "Warped Tour": 13311.3723,
+   "Defqon 1": 12559.5106,
+   "Rolling Loud": 11951.0,
+   "Electric Daisy Carnival": 11945.0245,
+   "Graspop Metal Meeting": 11939.052,
+   "Rock Werchter": 11880.7872,
+   "Pinkpop": 11401.0,
+   "Positivus Festival": 11395.2995,
+   "Viljandi Folk Music Festival": 11389.6019,
+   "Knotfest": 9900.2021,
+   "Bonnaroo": 9751.0,
+   "North Sea Jazz Festival": 9746.1245,
+   "Newport Folk Festival": 9481.8511,
+   "Newport Jazz Festival": 9201.0,
+   "Øyafestivalen": 9196.3995,
+   "Creamfields": 9191.8013,
+   "Tons of Rock": 9107.383,
+   "EXIT": 8651.0,
+   "Bråvalla festival": 8646.6745,
+   "Altamont Speedway Free Festival": 8642.3512,
+   "Fuji Rock Festival": 8638.03,
+   "Wireless Festival": 8270.6809,
+   "Mystery Land": 8101.0,
+   "Sopotin laulufestivaalit": 7965.3617,
+   "Kiovan musiikkijuhlat": 7707.9149,
+   "Weekend Festival Baltic": 7551.0,
+   "Festivali i Këngës": 6935.5745,
+   "Liet-Lávlut": 6901.0,
+   "Parookaville": 6678.3936,
+   "Beigangin kansainvälinen musiikkifestivaali": 6451.0,
+   "Glyndebournen oopperafestivaali": 6447.7745,
+   "Schubertiadi": 6444.5506,
+   "Tšervona ruta": 6301.0,
+   "Apple Music Festival": 6297.8495,
+   "Riddu Riđđu": 6294.7006,
+   "Farm Aid": 6044.0851,
+   "Qlimax": 6001.0,
+   "Festival Puccini": 5997.9995,
+   "Womex": 5939.2979,
+   "Metal Camp": 5901.0,
+   "Festival da Canção": 5809.5106,
+   "Festival dei Due Mondi": 5701.0,
+   "Gods of Metal": 5698.1495,
+   "Supernova": 5635.5745,
+   "Operosa": 5401.0,
+   "Singer of the World": 5398.2995,
+   "Aspenin musiikkijuhlat": 5395.6004,
+   "Lowlands": 5392.9026,
+   "Slavianski Bazaar in Vitebsk": 5360.0426,
+   "Gigantour": 5351.0,
+   "Evropesma": 5348.3245,
+   "Istanbulin jazzfestivaali": 5345.6503,
+   "Pol'and'Rock Festival": 5226.0,
+   "Molde Jazz": 4974.9362,
+   "Rock en Seine": 4801.0,
+   "US Festival": 4798.5995,
+   "Agglutination Metal Festival": 4796.2002,
+   "Vidbir": 4793.8021,
+   "LvivMozArt": 4791.4052,
+   "Edinburgh Festival": 4542.4894,
+   "Pinkpop Festival": 4501.0,
+   "California Jam": 4498.7495,
+   "Sensation": 4496.5001,
+   "Prague Spring International Music Festival": 4494.2519,
+   "Bregenzer Festspiele": 4492.0047,
+   "Rabarock": 4489.7587,
+   "Birgitta Festival": 4254.9894,
+   "Jazzkaar": 4251.0,
+   "Hard Rock Laager": 4248.8745,
+   "Gurtenfestival": 4246.7501,
+   "Openair Frauenfeld": 4244.6267,
+   "Desert Trip": 4242.5044,
+   "by:Larm": 4225.734,
+   "Festival Internacional de Benicàssim": 4198.8995,
+   "FM4 Frequency Festival": 4196.8001,
+   "Emmabodafestivalen": 4194.7017,
+   "Getaway Rock Festival": 4192.6043,
+   "Metaltown Festival": 4190.508,
+   "Summerburst": 4188.4127,
+   "Putte i Parken": 3940.8936,
+   "Storsjöyran": 3901.0,
+   "Benidorm Fest": 3899.0495,
+   "New Wave": 3897.1,
+   "Peace & Love": 3895.1514,
+   "Notodden Blues Festival": 3893.2038,
+   "Astroworld-festivaali": 3891.2572,
+   "Festimad": 3889.3116,
+   "Montreal International Jazz Festival": 3887.367,
+   "Wave-Gotik-Treffen": 3885.4233,
+   "National Jazz and Blues Festival": 3883.4806,
+   "Hootenanny": 3881.5388,
+   "World of Music, Arts and Dance": 3879.5981,
+   "Carinthischer Sommer": 3877.6583,
+   "M'era Luna Festival": 3875.7194,
+   "Royal Edinburgh Military Tattoo": 3873.7816,
+   "Royal International Air Tattoo": 3723.8723,
+   "KCON": 3601.0,
+   "Sónar": 3599.1995,
+   "Warsaw Autumn": 3597.3999,
+   "Jarocin Festival": 3595.6012,
+   "Maggio Musicale Fiorentino": 3593.8034,
+   "Festival Interceltique de Lorient": 3592.0065,
+   "Viña del Mar International Song Festival": 3590.2105,
+   "Kazantip": 3588.4154,
+   "Gibraltar Music Festival": 3586.6212,
+   "Quart": 3584.8279,
+   "Tallinn Music Week": 3583.0355,
+   "Poliittisen laulun festivaali": 3581.2439,
+   "Tallinn JazzOn": 3579.4533,
+   "Vinjerock": 3577.6636,
+   "National Eisteddfod of Wales": 3575.8748,
+   "Ars Electronica": 3574.0868,
+   "Big Day Out": 3530.7872,
+   "Summer Sonic Festival": 3301.0,
+   "Golden Gramophone Award": 3299.3495,
+   "Dubrovnik Summer Festival": 3297.6998,
+   "Arena di Verona Festival": 3296.051,
+   "Full Moon Party": 3294.4029,
+   "Monterey Jazz Festival": 3292.7557,
+   "Aldeburgh Festival": 3291.1094,
+   "Austin City Limits Music Festival": 3289.4638,
+   "T in the Park": 3287.8191,
+   "Donaueschingen Festival": 3286.1752,
+   "Henryk Wieniawski International Violin Competition": 3284.5321,
+   "Inferno Metal Festival": 3282.8898,
+   "National Festival of Polish Song in Opole": 3271.4787,
+   "Peninsula / Félsziget Festival": 3151.0,
+   "Festivalbar": 3149.4245,
+   "Lucerne Festival": 3147.8498,
+   "Festival au Désert": 3019.3511,
+   "Gabala International Music Festival": 3001.0,
+   "Copenhagen Jazz Festival": 2999.4995,
+   "Kontrasty": 2997.9998,
+   "Kënga Magjike": 2996.5008,
+   "Golden Stag Festival": 2995.0025,
+   "Verbier Festival": 2993.505,
+   "G! Festival": 2992.0082,
+   "Pohoda": 2990.5122,
+   "Porin Award": 2989.017,
+   "Mawazine": 2987.5225,
+   "Baku International Jazz Festival": 2986.0287
+  },
+  "kisat-areena-maailma": {
+   "Madison Square Garden": 234796.0526,
+   "Royal Albert Hall": 179658.5526,
+   "Globen": 145151.4474,
+   "Sydneyn oopperatalo": 121671.8421,
+   "O2 Arena": 104697.181,
+   "Teatro alla Scala": 91864.4278,
+   "Carnegie Hall": 81826.8644,
+   "Ullevi": 73824.455,
+   "Strawberry Arena": 67360.9655,
+   "Tele2 Arena": 61905.5742,
+   "Sphere": 57248.0263,
+   "Colosseum": 53229.9072,
+   "Gröna Lund": 49730.7219,
+   "Hollywood Bowl": 46657.7033,
+   "Camp Nou": 43938.52,
+   "Old Trafford": 41537.8007,
+   "Red Rocks Amphitheatre": 39397.7868,
+   "Moulin Rouge": 37461.8404,
+   "Tallinnan laululava": 35703.0664,
+   "Saku Suurhall": 34098.8826,
+   "Metropolitan-ooppera": 32630.2435,
+   "Bolšoi-teatteri": 31281.0126,
+   "Stade de France": 30037.461,
+   "Estadio Santiago Bernabéu": 28898.7767,
+   "San Siro": 27844.0357,
+   "Allianz Arena": 26861.7237,
+   "Wienin valtionooppera": 25944.8639,
+   "Elbphilharmonie": 25087.3068,
+   "Royal Opera House": 24283.6193,
+   "Liseberg": 23528.9923,
+   "Skansen": 22819.4188,
+   "Radio City Music Hall": 22156.8878,
+   "The Cavern Club": 21530.7737,
+   "Rose Bowl": 20938.2499,
+   "Scandinavium": 20376.7705,
+   "Parken": 19844.0247,
+   "Royal Arena": 19337.9168,
+   "Telenor Arena": 18856.5518,
+   "Anfield": 18399.2703,
+   "Berghain": 17965.6161,
+   "CBGB's": 17551.4409,
+   "Studio 54": 17155.4993,
+   "Hyde Park": 16776.6523,
+   "Arena di Verona": 16413.8447,
+   "Yankee Stadium": 16066.1016,
+   "Central Park": 15732.535,
+   "Tokyo Dome": 15413.5038,
+   "Cirkus": 15107.7767,
+   "Lontoon olympiastadion": 14813.6541,
+   "Rooman olympiastadion": 14530.5157,
+   "Münchenin olympiastadion": 14257.7697,
+   "Berliinin olympiastadion": 13994.868,
+   "Apollo-teatteri": 13741.3071,
+   "Whisky a Go Go": 13496.5992,
+   "Glastonbury": 13261.4274,
+   "Crypto.com Arena": 13034.3627,
+   "Caesars Palace": 12814.7636,
+   "Budokan": 12602.2769,
+   "+Broadway": 12396.5762,
+   "Wembley Arena": 12197.3515,
+   "+Lincoln Center": 12004.3038,
+   "+Tukholman ooppera": 11636.6527,
+   "Dolby Theatre": 11461.3833,
+   "Malmö Arena": 11291.1949,
+   "Oslo Spektrum": 11125.8737,
+   "+Grand Ole Opry": 10657.1814,
+   "+Shea Stadium": 10509.6743,
+   "+Dodger Stadium": 10366.546,
+   "+Alexandra Palace": 10227.1733,
+   "+Barclays Arena Hampuri": 10091.4148,
+   "Concertgebouw": 9959.1342,
+   "Walt Disney Concert Hall": 9830.2059,
+   "Waldbühne": 9704.51,
+   "Ziggo Dome": 9581.92,
+   "Accor Arena": 9462.6273,
+   "Mercedes-Benz Arena": 9346.4004,
+   "Lanxess Arena": 9232.9298,
+   "Musikverein": 9122.1228,
+   "+Kremlin palatsi": 9013.8876,
+   "+Debaser": 8908.135,
+   "+Nalen": 8804.7824,
+   "+Berns": 8703.7562,
+   "Slane Castle": 8605.302,
+   "+Croke Park": 8509.0465,
+   "+House of Blues": 8414.8774,
+   "+Annexet": 8322.7245,
+   "+Vega": 8232.522,
+   "+Rockefeller": 8144.2108,
+   "+Ullevaal Stadion": 8057.7371,
+   "+Allegiant Stadium": 7973.0854,
+   "+Malmö Live": 7890.412,
+   "Estonia Concert Hall": 7809.3936,
+   "+Pompejin amfiteatteri": 7729.9812,
+   "+The Roxy": 7652.1352,
+   "+Fryshuset": 7575.812,
+   "A. Le Coq Arena": 7427.5513,
+   "+Münchenbryggeriet": 7016.1422,
+   "+Södra Teatern": 6951.8962,
+   "+Chinateatern": 6888.79,
+   "+Kultuurikatel": 6826.91,
+   "+Noblessner": 6766.1826,
+   "+OVO Hydro": 6706.4984,
+   "+Co-op Live": 6647.8366,
+   "+K.B. Hallen": 6590.1706,
+   "+Pumpehuset": 6533.4727,
+   "+Blå": 6477.7212,
+   "+John Dee": 6422.9033,
+   "+Herodes Atticuksen teatteri": 6369.1132,
+   "+Epidauroksen teatteri": 6316.2151,
+   "Harpa": 6264.1671,
+   "Berliinin filharmonia": 6212.9496,
+   "Sportpalace": 6162.5479,
+   "Maracanã": 6112.9426,
+   "Emirates Stadium": 6064.1076,
+   "Stamford Bridge": 6016.0561,
+   "Türk Telekom Arena": 5968.8478,
+   "City of Manchester Stadium": 5922.3592,
+   "Lužniki": 5876.5722,
+   "Pekingin kansallinen stadion": 5831.4731,
+   "Göteborgin konserttitalo": 5787.0462,
+   "Estadio Monumental": 5615.9145,
+   "Pulan amfiteatteri": 5534.1441,
+   "Palais Garnier": 4989.0565,
+   "Stadion Krestovski": 4956.5164,
+   "Villa Park": 4924.3882,
+   "Otkrytije Arena": 4892.6604,
+   "Signal Iduna Park": 4861.3321,
+   "Soccer City": 4830.4095,
+   "Goodison Park": 4799.9273,
+   "St James’ Park": 4769.8092,
+   "Estadio Azteca": 4740.0604,
+   "Kazan Arena": 4710.6733,
+   "Veltins-Arena": 4681.6421,
+   "Estádio Governador Magalhães Pinto": 4652.9608,
+   "Hampden Park": 4624.614,
+   "Lusail-stadion": 4596.6348,
+   "White Hart Lane": 4569.0134,
+   "Leicester City Stadium": 4541.7184,
+   "Rostov Arena": 4514.7386,
+   "Stade Vélodrome": 4488.0703,
+   "Mordovia Arena": 4461.7075,
+   "Amsterdam ArenA": 4435.6431,
+   "Arena de São Paulo": 4409.8819,
+   "Commerzbank-Arena": 4384.4455,
+   "Cosmos Arena": 4359.3054,
+   "Green Point Stadium": 4334.4471,
+   "Jekaterinburgin keskusstadion": 4309.8654,
+   "Juventus Stadium": 4285.5542,
+   "Kaliningrad Stadium": 4261.51,
+   "MHPArena": 4237.7301,
+   "Volksparkstadion": 4214.2024,
+   "BC Place": 4190.9778,
+   "Estádio Nacional Mané Garrincha": 4167.9995,
+   "Khalifa International Stadium": 4145.266,
+   "Major Antônio Couto Pereira": 4122.7772,
+   "Mariinski-teatteri": 4100.5259,
+   "Moses Mabhida Stadium": 4078.5046,
+   "RheinEnergieStadion": 4056.7132,
+   "Selhurst Park": 4035.1605,
+   "Varsovan kansallisstadion": 4013.8605,
+   "Volgograd Arena": 3992.7759,
+   "Auditorio de Tenerife": 3971.9122,
+   "Coca-Cola Park": 3951.2573,
+   "Ernst-Happel-Stadion": 3930.8091,
+   "MetLife Stadium": 3910.5722,
+   "Millennium Stadium": 3890.5354,
+   "SoFi Stadium": 3870.7157,
+   "Estádio Governador Plácido Castelo": 3851.1062,
+   "Free State Stadium": 3831.6964,
+   "Estadio Ramón Sánchez Pizjuán": 3812.4757,
+   "Loftus Versfeld Stadium": 3793.4405,
+   "Peter Mokaba Stadium": 3774.5907,
+   "St Mary’s Stadium": 3755.9247,
+   "Stadion Gdańsk": 3737.4363,
+   "AT&T Stadium": 3719.1405,
+   "Estádio da Luz": 3701.0385,
+   "Mestalla": 3683.1025,
+   "Nelson Mandela Bay Stadium": 3665.3349,
+   "Nižni Novgorodin stadion": 3647.7378,
+   "Parc Olympique Lyonnais": 3630.3061,
+   "St. Jakob-Park": 3613.0315,
+   "Stadium 974": 3595.92
+  },
+  "tapahtumat-levyyhtiot": {
+   "Sony Music": 59638.1954,
+   "Warner Music": 57974.2954,
+   "EMI": 57896.3,
+   "Columbia Records": 34039.6716,
+   "Spinefarm Records": 23489.2495,
+   "Atlantic Records": 23477.5049,
+   "Motown": 23465.7661,
+   "Virgin Records": 23454.0332,
+   "RCA Records": 23442.3062,
+   "Capitol Records": 23430.5851,
+   "Polydor Records": 23418.8698,
+   "Def Jam Recordings": 23407.1603,
+   "Apple Records": 23395.4568,
+   "Decca Records": 23383.759,
+   "Island Records": 23372.0672,
+   "Epic Records": 23360.3811,
+   "Nuclear Blast": 23348.7009,
+   "Sub Pop": 23337.0266,
+   "Playground Music": 23325.3581,
+   "Parlophone": 21840.0745,
+   "Geffen Records": 21829.1545,
+   "Interscope Records": 21818.2399,
+   "Sakara Records": 21807.3308,
+   "Sonet Records": 21796.4271,
+   "Mercury Records": 21785.5289,
+   "Megamania": 21774.6361,
+   "Amigo Musik Finland": 21763.7488,
+   "Svart Records": 21752.8669,
+   "Fullsteam Records": 21741.9905,
+   "Republic Records": 21731.1195,
+   "PolyGram": 21720.2539,
+   "Stupido Records": 21709.3938,
+   "Texicalli Records": 21698.5391,
+   "Ratas Music Group": 21687.6898,
+   "Etenee Records": 21676.846,
+   "Arista Records": 21666.0076,
+   "Elektra Records": 21655.1746,
+   "Stax Records": 21644.347,
+   "Sun Records": 21633.5248,
+   "Blue Note": 20312.4962,
+   "Deutsche Grammophon": 19711.0916,
+   "Roc Nation": 19651.0,
+   "Death Row Records": 19641.1745,
+   "Reprise Records": 19205.9618,
+   "A&M Records": 19101.0,
+   "Jive Records": 19091.4495,
+   "Bad Boy Records": 18693.7481,
+   "Napalm Records": 18541.7245,
+   "Century Media Records": 18532.4536,
+   "HMC": 18523.1874,
+   "Ondine": 18206.7252,
+   "Odeon": 18001.0,
+   "Metal Blade Records": 17991.9995,
+   "Aftermath Entertainment": 17694.5115,
+   "Suomen Musiikki": 17451.0,
+   "Ranka Kustannus": 17442.2745,
+   "Edel Records": 17182.2977,
+   "SM Entertainment": 10280.4134,
+   "T-Series": 10275.2732,
+   "JYP Entertainment": 10270.1356,
+   "Hollywood Records": 10265.0005,
+   "GMM Grammy": 10259.868,
+   "XL Recordings": 10254.7381,
+   "Sire Records": 10249.6107,
+   "Sony BMG Music Entertainment": 10244.4859,
+   "Spinnin’ Records": 10239.3637,
+   "Hybe Corporation": 10234.244,
+   "Verve Records": 10229.1269,
+   "Chess Records": 10224.0123,
+   "Fueled by Ramen": 10218.9003,
+   "NoCopyrightSounds": 10213.7909,
+   "Pony Canyon": 10208.684,
+   "Epitaph Records": 10203.5796,
+   "GOOD Music": 10198.4778,
+   "Earache Records": 10193.3786,
+   "Sony/ATV Music Publishing": 10188.2819,
+   "Harvest Records": 10183.1878,
+   "YG Entertainment": 10178.0962,
+   "Cube Entertainment": 10173.0071,
+   "Vertigo Records": 10167.9206,
+   "Megaforce Records": 10162.8367,
+   "Asylum Records": 10157.7552,
+   "Mute Records": 10152.6764,
+   "London Records": 10147.6,
+   "Young Money Entertainment": 10142.5262,
+   "Philips Records": 10137.455,
+   "4AD": 10132.3862,
+   "Monstercat": 10127.32,
+   "Source Music": 10122.2564,
+   "Sony Music Entertainment Japan": 10117.1953,
+   "Melodija": 10112.1367,
+   "Cash Money Records": 10107.0806,
+   "Fat Wreck Chords": 10102.027,
+   "Season of Mist": 10096.976,
+   "ECM": 10091.9275,
+   "Deathlike Silence Productions": 10086.8816,
+   "Warp Records": 10081.8381,
+   "Croatia Records": 10076.7972,
+   "Armada Music": 10071.7588,
+   "Domino Recording Company": 10066.7229,
+   "Swan Song Records": 10061.6896,
+   "Avex Group": 10056.6587,
+   "Rough Trade Records": 10051.6304,
+   "Tokuma Shoten": 10046.6046
+  },
+  "klassinen-oopperat": {
+   "Carmen": 950.8824,
+   "La Traviata": 901.7647,
+   "Figaron häät": 710.5882,
+   "Aida": 607.0588,
+   "Tosca": 554.4118,
+   "La bohème": 523.1765,
+   "Don Giovanni": 502.4706,
+   "Madama Butterfly": 482.8235,
+   "Pohjalaisia": 454.7647,
+   "Sevillan parturi": 141.5059,
+   "Rigoletto": 72.2571,
+   "Nibelungin sormus": 70.4753,
+   "Nabucco": 68.2424,
+   "Lentävä hollantilainen": 65.6882,
+   "Pajatso": 58.4708,
+   "Trubaduuri": 58.4415,
+   "Jevgeni Onegin": 58.4123,
+   "Così fan tutte": 58.3831,
+   "Fidelio": 58.3539,
+   "Tristan ja Isolde": 58.3247,
+   "Ratsumies": 58.2956,
+   "Faust": 58.2664,
+   "Lepakko": 58.2373,
+   "Iloinen leski": 58.2082,
+   "Don Carlos": 58.1791,
+   "Parsifal": 58.15,
+   "Lohengrin": 58.1209,
+   "Kaukainen rakkaus": 58.0918,
+   "Otello": 57.9341,
+   "Porgy ja Bess": 56.6571,
+   "Cavalleria rusticana": 55.9,
+   "Macbeth": 55.4029,
+   "Norma": 54.6,
+   "Hannu ja Kerttu": 54.1488,
+   "Jesus Christ Superstar": 53.3,
+   "Naamiohuvit": 53.2734,
+   "Lemmenjuoma": 52.9176,
+   "Kohtalon voima": 52.0,
+   "Salome": 51.974,
+   "Valkyyria": 51.6865,
+   "Orfeus ja Eurydike": 50.4324,
+   "Aleksis Kivi": 49.4,
+   "Kullervo": 49.3753,
+   "Juha": 49.3506,
+   "Innocence": 49.3259,
+   "Tuhkimo": 49.3013,
+   "Romeo ja Julia": 49.27,
+   "Taika-ampuja": 48.1,
+   "Ruusuritari": 48.076,
+   "Ovela kettu": 48.0519,
+   "Kuningas lähtee Ranskaan": 48.0279,
+   "Patarouva": 48.0039,
+   "Siegfried": 47.9799,
+   "Jumalten tuho": 47.9559,
+   "Wilhelm Tell": 46.8535,
+   "Lucia di Lammermoor": 46.8,
+   "Jää": 46.7766,
+   "Tuntematon sotilas": 46.7532,
+   "Falstaff": 46.7298,
+   "Manon Lescaut": 45.8059,
+   "Reininkulta": 45.5,
+   "Ryöstö seraljista": 45.4773,
+   "Hoffmannin kertomukset": 45.4545,
+   "Myyty morsian": 45.4318,
+   "Nürnbergin mestarilaulajat": 44.6665,
+   "Rinaldo": 44.2,
+   "Simon Boccanegra": 43.5041,
+   "Orfeo": 42.9,
+   "Idomeneo": 40.9729,
+   "Gianni Schicchi": 39.7418,
+   "Rykmentin tytär": 39.0,
+   "La clemenza di Tito": 38.9805,
+   "Ernani": 38.961,
+   "Don Pasquale": 38.9415,
+   "Dido ja Aeneas": 38.9221,
+   "Boris Godunov": 38.9026,
+   "Italiatar Algeriassa": 38.8831,
+   "Lakmé": 38.8637,
+   "Giovanna d'Arco": 38.6712,
+   "Simson ja Delila": 37.7,
+   "Lännen tyttö": 37.6812,
+   "Les Vêpres siciliennes": 37.6623,
+   "Unissakävelijä": 37.6435,
+   "Rusalka": 37.6247,
+   "I Lombardi": 37.6058,
+   "Anna Bolena": 37.587,
+   "Rienzi": 37.5307,
+   "Luisa Miller": 36.4,
+   "L’incoronazione di Poppea": 36.3818,
+   "Helmenkalastajat": 36.3636,
+   "Varasteleva harakka": 36.3454,
+   "Le Villi": 36.3273,
+   "Semiramide": 36.3091,
+   "Julius Caesar": 36.2909,
+   "Oberto": 35.2759,
+   "Elektra": 35.1,
+   "La favorite": 35.0825,
+   "Puritaanit": 35.0649,
+   "Mtsenskin kihlakunnan lady Macbeth": 35.0474,
+   "La serva padrona": 35.0299,
+   "Un giorno di regno": 35.0123,
+   "Andrea Chénier": 34.9948,
+   "Il tabarro": 34.9773,
+   "Edgar": 34.2053,
+   "Wozzeck": 33.8,
+   "Herttua Siniparran linna": 33.7831,
+   "Serse": 33.7662,
+   "Kerjäläisooppera": 32.9971,
+   "Neito tornissa": 32.5,
+   "La Gioconda": 32.4838,
+   "Bastien und Bastienne": 32.4675,
+   "Mitridate, re di Ponto": 32.4513,
+   "Der Schauspieldirektor": 32.435,
+   "Hovanštšina": 32.4188,
+   "Rakkaus kolmeen appelsiiniin": 32.4026,
+   "Alzira": 32.3864,
+   "Il ritorno d'Ulisse in patria": 32.3702,
+   "I masnadieri": 32.354,
+   "La finta giardiniera": 32.3379,
+   "La rondine": 32.3147,
+   "Werther": 32.0,
+   "Tancredi": 31.7318,
+   "Pelléas et Mélisande": 31.2,
+   "Apollo et Hyacinthus": 31.1844,
+   "Peter Grimes": 31.1688,
+   "Suor Angelica": 31.1532,
+   "Il corsaro": 31.1376,
+   "Zaide": 31.1221,
+   "Lucio Silla": 31.1065,
+   "Prince Igor": 30.8059,
+   "Attila": 29.9,
+   "La finta semplice": 29.885,
+   "Die Feen": 29.7888,
+   "Elämä tsaarin puolesta": 28.6,
+   "Alceste": 28.5857,
+   "Il re pastore": 28.5714,
+   "Ruslan ja Ljudmila": 28.5571,
+   "Lulu": 28.0,
+   "Orpheus in the Underworld": 27.986
+  },
+  "klassinen-elokuvasaveltajat": {
+   "Hans Zimmer": 1006.6667,
+   "Ennio Morricone": 756.6667,
+   "Howard Shore": 606.0,
+   "Danny Elfman": 505.3333,
+   "James Horner": 433.3333,
+   "Alan Menken": 379.2857,
+   "Tuomas Kantelinen": 337.2222,
+   "Vangelis": 303.5556,
+   "Alan Silvestri": 276.0,
+   "Elton John": 253.0303,
+   "Randy Newman": 233.5897,
+   "John Barry": 216.9231,
+   "Ludwig Göransson": 202.4762,
+   "Henry Mancini": 189.8333,
+   "Nino Rota": 178.6765,
+   "Bernard Herrmann": 168.7582,
+   "Ramin Djawadi": 159.883,
+   "Charles Chaplin": 151.8947,
+   "Joe Hisaishi": 144.6666,
+   "Philip Glass": 138.0952,
+   "Giorgio Moroder": 132.0949,
+   "Thomas Newman": 126.5942,
+   "Michael Giacchino": 121.5333,
+   "Yann Tiersen": 116.8615,
+   "Hildur Guðnadóttir": 112.5356,
+   "Jerry Goldsmith": 108.5185,
+   "Quincy Jones": 104.7784,
+   "Maurice Jarre": 101.2874,
+   "John Powell": 98.0215,
+   "Harry Gregson-Williams": 94.9597,
+   "James Newton Howard": 92.0833,
+   "Alexandre Desplat": 89.3761,
+   "John Carpenter": 86.8235,
+   "Trent Reznor": 84.4127,
+   "Ludovico Einaudi": 82.1321,
+   "Max Richter": 79.9716,
+   "Jóhann Jóhannsson": 77.9218,
+   "Ryūichi Sakamoto": 75.9744,
+   "Bill Conti": 74.1219,
+   "Klaus Badelt": 72.3577,
+   "Lorne Balfe": 70.6755,
+   "Toivo Kärki": 69.0697,
+   "Panu Aaltio": 67.5354,
+   "Anssi Tikanmäki": 66.0677,
+   "Rauno Lehtinen": 64.6624,
+   "George de Godzinsky": 63.3156,
+   "Harry Bergström": 62.0238,
+   "Phil Collins": 60.7837,
+   "Benny Andersson": 59.5921,
+   "Dmitri Šostakovitš": 58.4464,
+   "Sergei Prokofjev": 57.344,
+   "Lasse Enersen": 56.2824,
+   "Pessi Levanto": 55.2593,
+   "Heikki Aho": 54.2728,
+   "Eicca Toppinen": 53.3208,
+   "Lauri Porra": 52.4017,
+   "Mauri Sumén": 51.5137,
+   "Kaj Chydenius": 50.6554,
+   "Jean Sibelius": 49.8251,
+   "Björk": 49.0217,
+   "Paul McCartney": 48.2437,
+   "Michel Legrand": 47.49,
+   "Andrew Lloyd Webber": 46.7596,
+   "Max Steiner": 46.0512,
+   "Bob Dylan": 45.364,
+   "Gustavo Santaolalla": 44.6971,
+   "Harold Faltermeyer": 44.0494,
+   "Lalo Schifrin": 43.4203,
+   "Michael Kamen": 42.8088,
+   "Angelo Badalamenti": 42.2144,
+   "David Arnold": 41.6363,
+   "Junkie XL": 41.0737,
+   "Nicholas Britell": 40.5261,
+   "Satyajit Ray": 39.993,
+   "John Lennon": 39.4737,
+   "Michael Jackson": 38.9678,
+   "Ravi Shankar": 38.4748,
+   "Eric Clapton": 37.9942,
+   "Lisa Gerrard": 37.5253,
+   "John Cale": 37.0679,
+   "Igor Stravinsky": 36.6215,
+   "Sergei Rahmaninov": 36.1857,
+   "Aram Hatšaturjan": 35.7602,
+   "Frank Zappa": 35.3445,
+   "Charles Aznavour": 34.9384,
+   "George Gershwin": 34.5416,
+   "Clint Eastwood": 34.1536,
+   "Irving Berlin": 33.7743,
+   "Maurice Ravel": 32.6851,
+   "Serge Gainsbourg": 32.3376,
+   "Arvo Pärt": 31.9973,
+   "A. R. Rahman": 31.664,
+   "Brian Eno": 31.3377,
+   "Gia Qantšeli": 31.018,
+   "Míkis Theodorákis": 30.7048,
+   "Neil Young": 30.3978,
+   "George Harrison": 30.097,
+   "Astor Piazzolla": 29.802,
+   "Goran Bregović": 29.5127,
+   "Cole Porter": 29.229,
+   "David Bowie": 28.9507,
+   "Taylor Swift": 28.6777,
+   "Nick Cave": 28.4097,
+   "Arthur Honegger": 28.1467,
+   "Béla Bartók": 27.8886,
+   "Franz Lehár": 27.6351,
+   "Snoop Dogg": 27.3861,
+   "Benjamin Britten": 27.1417,
+   "Moby": 26.9015,
+   "Bruce Springsteen": 26.6656,
+   "Erik Satie": 26.4338,
+   "Brian May": 26.206,
+   "Prince": 25.982,
+   "Duke Ellington": 25.7619,
+   "Miklós Rózsa": 25.5454,
+   "P. Ramlee": 25.3326,
+   "Richard Rodgers": 25.1233,
+   "Darius Milhaud": 24.9174,
+   "Alfred Newman": 24.7148,
+   "Jimi Hendrix": 24.5155,
+   "André Previn": 24.3194,
+   "Herbie Hancock": 24.1264,
+   "Mark Knopfler": 23.9365,
+   "Alfred Schnittke": 23.7495,
+   "Miles Davis": 23.5654,
+   "Burt Bacharach": 23.3842,
+   "Lucio Dalla": 23.2057,
+   "Dmitri Kabalevski": 23.0299,
+   "Jonny Greenwood": 22.8568,
+   "Elmer Bernstein": 22.6863,
+   "Erich Wolfgang Korngold": 22.5183,
+   "Jacques Brel": 22.3527,
+   "Ry Cooder": 22.1895,
+   "Emmerich Kálmán": 22.0287,
+   "Krzysztof Penderecki": 21.8703,
+   "Sofija Gubaidulina": 21.7141,
+   "Wojciech Kilar": 21.5601,
+   "Tōru Takemitsu": 21.4083,
+   "Georges Auric": 21.2586,
+   "Hanns Eisler": 21.111,
+   "James Brown": 20.9654,
+   "Tom Waits": 20.8218,
+   "John Zorn": 20.6802,
+   "Aaron Copland": 20.5404,
+   "Marvin Hamlisch": 20.4027,
+   "Paco de Lucía": 20.2667
+  },
+  "saveltajat": {
+   "Taylor Swift": 76.0,
+   "Beyoncé": 60.0,
+   "Adele": 60.0,
+   "Charles Aznavour": 60.0,
+   "Hildegard Bingeniläinen": 60.0,
+   "Giovanni Pierluigi da Palestrina": 60.0,
+   "Shakira": 55.0,
+   "Katy Perry": 55.0,
+   "Mariah Carey": 55.0,
+   "Johnny Cash": 55.0,
+   "Frank Zappa": 55.0,
+   "Mick Jagger": 55.0,
+   "Keith Richards": 55.0,
+   "Snoop Dogg": 40.0,
+   "Jay Z": 40.0,
+   "Dr. Dre": 40.0,
+   "Chester Bennington": 40.0,
+   "John Cale": 40.0,
+   "Jacques Brel": 40.0,
+   "Ravi Shankar": 40.0,
+   "Jean-Jacques Rousseau": 40.0,
+   "Bernhard Henrik Crusell": 90.0,
+   "Lasse Mårtenson": 90.0,
+   "Tuomas Kantelinen": 86.0,
+   "Magnus Lindberg": 86.0,
+   "Ville Valo": 86.0,
+   "Jukka Kuoppamäki": 80.0,
+   "Reino Helismaa": 80.0,
+   "George de Godzinsky": 80.0,
+   "Uuno Klami": 80.0,
+   "Rauli Badding Somerjoki": 80.0,
+   "Lauri Ylönen": 80.0,
+   "Mr. Lordi": 80.0,
+   "Esa Nieminen": 72.0,
+   "Jaakko Salo": 72.0,
+   "Kalevi Aho": 72.0,
+   "Selim Palmgren": 72.0,
+   "Leif Segerstam": 72.0,
+   "Tuomari Nurmio": 72.0,
+   "Chisu": 72.0,
+   "Samu Haber": 72.0,
+   "Olavi Virta": 72.0,
+   "Tapio Rautavaara": 72.0,
+   "Aarre Merikanto": 72.0,
+   "Konsta Jylhä": 40.0,
+   "Juha Tapio": 40.0,
+   "Kerkko Koskinen": 40.0,
+   "Pekka Simojoki": 40.0,
+   "Jukka Immonen": 40.0,
+   "Teemu Brunila": 40.0,
+   "Aki Sirkesalo": 40.0,
+   "Matti Jurva": 40.0,
+   "Erkki Melartin": 40.0,
+   "Yrjö Kilpinen": 40.0,
+   "Armas Järnefelt": 40.0,
+   "Alexi Laiho": 40.0,
+   "Darude": 40.0,
+   "Iiro Rantala": 40.0,
+   "Giuseppe Verdi": 186.0,
+   "Franz Schubert": 185.907,
+   "Georg Friedrich Händel": 181.0,
+   "Joseph Haydn": 177.0,
+   "Johannes Brahms": 175.0,
+   "Edvard Grieg": 169.0,
+   "Johann Strauss": 163.0,
+   "John Lennon": 162.9185,
+   "Hans Zimmer": 160.0,
+   "Franz Liszt": 154.0,
+   "Paul McCartney": 153.0,
+   "Igor Stravinsky": 150.0,
+   "Gustav Mahler": 149.0,
+   "Antonín Dvořák": 136.0,
+   "Claude Debussy": 135.932,
+   "Robert Schumann": 135.0,
+   "Freddie Mercury": 132.0,
+   "John Williams": 131.934,
+   "Felix Mendelssohn Bartholdy": 131.0,
+   "Gioachino Rossini": 129.7,
+   "Niccolò Paganini": 127.0,
+   "Bob Dylan": 125.0,
+   "Ennio Morricone": 124.0,
+   "Georges Bizet": 119.0,
+   "Maurice Ravel": 112.0,
+   "Sergei Rahmaninov": 111.944,
+   "Michael Jackson": 110.0,
+   "Dmitri Šostakovitš": 108.0,
+   "Elton John": 107.0,
+   "David Bowie": 106.0,
+   "George Gershwin": 105.947,
+   "Hector Berlioz": 105.0,
+   "Erik Satie": 104.9475,
+   "Leonard Bernstein": 104.895,
+   "Andrew Lloyd Webber": 104.8426,
+   "Benny Andersson": 104.7902,
+   "Sergei Prokofjev": 104.7378,
+   "Béla Bartók": 100.0,
+   "Bedřich Smetana": 99.0,
+   "Jacques Offenbach": 98.9505,
+   "Nikolai Rimski-Korsakov": 98.901,
+   "Modest Musorgski": 96.0,
+   "Prince": 95.0,
+   "Stevie Wonder": 94.0,
+   "George Harrison": 93.0,
+   "Anton Bruckner": 92.9535,
+   "Richard Strauss": 92.907,
+   "Björn Ulvaeus": 92.0,
+   "Antonio Salieri": 91.954,
+   "Philip Glass": 91.908,
+   "Arnold Schönberg": 91.8621,
+   "Brian May": 91.8161,
+   "Jimi Hendrix": 91.7702,
+   "Claudio Monteverdi": 91.0,
+   "Clara Schumann": 90.9545,
+   "Johann Pachelbel": 90.0,
+   "Arvo Pärt": 89.955,
+   "Miles Davis": 86.0,
+   "Sting": 85.0,
+   "Aleksandr Borodin": 84.0,
+   "Phil Collins": 83.958,
+   "James Hetfield": 83.0,
+   "Duke Ellington": 82.9585,
+   "Chuck Berry": 82.0,
+   "Kurt Cobain": 80.0,
+   "Eric Clapton": 79.96,
+   "Bruce Springsteen": 79.92,
+   "Jim Morrison": 79.0,
+   "Carl Maria von Weber": 78.9605,
+   "Christoph Willibald Gluck": 78.0,
+   "Camille Saint-Saëns": 77.961,
+   "Roger Waters": 77.922,
+   "Aram Hatšaturjan": 77.8831,
+   "Neil Young": 77.0,
+   "Lou Reed": 76.0,
+   "Charles Gounod": 75.962,
+   "Aleksandr Skrjabin": 75.924,
+   "Gaetano Donizetti": 75.8861,
+   "Kate Bush": 75.8481,
+   "Jimmy Page": 75.0,
+   "Charlie Parker": 74.9625,
+   "David Gilmour": 74.925,
+   "John Cage": 74.3,
+   "Joni Mitchell": 74.0,
+   "Mihail Glinka": 73.963,
+   "Vangelis": 73.0,
+   "Georg Philipp Telemann": 72.9635,
+   "Edward Elgar": 72.927,
+   "Quincy Jones": 71.4,
+   "Peter Gabriel": 71.0,
+   "Irving Berlin": 70.9645,
+   "Carl Philipp Emanuel Bach": 70.929,
+   "Enya": 70.0,
+   "Bob Marley": 69.965,
+   "Hank Williams": 69.93,
+   "Annie Lennox": 69.8951,
+   "Paul Simon": 69.8601,
+   "Jean-Philippe Rameau": 69.8252,
+   "Pietro Mascagni": 69.0,
+   "Serge Gainsbourg": 68.9655,
+   "Domenico Scarlatti": 68.0,
+   "Jean-Baptiste Lully": 67.966
+  },
+  "soittimet": {
+   "piano": 3137.4296,
+   "viulu": 2358.1296,
+   "rumpusetti": 1888.5935,
+   "huilu": 1574.7678,
+   "trumpetti": 1350.4174,
+   "rumpu": 1181.9696,
+   "harmonikka": 1050.8604,
+   "basso": 945.9417,
+   "sähkökitara": 860.0783,
+   "saksofoni": 788.5348,
+   "sello": 727.9087,
+   "klarinetti": 676.0296,
+   "harppu": 630.9626,
+   "bassokitara": 591.6035,
+   "huuliharppu": 556.8304,
+   "kontrabasso": 525.8861,
+   "ukulele": 498.2535,
+   "urut": 451.1174,
+   "nokkahuilu": 430.633,
+   "banjo": 412.15,
+   "syntetisaattori": 394.9217,
+   "pasuuna": 379.1543,
+   "tuuba": 364.5835,
+   "akustinen kitara": 351.0839,
+   "triangeli": 338.5287,
+   "ksylofoni": 326.85,
+   "säkkipilli": 315.9261,
+   "alttoviulu": 305.7435,
+   "mandoliini": 296.1652,
+   "oboe": 287.1878,
+   "käyrätorvi": 278.7252,
+   "flyygeli": 270.7609,
+   "fagotti": 263.2748,
+   "cembalo": 256.1265,
+   "tamburiini": 249.3713,
+   "marakassi": 243.0048,
+   "poikkihuilu": 236.9304,
+   "koskettimet": 231.1483,
+   "lautanen": 225.6583,
+   "patarummut": 220.4165,
+   "munniharppu": 215.3696,
+   "panhuilu": 210.62,
+   "bassorumpu": 206.1174,
+   "pikkurumpu": 201.7483,
+   "djembe": 197.5391,
+   "Bongorummut": 193.4609,
+   "luuttu": 189.5774,
+   "pianiino": 185.8887,
+   "torvi": 182.3357,
+   "didgeridoo": 178.8391,
+   "kornetti": 175.5374,
+   "piccolo": 172.3791,
+   "Kastanjetit": 169.2696,
+   "kellopeli": 166.3317,
+   "jouhikko": 163.4696,
+   "gongi": 160.6483,
+   "balalaikka": 158.0026,
+   "+kongat": 155.4365,
+   "alttosaksofoni": 152.887,
+   "congarumpu": 150.4348,
+   "cajón": 148.08,
+   "sähköpiano": 145.8226,
+   "klassinen kitara": 143.6513,
+   "Hi-hat": 141.49,
+   "kello": 139.4174,
+   "kirkkourut": 137.3522,
+   "baritonitorvi": 135.3843,
+   "Vuvuzela": 133.5091,
+   "sitar": 129.8609,
+   "marimba": 128.0852,
+   "melodika": 124.7296,
+   "Lehmänkello": 123.0517,
+   "Hammond-urut": 121.5652,
+   "tenorisaksofoni": 119.9904,
+   "kazoo": 118.5043,
+   "kulkunen": 117.0239,
+   "harmoni": 115.6339,
+   "Busuki": 114.163,
+   "rytmikapulat": 112.8583,
+   "vibrafoni": 111.4887,
+   "shaker": 110.1922,
+   "pilli": 108.9091,
+   "Lyyra": 107.7087,
+   "Sähkörummut": 106.5243,
+   "steel-kitara": 105.34,
+   "12-kielinen kitara": 104.1557,
+   "Flyygelitorvi": 103.0487,
+   "alppitorvi": 101.887,
+   "lusikat": 100.7774,
+   "theremin": 99.7652,
+   "rytmimuna": 98.7061,
+   "+käsirumpu": 97.6913,
+   "+teräsrumpu": 96.7043,
+   "+tiuku": 95.7174,
+   "+ride-symbaali": 94.7974,
+   "+crash-symbaali": 93.8435,
+   "pajupilli": 92.9209,
+   "bassoklarinetti": 92.0326,
+   "rumpukone": 91.1443,
+   "kehärumpu": 90.2561,
+   "noitarumpu": 89.427,
+   "kampiliira": 88.5796,
+   "Putkikellot": 87.7478,
+   "saha": 86.9583,
+   "tuohitorvi": 86.1687,
+   "englannintorvi": 85.3791,
+   "+konserttiflyygeli": 84.5896,
+   "+bluesharppu": 83.85,
+   "+Les Paul": 83.1591,
+   "+Telecaster": 82.4209,
+   "+Stratocaster": 81.6774,
+   "+marssirumpu": 80.9865,
+   "+tenorirumpu": 80.2957,
+   "+lelupiano": 79.6048,
+   "levysoitin": 78.9548,
+   "sähkökantele": 78.323,
+   "tinapilli": 77.6704,
+   "posetiivi": 77.0783,
+   "metallofoni": 76.4504,
+   "puublokki": 75.7939,
+   "tom-tom": 75.2017,
+   "pianoharmonikka": 74.6096,
+   "steel pan": 74.0174,
+   "kalimba": 73.4543,
+   "handpan": 72.933,
+   "alttotorvi": 72.3409,
+   "keytar": 71.7739,
+   "sopraanosaksofoni": 71.2565,
+   "tabla": 70.687,
+   "kirkonkello": 70.1935,
+   "puukala": 69.7,
+   "räikkä": 69.2065,
+   "Guiro": 68.713,
+   "soittorasia": 68.2196,
+   "Celesta": 67.7261,
+   "avainviulu": 67.2326,
+   "kontrafagotti": 66.7391,
+   "pyykkilauta": 66.2457,
+   "sousafoni": 65.7617,
+   "tenoritorvi": 65.3587,
+   "ud": 64.8722,
+   "Beatbox": 64.4717,
+   "klavikordi": 63.9826,
+   "sitra": 63.5878,
+   "carillon": 63.193,
+   "bağlama": 62.7978,
+   "+timple": 62.3043,
+   "+kontrabassotuuba": 61.9087,
+   "+tuulikone": 61.5139,
+   "+ruoska": 61.1191,
+   "+tremoloharmonikka": 60.7243,
+   "+MIDI-koskettimisto": 60.3296,
+   "+boomwhackers": 59.9348,
+   "+tenoribanjo": 59.63,
+   "+tenoriukulele": 59.2452,
+   "+baritoniukulele": 58.8504,
+   "+bassokantele": 58.5417,
+   "+bassosyntetisaattori": 58.1609,
+   "+baritonikitara": 57.7661,
+   "+bassoharmonikka": 57.4535,
+   "+tenoripasuuna": 57.0765,
+   "+fanfaaritorvi": 56.0691,
+   "duduk": 55.773,
+   "viola da gamba": 55.4026,
+   "dombra": 55.0809,
+   "koto": 54.7848,
+   "shamisen": 54.4887,
+   "zūrnā": 54.1235,
+   "eufonium": 53.7965,
+   "erhu": 53.5004,
+   "bandura": 53.2043,
+   "pipa": 52.9083,
+   "kithara": 52.6122,
+   "šofar": 52.3161,
+   "cimbalom": 52.08,
+   "bandoneón": 51.8239,
+   "vihellys": 51.5278,
+   "sekvensseri": 51.2317,
+   "mbira": 50.9357,
+   "vina": 50.6396,
+   "santur": 50.3957,
+   "bodhrán": 50.1474,
+   "dotâr": 49.8513,
+   "baritonisaksofoni": 49.6035,
+   "bassotuuba": 49.3591,
+   "sarangi": 49.1087,
+   "gusle": 48.867,
+   "aulos": 48.6139,
+   "śahnāī": 48.3748,
+   "duff": 48.1191,
+   "Sistrum": 47.8826,
+   "Qanun": 47.6243,
+   "sampleri": 47.3904,
+   "sheng": 47.1296,
+   "piikkiviulu": 46.9322,
+   "darbuka": 46.7022,
+   "taiko": 46.4374,
+   "angklung": 46.24,
+   "teorbi": 46.0139,
+   "guqin": 45.7452,
+   "spinetti": 45.5478,
+   "nāy": 45.3504,
+   "concertina": 45.153,
+   "irlantilainen säkkipilli": 44.9335,
+   "Vocaloid": 44.6583,
+   "mellotron": 44.4609,
+   "Kora": 44.2635,
+   "serpentti": 44.0661,
+   "balafoni": 43.8687,
+   "Hang-soitin": 43.6713,
+   "bansuri": 43.4739,
+   "morin huur": 43.2765,
+   "signaalitorvi": 43.0791,
+   "lasiharmonikka": 42.8817,
+   "skalmeija": 42.6843,
+   "automaattipiano": 42.487,
+   "tar": 42.2896,
+   "mridangam": 42.0922
+  },
+  "lajit-tanssit": {
+   "valssi": 224014.1361,
+   "humppa": 168876.6361,
+   "jenkka": 135447.7225,
+   "salsa": 113046.3089,
+   "polkka": 96995.8127,
+   "samba": 84933.1949,
+   "foksi": 75537.4153,
+   "cha-cha": 68012.5401,
+   "rumba": 61850.5759,
+   "baletti": 56712.1073,
+   "breakdance": 52361.7474,
+   "jive": 48631.1376,
+   "letkajenkka": 45396.6774,
+   "flamenco": 42565.5754,
+   "disko": 40066.813,
+   "hidas valssi": 37845.1204,
+   "Wienervalssi": 35856.8439,
+   "steppi": 34067.0416,
+   "kansantanssi": 32447.4072,
+   "Twist": 30974.7738,
+   "street dance": 29630.0018,
+   "Hiphop-tanssi": 28397.1295,
+   "bugg": 27262.7513,
+   "Masurkka": 26215.5171,
+   "fusku": 25245.759,
+   "itämainen tanssi": 24345.183,
+   "Quickstep": 23506.6408,
+   "Paso doble": 22723.9391,
+   "macarena": 21991.6772,
+   "Lambada": 21305.137,
+   "swing": 20660.1579,
+   "Charleston": 20053.2804,
+   "Countrytanssi": 19481.9024,
+   "twerkkaus": 18942.1329,
+   "nykytanssi": 18431.4071,
+   "hitaat": 17947.4483,
+   "Rock ’n’ Roll": 17488.2185,
+   "poloneesi": 17051.867,
+   "katrilli": 16636.7348,
+   "bachata": 16241.3029,
+   "tankotanssi": 15864.2121,
+   "jazztanssi": 15504.215,
+   "Can-can": 15160.1731,
+   "Mambo": 14831.0494,
+   "piiritanssi": 14515.903,
+   "Ripaska": 14213.8558,
+   "Menuetti": 13924.1103,
+   "zumba": 13645.9293,
+   "Moonwalk": 13378.6345,
+   "tanhu": 13121.6045,
+   "merengue": 12874.2565,
+   "purpuri": 12636.0526,
+   "Lindy hop": 12406.4965,
+   "vanhojen tanssit": 12185.1295,
+   "argentiinalainen tango": 11971.515,
+   "Sirtaki": 11765.2568,
+   "Tiputanssi": 11565.978,
+   "striptease": 11373.3417,
+   "hula": 11187.0096,
+   "floss": 10832.067,
+   "Dab": 10671.7984,
+   "häävalssi": 10666.4625,
+   "Limbo": 10504.1537,
+   "robottitanssi": 10345.1533,
+   "capoeira": 10190.8881,
+   "boogie woogie": 10041.1497,
+   "lavatanssit": 9895.7385,
+   "showtanssi": 9754.4801,
+   "latinalaistanssi": 9617.1863,
+   "Kizomba": 9483.6979,
+   "shuffle": 9353.8608,
+   "sadetanssi": 9227.5281,
+   "beat": 9104.5616,
+   "+afrikkalainen tanssi": 8984.8254,
+   "+dancehall": 8868.1899,
+   "+reggaeton": 8754.5399,
+   "+Bollywood-tanssi": 8643.7666,
+   "+tiktok-tanssi": 8227.3268,
+   "+ketsuppitanssi": 8129.4022,
+   "+moshaus": 8033.7823,
+   "+pogo": 7940.3879,
+   "+raatikko": 7849.1346,
+   "+jäätanssi": 7759.9497,
+   "suomalainen tango": 7672.7657,
+   "gangnam style": 7587.524,
+   "paritanssi": 7504.154,
+   "vakiotanssi": 7422.5936,
+   "Irlantilainen tanssi": 7342.7873,
+   "Haka": 7264.6735,
+   "jitterbug": 7188.2062,
+   "hopak": 7113.3312,
+   "zouk": 7040.0188,
+   "Bharata Natyam": 6968.2312,
+   "Kathakali": 6897.8876,
+   "Leijonatanssi": 6828.9429,
+   "Csárdás": 6761.3687,
+   "tarantella": 6695.1132,
+   "Moderni tanssi": 6630.1459,
+   "+kävelyhumppa": 6566.4243,
+   "+tangovalssi": 6503.9104,
+   "+headbanging": 6442.5821,
+   "+tanssi-improvisaatio": 6382.3944,
+   "+satutanssi": 6323.3185,
+   "+franseesi": 6265.3242,
+   "+enkeliska": 6208.381,
+   "+cicapo": 6152.4672,
+   "gavotti": 6097.5493,
+   "Kathak": 6043.6012,
+   "Sarabande": 5990.6003,
+   "Odissi": 5938.5189,
+   "Allemande": 5887.3349,
+   "calypso": 5837.0248,
+   "lohikäärmetanssi": 5787.5671,
+   "Lezginka": 5738.9376,
+   "Cumbia": 5691.1182,
+   "Kuchipudi": 5644.0885,
+   "pavane": 5597.8253,
+   "gigue": 5552.3179,
+   "Krakowiak": 5507.5468,
+   "Koodiyattam": 5463.4868,
+   "Passacaglia": 5420.1283,
+   "Mohiniattam": 5377.453,
+   "Chhau": 5335.443,
+   "Muixeranga": 5294.094,
+   "chaconne": 5134.9441,
+   "Bourrée": 5096.6425,
+   "fandango": 5058.8982,
+   "Bolero": 5021.7145,
+   "Manipuri": 4985.0712,
+   "courante": 4948.962,
+   "dabke": 4913.3672,
+   "jota": 4878.2784,
+   "Kolo": 4843.6896,
+   "rock'n'swing-tanssi": 4809.5919,
+   "Cham dance": 4775.9653,
+   "sardana": 4742.803,
+   "vallenato": 4710.0997,
+   "gaillarde": 4677.8463,
+   "Morna": 4646.0304,
+   "Butō": 4614.6399,
+   "aurinkotanssi": 4583.6736,
+   "jumpstyle": 4553.1196,
+   "Ganggangsullae": 4522.9723,
+   "Milonga": 4493.2185,
+   "Pas de deux": 4463.8538,
+   "Jig": 4434.866,
+   "Dangdut": 4406.2591,
+   "Umhlanga": 4378.0164,
+   "Căluşari": 4350.1299,
+   "Habanera": 4322.5988,
+   "farandole": 4295.4141,
+   "Yakshagana": 4268.5668,
+   "Ländler": 4242.0662,
+   "Tandava": 4215.8861,
+   "Bihu": 4190.0338,
+   "Hora": 4164.4918,
+   "Oberek": 4139.2592,
+   "Kagura": 4114.3358,
+   "Diablada": 4089.7059,
+   "Melbourne Shuffle": 4065.3666,
+   "Saman-tanssi": 4041.3178,
+   "Passepied": 4017.5526,
+   "Candombe": 3994.062,
+   "Frevo": 3970.8494,
+   "ketjutanssi": 3947.9001,
+   "Morris-tanssi": 3925.2151,
+   "kontratanssi": 3902.7913,
+   "Garba": 3880.6204,
+   "Popping": 3858.6979,
+   "socamusiikki": 3837.0235,
+   "Legong": 3815.5939,
+   "klassinen baletti": 3794.3986,
+   "seuratanssi": 3773.4376,
+   "kalbeliya": 3752.7077,
+   "Tecktonik": 3732.2,
+   "Giddha": 3711.9128,
+   "Vogue": 3691.8534,
+   "Square-tanssi": 3672.0019,
+   "Bhangra": 3652.3661,
+   "Kochari": 3632.9432,
+   "Kecak": 3613.7182,
+   "Kujawiak": 3594.6993,
+   "Kotiljonki": 3575.8859
+  }
+ },
+ "pois": {
+  "tapahtumat-festarit-suomi": [
+   "+Härmärock",
+   "+Alandia Jazz"
+  ],
+  "kisat-keikkapaikka-suomi": [
+   "+Validi Karkelo",
+   "+Tiketti Galleria"
+  ],
+  "arki-radiot": [
+   "+Mix Megapol",
+   "+Rockklassiker",
+   "+Sveriges Radio Finska"
+  ]
+ }
+}

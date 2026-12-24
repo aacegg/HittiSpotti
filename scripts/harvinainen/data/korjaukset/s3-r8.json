@@ -1,0 +1,10463 @@
+{
+ "lisaa": {
+  "r8-sana-orkesteri": [
+   {
+    "n": "penkkirivit",
+    "s": 71.4,
+    "a": [
+     "penkkirivi",
+     "istumapaikat",
+     "istumapaikka"
+    ]
+   },
+   {
+    "n": "sali",
+    "s": 68.2,
+    "a": [
+     "konserttisali",
+     "musiikkitalo",
+     "konserttitalo",
+     "finlandia-talo"
+    ]
+   },
+   {
+    "n": "ohjelmavihko",
+    "s": 65.2
+   },
+   {
+    "n": "soittimet",
+    "s": 60.0,
+    "a": [
+     "soitin",
+     "instrumentit",
+     "instrumentti"
+    ]
+   },
+   {
+    "n": "kravatti",
+    "s": 55.6,
+    "a": [
+     "solmio"
+    ]
+   },
+   {
+    "n": "valkoinen paita",
+    "s": 53.6,
+    "a": [
+     "kauluspaita",
+     "paita"
+    ]
+   },
+   {
+    "n": "parta",
+    "s": 48.4,
+    "a": [
+     "viikset"
+    ]
+   },
+   {
+    "n": "kalju",
+    "s": 46.9
+   },
+   {
+    "n": "juontaja",
+    "s": 45.5,
+    "a": [
+     "kuuluttaja"
+    ]
+   },
+   {
+    "n": "vaimo",
+    "s": 44.1,
+    "a": [
+     "puoliso",
+     "treffikumppani"
+    ]
+   },
+   {
+    "n": "hiki",
+    "s": 42.9
+   },
+   {
+    "n": "lippis",
+    "s": 41.7
+   },
+   {
+    "n": "lapsi",
+    "s": 40.5,
+    "a": [
+     "lapset"
+    ]
+   },
+   {
+    "n": "ovet",
+    "s": 40.0,
+    "a": [
+     "ovi"
+    ]
+   },
+   {
+    "n": "katto",
+    "s": 39.0
+   },
+   {
+    "n": "seinä",
+    "s": 38.0,
+    "a": [
+     "seinät"
+    ]
+   },
+   {
+    "n": "lattia",
+    "s": 37.0,
+    "a": [
+     "parketti",
+     "puulattia"
+    ]
+   },
+   {
+    "n": "portaat",
+    "s": 36.1,
+    "a": [
+     "rappuset"
+    ]
+   },
+   {
+    "n": "penkin numero",
+    "s": 35.3,
+    "a": [
+     "paikkanumero"
+    ]
+   },
+   {
+    "n": "puhelin",
+    "s": 34.5,
+    "a": [
+     "kännykkä",
+     "kännykät"
+    ]
+   },
+   {
+    "n": "laukku",
+    "s": 32.3,
+    "a": [
+     "käsilaukku"
+    ]
+   },
+   {
+    "n": "huivi",
+    "s": 30.9
+   },
+   {
+    "n": "hiuspinni",
+    "s": 30.3,
+    "a": [
+     "nuttura"
+    ]
+   },
+   {
+    "n": "kielet",
+    "s": 29.1,
+    "a": [
+     "viulun kielet"
+    ]
+   },
+   {
+    "n": "jousisoittaja",
+    "s": 28.6,
+    "a": [
+     "jousisoittajat",
+     "jouset soittavat"
+    ]
+   },
+   {
+    "n": "puhaltaja",
+    "s": 28.3,
+    "a": [
+     "puhaltajat",
+     "puhallinsoittaja"
+    ]
+   },
+   {
+    "n": "kellot",
+    "s": 27.3,
+    "a": [
+     "kirkonkellot"
+    ]
+   },
+   {
+    "n": "cd-levyt",
+    "s": 26.8,
+    "a": [
+     "levymyynti",
+     "levyt"
+    ]
+   },
+   {
+    "n": "lipunmyyjä",
+    "s": 26.3,
+    "a": [
+     "lippukassa",
+     "lipunmyynti"
+    ]
+   },
+   {
+    "n": "tarjoilija",
+    "s": 25.9,
+    "a": [
+     "baari",
+     "väliaikatarjoilu"
+    ]
+   },
+   {
+    "n": "presidentti",
+    "s": 25.0,
+    "a": [
+     "julkkis",
+     "julkkikset"
+    ]
+   },
+   {
+    "n": "kriitikko",
+    "s": 24.6,
+    "a": [
+     "musiikkikriitikko",
+     "toimittaja"
+    ]
+   },
+   {
+    "n": "äänimies",
+    "s": 24.2,
+    "a": [
+     "äänitarkkailija",
+     "ääniteknikko"
+    ]
+   },
+   {
+    "n": "ruusu",
+    "s": 23.8,
+    "a": [
+     "ruusut",
+     "ruusupuska"
+    ]
+   },
+   {
+    "n": "yskivä ihminen",
+    "s": 23.4,
+    "a": [
+     "yskijä",
+     "yskä"
+    ]
+   },
+   {
+    "n": "kuorolaulajat",
+    "s": 23.1,
+    "a": [
+     "kuorolaiset"
+    ]
+   },
+   {
+    "n": "tuolin pehmuste",
+    "s": 22.7,
+    "a": [
+     "tyyny"
+    ]
+   },
+   {
+    "n": "takki",
+    "s": 22.4,
+    "a": [
+     "takit"
+    ]
+   },
+   {
+    "n": "invapaikka",
+    "s": 22.1,
+    "a": [
+     "pyörätuoli"
+    ]
+   },
+   {
+    "n": "alttoviulisti",
+    "s": 21.9
+   },
+   {
+    "n": "ukkoskone",
+    "s": 21.3,
+    "a": [
+     "tuulikone"
+    ]
+   },
+   {
+    "n": "vibrafoni",
+    "s": 21.0
+   },
+   {
+    "n": "mies puvussa",
+    "s": 20.7,
+    "a": [
+     "pukumies",
+     "pukumiehet"
+    ]
+   },
+   {
+    "n": "peruukki",
+    "s": 20.4
+   },
+   {
+    "n": "väliaika",
+    "s": 20.1
+   },
+   {
+    "n": "soittokunta",
+    "s": 19.6,
+    "a": [
+     "filharmonikot",
+     "rso"
+    ]
+   },
+   {
+    "n": "nuottivihko",
+    "s": 19.1
+   },
+   {
+    "n": "kampaus",
+    "s": 18.6
+   },
+   {
+    "n": "tuuletin",
+    "s": 18.4
+   },
+   {
+    "n": "näyttö",
+    "s": 18.2,
+    "a": [
+     "screeni"
+    ]
+   }
+  ],
+  "r8-sana-kirkko": [
+   {
+    "n": "messu",
+    "s": 71.4,
+    "a": [
+     "jumalanpalvelus"
+    ]
+   },
+   {
+    "n": "lattia",
+    "s": 65.2,
+    "a": [
+     "marmorilattia",
+     "kivilattia"
+    ]
+   },
+   {
+    "n": "portaat",
+    "s": 63.8,
+    "a": [
+     "rappuset"
+    ]
+   },
+   {
+    "n": "soittajat",
+    "s": 61.2,
+    "a": [
+     "muusikot",
+     "bändi",
+     "orkesteri"
+    ]
+   },
+   {
+    "n": "neitsyt maria",
+    "s": 58.8,
+    "a": [
+     "maria"
+    ]
+   },
+   {
+    "n": "lapset",
+    "s": 57.7,
+    "a": [
+     "lapsi",
+     "pikkulapset"
+    ]
+   },
+   {
+    "n": "rummut",
+    "s": 52.6
+   },
+   {
+    "n": "puku",
+    "s": 50.8
+   },
+   {
+    "n": "mekko",
+    "s": 49.2,
+    "a": [
+     "hääpuku"
+    ]
+   },
+   {
+    "n": "sormus",
+    "s": 48.4,
+    "a": [
+     "sormukset"
+    ]
+   },
+   {
+    "n": "valot",
+    "s": 44.8,
+    "a": [
+     "valo"
+    ]
+   },
+   {
+    "n": "vaari",
+    "s": 42.3
+   },
+   {
+    "n": "opetuslapset",
+    "s": 41.7,
+    "a": [
+     "apostolit",
+     "apostoli"
+    ]
+   },
+   {
+    "n": "perhe",
+    "s": 40.5,
+    "a": [
+     "sukulaiset"
+    ]
+   },
+   {
+    "n": "bestman",
+    "s": 39.5,
+    "a": [
+     "kaaso",
+     "morsiusneito"
+    ]
+   },
+   {
+    "n": "juontaja",
+    "s": 39.0
+   },
+   {
+    "n": "esirippu",
+    "s": 37.0
+   },
+   {
+    "n": "käsidesi",
+    "s": 36.6
+   },
+   {
+    "n": "puhelin",
+    "s": 35.7
+   },
+   {
+    "n": "kirkkokahvit",
+    "s": 34.9,
+    "a": [
+     "kahvi",
+     "pulla"
+    ]
+   },
+   {
+    "n": "saarna",
+    "s": 33.7
+   },
+   {
+    "n": "kirkkomusiikki",
+    "s": 33.0,
+    "a": [
+     "gospel"
+    ]
+   },
+   {
+    "n": "virsi",
+    "s": 32.6
+   },
+   {
+    "n": "hautajaisvieraat",
+    "s": 31.9,
+    "a": [
+     "suruväki",
+     "leski"
+    ]
+   },
+   {
+    "n": "riisi",
+    "s": 31.2,
+    "a": [
+     "riisinheitto"
+    ]
+   },
+   {
+    "n": "kirkkoveneet",
+    "s": 30.9,
+    "a": [
+     "kirkkovene"
+    ]
+   },
+   {
+    "n": "hiiri",
+    "s": 30.3,
+    "a": [
+     "kirkonrotta",
+     "lepakko",
+     "hämähäkki"
+    ]
+   },
+   {
+    "n": "piru",
+    "s": 29.7,
+    "a": [
+     "paholainen"
+    ]
+   },
+   {
+    "n": "kuorolainen",
+    "s": 29.4,
+    "a": [
+     "kuorolaiset"
+    ]
+   },
+   {
+    "n": "lampaat",
+    "s": 28.8,
+    "a": [
+     "lammas",
+     "paimen"
+    ]
+   },
+   {
+    "n": "huilisti",
+    "s": 28.3
+   },
+   {
+    "n": "puulattia",
+    "s": 28.0
+   },
+   {
+    "n": "tähti",
+    "s": 27.5
+   },
+   {
+    "n": "takki",
+    "s": 27.0
+   },
+   {
+    "n": "rukousnauha",
+    "s": 26.3,
+    "a": [
+     "rukoushelmet"
+    ]
+   },
+   {
+    "n": "rippituoli",
+    "s": 25.9,
+    "a": [
+     "rippi"
+    ]
+   },
+   {
+    "n": "saarnaaja",
+    "s": 25.2
+   },
+   {
+    "n": "pyhäkoululaiset",
+    "s": 24.8,
+    "a": [
+     "pyhäkoulu"
+    ]
+   },
+   {
+    "n": "turisti",
+    "s": 24.6,
+    "a": [
+     "turistit"
+    ]
+   },
+   {
+    "n": "hiippa",
+    "s": 24.2
+   },
+   {
+    "n": "urkupenkki",
+    "s": 23.3
+   },
+   {
+    "n": "tulitikut",
+    "s": 22.9,
+    "a": [
+     "sytytin"
+    ]
+   },
+   {
+    "n": "kuori",
+    "s": 22.7
+   },
+   {
+    "n": "kirkkosali",
+    "s": 22.4
+   },
+   {
+    "n": "kappeli",
+    "s": 21.9
+   },
+   {
+    "n": "kirja",
+    "s": 21.3,
+    "a": [
+     "hengellinen kirja"
+    ]
+   },
+   {
+    "n": "ehtoollinen",
+    "s": 21.1
+   },
+   {
+    "n": "kirkko",
+    "s": 20.8
+   }
+  ],
+  "r8-sana-musiikkiluokka": [
+   {
+    "n": "soitin",
+    "s": 71.4,
+    "a": [
+     "soittimet",
+     "instrumentit"
+    ]
+   },
+   {
+    "n": "paperi",
+    "s": 62.5,
+    "a": [
+     "monisteet",
+     "moniste"
+    ]
+   },
+   {
+    "n": "seinä",
+    "s": 55.6,
+    "a": [
+     "seinät"
+    ]
+   },
+   {
+    "n": "lamppu",
+    "s": 53.6,
+    "a": [
+     "lamput",
+     "valot"
+    ]
+   },
+   {
+    "n": "lattia",
+    "s": 51.7
+   },
+   {
+    "n": "rehtori",
+    "s": 50.8
+   },
+   {
+    "n": "kaveri",
+    "s": 49.2,
+    "a": [
+     "luokkakaveri",
+     "kaverit",
+     "kamut"
+    ]
+   },
+   {
+    "n": "kello",
+    "s": 47.6
+   },
+   {
+    "n": "älytaulu",
+    "s": 44.1,
+    "a": [
+     "smartboard"
+    ]
+   },
+   {
+    "n": "harppu",
+    "s": 43.5
+   },
+   {
+    "n": "rumpali",
+    "s": 42.3,
+    "a": [
+     "laulaja"
+    ]
+   },
+   {
+    "n": "karttakeppi",
+    "s": 41.1
+   },
+   {
+    "n": "radio",
+    "s": 40.5,
+    "a": [
+     "matkaradio"
+    ]
+   },
+   {
+    "n": "vinyylisoitin",
+    "s": 39.5,
+    "a": [
+     "levari"
+    ]
+   },
+   {
+    "n": "hi-hat",
+    "s": 37.0
+   },
+   {
+    "n": "urut",
+    "s": 36.1
+   },
+   {
+    "n": "viritysmittari",
+    "s": 34.9,
+    "a": [
+     "viritin"
+    ]
+   },
+   {
+    "n": "kitaran kielet",
+    "s": 34.1
+   },
+   {
+    "n": "kapo",
+    "s": 33.7,
+    "a": [
+     "capo"
+    ]
+   },
+   {
+    "n": "tahtipuikko",
+    "s": 33.0
+   },
+   {
+    "n": "purkka",
+    "s": 32.3
+   },
+   {
+    "n": "ikkunalauta",
+    "s": 31.9
+   },
+   {
+    "n": "verhot",
+    "s": 31.2,
+    "a": [
+     "verho"
+    ]
+   },
+   {
+    "n": "hiki",
+    "s": 30.6
+   },
+   {
+    "n": "kuuluttaja",
+    "s": 30.3
+   },
+   {
+    "n": "oboe",
+    "s": 29.7
+   },
+   {
+    "n": "pasuuna",
+    "s": 29.1,
+    "a": [
+     "torvi"
+    ]
+   },
+   {
+    "n": "tuuba",
+    "s": 28.8
+   },
+   {
+    "n": "kasvi",
+    "s": 27.8,
+    "a": [
+     "kukka"
+    ]
+   },
+   {
+    "n": "kahvikuppi",
+    "s": 27.5
+   },
+   {
+    "n": "takki",
+    "s": 27.0
+   },
+   {
+    "n": "vesihana",
+    "s": 26.5,
+    "a": [
+     "lavuaari"
+    ]
+   },
+   {
+    "n": "opettajan pöytä",
+    "s": 26.3
+   },
+   {
+    "n": "käsirumpu",
+    "s": 25.9,
+    "a": [
+     "kehärumpu"
+    ]
+   },
+   {
+    "n": "vaskisoitin",
+    "s": 25.4
+   },
+   {
+    "n": "sointukartta",
+    "s": 25.2,
+    "a": [
+     "kvinttiympyrä"
+    ]
+   },
+   {
+    "n": "nuottiavain",
+    "s": 24.8,
+    "a": [
+     "nuottiviivasto",
+     "g-avain"
+    ]
+   },
+   {
+    "n": "banjo",
+    "s": 24.4
+   },
+   {
+    "n": "melodica",
+    "s": 24.2
+   },
+   {
+    "n": "äänitysstudio",
+    "s": 23.8,
+    "a": [
+     "studio"
+    ]
+   },
+   {
+    "n": "shaker",
+    "s": 23.3
+   },
+   {
+    "n": "pilli",
+    "s": 22.9,
+    "a": [
+     "pillit"
+    ]
+   },
+   {
+    "n": "kopiokone",
+    "s": 22.6
+   },
+   {
+    "n": "puhallinsoitin",
+    "s": 22.1,
+    "a": [
+     "puhaltimet"
+    ]
+   },
+   {
+    "n": "virsikirja",
+    "s": 21.7
+   },
+   {
+    "n": "lapsi",
+    "s": 21.6
+   },
+   {
+    "n": "roskat",
+    "s": 21.3,
+    "a": [
+     "roska",
+     "purkat"
+    ]
+   },
+   {
+    "n": "tv",
+    "s": 21.0
+   }
+  ],
+  "r8-sana-yokerho": [
+   {
+    "n": "musiikki",
+    "s": 125.0,
+    "a": [
+     "musa",
+     "teknomusiikki"
+    ]
+   },
+   {
+    "n": "alkoholi",
+    "s": 76.9
+   },
+   {
+    "n": "huumeet",
+    "s": 73.2,
+    "a": [
+     "huumekauppias",
+     "kokaiini"
+    ]
+   },
+   {
+    "n": "poliisi",
+    "s": 69.8,
+    "a": [
+     "poliisit"
+    ]
+   },
+   {
+    "n": "naiset",
+    "s": 66.7,
+    "a": [
+     "nainen",
+     "tytöt",
+     "tyttö",
+     "misut",
+     "kauniit naiset",
+     "kauniita naisia"
+    ]
+   },
+   {
+    "n": "miehet",
+    "s": 63.8,
+    "a": [
+     "mies",
+     "pojat",
+     "poika",
+     "ukot",
+     "ukkoja",
+     "äijät"
+    ]
+   },
+   {
+    "n": "pussailu",
+    "s": 61.2,
+    "a": [
+     "suudelma",
+     "pussaaminen",
+     "pariutuminen"
+    ]
+   },
+   {
+    "n": "raha",
+    "s": 54.5,
+    "a": [
+     "rahat",
+     "kolikot"
+    ]
+   },
+   {
+    "n": "portaat",
+    "s": 51.7,
+    "a": [
+     "rappuset"
+    ]
+   },
+   {
+    "n": "ovi",
+    "s": 50.0,
+    "a": [
+     "sisäänkäynti"
+    ]
+   },
+   {
+    "n": "seinä",
+    "s": 46.9
+   },
+   {
+    "n": "katto",
+    "s": 45.5
+   },
+   {
+    "n": "lattia",
+    "s": 44.1
+   },
+   {
+    "n": "tuoli",
+    "s": 42.9,
+    "a": [
+     "tuolit"
+    ]
+   },
+   {
+    "n": "kaverit",
+    "s": 41.7,
+    "a": [
+     "kaveri",
+     "ystävä",
+     "ystävät",
+     "tyttöporukka"
+    ]
+   },
+   {
+    "n": "stripparit",
+    "s": 41.1,
+    "a": [
+     "strippari",
+     "strippitanko"
+    ]
+   },
+   {
+    "n": "lippis",
+    "s": 40.0
+   },
+   {
+    "n": "paita",
+    "s": 39.0
+   },
+   {
+    "n": "tupakka",
+    "s": 37.0,
+    "a": [
+     "vape",
+     "rööki",
+     "sätkä",
+     "nuuska"
+    ]
+   },
+   {
+    "n": "rumpukone",
+    "s": 35.3
+   },
+   {
+    "n": "kakku",
+    "s": 34.5,
+    "a": [
+     "synttärisankari",
+     "synttärit"
+    ]
+   },
+   {
+    "n": "häkki",
+    "s": 33.7
+   },
+   {
+    "n": "vaahto",
+    "s": 33.3,
+    "a": [
+     "vaahtobileet"
+    ]
+   },
+   {
+    "n": "ysäri",
+    "s": 31.9,
+    "a": [
+     "ysärimusiikki"
+    ]
+   },
+   {
+    "n": "soolotanssija",
+    "s": 31.2
+   },
+   {
+    "n": "john travolta",
+    "s": 30.6,
+    "a": [
+     "travolta"
+    ]
+   },
+   {
+    "n": "valokuvaaja",
+    "s": 30.0,
+    "a": [
+     "kuvaaja"
+    ]
+   },
+   {
+    "n": "julisteet",
+    "s": 29.4
+   },
+   {
+    "n": "soittolista",
+    "s": 28.8,
+    "a": [
+     "biisitoive",
+     "toivebiisi"
+    ]
+   },
+   {
+    "n": "kebab",
+    "s": 28.3,
+    "a": [
+     "pizza",
+     "grilli"
+    ]
+   },
+   {
+    "n": "seurustelu",
+    "s": 27.5,
+    "a": [
+     "iskuri",
+     "iskuyritys"
+    ]
+   },
+   {
+    "n": "sammunut ihminen",
+    "s": 27.0,
+    "a": [
+     "sammuneet"
+    ]
+   },
+   {
+    "n": "kondomi",
+    "s": 26.5,
+    "a": [
+     "kondomit"
+    ]
+   },
+   {
+    "n": "korvatulpat",
+    "s": 26.1
+   },
+   {
+    "n": "limu",
+    "s": 25.6,
+    "a": [
+     "cokis",
+     "kokis",
+     "coca-cola"
+    ]
+   },
+   {
+    "n": "punainen matto",
+    "s": 25.2
+   },
+   {
+    "n": "tanssikoroke",
+    "s": 24.8,
+    "a": [
+     "tanssipodium",
+     "koroke"
+    ]
+   },
+   {
+    "n": "viini",
+    "s": 24.4,
+    "a": [
+     "punkku",
+     "punaviini",
+     "valkoviini",
+     "viinipullo"
+    ]
+   },
+   {
+    "n": "teini",
+    "s": 23.8,
+    "a": [
+     "teinit",
+     "alaikäinen",
+     "alaikäiset",
+     "opiskelija",
+     "opiskelijat"
+    ]
+   },
+   {
+    "n": "väärennetyt paperit",
+    "s": 23.4,
+    "a": [
+     "feikkipaperit",
+     "väärät paperit"
+    ]
+   },
+   {
+    "n": "kossu",
+    "s": 23.1,
+    "a": [
+     "koskenkorva",
+     "kossuvissy",
+     "kossubatteryt"
+    ]
+   },
+   {
+    "n": "muusikko",
+    "s": 22.7,
+    "a": [
+     "soittaja"
+    ]
+   },
+   {
+    "n": "pullo",
+    "s": 22.4,
+    "a": [
+     "pullot"
+    ]
+   },
+   {
+    "n": "ikkuna",
+    "s": 22.1
+   },
+   {
+    "n": "lippu",
+    "s": 21.7,
+    "a": [
+     "sisäänpääsymaksu",
+     "liput"
+    ]
+   }
+  ],
+  "r8-sana-karaokebaari": [
+   {
+    "n": "naiset",
+    "s": 73.2,
+    "a": [
+     "nainen",
+     "tytöt"
+    ]
+   },
+   {
+    "n": "miehet",
+    "s": 69.8,
+    "a": [
+     "mies",
+     "ukko",
+     "äijät",
+     "juopot",
+     "juoppo"
+    ]
+   },
+   {
+    "n": "alkoholi",
+    "s": 66.7
+   },
+   {
+    "n": "tupakka",
+    "s": 65.2,
+    "a": [
+     "rööki",
+     "vape"
+    ]
+   },
+   {
+    "n": "dj",
+    "s": 62.5
+   },
+   {
+    "n": "pubiruoka",
+    "s": 57.7,
+    "a": [
+     "ranskalaiset",
+     "ranskikset",
+     "hampurilainen",
+     "pizza"
+    ]
+   },
+   {
+    "n": "viini",
+    "s": 54.5,
+    "a": [
+     "viinilasi",
+     "skumppa"
+    ]
+   },
+   {
+    "n": "peili",
+    "s": 52.6
+   },
+   {
+    "n": "laulaminen",
+    "s": 50.8,
+    "a": [
+     "laulu",
+     "laulut"
+    ]
+   },
+   {
+    "n": "musiikki",
+    "s": 50.0,
+    "a": [
+     "musa"
+    ]
+   },
+   {
+    "n": "soittolista",
+    "s": 48.4
+   },
+   {
+    "n": "kappale",
+    "s": 47.6,
+    "a": [
+     "biisi",
+     "toivebiisi"
+    ]
+   },
+   {
+    "n": "flipperi",
+    "s": 46.2,
+    "a": [
+     "jukeboksi",
+     "jukebox"
+    ]
+   },
+   {
+    "n": "rahat",
+    "s": 45.5,
+    "a": [
+     "raha",
+     "kolikot",
+     "kolikko"
+    ]
+   },
+   {
+    "n": "pankkikortti",
+    "s": 44.1
+   },
+   {
+    "n": "nuotit",
+    "s": 43.5,
+    "a": [
+     "nuotti"
+    ]
+   },
+   {
+    "n": "seinä",
+    "s": 41.1
+   },
+   {
+    "n": "ovi",
+    "s": 40.5
+   },
+   {
+    "n": "portaat",
+    "s": 39.5
+   },
+   {
+    "n": "suudelma",
+    "s": 39.0,
+    "a": [
+     "pussailu"
+    ]
+   },
+   {
+    "n": "tappelu",
+    "s": 38.0
+   },
+   {
+    "n": "oksennus",
+    "s": 37.5
+   },
+   {
+    "n": "itku",
+    "s": 36.6,
+    "a": [
+     "itkevä nainen"
+    ]
+   },
+   {
+    "n": "nolo laulaja",
+    "s": 36.1,
+    "a": [
+     "häpeä",
+     "myötähäpeä",
+     "huono laulaja"
+    ]
+   },
+   {
+    "n": "ikkuna",
+    "s": 35.3
+   },
+   {
+    "n": "taulut",
+    "s": 34.5
+   },
+   {
+    "n": "synttärisankari",
+    "s": 33.3,
+    "a": [
+     "synttärit"
+    ]
+   },
+   {
+    "n": "opiskelijat",
+    "s": 33.0,
+    "a": [
+     "opiskelija",
+     "haalarit"
+    ]
+   },
+   {
+    "n": "nuoret",
+    "s": 32.3
+   },
+   {
+    "n": "pullo",
+    "s": 31.9,
+    "a": [
+     "pullot",
+     "kaljapullo",
+     "olutlasi"
+    ]
+   },
+   {
+    "n": "limu",
+    "s": 31.2,
+    "a": [
+     "cokis",
+     "limsa",
+     "kokis"
+    ]
+   },
+   {
+    "n": "jäät",
+    "s": 30.9,
+    "a": [
+     "jääpalat"
+    ]
+   },
+   {
+    "n": "narikkalappu",
+    "s": 30.3
+   },
+   {
+    "n": "tuuletin",
+    "s": 29.7
+   },
+   {
+    "n": "mainos",
+    "s": 29.4,
+    "a": [
+     "olutmainos"
+    ]
+   },
+   {
+    "n": "koira",
+    "s": 28.8
+   },
+   {
+    "n": "takki",
+    "s": 28.6
+   },
+   {
+    "n": "hiki",
+    "s": 28.0
+   },
+   {
+    "n": "lippis",
+    "s": 27.8,
+    "a": [
+     "lätsä"
+    ]
+   },
+   {
+    "n": "kitara",
+    "s": 27.3
+   },
+   {
+    "n": "kaljamaha",
+    "s": 27.0
+   },
+   {
+    "n": "kilpailu",
+    "s": 26.1,
+    "a": [
+     "karaokekilpailu",
+     "karaokekisa"
+    ]
+   },
+   {
+    "n": "esirippu",
+    "s": 25.9,
+    "a": [
+     "verho"
+    ]
+   },
+   {
+    "n": "purkka",
+    "s": 25.4
+   },
+   {
+    "n": "matto",
+    "s": 25.2
+   },
+   {
+    "n": "kuuloke",
+    "s": 24.8,
+    "a": [
+     "kuulokkeet"
+    ]
+   },
+   {
+    "n": "videotykki",
+    "s": 24.6,
+    "a": [
+     "valkokangas"
+    ]
+   },
+   {
+    "n": "cd-soitin",
+    "s": 24.2
+   },
+   {
+    "n": "diskovalot",
+    "s": 24.0
+   },
+   {
+    "n": "frederik",
+    "s": 23.6,
+    "a": [
+     "matti nykänen",
+     "julkkis"
+    ]
+   }
+  ],
+  "r8-sana-tanssitunti": [
+   {
+    "n": "tanssiminen",
+    "s": 103.4,
+    "a": [
+     "tanssi",
+     "tanssiva ihminen"
+    ]
+   },
+   {
+    "n": "sukat",
+    "s": 76.9,
+    "a": [
+     "sukka"
+    ]
+   },
+   {
+    "n": "ihmiset",
+    "s": 75.0,
+    "a": [
+     "ihminen",
+     "naiset",
+     "nainen"
+    ]
+   },
+   {
+    "n": "pojat",
+    "s": 71.4,
+    "a": [
+     "poika",
+     "miehet",
+     "mies"
+    ]
+   },
+   {
+    "n": "kaverit",
+    "s": 68.2,
+    "a": [
+     "kaveri",
+     "ystävä"
+    ]
+   },
+   {
+    "n": "shortsit",
+    "s": 65.2
+   },
+   {
+    "n": "hyppy",
+    "s": 60.0,
+    "a": [
+     "hypyt"
+    ]
+   },
+   {
+    "n": "pyörähdys",
+    "s": 57.7,
+    "a": [
+     "pyöriminen"
+    ]
+   },
+   {
+    "n": "kuperkeikka",
+    "s": 55.6,
+    "a": [
+     "kärrynpyörä"
+    ]
+   },
+   {
+    "n": "balettitanssija",
+    "s": 53.6,
+    "a": [
+     "ballerina",
+     "balleriina"
+    ]
+   },
+   {
+    "n": "baletti",
+    "s": 52.6
+   },
+   {
+    "n": "tango",
+    "s": 49.2,
+    "a": [
+     "humppa",
+     "foksi",
+     "jive",
+     "bugg"
+    ]
+   },
+   {
+    "n": "lattarit",
+    "s": 47.6,
+    "a": [
+     "lavis"
+    ]
+   },
+   {
+    "n": "zumba",
+    "s": 46.2
+   },
+   {
+    "n": "paritanssi",
+    "s": 44.8
+   },
+   {
+    "n": "steppi",
+    "s": 43.5,
+    "a": [
+     "steppitanssi"
+    ]
+   },
+   {
+    "n": "spotify",
+    "s": 42.3
+   },
+   {
+    "n": "ovi",
+    "s": 40.5
+   },
+   {
+    "n": "seinä",
+    "s": 39.5,
+    "a": [
+     "seinät"
+    ]
+   },
+   {
+    "n": "katto",
+    "s": 38.5
+   },
+   {
+    "n": "svetari",
+    "s": 37.5,
+    "a": [
+     "huppari"
+    ]
+   },
+   {
+    "n": "hula-vanne",
+    "s": 36.6
+   },
+   {
+    "n": "tanssikilpailu",
+    "s": 35.7,
+    "a": [
+     "esitys",
+     "kevätnäytös"
+    ]
+   },
+   {
+    "n": "hymy",
+    "s": 34.5
+   },
+   {
+    "n": "äiti",
+    "s": 33.7,
+    "a": [
+     "vanhempi"
+    ]
+   },
+   {
+    "n": "plié",
+    "s": 33.0,
+    "a": [
+     "balettiliike"
+    ]
+   },
+   {
+    "n": "hattu",
+    "s": 30.9
+   },
+   {
+    "n": "tatuointi",
+    "s": 30.3
+   },
+   {
+    "n": "kyyneleet",
+    "s": 29.7,
+    "a": [
+     "itku"
+    ]
+   },
+   {
+    "n": "energiajuoma",
+    "s": 29.4
+   },
+   {
+    "n": "ilmoittautumislista",
+    "s": 28.8
+   },
+   {
+    "n": "käsipainot",
+    "s": 28.3
+   },
+   {
+    "n": "lava",
+    "s": 27.8
+   },
+   {
+    "n": "trampoliini",
+    "s": 26.8
+   },
+   {
+    "n": "dj",
+    "s": 26.3
+   },
+   {
+    "n": "treenivaatteet",
+    "s": 25.9,
+    "a": [
+     "jumppavaatteet",
+     "vaatteet",
+     "tanssivaatteet",
+     "urheiluvaatteet"
+    ]
+   }
+  ],
+  "r8-sana-ooppera": [
+   {
+    "n": "näyttelijä",
+    "s": 71.4,
+    "a": [
+     "näyttelijät"
+    ]
+   },
+   {
+    "n": "soittimet",
+    "s": 68.2
+   },
+   {
+    "n": "trumpetti",
+    "s": 62.5
+   },
+   {
+    "n": "rummut",
+    "s": 60.0
+   },
+   {
+    "n": "hame",
+    "s": 58.8
+   },
+   {
+    "n": "paksu nainen",
+    "s": 56.6,
+    "a": [
+     "iso nainen",
+     "lihava nainen",
+     "lihava laulaja"
+    ]
+   },
+   {
+    "n": "vanhukset",
+    "s": 54.5,
+    "a": [
+     "mummot",
+     "mummo",
+     "eläkeläiset",
+     "rikkaat",
+     "hienot ihmiset"
+    ]
+   },
+   {
+    "n": "laulaminen",
+    "s": 52.6,
+    "a": [
+     "laulu",
+     "aaria"
+    ]
+   },
+   {
+    "n": "tanssi",
+    "s": 50.8,
+    "a": [
+     "baletti",
+     "tanssiminen"
+    ]
+   },
+   {
+    "n": "valonheitin",
+    "s": 50.0
+   },
+   {
+    "n": "seinä",
+    "s": 48.4
+   },
+   {
+    "n": "ovi",
+    "s": 45.5
+   },
+   {
+    "n": "kengät",
+    "s": 43.5,
+    "a": [
+     "korkokengät"
+    ]
+   },
+   {
+    "n": "paljettipuku",
+    "s": 42.3
+   },
+   {
+    "n": "siivet",
+    "s": 40.0,
+    "a": [
+     "perhonen"
+    ]
+   },
+   {
+    "n": "paholainen",
+    "s": 39.5,
+    "a": [
+     "piru"
+    ]
+   },
+   {
+    "n": "mozart",
+    "s": 37.5,
+    "a": [
+     "verdi",
+     "wagner"
+    ]
+   },
+   {
+    "n": "joutsenlampi",
+    "s": 36.6
+   },
+   {
+    "n": "ohjaaja",
+    "s": 35.7
+   },
+   {
+    "n": "koreografi",
+    "s": 35.3
+   },
+   {
+    "n": "maskeeraaja",
+    "s": 34.5,
+    "a": [
+     "puvustaja"
+    ]
+   },
+   {
+    "n": "lavamies",
+    "s": 33.7
+   },
+   {
+    "n": "tarjoilija",
+    "s": 33.0,
+    "a": [
+     "baari"
+    ]
+   },
+   {
+    "n": "hymy",
+    "s": 32.6
+   },
+   {
+    "n": "itku",
+    "s": 31.9,
+    "a": [
+     "kyyneleet"
+    ]
+   },
+   {
+    "n": "huuto",
+    "s": 31.2
+   },
+   {
+    "n": "hopeahiukset",
+    "s": 30.6,
+    "a": [
+     "harmaat hiukset",
+     "parta",
+     "viikset"
+    ]
+   },
+   {
+    "n": "hiki",
+    "s": 30.0
+   },
+   {
+    "n": "vessajono",
+    "s": 29.7,
+    "a": [
+     "vessa"
+    ]
+   },
+   {
+    "n": "juontaja",
+    "s": 29.1
+   },
+   {
+    "n": "bravo-huudot",
+    "s": 28.6,
+    "a": [
+     "bravo"
+    ]
+   },
+   {
+    "n": "muotokuva",
+    "s": 28.0
+   },
+   {
+    "n": "kamera",
+    "s": 27.8,
+    "a": [
+     "televisiokamera"
+    ]
+   },
+   {
+    "n": "pas de deux",
+    "s": 26.8
+   },
+   {
+    "n": "jumalatar",
+    "s": 26.3
+   },
+   {
+    "n": "keihäs",
+    "s": 25.9
+   },
+   {
+    "n": "panssari",
+    "s": 25.6,
+    "a": [
+     "haarniska"
+    ]
+   },
+   {
+    "n": "tykki",
+    "s": 25.2
+   },
+   {
+    "n": "eläin",
+    "s": 24.4
+   },
+   {
+    "n": "lohikäärme",
+    "s": 24.0
+   },
+   {
+    "n": "kuu",
+    "s": 23.8,
+    "a": [
+     "tähdet"
+    ]
+   },
+   {
+    "n": "puu",
+    "s": 23.4
+   },
+   {
+    "n": "suklaa",
+    "s": 23.1,
+    "a": [
+     "konvehti",
+     "karkki"
+    ]
+   },
+   {
+    "n": "pavarotti",
+    "s": 22.7,
+    "a": [
+     "karita mattila",
+     "oopperatähti",
+     "tähti"
+    ]
+   },
+   {
+    "n": "kaunis nainen",
+    "s": 22.2,
+    "a": [
+     "nainen",
+     "naiset",
+     "mies",
+     "miehet"
+    ]
+   },
+   {
+    "n": "jalat",
+    "s": 21.9,
+    "a": [
+     "lihakset",
+     "varpaat"
+    ]
+   },
+   {
+    "n": "silmälasit",
+    "s": 21.6
+   },
+   {
+    "n": "katto",
+    "s": 21.3,
+    "a": [
+     "kupoli"
+    ]
+   },
+   {
+    "n": "juomat",
+    "s": 21.1,
+    "a": [
+     "juoma"
+    ]
+   },
+   {
+    "n": "naisen huuto",
+    "s": 20.8,
+    "a": [
+     "korkea ääni"
+    ]
+   },
+   {
+    "n": "joutsentyttö",
+    "s": 20.5,
+    "a": [
+     "musta joutsen",
+     "valkoinen joutsen"
+    ]
+   },
+   {
+    "n": "juliet",
+    "s": 20.3,
+    "a": [
+     "romeo",
+     "romeo ja julia"
+    ]
+   }
+  ],
+  "r8-sana-soitinkauppa": [
+   {
+    "n": "torvi",
+    "s": 71.4
+   },
+   {
+    "n": "levyt",
+    "s": 65.2,
+    "a": [
+     "cd",
+     "cd-levy",
+     "vinyyli",
+     "lp-levy"
+    ]
+   },
+   {
+    "n": "patteri",
+    "s": 55.6,
+    "a": [
+     "patterit",
+     "paristo"
+    ]
+   },
+   {
+    "n": "akku",
+    "s": 53.6
+   },
+   {
+    "n": "adapteri",
+    "s": 52.6,
+    "a": [
+     "muuntaja",
+     "virtalähde"
+    ]
+   },
+   {
+    "n": "diskopallo",
+    "s": 50.8,
+    "a": [
+     "valot",
+     "savukone"
+    ]
+   },
+   {
+    "n": "bassorumpu",
+    "s": 47.6,
+    "a": [
+     "virveli",
+     "virvelirumpu"
+    ]
+   },
+   {
+    "n": "lastenkitara",
+    "s": 44.8,
+    "a": [
+     "puolikas kitara"
+    ]
+   },
+   {
+    "n": "käytetty kitara",
+    "s": 43.5
+   },
+   {
+    "n": "fender",
+    "s": 42.9,
+    "a": [
+     "stratocaster",
+     "gibson",
+     "les paul",
+     "telecaster",
+     "ibanez",
+     "yamaha",
+     "marshall"
+    ]
+   },
+   {
+    "n": "stringit",
+    "s": 41.7
+   },
+   {
+    "n": "soitin",
+    "s": 40.5
+   },
+   {
+    "n": "kassi",
+    "s": 39.5,
+    "a": [
+     "muovikassi"
+    ]
+   },
+   {
+    "n": "koskettimisto",
+    "s": 38.5,
+    "a": [
+     "midi-näppäimistö"
+    ]
+   },
+   {
+    "n": "soittorasia",
+    "s": 37.5
+   },
+   {
+    "n": "gongi",
+    "s": 36.6
+   },
+   {
+    "n": "kellot",
+    "s": 35.7
+   },
+   {
+    "n": "lautasteline",
+    "s": 35.3,
+    "a": [
+     "symbaaliteline",
+     "räkki"
+    ]
+   },
+   {
+    "n": "ruuvi",
+    "s": 33.7,
+    "a": [
+     "ruuvit",
+     "mutteri"
+    ]
+   },
+   {
+    "n": "jatkojohto",
+    "s": 33.0,
+    "a": [
+     "roikka"
+    ]
+   },
+   {
+    "n": "teippi",
+    "s": 32.3,
+    "a": [
+     "jeesusteippi"
+    ]
+   },
+   {
+    "n": "mikkisuoja",
+    "s": 31.6,
+    "a": [
+     "tuulisuoja",
+     "pop-filtteri"
+    ]
+   },
+   {
+    "n": "radio",
+    "s": 30.9,
+    "a": [
+     "stereot"
+    ]
+   },
+   {
+    "n": "kitarakurssi",
+    "s": 30.0
+   },
+   {
+    "n": "sousafoni",
+    "s": 29.4
+   },
+   {
+    "n": "säkkipilli",
+    "s": 28.8
+   },
+   {
+    "n": "panhuilu",
+    "s": 28.3
+   },
+   {
+    "n": "congat",
+    "s": 27.8
+   },
+   {
+    "n": "tahtipuikko",
+    "s": 27.3
+   },
+   {
+    "n": "julisteet",
+    "s": 26.8,
+    "a": [
+     "juliste"
+    ]
+   },
+   {
+    "n": "avaimenperä",
+    "s": 26.5
+   },
+   {
+    "n": "hiljennin",
+    "s": 26.1,
+    "a": [
+     "sordiino"
+    ]
+   },
+   {
+    "n": "rumpumatto",
+    "s": 25.6
+   },
+   {
+    "n": "steel drum",
+    "s": 25.2
+   },
+   {
+    "n": "lyyra",
+    "s": 24.8
+   },
+   {
+    "n": "bassolaatikko",
+    "s": 24.4,
+    "a": [
+     "subwoofer"
+    ]
+   },
+   {
+    "n": "kastanjetit",
+    "s": 24.0
+   },
+   {
+    "n": "kitaratuoli",
+    "s": 23.8,
+    "a": [
+     "jalkatuki",
+     "jalkakoroke"
+    ]
+   },
+   {
+    "n": "merkit",
+    "s": 23.1,
+    "a": [
+     "pinssi",
+     "tarrat",
+     "tarra"
+    ]
+   },
+   {
+    "n": "äänityslaite",
+    "s": 22.7
+   },
+   {
+    "n": "rytmikapulat",
+    "s": 22.4,
+    "a": [
+     "claves"
+    ]
+   },
+   {
+    "n": "sointukirja",
+    "s": 22.1
+   },
+   {
+    "n": "luuttu",
+    "s": 21.7
+   },
+   {
+    "n": "pianonviritys",
+    "s": 21.4,
+    "a": [
+     "huolto",
+     "kitaran huolto",
+     "korjaus",
+     "soitinhuolto"
+    ]
+   },
+   {
+    "n": "nappikuulokkeet",
+    "s": 21.3
+   },
+   {
+    "n": "pilli",
+    "s": 20.7,
+    "a": [
+     "pillit",
+     "vinkulelu"
+    ]
+   },
+   {
+    "n": "kulkuset",
+    "s": 20.4,
+    "a": [
+     "kelloja"
+    ]
+   },
+   {
+    "n": "harmooni",
+    "s": 19.9
+   },
+   {
+    "n": "puhaltimet",
+    "s": 19.6,
+    "a": [
+     "puhallinsoitin"
+    ]
+   }
+  ],
+  "r8-sana-katusoittaja": [
+   {
+    "n": "soitin",
+    "s": 68.2,
+    "a": [
+     "instrumentti",
+     "soittimet"
+    ]
+   },
+   {
+    "n": "rumpukapulat",
+    "s": 65.2,
+    "a": [
+     "kapulat"
+    ]
+   },
+   {
+    "n": "lompakko",
+    "s": 63.8,
+    "a": [
+     "kukkaro"
+    ]
+   },
+   {
+    "n": "housut",
+    "s": 58.8
+   },
+   {
+    "n": "paita",
+    "s": 57.7,
+    "a": [
+     "t-paita"
+    ]
+   },
+   {
+    "n": "lauluääni",
+    "s": 55.6,
+    "a": [
+     "ääni",
+     "laulutaito",
+     "laulu"
+    ]
+   },
+   {
+    "n": "tyttöystävä",
+    "s": 53.6,
+    "a": [
+     "vaimo",
+     "poikaystävä",
+     "ystävä",
+     "tyttö"
+    ]
+   },
+   {
+    "n": "viina",
+    "s": 52.6,
+    "a": [
+     "viinapullo",
+     "kossu",
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "lippis",
+    "s": 48.4
+   },
+   {
+    "n": "kärryt",
+    "s": 46.2,
+    "a": [
+     "kauppakärry",
+     "ostoskärryt",
+     "vaunut"
+    ]
+   },
+   {
+    "n": "radio",
+    "s": 44.8,
+    "a": [
+     "stereot",
+     "bluetooth-kaiutin"
+    ]
+   },
+   {
+    "n": "soittolista",
+    "s": 43.5,
+    "a": [
+     "nuottikirja",
+     "kansio"
+    ]
+   },
+   {
+    "n": "kynä",
+    "s": 42.9
+   },
+   {
+    "n": "rasta",
+    "s": 41.7,
+    "a": [
+     "rastat"
+    ]
+   },
+   {
+    "n": "viritin",
+    "s": 40.0
+   },
+   {
+    "n": "sähkökitara",
+    "s": 37.5
+   },
+   {
+    "n": "basso",
+    "s": 36.6
+   },
+   {
+    "n": "bassorumpu",
+    "s": 36.1
+   },
+   {
+    "n": "sanat",
+    "s": 35.3,
+    "a": [
+     "laulun sanat"
+    ]
+   },
+   {
+    "n": "teltta",
+    "s": 33.3
+   },
+   {
+    "n": "makuupussi",
+    "s": 32.6,
+    "a": [
+     "nukkumapaikka"
+    ]
+   },
+   {
+    "n": "nenäliina",
+    "s": 32.3,
+    "a": [
+     "nessu"
+    ]
+   },
+   {
+    "n": "mainos",
+    "s": 31.6,
+    "a": [
+     "some-tili",
+     "instagram",
+     "instagram-tili"
+    ]
+   },
+   {
+    "n": "tuuletin",
+    "s": 31.2
+   },
+   {
+    "n": "valot",
+    "s": 30.6,
+    "a": [
+     "lamppu",
+     "otsalamppu"
+    ]
+   },
+   {
+    "n": "taskulamppu",
+    "s": 30.0
+   },
+   {
+    "n": "yleisö",
+    "s": 29.7,
+    "a": [
+     "kuuntelijat",
+     "kuuntelija"
+    ]
+   },
+   {
+    "n": "tanssija",
+    "s": 29.1,
+    "a": [
+     "tanssijat"
+    ]
+   },
+   {
+    "n": "nukke",
+    "s": 28.6,
+    "a": [
+     "marionetti"
+    ]
+   },
+   {
+    "n": "avaimet",
+    "s": 28.3
+   },
+   {
+    "n": "kellopeli",
+    "s": 27.3,
+    "a": [
+     "ksylofoni"
+    ]
+   },
+   {
+    "n": "harppu",
+    "s": 27.0
+   },
+   {
+    "n": "sitra",
+    "s": 26.5
+   },
+   {
+    "n": "munniharppu",
+    "s": 26.3
+   },
+   {
+    "n": "kazoo",
+    "s": 25.9
+   },
+   {
+    "n": "tinapilli",
+    "s": 25.4
+   },
+   {
+    "n": "virsikirja",
+    "s": 25.2
+   },
+   {
+    "n": "henkkarit",
+    "s": 24.8,
+    "a": [
+     "passi"
+    ]
+   },
+   {
+    "n": "sytytin",
+    "s": 24.4
+   },
+   {
+    "n": "lelu",
+    "s": 24.2
+   },
+   {
+    "n": "ruusu",
+    "s": 23.8,
+    "a": [
+     "kukka"
+    ]
+   },
+   {
+    "n": "tulitikut",
+    "s": 23.3
+   },
+   {
+    "n": "jongleerauspallot",
+    "s": 22.9,
+    "a": [
+     "jongleerauskeilat"
+    ]
+   },
+   {
+    "n": "kamera",
+    "s": 22.7,
+    "a": [
+     "kolmijalka",
+     "jalusta"
+    ]
+   },
+   {
+    "n": "silmälasit",
+    "s": 22.4
+   },
+   {
+    "n": "valkoinen keppi",
+    "s": 22.1,
+    "a": [
+     "opaskoira",
+     "kävelykeppi"
+    ]
+   },
+   {
+    "n": "koiranruoka",
+    "s": 21.9,
+    "a": [
+     "koiran ruoka"
+    ]
+   },
+   {
+    "n": "limsa",
+    "s": 21.3,
+    "a": [
+     "limu",
+     "cokis",
+     "energiajuoma",
+     "juoma",
+     "mehu"
+    ]
+   },
+   {
+    "n": "torvi",
+    "s": 21.1
+   },
+   {
+    "n": "pilli",
+    "s": 20.8,
+    "a": [
+     "nokkahuilu"
+    ]
+   },
+   {
+    "n": "hymy",
+    "s": 20.5,
+    "a": [
+     "hyvä mieli"
+    ]
+   },
+   {
+    "n": "harmooni",
+    "s": 20.4
+   },
+   {
+    "n": "kaulaliina",
+    "s": 20.1
+   }
+  ],
+  "r8-sana-tanssilava": [
+   {
+    "n": "juhannus",
+    "s": 75.0,
+    "a": [
+     "juhannustanssit"
+    ]
+   },
+   {
+    "n": "ihmiset",
+    "s": 71.4,
+    "a": [
+     "ihminen",
+     "yleisö",
+     "väki"
+    ]
+   },
+   {
+    "n": "humalaiset",
+    "s": 68.2,
+    "a": [
+     "humalainen",
+     "juoppo",
+     "känniläiset",
+     "örveltäjä"
+    ]
+   },
+   {
+    "n": "alkoholi",
+    "s": 65.2,
+    "a": [
+     "kossu",
+     "kilju"
+    ]
+   },
+   {
+    "n": "kioski",
+    "s": 61.2,
+    "a": [
+     "grillikioski",
+     "makkarakioski"
+    ]
+   },
+   {
+    "n": "tappelu",
+    "s": 58.8,
+    "a": [
+     "puukko",
+     "puukkotappelu"
+    ]
+   },
+   {
+    "n": "korkokengät",
+    "s": 56.6
+   },
+   {
+    "n": "sauna",
+    "s": 50.8,
+    "a": [
+     "savusauna"
+    ]
+   },
+   {
+    "n": "tanssi",
+    "s": 49.2,
+    "a": [
+     "tanssiminen",
+     "paritanssi"
+    ]
+   },
+   {
+    "n": "foksi",
+    "s": 47.6,
+    "a": [
+     "polkka",
+     "masurkka",
+     "jive",
+     "fusku",
+     "bugg",
+     "cha cha",
+     "samba"
+    ]
+   },
+   {
+    "n": "valonauha",
+    "s": 45.5,
+    "a": [
+     "valosarja",
+     "kattovalot",
+     "lyhdyt"
+    ]
+   },
+   {
+    "n": "ampiainen",
+    "s": 44.1,
+    "a": [
+     "paarma",
+     "kärpänen",
+     "hyönteiset"
+    ]
+   },
+   {
+    "n": "nurmikko",
+    "s": 42.9,
+    "a": [
+     "ruoho",
+     "heinä"
+    ]
+   },
+   {
+    "n": "joki",
+    "s": 42.3,
+    "a": [
+     "meri"
+    ]
+   },
+   {
+    "n": "tanssitaidoton",
+    "s": 39.0,
+    "a": [
+     "varpaille talloja",
+     "varpaille astuminen"
+    ]
+   },
+   {
+    "n": "hymy",
+    "s": 38.5
+   },
+   {
+    "n": "pöytä",
+    "s": 36.6
+   },
+   {
+    "n": "portaat",
+    "s": 36.1
+   },
+   {
+    "n": "ovi",
+    "s": 35.3
+   },
+   {
+    "n": "sorsa",
+    "s": 34.5,
+    "a": [
+     "joutsen"
+    ]
+   },
+   {
+    "n": "perhonen",
+    "s": 33.7
+   },
+   {
+    "n": "rahat",
+    "s": 32.6,
+    "a": [
+     "lompakko"
+    ]
+   },
+   {
+    "n": "popliinitakki",
+    "s": 31.9,
+    "a": [
+     "tuulipuku"
+    ]
+   },
+   {
+    "n": "taiteilija",
+    "s": 31.6,
+    "a": [
+     "iskelmätähti",
+     "artisti",
+     "esiintyjä"
+    ]
+   },
+   {
+    "n": "tupakka",
+    "s": 30.3,
+    "a": [
+     "rööki",
+     "sätkä"
+    ]
+   },
+   {
+    "n": "nuotio",
+    "s": 29.7
+   },
+   {
+    "n": "hiekkatie",
+    "s": 29.4
+   },
+   {
+    "n": "deodorantti",
+    "s": 28.8,
+    "a": [
+     "partavesi",
+     "hajuvesi"
+    ]
+   },
+   {
+    "n": "huivi",
+    "s": 28.3,
+    "a": [
+     "liina"
+    ]
+   },
+   {
+    "n": "kesäilta",
+    "s": 28.0,
+    "a": [
+     "kesäyö"
+    ]
+   },
+   {
+    "n": "rakastuneet",
+    "s": 27.5,
+    "a": [
+     "rakastavaiset",
+     "treffit"
+    ]
+   },
+   {
+    "n": "kello",
+    "s": 27.0
+   },
+   {
+    "n": "katsomo",
+    "s": 26.5
+   },
+   {
+    "n": "juontaja",
+    "s": 26.3,
+    "a": [
+     "kuuluttaja"
+    ]
+   },
+   {
+    "n": "yöperhonen",
+    "s": 25.9
+   },
+   {
+    "n": "mökkiläiset",
+    "s": 25.4,
+    "a": [
+     "mökkiläisiä",
+     "turistit"
+    ]
+   },
+   {
+    "n": "makkaraperunat",
+    "s": 24.8,
+    "a": [
+     "ranskalaiset",
+     "ranskikset",
+     "hodari",
+     "hampurilainen"
+    ]
+   },
+   {
+    "n": "kännykkä",
+    "s": 24.4,
+    "a": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "kosija",
+    "s": 24.0,
+    "a": [
+     "poikamies"
+    ]
+   },
+   {
+    "n": "pusikko",
+    "s": 23.8
+   },
+   {
+    "n": "ruohikko",
+    "s": 23.4
+   },
+   {
+    "n": "nuotit",
+    "s": 23.1
+   }
+  ],
+  "r8-sana-euroviisut": [
+   {
+    "n": "suomi",
+    "s": 136.4,
+    "a": [
+     "suomen edustaja",
+     "suomalaiset",
+     "suomen esitys"
+    ]
+   },
+   {
+    "n": "ruotsi",
+    "s": 125.0,
+    "a": [
+     "loreen",
+     "ruotsin edustaja"
+    ]
+   },
+   {
+    "n": "ruutu",
+    "s": 100.0,
+    "a": [
+     "led-näyttö",
+     "näyttölavaste"
+    ]
+   },
+   {
+    "n": "maat",
+    "s": 75.0,
+    "a": [
+     "maa",
+     "eri maat",
+     "maan nimi",
+     "espanja",
+     "italia",
+     "norja",
+     "viro",
+     "saksa",
+     "ranska",
+     "englanti",
+     "iso-britannia",
+     "kreikka",
+     "kypros",
+     "azerbaidžan",
+     "venäjä",
+     "islanti",
+     "tanska",
+     "irlanti",
+     "itävalta",
+     "sveitsi",
+     "puola",
+     "albania",
+     "serbia",
+     "kroatia",
+     "portugali",
+     "liettua",
+     "latvia",
+     "malta",
+     "san marino",
+     "armenia",
+     "georgia",
+     "moldova",
+     "belgia",
+     "alankomaat",
+     "hollanti",
+     "tšekki",
+     "slovenia",
+     "luxemburg"
+    ]
+   },
+   {
+    "n": "israel",
+    "s": 71.4,
+    "a": [
+     "israelin lippu"
+    ]
+   },
+   {
+    "n": "ukraina",
+    "s": 68.2
+   },
+   {
+    "n": "australia",
+    "s": 65.2
+   },
+   {
+    "n": "aplodit",
+    "s": 63.8,
+    "a": [
+     "taputus",
+     "hurraus",
+     "huuto"
+    ]
+   },
+   {
+    "n": "laulu",
+    "s": 61.2,
+    "a": [
+     "laulut",
+     "kappale",
+     "biisi",
+     "musiikki"
+    ]
+   },
+   {
+    "n": "tanssi",
+    "s": 58.8,
+    "a": [
+     "koreografia"
+    ]
+   },
+   {
+    "n": "eläin",
+    "s": 55.6,
+    "a": [
+     "eläimet"
+    ]
+   },
+   {
+    "n": "krista siegfrids",
+    "s": 52.6,
+    "a": [
+     "suudelma"
+    ]
+   },
+   {
+    "n": "windows95man",
+    "s": 50.8,
+    "a": [
+     "farkkushortsit",
+     "farkkumuna"
+    ]
+   },
+   {
+    "n": "erika vikman",
+    "s": 49.2,
+    "a": [
+     "kultainen mikki",
+     "kultainen mikrofoni",
+     "ich komme"
+    ]
+   },
+   {
+    "n": "blind channel",
+    "s": 48.4,
+    "a": [
+     "keskisormi"
+    ]
+   },
+   {
+    "n": "conchita wurst",
+    "s": 46.9,
+    "a": [
+     "parta",
+     "partanainen"
+    ]
+   },
+   {
+    "n": "måneskin",
+    "s": 45.5
+   },
+   {
+    "n": "mummo",
+    "s": 44.8,
+    "a": [
+     "leipovat mummot",
+     "buranovskije babuški",
+     "mummot"
+    ]
+   },
+   {
+    "n": "johnny logan",
+    "s": 43.5
+   },
+   {
+    "n": "paidaton mies",
+    "s": 42.3,
+    "a": [
+     "puolialaston mies",
+     "alastomuus",
+     "kuuma mies",
+     "miesmalli"
+    ]
+   },
+   {
+    "n": "hiukset",
+    "s": 40.5
+   },
+   {
+    "n": "sulat",
+    "s": 39.5,
+    "a": [
+     "höyhenet"
+    ]
+   },
+   {
+    "n": "taustanauha",
+    "s": 36.6
+   },
+   {
+    "n": "teksti",
+    "s": 35.7,
+    "a": [
+     "tekstitys",
+     "laulun sanat",
+     "sanat"
+    ]
+   },
+   {
+    "n": "edellisvuoden voittaja",
+    "s": 34.9
+   },
+   {
+    "n": "petra mede",
+    "s": 34.5,
+    "a": [
+     "måns zelmerlöw"
+    ]
+   },
+   {
+    "n": "väliaika",
+    "s": 33.7
+   },
+   {
+    "n": "insertti",
+    "s": 33.0,
+    "a": [
+     "maisemakuva",
+     "maisemat"
+    ]
+   },
+   {
+    "n": "buuaus",
+    "s": 32.3
+   },
+   {
+    "n": "hymy",
+    "s": 31.9
+   },
+   {
+    "n": "lavasteet",
+    "s": 31.2
+   },
+   {
+    "n": "keinu",
+    "s": 30.6
+   },
+   {
+    "n": "viitta",
+    "s": 29.7
+   },
+   {
+    "n": "kukat",
+    "s": 29.1,
+    "a": [
+     "kukkakimppu"
+    ]
+   },
+   {
+    "n": "te deum",
+    "s": 28.8
+   },
+   {
+    "n": "ebu",
+    "s": 28.3,
+    "a": [
+     "ebu:n valvoja",
+     "martin österdahl"
+    ]
+   },
+   {
+    "n": "poliisi",
+    "s": 27.8,
+    "a": [
+     "mielenosoitus"
+    ]
+   },
+   {
+    "n": "mikkiteline",
+    "s": 27.5
+   },
+   {
+    "n": "jää",
+    "s": 26.5
+   },
+   {
+    "n": "saippuakuplat",
+    "s": 26.3,
+    "a": [
+     "kuplat"
+    ]
+   },
+   {
+    "n": "hologrammi",
+    "s": 25.4
+   },
+   {
+    "n": "homot",
+    "s": 25.2,
+    "a": [
+     "homoja",
+     "homo",
+     "gay",
+     "sateenkaariväki"
+    ]
+   },
+   {
+    "n": "vähäpukeiset naiset",
+    "s": 24.8,
+    "a": [
+     "puolialaston nainen",
+     "tissit",
+     "peppu",
+     "paljas pinta",
+     "rinnat"
+    ]
+   },
+   {
+    "n": "keltainen susi",
+    "s": 24.4,
+    "a": [
+     "susi",
+     "susimaski",
+     "subwoolfer",
+     "sudet"
+    ]
+   },
+   {
+    "n": "vauva",
+    "s": 24.2,
+    "a": [
+     "lapsi",
+     "lapset"
+    ]
+   },
+   {
+    "n": "baby lasagna",
+    "s": 23.8
+   },
+   {
+    "n": "nemo",
+    "s": 23.4,
+    "a": [
+     "jj",
+     "salvador sobral",
+     "netta",
+     "alexander rybak",
+     "ruslana",
+     "duncan laurence",
+     "mahmood",
+     "rosa linn",
+     "celine dion"
+    ]
+   },
+   {
+    "n": "laila kinnunen",
+    "s": 23.3,
+    "a": [
+     "marion rung",
+     "kirka",
+     "sandhja",
+     "darude",
+     "robin bengtsson",
+     "teflon brothers",
+     "softengine",
+     "pernilla",
+     "saara aalto",
+     "paradise oskar",
+     "norma john"
+    ]
+   },
+   {
+    "n": "pyörivä lava",
+    "s": 22.9,
+    "a": [
+     "lavakoroke"
+    ]
+   }
+  ],
+  "r8-sana-joulujuhla": [
+   {
+    "n": "laulaja",
+    "s": 88.2,
+    "a": [
+     "laulajat",
+     "laulu",
+     "joululaulu",
+     "joululaulut",
+     "laulavat lapset",
+     "laulaminen",
+     "joululauluja"
+    ]
+   },
+   {
+    "n": "yleisö",
+    "s": 85.7,
+    "a": [
+     "katsojat",
+     "ihmiset"
+    ]
+   },
+   {
+    "n": "jeesus",
+    "s": 81.1,
+    "a": [
+     "vauva jeesus",
+     "jeesuslapsi",
+     "jeesus-nukke",
+     "nukke"
+    ]
+   },
+   {
+    "n": "kinkku",
+    "s": 76.9,
+    "a": [
+     "jouluruoka",
+     "joulukinkku",
+     "herkut",
+     "ruoka",
+     "jouluherkut"
+    ]
+   },
+   {
+    "n": "päiväkodin tädit",
+    "s": 68.2,
+    "a": [
+     "hoitaja",
+     "hoitajat",
+     "lastentarhanopettaja",
+     "päiväkodin täti"
+    ]
+   },
+   {
+    "n": "reki",
+    "s": 56.6
+   },
+   {
+    "n": "mekko",
+    "s": 54.5
+   },
+   {
+    "n": "viulu",
+    "s": 50.0
+   },
+   {
+    "n": "triangeli",
+    "s": 49.2
+   },
+   {
+    "n": "tamburiini",
+    "s": 47.6
+   },
+   {
+    "n": "piparkakkutalo",
+    "s": 42.3
+   },
+   {
+    "n": "nuotit",
+    "s": 40.5,
+    "a": [
+     "laulumoniste",
+     "laulun sanat"
+    ]
+   },
+   {
+    "n": "joulukranssi",
+    "s": 39.0,
+    "a": [
+     "kranssi"
+    ]
+   },
+   {
+    "n": "jouluvillapaita",
+    "s": 36.6,
+    "a": [
+     "joulupaita",
+     "jouluneule"
+    ]
+   },
+   {
+    "n": "mandariini",
+    "s": 34.9,
+    "a": [
+     "omena",
+     "pähkinät"
+    ]
+   },
+   {
+    "n": "ikkuna",
+    "s": 33.7
+   },
+   {
+    "n": "joulukirkko",
+    "s": 33.0,
+    "a": [
+     "kirkko"
+    ]
+   },
+   {
+    "n": "jouluevankeliumi",
+    "s": 32.6,
+    "a": [
+     "evankeliumi",
+     "raamattu"
+    ]
+   },
+   {
+    "n": "keppihevonen",
+    "s": 31.9
+   },
+   {
+    "n": "viitta",
+    "s": 30.9
+   },
+   {
+    "n": "sädekehä",
+    "s": 30.3,
+    "a": [
+     "glooria",
+     "halo"
+    ]
+   },
+   {
+    "n": "tiernatähti",
+    "s": 30.0,
+    "a": [
+     "tiernapoikien tähti"
+    ]
+   },
+   {
+    "n": "eskarilaiset",
+    "s": 29.4,
+    "a": [
+     "ekaluokkalaiset"
+    ]
+   },
+   {
+    "n": "joulumusiikki",
+    "s": 29.1
+   },
+   {
+    "n": "valkoinen paita",
+    "s": 28.6
+   },
+   {
+    "n": "taputus",
+    "s": 28.0,
+    "a": [
+     "aplodit"
+    ]
+   },
+   {
+    "n": "jännitys",
+    "s": 27.8
+   },
+   {
+    "n": "väsyneet vanhemmat",
+    "s": 27.3,
+    "a": [
+     "väsynyt isä"
+    ]
+   },
+   {
+    "n": "talonmies",
+    "s": 27.0,
+    "a": [
+     "vahtimestari"
+    ]
+   },
+   {
+    "n": "keittäjä",
+    "s": 26.5
+   },
+   {
+    "n": "kuusen latvatähti",
+    "s": 26.3,
+    "a": [
+     "latvatähti"
+    ]
+   },
+   {
+    "n": "adventtitähti",
+    "s": 25.9
+   },
+   {
+    "n": "kameli",
+    "s": 25.2,
+    "a": [
+     "kamelit"
+    ]
+   },
+   {
+    "n": "villapaita",
+    "s": 24.8,
+    "a": [
+     "jouluvillapaidat"
+    ]
+   },
+   {
+    "n": "tonttuovi",
+    "s": 24.6
+   },
+   {
+    "n": "pulkka",
+    "s": 24.2,
+    "a": [
+     "kelkka"
+    ]
+   },
+   {
+    "n": "lumi",
+    "s": 23.6
+   },
+   {
+    "n": "tontuksi pukeutunut lapsi",
+    "s": 23.1,
+    "a": [
+     "pikkutonttu"
+    ]
+   }
+  ],
+  "r8-sana-soittimenosa": [
+   {
+    "n": "mustat koskettimet",
+    "s": 71.4,
+    "a": [
+     "valkoiset koskettimet"
+    ]
+   },
+   {
+    "n": "lukko",
+    "s": 63.8,
+    "a": [
+     "lukot"
+    ]
+   },
+   {
+    "n": "akku",
+    "s": 58.8,
+    "a": [
+     "paristo",
+     "patteri"
+    ]
+   },
+   {
+    "n": "virtanappi",
+    "s": 56.6,
+    "a": [
+     "virtakytkin",
+     "on/off"
+    ]
+   },
+   {
+    "n": "pianon jalka",
+    "s": 54.5
+   },
+   {
+    "n": "ruuvi",
+    "s": 51.7,
+    "a": [
+     "ruuvit",
+     "mutteri"
+    ]
+   },
+   {
+    "n": "huulilevy",
+    "s": 50.0
+   },
+   {
+    "n": "rumpupedaali",
+    "s": 48.4,
+    "a": [
+     "bassorummun pedaali"
+    ]
+   },
+   {
+    "n": "crash",
+    "s": 45.5,
+    "a": [
+     "ride",
+     "splash"
+    ]
+   },
+   {
+    "n": "kotelo",
+    "s": 42.9
+   },
+   {
+    "n": "kädensija",
+    "s": 41.1,
+    "a": [
+     "kahva"
+    ]
+   },
+   {
+    "n": "kellon läppä",
+    "s": 40.0,
+    "a": [
+     "kieli kellossa"
+    ]
+   },
+   {
+    "n": "harpun pylväs",
+    "s": 39.0,
+    "a": [
+     "pylväs"
+    ]
+   },
+   {
+    "n": "mikinvalitsin",
+    "s": 36.1,
+    "a": [
+     "mikin valitsin"
+    ]
+   },
+   {
+    "n": "sormilauta",
+    "s": 34.9
+   },
+   {
+    "n": "bassokielet",
+    "s": 34.1
+   },
+   {
+    "n": "jousen kanta",
+    "s": 33.3,
+    "a": [
+     "frossi",
+     "jousen kärki",
+     "jousen puu"
+    ]
+   },
+   {
+    "n": "huuliaukko",
+    "s": 32.6,
+    "a": [
+     "puhallusaukko",
+     "puhallusreikä"
+    ]
+   },
+   {
+    "n": "kärki",
+    "s": 31.9,
+    "a": [
+     "kärkikappale"
+    ]
+   },
+   {
+    "n": "keskikappale",
+    "s": 31.2,
+    "a": [
+     "alakappale",
+     "yläkappale",
+     "jalkakappale"
+    ]
+   },
+   {
+    "n": "korkki",
+    "s": 30.6
+   },
+   {
+    "n": "nuottiteline",
+    "s": 29.7,
+    "a": [
+     "pianon nuottiteline"
+    ]
+   },
+   {
+    "n": "hihnalukko",
+    "s": 28.0,
+    "a": [
+     "hihnatappi"
+    ]
+   },
+   {
+    "n": "pallopää",
+    "s": 27.5
+   },
+   {
+    "n": "kumitassu",
+    "s": 27.0,
+    "a": [
+     "kumijalka"
+    ]
+   },
+   {
+    "n": "humbucker",
+    "s": 26.3,
+    "a": [
+     "yksikelainen",
+     "single coil"
+    ]
+   },
+   {
+    "n": "midiliitäntä",
+    "s": 25.9,
+    "a": [
+     "usb-portti"
+    ]
+   },
+   {
+    "n": "lakkaus",
+    "s": 25.4,
+    "a": [
+     "lakka",
+     "pinta",
+     "maalipinta"
+    ]
+   },
+   {
+    "n": "tanko",
+    "s": 25.0,
+    "a": [
+     "metalliputki"
+    ]
+   },
+   {
+    "n": "kitaran virityskoneisto",
+    "s": 24.2,
+    "a": [
+     "kitaran viritystappi"
+    ]
+   }
+  ],
+  "r8-sana-esiintymisasu": [
+   {
+    "n": "kitaranhihna",
+    "s": 78.9
+   },
+   {
+    "n": "alusvaatteet",
+    "s": 71.4
+   },
+   {
+    "n": "hiuspinni",
+    "s": 60.0,
+    "a": [
+     "pinni",
+     "rusetti hiuksissa",
+     "hiuslenkki"
+    ]
+   },
+   {
+    "n": "ripsarit",
+    "s": 58.8,
+    "a": [
+     "tekoripset",
+     "huulipuna",
+     "silmämeikki",
+     "ripsiväri",
+     "kajal"
+    ]
+   },
+   {
+    "n": "tekokynnet",
+    "s": 56.6,
+    "a": [
+     "kynnet",
+     "kynsilakka"
+    ]
+   },
+   {
+    "n": "tuulipuku",
+    "s": 53.6,
+    "a": [
+     "verkkapuku",
+     "adidas-puku"
+    ]
+   },
+   {
+    "n": "lökäpöksyt",
+    "s": 51.7,
+    "a": [
+     "lökärit",
+     "cargohousut"
+    ]
+   },
+   {
+    "n": "farkkushortsit",
+    "s": 50.8
+   },
+   {
+    "n": "farkkuhaalari",
+    "s": 49.2,
+    "a": [
+     "lappuhaalarit"
+    ]
+   },
+   {
+    "n": "reppu",
+    "s": 48.4,
+    "a": [
+     "laukku",
+     "vyölaukku",
+     "käsilaukku"
+    ]
+   },
+   {
+    "n": "kuulokkeet",
+    "s": 46.9
+   },
+   {
+    "n": "piilolinssit",
+    "s": 45.5
+   },
+   {
+    "n": "rillit",
+    "s": 44.8
+   },
+   {
+    "n": "naamamaali",
+    "s": 43.5,
+    "a": [
+     "kasvomaali",
+     "corpse paint",
+     "kasvomaalaus"
+    ]
+   },
+   {
+    "n": "tekoveri",
+    "s": 42.9
+   },
+   {
+    "n": "sulkahattu",
+    "s": 40.5,
+    "a": [
+     "sulka",
+     "sulat"
+    ]
+   },
+   {
+    "n": "huopahattu",
+    "s": 40.0,
+    "a": [
+     "fedora",
+     "baskeri",
+     "lätsä"
+    ]
+   },
+   {
+    "n": "uimapuku",
+    "s": 36.1,
+    "a": [
+     "uikkarit",
+     "uimahousut",
+     "speedot"
+    ]
+   },
+   {
+    "n": "hääpuku",
+    "s": 35.3,
+    "a": [
+     "morsiuspuku"
+    ]
+   },
+   {
+    "n": "tekoparta",
+    "s": 34.9
+   },
+   {
+    "n": "rintaneula",
+    "s": 34.1,
+    "a": [
+     "pinssi",
+     "pinssit",
+     "kangasmerkki"
+    ]
+   },
+   {
+    "n": "kalvosinnapit",
+    "s": 33.3,
+    "a": [
+     "napit",
+     "nappi"
+    ]
+   },
+   {
+    "n": "taskuliina",
+    "s": 33.0,
+    "a": [
+     "taskunenäliina"
+    ]
+   },
+   {
+    "n": "tupsupipo",
+    "s": 32.3,
+    "a": [
+     "karvahattu",
+     "villapipo"
+    ]
+   },
+   {
+    "n": "kaulaliina",
+    "s": 31.9
+   },
+   {
+    "n": "kumisaappaat",
+    "s": 31.2,
+    "a": [
+     "kumpparit"
+    ]
+   },
+   {
+    "n": "varvastossut",
+    "s": 30.6,
+    "a": [
+     "varvassandaalit",
+     "flipflopit"
+    ]
+   },
+   {
+    "n": "säärystimet",
+    "s": 30.3
+   },
+   {
+    "n": "polvisuojat",
+    "s": 29.7
+   },
+   {
+    "n": "mokkasiinit",
+    "s": 29.4
+   },
+   {
+    "n": "loafferit",
+    "s": 28.8,
+    "a": [
+     "nahkakengät",
+     "kiiltonahkakengät",
+     "juhlakengät"
+    ]
+   },
+   {
+    "n": "kietaisumekko",
+    "s": 28.3,
+    "a": [
+     "kesämekko",
+     "kukkamekko",
+     "punainen mekko"
+    ]
+   },
+   {
+    "n": "kiiltävä puku",
+    "s": 27.5,
+    "a": [
+     "glitter",
+     "paljetit",
+     "glitterpuku",
+     "kultapuku"
+    ]
+   },
+   {
+    "n": "pukuhousut",
+    "s": 27.3,
+    "a": [
+     "suorat housut"
+    ]
+   },
+   {
+    "n": "kissankorvat",
+    "s": 26.3,
+    "a": [
+     "pupunkorvat"
+    ]
+   },
+   {
+    "n": "solki",
+    "s": 26.1
+   },
+   {
+    "n": "rintaliivit",
+    "s": 25.4
+   },
+   {
+    "n": "silkkipaita",
+    "s": 25.0
+   },
+   {
+    "n": "sulkapuku",
+    "s": 24.0,
+    "a": [
+     "höyhenpuku",
+     "sulkamekko"
+    ]
+   },
+   {
+    "n": "nahkahousut",
+    "s": 23.8
+   },
+   {
+    "n": "kultainen mekko",
+    "s": 23.4,
+    "a": [
+     "lihamekko"
+    ]
+   },
+   {
+    "n": "kiltti",
+    "s": 23.1,
+    "a": [
+     "skottihame",
+     "kilt"
+    ]
+   },
+   {
+    "n": "läpinäkyvä mekko",
+    "s": 22.9,
+    "a": [
+     "läpinäkyvä paita"
+    ]
+   },
+   {
+    "n": "lakki",
+    "s": 22.6,
+    "a": [
+     "kapteeninlakki",
+     "koppalakki"
+    ]
+   }
+  ],
+  "r8-sana-hiustyyli": [
+   {
+    "n": "valkoinen",
+    "s": 76.9,
+    "a": [
+     "valkonen",
+     "valkoinen tukka"
+    ]
+   },
+   {
+    "n": "sileä",
+    "s": 71.4,
+    "a": [
+     "kiiltävä"
+    ]
+   },
+   {
+    "n": "fleda",
+    "s": 65.2,
+    "a": [
+     "fledat",
+     "hevitukka",
+     "hevarin tukka",
+     "heavytukka"
+    ]
+   },
+   {
+    "n": "rasvainen",
+    "s": 61.2,
+    "a": [
+     "rasvalettitukka",
+     "likainen"
+    ]
+   },
+   {
+    "n": "kaksivärinen",
+    "s": 50.8,
+    "a": [
+     "kaksiväriset hiukset",
+     "kaksväriset",
+     "kolmivärinen"
+    ]
+   },
+   {
+    "n": "neon",
+    "s": 49.2,
+    "a": [
+     "neonvihreä",
+     "neonpinkki"
+    ]
+   },
+   {
+    "n": "vaaleansininen",
+    "s": 48.4,
+    "a": [
+     "tummansininen",
+     "babyblue"
+    ]
+   },
+   {
+    "n": "tummanpunainen",
+    "s": 46.9,
+    "a": [
+     "viininpunainen",
+     "punaruskea",
+     "mahonki"
+    ]
+   },
+   {
+    "n": "hunaja",
+    "s": 45.5,
+    "a": [
+     "hiekka",
+     "beige",
+     "kermavaalea",
+     "kinuski"
+    ]
+   },
+   {
+    "n": "juurikasvu",
+    "s": 44.8,
+    "a": [
+     "tyvikasvu"
+    ]
+   },
+   {
+    "n": "värjätyt hiukset",
+    "s": 43.5,
+    "a": [
+     "värjätty",
+     "värjätty tukka"
+    ]
+   },
+   {
+    "n": "luonnonkiharat",
+    "s": 42.3,
+    "a": [
+     "luonnontukka",
+     "oma väri",
+     "luonnolliset",
+     "luonnollinen"
+    ]
+   },
+   {
+    "n": "sotkunuttura",
+    "s": 41.7,
+    "a": [
+     "messy bun"
+    ]
+   },
+   {
+    "n": "donitsinuttura",
+    "s": 40.5,
+    "a": [
+     "ballerinanuttura",
+     "balettinuttura"
+    ]
+   },
+   {
+    "n": "puoliponnari",
+    "s": 39.0,
+    "a": [
+     "puolinuttura",
+     "half up"
+    ]
+   },
+   {
+    "n": "banaanikampaus",
+    "s": 38.0,
+    "a": [
+     "banaaninuttura",
+     "ranskalainen nuttura"
+    ]
+   },
+   {
+    "n": "helmet",
+    "s": 37.0,
+    "a": [
+     "hiuskorut",
+     "kukka hiuksissa",
+     "kukkaseppele"
+    ]
+   },
+   {
+    "n": "porrastettu",
+    "s": 34.9,
+    "a": [
+     "porrastettu tukka",
+     "kerroksittainen"
+    ]
+   },
+   {
+    "n": "a-linja",
+    "s": 34.1,
+    "a": [
+     "a-linjainen"
+    ]
+   },
+   {
+    "n": "epäsymmetrinen",
+    "s": 33.7,
+    "a": [
+     "vino",
+     "vino otsis",
+     "vinot otsahiukset"
+    ]
+   },
+   {
+    "n": "suoristettu",
+    "s": 33.0,
+    "a": [
+     "suoristetut hiukset"
+    ]
+   },
+   {
+    "n": "korkkiruuvikiharat",
+    "s": 31.9,
+    "a": [
+     "korkkiruuvit"
+    ]
+   },
+   {
+    "n": "ankanpylly",
+    "s": 31.2,
+    "a": [
+     "ankkatukka",
+     "teddy-tukka",
+     "rokkitukka",
+     "jellonatukka"
+    ]
+   },
+   {
+    "n": "hanekeesi",
+    "s": 30.6,
+    "a": [
+     "hahnenkamm",
+     "intiaanikeesi"
+    ]
+   },
+   {
+    "n": "dreadit",
+    "s": 30.3,
+    "a": [
+     "dreadlocks",
+     "dreadlockit",
+     "rastaletit"
+    ]
+   },
+   {
+    "n": "jonne-tukka",
+    "s": 29.7,
+    "a": [
+     "broccoli",
+     "parsakaali",
+     "parsakaalitukka"
+    ]
+   },
+   {
+    "n": "musta-punainen",
+    "s": 29.1
+   },
+   {
+    "n": "hennanpunainen",
+    "s": 28.8
+   },
+   {
+    "n": "tupee",
+    "s": 28.3
+   },
+   {
+    "n": "ylöskammattu",
+    "s": 27.8,
+    "a": [
+     "ylös nostettu",
+     "nostettu",
+     "kampaus ylhäällä",
+     "kiinni"
+    ]
+   },
+   {
+    "n": "auki",
+    "s": 27.5,
+    "a": [
+     "avoinna",
+     "hiukset auki",
+     "vapaat hiukset"
+    ]
+   },
+   {
+    "n": "föönattu",
+    "s": 27.0,
+    "a": [
+     "föönaus"
+    ]
+   },
+   {
+    "n": "märkä",
+    "s": 26.5,
+    "a": [
+     "märät hiukset"
+    ]
+   }
+  ],
+  "r8-sana-ihmisaani": [
+   {
+    "n": "paukku",
+    "s": 71.4,
+    "a": [
+     "paukut",
+     "tuhnu",
+     "pierasu",
+     "kakkapieru",
+     "paska"
+    ]
+   },
+   {
+    "n": "huulten päristys",
+    "s": 58.8,
+    "a": [
+     "huulien päristys",
+     "pörinä"
+    ]
+   },
+   {
+    "n": "rummutus",
+    "s": 56.6,
+    "a": [
+     "rintaan hakkaaminen",
+     "pöydän rummutus"
+    ]
+   },
+   {
+    "n": "nuuhkaisu",
+    "s": 55.6,
+    "a": [
+     "haistelu"
+    ]
+   },
+   {
+    "n": "röhkäisy",
+    "s": 51.7,
+    "a": [
+     "röhkiminen",
+     "possun ääni"
+    ]
+   },
+   {
+    "n": "käheä ääni",
+    "s": 49.2,
+    "a": [
+     "ääni"
+    ]
+   },
+   {
+    "n": "nyyhkytys",
+    "s": 47.6,
+    "a": [
+     "ulina",
+     "ruikutus"
+    ]
+   },
+   {
+    "n": "hönkäisy",
+    "s": 44.1,
+    "a": [
+     "henkäys"
+    ]
+   },
+   {
+    "n": "hinkkaus",
+    "s": 41.1,
+    "a": [
+     "hankaus",
+     "käsien hankaus",
+     "sihinä",
+     "sihahdus"
+    ]
+   },
+   {
+    "n": "lörpöttely",
+    "s": 40.5,
+    "a": [
+     "höpötys",
+     "jutteleminen",
+     "jutustelu",
+     "juttelu",
+     "löpinä"
+    ]
+   },
+   {
+    "n": "matkiminen",
+    "s": 38.5,
+    "a": [
+     "imitointi"
+    ]
+   },
+   {
+    "n": "ooppera",
+    "s": 38.0,
+    "a": [
+     "oopperalaulu",
+     "falsetti",
+     "aaria",
+     "kuorolaulu"
+    ]
+   },
+   {
+    "n": "tuutulaulu",
+    "s": 37.0,
+    "a": [
+     "loilotus",
+     "rallattelu",
+     "lallattelu"
+    ]
+   },
+   {
+    "n": "pohkeiden läpsytys",
+    "s": 36.1,
+    "a": [
+     "reisien läpsytys"
+    ]
+   },
+   {
+    "n": "pyllyn läpsäytys",
+    "s": 35.7,
+    "a": [
+     "läpsäytys pepulle"
+    ]
+   },
+   {
+    "n": "hampaiden harjaus",
+    "s": 34.9
+   },
+   {
+    "n": "juominen",
+    "s": 33.7,
+    "a": [
+     "kulauttaminen",
+     "hörppiminen",
+     "ryystäys",
+     "lurina"
+    ]
+   },
+   {
+    "n": "seksi",
+    "s": 33.0,
+    "a": [
+     "orgasmi",
+     "vaikerointi"
+    ]
+   },
+   {
+    "n": "kurkun selvitys",
+    "s": 32.3,
+    "a": [
+     "kröhinä",
+     "rykäisy",
+     "kurkun karistus",
+     "kurkun karautus"
+    ]
+   },
+   {
+    "n": "mmm",
+    "s": 31.9,
+    "a": [
+     "hmm",
+     "öö",
+     "äh",
+     "ai",
+     "auts"
+    ]
+   },
+   {
+    "n": "korvan naksahdus",
+    "s": 31.2,
+    "a": [
+     "korvien lukkiutuminen"
+    ]
+   },
+   {
+    "n": "hyrinä",
+    "s": 30.6,
+    "a": [
+     "surina",
+     "murahdus"
+    ]
+   },
+   {
+    "n": "kitinä",
+    "s": 30.3,
+    "a": [
+     "kitisemistä",
+     "marina"
+    ]
+   },
+   {
+    "n": "autoäänet",
+    "s": 29.7,
+    "a": [
+     "moottorin ääni",
+     "moottoriääni",
+     "prätkän ääni"
+    ]
+   },
+   {
+    "n": "aplodit",
+    "s": 28.8
+   },
+   {
+    "n": "mäiske",
+    "s": 27.8,
+    "a": [
+     "läiske",
+     "turpaan lyöminen"
+    ]
+   }
+  ],
+  "r8-sana-stadion": [
+   {
+    "n": "poika saunoo",
+    "s": 71.4,
+    "a": [
+     "taivas on sininen ja valkoinen",
+     "ihanaa leijonat"
+    ]
+   },
+   {
+    "n": "ice hockey",
+    "s": 69.8,
+    "a": [
+     "hockey",
+     "kaukalon musiikki"
+    ]
+   },
+   {
+    "n": "freed from desire",
+    "s": 66.7,
+    "a": [
+     "gimme gimme",
+     "sweet caroline",
+     "wavin flag",
+     "the final countdown",
+     "final countdown",
+     "we are the champions",
+     "eye of the tiger",
+     "thunderstruck",
+     "jump",
+     "hells bells",
+     "chelsea dagger",
+     "song 2",
+     "you'll never walk alone",
+     "macarena"
+    ]
+   },
+   {
+    "n": "finlandia",
+    "s": 65.2,
+    "a": [
+     "suomi-laulu"
+    ]
+   },
+   {
+    "n": "juokseminen",
+    "s": 60.0
+   },
+   {
+    "n": "mailojen hakkaaminen jäähän",
+    "s": 56.6
+   },
+   {
+    "n": "pasuuna",
+    "s": 55.6,
+    "a": [
+     "trumpetti",
+     "vaskitorvi",
+     "torvisoittokunta",
+     "orkesteri",
+     "puhallinorkesteri"
+    ]
+   },
+   {
+    "n": "taputusrytmi",
+    "s": 53.6,
+    "a": [
+     "kolme taputusta"
+    ]
+   },
+   {
+    "n": "läpsyt",
+    "s": 51.7,
+    "a": [
+     "taputusputket",
+     "taputuspatukat",
+     "kannustuspatukat"
+    ]
+   },
+   {
+    "n": "erätauko",
+    "s": 50.8,
+    "a": [
+     "erätaukomusiikki"
+    ]
+   },
+   {
+    "n": "makkaran myynti",
+    "s": 48.4,
+    "a": [
+     "makkaraa",
+     "kaljaa",
+     "olutmyyjä"
+    ]
+   },
+   {
+    "n": "röyhtäys",
+    "s": 43.5,
+    "a": [
+     "pieru",
+     "haukotus"
+    ]
+   },
+   {
+    "n": "ovien pauke",
+    "s": 42.9
+   },
+   {
+    "n": "suudelma",
+    "s": 39.0,
+    "a": [
+     "kiss cam",
+     "pusukamera"
+    ]
+   },
+   {
+    "n": "hyvä pojat",
+    "s": 38.5,
+    "a": [
+     "hyvä tytöt",
+     "hyvä",
+     "hyvä hyvä",
+     "hyvä me"
+    ]
+   },
+   {
+    "n": "hifk",
+    "s": 37.5,
+    "a": [
+     "hjk",
+     "tappara",
+     "ilves",
+     "kärpät",
+     "jokerit"
+    ]
+   },
+   {
+    "n": "heja sverige",
+    "s": 37.0
+   },
+   {
+    "n": "voittohuuto",
+    "s": 36.1,
+    "a": [
+     "juhlinta",
+     "tuuletushuuto",
+     "jee",
+     "jes"
+    ]
+   },
+   {
+    "n": "pettymys",
+    "s": 35.3,
+    "a": [
+     "voi ei",
+     "ooh",
+     "huokaisu"
+    ]
+   },
+   {
+    "n": "koripallon pomppu",
+    "s": 34.1,
+    "a": [
+     "lenkkarien vinkuna"
+    ]
+   },
+   {
+    "n": "lähtölaskenta",
+    "s": 33.7,
+    "a": [
+     "laskenta"
+    ]
+   },
+   {
+    "n": "kolahdus",
+    "s": 33.0,
+    "a": [
+     "kolina",
+     "pamahdus",
+     "kopsahdus"
+    ]
+   },
+   {
+    "n": "hockey night",
+    "s": 32.3,
+    "a": [
+     "hockey night in finland"
+    ]
+   },
+   {
+    "n": "huutosakki",
+    "s": 31.9,
+    "a": [
+     "ultrat",
+     "kannattajat",
+     "kannattajien laulu"
+    ]
+   },
+   {
+    "n": "koripallo",
+    "s": 31.2,
+    "a": [
+     "donkkaus"
+    ]
+   },
+   {
+    "n": "ryminä",
+    "s": 30.9,
+    "a": [
+     "rytinä"
+    ]
+   },
+   {
+    "n": "syöminen",
+    "s": 30.3,
+    "a": [
+     "makkaran syöminen"
+    ]
+   }
+  ],
+  "r8-sana-kaupunkiaani": [
+   {
+    "n": "kiljunta",
+    "s": 78.9,
+    "a": [
+     "kirkuminen",
+     "kirkaisu"
+    ]
+   },
+   {
+    "n": "riita",
+    "s": 75.0,
+    "a": [
+     "riitely",
+     "tappelu"
+    ]
+   },
+   {
+    "n": "kiroilu",
+    "s": 71.4,
+    "a": [
+     "kirosana",
+     "huorittelu",
+     "solvaaminen",
+     "vittu"
+    ]
+   },
+   {
+    "n": "juoksu",
+    "s": 68.2,
+    "a": [
+     "juokseminen"
+    ]
+   },
+   {
+    "n": "remontti",
+    "s": 63.8
+   },
+   {
+    "n": "traktori",
+    "s": 61.2,
+    "a": [
+     "rekan ääni"
+    ]
+   },
+   {
+    "n": "taksi",
+    "s": 60.0
+   },
+   {
+    "n": "bändi",
+    "s": 55.6
+   },
+   {
+    "n": "mainoslaulu",
+    "s": 54.5,
+    "a": [
+     "kuuluttaja"
+    ]
+   },
+   {
+    "n": "pieru",
+    "s": 50.0,
+    "a": [
+     "röyhtäys",
+     "sylkeminen",
+     "oksentaminen"
+    ]
+   },
+   {
+    "n": "tölkin kolina",
+    "s": 46.9,
+    "a": [
+     "tölkin potkiminen"
+    ]
+   },
+   {
+    "n": "laukaus",
+    "s": 45.5,
+    "a": [
+     "ampuminen",
+     "ammuskelu",
+     "pamahdus",
+     "räjähdys",
+     "pamaus",
+     "paukahdus"
+    ]
+   },
+   {
+    "n": "kerjäläinen",
+    "s": 43.5,
+    "a": [
+     "feissari",
+     "ruusunmyyjä"
+    ]
+   },
+   {
+    "n": "mummon juttelu",
+    "s": 42.3,
+    "a": [
+     "juoru"
+    ]
+   },
+   {
+    "n": "viestiääni",
+    "s": 41.7,
+    "a": [
+     "ilmoitusääni"
+    ]
+   },
+   {
+    "n": "aplodit",
+    "s": 40.5,
+    "a": [
+     "taputus"
+    ]
+   },
+   {
+    "n": "lumen narskunta",
+    "s": 39.5,
+    "a": [
+     "narskunta",
+     "loskan loiske",
+     "lumen auraus"
+    ]
+   },
+   {
+    "n": "purkutyömaa",
+    "s": 38.0,
+    "a": [
+     "asfalttikone",
+     "asfaltointi",
+     "jyrä",
+     "betonimylly"
+    ]
+   },
+   {
+    "n": "generaattori",
+    "s": 36.6
+   },
+   {
+    "n": "jalkapallofanit",
+    "s": 33.7,
+    "a": [
+     "kannatuslaulu",
+     "jalkapallo"
+    ]
+   },
+   {
+    "n": "skootteri",
+    "s": 33.0,
+    "a": [
+     "vespa",
+     "sähköpyörä"
+    ]
+   },
+   {
+    "n": "ruohonleikkaus",
+    "s": 32.3
+   },
+   {
+    "n": "kärpänen",
+    "s": 31.9,
+    "a": [
+     "ampiainen",
+     "ampiaisen surina"
+    ]
+   },
+   {
+    "n": "bussin ovet",
+    "s": 31.2,
+    "a": [
+     "bussin sihahdus",
+     "ovien sihahdus",
+     "bussin piippaus"
+    ]
+   },
+   {
+    "n": "saarnaaja",
+    "s": 30.6,
+    "a": [
+     "uskovaiset",
+     "jeesuslaulu"
+    ]
+   },
+   {
+    "n": "torvisoitto",
+    "s": 30.3,
+    "a": [
+     "torvisoittokunta",
+     "paraati",
+     "marssi"
+    ]
+   },
+   {
+    "n": "pommi",
+    "s": 29.7
+   },
+   {
+    "n": "lukko",
+    "s": 29.1,
+    "a": [
+     "avaimien kilinä",
+     "kilinä"
+    ]
+   },
+   {
+    "n": "vihainen kuski",
+    "s": 28.8
+   },
+   {
+    "n": "soitto",
+    "s": 27.8
+   },
+   {
+    "n": "joululaulut",
+    "s": 27.5
+   },
+   {
+    "n": "drone",
+    "s": 27.0
+   },
+   {
+    "n": "turisti",
+    "s": 26.5,
+    "a": [
+     "turistit"
+    ]
+   }
+  ],
+  "r8-sana-tanssiliike": [
+   {
+    "n": "hiphop",
+    "s": 73.2,
+    "a": [
+     "hip hop",
+     "breakdance",
+     "break",
+     "katutanssi",
+     "breikki",
+     "breikkaus",
+     "breikkitanssi"
+    ]
+   },
+   {
+    "n": "baletti",
+    "s": 69.8,
+    "a": [
+     "ballet"
+    ]
+   },
+   {
+    "n": "bugg",
+    "s": 66.7,
+    "a": [
+     "jive",
+     "lindy hop",
+     "swing",
+     "boogie woogie"
+    ]
+   },
+   {
+    "n": "rumba",
+    "s": 63.8,
+    "a": [
+     "paso doble",
+     "quickstep",
+     "foxtrot",
+     "hidas valssi",
+     "wieninvalssi",
+     "bachata",
+     "zouk",
+     "merengue",
+     "kizomba",
+     "flamenco",
+     "argentiinalainen tango",
+     "mambo",
+     "bossanova"
+    ]
+   },
+   {
+    "n": "masurkka",
+    "s": 61.2,
+    "a": [
+     "sottiisi",
+     "purpuri",
+     "katrilli",
+     "tanhu",
+     "tikkuristi",
+     "polska"
+    ]
+   },
+   {
+    "n": "tikutanssi",
+    "s": 58.8,
+    "a": [
+     "k-pop-tanssi"
+    ]
+   },
+   {
+    "n": "voguettaminen",
+    "s": 56.6,
+    "a": [
+     "vogue",
+     "vogueing"
+    ]
+   },
+   {
+    "n": "peppu",
+    "s": 52.6,
+    "a": [
+     "pepun heilutus",
+     "pepun pyöritys",
+     "perseen heilutus",
+     "lanteiden pyöritys",
+     "lanteiden heilutus",
+     "lantionpyöritys",
+     "vatsatanssi",
+     "pyllyn heilutus",
+     "perseen pyöritys",
+     "pyllyn pyöritys",
+     "pyllyn heiluttaminen"
+    ]
+   },
+   {
+    "n": "pyllistys",
+    "s": 50.8,
+    "a": [
+     "kyykkäys",
+     "kyykkyhyppy"
+    ]
+   },
+   {
+    "n": "peukalot ylös",
+    "s": 49.2,
+    "a": [
+     "osoittaminen",
+     "john travolta",
+     "saturday night fever",
+     "discosormi",
+     "sormi ylös",
+     "osoitus kattoon"
+    ]
+   },
+   {
+    "n": "ilmasuudelma",
+    "s": 47.6,
+    "a": [
+     "vilkutus"
+    ]
+   },
+   {
+    "n": "hyppely",
+    "s": 46.2,
+    "a": [
+     "pomppiminen",
+     "tasajalkahyppy",
+     "tasahyppy",
+     "pomppu"
+    ]
+   },
+   {
+    "n": "silta",
+    "s": 43.5,
+    "a": [
+     "niskaseisonta",
+     "päälläseisonta",
+     "hartiaseisonta"
+    ]
+   },
+   {
+    "n": "polvillaan",
+    "s": 41.1,
+    "a": [
+     "polvien koukistus"
+    ]
+   },
+   {
+    "n": "pään pyöritys",
+    "s": 40.0,
+    "a": [
+     "pään nyökytys",
+     "nyökkääminen"
+    ]
+   },
+   {
+    "n": "default dance",
+    "s": 38.0,
+    "a": [
+     "fortnite",
+     "fortnite-tanssi",
+     "orange justice",
+     "take the l"
+    ]
+   },
+   {
+    "n": "savage",
+    "s": 37.0,
+    "a": [
+     "say so",
+     "tiktok-tanssi",
+     "tiktok",
+     "apt"
+    ]
+   },
+   {
+    "n": "ymca",
+    "s": 36.1
+   },
+   {
+    "n": "lambada",
+    "s": 35.3,
+    "a": [
+     "limbo"
+    ]
+   },
+   {
+    "n": "hoki poki",
+    "s": 34.5,
+    "a": [
+     "hoky poky",
+     "hokey pokey",
+     "boogie"
+    ]
+   },
+   {
+    "n": "kaksi askelta vasemmalle",
+    "s": 33.7,
+    "a": [
+     "step touch",
+     "two step",
+     "askel viereen"
+    ]
+   },
+   {
+    "n": "ristiin",
+    "s": 33.0,
+    "a": [
+     "x-askel",
+     "v-askel",
+     "mambo-askel",
+     "jazz square"
+    ]
+   },
+   {
+    "n": "kolmiaskel",
+    "s": 31.6
+   },
+   {
+    "n": "ripaska",
+    "s": 30.9,
+    "a": [
+     "ripaska-askel",
+     "kasakkatanssi",
+     "kasatsok",
+     "prisjadka"
+    ]
+   },
+   {
+    "n": "cha cha slide",
+    "s": 30.3,
+    "a": [
+     "electric slide",
+     "cupid shuffle",
+     "cotton eye joe",
+     "cotton eyed joe"
+    ]
+   },
+   {
+    "n": "line dance",
+    "s": 29.7,
+    "a": [
+     "rivitanssi"
+    ]
+   },
+   {
+    "n": "soulja boy",
+    "s": 29.1,
+    "a": [
+     "crank that",
+     "dougie",
+     "carlton",
+     "carlton dance",
+     "sprinkler"
+    ]
+   },
+   {
+    "n": "venytys",
+    "s": 27.5
+   },
+   {
+    "n": "pas de chat",
+    "s": 27.0,
+    "a": [
+     "sissonne",
+     "glissade",
+     "pirouette",
+     "tour en l'air"
+    ]
+   },
+   {
+    "n": "halaus",
+    "s": 26.1,
+    "a": [
+     "hidas",
+     "hitaat",
+     "hidas tanssi",
+     "hitaiden tanssiminen"
+    ]
+   },
+   {
+    "n": "pyöritä paria",
+    "s": 25.6,
+    "a": [
+     "parin pyöräytys",
+     "parin pyöritys",
+     "kierrätys"
+    ]
+   },
+   {
+    "n": "kävely",
+    "s": 25.2,
+    "a": [
+     "tangokävely",
+     "kävelyaskel"
+    ]
+   },
+   {
+    "n": "takapotku",
+    "s": 24.8
+   },
+   {
+    "n": "death drop",
+    "s": 24.4,
+    "a": [
+     "split"
+    ]
+   },
+   {
+    "n": "hiusten heitto",
+    "s": 24.0,
+    "a": [
+     "tukan heitto",
+     "hairflip",
+     "hair flip"
+    ]
+   },
+   {
+    "n": "zumba",
+    "s": 23.6
+   },
+   {
+    "n": "thriller",
+    "s": 23.3,
+    "a": [
+     "zombie",
+     "zombikävely"
+    ]
+   },
+   {
+    "n": "jerusalema",
+    "s": 22.9
+   },
+   {
+    "n": "ketsuppi",
+    "s": 22.6,
+    "a": [
+     "las ketchup",
+     "ketchup"
+    ]
+   },
+   {
+    "n": "käärijän tanssi",
+    "s": 22.2,
+    "a": [
+     "cha cha cha -tanssi",
+     "ketjutanssi käärijä"
+    ]
+   },
+   {
+    "n": "six seven",
+    "s": 21.9,
+    "a": [
+     "67",
+     "6 7"
+    ]
+   },
+   {
+    "n": "grand plié",
+    "s": 21.6
+   },
+   {
+    "n": "kaatuminen",
+    "s": 21.3
+   },
+   {
+    "n": "ilmarummut",
+    "s": 21.0
+   },
+   {
+    "n": "varvasaskel",
+    "s": 20.7,
+    "a": [
+     "varpaankärki"
+    ]
+   },
+   {
+    "n": "aerobic",
+    "s": 20.4,
+    "a": [
+     "jumppa",
+     "jumppaliike"
+    ]
+   },
+   {
+    "n": "coffee grinder",
+    "s": 20.1
+   }
+  ],
+  "r8-sana-tanssipaikka": [
+   {
+    "n": "eteinen",
+    "s": 66.7,
+    "a": [
+     "lattia",
+     "matto",
+     "käytävä",
+     "huone"
+    ]
+   },
+   {
+    "n": "kaupunki",
+    "s": 65.2,
+    "a": [
+     "keskusta",
+     "ostari",
+     "citymarket",
+     "prisma"
+    ]
+   },
+   {
+    "n": "sairaala",
+    "s": 58.8,
+    "a": [
+     "vankila",
+     "mielisairaala"
+    ]
+   },
+   {
+    "n": "lumi",
+    "s": 54.5,
+    "a": [
+     "lumihanki"
+    ]
+   },
+   {
+    "n": "pavi",
+    "s": 52.6,
+    "a": [
+     "paviljonki",
+     "tanssipavi"
+    ]
+   },
+   {
+    "n": "casino",
+    "s": 50.0,
+    "a": [
+     "kasino"
+    ]
+   },
+   {
+    "n": "kallio",
+    "s": 43.5
+   },
+   {
+    "n": "saari",
+    "s": 42.9
+   },
+   {
+    "n": "suomi",
+    "s": 41.7
+   },
+   {
+    "n": "tulen ympärillä",
+    "s": 39.0,
+    "a": [
+     "nuotio",
+     "kokko",
+     "leirinuotio"
+    ]
+   },
+   {
+    "n": "juhannussalko",
+    "s": 38.0,
+    "a": [
+     "juhannussalon ympärillä"
+    ]
+   },
+   {
+    "n": "joulukuusen ympärillä",
+    "s": 37.0
+   },
+   {
+    "n": "tähtien alla",
+    "s": 36.6,
+    "a": [
+     "taivasalla",
+     "ulkona",
+     "ulkoilma",
+     "ulko"
+    ]
+   },
+   {
+    "n": "bussiasema",
+    "s": 34.9
+   },
+   {
+    "n": "piknik",
+    "s": 34.5,
+    "a": [
+     "puistokonsertti"
+    ]
+   },
+   {
+    "n": "laskettelukeskus",
+    "s": 33.0
+   },
+   {
+    "n": "vappumarssi",
+    "s": 32.3,
+    "a": [
+     "kulkue",
+     "paraati",
+     "pride"
+    ]
+   },
+   {
+    "n": "opiskelijatalo",
+    "s": 31.9,
+    "a": [
+     "kämppä",
+     "asuntola",
+     "soluasunto"
+    ]
+   },
+   {
+    "n": "seikkailupuisto",
+    "s": 31.2
+   },
+   {
+    "n": "kesäteatteri",
+    "s": 30.6
+   },
+   {
+    "n": "monitoimitalo",
+    "s": 30.3,
+    "a": [
+     "kulttuuritalo",
+     "konserttitalo",
+     "musiikkitalo"
+    ]
+   },
+   {
+    "n": "tanssifestivaali",
+    "s": 29.7,
+    "a": [
+     "kaustinen"
+    ]
+   },
+   {
+    "n": "telttatanssit",
+    "s": 28.6,
+    "a": [
+     "teltta",
+     "juhlateltta"
+    ]
+   },
+   {
+    "n": "ulkomailla",
+    "s": 27.8,
+    "a": [
+     "kreeta",
+     "kanariansaaret",
+     "mallorca",
+     "espanja",
+     "ibiza",
+     "kuuba",
+     "brasilia",
+     "argentiina"
+    ]
+   },
+   {
+    "n": "klubi",
+    "s": 27.3
+   },
+   {
+    "n": "laituri",
+    "s": 26.1
+   }
+  ],
+  "r8-sana-musiikkinappi": [
+   {
+    "n": "äänet hiljemmalle",
+    "s": 142.9,
+    "a": [
+     "ääni hiljemmalle",
+     "ääni miinus",
+     "volume down",
+     "hiljemmalle",
+     "hiljempaa",
+     "hiljaisempi",
+     "vähemmän ääntä"
+    ]
+   },
+   {
+    "n": "ylös",
+    "s": 69.8,
+    "a": [
+     "alas",
+     "nuolinäppäin",
+     "nuoli ylös",
+     "nuoli alas",
+     "nuoli"
+    ]
+   },
+   {
+    "n": "oikealle",
+    "s": 66.7,
+    "a": [
+     "vasemmalle"
+    ]
+   },
+   {
+    "n": "koti",
+    "s": 62.5,
+    "a": [
+     "kotinäppäin",
+     "home"
+    ]
+   },
+   {
+    "n": "asetukset",
+    "s": 60.0,
+    "a": [
+     "settings",
+     "hammasratas"
+    ]
+   },
+   {
+    "n": "soittolista",
+    "s": 58.8,
+    "a": [
+     "lisää soittolistaan",
+     "playlist"
+    ]
+   },
+   {
+    "n": "lataa",
+    "s": 56.6,
+    "a": [
+     "latausnappi",
+     "download"
+    ]
+   },
+   {
+    "n": "sävelkorkeus",
+    "s": 50.0,
+    "a": [
+     "autotune",
+     "auto-tune"
+    ]
+   },
+   {
+    "n": "demo",
+    "s": 47.6,
+    "a": [
+     "demonappi",
+     "demo-nappi"
+    ]
+   },
+   {
+    "n": "koskettimet",
+    "s": 45.5,
+    "a": [
+     "kosketin",
+     "pianon kosketin",
+     "sointu",
+     "sävel"
+    ]
+   },
+   {
+    "n": "sample",
+    "s": 43.5,
+    "a": [
+     "sampler",
+     "samplenappi",
+     "pad",
+     "padit"
+    ]
+   },
+   {
+    "n": "kytkin",
+    "s": 42.3,
+    "a": [
+     "vipu",
+     "vipukytkin",
+     "säätönuppi",
+     "nuppi",
+     "rulla",
+     "jog",
+     "jog wheel",
+     "säätö",
+     "säädin"
+    ]
+   },
+   {
+    "n": "levylautanen",
+    "s": 41.1
+   },
+   {
+    "n": "levyn vaihto",
+    "s": 40.5,
+    "a": [
+     "levy ulos",
+     "disc",
+     "disc change",
+     "disc skip"
+    ]
+   },
+   {
+    "n": "kasettiluukku",
+    "s": 38.5
+   },
+   {
+    "n": "tehostus",
+    "s": 38.0,
+    "a": [
+     "expander",
+     "limitteri"
+    ]
+   },
+   {
+    "n": "mode",
+    "s": 36.1,
+    "a": [
+     "tila",
+     "esiasetus"
+    ]
+   },
+   {
+    "n": "soolonappi",
+    "s": 35.7,
+    "a": [
+     "solo-nappi",
+     "mute-nappi"
+    ]
+   },
+   {
+    "n": "siri",
+    "s": 34.9,
+    "a": [
+     "ääniohjaus",
+     "mikrofonin painike"
+    ]
+   },
+   {
+    "n": "save",
+    "s": 33.7,
+    "a": [
+     "tallenna",
+     "store"
+    ]
+   },
+   {
+    "n": "info",
+    "s": 33.0,
+    "a": [
+     "display",
+     "näyttö"
+    ]
+   },
+   {
+    "n": "vastaa puheluun",
+    "s": 31.9
+   },
+   {
+    "n": "vihreä nappi",
+    "s": 31.2
+   },
+   {
+    "n": "kolmio",
+    "s": 30.9,
+    "a": [
+     "neliö",
+     "kaksi viivaa"
+    ]
+   },
+   {
+    "n": "tap",
+    "s": 29.7,
+    "a": [
+     "tap tempo"
+    ]
+   },
+   {
+    "n": "fade",
+    "s": 29.4,
+    "a": [
+     "fade in",
+     "häivytys"
+    ]
+   },
+   {
+    "n": "wifi",
+    "s": 28.8,
+    "a": [
+     "spotify",
+     "netflix"
+    ]
+   },
+   {
+    "n": "undo",
+    "s": 28.3,
+    "a": [
+     "kumoa"
+    ]
+   },
+   {
+    "n": "vaihe",
+    "s": 28.0,
+    "a": [
+     "phase"
+    ]
+   },
+   {
+    "n": "attack",
+    "s": 27.5,
+    "a": [
+     "release",
+     "decay"
+    ]
+   },
+   {
+    "n": "cutoff",
+    "s": 27.0,
+    "a": [
+     "resonanssi",
+     "filtteri",
+     "filter"
+    ]
+   },
+   {
+    "n": "lfo",
+    "s": 26.8,
+    "a": [
+     "oskillaattori"
+    ]
+   },
+   {
+    "n": "arpeggiator",
+    "s": 26.3,
+    "a": [
+     "arpeggio"
+    ]
+   },
+   {
+    "n": "split",
+    "s": 25.9,
+    "a": [
+     "layer"
+    ]
+   }
+  ],
+  "r8-sana-kulkuneuvo": [
+   {
+    "n": "Höyrylaiva",
+    "s": 62.5,
+    "a": [
+     "steamboat"
+    ]
+   },
+   {
+    "n": "Autolautta",
+    "s": 60.0,
+    "a": [
+     "lossi"
+    ]
+   },
+   {
+    "n": "Hevonen",
+    "s": 55.6,
+    "a": [
+     "hevosrattaat",
+     "ratsu"
+    ]
+   },
+   {
+    "n": "Pick-up",
+    "s": 47.6,
+    "a": [
+     "avolava",
+     "lava-auto"
+    ]
+   },
+   {
+    "n": "Ruotsinlaiva",
+    "s": 46.2,
+    "a": [
+     "ruotsinlautta"
+    ]
+   },
+   {
+    "n": "Höyryveturi",
+    "s": 44.8
+   },
+   {
+    "n": "Paloauto",
+    "s": 43.5,
+    "a": [
+     "firetruck"
+    ]
+   },
+   {
+    "n": "Avoauto",
+    "s": 42.3,
+    "a": [
+     "cabriolet"
+    ]
+   },
+   {
+    "n": "Pikajuna",
+    "s": 40.5,
+    "a": [
+     "express",
+     "yöjuna",
+     "night train",
+     "midnight train"
+    ]
+   },
+   {
+    "n": "Camaro",
+    "s": 38.5
+   },
+   {
+    "n": "Bentley",
+    "s": 36.6
+   },
+   {
+    "n": "Bugatti",
+    "s": 35.7
+   }
+  ],
+  "r8-sana-vaate": [
+   {
+    "n": "Timanttisormus",
+    "s": 71.4
+   },
+   {
+    "n": "Balettitossut",
+    "s": 60.0,
+    "a": [
+     "ballet shoes",
+     "punaiset tossut"
+    ]
+   },
+   {
+    "n": "Peruukki",
+    "s": 57.7
+   },
+   {
+    "n": "Toppi",
+    "s": 54.5,
+    "a": [
+     "top"
+    ]
+   },
+   {
+    "n": "Shortsit",
+    "s": 50.0,
+    "a": [
+     "shorts"
+    ]
+   },
+   {
+    "n": "Pikkumusta",
+    "s": 48.4,
+    "a": [
+     "little black dress"
+    ]
+   }
+  ],
+  "r8-sana-kasvi": [
+   {
+    "n": "Karpalo",
+    "s": 56.6,
+    "a": [
+     "cranberry"
+    ]
+   },
+   {
+    "n": "Tuomi",
+    "s": 50.8,
+    "a": [
+     "valkotuomi",
+     "tuomenkukka"
+    ]
+   },
+   {
+    "n": "Juhannusruusu",
+    "s": 49.2
+   },
+   {
+    "n": "Joulutähti",
+    "s": 47.6
+   },
+   {
+    "n": "Villiruusu",
+    "s": 42.3
+   },
+   {
+    "n": "Porkkana",
+    "s": 40.5
+   },
+   {
+    "n": "Niittykukka",
+    "s": 35.7
+   },
+   {
+    "n": "Marja",
+    "s": 30.6
+   }
+  ]
+ },
+ "alias": {
+  "r8-sana-orkesteri": {
+   "kapellimestari": [
+    "kapelimestari",
+    "kapu"
+   ],
+   "tahtipuikko": [
+    "tikku",
+    "kapellimestarin tikku",
+    "kapellimestarin puikko"
+   ],
+   "lautaset": [
+    "symbaali"
+   ],
+   "piano": [
+    "konserttiflyygeli"
+   ],
+   "taputtava yleisö": [
+    "suosionosoitukset"
+   ],
+   "kiiltävät kengät": [
+    "juhlakengät",
+    "korkokengät"
+   ],
+   "hopeahiuksinen pariskunta": [
+    "mummo",
+    "papat",
+    "vanhat ihmiset",
+    "vanhoja ihmisiä"
+   ],
+   "televisiokamera": [
+    "kameramies"
+   ],
+   "helmet": [
+    "kaulakoru",
+    "korvakorut"
+   ],
+   "lyömäsoittaja": [
+    "triangelisti",
+    "triangelin soittaja"
+   ],
+   "nukkuva ihminen": [
+    "joku nukkuu",
+    "torkkuja"
+   ],
+   "huilisti": [
+    "huilunsoittaja"
+   ],
+   "viulisti": [
+    "viulunsoittaja"
+   ],
+   "pianisti": [
+    "pianon soittaja"
+   ],
+   "haitari": [
+    "hanuri"
+   ]
+  },
+  "r8-sana-kirkko": {
+   "saarnastuoli": [
+    "saarnapönttö",
+    "pönttö"
+   ],
+   "kastemalja": [
+    "kasteallas"
+   ],
+   "ehtoollisleipä": [
+    "leipä",
+    "keksi"
+   ],
+   "ehtoollismalja": [
+    "viini"
+   ],
+   "papin kaapu": [
+    "papin puku"
+   ],
+   "kivi": [
+    "kivimuuri"
+   ],
+   "alttaritaulu": [
+    "freskot",
+    "fresko",
+    "kattomaalaus",
+    "seinämaalaus"
+   ],
+   "siniristilippu": [
+    "suomen lippu"
+   ],
+   "mummo": [
+    "papat"
+   ],
+   "ihmiset": [
+    "kuulijat",
+    "katsojat",
+    "katsojia",
+    "väki"
+   ],
+   "pappi": [
+    "rovasti",
+    "kappalainen"
+   ],
+   "adventtikynttilä": [
+    "kynttiläkruunu"
+   ],
+   "kukat": [
+    "kukkaseppele",
+    "seppele"
+   ],
+   "risti": [
+    "ristiinnaulittu",
+    "jeesus ristillä"
+   ],
+   "kaste": [
+    "vihkivesi",
+    "kastekoppa",
+    "kastejuhla",
+    "ristiäiset",
+    "kastemekko"
+   ],
+   "kirkonkellot": [
+    "seinäkello"
+   ],
+   "patsas": [
+    "pyhimyskuva"
+   ],
+   "urkuparvi": [
+    "parveke"
+   ],
+   "urkuri": [
+    "urkujen soittaja"
+   ],
+   "hääpari": [
+    "vihkipari",
+    "häät",
+    "avioliitto"
+   ],
+   "arkku": [
+    "hautajaiset",
+    "vainaja",
+    "ruumis",
+    "kuollut"
+   ],
+   "suntio": [
+    "lukkari"
+   ],
+   "kynttilä": [
+    "alttarikynttilä"
+   ],
+   "rippikoululaiset": [
+    "konfirmaatio"
+   ],
+   "hautaholvi": [
+    "hautakammio"
+   ]
+  },
+  "r8-sana-musiikkiluokka": {
+   "säveltäjien kuvat": [
+    "posteri",
+    "mozartin kuva"
+   ],
+   "kynä": [
+    "liitu"
+   ],
+   "vihko": [
+    "musiikinvihko",
+    "musavihko"
+   ],
+   "soitinkaappi": [
+    "kirjahylly",
+    "bändikaappi",
+    "soitinvarasto"
+   ],
+   "puhelin": [
+    "kännykkäparkki"
+   ],
+   "tabletti": [
+    "padi",
+    "chromebook"
+   ],
+   "kokeet": [
+    "musiikinkoe"
+   ],
+   "symbaalit": [
+    "crash",
+    "sormisymbaalit"
+   ],
+   "kaiutin": [
+    "keskusradio"
+   ],
+   "nokkahuilu": [
+    "poikkihuilu"
+   ],
+   "reput": [
+    "koululaukku"
+   ],
+   "opettaja": [
+    "musaope",
+    "musikanope"
+   ],
+   "taulu": [
+    "tussitaulu"
+   ],
+   "tietokone": [
+    "opettajan tietokone"
+   ],
+   "syntetisaattori": [
+    "kiipparit",
+    "kiippari"
+   ],
+   "cd-soitin": [
+    "äänentoisto",
+    "äänentoistolaitteet"
+   ],
+   "kitarateline": [
+    "kitarahylly",
+    "kitarat seinällä"
+   ]
+  },
+  "r8-sana-yokerho": {
+   "ihmiset": [
+    "tanssi",
+    "tanssiminen",
+    "tanssivat ihmiset",
+    "asiakas",
+    "bilettäjä",
+    "juhlijat",
+    "juhlija",
+    "nuoret",
+    "yöperhoset",
+    "tanssivia ihmisiä"
+   ],
+   "vessajono": [
+    "naistenhuone",
+    "naistenvessa",
+    "miestenvessa",
+    "pönttö"
+   ],
+   "vodka": [
+    "viski",
+    "tequila",
+    "rommi"
+   ],
+   "dj-pöytä": [
+    "vinyylisoitin",
+    "miksauspöytä"
+   ],
+   "valot": [
+    "valoshow",
+    "spottivalo",
+    "spotti"
+   ],
+   "juomat": [
+    "drinksut"
+   ],
+   "portsari": [
+    "järjestysmies",
+    "vartija",
+    "turvamies",
+    "turvamiehet"
+   ],
+   "strobovalo": [
+    "stroboskooppi"
+   ],
+   "jono": [
+    "lippujono"
+   ],
+   "narikka": [
+    "vaatesäilö"
+   ],
+   "baarimikko": [
+    "baarityöntekijä",
+    "baarityttö"
+   ],
+   "oksennus": [
+    "oksu",
+    "yrjö",
+    "ykä"
+   ],
+   "dj": [
+    "levynpyörittäjä",
+    "dee jii"
+   ]
+  },
+  "r8-sana-karaokebaari": {
+   "yleisö": [
+    "ihminen",
+    "asiakas"
+   ],
+   "juomat": [
+    "cocktail"
+   ],
+   "popcorn": [
+    "suolapähkinät"
+   ],
+   "viina": [
+    "kossu",
+    "jallu",
+    "viski",
+    "jägermeister",
+    "minttu"
+   ],
+   "olut": [
+    "kolpakko",
+    "oluthana",
+    "hana"
+   ],
+   "kaveriporukka": [
+    "firman pikkujoulut",
+    "pikkujoulut"
+   ],
+   "laulun sanat": [
+    "tekstit",
+    "teksti"
+   ],
+   "karaokeisäntä": [
+    "emäntä",
+    "karaoke-emäntä",
+    "vetäjä"
+   ],
+   "lava": [
+    "stage"
+   ],
+   "jono": [
+    "jonotus"
+   ],
+   "biljardipöytä": [
+    "bilis",
+    "pilis",
+    "biljardikeppi"
+   ],
+   "peliautomaatti": [
+    "kolikkopeli",
+    "slotti"
+   ],
+   "kaiutin": [
+    "äänentoisto"
+   ],
+   "baarimikko": [
+    "baarityöntekijä",
+    "baarityttö"
+   ]
+  },
+  "r8-sana-tanssitunti": {
+   "tanssisali": [
+    "tanssilattia",
+    "puulattia"
+   ],
+   "ryhmä": [
+    "tytöt",
+    "tyttö",
+    "aikuinen",
+    "eläkeläiset",
+    "vanhukset",
+    "ryhmätanssi",
+    "tanssiryhmä"
+   ],
+   "kaiutin": [
+    "cd-soitin",
+    "radio",
+    "musiikkisoitin"
+   ],
+   "trikoot": [
+    "legginsit",
+    "leggarit"
+   ],
+   "hame": [
+    "tanssimekko"
+   ],
+   "hikinauha": [
+    "letti",
+    "rusetti"
+   ],
+   "spagaatti": [
+    "venytys",
+    "venytykset"
+   ],
+   "hiphop": [
+    "katutanssi",
+    "break",
+    "street",
+    "showtanssi"
+   ],
+   "piano": [
+    "säestäjä"
+   ],
+   "reppu": [
+    "urheilukassi",
+    "jumppakassi"
+   ],
+   "balettipuku": [
+    "trikoopuku",
+    "body",
+    "leotardi"
+   ],
+   "collegehousut": [
+    "tuulihousut",
+    "urheiluhousut",
+    "treenihousut",
+    "joustavat housut"
+   ],
+   "lenkkarit": [
+    "jumppatossut"
+   ],
+   "opettaja": [
+    "valmentaja",
+    "tanssinohjaaja"
+   ],
+   "rakko": [
+    "mustelma",
+    "mustelmat"
+   ],
+   "pallo": [
+    "kuntopallo"
+   ],
+   "pukuhuone": [
+    "pukkari"
+   ],
+   "topit": [
+    "urheiluliivit",
+    "urheilutoppi",
+    "treenitoppi"
+   ],
+   "jumppamatto": [
+    "patja"
+   ],
+   "balettitossut": [
+    "balettikengät"
+   ]
+  },
+  "r8-sana-ooppera": {
+   "istuin": [
+    "penkkirivit",
+    "katsomo"
+   ],
+   "tanssija": [
+    "balleriina",
+    "miestanssija",
+    "miestanssijat",
+    "balettitanssijatar"
+   ],
+   "laulaja": [
+    "baritoni",
+    "basso"
+   ],
+   "yleisö": [
+    "ihminen"
+   ],
+   "puvut": [
+    "rusetti"
+   ],
+   "orkesteri": [
+    "soittaja"
+   ],
+   "balettitossut": [
+    "varpailla seisominen",
+    "varpailla tanssiminen"
+   ],
+   "väliaika": [
+    "kakkupala"
+   ],
+   "marmoriportaat": [
+    "rappuset"
+   ],
+   "korut": [
+    "timantit"
+   ],
+   "höyhenet": [
+    "sulka",
+    "sulkia"
+   ],
+   "haamu": [
+    "oopperan kummitus"
+   ],
+   "lapsitanssijat": [
+    "lapsi"
+   ],
+   "kukat": [
+    "ruusukimppu"
+   ],
+   "trikoot": [
+    "sukkikset",
+    "kalsarit"
+   ],
+   "juhlavaatteet": [
+    "hieno puku",
+    "turkki"
+   ],
+   "kapellimestari": [
+    "orkesterin johtaja",
+    "orkesterinjohtaja"
+   ],
+   "esirippu": [
+    "puna verho"
+   ]
+  },
+  "r8-sana-soitinkauppa": {
+   "dj-laite": [
+    "vinyylisoitin"
+   ],
+   "nuotit": [
+    "nuottipaperi",
+    "kirja"
+   ],
+   "kitaralaukku": [
+    "soittimen kotelo",
+    "viulukotelo",
+    "pussi"
+   ],
+   "t-paita": [
+    "bändipaita"
+   ],
+   "lautanen": [
+    "hi-hat"
+   ],
+   "syntetisaattori": [
+    "kiipparit"
+   ],
+   "puhdistusaine": [
+    "puhdistusrätti",
+    "kiillotusaine"
+   ],
+   "efektipedaali": [
+    "jalkapedaali",
+    "särkkäri",
+    "särkijä"
+   ],
+   "vahvistin": [
+    "bassovahvistin",
+    "kitarakaappi",
+    "combo"
+   ],
+   "sormustimet": [
+    "peukaloplektra"
+   ],
+   "kitarankielet": [
+    "viulun kieliä",
+    "viulun kielet",
+    "basson kielet"
+   ],
+   "kitara": [
+    "akkari",
+    "akustinen"
+   ],
+   "kitarateline": [
+    "kitarajalka"
+   ],
+   "rumpujakkara": [
+    "pianonjakkara",
+    "pianon penkki",
+    "pianon tuoli",
+    "pianopenkki"
+   ],
+   "piano": [
+    "klaveeri"
+   ],
+   "munnharppu": [
+    "munnari",
+    "munniharppu"
+   ],
+   "rumpukapulat": [
+    "rumpujen kapulat"
+   ],
+   "johdot": [
+    "mikkipiuha",
+    "plugipiuha",
+    "kitarapiuha"
+   ],
+   "jousi": [
+    "jousisoitin"
+   ]
+  },
+  "r8-sana-katusoittaja": {
+   "rahat": [
+    "seteli"
+   ],
+   "kitaralaukku": [
+    "kassi",
+    "muovikassi",
+    "viulukotelo"
+   ],
+   "saappaat": [
+    "lenkkarit"
+   ],
+   "eväät": [
+    "leipä",
+    "omena",
+    "banaani",
+    "hampurilainen",
+    "pulla",
+    "karkkia"
+   ],
+   "takki": [
+    "tuulipuku",
+    "sadetakki",
+    "villasukat"
+   ],
+   "kitarankielet": [
+    "kitaran kielet",
+    "varakieli"
+   ],
+   "tietokone": [
+    "ipad"
+   ],
+   "sormikkaat": [
+    "lapanen"
+   ],
+   "rahakuppi": [
+    "laatikko",
+    "kenkälaatikko",
+    "pahvilaatikko",
+    "peltipurkki",
+    "pahvimuki",
+    "kerjuukuppi"
+   ],
+   "tuoli": [
+    "retkituoli",
+    "telttatuoli"
+   ],
+   "kahvi": [
+    "termos",
+    "tee"
+   ],
+   "kaveri": [
+    "soittokumppani"
+   ],
+   "lapsi": [
+    "lapsenvaunut",
+    "lastenvaunut"
+   ],
+   "haitari": [
+    "hanuri"
+   ],
+   "hattu": [
+    "rahalippis",
+    "lippalakki"
+   ],
+   "maksupääte": [
+    "kortinlukija"
+   ],
+   "olut": [
+    "kaljatölkki"
+   ],
+   "plektra": [
+    "pleku",
+    "kitaran plektra"
+   ],
+   "laulaja": [
+    "soittoniekka",
+    "trubaduuri"
+   ]
+  },
+  "r8-sana-tanssilava": {
+   "hame": [
+    "tanssimekko",
+    "kellohelma",
+    "kukkamekko",
+    "kukkahame"
+   ],
+   "eläkeläiset": [
+    "mummot",
+    "mummo",
+    "papat",
+    "pappa",
+    "vanhat ihmiset"
+   ],
+   "olut": [
+    "lonkero",
+    "kaljateltta",
+    "pussikalja"
+   ],
+   "perunalastut": [
+    "jätski",
+    "jätskikioski"
+   ],
+   "auringonlasku": [
+    "yötön yö"
+   ],
+   "moottoripyörä": [
+    "pyörä",
+    "mopopojat"
+   ],
+   "asuntovaunu": [
+    "teltta"
+   ],
+   "järvi": [
+    "hiekkaranta",
+    "järven ranta"
+   ],
+   "hyttynen": [
+    "mäkärät",
+    "mäkäräinen"
+   ],
+   "metsä": [
+    "mänty"
+   ],
+   "linja-auto": [
+    "tanssibussi"
+   ],
+   "vessa": [
+    "wc",
+    "puuhuussi",
+    "puucee"
+   ],
+   "orkesteri": [
+    "soittajat",
+    "muusikot",
+    "muusikko"
+   ],
+   "naistenhaku": [
+    "miesten haku",
+    "daamien haku"
+   ],
+   "lippukassa": [
+    "lippuluukku"
+   ],
+   "tanssijat": [
+    "tanssivat ihmiset",
+    "tanssiva kansa"
+   ],
+   "haitari": [
+    "hanuri",
+    "hanuristi",
+    "haitaristi",
+    "harmonikansoittaja"
+   ],
+   "limu": [
+    "vichy",
+    "vissy",
+    "virvoitusjuoma"
+   ],
+   "järjestyksenvalvoja": [
+    "portsari",
+    "poke",
+    "poliisi"
+   ],
+   "hattu": [
+    "lakki",
+    "lippis"
+   ],
+   "naiset": [
+    "seinäruusut",
+    "seinäruusu"
+   ],
+   "valot": [
+    "lamppuja",
+    "lamppu"
+   ],
+   "laulaja": [
+    "arto nuotio",
+    "topi sorsakoski",
+    "kari tapio",
+    "reijo taipale",
+    "olavi virta",
+    "tangomarkkinoiden voittaja"
+   ],
+   "auto": [
+    "parkkis"
+   ]
+  },
+  "r8-sana-euroviisut": {
+   "käärijä": [
+    "käärjä",
+    "jere pöyhönen",
+    "vihreä puku"
+   ],
+   "laulaja": [
+    "bändi"
+   ],
+   "hirviömaski": [
+    "lordin maski",
+    "eläinnaamari"
+   ],
+   "puvut": [
+    "iltapuku",
+    "hieno mekko"
+   ],
+   "pisteet": [
+    "taulukko",
+    "twelve points",
+    "douze points",
+    "zero points"
+   ],
+   "saunakiuas": [
+    "bara bada bastu",
+    "kaj",
+    "kajarit"
+   ],
+   "hehkuva sydän": [
+    "euroviisu-logo"
+   ],
+   "yleisö": [
+    "faniryhmä"
+   ],
+   "mainokset": [
+    "mainoskatko"
+   ],
+   "pisteiden kertoja": [
+    "raatipisteet"
+   ],
+   "valot": [
+    "laser",
+    "spottivalot"
+   ],
+   "rummut": [
+    "rumpusetti"
+   ],
+   "selostaja": [
+    "krista ja mikko",
+    "eva frantz",
+    "johan lindroos",
+    "jorma hietamäki"
+   ],
+   "sade": [
+    "vesiallas"
+   ],
+   "äänestysnumero": [
+    "numerot",
+    "äänestysruutu",
+    "numero"
+   ],
+   "tuli": [
+    "liekki",
+    "lieska"
+   ],
+   "pokaali": [
+    "lasipokaali",
+    "kristallimikrofoni"
+   ],
+   "drag queen": [
+    "drag",
+    "transu",
+    "dragartisti"
+   ],
+   "paljetit": [
+    "strassit",
+    "timantit"
+   ],
+   "kyyneleet": [
+    "itkevä laulaja"
+   ]
+  },
+  "r8-sana-joulujuhla": {
+   "tekolumi": [
+    "lumisade"
+   ],
+   "suklaa": [
+    "joulusuklaa",
+    "konvehti"
+   ],
+   "lahjat": [
+    "pakettikasa",
+    "paketti"
+   ],
+   "lapset": [
+    "luokka",
+    "luokkakaverit",
+    "kaverit",
+    "koululaiset"
+   ],
+   "vanhemmat": [
+    "sisarukset",
+    "sisko"
+   ],
+   "koulubändi": [
+    "soittajat",
+    "orkesteri",
+    "koulun bändi"
+   ],
+   "joulunäytelmä": [
+    "näyttelijä"
+   ],
+   "itämaan tietäjät": [
+    "kuninkaat"
+   ],
+   "joulupukin puku": [
+    "joulupukin parta"
+   ],
+   "valkoinen mekko": [
+    "rusetti"
+   ],
+   "tonttulakki": [
+    "tonttutyttö",
+    "punainen lakki",
+    "lakki",
+    "pipo"
+   ],
+   "kukat": [
+    "amaryllis",
+    "joulukukka"
+   ],
+   "kamera": [
+    "valokuva",
+    "valokuvaus",
+    "kuvaava isä",
+    "videokuvaava isä",
+    "isä kuvaamassa",
+    "kuvaaminen"
+   ],
+   "lumihiutale": [
+    "paperitähti",
+    "paperiketju",
+    "askartelut",
+    "paperienkeli"
+   ],
+   "villasukat": [
+    "joulusukka"
+   ],
+   "kahvi": [
+    "kahvikuppi"
+   ],
+   "jumppasali": [
+    "sali"
+   ],
+   "tiernapojat": [
+    "tiernapoikaesitys"
+   ],
+   "rehtori": [
+    "rehtorin puhe",
+    "puhe",
+    "apulaisrehtori"
+   ],
+   "mummo": [
+    "mamma",
+    "pappa",
+    "äijä"
+   ],
+   "lucia-neito": [
+    "luciakulkue",
+    "lucia-kulkue"
+   ],
+   "petteri punakuono": [
+    "rudolf"
+   ],
+   "jouluvalot": [
+    "valosarja",
+    "valoköynnös"
+   ],
+   "joulukoristeet": [
+    "kuusenkoristeet"
+   ],
+   "joulupallo": [
+    "pallo"
+   ]
+  },
+  "r8-sana-soittimenosa": {
+   "kieli": [
+    "metallikieli",
+    "nylonkieli",
+    "kitarankieli",
+    "e-kieli",
+    "basson kieli"
+   ],
+   "kaula": [
+    "viulun kaula"
+   ],
+   "virityskoneisto": [
+    "virityspää",
+    "viritysnuppi"
+   ],
+   "pedaali": [
+    "kaikupedaali",
+    "sustain-pedaali"
+   ],
+   "kellotorvi": [
+    "suppilo",
+    "kello-osa",
+    "trumpetin torvi"
+   ],
+   "kalvo": [
+    "rummun kalvo"
+   ],
+   "pistoke": [
+    "piuha",
+    "virtajohto"
+   ],
+   "kannatin": [
+    "symbaaliteline",
+    "räkki"
+   ],
+   "sormituki": [
+    "sormikoukku",
+    "peukalokoukku"
+   ],
+   "metallikehys": [
+    "rumpukehä",
+    "kehä",
+    "kehikko"
+   ],
+   "nupit": [
+    "tone-nuppi",
+    "äänensävysäädin"
+   ],
+   "venttiili": [
+    "kierteinen venttiili",
+    "trumpetin venttiili"
+   ],
+   "kosketin": [
+    "sormio",
+    "näppäimistö",
+    "pianon kosketin",
+    "klahvi",
+    "pianon koskettimet",
+    "pianon näppäin"
+   ],
+   "sordiino": [
+    "vaimentimet",
+    "dempperi"
+   ],
+   "urkupilli": [
+    "pilliaukko",
+    "urkujen pillit"
+   ],
+   "suukappale": [
+    "huuliosa",
+    "suuosa",
+    "huulio"
+   ],
+   "otelauta": [
+    "soittolauta"
+   ],
+   "palje": [
+    "hanurin palje"
+   ],
+   "kapula": [
+    "puukapula"
+   ],
+   "f-aukko": [
+    "f-reikä"
+   ],
+   "runko": [
+    "kitaran koppa",
+    "kitaran runko",
+    "viulun runko",
+    "kitaran kaikukoppa"
+   ],
+   "talla": [
+    "kitaran talla",
+    "viulun talla"
+   ]
+  },
+  "r8-sana-esiintymisasu": {
+   "lenkkarit": [
+    "popot",
+    "conversit",
+    "nilkkurit",
+    "crocsit"
+   ],
+   "t-paita": [
+    "pusero",
+    "pikeepaita",
+    "pitkähihainen"
+   ],
+   "bikinit": [
+    "tissiliivit",
+    "pushupit",
+    "kultaiset rintaliivit"
+   ],
+   "housut": [
+    "nahkapöksyt",
+    "pillifarkut",
+    "kireät housut",
+    "pillihousut"
+   ],
+   "alushousut": [
+    "boxerit",
+    "stringit"
+   ],
+   "hame": [
+    "minimekko"
+   ],
+   "mekko": [
+    "pitkä mekko"
+   ],
+   "hattu": [
+    "olkihattu"
+   ],
+   "turkki": [
+    "turkis",
+    "turkisliivi"
+   ],
+   "neule": [
+    "neuletakki"
+   ],
+   "takki": [
+    "puvuntakki",
+    "kotsa",
+    "bomber",
+    "bomber-takki",
+    "pilottitakki"
+   ],
+   "toppi": [
+    "crop top",
+    "vatsapaita",
+    "hihaton"
+   ],
+   "lävistys": [
+    "napakoru",
+    "huulikoru",
+    "kielikoru"
+   ],
+   "kaulakoru": [
+    "hopeaketju",
+    "kaulaketju",
+    "koru"
+   ],
+   "vyö": [
+    "niitit",
+    "piikkivyö"
+   ],
+   "sukkahousut": [
+    "verkkopaita",
+    "sukkanauhat"
+   ],
+   "maski": [
+    "hirviömaski",
+    "kypärä"
+   ],
+   "huivi": [
+    "rättihuivi",
+    "scarf"
+   ],
+   "tutu": [
+    "balettihame"
+   ],
+   "univormu": [
+    "merimiesasu",
+    "armeijapuku",
+    "sotilaspuku",
+    "armeijan vaatteet",
+    "poliisin puku",
+    "koulupuku"
+   ],
+   "saappaat": [
+    "cowboybootsit"
+   ],
+   "korkokengät": [
+    "piikkikorot"
+   ],
+   "kruunu": [
+    "kaljuperuukki"
+   ],
+   "hanskat": [
+    "lapaset",
+    "nahkahanskat",
+    "pitkät hanskat",
+    "hanska",
+    "yksi hanska",
+    "timanttihansikas"
+   ],
+   "huppari": [
+    "huppis",
+    "collegepaita"
+   ],
+   "paljettimekko": [
+    "kiiltävä mekko",
+    "kimaltava mekko"
+   ],
+   "collegehousut": [
+    "collarit",
+    "kollarit"
+   ],
+   "farkkutakki": [
+    "farkkurotsi"
+   ],
+   "haalari": [
+    "eläinasu",
+    "eläinpuku",
+    "catsuit"
+   ]
+  },
+  "r8-sana-hiustyyli": {
+   "hopea": [
+    "valkea",
+    "platinanvaalea",
+    "platinavaalea",
+    "maantienharmaa",
+    "hopeinen"
+   ],
+   "poninhäntä": [
+    "kaksi ponnaria",
+    "kaksi ponia",
+    "kaksi saparoa",
+    "töpöhännät"
+   ],
+   "letit": [
+    "kalanruotoletti",
+    "ranskalaiset letit",
+    "boksirastat",
+    "braids",
+    "boxer braids",
+    "nyrkkeilijäletit"
+   ],
+   "blondi": [
+    "vaaleanruskea"
+   ],
+   "ruskea": [
+    "tummat hiukset",
+    "tumma",
+    "tummanruskea"
+   ],
+   "oranssi": [
+    "porkkana",
+    "inkivääri"
+   ],
+   "violetti": [
+    "laventeli"
+   ],
+   "kiharat": [
+    "kähärä",
+    "kähärät hiukset",
+    "kiharapilvi"
+   ],
+   "pixie": [
+    "poikamainen",
+    "lyhyt poikatukka"
+   ],
+   "takatukka": [
+    "mulletti",
+    "lätkätukka",
+    "jääkiekkotukka",
+    "tsekkitukka"
+   ],
+   "sekainen": [
+    "räjähtänyt",
+    "räjähtänyt tukka",
+    "takkuinen"
+   ],
+   "rasvatukka": [
+    "taaksekammattu",
+    "lakattu"
+   ],
+   "tuuhea": [
+    "kasaritukka"
+   ],
+   "nutturakampaus": [
+    "hääkampaus"
+   ],
+   "polkkatukka": [
+    "long bob",
+    "lob",
+    "bobi"
+   ],
+   "sivusiili": [
+    "sivut ajeltu",
+    "ajeltu",
+    "ajellut sivut"
+   ],
+   "siili": [
+    "sänki",
+    "pilkkis"
+   ],
+   "pullonpohja": [
+    "tonsuuri"
+   ],
+   "bieber-tukka": [
+    "justin bieber",
+    "bieber"
+   ],
+   "pottatukka": [
+    "beatletukka",
+    "moppitukka",
+    "moppi",
+    "sienitukka"
+   ],
+   "sateenkaaritukka": [
+    "värikäs",
+    "kirjava"
+   ],
+   "pinkki": [
+    "vaaleenpunainen"
+   ],
+   "ombre": [
+    "vaalennetut latvat"
+   ],
+   "raidat": [
+    "highlightit"
+   ],
+   "nuttura": [
+    "mies-nuttura",
+    "man bun",
+    "manbun",
+    "bunssi"
+   ],
+   "piikit": [
+    "piikikäs",
+    "siilipiikit"
+   ],
+   "emotukka": [
+    "teinitukka",
+    "teinixtukka",
+    "peittotukka"
+   ],
+   "kerrosleikkaus": [
+    "hapsutukka",
+    "hapsottava",
+    "sudenleikkaus",
+    "kerrostettu"
+   ],
+   "laineet": [
+    "aaltoileva",
+    "rantalaineet"
+   ],
+   "puolipitkä": [
+    "keskipitkä",
+    "olkapäämittainen"
+   ],
+   "lyhyt": [
+    "pätkä"
+   ],
+   "pidennykset": [
+    "hiuslisäke",
+    "hiuslisäkkeet",
+    "extensionit"
+   ]
+  },
+  "r8-sana-ihmisaani": {
+   "vihellys": [
+    "vislaaminen",
+    "pilliin puhallus"
+   ],
+   "nivelten naksuminen": [
+    "niskan naksautus",
+    "rystysten naksautus",
+    "sormien naksuttaminen",
+    "polven naksuminen",
+    "luiden rusahdus",
+    "rusahdus",
+    "selän naksautus",
+    "polvien paukkuminen",
+    "polvien naksuminen",
+    "sormien paukuttelu",
+    "paukuttelu"
+   ],
+   "pissaaminen": [
+    "kakka",
+    "ripuli"
+   ],
+   "kiljunta": [
+    "rääkynä",
+    "parkuminen"
+   ],
+   "läimäytys": [
+    "läpsy",
+    "isku",
+    "lyönti"
+   ],
+   "naksautus": [
+    "naksutus kielellä",
+    "kielen naksutus",
+    "naksutus"
+   ],
+   "napsautus": [
+    "sormien napsuttaminen"
+   ],
+   "korahdus": [
+    "röhinä",
+    "rahina",
+    "hengityksen vinkuna"
+   ],
+   "eläimen matkiminen": [
+    "haukku",
+    "koiran ääni",
+    "ammuminen",
+    "kukkokiekuu",
+    "kissan ääni"
+   ],
+   "hihitys": [
+    "hekotus",
+    "hohotus",
+    "räkätys",
+    "naurunremakka"
+   ],
+   "syljeskely": [
+    "räkäisy",
+    "syljen nieleminen"
+   ],
+   "hengitys": [
+    "puhina",
+    "läähätys"
+   ],
+   "vaikertaminen": [
+    "puhkuminen"
+   ],
+   "askeleet": [
+    "jalan polkeminen",
+    "polkeminen",
+    "jalan tömistys",
+    "kopina",
+    "töminä"
+   ],
+   "kuiskaus": [
+    "kuhina",
+    "supattaminen",
+    "supatus"
+   ],
+   "huuto": [
+    "mölinä",
+    "mölyäminen",
+    "mylvintä",
+    "ärjyminen"
+   ],
+   "sössötys": [
+    "änkkääminen"
+   ],
+   "sydämenlyönti": [
+    "pulssi",
+    "sydänäänet"
+   ],
+   "pureskelu": [
+    "purkan paukuttelu",
+    "purkan jauhaminen",
+    "mässytys",
+    "mussutus"
+   ],
+   "vatsan kurina": [
+    "ruoansulatus",
+    "suoliston äänet",
+    "ilmavaivat",
+    "maha"
+   ],
+   "suudelma": [
+    "pussailu",
+    "pusujen ääni",
+    "huulten maiskutus"
+   ],
+   "pieru": [
+    "rusauttelu",
+    "nivelten rusauttelu"
+   ],
+   "murina": [
+    "mörinä"
+   ],
+   "puhallus": [
+    "viheltely"
+   ],
+   "huokaus": [
+    "huoahdus"
+   ]
+  },
+  "r8-sana-stadion": {
+   "kello": [
+    "summerin ääni",
+    "päätössummeri",
+    "erän loppu",
+    "summerin törähdys"
+   ],
+   "torvi": [
+    "maalisireeni",
+    "torvien ääni"
+   ],
+   "kuuluttaja": [
+    "tv-selostus",
+    "antero mertaranta",
+    "mertaranta",
+    "kaiutin",
+    "kovaääninen"
+   ],
+   "lasten kiljunta": [
+    "kirkuminen"
+   ],
+   "pillin vihellys": [
+    "vislaus",
+    "vislaaminen",
+    "tuomarin vihellys"
+   ],
+   "kiekon kolahdus": [
+    "kiekon osuminen laitaan",
+    "laita",
+    "laidat",
+    "laitojen kolina",
+    "pallo tolppaan",
+    "tolpan kilahdus"
+   ],
+   "huuto": [
+    "yleisö",
+    "yleisön kohina",
+    "kohina",
+    "fanit",
+    "väki",
+    "katsojien huuto",
+    "fanien huuto",
+    "katsojat",
+    "kirkuna"
+   ],
+   "puhe": [
+    "ihmiset",
+    "melu",
+    "puhuminen",
+    "mölinä",
+    "mölyäminen",
+    "äläkkä"
+   ],
+   "kirosanat": [
+    "perkele",
+    "saatana",
+    "vittu"
+   ],
+   "den glider in": [
+    "darude"
+   ],
+   "laulu": [
+    "kannatuslaulu",
+    "kannatushuuto",
+    "chantti",
+    "fanien laulu"
+   ],
+   "juoksuaskeleet": [
+    "askeleiden ääni"
+   ],
+   "luistimet": [
+    "luistimien ääni",
+    "jään rahina",
+    "jarrutus",
+    "jään raapiminen",
+    "jään ääni"
+   ],
+   "lähtölaukaus": [
+    "lyöntilaukaus",
+    "kuti",
+    "lämäri",
+    "tykki",
+    "tykinlaukaus",
+    "pyssy"
+   ],
+   "pallon potku": [
+    "syöttö",
+    "pallon pomppu"
+   ],
+   "taklaus": [
+    "törmäys",
+    "törmääminen"
+   ],
+   "tappelu": [
+    "hanskat",
+    "nyrkit"
+   ],
+   "kalina": [
+    "tuopin kolina",
+    "kolikon ääni"
+   ],
+   "kahina": [
+    "karkkipussin rapina",
+    "rapina",
+    "rouskutus"
+   ],
+   "ilotulitus": [
+    "pommi",
+    "paukku",
+    "ilotulite",
+    "raketti"
+   ],
+   "maalivahdin torjunta": [
+    "onnistunut torjunta"
+   ],
+   "olé olé": [
+    "hei hei hei",
+    "hei",
+    "jee jee"
+   ],
+   "hurraus": [
+    "yleisön hurraaminen",
+    "riemu"
+   ],
+   "mailojen kolina": [
+    "lyönti",
+    "mailan lyönti"
+   ],
+   "tölkin avaaminen": [
+    "kaljan avaaminen",
+    "tölkki"
+   ],
+   "maali": [
+    "goal"
+   ],
+   "kannustus": [
+    "kannustajat"
+   ]
+  },
+  "r8-sana-kaupunkiaani": {
+   "auto": [
+    "liikenteen humina",
+    "liikenteen kohina",
+    "ruuhka",
+    "meteli",
+    "moottorin ääni",
+    "moottorin murina",
+    "moottorin hurina",
+    "käynnistysääni",
+    "autojen humina",
+    "autoilu",
+    "auton moottori",
+    "melu",
+    "liikenteen ääni",
+    "kaupungin ääni"
+   ],
+   "polkupyörän kello": [
+    "pyöräilijä"
+   ],
+   "ambulanssi": [
+    "hälytys"
+   ],
+   "linnut": [
+    "kyyhkynen",
+    "naakka",
+    "harakka"
+   ],
+   "lasten itku": [
+    "lasten nauru",
+    "lasten huuto",
+    "leikkivät lapset",
+    "lasten äänet"
+   ],
+   "askeleet": [
+    "ihmisten askeleet",
+    "korkokenkien kopina",
+    "kengät",
+    "korkokengät",
+    "kenkien ääni"
+   ],
+   "rakennustyömaa": [
+    "pora",
+    "poran ääni",
+    "poravasara",
+    "iskuporakone"
+   ],
+   "juna": [
+    "metron ovet"
+   ],
+   "vaunut": [
+    "kottikärryt",
+    "ostoskärryt",
+    "kauppakärryt"
+   ],
+   "jarrujen kirskunta": [
+    "renkaiden vingunta",
+    "renkaiden kirskunta"
+   ],
+   "musiikki": [
+    "autoradio",
+    "basso",
+    "jumputus"
+   ],
+   "liikennevalot": [
+    "piippaus",
+    "suojatien piippaus",
+    "suojatien ääni",
+    "naksutus",
+    "suojatie",
+    "tikitys",
+    "liikennevalo"
+   ],
+   "kuorma-auto": [
+    "pakettiauto",
+    "pakettiauton peruutusääni"
+   ],
+   "ovi": [
+    "autonoven pamaus",
+    "autonovi"
+   ],
+   "yskä": [
+    "niistäminen"
+   ],
+   "lasin rikkoutuminen": [
+    "lasin särkyminen"
+   ],
+   "ilotulitus": [
+    "ilotulite",
+    "raketti"
+   ],
+   "kirkonkellot": [
+    "kello",
+    "kellotorni",
+    "kirkon kello",
+    "tuomiokirkon kellot"
+   ],
+   "puhelimen soittoääni": [
+    "puhelinpuhelu",
+    "puhuminen puhelimeen"
+   ],
+   "tuuli": [
+    "lehtien kahina",
+    "kahina",
+    "puiden humina"
+   ],
+   "suihkulähde": [
+    "vesilätäkkö",
+    "lätäkkö",
+    "räystään tippuminen",
+    "tippuminen"
+   ],
+   "sähköauton hurina": [
+    "surina",
+    "kohina"
+   ],
+   "laivan torvi": [
+    "vene",
+    "autolautta"
+   ],
+   "terassi": [
+    "ravintolan ääni",
+    "baarin musiikki",
+    "kahvilan hälinä"
+   ],
+   "koiran haukku": [
+    "koiran murina"
+   ],
+   "tööttäys": [
+    "tuutti",
+    "tuuttaus",
+    "auton tuuttaus"
+   ],
+   "ratikka": [
+    "sporan kilinä",
+    "ratikan kilinä",
+    "raitiovaunun kello"
+   ],
+   "mopo": [
+    "mopopojat",
+    "mopojen pärinä"
+   ],
+   "bussi": [
+    "bussin jarrut",
+    "bussin ovi"
+   ],
+   "puhe": [
+    "hälinä",
+    "kälätys",
+    "väkijoukko",
+    "ihmismassa",
+    "ihmiset"
+   ],
+   "humalaisen örinä": [
+    "känniläisten huuto",
+    "kännisten huuto",
+    "juoppojen huuto",
+    "spurgu",
+    "puliukko"
+   ],
+   "haitari": [
+    "haitarin soitto"
+   ]
+  },
+  "r8-sana-tanssiliike": {
+   "piruetti": [
+    "pyöritys",
+    "pyörähtäminen"
+   ],
+   "mato": [
+    "madotus"
+   ],
+   "macarena": [
+    "makarena"
+   ],
+   "käsien heilutus": [
+    "jazzkäsi",
+    "käsi ylös",
+    "kädet ilmaan",
+    "käsien heiluttelu",
+    "kädet"
+   ],
+   "ketjutanssi": [
+    "letkis",
+    "letkajenkka-askel",
+    "pingviinitanssi"
+   ],
+   "pään heilutus": [
+    "headbang",
+    "tukanheilutus",
+    "hevitukan heilutus"
+   ],
+   "sivuaskel": [
+    "astu sivulle",
+    "sivuaskeleet",
+    "askel",
+    "askellus",
+    "askeleet"
+   ],
+   "relevé": [
+    "varpailla",
+    "varvasseisonta"
+   ],
+   "kuperkeikka": [
+    "takavoltti",
+    "salto"
+   ],
+   "shimmy": [
+    "olkapäät"
+   ],
+   "chassé": [
+    "galoppi"
+   ],
+   "tuulimylly": [
+    "backspin",
+    "flare"
+   ],
+   "battement": [
+    "jalan heitto",
+    "jalkojen heilutus",
+    "jalan heilutus"
+   ],
+   "taivutus": [
+    "tiputus",
+    "taivutus taakse"
+   ],
+   "aalto": [
+    "body roll"
+   ],
+   "spagaatti": [
+    "splitti"
+   ],
+   "tango": [
+    "tangon taivutus",
+    "tangotaivutus",
+    "pariaskel"
+   ],
+   "moonwalk": [
+    "moonwalkki",
+    "muunwalk"
+   ]
+  },
+  "r8-sana-tanssipaikka": {
+   "tanssisali": [
+    "balettikoulu"
+   ],
+   "disko": [
+    "diskoteekki"
+   ],
+   "juhlat": [
+    "bileissä",
+    "kemut"
+   ],
+   "suihku": [
+    "wc"
+   ],
+   "kuntosali": [
+    "jumppa",
+    "urheiluhalli",
+    "zumba",
+    "jumppatunti"
+   ],
+   "ruotsinlaiva": [
+    "vene",
+    "tallinnan laiva",
+    "silja line",
+    "viking line",
+    "viikkari",
+    "silja",
+    "tallink"
+   ],
+   "nurmikko": [
+    "nurmi"
+   ],
+   "pyörätie": [
+    "tie",
+    "moottoritie",
+    "risteys"
+   ],
+   "sänky": [
+    "pöydän päällä"
+   ],
+   "vintti": [
+    "patio",
+    "varasto",
+    "talli"
+   ],
+   "olohuone": [
+    "mun huone"
+   ],
+   "päiväkoti": [
+    "päiväkerho",
+    "yliopisto"
+   ],
+   "huvipuisto": [
+    "tivoli"
+   ],
+   "uimahalli": [
+    "vedessä",
+    "järvi",
+    "meri",
+    "allas",
+    "uimaranta"
+   ],
+   "ranta": [
+    "hiekka"
+   ],
+   "seurantalo": [
+    "kylä",
+    "kylätalo",
+    "kylätalolla",
+    "maamiesseuran talo",
+    "maamme",
+    "vpk",
+    "vpk-talo",
+    "palokunnantalo",
+    "maja"
+   ],
+   "baari": [
+    "räkälä",
+    "anniskeluravintola"
+   ],
+   "stadion": [
+    "nokia arena"
+   ],
+   "työpaikka": [
+    "työmaa",
+    "kokoushuone"
+   ],
+   "tanssilava": [
+    "tanssit",
+    "iltamat"
+   ],
+   "televisio-ohjelma": [
+    "telkkari",
+    "tv"
+   ],
+   "hotelli": [
+    "hotellihuone",
+    "hotellin allas"
+   ],
+   "sateessa": [
+    "sateella",
+    "vesisateessa"
+   ],
+   "juna": [
+    "ratikka",
+    "juna-asema"
+   ],
+   "tanssimatka": [
+    "poreallas"
+   ],
+   "festarit": [
+    "ruisrock",
+    "flow",
+    "provinssi",
+    "ilosaarirock",
+    "weekend"
+   ],
+   "konsertti": [
+    "tavastia"
+   ],
+   "yökerho": [
+    "kaivohuone",
+    "apollo",
+    "kaivari"
+   ],
+   "tori": [
+    "senaatintori",
+    "kauppatori"
+   ],
+   "koti": [
+    "naapuri",
+    "kaverin luona",
+    "kaverilla",
+    "mummola"
+   ],
+   "kaupungintalo": [
+    "kabinetti"
+   ]
+  },
+  "r8-sana-musiikkinappi": {
+   "volume": [
+    "äänet kovemmalle",
+    "ääni plus",
+    "volume up",
+    "kovemmalle",
+    "kovempaa",
+    "voimakkuus",
+    "voluumi",
+    "volanappi",
+    "äänensäätö",
+    "ääntä lisää",
+    "lisää ääntä",
+    "kovempi",
+    "volume-nappi",
+    "äänennosto"
+   ],
+   "crossfader": [
+    "cross fade"
+   ],
+   "virta": [
+    "onoff",
+    "sammutus",
+    "käynnistä",
+    "sammuta"
+   ],
+   "play": [
+    "toista",
+    "plei",
+    "pleinappi"
+   ],
+   "pause": [
+    "taukonappi",
+    "play/pause",
+    "pausenappi"
+   ],
+   "stop": [
+    "pysäytä",
+    "stop-nappi"
+   ],
+   "seuraava": [
+    "hyppää",
+    "skippaa",
+    "vaihda biisiä",
+    "biisin vaihto",
+    "eteenpäin"
+   ],
+   "edellinen": [
+    "taaksepäin"
+   ],
+   "shuffle": [
+    "sekoita",
+    "sattuma"
+   ],
+   "repeat": [
+    "uudelleen",
+    "kertaus"
+   ],
+   "basso": [
+    "bassoboost"
+   ],
+   "paluu": [
+    "poistu",
+    "exit",
+    "peruuta"
+   ],
+   "tykkää": [
+    "suosikiksi"
+   ],
+   "viritys": [
+    "kanavan vaihto",
+    "asema",
+    "kanavahaku",
+    "tune"
+   ],
+   "gain": [
+    "efekti",
+    "efektinappi",
+    "efektit",
+    "efektisäädin",
+    "wah",
+    "wah-wah",
+    "flanger",
+    "phaser",
+    "trim",
+    "level",
+    "taso"
+   ],
+   "phones": [
+    "line in",
+    "output"
+   ],
+   "pitch": [
+    "nopeutus",
+    "hidastus"
+   ],
+   "soundin valinta": [
+    "urut",
+    "piano",
+    "sävy"
+   ],
+   "kasetti": [
+    "kasetin vaihto",
+    "puolen vaihto",
+    "a/b-puoli",
+    "b-puoli",
+    "auto reverse"
+   ],
+   "ajastin": [
+    "aika"
+   ],
+   "taajuuskorjain": [
+    "equ",
+    "graafinen taajuuskorjain"
+   ],
+   "am/fm": [
+    "dab",
+    "ula"
+   ],
+   "ok": [
+    "vahvista"
+   ],
+   "kelaus": [
+    "ff",
+    "kelaus eteenpäin"
+   ],
+   "bluetooth": [
+    "bt"
+   ],
+   "liukusäädin": [
+    "mikserin liuku",
+    "slider"
+   ],
+   "plus": [
+    "plusnappi"
+   ],
+   "miinus": [
+    "miinusnappi"
+   ],
+   "äänitys": [
+    "punainen nappi",
+    "äänitysnappi"
+   ],
+   "oktaavi": [
+    "oktaavinappi"
+   ]
+  },
+  "r8-sana-kulkuneuvo": {
+   "Auto": [
+    "kärry"
+   ],
+   "Mersu": [
+    "benz"
+   ],
+   "Cadillac": [
+    "kadillakki"
+   ],
+   "Sukellusvene": [
+    "keltainen sukellusvene",
+    "yellow submarine"
+   ],
+   "Raitiovaunu": [
+    "raitsikka"
+   ],
+   "Corvette": [
+    "little red corvette"
+   ],
+   "Kuplavolkkari": [
+    "volkkari"
+   ],
+   "Rekka": [
+    "kuormuri"
+   ],
+   "Rullaluistimet": [
+    "roller skates"
+   ],
+   "Reki": [
+    "pulkkamäki"
+   ],
+   "Avaruusalus": [
+    "avaruuslaiva"
+   ],
+   "Harley-Davidson": [
+    "harrikka"
+   ]
+  },
+  "r8-sana-vaate": {
+   "Kengät": [
+    "blue suede shoes"
+   ],
+   "Farkut": [
+    "farkku"
+   ],
+   "Hame": [
+    "short skirt"
+   ],
+   "Paita": [
+    "t-shirt"
+   ],
+   "Aurinkolasit": [
+    "sunkkarit"
+   ],
+   "Lakki": [
+    "lippalakki",
+    "karvalakki"
+   ],
+   "Hanskat": [
+    "hansikas",
+    "lapanen",
+    "rukkaset",
+    "kintaat"
+   ],
+   "Baretti": [
+    "baskeri"
+   ],
+   "Alushousut": [
+    "pikkuhousut",
+    "stringit"
+   ],
+   "Rintaliivit": [
+    "tissiliivit"
+   ],
+   "Morsiuspuku": [
+    "white wedding"
+   ],
+   "Takki": [
+    "leather jacket",
+    "rotsi",
+    "nahkarotsi"
+   ],
+   "Trikoot": [
+    "nailonsukat"
+   ],
+   "Saappaat": [
+    "Cowboysaappaat",
+    "cowboy boots",
+    "buutsit"
+   ]
+  },
+  "r8-sana-kasvi": {
+   "Ruusu": [
+    "punainen ruusu"
+   ],
+   "Kukka": [
+    "kukkanen"
+   ],
+   "Palmu": [
+    "palmupuu"
+   ],
+   "Sitruuna": [
+    "lemon tree"
+   ],
+   "Kannabis": [
+    "hamppu"
+   ],
+   "Peruna": [
+    "potut",
+    "pottu"
+   ],
+   "Viinirypäle": [
+    "grapevine"
+   ],
+   "Kataja": [
+    "katajapensas"
+   ],
+   "Vilja": [
+    "viljapelto"
+   ]
+  }
+ },
+ "suosio": {
+  "r8-sana-orkesteri": {
+   "viulu": 1500.0,
+   "kapellimestari": 1000.0,
+   "piano": 750.0,
+   "sello": 600.0,
+   "nuotit": 500.0,
+   "huilu": 428.6,
+   "soittajat": 375.0,
+   "yleisö": 333.3,
+   "trumpetti": 300.0,
+   "tahtipuikko": 272.7,
+   "kontrabasso": 250.0,
+   "harppu": 230.8,
+   "nuottiteline": 214.3,
+   "klarinetti": 200.0,
+   "rummut": 187.5,
+   "frakki": 176.5,
+   "patarummut": 166.7,
+   "tuolit": 157.9,
+   "puku": 150.0,
+   "lava": 142.9,
+   "tuuba": 136.4,
+   "pasuuna": 130.4,
+   "lautaset": 125.0,
+   "käyrätorvi": 120.0,
+   "oboe": 115.4,
+   "viulisti": 111.1,
+   "fagotti": 107.1,
+   "triangeli": 103.4,
+   "alttoviulu": 100.0,
+   "jousi": 96.8,
+   "solisti": 93.8,
+   "mustat vaatteet": 90.9,
+   "laulaja": 88.2,
+   "kukat": 85.7,
+   "kuoro": 83.3,
+   "valot": 81.1,
+   "pianisti": 78.9,
+   "käsiohjelma": 76.9,
+   "mikrofoni": 75.0,
+   "saksofoni": 73.2,
+   "konserttimestari": 69.8,
+   "koroke": 66.7,
+   "sellisti": 63.8,
+   "taputtava yleisö": 62.5,
+   "rusetti": 61.2,
+   "bassorumpu": 58.8,
+   "iltapuku": 57.7,
+   "virvelirumpu": 56.6,
+   "ksylofoni": 54.5,
+   "kellopeli": 52.6,
+   "kiiltävät kengät": 51.7,
+   "gongi": 50.8,
+   "hopeahiuksinen pariskunta": 50.0,
+   "englannintorvi": 49.2,
+   "bassoklarinetti": 47.6,
+   "kontrafagotti": 46.2,
+   "piccolo": 44.8,
+   "celesta": 43.5,
+   "marimba": 42.3,
+   "putkikellot": 41.1,
+   "tamburiini": 39.5,
+   "kastanjetit": 38.5,
+   "rumpukapulat": 37.5,
+   "trumpetisti": 36.6,
+   "harpisti": 35.7,
+   "klarinetisti": 34.9,
+   "oboisti": 34.1,
+   "televisiokamera": 33.7,
+   "fagotisti": 33.3,
+   "vesilasi": 33.0,
+   "käyrätorvensoittaja": 32.6,
+   "pasunisti": 31.9,
+   "helmet": 31.6,
+   "tuubisti": 31.2,
+   "basisti": 30.6,
+   "säveltäjä": 30.0,
+   "soitinkotelo": 29.7,
+   "parvi": 29.4,
+   "kaiutin": 28.8,
+   "nuottivalo": 28.0,
+   "lyömäsoittaja": 27.8,
+   "pianojakkara": 27.5,
+   "sordiino": 27.0,
+   "kynä": 26.5,
+   "hartsi": 26.1,
+   "leukatuki": 25.6,
+   "kuohuviini": 25.4,
+   "silmälasit": 25.2,
+   "esirippu": 24.8,
+   "narikka": 24.4,
+   "väliaikakahvit": 24.0,
+   "kumarrus": 23.6,
+   "vahtimestari": 23.3,
+   "pääsylippu": 22.9,
+   "kättely": 22.6,
+   "cembalo": 22.2,
+   "mandoliini": 21.7,
+   "urut": 21.6,
+   "kitara": 21.4,
+   "lehmänkello": 21.1,
+   "piiska": 20.8,
+   "tam-tam": 20.5,
+   "helistin": 20.3,
+   "cornetti": 20.0,
+   "nukkuva ihminen": 19.9,
+   "altto": 19.7,
+   "puupuhaltimet": 19.5,
+   "huilisti": 19.4,
+   "jousisoittimet": 19.2,
+   "vasket": 19.0,
+   "viuhka": 18.9,
+   "lyömäsoittimet": 18.8,
+   "kattokruunu": 18.5,
+   "palkinto": 18.3,
+   "taskuliina": 18.1,
+   "haitari": 18.0
+  },
+  "r8-sana-kirkko": {
+   "urut": 1500.0,
+   "pappi": 1000.0,
+   "risti": 750.0,
+   "alttari": 600.0,
+   "kynttilä": 500.0,
+   "penkki": 428.6,
+   "kuoro": 375.0,
+   "raamattu": 333.3,
+   "virsikirja": 300.0,
+   "jeesus": 272.7,
+   "kanttori": 250.0,
+   "alttaritaulu": 230.8,
+   "ihmiset": 214.3,
+   "saarnastuoli": 200.0,
+   "kirkonkellot": 187.5,
+   "ikkunat": 176.5,
+   "kattokruunu": 166.7,
+   "kukat": 157.9,
+   "enkeli": 150.0,
+   "kolehtihaavi": 142.9,
+   "morsian": 136.4,
+   "hautakivi": 130.4,
+   "laulaja": 125.0,
+   "torni": 120.0,
+   "vauva": 115.4,
+   "nuotit": 111.1,
+   "arkku": 107.1,
+   "kastemalja": 103.4,
+   "virsitaulu": 100.0,
+   "piano": 96.8,
+   "ovi": 93.8,
+   "suntio": 90.9,
+   "katto": 88.2,
+   "urkuri": 85.7,
+   "ehtoollisleipä": 83.3,
+   "ehtoollismalja": 81.1,
+   "joulukuusi": 78.9,
+   "papin kaapu": 76.9,
+   "patsas": 75.0,
+   "piispa": 73.2,
+   "sulhanen": 69.8,
+   "kivi": 68.2,
+   "mikrofoni": 66.7,
+   "kaiutin": 62.5,
+   "seimi": 60.0,
+   "liperit": 56.6,
+   "lintu": 55.6,
+   "ikoni": 54.5,
+   "kitara": 53.6,
+   "kuoroviitta": 51.7,
+   "viulu": 50.0,
+   "trumpetti": 47.6,
+   "käytävä": 46.9,
+   "huilu": 46.2,
+   "siniristilippu": 45.5,
+   "sello": 44.1,
+   "mummo": 43.5,
+   "pylväs": 42.9,
+   "vaivaisukko": 41.1,
+   "votiivilaiva": 40.0,
+   "kuorinjohtaja": 38.5,
+   "ohjelmalehtinen": 38.0,
+   "kapellimestari": 37.5,
+   "nuottiteline": 36.1,
+   "tuoli": 35.3,
+   "adventtikynttilä": 34.5,
+   "polvistumisalusta": 34.1,
+   "alttariliina": 33.3,
+   "antependium": 32.3,
+   "suitsuke": 31.6,
+   "hartauskirja": 30.6,
+   "rukoileva ihminen": 30.0,
+   "kummi": 29.1,
+   "lähetyskynttilä": 28.6,
+   "diakoni": 27.8,
+   "nunna": 27.3,
+   "kaste": 26.8,
+   "munkki": 26.5,
+   "kristuksen kuva": 26.1,
+   "lasten kuoro": 25.6,
+   "naulakko": 25.4,
+   "kellonsoittaja": 25.0,
+   "vaakuna": 24.4,
+   "urkupilli": 24.0,
+   "eteinen": 23.8,
+   "urkuparvi": 23.6,
+   "pasuuna": 23.4,
+   "lyhty": 23.1,
+   "öljylamppu": 22.6,
+   "keräyslipas": 22.2,
+   "hääpari": 22.1,
+   "maksupääte": 21.7,
+   "rippikoululaiset": 21.6,
+   "hiljaisuus": 21.4,
+   "sankarihaudat": 21.0,
+   "pyhäinpäivän kynttilä": 20.7,
+   "hautaholvi": 20.5
+  },
+  "r8-sana-musiikkiluokka": {
+   "piano": 1500.0,
+   "kitara": 1000.0,
+   "opettaja": 750.0,
+   "rummut": 600.0,
+   "nuotit": 500.0,
+   "mikrofoni": 428.6,
+   "basso": 375.0,
+   "oppilaat": 333.3,
+   "nokkahuilu": 300.0,
+   "tuolit": 272.7,
+   "taulu": 250.0,
+   "ksylofoni": 230.8,
+   "kantele": 214.3,
+   "sähkökitara": 200.0,
+   "triangeli": 187.5,
+   "kaiutin": 176.5,
+   "laulukirja": 166.7,
+   "ukulele": 157.9,
+   "nuottiteline": 150.0,
+   "viulu": 142.9,
+   "tamburiini": 136.4,
+   "marakassit": 130.4,
+   "vahvistin": 125.0,
+   "syntetisaattori": 120.0,
+   "rumpukapulat": 115.4,
+   "pulpetti": 111.1,
+   "djembe": 107.1,
+   "tietokone": 103.4,
+   "cajon": 100.0,
+   "johdot": 96.8,
+   "kellopeli": 93.8,
+   "bongorummut": 90.9,
+   "bändi": 88.2,
+   "plektra": 85.7,
+   "rytmikapulat": 83.3,
+   "videotykki": 81.1,
+   "kuulokkeet": 78.9,
+   "cd-soitin": 76.9,
+   "huuliharppu": 75.0,
+   "trumpetti": 73.2,
+   "congat": 69.8,
+   "säveltäjien kuvat": 68.2,
+   "urkuharmoni": 66.7,
+   "kynä": 65.2,
+   "virvelirumpu": 63.8,
+   "vihko": 61.2,
+   "guiro": 60.0,
+   "soitinkaappi": 58.8,
+   "lehmänkello": 57.7,
+   "matto": 56.6,
+   "cabasa": 54.5,
+   "metallofoni": 52.6,
+   "marimba": 50.0,
+   "boomwhackers": 48.4,
+   "puhelin": 46.9,
+   "sointutaulukko": 46.2,
+   "tabletti": 45.5,
+   "kuoro": 44.8,
+   "jalkarumpu": 42.9,
+   "pianojakkara": 41.7,
+   "mikkiteline": 40.0,
+   "mikseri": 39.0,
+   "kokeet": 38.5,
+   "symbaalit": 38.0,
+   "klarinetti": 37.5,
+   "saksofoni": 36.6,
+   "haitari": 35.7,
+   "sello": 35.3,
+   "kontrabasso": 34.5,
+   "kasetit": 33.3,
+   "äänieristys": 32.6,
+   "esiintymislava": 31.6,
+   "sadeputki": 30.9,
+   "helistin": 30.0,
+   "tiu'ut": 29.4,
+   "gongi": 28.6,
+   "reput": 28.3,
+   "agogo": 28.0,
+   "kastanjetit": 27.3,
+   "puulohko": 26.8,
+   "roskakori": 26.1,
+   "ikkuna": 25.6,
+   "ovi": 25.0,
+   "televisio": 24.6,
+   "piirtoheitin": 24.0,
+   "dokumenttikamera": 23.6,
+   "lp-levyt": 23.4,
+   "metronomi": 23.1,
+   "äänirauta": 22.7,
+   "kitarateline": 22.4,
+   "suomen lippu": 22.2,
+   "läksyt": 21.9,
+   "korvatulpat": 21.4,
+   "melodika": 21.1
+  },
+  "r8-sana-yokerho": {
+   "dj": 1500.0,
+   "diskopallo": 1000.0,
+   "tanssilattia": 750.0,
+   "valot": 600.0,
+   "ihmiset": 500.0,
+   "juomat": 428.6,
+   "baaritiski": 375.0,
+   "olut": 333.3,
+   "portsari": 300.0,
+   "savukone": 272.7,
+   "humalaiset": 250.0,
+   "baarimikko": 230.8,
+   "kaiutin": 214.3,
+   "laserit": 200.0,
+   "strobovalo": 187.5,
+   "jono": 176.5,
+   "narikka": 166.7,
+   "shotti": 157.9,
+   "vessajono": 150.0,
+   "dj-pöytä": 142.9,
+   "korkokengät": 136.4,
+   "sohva": 130.4,
+   "mikrofoni": 120.0,
+   "bilemekko": 115.4,
+   "minihame": 111.1,
+   "lasit": 107.1,
+   "henkkarit": 103.4,
+   "vip-alue": 100.0,
+   "tupakkapaikka": 96.8,
+   "neonvalot": 93.8,
+   "baarijakkara": 90.9,
+   "lava": 88.2,
+   "siideri": 85.7,
+   "lonkero": 83.3,
+   "bändi": 81.1,
+   "pöytä": 78.9,
+   "levyt": 75.0,
+   "samppanja": 71.4,
+   "jääpalat": 68.2,
+   "pillit": 65.2,
+   "tanssitolppa": 62.5,
+   "kuulokkeet": 60.0,
+   "vodka": 58.8,
+   "pariskunta": 57.7,
+   "jekku": 56.6,
+   "tappelu": 55.6,
+   "maksupääte": 53.6,
+   "polttariporukka": 52.6,
+   "valomerkki": 50.8,
+   "blacklight": 49.2,
+   "peili": 48.4,
+   "konfetti": 47.6,
+   "tietokone": 46.2,
+   "meikki": 44.8,
+   "glitter": 43.5,
+   "paljetit": 42.3,
+   "aurinkolasit": 40.5,
+   "käsilaukku": 39.5,
+   "opiskelijahaalarit": 38.5,
+   "hiki": 38.0,
+   "pukumies": 37.5,
+   "go-go-tanssija": 36.6,
+   "puhelin": 36.1,
+   "karaoke": 35.7,
+   "biljardipöytä": 34.9,
+   "pelikone": 34.1,
+   "hedelmäpeli": 33.0,
+   "rikkinäinen lasi": 32.6,
+   "energiajuoma": 32.3,
+   "gin tonic": 31.6,
+   "sitruunaviipale": 30.9,
+   "ämpäri": 30.3,
+   "tuuletin": 29.7,
+   "hätäuloskäynti": 29.1,
+   "turvakamera": 28.6,
+   "leima": 28.0,
+   "kyynelehtivä ihminen": 27.8,
+   "yksinäinen seinäruusu": 27.3,
+   "ex": 26.8,
+   "julkkis": 26.3,
+   "afro": 25.9,
+   "leveälahkeiset housut": 25.4,
+   "platform-kengät": 25.0,
+   "valolattia": 24.6,
+   "oksennus": 24.2,
+   "vesipiste": 24.0,
+   "purkka": 23.6,
+   "ilmapallot": 23.3,
+   "bilevalo": 22.9,
+   "subwoofer": 22.6,
+   "takki": 22.2,
+   "taksi": 21.9
+  },
+  "r8-sana-karaokebaari": {
+   "mikrofoni": 1500.0,
+   "laulaja": 1000.0,
+   "olut": 750.0,
+   "laulun sanat": 600.0,
+   "ruutu": 500.0,
+   "juomat": 428.6,
+   "humalaiset": 375.0,
+   "karaokelaite": 333.3,
+   "baaritiski": 300.0,
+   "lava": 272.7,
+   "yleisö": 250.0,
+   "kaiutin": 230.8,
+   "baarimikko": 214.3,
+   "laululista": 200.0,
+   "karaokeisäntä": 187.5,
+   "pöytä": 176.5,
+   "baarijakkara": 166.7,
+   "mikkiteline": 157.9,
+   "diskopallo": 150.0,
+   "valot": 142.9,
+   "siideri": 136.4,
+   "viina": 130.4,
+   "lonkero": 125.0,
+   "vakioasiakas": 120.0,
+   "peliautomaatti": 115.4,
+   "tanssijat": 111.1,
+   "paperilappu": 107.1,
+   "jono": 103.4,
+   "kaveriporukka": 100.0,
+   "kynä": 96.8,
+   "biljardipöytä": 93.8,
+   "tietokone": 90.9,
+   "tikkataulu": 88.2,
+   "polttariporukka": 85.7,
+   "sohva": 83.3,
+   "lasi": 81.1,
+   "vessa": 78.9,
+   "tabletti": 76.9,
+   "mikseri": 75.0,
+   "monitori": 71.4,
+   "cd-levyt": 68.2,
+   "taputtava yleisö": 63.8,
+   "järjestyksenvalvoja": 61.2,
+   "aurinkolasit": 60.0,
+   "puhelin": 58.8,
+   "hattu": 56.6,
+   "popcorn": 55.6,
+   "savukone": 53.6,
+   "makkara": 51.7,
+   "terassi": 49.2,
+   "tupakkapaikka": 46.9,
+   "mikkisuoja": 44.8,
+   "taustavideo": 42.9,
+   "piuhat": 42.3,
+   "duetto": 41.7,
+   "eläkeläiset": 40.0,
+   "ystävykset": 38.5,
+   "juliste": 37.0,
+   "tuomaristo": 35.7,
+   "käsilaukku": 34.9,
+   "kello": 34.1,
+   "vesilasi": 33.7,
+   "narikka": 32.6,
+   "neonvalo": 31.6,
+   "tuhkakuppi": 30.6,
+   "maksupääte": 30.0,
+   "humppaava pariskunta": 29.1,
+   "kahvi": 28.3,
+   "tamburiini": 27.5,
+   "ujo laulaja": 26.8,
+   "pokaali": 26.5,
+   "tatuointi": 26.3,
+   "verkkarit": 25.6,
+   "tekokukat": 25.0,
+   "suomen lippu": 24.4,
+   "äänimies": 23.8
+  },
+  "r8-sana-tanssitunti": {
+   "tanssija": 1500.0,
+   "peili": 1000.0,
+   "opettaja": 750.0,
+   "tanssikengät": 600.0,
+   "musiikki": 500.0,
+   "kaiutin": 428.6,
+   "balettitossut": 375.0,
+   "tanssisali": 333.3,
+   "tanko": 300.0,
+   "vesipullo": 272.7,
+   "tutu": 250.0,
+   "hiki": 230.8,
+   "trikoot": 214.3,
+   "pari": 200.0,
+   "hame": 187.5,
+   "lenkkarit": 176.5,
+   "ryhmä": 166.7,
+   "nuttura": 157.9,
+   "tanssiaskeleet": 150.0,
+   "piruetti": 142.9,
+   "pyyhe": 136.4,
+   "spagaatti": 130.4,
+   "balettipuku": 125.0,
+   "piano": 120.0,
+   "koreografia": 115.4,
+   "lämmittely": 111.1,
+   "topit": 107.1,
+   "collegehousut": 100.0,
+   "puhelin": 96.8,
+   "valot": 93.8,
+   "korkokengät": 90.9,
+   "jalat": 88.2,
+   "pukuhuone": 85.7,
+   "kärkitossut": 83.3,
+   "säärystimet": 81.1,
+   "penkki": 78.9,
+   "steppikengät": 73.2,
+   "viuhka": 69.8,
+   "huivi": 66.7,
+   "nauha": 63.8,
+   "hikinauha": 62.5,
+   "lippis": 61.2,
+   "polvisuojat": 58.8,
+   "suihku": 56.6,
+   "vaatenaulakko": 54.5,
+   "kello": 51.7,
+   "hiphop": 50.8,
+   "mikrofoni": 50.0,
+   "vanne": 48.4,
+   "kepit": 46.9,
+   "rumpu": 45.5,
+   "vanhemmat": 44.1,
+   "ikkuna": 42.9,
+   "reppu": 41.7,
+   "verho": 41.1,
+   "hiuspinnit": 40.0,
+   "hiuslakka": 39.0,
+   "meikki": 38.0,
+   "esiintymisasu": 37.0,
+   "kunniakirja": 36.1,
+   "juliste": 35.3,
+   "rakko": 34.9,
+   "valssi": 34.1,
+   "salsa": 33.3,
+   "jazztanssi": 32.6,
+   "pallo": 32.3,
+   "twerkkaus": 31.9,
+   "ilmastointi": 31.6,
+   "kumarrus": 31.2,
+   "kädet": 30.6,
+   "urheiluteippi": 30.0,
+   "esiintymislava": 29.1,
+   "videokamera": 28.6,
+   "välipala": 28.0,
+   "läsnäololista": 27.5,
+   "jumppamatto": 27.3,
+   "tanssitossut": 27.0,
+   "paljaat jalat": 26.5,
+   "hopeasandaalit": 26.1
+  },
+  "r8-sana-ooppera": {
+   "laulaja": 1500.0,
+   "tanssija": 1000.0,
+   "orkesteri": 750.0,
+   "lava": 600.0,
+   "yleisö": 500.0,
+   "tutu": 428.6,
+   "balettitossut": 375.0,
+   "esirippu": 333.3,
+   "puvut": 300.0,
+   "joutsen": 272.7,
+   "mekko": 250.0,
+   "lavasteet": 230.8,
+   "kapellimestari": 214.3,
+   "viulu": 200.0,
+   "kiikarit": 187.5,
+   "peruukki": 176.5,
+   "valot": 166.7,
+   "piruetti": 157.9,
+   "piano": 150.0,
+   "kuoro": 142.9,
+   "kukat": 136.4,
+   "samppanja": 130.4,
+   "prinsessa": 125.0,
+   "meikki": 120.0,
+   "käsiohjelma": 115.4,
+   "orkesterimonttu": 111.1,
+   "istuin": 107.1,
+   "aitio": 103.4,
+   "taputus": 100.0,
+   "kattokruunu": 96.8,
+   "trikoot": 93.8,
+   "prinssi": 90.9,
+   "narikka": 88.2,
+   "nuotit": 85.7,
+   "naamio": 83.3,
+   "mikrofoni": 81.1,
+   "väliaika": 78.9,
+   "miekka": 76.9,
+   "pääsylippu": 75.0,
+   "hyppy": 73.2,
+   "tekstitys": 69.8,
+   "viikinkikypärä": 66.7,
+   "taikahuilu": 65.2,
+   "pähkinänsärkijä": 63.8,
+   "kruunu": 61.2,
+   "kuningas": 57.7,
+   "kuningatar": 55.6,
+   "frakki": 53.6,
+   "tikari": 51.7,
+   "tahtipuikko": 49.2,
+   "harppu": 47.6,
+   "marmoriportaat": 46.9,
+   "sello": 46.2,
+   "korut": 44.8,
+   "kumarrus": 44.1,
+   "rakastavaiset": 42.9,
+   "suudelma": 41.7,
+   "höyhenet": 41.1,
+   "mustasukkainen aviomies": 40.5,
+   "hiirikuningas": 39.0,
+   "haamu": 38.5,
+   "sotilas": 38.0,
+   "noita": 37.0,
+   "keiju": 36.1,
+   "viuhka": 34.9,
+   "hattu": 34.1,
+   "viitta": 33.3,
+   "korsetti": 32.3,
+   "nuttura": 31.6,
+   "savukone": 30.9,
+   "lumihiutale": 30.3,
+   "joulukuusi": 29.4,
+   "linna": 28.8,
+   "metsä": 28.3,
+   "kuiskaaja": 27.5,
+   "lapsitanssijat": 27.3,
+   "vahtimestari": 27.0,
+   "puhelin": 26.5,
+   "oopperatalo": 26.1,
+   "hevonen": 25.4,
+   "myrkkypullo": 25.0,
+   "kuolema": 24.8,
+   "kirje": 24.6,
+   "toreador": 24.2,
+   "carmen": 23.6,
+   "pyörivä näyttämö": 23.3,
+   "juliste": 22.9,
+   "juhlavaatteet": 22.6,
+   "punainen matto": 22.4,
+   "kynttilä": 22.1,
+   "pöytä": 21.7,
+   "sänky": 21.4,
+   "ikkuna": 21.0,
+   "pilvi": 20.7,
+   "nostot": 20.4
+  },
+  "r8-sana-soitinkauppa": {
+   "kitara": 1500.0,
+   "piano": 1000.0,
+   "rummut": 750.0,
+   "plektra": 600.0,
+   "sähkökitara": 500.0,
+   "viulu": 428.6,
+   "kitarankielet": 375.0,
+   "basso": 333.3,
+   "mikrofoni": 300.0,
+   "nuotit": 272.7,
+   "vahvistin": 250.0,
+   "rumpukapulat": 230.8,
+   "trumpetti": 214.3,
+   "huilu": 200.0,
+   "kaiutin": 187.5,
+   "saksofoni": 176.5,
+   "syntetisaattori": 166.7,
+   "ukulele": 157.9,
+   "nokkahuilu": 150.0,
+   "haitari": 142.9,
+   "nuottiteline": 136.4,
+   "huuliharppu": 130.4,
+   "kitaralaukku": 125.0,
+   "virityslaite": 120.0,
+   "kuulokkeet": 115.4,
+   "sello": 111.1,
+   "triangeli": 107.1,
+   "kantele": 103.4,
+   "klarinetti": 100.0,
+   "johdot": 96.8,
+   "tamburiini": 93.8,
+   "mikkiteline": 90.9,
+   "hihna": 88.2,
+   "efektipedaali": 85.7,
+   "marakassit": 83.3,
+   "kitarateline": 81.1,
+   "flyygeli": 78.9,
+   "sähköpiano": 76.9,
+   "kontrabasso": 75.0,
+   "banjo": 73.2,
+   "metronomi": 69.8,
+   "rumpujakkara": 68.2,
+   "capo": 66.7,
+   "mandoliini": 63.8,
+   "dj-laite": 62.5,
+   "lehti": 61.2,
+   "jousi": 60.0,
+   "hartsi": 58.8,
+   "t-paita": 57.7,
+   "äänikortti": 56.6,
+   "mikseri": 54.5,
+   "djembe": 51.7,
+   "cajon": 50.0,
+   "kellopeli": 49.2,
+   "bongot": 48.4,
+   "pasuuna": 46.9,
+   "lautanen": 46.2,
+   "tuuba": 45.5,
+   "harppu": 44.1,
+   "sähköviulu": 42.3,
+   "urut": 41.1,
+   "rumpukalvo": 40.0,
+   "bassorummun pedaali": 39.0,
+   "korvatulpat": 38.0,
+   "rumpukone": 37.0,
+   "looper": 36.1,
+   "slide": 34.9,
+   "puhdistusaine": 34.5,
+   "kazoo": 34.1,
+   "didgeridoo": 33.3,
+   "oboe": 32.6,
+   "fagotti": 31.9,
+   "käyrätorvi": 31.2,
+   "oppikirja": 30.6,
+   "kornetti": 30.3,
+   "melodika": 29.7,
+   "okariina": 29.1,
+   "tinapilli": 28.6,
+   "sähkörummut": 28.0,
+   "studiomonitorit": 27.5,
+   "midi-koskettimisto": 27.0,
+   "puhdistusliina": 26.3,
+   "lahjakortti": 25.9,
+   "plektrakotelo": 25.4,
+   "langaton lähetin": 25.0,
+   "suukappale": 24.6,
+   "talla": 24.2,
+   "virityskoneisto": 23.6,
+   "sormustimet": 23.4,
+   "rytmimuna": 23.3,
+   "guiro": 22.9,
+   "harmoni": 22.6,
+   "teräskielinen kitara": 22.2,
+   "nylonkielinen kitara": 21.9,
+   "12-kielinen kitara": 21.6,
+   "virityshaarukka": 21.1,
+   "lehmänkello": 21.0,
+   "nauhuri": 20.8,
+   "soitinvakuutus": 20.5,
+   "soittotunnit": 20.3,
+   "munnharppu": 20.1,
+   "balalaikka": 20.0,
+   "sitra": 19.7
+  },
+  "r8-sana-katusoittaja": {
+   "kitara": 1500.0,
+   "hattu": 1000.0,
+   "mikrofoni": 750.0,
+   "kitaralaukku": 600.0,
+   "haitari": 500.0,
+   "viulu": 428.6,
+   "kaiutin": 375.0,
+   "rahat": 333.3,
+   "vahvistin": 300.0,
+   "rummut": 272.7,
+   "huuliharppu": 250.0,
+   "koira": 230.8,
+   "nuotit": 214.3,
+   "trumpetti": 200.0,
+   "tuoli": 187.5,
+   "saksofoni": 176.5,
+   "rahakuppi": 166.7,
+   "huilu": 157.9,
+   "nuottiteline": 150.0,
+   "plektra": 142.9,
+   "tamburiini": 136.4,
+   "kyltti": 130.4,
+   "puhelin": 125.0,
+   "aurinkolasit": 120.0,
+   "ukulele": 115.4,
+   "mikkiteline": 111.1,
+   "johdot": 107.1,
+   "vesipullo": 103.4,
+   "cd-levyt": 100.0,
+   "reppu": 96.8,
+   "takki": 93.8,
+   "kaveri": 90.9,
+   "pipo": 88.2,
+   "huivi": 85.7,
+   "sormikkaat": 83.3,
+   "qr-koodi": 81.1,
+   "laulaja": 78.9,
+   "akku": 76.9,
+   "sateenvarjo": 75.0,
+   "kahvi": 73.2,
+   "triangeli": 71.4,
+   "kitaranhihna": 69.8,
+   "kontrabasso": 66.7,
+   "sello": 62.5,
+   "saappaat": 61.2,
+   "banjo": 60.0,
+   "cajon": 56.6,
+   "kantele": 54.5,
+   "matto": 51.7,
+   "olut": 50.8,
+   "eväät": 50.0,
+   "ämpäri": 49.2,
+   "kattilat": 47.6,
+   "parta": 46.9,
+   "apina": 45.5,
+   "posetiivi": 44.1,
+   "didgeridoo": 42.3,
+   "panhuilu": 41.1,
+   "kitarankielet": 40.5,
+   "säkkipilli": 39.5,
+   "capo": 39.0,
+   "kello": 38.5,
+   "marakassit": 38.0,
+   "mandoliini": 37.0,
+   "syntetisaattori": 35.7,
+   "piano": 34.9,
+   "tietokone": 34.5,
+   "bongorummut": 34.1,
+   "viritysmittari": 33.7,
+   "looper": 33.0,
+   "jalkarumpu": 31.9,
+   "ilmapallo": 30.9,
+   "ketju": 30.3,
+   "farkut": 29.4,
+   "pyörä": 28.8,
+   "matkalaukku": 28.0,
+   "lapsi": 27.8,
+   "kissa": 27.5,
+   "lintu": 26.8,
+   "naamio": 26.1,
+   "klovnin nenä": 25.6,
+   "kynttilä": 25.0,
+   "esiintymislupa": 24.6,
+   "tatuointi": 24.0,
+   "tupakka": 23.6,
+   "peitto": 23.4,
+   "sanoituskirja": 23.1,
+   "klarinetti": 22.6,
+   "pasuuna": 22.2,
+   "steel drum": 21.7,
+   "maksupääte": 21.6,
+   "soittorasia": 21.4,
+   "ystävät": 21.0,
+   "tarrat": 20.7,
+   "kansanpuku": 20.3
+  },
+  "r8-sana-tanssilava": {
+   "tanssijat": 1500.0,
+   "orkesteri": 1000.0,
+   "laulaja": 750.0,
+   "haitari": 600.0,
+   "lava": 500.0,
+   "tanssikengät": 428.6,
+   "mikrofoni": 375.0,
+   "hame": 333.3,
+   "valot": 300.0,
+   "naiset": 272.7,
+   "miehet": 250.0,
+   "järvi": 230.8,
+   "kitara": 214.3,
+   "makkara": 200.0,
+   "tanssilattia": 187.5,
+   "hyttynen": 176.5,
+   "penkki": 166.7,
+   "olut": 157.9,
+   "rummut": 150.0,
+   "kahvi": 142.9,
+   "puku": 136.4,
+   "kaiutin": 130.4,
+   "auto": 125.0,
+   "eläkeläiset": 120.0,
+   "metsä": 115.4,
+   "humppa": 111.1,
+   "tango": 107.1,
+   "nuoret": 103.4,
+   "valssi": 100.0,
+   "munkki": 96.8,
+   "kokko": 93.8,
+   "koivu": 90.9,
+   "viulu": 88.2,
+   "auringonlasku": 85.7,
+   "järjestyksenvalvoja": 83.3,
+   "kukat": 81.1,
+   "hattu": 78.9,
+   "laituri": 76.9,
+   "taskumatti": 73.2,
+   "juomapiste": 69.8,
+   "hiki": 66.7,
+   "perunalastut": 63.8,
+   "nenäliina": 62.5,
+   "basso": 60.0,
+   "saksofoni": 57.7,
+   "kravatti": 55.6,
+   "koskettimet": 54.5,
+   "moottoripyörä": 53.6,
+   "suudelma": 52.6,
+   "asuntovaunu": 51.7,
+   "juliste": 50.0,
+   "naulakko": 48.4,
+   "jenkka": 46.9,
+   "lippu": 46.2,
+   "letkajenkka": 44.8,
+   "ruusu": 43.5,
+   "juhannussalko": 41.7,
+   "linja-auto": 41.1,
+   "hyttysmyrkky": 40.5,
+   "vessa": 40.0,
+   "grilli": 39.5,
+   "lettu": 38.0,
+   "naistenhaku": 37.5,
+   "kaide": 37.0,
+   "katto": 35.7,
+   "pylväs": 34.9,
+   "tupakkapaikka": 34.1,
+   "lippukassa": 33.3,
+   "vaihtopaita": 33.0,
+   "talkki": 32.3,
+   "talkoolaiset": 31.2,
+   "tangokuningas": 30.9,
+   "arpajaiset": 30.6,
+   "vene": 30.0,
+   "lokki": 29.1,
+   "koira": 28.6,
+   "lapset": 27.8,
+   "tanssinopettaja": 27.3,
+   "peili": 26.8,
+   "paita": 26.1,
+   "mikkiteline": 25.6,
+   "limu": 25.2,
+   "savukone": 25.0,
+   "diskopallo": 24.6,
+   "soitinauto": 24.2,
+   "sade": 23.6,
+   "meikkipussi": 23.3
+  },
+  "r8-sana-euroviisut": {
+   "laulaja": 1500.0,
+   "lippu": 1000.0,
+   "juontaja": 750.0,
+   "yleisö": 600.0,
+   "pisteet": 500.0,
+   "lava": 428.6,
+   "valot": 375.0,
+   "mikrofoni": 333.3,
+   "tanssijat": 300.0,
+   "pokaali": 272.7,
+   "puvut": 250.0,
+   "käärijä": 230.8,
+   "tuulikone": 214.3,
+   "tuli": 200.0,
+   "äänestysnumero": 187.5,
+   "voittaja": 176.5,
+   "taustalaulaja": 166.7,
+   "green room": 157.9,
+   "savu": 150.0,
+   "paljetit": 142.9,
+   "konfetti": 130.4,
+   "selostaja": 120.0,
+   "pisteiden kertoja": 115.4,
+   "kamera": 111.1,
+   "kitara": 107.1,
+   "meikki": 103.4,
+   "hirviömaski": 96.8,
+   "kyyneleet": 93.8,
+   "kruunu": 90.9,
+   "sateenkaarilippu": 88.2,
+   "kännykkä": 85.7,
+   "piano": 83.3,
+   "postikortti": 81.1,
+   "viulu": 78.9,
+   "saunakiuas": 76.9,
+   "kartta": 73.2,
+   "samppanja": 69.8,
+   "halaus": 66.7,
+   "väliaikaesitys": 62.5,
+   "peruukki": 60.0,
+   "hehkuva sydän": 57.7,
+   "siivet": 56.6,
+   "suuri ruutu": 54.5,
+   "mainokset": 53.6,
+   "vaatteiden vaihto": 51.7,
+   "hattu": 50.0,
+   "palava piano": 47.6,
+   "hamsteripyörä": 46.2,
+   "tatuointi": 44.1,
+   "nukke": 42.9,
+   "korkokengät": 41.7,
+   "häviäjä": 41.1,
+   "turvamies": 40.0,
+   "rummut": 39.0,
+   "käsisydän": 38.5,
+   "perinnesoitin": 38.0,
+   "lumi": 37.5,
+   "kapellimestari": 37.0,
+   "portaat": 36.1,
+   "koroke": 35.3,
+   "trampoliini": 34.1,
+   "akrobaatti": 33.3,
+   "pukumiehet": 32.6,
+   "kansallispuku": 31.6,
+   "areena": 30.9,
+   "sade": 30.3,
+   "valvoja": 30.0,
+   "tähtisade": 29.4,
+   "pari": 28.6,
+   "kuuluttaja": 28.0,
+   "ilmapallo": 27.3,
+   "drag queen": 27.0,
+   "ketjut": 26.8,
+   "tuoli": 26.1,
+   "luistelija": 25.9,
+   "keppi": 25.6,
+   "jännittyneet ilmeet": 25.0,
+   "abba": 24.6,
+   "ukrainan lippu": 24.0,
+   "ruotsin lippu": 23.6,
+   "pilli": 23.1,
+   "kissa": 22.7,
+   "tikkaat": 22.6
+  },
+  "r8-sana-joulujuhla": {
+   "joulukuusi": 1500.0,
+   "joulupukki": 1000.0,
+   "lapset": 750.0,
+   "tontut": 600.0,
+   "tonttulakki": 500.0,
+   "kynttilä": 428.6,
+   "vanhemmat": 375.0,
+   "enkeli": 333.3,
+   "opettaja": 300.0,
+   "tiernapojat": 272.7,
+   "lahjat": 250.0,
+   "joulukoristeet": 230.8,
+   "seimi": 214.3,
+   "tähti": 200.0,
+   "piparit": 187.5,
+   "lava": 176.5,
+   "kuoro": 166.7,
+   "mikrofoni": 157.9,
+   "esirippu": 150.0,
+   "piano": 142.9,
+   "joulunäytelmä": 136.4,
+   "rehtori": 130.4,
+   "glögi": 125.0,
+   "jouluvalot": 120.0,
+   "joulutortut": 115.4,
+   "lucia-neito": 111.1,
+   "maria": 107.1,
+   "joosef": 103.4,
+   "riisipuuro": 100.0,
+   "kitara": 96.8,
+   "mummo": 93.8,
+   "tuolit": 90.9,
+   "tonttupuku": 83.3,
+   "nokkahuilu": 78.9,
+   "petteri punakuono": 75.0,
+   "tekolumi": 73.2,
+   "suklaa": 71.4,
+   "lucia-kruunu": 69.8,
+   "paimen": 66.7,
+   "koulubändi": 65.2,
+   "juontaja": 63.8,
+   "aasi": 62.5,
+   "lammas": 61.2,
+   "itämaan tietäjät": 60.0,
+   "herodes": 58.8,
+   "joulupukin puku": 57.7,
+   "murjaanien kuningas": 55.6,
+   "mänkki": 53.6,
+   "valkoinen mekko": 52.6,
+   "tanssiesitys": 51.7,
+   "knihti": 50.8,
+   "poronsarvet": 48.4,
+   "kello": 46.9,
+   "kantele": 46.2,
+   "adventtikalenteri": 45.5,
+   "kukat": 44.8,
+   "joulukortti": 44.1,
+   "olkipukki": 43.5,
+   "lumiukko": 42.9,
+   "kamera": 41.7,
+   "siivet": 41.1,
+   "lahjasäkki": 40.0,
+   "hopeanauha": 39.5,
+   "lumihiutale": 38.5,
+   "paita": 38.0,
+   "villasukat": 37.5,
+   "havut": 37.0,
+   "kaiuttimet": 36.1,
+   "pappi": 35.7,
+   "kahvi": 35.3,
+   "todistus": 34.5,
+   "jumppasali": 34.1,
+   "stipendi": 33.3,
+   "ohjelma": 32.3,
+   "mehu": 31.6,
+   "miekka": 31.2,
+   "itkevä lapsi": 30.6,
+   "vauva": 29.7,
+   "lavasteet": 28.8,
+   "lyhty": 28.3,
+   "kruunu päässä": 27.5,
+   "soihtu": 26.8,
+   "säestäjä": 26.1,
+   "adventtikynttelikkö": 25.6,
+   "piirileikki": 25.4,
+   "punainen nenä": 25.0,
+   "suomen lippu": 24.4,
+   "joulupallo": 24.0,
+   "naamio": 23.8,
+   "joulumuori": 23.4,
+   "haitari": 23.3
+  },
+  "r8-sana-soittimenosa": {
+   "kieli": 1500.0,
+   "pedaali": 1000.0,
+   "kaula": 750.0,
+   "kosketin": 600.0,
+   "jousi": 500.0,
+   "suukappale": 428.6,
+   "kalvo": 375.0,
+   "runko": 333.3,
+   "otelauta": 300.0,
+   "virityskoneisto": 272.7,
+   "mikrofoni": 250.0,
+   "talla": 230.8,
+   "venttiili": 214.3,
+   "lautanen": 200.0,
+   "kapula": 187.5,
+   "läppä": 176.5,
+   "nauha": 166.7,
+   "ääniaukko": 157.9,
+   "nappi": 150.0,
+   "palje": 142.9,
+   "lapa": 136.4,
+   "satula": 130.4,
+   "leukatuki": 125.0,
+   "sormiaukko": 120.0,
+   "bassorumpu": 115.4,
+   "lehti": 111.1,
+   "urkupilli": 107.1,
+   "vasara": 103.4,
+   "hihna": 100.0,
+   "hi-hat": 96.8,
+   "virvelirumpu": 93.8,
+   "tomi": 90.9,
+   "volumenappi": 88.2,
+   "kansi": 85.7,
+   "jalat": 83.3,
+   "sordiino": 81.1,
+   "vetoluisti": 78.9,
+   "pohja": 76.9,
+   "kampi": 75.0,
+   "plektrasuoja": 73.2,
+   "kampikammio": 69.8,
+   "olkatuki": 68.2,
+   "kellotorvi": 66.7,
+   "jouhet": 65.2,
+   "sointutanko": 62.5,
+   "pistoke": 61.2,
+   "puukieli": 60.0,
+   "lyömäpää": 57.7,
+   "kaikupohja": 55.6,
+   "pianon kielet": 53.6,
+   "kielipidin": 52.6,
+   "hienoviritin": 50.8,
+   "urkujen rekisteri": 49.2,
+   "jalkio": 47.6,
+   "kannatin": 46.9,
+   "piikki": 46.2,
+   "säkki": 44.8,
+   "sormituki": 44.1,
+   "bordunapilli": 43.5,
+   "melodiapilli": 42.3,
+   "huilun pää": 41.7,
+   "putki": 40.5,
+   "ligatuura": 39.5,
+   "vesiläppä": 38.5,
+   "metallikehys": 38.0,
+   "helistin": 37.5,
+   "nupit": 37.0,
+   "vanne": 36.6,
+   "snare-matto": 35.7,
+   "kaularauta": 35.3,
+   "sivut": 34.5,
+   "ääniraudat": 33.7,
+   "ääntöpylväs": 33.0,
+   "bassokoppa": 32.3,
+   "reuna": 31.6,
+   "rosetti": 30.9,
+   "potentiometri": 30.3,
+   "lähtöjakki": 30.0,
+   "vahvistin": 29.4,
+   "bassopuoli": 29.1,
+   "näyttö": 28.8,
+   "virityspultti": 28.6,
+   "kaiutin": 28.3,
+   "poikkisauva": 27.8,
+   "viulun kierukka": 27.3,
+   "polvivipu": 26.8,
+   "paininpala": 26.5,
+   "viputeline": 26.1,
+   "varsi": 25.6,
+   "tukirengas": 25.2,
+   "irtopuola": 24.8,
+   "f-aukko": 24.6,
+   "kannake": 24.4,
+   "merkkipisteet": 24.0
+  },
+  "r8-sana-esiintymisasu": {
+   "hattu": 1500.0,
+   "mekko": 1000.0,
+   "aurinkolasit": 750.0,
+   "nahkatakki": 600.0,
+   "farkut": 500.0,
+   "t-paita": 428.6,
+   "korkokengät": 375.0,
+   "hame": 333.3,
+   "lenkkarit": 300.0,
+   "housut": 272.7,
+   "puku": 250.0,
+   "saappaat": 230.8,
+   "takki": 214.3,
+   "kaulakoru": 200.0,
+   "lippis": 187.5,
+   "huivi": 176.5,
+   "huppari": 166.7,
+   "sukkahousut": 157.9,
+   "korvakorut": 150.0,
+   "toppi": 142.9,
+   "paljettimekko": 136.4,
+   "vyö": 130.4,
+   "sormus": 125.0,
+   "bikinit": 120.0,
+   "peruukki": 115.4,
+   "pipo": 111.1,
+   "shortsit": 107.1,
+   "hanskat": 103.4,
+   "rusetti": 100.0,
+   "solmio": 96.8,
+   "kauluspaita": 93.8,
+   "sukat": 90.9,
+   "rannekoru": 88.2,
+   "bodysuit": 85.7,
+   "maski": 83.3,
+   "haalari": 81.1,
+   "siivet": 76.9,
+   "alushousut": 75.0,
+   "legginsit": 73.2,
+   "cowboyhattu": 69.8,
+   "korsetti": 68.2,
+   "turkki": 66.7,
+   "neule": 65.2,
+   "maiharit": 63.8,
+   "hiuspanta": 62.5,
+   "platform-kengät": 61.2,
+   "cowboysaappaat": 57.7,
+   "lävistys": 55.6,
+   "baretti": 54.5,
+   "korvamonitori": 52.6,
+   "tatuointi": 50.0,
+   "meikki": 47.6,
+   "verkkarit": 46.2,
+   "trikoopuku": 44.1,
+   "bolero": 42.3,
+   "viitta": 41.7,
+   "poncho": 41.1,
+   "kimono": 39.5,
+   "henkselit": 39.0,
+   "tutu": 38.5,
+   "kansallispuku": 38.0,
+   "univormu": 37.5,
+   "pitkät saappaat": 37.0,
+   "aamutakki": 36.6,
+   "loimuhousut": 35.7,
+   "niittitakki": 34.5,
+   "lateksiasu": 33.7,
+   "sulkaboa": 32.6,
+   "bling": 31.6,
+   "kello": 30.9,
+   "sandaalit": 30.0,
+   "balleriinat": 29.1,
+   "pyjama": 28.6,
+   "liivi": 28.0,
+   "huntu": 27.8,
+   "pelipaita": 27.0,
+   "kruunu": 26.8,
+   "maastohousut": 26.5,
+   "hawaiji-lei": 25.9,
+   "trumpettihousut": 25.6,
+   "kaulapanta": 25.2,
+   "silmälappu": 24.8,
+   "collegehousut": 24.6,
+   "farkkutakki": 24.4,
+   "silmälasit": 24.2,
+   "käsivarsinauha": 23.6,
+   "lepakkoviitta": 23.3,
+   "nahkahame": 22.7
+  },
+  "r8-sana-hiustyyli": {
+   "pitkät hiukset": 1500.0,
+   "blondi": 1000.0,
+   "kalju": 750.0,
+   "punainen": 600.0,
+   "musta": 500.0,
+   "letit": 428.6,
+   "rastat": 375.0,
+   "lyhyt": 333.3,
+   "ruskea": 300.0,
+   "kiharat": 272.7,
+   "poninhäntä": 250.0,
+   "afro": 230.8,
+   "irokeesi": 214.3,
+   "takatukka": 200.0,
+   "nuttura": 187.5,
+   "siili": 176.5,
+   "vihreä": 166.7,
+   "sininen": 157.9,
+   "pinkki": 150.0,
+   "polkkatukka": 142.9,
+   "suorat hiukset": 136.4,
+   "permanentti": 130.4,
+   "otsatukka": 125.0,
+   "violetti": 120.0,
+   "harmaa": 115.4,
+   "pottatukka": 111.1,
+   "oranssi": 107.1,
+   "keltainen": 103.4,
+   "raidat": 100.0,
+   "hopea": 96.8,
+   "puolipitkä": 93.8,
+   "ombre": 90.9,
+   "piikit": 88.2,
+   "sivusiili": 85.7,
+   "sateenkaaritukka": 83.3,
+   "pidennykset": 81.1,
+   "peruukki": 78.9,
+   "kultainen": 75.0,
+   "elvis-tukka": 73.2,
+   "keesi": 69.8,
+   "pixie": 68.2,
+   "keskijakaus": 66.7,
+   "sekainen": 63.8,
+   "sivujakaus": 62.5,
+   "mehiläispesä": 60.0,
+   "rasvatukka": 58.8,
+   "tuuhea": 57.7,
+   "cornrows": 56.6,
+   "nutturakampaus": 55.6,
+   "kulmaletti": 54.5,
+   "pullonpohja": 53.6,
+   "bieber-tukka": 52.6,
+   "mustavalkoinen": 51.7,
+   "geelipiikit": 50.0,
+   "curtain bangs": 47.6,
+   "turkoosi": 46.2,
+   "kupari": 44.1,
+   "hennattu": 42.9,
+   "pellavapää": 41.1,
+   "buzz cut": 40.0,
+   "kaksi nutturaa": 39.5,
+   "flat top": 38.5,
+   "fade": 37.5,
+   "samuraituukka": 36.6,
+   "emotukka": 36.1,
+   "kerrosleikkaus": 35.7,
+   "rusettipää": 35.3,
+   "helmiletit": 34.5,
+   "kikkarapää": 33.3,
+   "mohikaani": 32.6,
+   "laineet": 32.3,
+   "tukka silmillä": 31.6,
+   "niskatukka": 30.9,
+   "hajareuna": 30.0,
+   "liilat raidat": 29.4,
+   "pulisongit": 28.6,
+   "sivuponnari": 28.0,
+   "valkaistu": 27.3,
+   "leijonanharja": 26.8
+  },
+  "r8-sana-ihmisaani": {
+   "pieru": 1500.0,
+   "taputus": 1000.0,
+   "laulu": 750.0,
+   "röyhtäys": 600.0,
+   "puhe": 500.0,
+   "vihellys": 428.6,
+   "huuto": 375.0,
+   "nauru": 333.3,
+   "itku": 300.0,
+   "yskä": 272.7,
+   "aivastus": 250.0,
+   "kuorsaus": 230.8,
+   "kuiskaus": 214.3,
+   "hyräily": 200.0,
+   "hikka": 187.5,
+   "hengitys": 176.5,
+   "napsautus": 166.7,
+   "kiljunta": 157.9,
+   "vatsan kurina": 150.0,
+   "niiskutus": 142.9,
+   "haukotus": 136.4,
+   "askeleet": 130.4,
+   "huokaus": 125.0,
+   "beatbox": 120.0,
+   "sydämenlyönti": 115.4,
+   "murina": 111.1,
+   "suudelma": 107.1,
+   "maiskutus": 103.4,
+   "räppäys": 100.0,
+   "nivelten naksuminen": 96.8,
+   "örinä": 93.8,
+   "voihkaisu": 90.9,
+   "oksentaminen": 88.2,
+   "hampaiden narskutus": 85.7,
+   "mumina": 83.3,
+   "joiku": 81.1,
+   "jodlaus": 78.9,
+   "hihitys": 76.9,
+   "kainalopieru": 75.0,
+   "ulvonta": 73.2,
+   "ryystäminen": 69.8,
+   "vinkaisu": 68.2,
+   "hurraus": 66.7,
+   "pissaaminen": 65.2,
+   "hammasten kalina": 63.8,
+   "läimäytys": 62.5,
+   "naksautus": 61.2,
+   "nieleminen": 60.0,
+   "juoksu": 57.7,
+   "tanssiminen": 54.5,
+   "korahdus": 53.6,
+   "pärinä": 52.6,
+   "eläimen matkiminen": 50.8,
+   "päristys": 50.0,
+   "hyssyttely": 48.4,
+   "syljeskely": 46.9,
+   "tuhina": 46.2,
+   "vaikertaminen": 45.5,
+   "köhiminen": 44.8,
+   "hyppy": 43.5,
+   "kehräys": 42.9,
+   "raapiminen": 42.3,
+   "polviin läiskytys": 41.7,
+   "koputus": 40.0,
+   "sössötys": 39.5,
+   "ylävitonen": 39.0,
+   "hampaiden naksautus": 37.5,
+   "käsien hieronta": 36.6,
+   "sormen poksautus poskesta": 35.3,
+   "yninä": 34.5,
+   "pureskelu": 34.1,
+   "komento": 33.3,
+   "komppaus": 32.6,
+   "kurkkulaulu": 31.6,
+   "örinälaulu": 30.9,
+   "korvien suhina": 30.0,
+   "pulina": 29.4,
+   "kurlaus": 29.1,
+   "trillaus": 28.6,
+   "puhallus": 28.3,
+   "tuhahdus": 28.0
+  },
+  "r8-sana-stadion": {
+   "huuto": 1500.0,
+   "taputus": 1000.0,
+   "pillin vihellys": 750.0,
+   "torvi": 600.0,
+   "kannustus": 500.0,
+   "musiikki": 428.6,
+   "hurraus": 375.0,
+   "kuuluttaja": 333.3,
+   "rummut": 300.0,
+   "buuaus": 272.7,
+   "laulu": 250.0,
+   "vuvuzela": 230.8,
+   "kiekon kolahdus": 214.3,
+   "mailojen kolina": 200.0,
+   "pallon potku": 187.5,
+   "luistimet": 176.5,
+   "maali": 166.7,
+   "kello": 157.9,
+   "maammelaulu": 150.0,
+   "kirosanat": 142.9,
+   "pelaajien huudot": 136.4,
+   "valmentajan huuto": 130.4,
+   "puhe": 125.0,
+   "taklaus": 120.0,
+   "nauru": 115.4,
+   "jalkojen tömistys": 111.1,
+   "hyvä suomi": 107.1,
+   "seven nation army": 103.4,
+   "den glider in": 100.0,
+   "we will rock you": 96.8,
+   "räikkä": 93.8,
+   "tappelu": 90.9,
+   "aalto": 88.2,
+   "lasten kiljunta": 85.7,
+   "olé olé": 83.3,
+   "mainos": 81.1,
+   "tuomarin tuomio": 78.9,
+   "huokaus": 76.9,
+   "itku": 75.0,
+   "tuolien pauke": 73.2,
+   "lippujen liehunta": 68.2,
+   "myyjän huuto": 63.8,
+   "juoksuaskeleet": 62.5,
+   "cheerleaderit": 61.2,
+   "lähtölaukaus": 58.8,
+   "jääkone": 57.7,
+   "pleksin kolina": 54.5,
+   "tuuletus": 52.6,
+   "urut": 50.0,
+   "dj": 49.2,
+   "yskä": 47.6,
+   "tölkin avaaminen": 46.9,
+   "puhelimen soittoääni": 46.2,
+   "kalina": 45.5,
+   "kahina": 44.8,
+   "hiljaisuus": 44.1,
+   "pallo verkkoon": 42.3,
+   "helikopteri": 41.7,
+   "tuuli": 41.1,
+   "mailan katkeaminen": 40.5,
+   "ilotulitus": 40.0,
+   "linnut": 39.5,
+   "ilmatorvi": 38.0,
+   "megafoni": 36.6,
+   "tv-selostaja": 35.7,
+   "maalivahdin torjunta": 34.9,
+   "popcornkone": 34.5,
+   "kolikot": 33.3,
+   "ilmastointi": 32.6,
+   "lehmänkello": 31.6,
+   "koira": 30.6
+  },
+  "r8-sana-kaupunkiaani": {
+   "auto": 1500.0,
+   "tööttäys": 1000.0,
+   "puhe": 750.0,
+   "ambulanssi": 600.0,
+   "ratikka": 500.0,
+   "bussi": 428.6,
+   "musiikki": 375.0,
+   "askeleet": 333.3,
+   "linnut": 300.0,
+   "huuto": 272.7,
+   "poliisiauto": 250.0,
+   "moottoripyörä": 230.8,
+   "paloauto": 214.3,
+   "mopo": 200.0,
+   "koiran haukku": 187.5,
+   "liikennevalot": 176.5,
+   "katusoittaja": 166.7,
+   "rakennustyömaa": 157.9,
+   "polkupyörän kello": 150.0,
+   "nauru": 142.9,
+   "lasten itku": 136.4,
+   "juna": 130.4,
+   "puhelimen soittoääni": 125.0,
+   "laulu": 120.0,
+   "jarrujen kirskunta": 115.4,
+   "kirkonkellot": 111.1,
+   "roska-auto": 107.1,
+   "lentokone": 103.4,
+   "tuuli": 100.0,
+   "humalaisen örinä": 96.8,
+   "sade": 93.8,
+   "sähköpotkulauta": 90.9,
+   "kuorma-auto": 88.2,
+   "helikopteri": 85.7,
+   "ukkonen": 83.3,
+   "skeittilauta": 81.1,
+   "matkalaukun pyörät": 76.9,
+   "lumiaura": 73.2,
+   "lehtipuhallin": 69.8,
+   "vasara": 66.7,
+   "ruohonleikkuri": 65.2,
+   "moottorisaha": 62.5,
+   "harjakone": 58.8,
+   "vaunut": 57.7,
+   "varashälytin": 56.6,
+   "torikauppias": 53.6,
+   "ovi": 52.6,
+   "jäätelöauton musiikki": 51.7,
+   "yskä": 50.8,
+   "vihellys": 49.2,
+   "lasin rikkoutuminen": 48.4,
+   "pilli": 47.6,
+   "mielenosoitus": 46.2,
+   "ilotulitus": 44.8,
+   "pullonkerääjä": 44.1,
+   "kaiutin": 42.9,
+   "kuulutus": 41.1,
+   "nastarenkaat": 40.0,
+   "suihkulähde": 39.0,
+   "hevonen": 38.5,
+   "kissa": 37.5,
+   "kaivinkone": 37.0,
+   "moottorin käynnistys": 36.1,
+   "sähköauton hurina": 35.7,
+   "kolari": 35.3,
+   "laivan torvi": 34.9,
+   "terassi": 34.5,
+   "pakoputken pauke": 34.1,
+   "kuiskaus": 33.3,
+   "suudelma": 32.6,
+   "lipputangon kilinä": 31.6,
+   "rotta": 30.9,
+   "tuulikello": 30.0,
+   "ilmastointi": 29.4,
+   "kaupan ovikello": 28.6,
+   "haitari": 28.3,
+   "avaimet": 28.0,
+   "roskis": 27.3,
+   "mainos": 26.8
+  },
+  "r8-sana-tanssiliike": {
+   "piruetti": 1500.0,
+   "moonwalk": 1000.0,
+   "spagaatti": 750.0,
+   "hyppy": 600.0,
+   "twerkkaus": 500.0,
+   "dab": 428.6,
+   "floss": 375.0,
+   "macarena": 333.3,
+   "valssi": 300.0,
+   "käännös": 272.7,
+   "robotti": 250.0,
+   "tango": 230.8,
+   "potku": 214.3,
+   "lantion keinutus": 200.0,
+   "kärrynpyörä": 187.5,
+   "ketjutanssi": 176.5,
+   "taputus": 166.7,
+   "käsien heilutus": 157.9,
+   "aalto": 150.0,
+   "mato": 142.9,
+   "humppa": 136.4,
+   "jenkka": 130.4,
+   "salsa": 125.0,
+   "polkka": 120.0,
+   "samba": 115.4,
+   "päällä pyöriminen": 111.1,
+   "kuperkeikka": 107.1,
+   "plié": 103.4,
+   "kumarrus": 100.0,
+   "sivuaskel": 96.8,
+   "foksi": 93.8,
+   "twist": 90.9,
+   "käsilläseisonta": 88.2,
+   "gangnam style": 85.7,
+   "steppi": 83.3,
+   "vaihtoaskel": 81.1,
+   "nosto": 78.9,
+   "griddy": 76.9,
+   "cha-cha-cha": 75.0,
+   "hiihtoliike": 71.4,
+   "grapevine": 68.2,
+   "arabeski": 65.2,
+   "grand jeté": 62.5,
+   "box step": 60.0,
+   "running man": 57.7,
+   "six step": 55.6,
+   "pään heilutus": 54.5,
+   "freeze": 53.6,
+   "ojennus": 51.7,
+   "keinunta": 50.0,
+   "ilmakitara": 48.4,
+   "pogo": 46.9,
+   "sormien napsautus": 45.5,
+   "haaraperushyppy": 44.8,
+   "jazzkädet": 44.1,
+   "renegade": 42.9,
+   "relevé": 42.3,
+   "nae nae": 41.7,
+   "charleston": 40.5,
+   "can-can": 39.5,
+   "shimmy": 39.0,
+   "lepakko": 38.5,
+   "baby freeze": 37.5,
+   "popping": 36.6,
+   "krumppaus": 35.7,
+   "stanky leg": 34.9,
+   "harlem shake": 34.1,
+   "crip walk": 33.3,
+   "shuffle": 32.6,
+   "chassé": 32.3,
+   "triplaaskel": 31.9,
+   "rock step": 31.2,
+   "kick ball change": 30.6,
+   "pas de bourrée": 30.0,
+   "tendu": 29.4,
+   "fouetté": 28.8,
+   "tuulimylly": 28.6,
+   "pas de deux": 28.3,
+   "battement": 28.0,
+   "entrechat": 27.8,
+   "assemblé": 27.3,
+   "port de bras": 26.8,
+   "taivutus": 26.5,
+   "ensimmäinen asento": 26.3,
+   "ocho": 25.9,
+   "gancho": 25.4,
+   "korte": 25.0,
+   "promenadi": 24.6,
+   "ristiaskel": 24.2,
+   "liuku": 23.8,
+   "polvennosto": 23.4,
+   "polvilleen meno": 23.1,
+   "kantapääkierros": 22.7,
+   "marssi": 22.4,
+   "vispilä": 22.1,
+   "ankkatanssi": 21.7,
+   "käsien pyöritys": 21.4,
+   "lasso": 21.1,
+   "uintiliike": 20.8,
+   "ylävitonen": 20.5,
+   "spin": 20.3,
+   "body wave": 20.0
+  },
+  "r8-sana-tanssipaikka": {
+   "disko": 1500.0,
+   "yökerho": 1000.0,
+   "tanssilava": 750.0,
+   "baari": 600.0,
+   "koti": 500.0,
+   "tanssilattia": 428.6,
+   "häät": 375.0,
+   "juhlat": 333.3,
+   "olohuone": 300.0,
+   "koulu": 272.7,
+   "tanssisali": 250.0,
+   "festarit": 230.8,
+   "konsertti": 214.3,
+   "keittiö": 200.0,
+   "katu": 187.5,
+   "ruotsinlaiva": 176.5,
+   "suihku": 166.7,
+   "ranta": 157.9,
+   "makuuhuone": 150.0,
+   "seurantalo": 142.9,
+   "piha": 136.4,
+   "puisto": 130.4,
+   "tori": 125.0,
+   "metsä": 120.0,
+   "nuorisotalo": 115.4,
+   "mökki": 111.1,
+   "kuntosali": 107.1,
+   "vanhojen tanssit": 103.4,
+   "oopperatalo": 100.0,
+   "teatteri": 96.8,
+   "sänky": 93.8,
+   "linnan juhlat": 90.9,
+   "stadion": 88.2,
+   "karaokebaari": 85.7,
+   "auto": 83.3,
+   "silta": 81.1,
+   "juhannusjuhlat": 78.9,
+   "nurmikko": 76.9,
+   "tanssikilpailu": 75.0,
+   "pyörätie": 73.2,
+   "esiintymislava": 71.4,
+   "vintti": 69.8,
+   "bussipysäkki": 68.2,
+   "tanssiravintola": 63.8,
+   "päiväkoti": 62.5,
+   "katto": 61.2,
+   "huvipuisto": 60.0,
+   "hissi": 57.7,
+   "uimahalli": 56.6,
+   "kauppa": 55.6,
+   "museo": 53.6,
+   "hotelli": 51.7,
+   "kirkko": 50.8,
+   "jää": 49.2,
+   "työpaikka": 48.4,
+   "televisio-ohjelma": 47.6,
+   "polttarit": 46.9,
+   "bussi": 46.2,
+   "rave": 45.5,
+   "rappukäytävä": 44.8,
+   "tangomarkkinat": 44.1,
+   "ravintolalaiva": 42.3,
+   "heinälato": 41.1,
+   "armeija": 40.5,
+   "sateessa": 40.0,
+   "musiikkivideo": 39.5,
+   "tiktok": 38.5,
+   "opiskelijabileet": 37.5,
+   "saunatila": 36.1,
+   "juna": 35.7,
+   "autotalli": 35.3,
+   "leirintäalue": 34.1,
+   "tanssimatka": 33.7,
+   "rippileiri": 33.3,
+   "markkinat": 32.6,
+   "karnevaali": 31.6,
+   "vappu": 30.9,
+   "uudenvuodenjuhlat": 30.0,
+   "peilin edessä": 29.4,
+   "vanhainkoti": 29.1,
+   "vuori": 28.8,
+   "lentokenttä": 28.3,
+   "tanssimatto": 28.0,
+   "sirkus": 27.5,
+   "kaupungintalo": 27.0,
+   "stripklubi": 26.8,
+   "parkkipaikka": 26.5,
+   "oppitunti": 26.3
+  },
+  "r8-sana-musiikkinappi": {
+   "play": 1500.0,
+   "stop": 1000.0,
+   "pause": 750.0,
+   "volume": 600.0,
+   "virta": 500.0,
+   "seuraava": 428.6,
+   "edellinen": 375.0,
+   "kelaus": 333.3,
+   "äänitys": 300.0,
+   "kelaus taakse": 272.7,
+   "mykistys": 250.0,
+   "basso": 230.8,
+   "eject": 214.3,
+   "plus": 200.0,
+   "miinus": 187.5,
+   "shuffle": 176.5,
+   "repeat": 166.7,
+   "diskantti": 157.9,
+   "kanava": 150.0,
+   "radio": 136.4,
+   "tempo": 130.4,
+   "taajuuskorjain": 125.0,
+   "am/fm": 120.0,
+   "bluetooth": 115.4,
+   "menu": 111.1,
+   "kaiku": 107.1,
+   "ok": 103.4,
+   "tykkää": 100.0,
+   "mic": 96.8,
+   "viritys": 93.8,
+   "balanssi": 90.9,
+   "cd": 88.2,
+   "gain": 85.7,
+   "source": 83.3,
+   "tone": 81.1,
+   "herätys": 78.9,
+   "liukusäädin": 76.9,
+   "ajastin": 75.0,
+   "crossfader": 73.2,
+   "master": 71.4,
+   "soolo": 68.2,
+   "paluu": 65.2,
+   "cue": 63.8,
+   "äänivarren nosto": 61.2,
+   "metronomi": 57.7,
+   "rytmi": 55.6,
+   "scan": 54.5,
+   "mid": 53.6,
+   "transpose": 52.6,
+   "phones": 51.7,
+   "sustain": 50.8,
+   "pitch": 49.2,
+   "vibrato": 48.4,
+   "chorus": 46.9,
+   "soundin valinta": 46.2,
+   "delay": 44.8,
+   "numeronäppäimet": 44.1,
+   "mikin valitsin": 42.9,
+   "usb": 41.7,
+   "phono": 40.0,
+   "kasetti": 39.5,
+   "muisti": 39.0,
+   "kello": 37.5,
+   "lock": 37.0,
+   "valo": 36.6,
+   "open": 35.3,
+   "loudness": 34.5,
+   "surround": 34.1,
+   "dolby": 33.3,
+   "karaoke": 32.6,
+   "jaa": 32.3,
+   "lisää jonoon": 31.6,
+   "lyriikat": 30.6,
+   "reset": 30.3,
+   "sync": 30.0,
+   "midi": 29.1,
+   "pan": 28.6,
+   "kompressori": 27.8,
+   "presence": 27.3,
+   "standby": 26.5,
+   "phantom": 26.1,
+   "start": 25.6,
+   "talkback": 25.4,
+   "oktaavi": 25.2
+  },
+  "r8-sana-kulkuneuvo": {
+   "Auto": 1500.0,
+   "Juna": 1000.0,
+   "Laiva": 750.0,
+   "Lentokone": 600.0,
+   "Polkupyörä": 500.0,
+   "Mersu": 428.6,
+   "Bussi": 375.0,
+   "Moottoripyörä": 333.3,
+   "Vene": 300.0,
+   "Mopo": 272.7,
+   "Taksi": 250.0,
+   "Cadillac": 230.8,
+   "Raketti": 214.3,
+   "Sukellusvene": 200.0,
+   "Porsche": 187.5,
+   "Ferrari": 176.5,
+   "Rekka": 166.7,
+   "Volvo": 157.9,
+   "Bemari": 150.0,
+   "Traktori": 142.9,
+   "Toyota": 136.4,
+   "Raitiovaunu": 130.4,
+   "Helikopteri": 125.0,
+   "Mustang": 120.0,
+   "Corvette": 115.4,
+   "Limusiini": 111.1,
+   "Ambulanssi": 107.1,
+   "Ford": 103.4,
+   "Datsun": 100.0,
+   "Tesla": 96.8,
+   "Audi": 93.8,
+   "Kuplavolkkari": 90.9,
+   "Lamborghini": 88.2,
+   "Chevrolet": 85.7,
+   "Metro": 83.3,
+   "Skootteri": 81.1,
+   "Rolls Royce": 78.9,
+   "Opel": 76.9,
+   "Reki": 75.0,
+   "Jaguar": 73.2,
+   "Asuntovaunu": 71.4,
+   "Hevoskärryt": 69.8,
+   "Rullalauta": 68.2,
+   "Purjevene": 66.7,
+   "Rullaluistimet": 65.2,
+   "Hissi": 63.8,
+   "Ilmapallo": 61.2,
+   "Jeeppi": 58.8,
+   "Avaruusalus": 57.7,
+   "Tankki": 56.6,
+   "Lautta": 54.5,
+   "Kanootti": 53.6,
+   "Potkukelkka": 52.6,
+   "Yellow Cab": 51.7,
+   "Ruumisauto": 50.8,
+   "Rolleri": 50.0,
+   "Hävittäjä": 49.2,
+   "Veturi": 48.4,
+   "Vaunu": 46.9,
+   "Lentävä matto": 45.5,
+   "Lentävä lautanen": 44.1,
+   "Risteilijä": 42.9,
+   "Titanic": 41.7,
+   "Zeppelin": 41.1,
+   "Buick": 40.0,
+   "Pakettiauto": 39.5,
+   "Dodge": 39.0,
+   "Impala": 38.0,
+   "Harley-Davidson": 37.5,
+   "Thunderbird": 37.0,
+   "Cortina": 36.1,
+   "Pyörätuoli": 35.3
+  },
+  "r8-sana-vaate": {
+   "Kengät": 1500.0,
+   "Hattu": 1000.0,
+   "Mekko": 750.0,
+   "Farkut": 600.0,
+   "Takki": 500.0,
+   "Saappaat": 428.6,
+   "Hame": 375.0,
+   "Housut": 333.3,
+   "Paita": 300.0,
+   "Bikinit": 272.7,
+   "Sukat": 250.0,
+   "Aurinkolasit": 230.8,
+   "Korkokengät": 214.3,
+   "Sormus": 200.0,
+   "Kruunu": 187.5,
+   "Lakki": 176.5,
+   "Puku": 166.7,
+   "Huivi": 157.9,
+   "Vyö": 150.0,
+   "Pyjama": 142.9,
+   "Hanskat": 136.4,
+   "Tennarit": 130.4,
+   "Verkkarit": 125.0,
+   "Baretti": 120.0,
+   "Solmio": 115.4,
+   "Naamio": 111.1,
+   "Korut": 107.1,
+   "Alushousut": 103.4,
+   "Huppari": 100.0,
+   "Korvakorut": 96.8,
+   "Villapaita": 93.8,
+   "Rintaliivit": 90.9,
+   "Sandaalit": 88.2,
+   "Lakkikengät": 85.7,
+   "Morsiuspuku": 83.3,
+   "Univormu": 81.1,
+   "Turkki": 78.9,
+   "Tatuointi": 76.9,
+   "Rannekello": 75.0,
+   "Laukku": 73.2,
+   "Neuletakki": 69.8,
+   "Stetson": 68.2,
+   "Trikoot": 66.7,
+   "Olkihattu": 65.2,
+   "Esiliina": 63.8,
+   "Reppu": 62.5,
+   "Kaulahuivi": 61.2,
+   "Viitta": 58.8,
+   "Samettihousut": 56.6,
+   "Silinterihattu": 55.6,
+   "Kypärä": 53.6,
+   "Kimono": 52.6,
+   "Silmälasit": 51.7,
+   "Henkselit": 50.8,
+   "Napit": 49.2,
+   "Seppele": 47.6
+  },
+  "r8-sana-kasvi": {
+   "Ruusu": 1500.0,
+   "Kukka": 1000.0,
+   "Puu": 750.0,
+   "Koivu": 600.0,
+   "Kielo": 500.0,
+   "Orvokki": 428.6,
+   "Lilja": 375.0,
+   "Päivänkakkara": 333.3,
+   "Omena": 300.0,
+   "Mansikka": 272.7,
+   "Kuusi": 250.0,
+   "Syreeni": 230.8,
+   "Kirsikka": 214.3,
+   "Tulppaani": 200.0,
+   "Pihlaja": 187.5,
+   "Auringonkukka": 176.5,
+   "Mustikka": 166.7,
+   "Voikukka": 157.9,
+   "Palmu": 150.0,
+   "Vadelma": 142.9,
+   "Apila": 136.4,
+   "Heinä": 130.4,
+   "Metsätähti": 125.0,
+   "Kissankello": 120.0,
+   "Sitruuna": 115.4,
+   "Lootus": 111.1,
+   "Lemmikki": 107.1,
+   "Unikko": 103.4,
+   "Appelsiini": 100.0,
+   "Kaktus": 96.8,
+   "Kanerva": 93.8,
+   "Kannabis": 90.9,
+   "Mänty": 88.2,
+   "Vuokko": 85.7,
+   "Peruna": 83.3,
+   "Neilikka": 81.1,
+   "Paju": 78.9,
+   "Tammi": 76.9,
+   "Haapa": 75.0,
+   "Lumpeenkukka": 73.2,
+   "Orkidea": 71.4,
+   "Ruoho": 69.8,
+   "Banaani": 68.2,
+   "Oliivi": 66.7,
+   "Vesimeloni": 65.2,
+   "Raparperi": 63.8,
+   "Persikka": 62.5,
+   "Viinirypäle": 61.2,
+   "Nokkonen": 60.0,
+   "Puolukka": 58.8,
+   "Krysanteemi": 57.7,
+   "Kataja": 55.6,
+   "Gardenia": 54.5,
+   "Lehmus": 53.6,
+   "Kamelia": 52.6,
+   "Vaahtera": 51.7,
+   "Ohdake": 50.0,
+   "Orjantappura": 48.4,
+   "Jasmiini": 46.9,
+   "Muratti": 46.2,
+   "Tupakka": 45.5,
+   "Pippuri": 44.8,
+   "Magnolia": 44.1,
+   "Mimosa": 43.5,
+   "Chili": 42.9,
+   "Seetri": 41.7,
+   "Sipuli": 41.1,
+   "Minttu": 40.0,
+   "Kaali": 39.5,
+   "Akaasia": 39.0,
+   "Laventeli": 38.5,
+   "Kookospähkinä": 38.0,
+   "Kastanja": 37.5,
+   "Sypressi": 37.0,
+   "Saarni": 36.6,
+   "Hyasintti": 36.1,
+   "Mango": 35.3,
+   "Vilja": 34.9,
+   "Ananas": 34.5,
+   "Rosmariini": 34.1,
+   "Edelweiss": 33.7,
+   "Aprikoosi": 33.3,
+   "Kaisla": 33.0,
+   "Papu": 32.6,
+   "Sammal": 32.3,
+   "Bambu": 31.9,
+   "Karhunvatukka": 31.6,
+   "Mandariini": 31.2,
+   "Tomaatti": 30.9
+  }
+ },
+ "pois": {
+  "r8-sana-orkesteri": [
+   "seinäkello"
+  ],
+  "r8-sana-kirkko": [
+   "hattu"
+  ],
+  "r8-sana-musiikkiluokka": [
+   "kellotaulu"
+  ],
+  "r8-sana-yokerho": [
+   "valomies"
+  ],
+  "r8-sana-karaokebaari": [
+   "joulukoristeet",
+   "vaahto",
+   "jääkiekko"
+  ],
+  "r8-sana-ooppera": [
+   "nukkuva katsoja",
+   "ilotulitus"
+  ],
+  "r8-sana-soitinkauppa": [
+   "mikitys",
+   "mikrofonit"
+  ],
+  "r8-sana-katusoittaja": [
+   "vesilasit",
+   "hiihtohaalari",
+   "sahansoitto"
+  ],
+  "r8-sana-tanssilava": [
+   "lava-auto",
+   "iltatähti"
+  ],
+  "r8-sana-euroviisut": [
+   "kello",
+   "huilu"
+  ],
+  "r8-sana-joulujuhla": [
+   "arpajaiset",
+   "talitintti",
+   "suvivirsi"
+  ],
+  "r8-sana-esiintymisasu": [
+   "pellavahousut",
+   "perhoshame",
+   "perhosaurinkolasit"
+  ],
+  "r8-sana-hiustyyli": [
+   "hiuslakkapilvi",
+   "ruutukuvio",
+   "kesätukka",
+   "hiuspanta",
+   "kasvatettu"
+  ],
+  "r8-sana-ihmisaani": [
+   "rukoileminen"
+  ],
+  "r8-sana-stadion": [
+   "ambulanssi"
+  ],
+  "r8-sana-kaupunkiaani": [
+   "kampiainen",
+   "taskuradio",
+   "huokaus",
+   "tupakan sytytys"
+  ],
+  "r8-sana-tanssiliike": [
+   "piirissä kulkeminen",
+   "peruutusaskel",
+   "pyörivä pari",
+   "attitude",
+   "askel eteen"
+  ],
+  "r8-sana-tanssipaikka": [
+   "unet"
+  ],
+  "r8-sana-musiikkinappi": [
+   "hiljaa"
+  ],
+  "r8-sana-kulkuneuvo": [
+   "Jääkarhu",
+   "Autobahn"
+  ],
+  "r8-sana-vaate": [
+   "Nahka",
+   "Pitsi",
+   "Hihat",
+   "Vaatteet",
+   "Verho",
+   "Silkki",
+   "Tasku"
+  ],
+  "r8-sana-kasvi": [
+   "Sieni",
+   "Pelto"
+  ]
+ }
+}

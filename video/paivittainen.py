@@ -56,6 +56,7 @@ UA = "Mozilla/5.0 (HittiSpotti-video)"
 SR = 44100
 TILASTO_MIN = 30     # vähintään näin monta kierrosta ennen kuin lukua käytetään
 BPM = 116
+JOULU_BPM = 104   # joulupikakierroksen taustamusiikki (video/ilta.py)
 
 sys.path.insert(0, str(TAALLA / "pohjat" / "mainokset"))
 import aanet  # noqa: E402  (syntetisoitu musiikki ja tehosteet)
@@ -70,7 +71,7 @@ JARJ = ["", "Ensimmäinen", "Toinen", "Kolmas"]
 def eilinen(pvm=None):
     """(pvm, [biisit]) viimeisimmältä menneeltä päivältä tai annetulta päivältä.
 
-    Annettu päivä voi olla myös kuluva pelipäivä: yöajo tekee klo 21.30
+    Annettu päivä voi olla myös kuluva pelipäivä: yöajo tekee klo 20.00
     seuraavan aamun videon tämän päivän biiseistä (.github/workflows/video.yml).
     Tulevia päiviä ei hyväksytä."""
     koodi = """
@@ -409,12 +410,16 @@ def tarkista_ei_paallekkain(puheet, klipit):
 
 # ---------------------------------------------------------------- miksaus
 
-def miksaa(kesto, puheet, klipit, paljastukset, aanet_):
-    """(etuala, taustamusiikki) stereona. Musiikki on jo vaimennettu puheen ja pätkien kohdalta."""
+def miksaa(kesto, puheet, klipit, paljastukset, aanet_, joulu=False):
+    """(etuala, taustamusiikki) stereona. Musiikki on jo vaimennettu puheen ja pätkien kohdalta.
+    joulu: jouluinen instrumentaali (aanet.joulukappale) tavallisen taustan tilalle."""
     n = int(kesto * SR)
     # Taustamusiikki koko videon ajan.
     m = aanet.Miksaus(kesto + 1)
-    aanet.kappale(m, BPM, [57, 53, 48, 55], 60 / BPM * 4, kesto, kesto + 1, 12)
+    if joulu:
+        aanet.joulukappale(m, JOULU_BPM, kesto + 1)
+    else:
+        aanet.kappale(m, BPM, [57, 53, 48, 55], 60 / BPM * 4, kesto, kesto + 1, 12)
     musa = np.stack([m.v[:n], m.o[:n]], axis=1)
     musa /= np.max(np.abs(musa)) + 1e-9
     alueet = [(t - 0.05, t + r.kesto + 0.1, 0.22) for t, r, _ in puheet]

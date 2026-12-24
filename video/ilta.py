@@ -34,6 +34,12 @@ POIKKEUSPÄIVÄT (POIKKEUKSET)
                       joulubiisien levytysvuodet ovat usein kokoelmien.
                       Jos joulukalenteri on päivänä auki (app.js), loppuun
                       maininta siitä.
+                      Ulkoasu jouluinen (ilta.html, body.joulu): tumma vihreä
+                      liukuväri ja vinjetti, pylväät punainen, vihreä ja kulta,
+                      satava lumi taustakerroksessa, yksi tähti koukussa ja
+                      lopputaulussa. Tasovärit ja oikean vastauksen vihreä
+                      ennallaan. Taustamusiikki aanet.joulukappale (oma
+                      sävellys, kulkuset osana musiikkia), sama -10 dB.
 
 MISTÄ BIISIT
 
@@ -195,7 +201,8 @@ def valitse_joulupikakierros(pvm, songs):
     paikalle ensimmäinen ehdokas, joka ei ole pelin tuleva tai eilinen biisi
     (tunniste tai sama nimi katalogissa) eikä jo valittu. Lisää esikuuntelun
     ja kannen songs-sanakirjaan. Nimiä ei tulosteta."""
-    paikat = json.loads(JOULU_VALINNAT.read_text(encoding="utf-8")).get(pvm)
+    valinnat = json.loads(JOULU_VALINNAT.read_text(encoding="utf-8"))
+    paikat, asu = valinnat.get(pvm), valinnat.get("kirjoitusasu", {})
     if not paikat:
         raise SystemExit(f"Joulupikakierroksen biisejä ei ole päivälle {pvm} ({JOULU_VALINNAT.name}).")
     jb, pois = joulubiisit(), suljetut(pvm)
@@ -210,7 +217,8 @@ def valitse_joulupikakierros(pvm, songs):
                     or any(b["id"] == i for b in out):
                 ohi += 1
                 continue
-            out.append({"id": i, "a": s["artist"], "t": s["title"], "v": None, "taso": s["tier"]})
+            out.append({"id": i, "a": s["artist"], "t": s["title"], "v": None, "taso": s["tier"],
+                        "naytto": asu.get(str(i))})
             songs.setdefault(i, {"preview": s["preview"], "art": s.get("art")})
             break
         else:
@@ -802,8 +810,9 @@ def tee(args):
         raise SystemExit(f"Kesto {ajat['kesto']:.1f} s ylittää {P.KESTO_MAX:.0f} s (video/TYYLI.md). Kokeile --siemen.")
 
     data = {
-        "tyyppi": tyyppi, "ekstra": ekstra, "nimi": NIMET[tyyppi], "pvm": f"{d.day}.{d.month}.", "bpm": P.BPM, "ajat": ajat,
-        "biisit": [{"tier": b["taso"], "artist": b["a"], "title": siisti(b["t"]), "year": b["v"],
+        "tyyppi": tyyppi, "ekstra": ekstra, "nimi": NIMET[tyyppi], "pvm": f"{d.day}.{d.month}.",
+        "bpm": P.JOULU_BPM if tyyppi == "joulupikakierros" else P.BPM, "ajat": ajat,
+        "biisit": [{"tier": b["taso"], "artist": b["a"], "title": b.get("naytto") or siisti(b["t"]), "year": b["v"],
                     "kansi": P.kansi(b["id"], songs)} for b in biisit],
         "sanat": [{**s, "a": round(t + s["a"], 3), "b": round(t + s["b"], 3)}
                   for t, r, nakyy in puheet if nakyy for s in r.sanat],
@@ -816,7 +825,8 @@ def tee(args):
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         (tmp / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-        edessa, musa = P.miksaa(ajat["kesto"], puheet, klipit, paljastukset, aanet_)
+        edessa, musa = P.miksaa(ajat["kesto"], puheet, klipit, paljastukset, aanet_,
+                                joulu=tyyppi == "joulupikakierros")
         print("Renderöidään kuvat...")
         kaappaukset = P.ULOS / "kaappaukset" / f"ilta-{pvm}-{tyyppi}"
         shutil.rmtree(kaappaukset, ignore_errors=True)

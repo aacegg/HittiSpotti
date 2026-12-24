@@ -108,7 +108,7 @@ for osa in re.split(r"^@", teksti, flags=re.M)[1:]:
             k += rest[i * 2:i * 2 + 2] + [r]
         rest = k + rest[len(muut) * 2:]
     jarj = karki + rest
-    N = min(len(jarj), len(karki) + 3 * len(muut) + 150)
+    N = min(len(jarj), len(karki) + 3 * len(muut) + (150 if lid.startswith("r8-") else 40))
     if oma or lid.startswith("r8-"):
         s = [round(3000 / (i + 2), 1) for i in range(N)]
     else:

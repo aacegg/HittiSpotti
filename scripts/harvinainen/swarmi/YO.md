@@ -9,7 +9,7 @@ aakkosissa r:n jälkeen ja ennen z-oma.jsonia), yksi rajattu aihe.
 Aiheet tärkeysjärjestyksessä (merkitse tehdyksi):
 - [x] s1-elokuvat-tv: musiikkielokuvat, tanssielokuvat, elokuvat artisteista, musikaalit (suomenkieliset nimet), tv-musiikkiohjelmat
 - [ ] s2-suomivuodet: suomalaisten biisien vuosikymmenet ja puuttuvat suomalaiset hitit (katalogi.json, MusicBrainz; vihjeet swarmi/r7-biisit-fi.txt, tarkistettava)
-- [ ] s3-r8-kysymykset: uusien r8-kysymysten vastaukset: puhekieli, puuttuvat, järjestys, väärät
+- [x] s3-r8-kysymykset: uusien r8-kysymysten vastaukset: puhekieli, puuttuvat, järjestys, väärät
 - [ ] s4-laulut: laulut-*, teema-*, tilanne-*, kisat-vainelamaa: 40 vastausta kysymystä kohti, järjestys
 - [ ] s5-albumit: loput albumit ja vuodet MusicBrainzista, suomalaiset soundtrackit
 - [ ] s6-tarkistus: r6:n festivaalit ja keikkapaikat lähteistä (Härmärock, Valtteri, Elojazz, Bar Ruma, Brummi, Leipätehdas), levy-yhtiöt, oopperat, säveltäjät

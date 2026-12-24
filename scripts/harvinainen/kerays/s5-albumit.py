@@ -230,8 +230,38 @@ Lilo & Stitch;;62.2
 The Aristocats|Aristokatit;;47.2
 My Fair Lady;;46.4
 Fiddler on the Roof|Viulunsoittaja katolla;;41.2
+Monsters, Inc.|Monsterit Oy|Monsters Inc;;42.6
+A Bug's Life|Ötökän elämää;;24.6
+Taxi Driver|Taksikuski;;31.6
+Apocalypse Now|Ilmestyskirja. Nyt.|Ilmestyskirja nyt;;32.6
+Platoon|Nuoret sotilaat;;22.6
+Full Metal Jacket;;23.6
+Good Morning, Vietnam|Hyvää huomenta Vietnam;;33.6
+Out of Africa|Minun Afrikkani;;34.6
+Sleepless in Seattle|Uneton Seattlessa;;26.6
+Cabaret;;37.6
+Can't Stop the Music;;18.6
+Willy Wonka & the Chocolate Factory|Willy Wonka|Wonka;;27.6
+Charlie and the Chocolate Factory|Jali ja suklaatehdas;;28.6
+Fight Club;;25.6
+Gone Girl;;12.6
+Psycho;;21.6
+Sinners;;20.6
+The Polar Express|Napapiirin pikajuna;;22.8
+Dr. Seuss' The Grinch|Grinch|The Grinch;;24.8
+Cruella;;18.8
+Raya and the Last Dragon|Raya|Raya ja viimeinen lohikäärme;;12.8
+Elemental|Elementit;;12.9
+Turning Red|Punainen;;12.7
+Luca;;14.6
+The Emoji Movie|Emoji-elokuva|Emoji;;8.6
+500 Days of Summer|(500) Days of Summer;;16.6
+The Italian Job;;13.6
 """,
     "levyt-albumit": """
+Tanssihitit (Smurffit)|Smurffit|Smurffit tanssihitit|Smurffien tanssihitit|Smurffihitit;suomi suomi-1990 v-1990 suomi-2000 v-2000 suomi-2010 v-2010;31.5
+Hip hop hitit (Smurffit)|Smurffien hip hop hitit;suomi suomi-2000 v-2000;9
+Avaruudessa (Smurffit)|Smurffit avaruudessa;suomi suomi-1990 v-1990;9
 Number Ones;numero
 Raskasta joulua;suomi-2010 v-2010;29.5
 3. aste|Kolmas aste
@@ -279,6 +309,28 @@ Jackpot;;27.8
 Don't Bore Us - Get To the Chorus! Roxette's Greatest Hits|Best of Roxette|Roxette greatest hits|Don't bore us get to the chorus;;29.8
 Best of the Beast;;25.8
 Mothership;;25.2
+Vuosikirja: 50 hittiä|Vuosikirja;;17.5
+Kultainen 60-luku|60-luvun hitit|60-luvun parhaat;;32.8
+70-luku: Suurten hittien vuosikymmen|70-luvun hitit|70-luvun parhaat;;32.2
+Techno & Dance|Techno;;18.5
+Jyrki Cool Dance|Cool Dance|Jyrki;;19.5
+Dance Mania;;16.5
+Dance Now!;;14.5
+Baarikärpäsiä;;12.5
+The Voice Hits|The Voice;;15.5
+Coca-Cola Hits;;11.5
+Kaikkien aikojen paras joululevy|Paras joululevy;;22.8
+Kaikkien aikojen paras lastenlevy|Paras lastenlevy;;18.8
+40 kaikkien aikojen lastenlaulua|Lastenlaulut|Lasten laulut|Lasten hitit;;36.8
+Vain elämää joulu;;33.8
+Suomen Euroviisut 1961–2006|Suomen euroviisut;;24.8
+Radio Rock: Sahatuimmat|Radio Rock|Sahatuimmat;;16.8
+Soundi CD|Soundi;;9.5
+Maailman kauneimmat joululaulut;;21.8
+Intiaanikesä;;10.5
+Smurffit: Tanssihitit|Smurffit|Tanssihitit|Smurffihitit|Smurffien tanssihitit;;44.5
+101 Power Ballads|Power Ballads|Rock Ballads;;31.8
+Poptorin parhaat;;9.8
 """,
 }
 # Samannimisistä levyistä tunnetuin: tämä artisti saa nimen ilman lisäystä.
@@ -311,6 +363,15 @@ ALIAS = {
         "The Dark Knight": ["yön ritari"], "Les Misérables": ["kurjat"], "Sing": ["laula"],
         "The Hunchback of Notre Dame": ["notre damen kellonsoittaja"],
         "The Princess and the Frog – Original Songs and Score": ["prinsessa ja sammakko", "the princess and the frog"],
+        "The Incredibles": ["ihmeperhe"], "Up": ["kohti korkeuksia", "up kohti korkeuksia"], "Ratatouille": ["rottatouille"],
+        "Frozen 2": ["jäätynyt 2", "huurteinen seikkailu 2", "frozen ii"], "The Prince of Egypt": ["egyptin prinssi", "prinssi egyptiläinen"],
+        "How to Train Your Dragon": ["näin koulutat lohikäärmeesi"], "Ice Age": ["jääkausi"], "Scarface": ["arpinaama"],
+        "Goodfellas": ["mafiaveljet"], "The Good, the Bad and the Ugly": ["good bad ugly", "hyvät pahat ja rumat"],
+        "Chariots of Fire": ["tulivaunut"], "City of Angels": ["enkelten kaupunki"], "A Clockwork Orange": ["kellopeli appelsiini"],
+        "Harry Potter and the Chamber of Secrets": ["harry potter ja salaisuuksien kammio", "salaisuuksien kammio"],
+        "Fantastic Beasts and Where to Find Them": ["ihmeotukset"], "Enchanted": ["lumottu"], "Maleficent": ["pahatar"],
+        "Moana 2": ["vaiana 2"], "Zootopia": ["zootropolis"], "The Lego Movie": ["lego elokuva"],
+        "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe": ["narnia", "velho ja leijona"],
         "Tangled": ["kaksin karkuteillä", "tähkäpää"], "Home Alone": ["yksin kotona"], "Frozen": ["jäätynyt"],
     },
     "levyt-albumit": {"Human. :II: Nature.": ["human", "human nature"], "Kolme": ["3"], "The Fame": ["fame"], "The Rise and Fall of a Midwest Princess": ["midwest princess"], "808s & Heartbreak": ["808s"],

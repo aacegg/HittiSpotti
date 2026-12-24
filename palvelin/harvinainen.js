@@ -120,11 +120,11 @@ const SAMAT = [
   ["alkukirjain", (k) => k.e && k.e.a],
   ["viisut", (k) => /viisu/i.test(k.id)],
   ["albumi", (k) => /^(levyt|alb|albumit)-/.test(k.id) || / (studio)?albumi$/.test(k.k)],
-  ["biisin nimessä", (k) => /^(nimet|r8-biisi)-/.test(k.id) || /biisin nimessä$/.test(k.k)],
+  ["biisin nimessä", (k) => /^(nimet|[rs]8-biisi)-/.test(k.id) || /biisin nimessä$/.test(k.k)],
   ["suomalainen artisti", (k) => /^Nimeä .*(suomalai|helsinkiläi|tamperelai|turkulai|oululai|lahtelai|porilai|kuopiolai|lappilai|savolai|karjalai|pohjanmaa).*(artisti|yhtye|bändi|laulaja|duo)/i.test(k.k) && !/biisi|albumi/.test(k.k)],
   ["soitin", (k) => /soitin|soitti|soittime/.test(k.k)],
   ["vaikea", (k) => k.v >= 4],
-  ["sanakysymys", (k) => /^(sanat2?|r8-sana)-/.test(k.id)],
+  ["sanakysymys", (k) => /^(sanat2?|[rs]8-sana)-/.test(k.id)],
   ["tilanne", (k) => /^(tilanne|teema)-/.test(k.id)],
   ["joulu", (k) => /joulu/i.test(k.k)],
   ["festarit", (k) => /festar|festivaal/i.test(k.k)],
@@ -299,7 +299,7 @@ export function vartalot(n) {
   return out;
 }
 /* Kysymykset, joissa vastaus on tavallinen sana eikä nimi. */
-export const SANAKYSYMYS = /^(sanat2?|kisat|arki|paikat|r8-sana)-/;
+export const SANAKYSYMYS = /^(sanat2?|kisat|arki|paikat|[rs]8-sana)-/;
 /* Kysymykset, joissa vastaus on ihmisen tai yhtyeen nimi eikä teoksen. */
 const TEOS = /biisi|laulu(?!ja)|kappale|albumi|levy|teos|ooppera(?!laulaja)|elokuva|(iskelmä|valssi|tango|polkka|musikaali|virsi)(?![a-zäö])/i;
 export const tunnistustapa = (k) => ({ taivuta: SANAKYSYMYS.test(k.id), nimi: !SANAKYSYMYS.test(k.id) && !TEOS.test(k.k) });

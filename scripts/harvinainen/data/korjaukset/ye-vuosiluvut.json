@@ -2,6 +2,16 @@
  "lisaa": {
   "s8-biisi-mitta": [
    {
+    "n": "Maradona (kesä '86)",
+    "a": [
+     "kesä 86",
+     "maradona",
+     "maradona kesä 86",
+     "kesä 1986"
+    ],
+    "sijalle": 3
+   },
+   {
     "n": "Summer of '69",
     "sijalle": 1
    },
@@ -139,7 +149,7 @@
    },
    {
     "n": "Kesä '99",
-    "sijalle": 126
+    "sijalle": 24
    },
    {
     "n": "Insomnia 2021",
@@ -1796,6 +1806,90 @@
      "oh what a night"
     ],
     "sijalle": 22
+   },
+   {
+    "n": "Miami 2017 (Seen the Lights Go Out on Broadway)",
+    "sijalle": 260
+   },
+   {
+    "n": "Miami 2017 (I've Seen the Lights Go Out On Broadway)",
+    "sijalle": 260
+   },
+   {
+    "n": "2012 (It Ain't the End)",
+    "sijalle": 260
+   },
+   {
+    "n": "Kesä -95",
+    "sijalle": 260
+   },
+   {
+    "n": "December, 2014 (The Winter's Tale)",
+    "sijalle": 260
+   },
+   {
+    "n": "In the Night 1995 (The New Clothes Show Theme)",
+    "sijalle": 260
+   },
+   {
+    "n": "2016 nen no Invitation (Upcoming Girls)",
+    "sijalle": 260
+   },
+   {
+    "n": "1990-Sick (Get 'Em All)",
+    "sijalle": 260
+   },
+   {
+    "n": "1998 (mam to we krwi)",
+    "sijalle": 260
+   },
+   {
+    "n": "1983 (A Merman I Shall Turn to Be)",
+    "sijalle": 260
+   },
+   {
+    "n": "1983... (A Merman I Should Turn to Be)",
+    "sijalle": 260
+   },
+   {
+    "n": "Vuonna -25",
+    "sijalle": 260
+   },
+   {
+    "n": "Kesä -92",
+    "sijalle": 260
+   },
+   {
+    "n": "Untitled 07 | 2014 - 2016",
+    "sijalle": 260
+   },
+   {
+    "n": "1999 (I Wanna Go Back)",
+    "sijalle": 260
+   },
+   {
+    "n": "2012 (You Must Be Upgraded)",
+    "sijalle": 260
+   },
+   {
+    "n": "Tuupovaarassa 1925 (With Esa Pakarinen)",
+    "sijalle": 260
+   },
+   {
+    "n": "School days - 2015",
+    "sijalle": 260
+   },
+   {
+    "n": "untitled 07 l 2014 - 2016",
+    "sijalle": 260
+   },
+   {
+    "n": "Inamorata - December 18, 1970)",
+    "sijalle": 260
+   },
+   {
+    "n": "Inamorata - December 19, 1970)",
+    "sijalle": 260
    }
   ]
  },

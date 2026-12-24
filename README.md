@@ -330,6 +330,11 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
 - **Putki ja omat tilastot** ovat vain selaimessa (`historia`) ja laskevat
   vain päivän pelin. Testisivun `?p=`-päivät ja vapaa peli eivät kuulu
   niihin. Testi: `node testit/harvinainen-tilastot.mjs`.
+- **Kannet** piirretään vastauksen nimestä (`kansi`), joten samalla
+  vastauksella on aina sama kansi. Keräilykappale on kultalevy, hyllyn
+  pohjalta löytynyt värivinyyli. Löydöt jäävät kaupan hyllyyn kierroksen
+  ajaksi, ikkunan taivas tummuu (`syvenna`), ja seinä ja julisteet
+  vaihtuvat päivän tai vapaan kierroksen mukaan (`kauppaSvg(avain)`).
 - **Äänet** tehdään selaimessa (`aanet` harvinainen.js:ssä), ei tiedostoja.
   Voimakkuus on pääpelin asetus, kaiutinnappi vaientaa.
 - **Ohjeteksti** on valmiina ohjeet.html:ssä kommentissa (`LEVYJAHTI`), ja

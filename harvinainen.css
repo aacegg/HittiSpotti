@@ -173,7 +173,7 @@ body:has(.h-vastattu) .h-tausta::after { opacity: .3; }
 body:has(.h-vastattu) #h-kauppa .h-laari { opacity: 0; }
 /* Alalaidan häivytys koko ruudun levyisenä vastausrivin ja paljastuksen alle. */
 .h-tausta::before {
-  content: ""; position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; height: 22%; pointer-events: none;
+  content: ""; position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; height: 21%; pointer-events: none;
   background: linear-gradient(rgb(10 9 8 / 0), rgb(10 9 8 / .96) 22%, var(--bg)); transition: height .5s;
 }
 body:has(.h-vastattu) .h-tausta::before { height: 31%; }
@@ -183,15 +183,19 @@ body:has(.h-vastattu) .h-tausta::before { height: 31%; }
 .h-sivu { position: relative; z-index: 1; }
 #h-kauppa .h-himmennys { opacity: 0; transition: opacity .5s; }
 #h-kauppa.h-valmis .h-himmennys:not(.h-osui) { opacity: .5; }
-#h-kauppa .h-tasonimi text { font: 700 7.2px var(--sans); fill: #f2ebdf; transition: fill .3s; }
+#h-kauppa .h-tasonimi text { font: 700 8.6px var(--sans); fill: #f2ebdf; transition: fill .3s; }
 #h-kauppa .h-tasonimi rect { fill: var(--tc); opacity: 0; transition: opacity .3s; }
 #h-kauppa.h-valmis .h-tasonimi.h-osui rect { opacity: 1; }
 #h-kauppa.h-valmis .h-tasonimi.h-osui text { fill: var(--ink); font-weight: 800; }
 #h-kauppa .h-levykansi { filter: drop-shadow(0 2px 2px rgb(0 0 0 / .55)); }
-#h-kauppa .h-levy-paperi { fill: #f2ebdf; }
-#h-kauppa .h-levy-etiketti, #h-kauppa .h-levy-tarra { fill: var(--tc); }
-#h-kauppa .h-levykansi text { font: 800 6.6px var(--display); fill: #17120a; }
-#h-kauppa .h-levykansi .h-levy-pisteet { font-size: 6.2px; text-anchor: middle; }
+.h-levy-etiketti, .h-levy-tarra { fill: var(--tc); }
+#h-kauppa .h-levykansi text { font-family: var(--display); font-weight: 800; }
+#h-kauppa .h-levykansi .h-levy-pisteet { font-size: 6.2px; text-anchor: middle; fill: #17120a; }
+#h-kauppa .h-levy-hinta { transition: opacity .15s; }
+/* Ikkunan taivas tummuu pehmeästi kysymysten välissä. */
+.h-taivas rect { transition: fill 1.4s; }
+#h-aurinko { fill: #f7d58a; transition: transform 1.6s ease-in; }
+#h-yo, #h-ikkunavalot { transition: opacity 1.4s; }
 /* Kaiutin: painettava ala 44 px, mutta rivi ei kasva. */
 .h-aanet { flex: none; display: grid; place-items: center; width: 44px; height: 44px; margin: -12px -10px; padding: 0; border: 0; background: none; color: var(--muted); cursor: pointer; }
 .h-aanet svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
@@ -251,26 +255,9 @@ body:has(.h-vastattu) .h-tausta::before { height: 31%; }
 .h-kansi.h-perilla { top: calc(var(--ti) * 20% + 20% - 13px - var(--k) * .96); animation: h-heilahdus .6s .75s ease-out; }
 @keyframes h-heilahdus { 0% { transform: rotate(0); } 35% { transform: rotate(-4deg); } 70% { transform: rotate(1.5deg); } 100% { transform: rotate(-1deg); } }
 .h-kansi.h-perilla { transform: rotate(-1deg); }
-.h-vinyyli {
-  position: absolute; left: 34%; top: 4%; width: 92%; height: 92%; border-radius: 50%;
-  background: repeating-radial-gradient(circle, #141211 0 1.5px, #201d1b 1.5px 3px);
-}
-.h-vinyyli::after { content: ""; position: absolute; inset: 34%; border-radius: 50%; background: var(--tc); }
-.h-kansipaperi {
-  position: absolute; inset: 0; border-radius: 3px; background: #f2ebdf; color: #17120a; padding: 9px;
-  display: flex; flex-direction: column; justify-content: space-between; overflow: hidden;
-  box-shadow: inset 0 0 0 1px rgb(0 0 0 / .08);
-}
-.h-kansipaperi span { font-size: 10px; color: #6b6155; }
-.h-kansipaperi b {
-  font-family: var(--display); font-weight: 800; font-size: 17px; line-height: 1.05; overflow-wrap: anywhere;
-  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
-}
-.h-kansi.h-pieni { --k: 40px; left: max(8px, calc(var(--x) * 100% - var(--k) * .7)); filter: drop-shadow(0 4px 5px rgb(0 0 0 / .5)); }
+.h-kansi .h-pikkukansi { display: block; width: calc(var(--k) * 1.32); height: auto; }
+.h-kansi.h-pieni { --k: 42px; left: clamp(6px, calc(var(--x) * 100% - var(--k) * .7), calc(100% - var(--k) * 1.4)); filter: drop-shadow(0 4px 5px rgb(0 0 0 / .5)); }
 .h-kansi.h-pieni.h-perilla { top: calc(var(--ti) * 20% + 20% - 13px - var(--k) * 1.02); }
-.h-pieni .h-kansipaperi { padding: 0; align-items: center; justify-content: center; }
-.h-pieni .h-kansipaperi b { display: none; }
-.h-pieni .h-kansipaperi span { font-family: var(--display); font-weight: 800; font-size: 15px; color: #17120a; }
 
 .h-loyto { margin: 0 0 16px; }
 /* Paljastuksen tekstit ruudun alalaidassa kohtauksen päällä. */
@@ -281,13 +268,6 @@ body:has(.h-vastattu) .h-tausta::before { height: 31%; }
 .h-taso { margin: 0; font-family: var(--display); font-weight: 800; font-size: 30px; line-height: 1.1; color: var(--tc, var(--muted)); }
 .h-paljastus[data-t="1"] { --tc: var(--t1); } .h-paljastus[data-t="2"] { --tc: var(--t2); } .h-paljastus[data-t="3"] { --tc: var(--t3); }
 .h-paljastus[data-t="4"] { --tc: var(--t4); } .h-paljastus[data-t="5"] { --tc: var(--t5); }
-/* Pisteet ovat hintalappu kannen kulmassa. */
-.h-tarra {
-  position: absolute; right: -12px; top: -10px; width: 32px; height: 32px; border-radius: 50%;
-  display: grid; place-items: center; background: var(--tc); color: var(--ink);
-  font-family: var(--display); font-weight: 800; font-size: 12px; font-variant-numeric: tabular-nums;
-  transform: rotate(-8deg); box-shadow: 0 3px 8px rgb(0 0 0 / .45);
-}
 .h-p-vastaus { margin: 6px 0 0; font-size: 19px; font-weight: 700; overflow-wrap: anywhere; }
 .h-p-vastaus:empty { display: none; }
 .h-p-osuus { color: var(--muted); margin: 2px 0 0; font-size: 17px; text-wrap: pretty; }
@@ -306,14 +286,11 @@ body:has(.h-vastattu) .h-tausta::before { height: 31%; }
 .h-kayra-oma { stroke: var(--text); stroke-width: 2; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
 .h-napit { margin-bottom: 24px; }
 .h-rivit { list-style: none; margin: 0 0 28px; padding: 0; }
-/* Rivit kuin levykaupan kuitti: numeroitu pikkukansi tason värissä. */
-.h-rivit li { position: relative; padding: 14px 0 14px 52px; border-top: 1px solid var(--line); }
+/* Vastaukset omina levyinään, samat kannet kuin pelissä. */
+.h-rivit li { position: relative; padding: 16px 0 16px 92px; min-height: 60px; border-top: 1px solid var(--line); }
 .h-rivit li:last-child { border-bottom: 1px solid var(--line); }
-.h-r-nro {
-  position: absolute; left: 0; top: 16px; width: 36px; height: 36px; border-radius: 3px;
-  display: grid; place-items: center; background: var(--tc, var(--line)); color: var(--ink);
-  font-family: var(--display); font-weight: 800; font-size: 16px; transform: rotate(-3deg);
-}
+.h-rivit .h-pikkukansi { position: absolute; left: 0; top: 18px; width: 76px; height: auto; filter: drop-shadow(0 3px 4px rgb(0 0 0 / .5)); }
+.h-r-tyhja { position: absolute; left: 0; top: 18px; width: 56px; height: 56px; border: 2px dashed var(--line); }
 .h-rivit p { margin: 0; }
 .h-r-kysymys { color: var(--muted); font-size: 15px; }
 .h-r-vastaus { display: flex; justify-content: space-between; gap: 12px; font-size: 18px; font-weight: 700; margin: 4px 0 4px !important; }

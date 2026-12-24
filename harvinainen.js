@@ -141,8 +141,82 @@
   /* Tausta tummuu kohti kellaria, kun kysymyksiä on vastattu. */
   function syvenna() {
     const vastattu = tila.peli ? tila.peli.vastaukset.length : 0;
-    document.body.style.setProperty("--syvyys", String(Math.min(1, vastattu / Math.max(1, tila.kysymykset.length))));
+    const osuus = Math.min(1, vastattu / Math.max(1, tila.kysymykset.length - 1));
+    document.body.style.setProperty("--syvyys", String(osuus));
+    if (!$("h-taivas-yla")) return;
+    // Iltapäivä, auringonlasku, hämärä ja yö
+    const ILTA = [["#6fa3c0", "#f0c987"], ["#4d6f9c", "#ee9a5a"], ["#2d3e66", "#c96f3f"], ["#1c2747", "#5d3f55"], ["#141a30", "#1b2340"]];
+    const kohta = osuus * (ILTA.length - 1), i = Math.min(ILTA.length - 2, Math.floor(kohta)), u = kohta - i;
+    const sekoita = (a, b) => "#" + [1, 3, 5].map((k) => Math.round(parseInt(a.slice(k, k + 2), 16) * (1 - u) + parseInt(b.slice(k, k + 2), 16) * u).toString(16).padStart(2, "0")).join("");
+    $("h-taivas-yla").style.fill = sekoita(ILTA[i][0], ILTA[i + 1][0]);
+    $("h-taivas-ala").style.fill = sekoita(ILTA[i][1], ILTA[i + 1][1]);
+    $("h-aurinko").style.transform = `translateY(${(osuus * 90).toFixed(1)}px)`;
+    $("h-yo").style.opacity = String(Math.max(0, (osuus - 0.55) / 0.45));
+    $("h-ikkunavalot").style.opacity = String(Math.max(0, (osuus - 0.25) / 0.75));
   }
+
+  /* Kierroksen löydöt jäävät kaupan hyllyyn. Jokaisella kysymyksellä on oma
+   * paikkansa, joten levyt eivät mene päällekkäin. */
+  const loytoX = (i) => HY.x + 5 + i * ((HY.w - LEVY_K - 22) / Math.max(1, tila.kysymykset.length - 1));
+  const tasoNro = (t) => TASOT.length - 1 - TASOT.indexOf(t);
+  function piirraLoydot() {
+    if (!$("h-loydot")) return;
+    $("h-loydot").innerHTML = tila.peli ? tila.peli.vastaukset.map((v, i) => {
+      const t = v && !v.ohi ? taso(v.pisteet) : null;
+      return t ? `<g transform="translate(${loytoX(i).toFixed(1)} ${(lautaY(tasoNro(t)) - LEVY_K - 0.3).toFixed(1)})">${levySvg(t.t, v.nimi, false)}</g>` : "";
+    }).join("") : "";
+  }
+
+  const siemen = (t) => { let h = 2166136261; for (const c of String(t)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; };
+  const arpoja = (h) => () => { h = Math.imul(h ^ (h >>> 15), 2246822519) + 1013904223 | 0; return ((h ^ (h >>> 13)) >>> 0) / 4294967296; };
+
+  /* Levynkannet: jokaisella vastauksella on oma kantensa, aina samanlainen.
+   * Kuvio, värit ja asettelu arvotaan vastauksen nimestä. Piirretään
+   * 44 x 44 ruutuun, väreinä pohja, kaksi painoväriä ja tekstin väri. */
+  const PAINOT = [
+    ["#e8503f", "#f6c945", "#2b1a17", "#2b1a17"], ["#1f5a6b", "#f29e4c", "#f3e9d8", "#f3e9d8"], ["#f0b429", "#d8412f", "#1d1b19", "#1d1b19"],
+    ["#2f6f4f", "#f3e3c3", "#e9683c", "#f3e3c3"], ["#23233b", "#ef6f6c", "#f7c873", "#f7c873"], ["#f3e9d8", "#d8412f", "#1f5a6b", "#1d1b19"],
+    ["#7a2e3a", "#f2a65a", "#f3e3c3", "#f3e3c3"], ["#8fc1b5", "#1f3b4d", "#e8503f", "#16262f"], ["#1d1b19", "#f6c945", "#e8503f", "#f6c945"],
+    ["#d96c3f", "#f3e3c3", "#23233b", "#1d1b19"], ["#c9d36a", "#23233b", "#d8412f", "#1d1b19"], ["#3c4f9b", "#f2b5a7", "#f6c945", "#f7efe2"],
+  ];
+  const KUVIOT = [
+    // Aurinko raitojen takana
+    (a, b, s) => { const y = 15 + s() * 5; return `<circle cx="22" cy="${y}" r="13" fill="${a}"/>${[0, 1, 2, 3].map((i) => `<rect y="${y + 1 + i * 3.6}" width="44" height="${1 + i * 0.5}" fill="${b}"/>`).join("")}`; },
+    // Viistot raidat
+    (a, b, s) => { const w = 4 + s() * 5; return [0, 1, 2, 3, 4].map((i) => `<polygon points="${i * w * 2 - 14},44 ${i * w * 2 + w - 14},44 ${i * w * 2 + w + 18},0 ${i * w * 2 + 18},0" fill="${i % 2 ? b : a}"/>`).join(""); },
+    // Renkaat kulmasta
+    (a, b, s) => { const x = s() < 0.5 ? 0 : 44; return [34, 27, 20, 13, 6].map((q, i) => `<circle cx="${x}" cy="0" r="${q}" fill="${i % 2 ? b : a}"/>`).join(""); },
+    // Vuoret ja kuu
+    (a, b, s) => { const x = 8 + s() * 28; return `<circle cx="${x}" cy="9" r="5" fill="${b}"/><polygon points="-4,44 14,14 30,44" fill="${a}"/><polygon points="16,44 32,20 50,44" fill="${b}"/>`; },
+    // Pisteet, jotka kasvavat
+    (a, b, s) => { const o = []; for (let i = 0; i < 6; i++) for (let j = 0; j < 5; j++) o.push(`<circle cx="${4 + i * 7.2}" cy="${4 + j * 7.2}" r="${(0.8 + ((i + j) / 9) * 2.6).toFixed(2)}" fill="${(i + j) % 4 ? a : b}"/>`); return s() < 0.5 ? `<g transform="matrix(-1 0 0 1 44 0)">${o.join("")}</g>` : o.join(""); },
+    // Aallot
+    (a, b) => [0, 1, 2, 3].map((i) => `<path d="M-2 ${10 + i * 8} q6 -7 12 0 t12 0 t12 0 t12 0 V46 H-2 Z" fill="${i % 2 ? b : a}"/>`).join(""),
+    // Iso alkukirjain
+    (a, b, s, nimi) => `<rect x="${s() < 0.5 ? 0 : 22}" width="22" height="44" fill="${b}"/><text x="22" y="33" text-anchor="middle" style="font:800 40px var(--display);fill:${a}">${esc([...String(nimi).replace(/^the /i, "")][0] || "").toUpperCase()}</text>`,
+    // Pianon koskettimet
+    (a, b) => `<rect y="5" width="44" height="24" fill="${a}"/>${[0, 1, 2, 3, 4, 5].map((i) => `<rect x="${i * 7.4 - 0.4}" y="5" width=".9" height="24" fill="${b}"/>${i % 4 === 3 ? "" : `<rect x="${i * 7.4 + 4.8}" y="5" width="4.6" height="14" fill="${b}"/>`}`).join("")}`,
+    // Neljänneskaaret
+    (a, b, s) => { const o = []; for (let i = 0; i < 3; i++) for (let j = 0; j < 2; j++) { const x = i * 14.7, y = j * 14.7, k = Math.floor(s() * 4); o.push(`<g transform="translate(${x + 7.35} ${y + 7.35}) rotate(${k * 90})"><path d="M-7.35 -7.35 A14.7 14.7 0 0 1 7.35 7.35 H-7.35 Z" fill="${(i + j) % 2 ? a : b}"/></g>`); } return o.join(""); },
+    // Siksak
+    (a, b, s) => { const n = s() < 0.5 ? 3 : 4; return Array.from({ length: n }, (_, i) => `<polyline points="${[0, 1, 2, 3, 4, 5, 6].map((x) => `${x * 8 - 2},${6 + i * 8 + (x % 2 ? 5 : 0)}`).join(" ")}" fill="none" stroke="${i % 2 ? b : a}" stroke-width="4"/>`).join(""); },
+  ];
+  function kansi(nimi) {
+    const s = arpoja(siemen(nimi)); s();
+    const [pohja, a, b, teksti] = PAINOT[Math.floor(s() * PAINOT.length)];
+    const kuvio = KUVIOT[Math.floor(s() * KUVIOT.length)](a, b, s, nimi);
+    return { pohja, teksti, svg: `<rect width="44" height="44" fill="${pohja}"/>${kuvio}` };
+  }
+  /* Vinyyli kannen takana: Keräilykappale on kultalevy ja hyllyn pohjalta
+   * löytynyt värivinyyli, muut mustia. */
+  const VINYYLI = { 5: ["#d9a72e", "#b98718", "#f3d27a"], 4: ["#c7452f", "#a53422", "#e57a5e"] };
+  function vinyyli(t, r) {
+    const [v, ura, kiilto] = VINYYLI[t] || ["#1f1b19", "#3b3430", "#4a423b"];
+    return `<circle r="${r}" fill="${v}" stroke="${ura}" stroke-width=".6"/>${[0.82, 0.66, 0.5].map((k) => `<circle r="${r * k}" fill="none" stroke="${ura}" stroke-width=".7"/>`).join("")}
+      <path d="M0 0 L${r * 0.94} ${-r * 0.24} A${r} ${r} 0 0 1 ${r * 0.94} ${r * 0.24} Z M0 0 L${-r * 0.94} ${-r * 0.24} A${r} ${r} 0 0 0 ${-r * 0.94} ${r * 0.24} Z" fill="${kiilto}" opacity=".35"/>
+      <circle class="h-levy-etiketti" r="${r * 0.3}"/><circle r="${r * 0.05}" fill="#0a0908"/>`;
+  }
+  const pikkukansi = (t, nimi) => `<svg class="h-pikkukansi" viewBox="0 0 58 44" aria-hidden="true"><g transform="translate(35 22)">${vinyyli(t, 20.5)}</g><svg width="44" height="44">${kansi(nimi).svg}</svg></svg>`;
 
   /* Levyhylly: viisi tasoa, Radiohitti ylimpänä, Keräilykappale pohjalla.
    * Selkämykset ovat koristetta, siemen pitää ne samoina joka piirrolla. */
@@ -162,7 +236,7 @@
       const osui = levyt.some((l) => l.t === x.t);
       return `<div class="h-hyllytaso h-t${x.t}${osui ? " h-osui" : ""}" style="--o:1"><div class="h-selat">${selat}</div><span class="h-hyllynimi">${x.nimi}</span></div>`;
     }).join("") + levyt.map((l) => `<div class="h-kansi h-t${l.t}${l.pieni ? " h-pieni" : ""}" style="--x:${l.x};--ti:${tasot.findIndex((x) => x.t === l.t)}">
-        <i class="h-vinyyli"></i><div class="h-kansipaperi">${l.yla ? `<span>${esc(l.yla)}</span>` : ""}<b>${esc(l.nimi)}</b></div>${l.pieni ? "" : `<span class="h-tarra">+0</span>`}</div>`).join("");
+        ${pikkukansi(l.t, l.nimi)}</div>`).join("");
   }
 
   /* Pudottaa kannet tasoilleen: alku hyllyn yläpuolelta, perillä heilahdus. */
@@ -265,21 +339,28 @@
     return o.join("");
   }
 
-  function kauppaSvg() {
-    let r = 11;
-    const sat = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+  /* Seinän väri, kehykset ja julisteet vaihtuvat kierroksen mukaan: päivän
+   * pelissä kaikilla sama kauppa, vapaassa pelissä joka kierroksella uusi. */
+  const SEINAT = [["#241c16", "#2a211a"], ["#18211c", "#1d2822"], ["#1a1c27", "#1f222f"], ["#271919", "#2f1f1e"], ["#221a26", "#29202e"]];
+  function kauppaSvg(avain) {
+    const sat = arpoja(siemen(avain)); sat();
+    const seina = SEINAT[Math.floor(sat() * SEINAT.length)];
+    const V = ["#ff5f6d", "#f5b32e", "#5ecf9a", "#bcd14a", "#ff8a4c", "#f2ebdf"];
+    for (let i = V.length - 1; i > 0; i--) { const j = Math.floor(sat() * (i + 1)); [V[i], V[j]] = [V[j], V[i]]; }
     const rec = (x, y, w, h, f, extra = "") => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"${extra}/>`;
     const o = [];
     // Seinä ja lattia jatkuvat kauas reunojen yli (leveä näyttö, lennot).
     o.push(rec(-5000, -3000, 10390, 3650, "url(#h-seina)"));
     o.push(seinat(sat));
-    // Ikkuna illan hämärässä ja kukka ikkunalaudalla
-    o.push(rec(14, 330, 118, 140, "#3a2c20"), rec(21, 337, 104, 126, "#2d3e66"), rec(21, 420, 104, 43, "#c96f3f"));
+    // Ikkuna: taivas tummuu kierroksen edetessä (syvenna). Kaupungin siluetti alareunassa.
+    o.push(rec(14, 330, 118, 140, "#3a2c20"), `<g class="h-taivas"><rect id="h-taivas-yla" x="21" y="337" width="104" height="126"/><rect id="h-taivas-ala" x="21" y="408" width="104" height="55"/></g>`);
+    o.push(`<g clip-path="url(#h-ruutu)"><circle id="h-aurinko" cx="52" cy="412" r="11"/></g>`, `<g id="h-yo" style="opacity:0">${[[34, 350], [50, 362], [88, 346], [112, 372], [40, 384], [82, 380], [104, 356]].map(([x, y]) => rec(x, y, 1.6, 1.6, "#f2ebdf")).join("")}<circle cx="98" cy="366" r="8" fill="#f2ebdf"/><circle cx="101.5" cy="363.5" r="7" fill="#141a30"/></g>`);
+    o.push(`<path d="M21 463 V438 H33 V428 H44 V442 H56 V434 H64 V446 H78 V424 H86 V440 H99 V432 H112 V444 H125 V463 Z" fill="#17120f"/>`, `<g id="h-ikkunavalot" style="opacity:0">${[[36, 433], [24, 443], [59, 439], [80, 430], [80, 437], [102, 437], [115, 449], [90, 446], [48, 448]].map(([x, y]) => rec(x, y, 3, 3, "#f5b32e")).join("")}</g>`);
     o.push(rec(71, 337, 4, 126, "#3a2c20"), rec(21, 398, 104, 4, "#3a2c20"), rec(8, 468, 130, 7, "#5a3a22"));
     o.push(rec(94, 446, 16, 22, "#ff5f6d"), `<circle cx="102" cy="440" r="9" fill="#3c7a4a"/><circle cx="95" cy="434" r="6" fill="#4f9159"/><circle cx="109" cy="433" r="6" fill="#4f9159"/>`);
     // Julisteet
-    o.push(rec(30, 488, 48, 56, "#0a0908"), rec(33, 491, 42, 50, "#f5b32e"), rec(39, 498, 30, 5, "#0a0908"), rec(42, 509, 24, 24, "#5ecf9a"));
-    o.push(rec(86, 486, 46, 60, "#0a0908"), rec(89, 489, 40, 54, "#ff5f6d"), `<circle cx="109" cy="514" r="13" fill="#18120e"/><circle cx="109" cy="514" r="4" fill="#f5b32e"/>`, rec(95, 533, 28, 4, "#f2ebdf"));
+    o.push(rec(30, 488, 48, 56, "#0a0908"), rec(33, 491, 42, 50, V[0]), rec(39, 498, 30, 5, "#0a0908"), rec(42, 509, 24, 24, V[1]));
+    o.push(rec(86, 486, 46, 60, "#0a0908"), rec(89, 489, 40, 54, V[2]), `<circle cx="109" cy="514" r="13" fill="#18120e"/><circle cx="109" cy="514" r="4" fill="${V[3]}"/>`, rec(95, 533, 28, 4, "#0a0908"));
     // Riippuva lamppu ja valokeila hyllylle
     o.push(rec(263, -700, 2, 956, "#0a0908"), `<path d="M246 270 L282 270 L272 254 L256 254 Z" fill="#3a2c20"/><circle cx="264" cy="272" r="4" fill="#ffd98a"/>`);
     o.push(`<polygon points="246,270 282,270 400,650 128,650" fill="#f5b32e" opacity=".09"/>`);
@@ -299,7 +380,7 @@
       o.push(rec(HY.x - 6, pohja, HY.w + 12, 8, "#6a4426"), rec(HY.x - 6, pohja, HY.w + 12, 1.5, "#8a5a32"));
     }
     // Tiski ja kassakone
-    o.push(rec(8, 566, 132, 84, "#3a2618"), rec(4, 560, 140, 8, "#0a0908"), rec(36, 532, 56, 28, "#5ecf9a"), rec(42, 538, 26, 10, "#bfe0dc"), rec(72, 538, 14, 4, "#ff5f6d"), rec(32, 558, 64, 4, "#0a0908"));
+    o.push(rec(8, 566, 132, 84, "#3a2618"), rec(4, 560, 140, 8, "#0a0908"), rec(36, 532, 56, 28, V[4]), rec(42, 538, 26, 10, "#bfe0dc"), rec(72, 538, 14, 4, "#ff5f6d"), rec(32, 558, 64, 4, "#0a0908"));
     // Lattia ja levylaari
     o.push(rec(-5000, 650, 10390, 3000, "url(#h-lattia)"));
     o.push(sivut(sat));
@@ -310,11 +391,25 @@
     // Tasojen himmennys ja nimet (paljastuksessa)
     const tasot = TASOT.slice().reverse();
     const himm = tasot.map((x, ti) => `<rect class="h-himmennys" data-ti="${ti}" x="${HY.x - 6}" y="${tasonYla(ti) - 2}" width="${HY.w + 12}" height="${HY.t}" fill="#0a0908"/>`).join("");
-    const nimet = tasot.map((x, ti) => `<g class="h-tasonimi h-t${x.t}" data-ti="${ti}"><rect x="${HY.x - 3}" y="${lautaY(ti) - 0.6}" width="${x.nimi.length * 4.3 + 8}" height="9.4" rx="2"/><text x="${HY.x + 1}" y="${lautaY(ti) + 6.6}">${x.nimi}</text></g>`).join("");
+    const nimet = tasot.map((x, ti) => `<g class="h-tasonimi h-t${x.t}" data-ti="${ti}"><rect x="${HY.x - 3}" y="${lautaY(ti) - 1.4}" width="${x.nimi.length * 5.1 + 8}" height="11.6" rx="1.5"/><text x="${HY.x + 1}" y="${lautaY(ti) + 7.6}">${x.nimi}</text></g>`).join("");
     return `<svg id="h-kauppa" viewBox="0 0 ${KW} ${KH}" preserveAspectRatio="xMidYMax slice">
-      <defs><pattern id="h-seina" width="14" height="20" patternUnits="userSpaceOnUse"><rect width="14" height="20" fill="#241c16"/><rect width="6" height="20" fill="#2a211a"/></pattern>
+      <defs><clipPath id="h-ruutu"><rect x="21" y="337" width="104" height="126"/></clipPath><pattern id="h-seina" width="14" height="20" patternUnits="userSpaceOnUse"><rect width="14" height="20" fill="${seina[0]}"/><rect width="6" height="20" fill="${seina[1]}"/></pattern>
       <pattern id="h-lattia" width="40" height="13" patternUnits="userSpaceOnUse" y="650"><rect width="40" height="13" fill="#2a1c12"/><rect width="40" height="1.5" fill="#22170f"/></pattern></defs>
-      <g id="h-kamera"><g transform="translate(0 ${OFS})">${o.join("")}${himm}${nimet}<g id="h-levy"></g></g></g></svg>`;
+      <g id="h-kamera"><g transform="translate(0 ${OFS})">${o.join("")}<g id="h-loydot"></g>${himm}${nimet}<g id="h-levy"></g></g></g></svg>`;
+  }
+
+  /* Piirtää kaupan kierroksen mukaan, jos se on vaihtunut. */
+  let kaupanAvain = null;
+  function avaaKauppa() {
+    const avain = tila.vapaa ? tila.kysymykset.map((k) => k.id).join() : tila.pvm;
+    if (avain !== kaupanAvain) {
+      kaupanAvain = avain;
+      $("h-tausta").innerHTML = kauppaSvg(avain);
+      const a = kokoAsento();
+      asetaKamera(a.k, a.x, a.y);
+    }
+    piirraLoydot();
+    syvenna();
   }
 
   const kamera = { k: 1, x: 0, y: 0 };
@@ -369,7 +464,7 @@
     const leve = innerWidth >= 700;
     // Kauppa on taustaa: sen paikka ei riipu näppäimistöstä, joten se ei
     // kutistu eikä hypi, kun näppäimistö aukeaa tai sulkeutuu.
-    return sovita(leve ? { x: -340, y: OFS + 200, w: 1120, h: 520 } : { x: 6, y: OFS + 216, w: KW - 12, h: 560 }, 0.36, 0.86);
+    return sovita(leve ? { x: -340, y: OFS + 200, w: 1120, h: 520 } : { x: 0, y: OFS + 262, w: KW, h: 390 }, 0.33, 0.815);
   };
   const hyllyAsento = () => sovita({ x: HY.x - 8, y: OFS + HY.y - 10, w: HY.w + 16, h: HY.t * 5 + 14 }, 0.1, 0.67);
   const tasoAsento = (ti) => sovita({ x: HY.x - 4, y: OFS + tasonYla(ti) - 14, w: 150, h: HY.t + 22 }, 0.24, 0.66);
@@ -383,17 +478,17 @@
     }
     return rivit.length > 3 ? [...rivit.slice(0, 2), rivit[2] + "…"] : rivit;
   }
-  const LEVY_X = 200, LEVY_K = 44;
-  function levySvg(t, nimi) {
+  const LEVY_K = 44;
+  function levySvg(t, nimi, tarra = true) {
     const rivit = nimiRiveiksi(nimi);
     // Pitkä sana pienemmällä, jotta se mahtuu kanteen.
-    const koko = Math.min(6.6, (LEVY_K - 7) / (Math.max(...rivit.map((r) => r.length)) * 0.58)).toFixed(2);
-    const teksti = rivit.map((r, i) => `<text x="4" style="font-size:${koko}px" y="${LEVY_K - 5 - (rivit.length - 1 - i) * 7.4}">${esc(r)}</text>`).join("");
-    return `<g class="h-levykansi h-t${t}">
-      <circle cx="30" cy="22" r="21" fill="#141211"/><circle cx="30" cy="22" r="16" fill="none" stroke="#2a2522" stroke-width=".6"/>
-      <circle cx="30" cy="22" r="11" fill="none" stroke="#2a2522" stroke-width=".6"/><circle class="h-levy-etiketti" cx="30" cy="22" r="6"/>
-      <rect class="h-levy-paperi" width="${LEVY_K}" height="${LEVY_K}" rx="1.2"/>${teksti}
-      <circle class="h-levy-tarra" cx="${LEVY_K - 2}" cy="2" r="9"/><text class="h-levy-pisteet" x="${LEVY_K - 2}" y="4.4">+0</text></g>`;
+    const koko = Math.min(6.6, (LEVY_K - 7) / (Math.max(...rivit.map((r) => r.length)) * 0.58));
+    const k = kansi(nimi), vali = koko * 1.12, palkki = rivit.length * vali + 4.4;
+    const teksti = rivit.map((r, i) => `<text x="3.4" style="font-size:${koko.toFixed(2)}px;fill:${k.teksti}" y="${(LEVY_K - palkki + 1.4 + (i + 0.82) * vali).toFixed(2)}">${esc(r)}</text>`).join("");
+    return `<g class="h-levykansi h-t${t}"><g class="h-levy-vinyyli" transform="translate(29 22)">${vinyyli(t, 20.8)}</g>
+      <svg width="${LEVY_K}" height="${LEVY_K}">${k.svg}<rect y="${(LEVY_K - palkki).toFixed(2)}" width="${LEVY_K}" height="${palkki.toFixed(2)}" fill="${k.pohja}"/>${teksti}
+      ${t === 5 ? `<rect x=".9" y=".9" width="${LEVY_K - 1.8}" height="${LEVY_K - 1.8}" fill="none" stroke="#e8bd4a" stroke-width="1.8"/>` : ""}</svg>
+      ${tarra ? `<g class="h-levy-hinta"><circle class="h-levy-tarra" cx="${LEVY_K - 2}" cy="2" r="9"/><text class="h-levy-pisteet" x="${LEVY_K - 2}" y="4.4">+0</text></g>` : ""}</g>`;
   }
 
   // Kysymys
@@ -411,7 +506,7 @@
   function aloitaKysymys() {
     const k = tila.kysymykset[tila.nyt];
     piirraTila();
-    syvenna();
+    avaaKauppa();
     $("h-numero").textContent = `Kysymys ${tila.nyt + 1}/${tila.kysymykset.length}`;
     $("h-iso").textContent = k.k;
     $("h-kentta").value = "";
@@ -588,23 +683,39 @@
     $("h-kysymys").classList.add("h-vastattu");
     $("h-kysymys").classList.remove("h-kiire");
     if (!t) aanet.soi("loppui");
-    await lenna(hyllyAsento(), 1100);
+    await lenna(hyllyAsento(), 950);
     $("h-lomake").hidden = true;
     if (t) {
       const levy = $("h-levy");
       levy.innerHTML = levySvg(t.t, tulos.nimi);
-      const loppuY = lautaY(ti) - LEVY_K - 0.3;
-      const alkuY = HY.y - 150;
-      let osui = false;
-      await animoi(650, (s) => {
-        if (s >= 0.55 && !osui) { osui = true; aanet.soi("levy", t.t); }
-        // Putoaa ylhäältä ja pomppaa kevyesti tasolle.
-        const c1 = 1.5, e = 1 + (c1 + 1) * Math.pow(s - 1, 3) + c1 * Math.pow(s - 1, 2);
-        levy.setAttribute("transform", `translate(${LEVY_X} ${(alkuY + (loppuY - alkuY) * e).toFixed(2)}) rotate(${(-6 * (1 - s)).toFixed(2)} 22 22)`);
+      const levyV = levy.querySelector(".h-levy-vinyyli"), hinta = levy.querySelector(".h-levy-hinta");
+      hinta.style.opacity = "0";
+      const iso = 2.9, isoX = HY.x + HY.w / 2 - (LEVY_K + 5) * iso / 2, isoY = HY.y + HY.t * 2.35 - LEVY_K * iso / 2;
+      const loppuX = loytoX(tila.nyt), loppuY = lautaY(ti) - LEVY_K - 0.3;
+      const aseta = (x, y, k, kulma = 0) => levy.setAttribute("transform", `translate(${x.toFixed(2)} ${y.toFixed(2)}) scale(${k.toFixed(3)}) rotate(${kulma.toFixed(2)} 22 22)`);
+      // Kansi nousee ensin isona esiin, ja levy liukuu pyörien vähän ulos.
+      await animoi(420, (s) => {
+        const e = 1 + 2.4 * Math.pow(s - 1, 3) + 1.4 * Math.pow(s - 1, 2);
+        levy.style.opacity = String(Math.min(1, s * 3));
+        aseta(isoX, isoY + (1 - e) * 170, iso, (1 - e) * 10);
       });
+      await animoi(520, (s) => {
+        const e = pehmea(s);
+        levyV.setAttribute("transform", `translate(${(29 + e * 9).toFixed(2)} 22) rotate(${(e * 150).toFixed(1)})`);
+      });
+      // Sitten se lentää omalle hyllylleen.
+      let osui = false;
+      await animoi(560, (s) => {
+        const e = s < 0.72 ? Math.pow(s / 0.72, 2.2) : 1, pomppu = s < 0.72 ? 0 : Math.sin(((s - 0.72) / 0.28) * Math.PI) * 4;
+        if (s >= 0.72 && !osui) { osui = true; aanet.soi("levy", t.t); }
+        levyV.setAttribute("transform", `translate(${(38 - e * 9).toFixed(2)} 22) rotate(${150 + e * 60})`);
+        aseta(isoX + (loppuX - isoX) * e, isoY + (loppuY - isoY) * e - pomppu, iso + (1 - iso) * e, Math.sin(Math.min(1, s / 0.72) * Math.PI) * -5);
+      });
+      hinta.style.opacity = "1";
       laskuri(levy.querySelector(".h-levy-pisteet"), tulos.pisteet, "+");
       $("h-kauppa").classList.add("h-valmis");
       for (const el of document.querySelectorAll("#h-kauppa [data-ti]")) el.classList.toggle("h-osui", Number(el.dataset.ti) === ti);
+      if (t.t === 5) juhli(loppuX + 22, loppuY + 10);
     }
     $("h-paljastus").dataset.t = t ? t.t : "";
     $("h-taso").textContent = t ? t.nimi : "Hiljaisuus";
@@ -616,15 +727,28 @@
     $("h-seuraava").focus({ preventScroll: true });
   }
 
-  /* Kamera takaisin koko kauppaan ja levy pois. */
+  /* Keräilykappale: kultaista silppua levyn ympärille. */
+  function juhli(x, y) {
+    if (VAHENNETTY) return;
+    const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const palat = Array.from({ length: 26 }, (_, i) => ({ k: (i / 26) * Math.PI * 2 + Math.random() * 0.4, v: 34 + Math.random() * 60, w: 1.6 + Math.random() * 2, c: ["#e8bd4a", "#f3d27a", "#ff5f6d", "#f2ebdf"][i % 4], r: Math.random() * 360 }));
+    g.innerHTML = palat.map((p) => `<rect width="${p.w}" height="${p.w * 1.7}" fill="${p.c}"/>`).join("");
+    $("h-levy").parentNode.appendChild(g);
+    animoi(1300, (s) => palat.forEach((p, i) => {
+      const e = 1 - Math.pow(1 - s, 2.4);
+      g.children[i].setAttribute("transform", `translate(${(x + Math.cos(p.k) * p.v * e).toFixed(1)} ${(y + Math.sin(p.k) * p.v * e - 24 * e + 70 * s * s).toFixed(1)}) rotate(${(p.r + s * 400).toFixed(0)})`);
+      g.children[i].style.opacity = String(Math.min(1, (1 - s) * 2.2));
+    })).then(() => g.remove());
+  }
+
+  /* Kamera takaisin koko kauppaan. Levy jää hyllyyn. */
   async function palaaKauppaan(kesto) {
     $("h-paljastus").hidden = true;
     $("h-kauppa").classList.remove("h-valmis");
     $("h-lomake").hidden = false;
-    const levy = $("h-levy");
-    await Promise.all([lenna(kokoAsento(), kesto), animoi(kesto * 0.6, (s) => { levy.style.opacity = String(1 - s); })]);
-    levy.innerHTML = "";
-    levy.style.opacity = "";
+    $("h-levy").innerHTML = "";
+    piirraLoydot();
+    await lenna(kokoAsento(), kesto);
   }
 
   function laskuri(el, loppu, etu = "") {
@@ -799,7 +923,7 @@
     const levyt = tila.kysymykset.map((k, i) => {
       const v = tila.peli.vastaukset[i];
       const t = v && !v.ohi ? taso(v.pisteet) : null;
-      return t ? { t: t.t, nimi: v.nimi, yla: `${i + 1}.`, x: (i + 0.5) / tila.kysymykset.length, pieni: true } : null;
+      return t ? { t: t.t, nimi: v.nimi, x: (i + 0.5) / tila.kysymykset.length, pieni: true } : null;
     }).filter(Boolean);
     $("h-loki").innerHTML = hylly(levyt);
     pudota($("h-loki"));
@@ -807,7 +931,7 @@
       const v = tila.peli.vastaukset[i] || { ohi: true, pisteet: 0 };
       const t = v.ohi ? null : taso(v.pisteet);
       return `<li class="${t ? `h-t${t.t}` : ""}">
-        <span class="h-r-nro">${i + 1}</span>
+        ${t ? pikkukansi(t.t, v.nimi) : '<span class="h-r-tyhja"></span>'}
         <p class="h-r-kysymys">${esc(k.k)}</p>
         <p class="h-r-vastaus"><span>${v.ohi ? "Ei vastausta" : esc(v.nimi)}</span><b>${v.pisteet} p</b></p>
         <p class="h-r-muut">${t ? t.nimi : "Aika loppui."}</p>
@@ -886,7 +1010,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    $("h-tausta").innerHTML = kauppaSvg();
+    avaaKauppa();
     // Pelin aikana sivu ei vierity: muuten iOS siirtää näkymää näppäimistön
     // ollessa auki ja alalaidan vastausrivi liikkuu sormen mukana.
     document.addEventListener("touchmove", (e) => {

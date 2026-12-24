@@ -117,14 +117,14 @@ const jarjestysMuisti = new WeakMap();
  * Ryhmä on lista, ja lisäksi samantapaiset kysymykset eri listoista ovat
  * keskenään samaa ryhmää: kaksi euroviisukysymystä samana päivänä tylsistyttää. */
 const SAMAT = [
-  ["alkukirjain", (k) => k.e && k.e.a],
+  ["alkukirjain", (k) => (k.e && k.e.a) || /-kirjaimella$/.test(k.k)],
   ["viisut", (k) => /viisu/i.test(k.id)],
   ["albumi", (k) => /^(levyt|alb|albumit)-/.test(k.id) || / (studio)?albumi$/.test(k.k)],
-  ["biisin nimessä", (k) => /^(nimet|[rs]8-biisi)-/.test(k.id) || /biisin nimessä$/.test(k.k)],
+  ["biisin nimessä", (k) => /^(nimet|[rs]8-biisi)-/.test(k.id) && !/-kirjaimella$/.test(k.k)],
   ["suomalainen artisti", (k) => /^Nimeä .*(suomalai|helsinkiläi|tamperelai|turkulai|oululai|lahtelai|porilai|kuopiolai|lappilai|savolai|karjalai|pohjanmaa).*(artisti|yhtye|bändi|laulaja|duo)/i.test(k.k) && !/biisi|albumi/.test(k.k)],
   ["soitin", (k) => /soitin|soitti|soittime/.test(k.k)],
   ["vaikea", (k) => k.v >= 4],
-  ["sanakysymys", (k) => /^(sanat2?|[rs]8-sana)-/.test(k.id)],
+  ["sanakysymys", (k) => /^(sanat2?|[rs]8-sana)-/.test(k.id) || /biisin nimessä$/.test(k.k)],
   ["tilanne", (k) => /^(tilanne|teema)-/.test(k.id)],
   ["joulu", (k) => /joulu/i.test(k.k)],
   ["festarit", (k) => /festar|festivaal/i.test(k.k)],
@@ -148,6 +148,7 @@ export function pankinJarjestys(kysymykset) {
   const paivia = Math.max(1, Math.floor(ids.length / PAIVASSA));
   const perPaiva = (jonot[0].length / ids.length) * PAIVASSA;
   const tulos = [];
+  const pakat = [];
   const jaljella = new Map();     // ryhmä -> montako kysymystä vielä jakamatta
   for (const id of ids) for (const r of ryhmat(kaikki.get(id))) jaljella.set(r, (jaljella.get(r) || 0) + 1);
   for (let d = 0; d < paivia; d++) {
@@ -169,8 +170,29 @@ export function pankinJarjestys(kysymykset) {
     };
     const biiseja = Math.round(perPaiva * (d + 1)) - Math.round(perPaiva * d);
     for (let i = 0; i < PAIVASSA; i++) if (!ota(jonot[i < biiseja ? 0 : 1])) ota(jonot[i < biiseja ? 1 : 0]);
-    tulos.push(...sekoita(paiva, hashString(`levyjahti:paiva:${d}`)));
+    pakat.push(paiva);
   }
+  // Viimeisille päiville voi silti jäädä kaksi samantapaista. Toinen niistä
+  // vaihdetaan toisen päivän kysymykseen niin, että molemmat päivät ovat ehjiä.
+  const omat = (id) => ryhmat(kaikki.get(id));
+  const sopii = (paiva, i, uusi) => {
+    const muut = new Set(paiva.flatMap((id, j) => (j === i ? [] : omat(id))));
+    return !omat(uusi).some((r) => muut.has(r));
+  };
+  for (const paiva of pakat) {
+    for (let i = 0; i < paiva.length; i++) {
+      if (sopii(paiva, i, paiva[i])) continue;
+      vaihto: for (const toinen of pakat) {
+        if (toinen === paiva) continue;
+        for (let j = 0; j < toinen.length; j++) {
+          if (biisi(toinen[j]) !== biisi(paiva[i]) || !sopii(paiva, i, toinen[j]) || !sopii(toinen, j, paiva[i])) continue;
+          [paiva[i], toinen[j]] = [toinen[j], paiva[i]];
+          break vaihto;
+        }
+      }
+    }
+  }
+  pakat.forEach((paiva, d) => tulos.push(...sekoita(paiva, hashString(`levyjahti:paiva:${d}`))));
   tulos.push(...jonot[0], ...jonot[1]);
   jarjestysMuisti.set(kysymykset, tulos);
   return tulos;

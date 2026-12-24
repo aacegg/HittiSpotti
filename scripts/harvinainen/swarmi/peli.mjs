@@ -6,7 +6,7 @@
 import fs from "node:fs";
 import * as H from "../../../palvelin/harvinainen.js";
 // Kopio (valimuisti/peli) otetaan swarmin alussa, jotta pelin rakentaminen ei häiritse.
-const D = new URL("../valimuisti/peli/", import.meta.url).pathname;
+const D = process.env.PELI_NYT ? new URL("../../../palvelin/harvinainen/", import.meta.url).pathname : new URL("../valimuisti/peli/", import.meta.url).pathname; // PELI_NYT=1: tämänhetkinen rakennus
 const lue = (p) => (fs.existsSync(D + p) ? JSON.parse(fs.readFileSync(D + p, "utf8")) : []);
 const { kysymykset, jaetut } = lue("kysymykset.json");
 const K = Object.fromEntries(kysymykset.map((k) => [k.id, k]));

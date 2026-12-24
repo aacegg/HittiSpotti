@@ -51,7 +51,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="HittiSpotti">
   <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=302">
+  <link rel="stylesheet" href="style.css?v=303">
 
   <script type="application/ld+json">
   {
@@ -319,7 +319,7 @@
           <span class="koti-nimi">Kiitos, kun pelasit joulukalenteria!</span>
           <span class="koti-kuvaus" id="koti-kiitos-kuvaus"></span>
           <span class="koti-kuvaus" id="koti-kiitos-sija" hidden></span>
-          <button type="button" class="koti-kiitos-nappi" id="koti-kiitos-palaute">Kerro, mitä pidit kalenterista</button>
+          <button type="button" class="palaute-linkki" data-palaute="joulu">Kerro, mitä pidit kalenterista</button>
         </div>
         <button type="button" class="koti-peli" data-go="vuosi" id="koti-vuosi" hidden>
           <span class="koti-nimi">Sinun vuosi 2026</span>
@@ -358,6 +358,8 @@
       <p class="joulu-tila" id="joulu-tila"></p>
       <p class="joulu-sija" id="joulu-sija" hidden></p>
       <ol class="luukut" id="luukut" aria-label="Luukut"></ol>
+      <!-- Näkyy, kun pelaaja on pelannut ainakin yhden luukun (renderJoulu). -->
+      <button type="button" class="palaute-linkki" data-palaute="joulu" id="joulu-palaute" hidden>Kerro, mitä pidit kalenterista</button>
     </section>
 
     <!-- PELI -->
@@ -524,6 +526,8 @@
         <button type="button" class="btn btn-accent" id="share-btn">Jaa tulos</button>
         <button type="button" class="btn" id="results-again-btn">Vapaa peli</button>
       </div>
+      <!-- Vain joulukalenterin viimeisen luukun tuloksissa (renderResults). -->
+      <button type="button" class="palaute-linkki" data-palaute="joulu" id="results-palaute" hidden>Kerro, mitä pidit kalenterista</button>
       </div><!-- /.ennen-mainosta -->
 
       <!-- Tulossivun mainos on nappien alla. Sama ruudullisen varaus kuin
@@ -1233,7 +1237,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=302"></script>
+  <script src="app.js?v=303"></script>
 
   <!-- Kävijälaskenta: ei evästeitä, ei henkilötietoja, ei seurantaa yli
        sivustorajojen – siksi tämä ei vaadi suostumusikkunaa. Ladataan

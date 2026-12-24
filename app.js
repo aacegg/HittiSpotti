@@ -4256,6 +4256,7 @@
     el.jouluTila.textContent = pelattu
       ? `Pelattu ${pelattu}/${avattu} avattua luukkua, yhteensä ${fmt(pisteet)} pistettä.`
       : "Joka päivä aukeaa uusi luukku ja viisi joulubiisiä. Avatut luukut voi pelata myöhemminkin.";
+    $("#joulu-palaute").hidden = !pelattu;
   }
 
   async function startJoulu(n) {
@@ -5222,6 +5223,7 @@
             : "")
       : jouluTila ? `${yhteenveto} ${jouluJatko()}`
       : yhteenveto;
+    $("#results-palaute").hidden = !(jouluTila && joulu.luukku === JOULU_LUUKKUJA);
     haasteYhteenveto(haaste);
     haasteVertailu();
     el.resultsList.innerHTML = "";
@@ -6929,7 +6931,7 @@
     });
     el.retryBtn.addEventListener("click", loadAndStart);
     el.feedbackLink.addEventListener("click", () => avaaPalaute("valikko", el.feedbackLink));
-    $("#koti-kiitos-palaute").addEventListener("click", (e) => avaaPalaute("joulu", e.currentTarget));
+    document.querySelectorAll("[data-palaute]").forEach((b) => b.addEventListener("click", () => avaaPalaute(b.dataset.palaute, b)));
     $("#palaute-close").addEventListener("click", suljePalaute);
     el.palauteScrim.addEventListener("click", suljePalaute);
     $("#palaute-lomake").addEventListener("submit", lahetaPalaute);

@@ -1808,6 +1808,9 @@ body.sheet-open { overflow: hidden; }
 /* Päätoiminto koko leveydeltä, kaksi muuta rinnakkain. Kolme täysleveää
    nappia allekkain vei 172 px pystysuunnassa; tämä vie 112. */
 /* Palautelomake. Kentän teksti on 16 px, jottei iPhone zoomaa sivua. */
+.palaute-linkki[hidden] { display: none; }
+.view-joulu .palaute-linkki, #results-palaute { display: block; margin: var(--s4) auto 0; }
+.view-joulu .palaute-linkki[hidden], #results-palaute[hidden] { display: none; }
 .palaute-ohje { display: block; margin-bottom: var(--s3); font-size: var(--f4); line-height: 1.45; }
 .palaute-teksti { display: block; box-sizing: border-box; width: 100%; min-height: 130px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; font-size: 16px; line-height: 1.45; resize: vertical; }
 .palaute-teksti:focus { outline: 2px solid var(--text); outline-offset: 1px; }
@@ -2871,7 +2874,7 @@ main.wrap {
 .koti-kiitos { grid-template-columns: 1fr; cursor: default; }
 .koti-kiitos:active .koti-nimi { color: inherit; }
 .koti-kiitos .koti-kuvaus + .koti-kuvaus { margin-top: 2px; }
-.koti-kiitos-nappi { justify-self: start; min-height: 44px; margin-top: var(--s2); padding: 0; border: 0; background: none; color: var(--text); font: inherit; font-size: var(--f4); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.palaute-linkki { justify-self: start; min-height: 44px; margin-top: var(--s2); padding: 0; border: 0; background: none; color: var(--text); font: inherit; font-size: var(--f4); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
 
 .koti-paa { grid-template-columns: 1fr; padding-top: 0; padding-bottom: var(--s6); border-top: 0; }
 .koti-paa .koti-nimi { font-size: clamp(38px, 11vw, 48px); line-height: 1; }

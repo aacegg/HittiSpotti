@@ -1,0 +1,5 @@
+lyomasoitin: rumpu; rumpusetti; piano; ksylofoni; triangeli; tamburiini; lautaset; marakassi; Bongorummut; djembe; bassorumpu; gongi; kellopeli; patarummut; pikkurumpu; Kastanjetit; kongat; cajón; Lehmänkello; marimba; vibrafoni; Hi-hat; perkussiot
+puhallinsoitin: huilu; trumpetti; saksofoni; klarinetti; nokkahuilu; pasuuna; huuliharppu; tuuba; oboe; säkkipilli; käyrätorvi; fagotti; poikkihuilu; torvi; panhuilu; didgeridoo; harmonikka; urut; kornetti; piccolo
+kielisoitin: kitara; viulu; sello; sähkökitara; basso; kontrabasso; harppu; kannel; ukulele; bassokitara; banjo; mandoliini; alttoviulu; akustinen kitara; piano; kantele; balalaikka; sitar; luuttu; jouhikko; munniharppu
+kosketinsoitin: piano; urut; syntetisaattori; flyygeli; harmonikka; cembalo; sähköpiano; koskettimet; harmoni; pianiino; kirkkourut; Hammond-urut; melodika; keytar
+kisat-areena-maailma: Wembley Stadium; Madison Square Garden; Royal Albert Hall; O2 Arena; Globen; Sphere; Sydneyn oopperatalo; Red Rocks Amphitheatre; Teatro alla Scala; Ullevi; Friends Arena; Tele2 Arena; Tallinnan laululava; Saku Suurhall; Carnegie Hall; Hollywood Bowl

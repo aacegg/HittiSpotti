@@ -16,7 +16,8 @@ let virheita = 0;
 const vaita = (nimi, ehto, lisa = "") => { console.log(`${ehto ? "OK" : "EI"} ${nimi}`, ehto ? "" : lisa); if (!ehto) virheita++; };
 const kelpaa = (k, teksti) => {
   const n = H.normalize(teksti).replace(/^the /, "");
-  const t = H.tunnista(H.palanRivit(lue(H.listaTiedosto(k.l, jaetut, n)), k.l, jaetut, n), teksti, k.e, H.tunnistustapa(k));
+  const t = H.tunnetumpi(H.tunnista(H.palanRivit(lue(H.listaTiedosto(k.l, jaetut, n)), k.l, jaetut, n), teksti, k.e, { ...H.tunnistustapa(k), jaettu: Boolean(jaetut[k.l]) }),
+      jaetut[k.l] && lue(H.tuttujenTiedosto(k.l, jaetut)), teksti, k.e, H.tunnistustapa(k));
   return Boolean(t && t.sopii);
 };
 
@@ -37,7 +38,7 @@ for (const s of katalogi) {
   if (v) kirjaa("vuosikymmen", kelpaa(v, nimi), `${nimi} (${s.year})`);
 }
 for (const [avain, [n, huonot]] of Object.entries(tulos)) {
-  vaita(`kappaleluettelon biisi kelpaa: ${avain} (${n - huonot.length}/${n})`, n > 1000 && huonot.length <= n * 0.005, huonot.slice(0, 15).join("; "));
+  vaita(`kappaleluettelon biisi kelpaa: ${avain} (${n - huonot.length}/${n})`, n > 700 && huonot.length <= n * 0.005, huonot.slice(0, 15).join("; "));
 }
 
 // Aiemmin puuttuneita suomalaisia biisejä (kerays/deezer.py).

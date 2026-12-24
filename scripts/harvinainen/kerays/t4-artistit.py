@@ -5,10 +5,12 @@ Tekstitiedoston rivi: "kysymyksen-id: nimi; nimi" tutuimmasta alkaen. Nimet,
 joita ei ole listalla, ohitetaan, ellei niitä lisätä alla (UUDET). Kysymyksen
 omat suosioluvut jaetaan uudelleen annettuun järjestykseen, joten jaettujen
 listojen (artnimi-artistit ym.) muiden kysymysten asteikko säilyy."""
-import json, re
+import json, re, sys
 from pathlib import Path
 T = Path(__file__).resolve().parent
-src = (T / "t3-ihmiset.py").read_text().replace('OMA = "t3-ihmiset"', 'OMA = "t4-artistit"')
+# Myös muille järjestystiedostoille: t4-artistit.py w1-jarjestys v2-jarjestys.txt v3-jarjestys.txt
+OMA, *TEKSTIT = sys.argv[1:] or ["t4-artistit", "t4-vastaukset.txt"]
+src = (T / "t3-ihmiset.py").read_text().replace('OMA = "t3-ihmiset"', f'OMA = "{OMA}"')
 t3 = {"__name__": "t3", "__file__": str(T / "t3-ihmiset.py")}
 exec(compile(src, "t3", "exec"), t3)
 raaka, nrm = t3["raaka"], t3["nrm"]
@@ -61,12 +63,12 @@ UUDET = {
 def main():
     kys = {k["id"]: k for k in json.loads((T.parents[2] / "palvelin/harvinainen/kysymykset.json").read_text())["kysymykset"]}
     J, listat, aliakset = {"lisaa": {}, "suosio": {}}, {}, {}
-    for rivi in (T / "t4-vastaukset.txt").read_text().split("\n"):
+    for rivi in "\n".join((T / x).read_text() for x in TEKSTIT).split("\n"):
         m = re.match(r"^(\S+): (.*)$", rivi)
         if not m: continue
         q, k = m[1], kys[m[1]]
         l, e = k["l"], k["e"]
-        assert not e.get("a"), q
+        if e.get("a"): print("ohitetaan alkukirjainkysymys", q); continue
         tagit = [x[0] for x in e.get("t", [])]
         R = listat.setdefault(l, raaka(l))
         sopii = lambda r: all(any(t in r[2] for t in ryhma) for ryhma in e.get("t", []))
@@ -78,7 +80,7 @@ def main():
                 for r in sorted(json.loads(f.read_text()), key=lambda r: r[3]): aliakset[l][r[0]] = nrm(r[2])
         oikea = lambda n: n if n in R and sopii(R[n]) else aliakset[l].get(re.sub(r"^the ", "", n), n)
         nimet = [n for n in dict.fromkeys(oikea(nrm(x)) for x in m[2].split(";")) if n in R and sopii(R[n])]
-        for u in UUDET.get(q, []):
+        for u in (UUDET.get(q, []) if OMA == "t4-artistit" else []):
             teksti, sija = u.rsplit("@", 1)
             if sija == "-": continue
             n, *alias = teksti.split("|")
@@ -107,7 +109,7 @@ def main():
         for n, s in zip(jarj, uudet):
             if abs(s - R[n][1]) > 1e-9 * max(1, s):
                 R[n][1] = s; J["suosio"].setdefault(l, {})[R[n][0]] = float(f"{s:.9g}")
-    p = T.parent / "data/korjaukset/t4-artistit.json"
+    p = T.parent / f"data/korjaukset/{OMA}.json"
     p.write_text(json.dumps(J, ensure_ascii=False, indent=1))
     print({a: sum(len(x) for x in b.values()) for a, b in J.items()}, "listoja", len(J["suosio"]))
 main()

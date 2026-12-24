@@ -62,6 +62,9 @@ export function listaTiedosto(lista, jaetut, normalisoitu) {
   return n ? `${lista}/${hashString(pala(normalisoitu)) % n}.json` : `${lista}.json`;
 }
 
+/* Ison listan tunnetuimmat vastaukset. Täältä haetaan, kun oma pala ei auta. */
+export const tuttujenTiedosto = (lista, jaetut) => (jaetut[lista] ? `${lista}/tutut.json` : null);
+
 /* Ison listan tiedostosta vain vastauksen oman palan rivit. */
 export function palanRivit(rivit, lista, jaetut, normalisoitu) {
   if (!jaetut[lista]) return rivit;
@@ -120,7 +123,8 @@ const SAMAT = [
   ["alkukirjain", (k) => (k.e && k.e.a) || /-kirjaimella$/.test(k.k)],
   ["viisut", (k) => /viisu/i.test(k.id)],
   ["albumi", (k) => /^(levyt|alb|albumit)-/.test(k.id) || / (studio)?albumi$/.test(k.k)],
-  ["biisin nimessä", (k) => /^(nimet|[rs]8-biisi)-/.test(k.id) && !/-kirjaimella$/.test(k.k)],
+  ["biisin nimessä", (k) => /^nimet-/.test(k.id) && !/-kirjaimella$/.test(k.k)],
+  ["biisin nimessä 2", (k) => /^[rs]8-biisi-/.test(k.id) && !/-kirjaimella$/.test(k.k)],
   ["suomalainen artisti", (k) => /^Nimeä .*(suomalai|helsinkiläi|tamperelai|turkulai|oululai|lahtelai|porilai|kuopiolai|lappilai|savolai|karjalai|pohjanmaa).*(artisti|yhtye|bändi|laulaja|duo)/i.test(k.k) && !/biisi|albumi/.test(k.k)],
   ["soitin", (k) => /soitin|soitti|soittime/.test(k.k)],
   ["vaikea", (k) => k.v >= 4],
@@ -286,6 +290,32 @@ export function etaisyys(a, b, raja) {
  * muuten "kitara" olisi laulaja Kiiara ja kelpaisi naisartistiksi. */
 const sallittu = (pituus) => (pituus <= 6 ? 0 : pituus <= 10 ? 1 : 2);
 
+/* Kesken jääneen tai väärin kirjoitetun vastauksen sallitut virheet. Väljempi
+ * kuin sallittu(), koska peli kysyy tästä aina ensin "Tarkoititko". */
+const valjasti = (pituus) => (pituus <= 3 ? 0 : pituus <= 8 ? 1 : pituus <= 13 ? 2 : pituus <= 18 ? 3 : 4);
+
+/* Virheet, kun a on koko nimi b tai vain sen alku: { koko, alku }. "hard rock
+ * halle" on "hard rock hallelujah" -nimen alku ilman virheitä. */
+export function alkuEtaisyys(a, b, raja) {
+  const ei = { koko: Infinity, alku: Infinity };
+  if (a.length - b.length > raja) return ei;
+  const n = Math.min(b.length, a.length + raja);
+  let ed2 = null, ed = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const nyt = [i];
+    let rivinMin = i;
+    for (let j = 1; j <= n; j++) {
+      let d = Math.min(ed[j] + 1, nyt[j - 1] + 1, ed[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (ed2 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d = Math.min(d, ed2[j - 2] + 1);
+      nyt.push(d);
+      if (d < rivinMin) rivinMin = d;
+    }
+    if (rivinMin > raja) return ei;
+    ed2 = ed; ed = nyt;
+  }
+  return { koko: n === b.length ? ed[n] : Infinity, alku: Math.min(...ed) };
+}
+
 /* Täyttääkö rivi kysymyksen ehdon. e.t: tagiryhmät (jokaisesta ryhmästä
  * jokin), e.a: nimen alkukirjain (the-sana ohitetaan), e.s: sana nimessä. */
 export function taytyy(rivi, e = {}) {
@@ -326,6 +356,51 @@ export const SANAKYSYMYS = /^(sanat2?|kisat|arki|paikat|[rs]8-sana)-/;
 const TEOS = /biisi|laulu(?!ja)|kappale|albumi|levy|teos|ooppera(?!laulaja)|elokuva|(iskelmä|valssi|tango|polkka|musikaali|virsi)(?![a-zäö])/i;
 export const tunnistustapa = (k) => ({ taivuta: SANAKYSYMYS.test(k.id), nimi: !SANAKYSYMYS.test(k.id) && !TEOS.test(k.k) });
 
+/* Paras arvaus sopivista vastauksista, kun teksti ei ole mikään nimi
+ * sellaisenaan: kirjoitusvirheitä ("smels like ten spirt"), kesken jäänyt sana
+ * ("hard rock halle") tai liikaa kirjoitettu ("hard rock hallelujah lordi").
+ * Vähiten virheitä voittaa, mutta kymmenen kertaa tunnetumpi ohittaa yhden
+ * virheen. Peli kysyy aina ensin "Tarkoititko". rivit voi olla vastauksen
+ * oman palan rivit tai listan tunnetuimmat (tutut.json), jolloin löytyy myös
+ * nimi, jonka ensimmäiset kirjaimet menivät väärin ("mitallica"). */
+export function arvaus(rivit, teksti, e = {}, { taivuta = false, nimi = false, jaettu = false } = {}) {
+  const t = ilmanThe(normalize(teksti));
+  if (t.length < 4) return null;
+  // Ison listan palassa on tuhansia tuntemattomia, joten siellä pitää osua
+  // tarkemmin, muuten Björk olisi Bjørkø. Tunnetut haetaan erikseen väljemmin.
+  const raja = valjasti(t.length) - (jaettu ? 1 : 0);
+  if (raja < 0) return null;
+  // Sama ääntämisen mukaan tai väli väärässä kohdassa ("theclash", "hotn cold").
+  const tiivis = (x) => aanne(x.replace(/ /g, ""));
+  const samat = new Set([tiivis(t), tiivis(t.replace(/^the/, ""))]);
+  // Kesken jäänyt sana vaatii enemmän kirjaimia: "björk" ei ole Björklund.
+  const alkuKay = t.length >= (nimi ? 6 : 5);
+  let paras = null, parasArvo = 0;
+  for (const r of rivit) {
+    if (r[3] <= parasArvo) continue;       // ei voi enää voittaa
+    const b = r[0];
+    let { koko: d, alku } = alkuEtaisyys(t, b, raja);
+    if (b.length < 4 || d > raja) d = Infinity;
+    if (d > 0.5 && b.length >= 4 && Math.abs(b.length - t.length) <= 4 && samat.has(tiivis(b))) d = 0.5;
+    // Lyhyen tekstin alku ilman virheitä. Sanakysymyksessä vähintään puolet
+    // sanasta, muuten "kissa" olisi kissankello.
+    if (alkuKay && alku <= (t.length <= 8 ? 0 : raja) && (!taivuta || t.length * 2 >= b.length)) d = Math.min(d, alku + 0.3);
+    if (d === Infinity && !taivuta && !nimi && b.length >= 8 && t.startsWith(b + " ")) d = 1;
+    if (d === Infinity) continue;
+    const arvo = r[3] / 10 ** d;
+    if (arvo > parasArvo && taytyy({ nimi: r[2], tagit: r[4] }, e)) { paras = r; parasArvo = arvo; }
+  }
+  return paras && { rivi: { alias: paras[0], id: paras[1], nimi: paras[2], pop: paras[3], tagit: paras[4] }, sopii: true, oma: false, tapa: "alku", arvo: parasArvo };
+}
+
+/* Ison listan toinen haku: tunnettu vastaus tutut-riveistä, jos se on
+ * uskottavampi kuin oman palan ehdotus. Suoraa osumaa ei muuteta. */
+export function tunnetumpi(osuma, tutut, teksti, e, asetukset) {
+  if (!tutut || (osuma && osuma.tapa === "suora")) return osuma;
+  const a = arvaus(tutut, teksti, e, asetukset);
+  return a && (!osuma || !osuma.sopii || a.arvo > (osuma.arvo ?? osuma.rivi.pop)) ? a : osuma;
+}
+
 /* Etsii vastauksen palan riveistä: [alias, id, nimi, suosio, tagit].
  * Palauttaa { rivi, sopii } tai null. Järjestys: täsmälleen sama,
  * kirjoitusvirhe, alku ("kaikki häipyy" = "Kaikki häipyy, on vain nyt") kun
@@ -337,7 +412,7 @@ export const tunnistustapa = (k) => ({ taivuta: SANAKYSYMYS.test(k.id), nimi: !S
  * sopivaa, ja koska vaihtoehtoja on monta, tapa on "alku" eli peli kysyy
  * ensin. Asetukset: taivuta = sanakysymys, nimi = vastaus on nimi (jo kolme
  * kirjainta riittää), tarkka = pelaaja hylkäsi ehdotuksen, vain oma nimi käy. */
-export function tunnista(rivit, teksti, e = {}, { taivuta = false, nimi = false, tarkka = false } = {}) {
+export function tunnista(rivit, teksti, e = {}, { taivuta = false, nimi = false, tarkka = false, jaettu = false } = {}) {
   const t = ilmanThe(normalize(teksti));
   if (!t) return null;
   const olio = (r) => ({ alias: r[0], id: r[1], nimi: r[2], pop: r[3], tagit: r[4] });
@@ -360,7 +435,7 @@ export function tunnista(rivit, teksti, e = {}, { taivuta = false, nimi = false,
     }
   }
   const tunnetuin = [...osat.values()].sort((a, b) => b[3] - a[3])[0];
-  const osa = tunnetuin ? { rivi: olio(tunnetuin), sopii: true, oma: false, tapa: "alku" } : null;
+  const osa = tunnetuin ? { rivi: olio(tunnetuin), sopii: true, oma: false, tapa: "alku", arvo: Infinity } : null;
   if (s) {
     if (!osa) return s;
     // Oma nimi kelpaa sellaisenaan, paitsi jos samanniminen on paljon tunnetumpi.
@@ -368,7 +443,7 @@ export function tunnista(rivit, teksti, e = {}, { taivuta = false, nimi = false,
     if (s.oma) return nimi && osa.rivi.pop >= (s.sopii ? 10 : 1) * s.rivi.pop ? osa : s;
     if (!s.sopii || osa.rivi.pop > s.rivi.pop) return osa;
     const muita = [...osat.values()].some((r) => r[1] !== s.rivi.id && r[3] >= s.rivi.pop / 10);
-    return muita ? { ...s, tapa: "alku" } : s;
+    return muita ? { ...s, tapa: "alku", arvo: Infinity } : s;
   }
   if (taivuta) {
     const omat = vartalot(t);
@@ -395,6 +470,10 @@ export function tunnista(rivit, teksti, e = {}, { taivuta = false, nimi = false,
   }
   if (lahin.length) {
     const l = paras(lahin, "lahin");
+    l.arvo = l.rivi.pop / 10 ** lahinD;
+    // Paljon tunnetumpi vastaus parilla virheellä ohittaa tuntemattoman yhdellä.
+    const a = osa ? null : arvaus(rivit, t, e, { taivuta, nimi, jaettu });
+    if (a && (!l.sopii || a.arvo > l.arvo)) return a;
     return osa && (!l.sopii || osa.rivi.pop >= l.rivi.pop) ? osa : l;
   }
   if (osa) return osa;
@@ -410,15 +489,18 @@ export function tunnista(rivit, teksti, e = {}, { taivuta = false, nimi = false,
       if (d < samaD) { samat = []; samaD = d; }
       samat.push(r);
     }
-    if (samat.length) return paras(samat, "lahin");
+    if (samat.length) {
+      const l = paras(samat, "lahin");
+      return l.sopii ? l : arvaus(rivit, t, e, { taivuta, nimi, jaettu }) || l;
+    }
   }
+  const a = arvaus(rivit, t, e, { taivuta, nimi, jaettu });
+  if (a) return a;
   if (t.length >= 6) {
     const alut = new Map();
     for (const r of rivit) if (r[0].startsWith(t + " ")) alut.set(r[1], r);
     const o = [...alut.values()].map((r) => ({ r, sopii: taytyy(olio(r), e) }));
-    const sopivat = o.filter((x) => x.sopii);
-    if (sopivat.length === 1) return paras([sopivat[0].r], "alku");
-    if (!sopivat.length && o.length === 1) return paras([o[0].r], "alku");
+    if (!o.some((x) => x.sopii) && o.length === 1) return paras([o[0].r], "alku");
   }
   return null;
 }

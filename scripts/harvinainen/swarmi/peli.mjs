@@ -23,7 +23,8 @@ if (komento === "kysymykset") {
   const k = K[a];
   for (const t of b.split(";").map((x) => x.trim()).filter(Boolean)) {
     const n = H.normalize(t).replace(/^the /, "");
-    const o = H.tunnista(H.palanRivit(lue(H.listaTiedosto(k.l, jaetut, n)), k.l, jaetut, n), t, k.e, H.tunnistustapa(k));
+    const o = H.tunnetumpi(H.tunnista(H.palanRivit(lue(H.listaTiedosto(k.l, jaetut, n)), k.l, jaetut, n), t, k.e, { ...H.tunnistustapa(k), jaettu: Boolean(jaetut[k.l]) }),
+      jaetut[k.l] && lue(H.tuttujenTiedosto(k.l, jaetut)), t, k.e, H.tunnistustapa(k));
     console.log(`${t} -> ` + (!o ? "EI LÖYDY" : !o.sopii ? `EI SOVI (${o.rivi.nimi})` : `${o.rivi.nimi} (${o.tapa}) ${H.pisteet(H.harvinaisuus(k, o.rivi.pop))} p`));
   }
 } else if (komento === "etsi") {

@@ -32,3 +32,9 @@ TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.
 - Yhtyeen perustamisvuosikymmen: maat-brittiyhtye-1960..1990, maat-yhdysvaltalainen-yhtye-1960..1990
 - Kirjaimet ja nimet: suomi-alku-u, suomi-alku-y, artnimi-samat-alkukirjaimet, uudet-etunimi-antti, uudet-etunimi-jari-jani, uudet-etunimi-anna-anne, uudet-artisti-titteli
 - Muut: suomart-suomenruotsalainen, levyt-vari, kisat-masked-hahmo
+
+## Tunnin swarmi 24.12. (porukkapelin jälkeen)
+- v1-tuotanto (biisit artisteittain), v2-artistibiisit (aliakset, "Nimeä X:n biisi" -karsinta), v3-sanat1, v4-sanat2 (sanakysymykset),
+  v5-suomiartistit (6 000 pientä suomalaista), v6-uudet (32 uutta kysymystä, 23 löyhää jätettiin pois z-omassa)
+- järjestys: t4-artistit.py w1-jarjestys v2-jarjestys.txt v3-jarjestys.txt v4-jarjestys.txt v5-jarjestys.txt
+- Kesken: Yön, Juicen, Leevien, Baddingin, Kotiteollisuuden, Fintelligensin ja Pyhimyksen tuotannot (Deezer näytti vain osan)

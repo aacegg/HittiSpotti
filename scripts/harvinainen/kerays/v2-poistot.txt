@@ -1,0 +1,108 @@
+bm-foo-fighters | tuttu vain rockin ystäville
+tutut-gorillaz | bändi tuttu piirroshahmoista, biisien nimet eivät
+bm-kanye-west | henkilö tuttu uutisista, biisit eivät
+bm-limp-bizkit | 2000-luvun alun nuorisobändi, nimet unohtuneet
+bm-blink-182 | nimet eivät jää mieleen, vain harrastajat
+bm-arctic-monkeys | pitkät englanninkieliset nimet, vain harrastajat
+tutut-onerepublic | biisit tuttuja radiosta, mutta nimeä ei yhdistetä yhtyeeseen
+tutut-nsync | muistetaan Justin Timberlakesta, ei biiseistä
+tutut-destiny-s-child | muistetaan Beyoncésta, biisit eivät tule mieleen
+tutut-macklemore | yksi hitti, artistin nimi outo monelle
+tutut-lewis-capaldi | yksi balladi, nimi ei tule mieleen
+tutut-michael-buble | tuttu joululauluista, omia biisejä ei keksitä
+tutut-meghan-trainor | yksi hitti
+tutut-flo-rida | biisit soivat bileissä, nimet eivät yhdisty artistiin
+tutut-post-malone | tuttu vain nuorille rapin kuuntelijoille
+biisit-children-of-bodom | bändi tuttu, metallibiisien nimet eivät
+biisit-apocalyptica | tunnetaan selloista, ei biisien nimistä
+biisit-poets-of-the-fall | yksi hitti, vain harrastajat
+biisit-ares | tuttu vain nuorille rapin kuuntelijoille
+biisit-turisti | tuttu vain nuorille rapin kuuntelijoille
+biisit-ibe | tuttu vain nuorille rapin kuuntelijoille
+biisit-sexmane | tuttu vain nuorille rapin kuuntelijoille
+biisit-gettomasa | tuttu vain nuorille rapin kuuntelijoille
+biisit-mirella | tuttu vain nuorille
+biisit-alma | artisti tuttu, englanninkieliset biisit eivät
+bm-the-killers | bändi tuttu vain osalle, nimet eivät tule mieleen
+bm-slipknot | tunnetaan naamareista, ei biiseistä
+bm-snoop-dogg | henkilö tuttu, biisien nimet eivät
+bm-drake | tuttu nuorille, muut eivät keksi biisiä
+tutut-the-chainsmokers | pelaajat eivät keksineet yhtään
+tutut-the-pussycat-dolls | yhtyeen nimi muistetaan, biisit eivät
+bm-nickelback | yhtyeen nimi muistetaan, biisit eivät
+bm-calvin-harris | tuottaja, biisit yhdistetään laulajiin
+bm-sam-smith | balladien nimet eivät tule mieleen
+bm-shawn-mendes | tuttu vain nuorille
+bm-selena-gomez | pelaajat eivät keksineet yhtään; tuttu näyttelijänä
+bm-harry-styles | henkilö tuttu, biisit vain nuorille
+bm-olivia-rodrigo | tuttu vain nuorille tytöille
+bm-sabrina-carpenter | tuttu vain nuorille
+bm-lana-del-rey | nimet eivät jää mieleen
+bm-zara-larsson | yksi tai kaksi radiohittiä, nimi ei yhdisty artistiin
+bm-jennifer-lopez | henkilö tuttu, biisien nimet eivät
+tutut-justin-timberlake | henkilö tuttu, biisien nimet eivät
+tutut-pitbull | biisit tuttuja bileistä, nimet eivät yhdisty artistiin
+bm-sia | biisit tuttuja radiosta, nimet eivät tule mieleen
+bm-maneskin | euroviisuvoittaja, italiankieliset nimet vaikeita
+bm-50-cent | yksi hitti
+bm-evanescence | yksi hitti, yhtyeen nimi outo vanhemmille
+bm-avril-lavigne | 2000-luvun alun nuorisotähti, nimet unohtuneet
+bm-maroon-5 | biisit soivat radiossa, nimet eivät yhdisty yhtyeeseen
+bm-pink | artisti tuttu, biisien nimet eivät tule mieleen
+bm-daft-punk-pharrell-williams-j | tunnetaan kypäristä
+bm-james-blunt | yksi hitti
+bm-one-direction | pelaajat eivät keksineet yhtään
+bm-oasis | käytännössä vain Wonderwall
+bm-iron-maiden | paidat tuttuja, biisit vain hevin ystäville
+bm-green-day | nimet eivät tule mieleen muille kuin harrastajille
+bm-enrique-iglesias | henkilö tuttu, biisien nimet eivät
+biisit-gasellit | tuttu lähinnä nuorille aikuisille
+biisit-pyhimys | räppäri tuttu, biisien nimet eivät
+biisit-benjamin | tuttu mediasta, biisit eivät
+biisit-stig | yksi tai kaksi hittiä
+tutut-nikke-ankara | muutama vuosi suosiossa, biisien nimet unohtuneet
+biisit-raptori | yksi hitti (Oi beibi), nuoret eivät tunne
+biisit-jesse-kaikuranta | yksi hitti
+biisit-antti-ketonen | yksi tai kaksi hittiä
+biisit-hanna-pakarinen | tuttu Idolsista ja euroviisuista, biisit eivät
+biisit-saara-aalto | tuttu kisoista, omat biisit eivät
+biisit-olavi-uusivirta | näyttelijänä tuttu, biisien nimet eivät
+biisit-johanna-kurkela | laulaja tuttu, biisien nimet eivät
+biisit-kotiteollisuus | bändi tuttu, biisien nimet eivät
+biisit-irina | 2000-luvun hitit unohtuneet
+biisit-abreu | artisti tuttu, biisien nimet eivät tule mieleen
+biisit-fintelligens | nuoret ja vanhat eivät tunne
+bm-ariana-grande | vanhemmat eivät keksi yhtään
+bm-dua-lipa | biisit tuttuja radiosta, nimet eivät
+bm-the-weeknd | vain Blinding Lights, vanhemmat eivät tunne
+bm-billie-eilish | vanhemmat eivät keksi yhtään
+bm-linkin-park | tuttu lähinnä kolmekymppisille
+bm-red-hot-chili-peppers | yhtye tuttu, biisien nimet eivät tule mieleen
+bm-amy-winehouse | pelaajat eivät keksineet yhtään
+bm-coldplay | yhtye tuttu, biisien nimet eivät tule mieleen
+bm-u2 | yhtye tuttu, biisien nimet eivät tule mieleen
+bm-robbie-williams | laulaja tuttu, biisien nimet eivät tule mieleen
+bm-black-eyed-peas | biisit tuttuja bileistä, nimet eivät
+bm-alan-walker | käytännössä vain Faded
+tutut-ace-of-base | biisit tuttuja, yhtye ei yhdisty nimiin
+biisit-evelina | tuttu vain nuorille aikuisille
+biisit-mikael-gabriel | räppäri tuttu, biisien nimet eivät
+biisit-movetron | käytännössä vain Romeo ja Julia
+biisit-maustetytot | yhtye tuttu, biisien nimet pitkiä
+biisit-sunrise-avenue | käytännössä vain Hollywood Hills ja Fairytale Gone Bad
+biisit-tiktak | käytännössä vain Heilutaan
+biisit-elastinen | räppäri tuttu, biisien nimet eivät
+biisit-isac-elliot | artisti tuttu, biisit lähinnä nuorille
+biisit-terasbetoni | käytännössä vain Taivas lyö tulta ja Missä miehet ratsastaa
+biisit-anna-eriksson | laulaja tuttu, nuoret eivät keksi yhtään
+biisit-laura-voutilainen | laulaja tuttu, nuoret eivät keksi yhtään
+biisit-petri-nygard | käytännössä vain Selvä päivä
+biisit-samuli-edelmann | tutuin näyttelijänä
+biisit-anna-puu | laulaja tuttu, biisien nimet eivät tule mieleen
+biisit-hevisaurus | tuttu, mutta biisit vain pienten lasten perheissä
+tutut-imagine-dragons | nuorille tuttu, muille ei
+bm-backstreet-boys | yhtye tuttu, biisien nimet eivät tule mieleen
+bm-katy-perry | artisti tuttu, biisien nimet eivät tule heti mieleen
+bm-elton-john | laulaja tuttu, nimet eivät tule 25 sekunnissa mieleen
+bm-nirvana | pelaajat eivät keksineet yhtään
+bm-elvis-presley | pelaajat eivät keksineet yhtään

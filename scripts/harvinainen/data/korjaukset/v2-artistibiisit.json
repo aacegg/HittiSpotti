@@ -1,0 +1,3250 @@
+{
+ "alias": {
+  "biisit-abba": {
+   "Dancing Queen": [
+    "tanssiva kuningatar",
+    "young and sweet",
+    "you can dance",
+    "only seventeen",
+    "dance queen"
+   ],
+   "Mamma Mia": [
+    "here i go again"
+   ],
+   "Money, Money, Money": [
+    "rahaa rahaa rahaa",
+    "rich mans world"
+   ],
+   "Gimme! Gimme! Gimme! (A Man After Midnight)": [
+    "man after midnight",
+    "a man after midnight"
+   ],
+   "The Winner Takes It All": [
+    "voittaja vie kaiken",
+    "takes it all",
+    "the winner takes all",
+    "winner takes all",
+    "takes all"
+   ],
+   "Chiquitita": [
+    "tsikitita"
+   ],
+   "Thank You for the Music": [
+    "kiitos musiikista",
+    "for the music",
+    "thanks for the music",
+    "thank you music"
+   ],
+   "I Have a Dream": [
+    "minulla on unelma"
+   ],
+   "Happy New Year": [
+    "hyvää uutta vuotta"
+   ],
+   "Voulez-Vous": [
+    "vulevu"
+   ],
+   "Angel Eyes": [
+    "Angeleyes"
+   ],
+   "Take a Chance On Me": [
+    "chance on me"
+   ],
+   "Knowing Me, Knowing You": [
+    "knowing you"
+   ]
+  },
+  "biisit-queen": {
+   "Bohemian Rhapsody": [
+    "mama just killed a man",
+    "galileo",
+    "mama mia",
+    "mamma mia",
+    "is this the real life",
+    "rhapsody",
+    "scaramouche"
+   ],
+   "We Will Rock You": [
+    "rock you",
+    "will rock you",
+    "vi vil rok juu"
+   ],
+   "We Are The Champions": [
+    "champions",
+    "me olemme mestareita",
+    "mestarit",
+    "we are champions",
+    "we are the champions my friend"
+   ],
+   "Don't Stop Me Now": [
+    "stop me now",
+    "having a good time"
+   ],
+   "Another One Bites The Dust": [
+    "bites the dust",
+    "one bites the dust"
+   ],
+   "I Want To Break Free": [
+    "break free",
+    "haluan vapaaksi",
+    "i want break free",
+    "breakfree"
+   ],
+   "The Show Must Go On": [
+    "the show",
+    "shown on jatkuttava",
+    "must go on"
+   ],
+   "Radio Ga Ga": [
+    "all we hear is radio gaga",
+    "radio kaka"
+   ],
+   "Under Pressure": [
+    "pressure"
+   ],
+   "Who Wants To Live Forever": [
+    "live forever",
+    "who wants live forever"
+   ],
+   "I Want It All": [
+    "i want it all and i want it now"
+   ],
+   "Somebody To Love": [
+    "find me somebody to love"
+   ],
+   "A Kind Of Magic": [
+    "magic"
+   ],
+   "Bicycle Race": [
+    "i want to ride my bicycle",
+    "polkupyörä"
+   ]
+  },
+  "bm-michael-jackson": {
+   "Billie Jean": [
+    "billie jean is not my lover",
+    "the kid is not my son"
+   ],
+   "Thriller": [
+    "trilleri"
+   ],
+   "Beat It": [
+    "just beat it",
+    "biitit",
+    "beatit"
+   ],
+   "Bad": [
+    "im bad",
+    "who's bad",
+    "whos bad",
+    "im bad im bad"
+   ],
+   "Smooth Criminal": [
+    "annie are you ok",
+    "annie are you okay",
+    "are you ok annie",
+    "annie",
+    "criminal",
+    "annie are you ok are you ok annie"
+   ],
+   "Black or White": [
+    "it dont matter if youre black or white",
+    "musta vai valkoinen",
+    "mustaa valkoista",
+    "black white",
+    "white or black"
+   ],
+   "They Don't Care About Us": [
+    "dont care about us",
+    "all i wanna say",
+    "they dont really care about us"
+   ],
+   "Heal the World": [
+    "make it a better place",
+    "paranna maailma",
+    "heal world"
+   ],
+   "Earth Song": [
+    "maailman laulu",
+    "maa laulu"
+   ],
+   "Man In the Mirror": [
+    "mies peilissä",
+    "mirror",
+    "in the mirror",
+    "im starting with the man in the mirror"
+   ],
+   "Dirty Diana": [
+    "diana"
+   ],
+   "Don't Stop 'Til You Get Enough": [
+    "til you get enough"
+   ],
+   "Wanna Be Startin' Somethin'": [
+    "startin something"
+   ],
+   "You Rock My World": [
+    "rock my world"
+   ]
+  },
+  "biisit-the-beatles": {
+   "Yesterday": [
+    "eilen",
+    "all my troubles seemed so far away"
+   ],
+   "Let It Be": [
+    "whisper words of wisdom",
+    "anna olla"
+   ],
+   "Hey Jude": [
+    "jude",
+    "na na na hey jude"
+   ],
+   "Help!": [
+    "apua",
+    "i need somebody"
+   ],
+   "Yellow Submarine": [
+    "keltainen sukellusvene",
+    "we all live in a yellow submarine"
+   ],
+   "Here Comes the Sun": [
+    "comes the sun",
+    "aurinko nousee"
+   ],
+   "All You Need Is Love": [
+    "love is all you need",
+    "need is love"
+   ],
+   "Twist and Shout": [
+    "shake it up baby"
+   ],
+   "She Loves You": [
+    "yeah yeah yeah",
+    "she loves you yeah yeah yeah"
+   ],
+   "I Want to Hold Your Hand": [
+    "hold your hand",
+    "i wanna hold your hand"
+   ],
+   "Ob-La-Di, Ob-La-Da": [
+    "obladi oblada",
+    "obladi",
+    "oblada",
+    "oblati oblada",
+    "ob la di ob la da life goes on"
+   ],
+   "Strawberry Fields Forever": [
+    "mansikkamaat",
+    "strawberry field",
+    "fields forever"
+   ],
+   "Lucy In The Sky With Diamonds": [
+    "sky with diamonds",
+    "lucy",
+    "lusy in the sky"
+   ],
+   "Can't Buy Me Love": [
+    "buy me love"
+   ],
+   "Love Me Do": [
+    "love love me do"
+   ],
+   "A Hard Day's Night": [
+    "hard day"
+   ],
+   "Eleanor Rigby": [
+    "all the lonely people"
+   ],
+   "Michelle": [
+    "michelle ma belle"
+   ],
+   "Back In the U.S.S.R.": [
+    "ussr",
+    "neuvostoliitto",
+    "back to ussr"
+   ],
+   "Sgt. Pepper's Lonely Hearts Club Band": [
+    "sergeant pepper",
+    "sgt pepper",
+    "lonely hearts club band"
+   ],
+   "Norwegian Wood (This Bird Has Flown)": [
+    "this bird has flown"
+   ],
+   "When I'm Sixty-Four": [
+    "when im 64",
+    "64"
+   ],
+   "Eight Days a Week": [
+    "8 days a week"
+   ]
+  },
+  "bm-madonna": {
+   "Like a Virgin": [
+    "virgin",
+    "neitsyt",
+    "touched for the very first time",
+    "laik ö virgin"
+   ],
+   "La Isla Bonita": [
+    "isla bonita",
+    "last night i dreamt of san pedro",
+    "bonita",
+    "la bonita"
+   ],
+   "Material Girl": [
+    "living in a material world",
+    "material world",
+    "i am a material girl",
+    "im a material girl"
+   ],
+   "Like a Prayer": [
+    "prayer",
+    "life is a mystery"
+   ],
+   "Hung Up": [
+    "time goes by so slowly",
+    "tick tock",
+    "every little thing that you say or do",
+    "hangup"
+   ],
+   "Vogue": [
+    "strike a pose"
+   ],
+   "Papa Don't Preach": [
+    "papa",
+    "dont preach"
+   ],
+   "4 Minutes": [
+    "four minutes"
+   ],
+   "Don't Cry for Me Argentina": [
+    "argentina"
+   ]
+  },
+  "bm-shakira": {
+   "Waka Waka (This Time for Africa)": [
+    "this time for africa",
+    "tsamina mina",
+    "waka",
+    "africa",
+    "waka waka e e",
+    "waka waka eh eh"
+   ],
+   "Hips Don't Lie": [
+    "hips",
+    "my hips dont lie",
+    "lantio ei valehtele",
+    "dont lie"
+   ],
+   "Whenever, Wherever": [
+    "wherever",
+    "where ever",
+    "wherever",
+    "were meant to be together"
+   ],
+   "She Wolf": [
+    "naarassusi"
+   ],
+   "Underneath Your Clothes": [
+    "under your clothes"
+   ],
+   "Te Felicito": [
+    "Te Felecito"
+   ]
+  },
+  "bm-lady-gaga": {
+   "Poker Face": [
+    "cant read my poker face",
+    "pokerinaama",
+    "pa pa pa poker face",
+    "p p p poker face"
+   ],
+   "Bad Romance": [
+    "rah rah ah ah ah",
+    "romance",
+    "gaga ooh la la",
+    "want your bad romance",
+    "i want your bad romance"
+   ],
+   "Just Dance": [
+    "gonna be okay"
+   ],
+   "Shallow": [
+    "in the shallow",
+    "im off the deep end",
+    "in the shallow shallow"
+   ],
+   "Telephone": [
+    "stop calling",
+    "puhelin"
+   ],
+   "Born This Way": [
+    "i was born this way"
+   ],
+   "LoveGame": [
+    "disco stick"
+   ]
+  },
+  "bm-taylor-swift": {
+   "22": [
+    "twenty two",
+    "im feeling 22"
+   ],
+   "Shake It Off": [
+    "haters gonna hate",
+    "shake shake shake",
+    "shake off",
+    "im gonna shake it off"
+   ],
+   "Love Story": [
+    "romeo take me",
+    "romeo and juliet"
+   ],
+   "Blank Space": [
+    "blank space baby"
+   ],
+   "Anti-Hero": [
+    "its me hi im the problem",
+    "im the problem its me",
+    "im the problem"
+   ],
+   "You Belong With Me": [
+    "belong with me"
+   ],
+   "We Are Never Ever Getting Back Together": [
+    "never ever",
+    "never getting back together",
+    "getting back together",
+    "never ever ever"
+   ],
+   "I Knew You Were Trouble": [
+    "trouble",
+    "trouble trouble trouble",
+    "you were trouble"
+   ],
+   "The Fate of Ophelia": [
+    "ophelia"
+   ],
+   "Look What You Made Me Do": [
+    "you made me do"
+   ]
+  },
+  "bm-metallica": {
+   "Nothing Else Matters": [
+    "millään muulla ei ole väliä",
+    "else matters",
+    "nothing matters"
+   ],
+   "Enter Sandman": [
+    "sandman",
+    "exit light enter night",
+    "nukkumatti",
+    "enter the sandman"
+   ],
+   "Master of Puppets": [
+    "puppets",
+    "master of the puppets"
+   ],
+   "For Whom the Bell Tolls": [
+    "bell tolls",
+    "kenelle kellot soivat"
+   ],
+   "Fuel": [
+    "gimme fuel gimme fire"
+   ],
+   "St. Anger": [
+    "saint anger"
+   ],
+   "Whiskey In the Jar": [
+    "whisky in a jar"
+   ],
+   "One": [
+    "landmine"
+   ]
+  },
+  "bm-celine-dion": {
+   "My Heart Will Go On": [
+    "heart will go on",
+    "near far wherever you are",
+    "heart go on",
+    "my heart goes on"
+   ],
+   "The Power of Love": [
+    "im your lady"
+   ],
+   "All By Myself": [
+    "by myself"
+   ],
+   "It's All Coming Back to Me Now": [
+    "all coming back to me",
+    "its coming back to me",
+    "coming back to me now"
+   ],
+   "Beauty and the Beast": [
+    "kaunotar ja hirviö"
+   ]
+  },
+  "bm-the-rolling-stones": {
+   "Paint It, Black": [
+    "i see a red door"
+   ],
+   "Sympathy For The Devil": [
+    "please allow me to introduce myself",
+    "for the devil"
+   ],
+   "Jumpin' Jack Flash": [
+    "jack flash"
+   ],
+   "Wild Horses": [
+    "villihevoset"
+   ],
+   "You Can't Always Get What You Want": [
+    "cant always get what you want"
+   ],
+   "(I Can't Get No) Satisfaction": [
+    "tyydytys"
+   ],
+   "Start Me Up": [
+    "start up"
+   ]
+  },
+  "bm-miley-cyrus": {
+   "Flowers": [
+    "i can buy myself flowers",
+    "kukkia",
+    "flower",
+    "kukat",
+    "buy myself flowers"
+   ],
+   "Wrecking Ball": [
+    "i came in like a wrecking ball",
+    "purkupallo",
+    "like a wrecking ball"
+   ],
+   "Party In the U.S.A.": [
+    "party in usa",
+    "usa",
+    "party usa"
+   ],
+   "We Can't Stop": [
+    "cant stop"
+   ],
+   "The Climb": [
+    "always gonna be another mountain"
+   ]
+  },
+  "bm-whitney-houston": {
+   "I Will Always Love You": [
+    "and i will always love you",
+    "always love you",
+    "i always love you"
+   ],
+   "I Wanna Dance With Somebody": [
+    "i want to dance with somebody",
+    "dance with somebody",
+    "wanna dance",
+    "dance somebody"
+   ],
+   "I'm Every Woman": [
+    "every woman"
+   ],
+   "How Will I Know": [
+    "how do i know"
+   ]
+  },
+  "bm-britney-spears": {
+   "...Baby One More Time": [
+    "one more time",
+    "baby",
+    "my loneliness is killing me",
+    "hit me one more time",
+    "oh baby baby"
+   ],
+   "Oops!...I Did It Again": [
+    "oops",
+    "i did it again",
+    "did it again",
+    "ups i did"
+   ],
+   "Toxic": [
+    "myrkyllinen"
+   ],
+   "Gimme More": [
+    "its britney bitch",
+    "gimme gimme more",
+    "give me more"
+   ],
+   "I'm A Slave 4 U": [
+    "slave for you",
+    "im a slave for you",
+    "slave"
+   ]
+  },
+  "bm-rihanna": {
+   "Umbrella": [
+    "ella ella ella",
+    "sateenvarjo",
+    "under my umbrella",
+    "ella ella ella eh eh eh",
+    "umbrella ella"
+   ],
+   "Diamonds": [
+    "timantit",
+    "shine bright like a diamond",
+    "diamonds in the sky",
+    "like a diamond",
+    "bright like a diamond"
+   ],
+   "Don't Stop the Music": [
+    "please dont stop the music",
+    "stop the music",
+    "dont stop music"
+   ],
+   "We Found Love": [
+    "love in a hopeless place",
+    "hopeless place",
+    "found love"
+   ],
+   "Work": [
+    "work work work"
+   ],
+   "S&M": [
+    "chains and whips"
+   ],
+   "Bitch Better Have My Money": [
+    "better have my money",
+    "bbhmm"
+   ],
+   "Only Girl (In the World)": [
+    "girl in the world",
+    "only girl in world"
+   ]
+  },
+  "bm-frank-sinatra": {
+   "My Way": [
+    "i did it my way",
+    "tein sen omalla tavallani",
+    "omalla tavallani",
+    "i did it my way my way",
+    "omalla tavalla"
+   ],
+   "Theme from New York, New York": [
+    "new york",
+    "start spreading the news",
+    "New York, New York",
+    "newyork",
+    "new york new york new york"
+   ],
+   "Fly Me to the Moon": [
+    "lennä minut kuuhun",
+    "to the moon",
+    "fly to the moon"
+   ],
+   "I've Got You Under My Skin": [
+    "under my skin"
+   ],
+   "Santa Claus Is Comin' to Town": [
+    "Santa Claus Is Coming to Town"
+   ]
+  },
+  "bm-beyonce": {
+   "Halo": [
+    "i can see your halo",
+    "i can feel your halo"
+   ],
+   "Single Ladies (Put a Ring on It)": [
+    "all the single ladies",
+    "put a ring on it",
+    "ring on it",
+    "put a ring"
+   ],
+   "Crazy in Love": [
+    "uh oh uh oh",
+    "crazy love"
+   ],
+   "If I Were a Boy": [
+    "if i was a boy",
+    "jos olisin poika"
+   ],
+   "Run the World (Girls)": [
+    "who run the world",
+    "girls",
+    "girls run the world",
+    "who run the world girls"
+   ],
+   "Irreplaceable": [
+    "to the left",
+    "to the left to the left"
+   ]
+  },
+  "bm-adele": {
+   "Hello": [
+    "hello from the other side",
+    "hello its me",
+    "helou",
+    "hello can you hear me"
+   ],
+   "Someone Like You": [
+    "never mind ill find someone like you",
+    "find someone like you",
+    "like you"
+   ],
+   "Rolling In the Deep": [
+    "we could have had it all",
+    "rolling deep",
+    "in the deep"
+   ],
+   "Skyfall": [
+    "let the sky fall"
+   ],
+   "Set Fire to the Rain": [
+    "fire to the rain",
+    "fire rain"
+   ],
+   "Easy On Me": [
+    "go easy on me",
+    "go easy"
+   ]
+  },
+  "bm-basshunter": {
+   "Boten Anna": [
+    "anna",
+    "jag känner en bot",
+    "bot anna"
+   ],
+   "DotA": [
+    "vi sitter här i venten"
+   ],
+   "Russia Privjet": [
+    "Russia Privet"
+   ],
+   "Now You're Gone": [
+    "you're gone"
+   ]
+  },
+  "bm-justin-bieber": {
+   "Baby": [
+    "baby baby baby",
+    "baby baby baby oh",
+    "baby oh",
+    "beibi",
+    "beibi beibi beibi",
+    "babe"
+   ],
+   "Sorry": [
+    "is it too late now to say sorry",
+    "anteeksi"
+   ],
+   "Love Yourself": [
+    "go and love yourself",
+    "you should go and love yourself"
+   ],
+   "Peaches": [
+    "peaches out in georgia",
+    "i got my peaches",
+    "peach",
+    "persikat"
+   ],
+   "Yummy": [
+    "yummy yummy"
+   ],
+   "Boyfriend": [
+    "if i was your boyfriend"
+   ]
+  },
+  "bm-eminem": {
+   "Lose Yourself": [
+    "mom's spaghetti",
+    "moms spaghetti",
+    "spaghetti",
+    "you better lose yourself"
+   ],
+   "The Real Slim Shady": [
+    "slim shady",
+    "will the real slim shady please stand up",
+    "please stand up",
+    "real shady",
+    "im slim shady",
+    "please stand up please stand up"
+   ],
+   "Without Me": [
+    "this looks like a job for me",
+    "its so empty without me",
+    "empty without me"
+   ],
+   "Stan": [
+    "dear slim",
+    "my tea's gone cold",
+    "dear stan"
+   ],
+   "Rap God": [
+    "rapgod",
+    "rap jumala"
+   ],
+   "My Name Is": [
+    "hi my name is",
+    "my name is slim shady",
+    "name is"
+   ],
+   "Cleanin' Out My Closet": [
+    "im sorry mama",
+    "sorry mama"
+   ],
+   "Like Toy Soldiers": [
+    "toy soldiers"
+   ],
+   "Love the Way You Lie": [
+    "way you lie"
+   ]
+  },
+  "bm-bob-marley": {
+   "No Woman, No Cry": [
+    "ei naista ei itkua",
+    "woman no cry",
+    "no cry"
+   ],
+   "One Love": [
+    "one love one heart",
+    "one heart",
+    "one love lets get together"
+   ],
+   "Three Little Birds": [
+    "dont worry about a thing",
+    "every little thing is gonna be alright",
+    "everythings gonna be alright",
+    "gonna be alright",
+    "little birds",
+    "kolme pientä lintua",
+    "3 little birds",
+    "dont worry about a thing cause every little thing"
+   ],
+   "Is This Love": [
+    "is this love that im feeling",
+    "is it love"
+   ],
+   "I Shot The Sheriff": [
+    "sheriff"
+   ],
+   "Jamming": [
+    "were jamming",
+    "Jammin'"
+   ],
+   "Get Up, Stand Up": [
+    "stand up for your rights",
+    "stand up"
+   ]
+  },
+  "bm-mariah-carey": {
+   "All I Want for Christmas Is You": [
+    "kaikki mitä haluan jouluksi",
+    "i dont want a lot for christmas",
+    "i want for christmas",
+    "all i want for xmas",
+    "for christmas is you",
+    "want for christmas"
+   ],
+   "Hero": [
+    "and then a hero comes along",
+    "sankari"
+   ],
+   "Without You": [
+    "cant live if living is without you",
+    "i cant live",
+    "cant live",
+    "i cant live without you",
+    "i cant live if living is without you"
+   ],
+   "Santa Claus Is Comin' to Town": [
+    "Santa Claus Is Coming to Town"
+   ],
+   "We Belong Together": [
+    "belong together"
+   ]
+  },
+  "bm-bruno-mars": {
+   "Uptown Funk": [
+    "uptown funk you up",
+    "funk you up"
+   ],
+   "Just the Way You Are": [
+    "cause youre amazing just the way you are",
+    "youre amazing",
+    "the way you are"
+   ],
+   "Grenade": [
+    "id catch a grenade for ya",
+    "kranaatti"
+   ],
+   "The Lazy Song": [
+    "today i dont feel like doing anything",
+    "laiska laulu",
+    "lazy"
+   ],
+   "APT.": [
+    "apateu",
+    "apartment",
+    "apatu apatu",
+    "apateu apateu",
+    "apatu"
+   ],
+   "Marry You": [
+    "i think i wanna marry you"
+   ],
+   "24K Magic": [
+    "24 karat magic",
+    "24k"
+   ],
+   "Locked Out of Heaven": [
+    "out of heaven"
+   ]
+  },
+  "bm-ac-dc": {
+   "Highway to Hell": [
+    "im on the highway to hell",
+    "tie helvettiin",
+    "moottoritie helvettiin",
+    "to hell",
+    "hell",
+    "haiwei to hel"
+   ],
+   "Thunderstruck": [
+    "thunder"
+   ],
+   "T.N.T.": [
+    "im tnt im dynamite",
+    "dynamite",
+    "dynamiitti"
+   ],
+   "Hells Bells": [
+    "helvetin kellot"
+   ],
+   "You Shook Me All Night Long": [
+    "shook me all night long",
+    "all night long",
+    "shook me"
+   ],
+   "Whole Lotta Rosie": [
+    "rosie"
+   ],
+   "Dirty Deeds Done Dirt Cheap": [
+    "dirt cheap"
+   ],
+   "For Those About to Rock (We Salute You)": [
+    "we salute you"
+   ],
+   "It's a Long Way to the Top (If You Wanna Rock 'N' Roll)": [
+    "long way to the top",
+    "if you wanna rock n roll"
+   ],
+   "Givin the Dog a Bone": [
+    "Given the Dog a Bone"
+   ]
+  },
+  "bm-ed-sheeran": {
+   "Shape of You": [
+    "im in love with the shape of you",
+    "im in love with your body",
+    "shape of your body"
+   ],
+   "Perfect": [
+    "baby im dancing in the dark"
+   ],
+   "Thinking Out Loud": [
+    "thinking loud",
+    "out loud"
+   ],
+   "Bad Habits": [
+    "my bad habits"
+   ]
+  },
+  "bm-guns-n-roses": {
+   "Sweet Child O' Mine": [
+    "child o mine",
+    "child of mine"
+   ],
+   "November Rain": [
+    "marraskuun sade"
+   ],
+   "Paradise City": [
+    "take me down to the paradise city",
+    "take me down"
+   ],
+   "Welcome To The Jungle": [
+    "jungle",
+    "tervetuloa viidakkoon",
+    "to the jungle",
+    "welcome jungle"
+   ],
+   "Knockin' On Heaven's Door": [
+    "knock knock knocking on heavens door",
+    "heavens door",
+    "taivaan ovi",
+    "knocking heavens door",
+    "knocking on heaven",
+    "knockin on heaven"
+   ],
+   "Nightrain": [
+    "night train"
+   ],
+   "Don't Cry": [
+    "dont cry tonight"
+   ]
+  },
+  "bm-rammstein": {
+   "Du hast": [
+    "du hast mich",
+    "du hast mich gefragt",
+    "du hast mich gefragt und ich hab nichts gesagt"
+   ],
+   "Sonne": [
+    "hier kommt die sonne",
+    "eins zwei drei",
+    "hier kommt sonne"
+   ],
+   "Engel": [
+    "enkeli",
+    "engels",
+    "angel"
+   ],
+   "Deutschland": [
+    "saksa"
+   ],
+   "Amerika": [
+    "were all living in amerika",
+    "were all living in america"
+   ],
+   "Feuer frei": [
+    "bang bang"
+   ],
+   "Mein Herz brennt": [
+    "herz brennt"
+   ],
+   "Links 2 3 4": [
+    "links zwei drei vier"
+   ],
+   "Ich will": [
+    "i will",
+    "ihr will"
+   ]
+  },
+  "bm-avicii": {
+   "Wake Me Up": [
+    "so wake me up when its all over",
+    "when its all over",
+    "wake up",
+    "wakemeup",
+    "herätä minut"
+   ],
+   "Levels": [
+    "oh sometimes i get a good feeling",
+    "good feeling",
+    "level",
+    "levels good feeling"
+   ],
+   "Hey Brother": [
+    "brother",
+    "hei veli",
+    "hey brother theres an endless road"
+   ],
+   "The Nights": [
+    "live a life you will remember"
+   ],
+   "For a Better Day": [
+    "better day"
+   ],
+   "Waiting For Love": [
+    "waiting love"
+   ]
+  },
+  "bm-bon-jovi": {
+   "It's My Life": [
+    "my life",
+    "its now or never",
+    "tämä on elämäni",
+    "its my life its now or never",
+    "itsmylife"
+   ],
+   "Livin' On a Prayer": [
+    "prayer",
+    "whoa were halfway there",
+    "halfway there",
+    "on a prayer"
+   ],
+   "You Give Love a Bad Name": [
+    "bad name",
+    "love a bad name",
+    "give love a bad name"
+   ],
+   "Always": [
+    "i will love you always"
+   ],
+   "Wanted Dead or Alive": [
+    "dead or alive"
+   ],
+   "Bed of Roses": [
+    "ruusupeti"
+   ]
+  },
+  "bm-spice-girls": {
+   "Wannabe": [
+    "ill tell you what i want",
+    "tell me what you want",
+    "zigazig ah",
+    "if you wanna be my lover",
+    "really really really want",
+    "wanna be my lover",
+    "wanna by",
+    "vannabi",
+    "if you wannabe my lover",
+    "i really really wanna zigazig ah",
+    "so tell me what you want"
+   ],
+   "Stop": [
+    "stop right now"
+   ],
+   "2 Become 1": [
+    "when two become one",
+    "when 2 become 1",
+    "two become 1",
+    "2 become one",
+    "become one"
+   ],
+   "Spice Up Your Life": [
+    "up your life"
+   ],
+   "Viva Forever": [
+    "viva",
+    "forever"
+   ]
+  },
+  "bm-elvis-presley": {
+   "Jailhouse Rock": [
+    "vankilarokki",
+    "vankila rock"
+   ],
+   "Love Me Tender": [
+    "rakasta minua hellästi"
+   ],
+   "Hound Dog": [
+    "you aint nothing but a hound dog",
+    "nothing but a hound dog"
+   ],
+   "Can't Help Falling In Love": [
+    "falling in love with you",
+    "i cant help falling in love with you",
+    "falling in love"
+   ],
+   "Suspicious Minds": [
+    "were caught in a trap"
+   ],
+   "Blue Suede Shoes": [
+    "suede shoes",
+    "siniset mokkakengät"
+   ],
+   "Always On My Mind": [
+    "you were always on my mind",
+    "on my mind"
+   ],
+   "Are You Lonesome Tonight?": [
+    "lonesome tonight"
+   ],
+   "In the Ghetto": [
+    "ghetto"
+   ],
+   "A Little Less Conversation": [
+    "less conversation"
+   ],
+   "It's Now or Never": [
+    "now or never"
+   ],
+   "Viva Las Vegas": [
+    "las vegas"
+   ]
+  },
+  "bm-nirvana": {
+   "Smells Like Teen Spirit": [
+    "spirit",
+    "here we are now entertain us",
+    "entertain us",
+    "hello how low"
+   ],
+   "Come As You Are": [
+    "as you are"
+   ],
+   "Rape Me": [
+    "rape"
+   ],
+   "Where Did You Sleep Last Night": [
+    "my girl",
+    "in the pines"
+   ]
+  },
+  "bm-one-direction": {
+   "What Makes You Beautiful": [
+    "you dont know youre beautiful",
+    "thats what makes you beautiful",
+    "youre beautiful",
+    "baby you light up my world"
+   ],
+   "Story of My Life": [
+    "my life"
+   ]
+  },
+  "bm-amy-winehouse": {
+   "Rehab": [
+    "they tried to make me go to rehab",
+    "no no no"
+   ],
+   "Valerie": [
+    "valeri"
+   ],
+   "You Know I'm No Good": [
+    "no good",
+    "I'm No Good"
+   ],
+   "Love Is A Losing Game": [
+    "losing game"
+   ],
+   "Fuck Me Pumps": [
+    "me pumps"
+   ],
+   "Tears Dry On Their Own": [
+    "Tears Dry"
+   ]
+  },
+  "bm-selena-gomez": {
+   "Calm Down": [
+    "baby calm down"
+   ],
+   "Love You Like A Love Song": [
+    "like a love song",
+    "love song"
+   ],
+   "We Don't Talk Anymore": [
+    "dont talk anymore"
+   ]
+  },
+  "tutut-the-chainsmokers": {
+   "Closer": [
+    "we aint ever getting older",
+    "baby pull me closer"
+   ],
+   "Something Just Like This": [
+    "just like this"
+   ],
+   "#SELFIE": [
+    "let me take a selfie"
+   ]
+  },
+  "tutut-aqua": {
+   "Barbie Girl": [
+    "im a barbie girl",
+    "come on barbie",
+    "im a barbie girl in a barbie world",
+    "barbi",
+    "barbie tyttö",
+    "im barbie girl"
+   ],
+   "Doctor Jones": [
+    "tohtori jones",
+    "tri jones",
+    "doctor jones wake up now",
+    "doc jones"
+   ],
+   "Back To the 80's": [
+    "back to the eighties"
+   ],
+   "Turn Back Time": [
+    "back time"
+   ]
+  },
+  "tutut-bomfunk-mc-s": {
+   "Freestyler": [
+    "straight from the top of my dome",
+    "friistaileri",
+    "Freestyler (Rock The Microphone)",
+    "free style",
+    "fristailer"
+   ],
+   "B-Boys & Fly Girls": [
+    "fly girls",
+    "bboys flygirls",
+    "b boys fly girls"
+   ]
+  },
+  "tutut-scooter": {
+   "How Much Is The Fish?": [
+    "fish",
+    "the fish",
+    "paljonko kala maksaa",
+    "much is the fish"
+   ],
+   "Faster Harder Scooter": [
+    "harder scooter",
+    "harder faster scooter"
+   ],
+   "Move Your Ass!": [
+    "your ass"
+   ],
+   "Jumping All Over The World": [
+    "all over the world"
+   ]
+  },
+  "biisit-lordi": {
+   "Hard Rock Hallelujah": [
+    "hallelujah",
+    "halleluja",
+    "wings on my back",
+    "rock hallelujah"
+   ],
+   "Would You Love a Monsterman": [
+    "monsterman",
+    "monster man",
+    "love a monsterman"
+   ],
+   "Blood Red Sandman": [
+    "sandman",
+    "red sandman"
+   ],
+   "Devil Is a Loser": [
+    "loser"
+   ],
+   "It Snows In Hell": [
+    "snows in hell"
+   ],
+   "Who's Your Daddy": [
+    "daddy",
+    "your daddy"
+   ],
+   "Bite It Like a Bulldog": [
+    "bulldog"
+   ],
+   "They Only Come Out at Night": [
+    "only come out at night"
+   ],
+   "Bringing Back the Balls to Rock": [
+    "back the balls to rock",
+    "balls to rock"
+   ]
+  },
+  "biisit-nightwish": {
+   "Wish I Had an Angel": [
+    "had an angel",
+    "angel",
+    "wish i had angel",
+    "wish angel"
+   ],
+   "The Phantom of the Opera": [
+    "oopperan kummitus"
+   ],
+   "Over the Hills and Far Away": [
+    "far away",
+    "hills and far away"
+   ],
+   "Dark Chest of Wonders": [
+    "chest of wonders"
+   ],
+   "Last Ride of the Day": [
+    "ride of the day"
+   ]
+  },
+  "biisit-him": {
+   "Wings of a Butterfly": [
+    "butterfly"
+   ],
+   "Right Here in My Arms": [
+    "in my arms",
+    "here in my arms"
+   ],
+   "When Love and Death Embrace": [
+    "love and death"
+   ],
+   "Your Sweet 666": [
+    "666",
+    "sweet 666"
+   ],
+   "Don't Fear the Reaper": [
+    "reaper"
+   ],
+   "Join Me In Death": [
+    "Join Me",
+    "join me this in death",
+    "me in death",
+    "baby join me in death",
+    "joinme",
+    "this life aint worth living"
+   ],
+   "Wicked Game": [
+    "what a wicked game"
+   ],
+   "Buried Alive By Love": [
+    "alive by love"
+   ]
+  },
+  "biisit-the-rasmus": {
+   "In the Shadows": [
+    "ive been watching ive been waiting",
+    "varjoissa",
+    "shadow",
+    "in shadows",
+    "in the shadows oh oh"
+   ],
+   "Guilty": [
+    "i feel guilty"
+   ],
+   "Livin' in a World Without You": [
+    "world without you",
+    "living without you",
+    "without you"
+   ],
+   "F-F-F-Falling": [
+    "im falling"
+   ],
+   "First Day of My Life": [
+    "day of my life"
+   ],
+   "October & April": [
+    "april"
+   ]
+  },
+  "biisit-kaarija": {
+   "Cha Cha Cha": [
+    "chachacha",
+    "tsa tsa tsa",
+    "tsatsatsa",
+    "tša tša tša",
+    "pina colada",
+    "piña colada",
+    "tsaa tsaa tsaa",
+    "chacha"
+   ],
+   "It's Crazy It's Party": [
+    "crazy party",
+    "its party",
+    "crazy its party",
+    "kreisi party",
+    "its crazy its party tonight"
+   ],
+   "Huhhahhei": [
+    "huh hah hei",
+    "huh hah",
+    "huh hah hei huh hah"
+   ],
+   "Mic Mac": [
+    "micmac",
+    "mikmak"
+   ],
+   "Vantaalainen": [
+    "vantaa"
+   ]
+  },
+  "biisit-haloo-helsinki": {
+   "Kiitos ei ole kirosana": [
+    "kirosana",
+    "ei oo kirosana",
+    "ei ole kirosana"
+   ],
+   "Vapaus käteen jää": [
+    "käteen jää",
+    "vapaus jää käteen"
+   ],
+   "Maailman toisella puolen": [
+    "toisella puolen",
+    "toisella puolella",
+    "toisella puolen maailmaa"
+   ],
+   "Huuda!": [
+    "huuda huuda",
+    "huudan"
+   ],
+   "Maailma on tehty meitä varten": [
+    "tehty meitä varten",
+    "meitä varten"
+   ],
+   "Hulluuden Highway": [
+    "highway",
+    "hulluuden haiwei",
+    "hulluuden hiwei",
+    "hulluuden tie"
+   ],
+   "Jos mun pokka pettää": [
+    "pokka",
+    "mun pokka pettää",
+    "pokka pettää"
+   ],
+   "Voiko enkelitkin eksyä": [
+    "voiko enkelit eksyä",
+    "enkelitkin eksyä"
+   ],
+   "Piilotan mun kyyneleet": [
+    "mun kyyneleet",
+    "kyyneleet"
+   ],
+   "Ei suomalaiset tanssi": [
+    "suomalaiset ei tanssi",
+    "suomalaiset tanssi"
+   ],
+   "Beibi": [
+    "beibe",
+    "baby"
+   ]
+  },
+  "biisit-cheek": {
+   "Timantit on ikuisia": [
+    "timantit ovat ikuisia",
+    "ikuisia",
+    "timantti on ikuinen"
+   ],
+   "Jippikayjei": [
+    "jippi kai jei",
+    "jippii kai jei",
+    "yippee ki yay"
+   ],
+   "Kuka muu muka": [
+    "muu muka",
+    "kuka muu muka jos en minä"
+   ],
+   "Syypää sun hymyyn": [
+    "sun hymyyn"
+   ],
+   "Äärirajoille": [
+    "äärirajat",
+    "vien sen äärirajoille"
+   ],
+   "Avaimet mun kiesiin": [
+    "mun kiesiin",
+    "kiesi",
+    "avaimet kiesiin",
+    "kiesin avaimet"
+   ],
+   "Alpha Omega": [
+    "alfa ja omega"
+   ],
+   "Liekeissä": [
+    "me ollaan liekeissä",
+    "liekeissä taas"
+   ]
+  },
+  "biisit-jvg": {
+   "Häissä": [
+    "tanssii häissä",
+    "me tanssitaan häissä",
+    "häis",
+    "tanssimaan häissä"
+   ],
+   "Ikuinen vappu": [
+    "vappu",
+    "vappu ikuisesti"
+   ],
+   "Tarkenee": [
+    "kyllä tarkenee",
+    "tarkenee kyllä",
+    "tarkenee vielä"
+   ],
+   "Kran Turismo": [
+    "turismo"
+   ],
+   "Rallikansa": [
+    "ralli"
+   ],
+   "Epoo": [
+    "epoo epoo"
+   ],
+   "Huominen on huomenna": [
+    "huomenna",
+    "huominen huomenna"
+   ],
+   "Verkkareis": [
+    "verkkarit",
+    "verkkarit päällä"
+   ],
+   "Amatimies": [
+    "amatimiehet"
+   ]
+  },
+  "biisit-antti-tuisku": {
+   "Peto on irti": [
+    "peto",
+    "päästä peto irti",
+    "peto irti",
+    "peto irrallaan"
+   ],
+   "Hyökyaalto": [
+    "aalto",
+    "hyöky"
+   ],
+   "Keinutaan": [
+    "keinu",
+    "keinutaan keinutaan",
+    "keinua"
+   ],
+   "Mä hiihdän": [
+    "hiihtää",
+    "minä hiihdän",
+    "hiihdän hiihdän"
+   ],
+   "En kommentoi": [
+    "kommentoi",
+    "no comments",
+    "no comment",
+    "en kommentoi tätä"
+   ],
+   "Blaablaa (En kuule sanaakaan)": [
+    "bla bla bla"
+   ],
+   "Sata salamaa": [
+    "salamaa"
+   ],
+   "Pyydä multa anteeks kunnolla": [
+    "pyydä anteeksi",
+    "anteeks"
+   ],
+   "Aamukuuteen": [
+    "aamukuus"
+   ],
+   "Rahan takii": [
+    "rahaa",
+    "vain rahan takia"
+   ]
+  },
+  "biisit-anssi-kela": {
+   "1972": [
+    "vuonna 1972",
+    "vuosi 1972"
+   ],
+   "Mikan Faijan BMW": [
+    "bemari",
+    "bmw",
+    "mikan isän bmw",
+    "faijan bemari",
+    "bemarin",
+    "mikan bemari",
+    "mikan bmw",
+    "isän bemari"
+   ],
+   "Levoton Tyttö": [
+    "levottomat tytöt"
+   ],
+   "Kaksi Sisarta": [
+    "2 sisarta",
+    "sisaret"
+   ],
+   "Petri Ruusunen": [
+    "ruusunen"
+   ],
+   "Miten Sydämet Toimii?": [
+    "sydämet toimii",
+    "miten sydän toimii"
+   ],
+   "Älä mene pois": [
+    "mene pois"
+   ]
+  },
+  "biisit-dingo": {
+   "Nahkatakkinen tyttö": [
+    "nahkatakki tyttö",
+    "nahkatakki",
+    "tyttö nahkatakkinen",
+    "nahkatakki tytöt"
+   ],
+   "Lähetyssaarnaaja": [
+    "saarnaaja"
+   ],
+   "Valkoiset tiikerit": [
+    "valkoinen tiikeri"
+   ],
+   "Pistoolisankari": [
+    "pistooli"
+   ],
+   "Hämähäkkimies": [
+    "spiderman"
+   ],
+   "Juhannustanssit": [
+    "juhannus"
+   ],
+   "Rio ohoi": [
+    "rio"
+   ],
+   "Nimeni on Dingo": [
+    "dingo"
+   ],
+   "Autiotalo": [
+    "autiotalossa",
+    "autio"
+   ],
+   "Levoton tuhkimo": [
+    "levottomat tuhkimot"
+   ],
+   "Kerjäläisten valtakunta": [
+    "valtakunta"
+   ]
+  },
+  "biisit-eppu-normaali": {
+   "Vuonna 85": [
+    "vuonna 1985",
+    "85",
+    "vuonna 85 baby",
+    "vuosi 85",
+    "vuonna kaheksanviis",
+    "vuonna kahdeksankymmentäviisi",
+    "1985"
+   ],
+   "Murheellisten laulujen maa": [
+    "laulujen maa",
+    "murheelliset laulut",
+    "murheellisten maa"
+   ],
+   "Kitara taivas ja tähdet": [
+    "taivas ja tähdet",
+    "kitara taivas tähdet",
+    "kitara ja taivas"
+   ],
+   "Joka Päivä Ja Joka Ikinen Yö": [
+    "joka ikinen yö",
+    "Joka päivä ja jokaikinen yö",
+    "joka päivä ja joka yö"
+   ],
+   "Voi kuinka me sinua kaivataan": [
+    "me sinua kaivataan",
+    "sinua kaivataan"
+   ],
+   "Nyt reppuni jupiset riimisi rupiset": [
+    "jupiset",
+    "reppuni jupiset"
+   ],
+   "Afrikka, sarvikuonojen maa": [
+    "sarvikuonojen maa",
+    "sarvikuono"
+   ],
+   "Akun Tehdas": [
+    "akkutehdas"
+   ],
+   "Näin kulutan aikaa": [
+    "kulutan aikaa"
+   ],
+   "Kaikki häipyy, on vain nyt": [
+    "on vain nyt"
+   ],
+   "Näinhän täällä käy": [
+    "Näinhhän Täällä Käy"
+   ],
+   "Poliisi pamputtaa taas": [
+    "Poliisi Pamputtaa"
+   ],
+   "Tahroja paperilla": [
+    "tahrat paperilla"
+   ]
+  },
+  "biisit-irwin-goodman": {
+   "Ei tippa tapa": [
+    "tippa ei tapa",
+    "ei tippa tapa ja ämpäriin ei huku",
+    "tippa tapa",
+    "ei se tippa tapa",
+    "tippakaan ei tapa"
+   ],
+   "Haistakaa paska koko valtiovalta": [
+    "haista paska",
+    "koko valtiovalta",
+    "valtiovalta",
+    "paska koko valtiovalta"
+   ],
+   "Härmäläinen perusjuntti": [
+    "perusjuntti",
+    "juntti",
+    "härmäläinen juntti"
+   ],
+   "Las palmas": [
+    "oi las palmas",
+    "las palmasiin"
+   ],
+   "St. Pauli ja Reeperbahn": [
+    "reeperbahn",
+    "sankt pauli",
+    "sankt pauli ja reeperbahn",
+    "saint pauli",
+    "reeperbaan",
+    "reperbahn"
+   ],
+   "Vain elämää": [
+    "se on vain elämää"
+   ],
+   "Meni rahahommat pieleen": [
+    "Meni raha hommatpieleen"
+   ]
+  },
+  "biisit-j-karjalainen": {
+   "Hän": [
+    "hän on",
+    "hän hän"
+   ],
+   "Villejä lupiineja": [
+    "lupiineja",
+    "villit lupiinit",
+    "lupiinit",
+    "villi lupiini",
+    "villi lupiineja",
+    "villejä lupiinit"
+   ],
+   "Mies, Jolle Ei Koskaan Tapahdu Mitään": [
+    "ei koskaan tapahdu mitään",
+    "mies jolle ei tapahdu mitään",
+    "jolle ei koskaan tapahdu mitään",
+    "ei tapahdu mitään"
+   ],
+   "Kolme Cowboyta": [
+    "3 cowboyta"
+   ],
+   "Missä se Väinö on?": [
+    "missä väinö on",
+    "väinö on"
+   ],
+   "Sä kuljetat mua": [
+    "kuljetat mua",
+    "kuljetat"
+   ],
+   "Meripihkahuone": [
+    "meripihka"
+   ],
+   "Terve, Sirkka Lautamies": [
+    "sirkka lautamies",
+    "sirkka"
+   ],
+   "Oi Mikä Ihana Ilta": [
+    "ihana ilta",
+    "mikä ihana ilta"
+   ],
+   "Aurinko nousee ilman sua": [
+    "ilman sua"
+   ],
+   "Mennyt Mies": [
+    "oon mennyt mies"
+   ]
+  },
+  "biisit-juice-leskinen": {
+   "Marilyn": [
+    "marilyn monroe"
+   ],
+   "Siniristiloppumme": [
+    "siniristi",
+    "Siniristilippumme"
+   ],
+   "Vaasankin Veri Vapisee": [
+    "vaasan veri vapisee",
+    "vaasan veri"
+   ],
+   "Viimeinen Kylähullu": [
+    "kylähullu"
+   ],
+   "Ei Elämästä Selviä Hengissä": [
+    "elämästä ei selviä hengissä",
+    "kukaan ei selviä hengissä"
+   ],
+   "Bluesia Pieksämäen asemalla": [
+    "pieksämäki",
+    "pieksämäen asemalla",
+    "bluesia pieksämäellä",
+    "pieksämäen asema"
+   ],
+   "Heinolassa jyrää": [
+    "heinola"
+   ],
+   "Napoleonin mopo": [
+    "napoleon",
+    "mopo"
+   ],
+   "Norjalainen villapaita": [
+    "villapaita"
+   ],
+   "Musta Aurinko Nousee": [
+    "aurinko nousee",
+    "musta aurinko laskee"
+   ],
+   "Jyrki Boy": [
+    "jyrki poika"
+   ]
+  },
+  "biisit-kaija-koo": {
+   "Tinakenkätyttö": [
+    "tinakenkä",
+    "tinakengät"
+   ],
+   "Kuka Keksi Rakkauden": [
+    "keksi rakkauden",
+    "kuka rakkauden keksi"
+   ],
+   "Kaunis Rietas Onnellinen": [
+    "kaunis rietas ja onnellinen",
+    "rietas",
+    "kaunis ja rietas",
+    "rietas onnellinen",
+    "kaunis onnellinen rietas"
+   ],
+   "Nää yöt ei anna armoo": [
+    "yöt ei anna armoo",
+    "armoo",
+    "ei anna armoo"
+   ],
+   "Paa mut cooleriin": [
+    "cooleriin"
+   ],
+   "Latu on auki": [
+    "latu auki"
+   ]
+  },
+  "biisit-kari-tapio": {
+   "Olen suomalainen": [
+    "suomalainen",
+    "mä olen suomalainen",
+    "minä olen suomalainen",
+    "suomalainen olen"
+   ],
+   "Myrskyn jälkeen": [
+    "myrsky",
+    "myrskyn jälkeen on poutasää",
+    "jälkeen myrskyn"
+   ],
+   "Viisitoista kesää": [
+    "15 kesää",
+    "viidentoista kesän"
+   ],
+   "Juna kulkee - Il Treno Va": [
+    "juna",
+    "juna kulkee vaan"
+   ],
+   "Kuin taivaisiin": [
+    "taivaisiin"
+   ],
+   "Valoon päin": [
+    "kohti valoa"
+   ],
+   "Laula kanssain": [
+    "laula mun kanssa"
+   ],
+   "Mun sydämeni tänne jää": [
+    "sydämeni tänne jää",
+    "sydämeni jää"
+   ]
+  },
+  "biisit-katri-helena": {
+   "Anna mulle tähtitaivas": [
+    "tähtitaivas",
+    "mulle tähtitaivas"
+   ],
+   "Puhelinlangat laulaa": [
+    "puhelin langat",
+    "langat laulaa"
+   ],
+   "Katson sineen taivaan": [
+    "sineen taivaan",
+    "katson taivaan sineen",
+    "taivaan sineen",
+    "katson taivaan sinistä"
+   ],
+   "Lintu ja lapsi": [
+    "lapsi ja lintu",
+    "ja lapsi",
+    "lintu lapsi"
+   ],
+   "Vasten auringon siltaa": [
+    "auringon siltaa",
+    "auringonsilta",
+    "aurinkosilta"
+   ],
+   "Katson autiota hiekkarantaa": [
+    "autiota hiekkarantaa",
+    "hiekkarantaa"
+   ],
+   "Joulumaa": [
+    "joulumaahan matkamies jo moni tietä kysyy",
+    "joulumaahan"
+   ]
+  },
+  "biisit-leevi-and-the-leavings": {
+   "Pohjois-Karjala": [
+    "karjala"
+   ],
+   "Teuvo, Maanteiden Kuningas": [
+    "maanteiden kuningas",
+    "maantien kuningas"
+   ],
+   "Poika nimeltä Päivi": [
+    "päivi",
+    "nimeltä päivi"
+   ],
+   "Mitä kuuluu, Marja-Leena?": [
+    "marja leena",
+    "marjaleena"
+   ],
+   "Unelmia Ja Toimistohommia": [
+    "toimistohommia",
+    "unelmat ja toimistohommat",
+    "toimistohommat"
+   ],
+   "Rin Tin Tin": [
+    "rintintin"
+   ],
+   "Laura Jenna Ellinoora Alexandra Camilla Jurvanen": [
+    "laura jurvanen"
+   ],
+   "Itkisitkö Onnesta?": [
+    "onnesta"
+   ],
+   "Vakosamettihousuinen Mies": [
+    "vakosamettihousut"
+   ],
+   "Pimeä Tie, Mukavaa Matkaa": [
+    "mukavaa matkaa"
+   ]
+  },
+  "biisit-pmmp": {
+   "Kesä -95": [
+    "95",
+    "kesä ysiviis",
+    "kesä 1995",
+    "kesä yhdeksänviis"
+   ],
+   "Viimeinen Valitusvirsi": [
+    "valitusvirsi"
+   ],
+   "Rusketusraidat": [
+    "rusketus",
+    "mun rusketusraidat"
+   ],
+   "Joku raja": [
+    "joku raja pitää olla"
+   ],
+   "Rakkaalleni": [
+    "rakkaalle"
+   ],
+   "Pikkuveli": [
+    "pikkuveljeni"
+   ],
+   "Joutsenet": [
+    "joutsen"
+   ],
+   "Heliumpallo": [
+    "ilmapallo"
+   ],
+   "Oo Siellä Jossain Mun": [
+    "jossain mun",
+    "siellä jossain"
+   ]
+  },
+  "biisit-popeda": {
+   "Matkalla alabamaan": [
+    "alabama",
+    "alabamaan",
+    "tie alabamaan"
+   ],
+   "Kersantti karoliina": [
+    "karoliina",
+    "karoliina kersantti"
+   ],
+   "Kaasua, komisaario Peppone": [
+    "komisaario peppone",
+    "peppone",
+    "Kaasua, Komisario Peppone",
+    "kaasua peppone",
+    "kaasua komisario"
+   ],
+   "Kakskytä Centtiä": [
+    "kaksikymmentä senttiä",
+    "senttiä",
+    "kaksikymmentäsenttiä"
+   ],
+   "Repe ja lissu": [
+    "repe",
+    "lissu ja repe"
+   ],
+   "Helvetin Pitkä Perjantai": [
+    "pitkä perjantai"
+   ],
+   "Mää Ja Tapparan Mies": [
+    "tapparan mies"
+   ],
+   "Onhan päivä vielä huomennakin": [
+    "päivä vielä huomennakin",
+    "huomennakin"
+   ],
+   "Beibin kanssa Irlantiin": [
+    "Beibin Kanssa Irlantin"
+   ],
+   "Lihaa Ja Perunaa": [
+    "perunaa",
+    "lihaa ja pottua",
+    "lihaa perunaa"
+   ],
+   "Kuuma kesä": [
+    "pitkä kuuma kesä"
+   ]
+  },
+  "biisit-yo": {
+   "Joutsenlaulu": [
+    "joutsen",
+    "joutsenen laulu",
+    "joutsenten laulu",
+    "joutsenet"
+   ],
+   "Rakkaus On Lumivalkoinen": [
+    "lumivalkoinen",
+    "rakkaus lumivalkoinen",
+    "rakkaus on lumivalkoista"
+   ],
+   "Laulu rakkaudelle": [
+    "rakkaudelle"
+   ],
+   "Niin paljon me teihin luotettiin": [
+    "me teihin luotettiin",
+    "teihin luotettiin"
+   ],
+   "Minne tuulet vie": [
+    "tuulet vie"
+   ],
+   "Likaiset legendat I": [
+    "Likaiset Legendat 1",
+    "legendat",
+    "likaiset legendat yksi"
+   ]
+  },
+  "biisit-hector": {
+   "Lumi teki enkelin eteiseen": [
+    "enkeli eteiseen",
+    "lumi enkeli",
+    "lumienkeli",
+    "enkelin eteiseen"
+   ],
+   "Mandoliinimies": [
+    "mandoliini"
+   ],
+   "Olen hautausmaa": [
+    "hautausmaa"
+   ],
+   "Kuunnellaan Vaan Taivasta": [
+    "kuunnellaan taivasta"
+   ],
+   "Jos Sä Tahdot Niin": [
+    "jos tahdot niin"
+   ],
+   "Herra Mirandos": [
+    "mirandos"
+   ],
+   "Kuinka voit väittää (Että yksinäinen oot)": [
+    "Kuinka voit väittää"
+   ],
+   "Juodaan Viinaa": [
+    "juodaan vaan viinaa"
+   ]
+  },
+  "biisit-kirka": {
+   "Hetki lyö": [
+    "hetki lyö mut",
+    "hetki lyö nyt",
+    "kun hetki lyö"
+   ],
+   "Surun pyyhit silmistäni": [
+    "pyyhit silmistäni",
+    "sä surun pyyhit silmistäni",
+    "silmistäni"
+   ],
+   "Hengaillaan": [
+    "hengaillaan vaan"
+   ],
+   "Varrella virran": [
+    "virran varrella"
+   ],
+   "Leijat": [
+    "leija"
+   ],
+   "Soitin vain kun taas sua kaipaan - I Just Called To Say I Love You": [
+    "Soitin Vain Kun Taas Sua Kaipaan"
+   ],
+   "Ehkä Suukon Antaa Saan": [
+    "Ehkä suukon antaa saan - Happy Birthday Sweet Sixteen"
+   ],
+   "Kaksin rannalla yksinäiset": [
+    "yksinäiset"
+   ]
+  },
+  "biisit-frederik": {
+   "Volga": [
+    "volga volga",
+    "volga volga volga"
+   ],
+   "Tsingis Khan": [
+    "tsingiskaani",
+    "tsinkis kaani"
+   ],
+   "Sheikki Ali Hassan": [
+    "ali hassan"
+   ],
+   "Kung Fu taistelee (Kung Fu Fighting)": [
+    "kungfu",
+    "Kung Fu taistelee",
+    "kungfu taistelee"
+   ],
+   "Kolmekymppinen": [
+    "kolmekymppinen vaan"
+   ],
+   "Gran canaria": [
+    "kanaria"
+   ],
+   "Tyttö kuin tiikeri": [
+    "tiikeri"
+   ],
+   "Junttidiskon Kuninkaat": [
+    "juntti disko",
+    "junttidisko",
+    "Junttidiscon Kuninkaat"
+   ],
+   "Jos jotain yrittää (Harva meistä on rautaa)": [
+    "Jos jotain yrittää",
+    "meistä on rautaa"
+   ],
+   "Eero Eros": [
+    "Eero Eeros"
+   ],
+   "Linda Linda": [
+    "linda linda linda"
+   ]
+  },
+  "biisit-paula-koivuniemi": {
+   "Aikuinen Nainen": [
+    "aikuinen nainen mä oon",
+    "aikuinen nainen olen",
+    "oon aikuinen nainen"
+   ],
+   "Sata Kesää, Tuhat Yötä": [
+    "tuhat yötä",
+    "sata yötä tuhat kesää",
+    "tuhat kesää sata yötä",
+    "tuhat kesää",
+    "sata yötä"
+   ],
+   "Kun kuuntelen tomppaa": [
+    "tomppa",
+    "kuuntelen tomppaa",
+    "tomppaa",
+    "kuunnellen tomppaa"
+   ],
+   "Tummat silmät, ruskea tukka": [
+    "ruskea tukka",
+    "tumma tukka ruskeat silmät",
+    "ruskeat silmät tumma tukka",
+    "tummat silmät ja ruskea tukka"
+   ],
+   "Luotan Sydämen Ääneen": [
+    "sydämen ääneen"
+   ],
+   "Jos helmiä kyyneleet ois": [
+    "helmiä kyyneleet"
+   ],
+   "Hei Buonanotte": [
+    "buonanotte",
+    "buona notte"
+   ],
+   "Kuuleeko yö": [
+    "kuuleeko yö meitä"
+   ]
+  },
+  "biisit-vesa-matti-loiri": {
+   "Lapin kesä": [
+    "lapin kesä lyhyt",
+    "lapin kesä lyhyt",
+    "kesä lapissa"
+   ],
+   "Vanhoja Poikia Viiksekkäitä": [
+    "viiksekkäitä",
+    "Vanhojapoikia viiksekkäitä",
+    "viiksekkäitä poikia",
+    "vanhat pojat viiksekkäät",
+    "vanhat pojat"
+   ],
+   "Sydämeeni joulun teen": [
+    "joulun teen"
+   ],
+   "Nocturne": [
+    "ruislinnun laulu"
+   ],
+   "Varpunen jouluaamuna - Sparven på julmorgonen": [
+    "Varpunen jouluaamuna"
+   ],
+   "Väliaikainen": [
+    "kaikki on väliaikaista",
+    "väliaikaista",
+    "elämä on väliaikaista"
+   ],
+   "Hyvää puuta": [
+    "hyvä puu"
+   ]
+  },
+  "biisit-jari-sillanpaa": {
+   "Malagaan": [
+    "malaga",
+    "malagassa"
+   ],
+   "Takes 2 To Tango": [
+    "takes two to tango",
+    "it takes two to tango",
+    "2 to tango",
+    "two to tango",
+    "takes two"
+   ],
+   "Pariisi-Helsinki": [
+    "helsinki pariisi"
+   ],
+   "Tanssii kuin john travolta": [
+    "john travolta",
+    "travolta"
+   ],
+   "Bum Bum Bum": [
+    "pum pum pum",
+    "bom bom bom"
+   ],
+   "Liekeissä": [
+    "liekki"
+   ]
+  },
+  "biisit-arttu-wiskari": {
+   "Mökkitie": [
+    "mökki",
+    "mökkitiellä taas"
+   ],
+   "Suomen muotoisen pilven alla": [
+    "suomen muotoinen pilvi",
+    "muotoisen pilven alla",
+    "suomen muotoinen",
+    "pilven alla"
+   ],
+   "Tuntematon Potilas": [
+    "potilas"
+   ],
+   "Sirpa": [
+    "sirpa sirpa"
+   ],
+   "Kun me diskossa suudeltiin": [
+    "diskossa suudeltiin",
+    "diskossa"
+   ],
+   "Tappavan Hiljainen Rivarinpätkä": [
+    "rivarinpätkä",
+    "rivarin pätkä"
+   ],
+   "Sadun alkkarit (#YOLO)": [
+    "alkkarit"
+   ],
+   "Sorateiden Sankarit": [
+    "soratie"
+   ],
+   "Kankaanpään tori": [
+    "kankaanpää"
+   ],
+   "Tässäkö tää oli?": [
+    "tässäkö oli"
+   ]
+  },
+  "biisit-jope-ruonansuu": {
+   "Enkeleitä toisillemme": [
+    "enkeleitä toisillemme oomme",
+    "toisillemme"
+   ],
+   "Katsastusinssi Nauraa": [
+    "katsastus inssi",
+    "katsastusinsinööri",
+    "inssi nauraa",
+    "katsastus"
+   ],
+   "Joulupukin rundi": [
+    "joulupukin kiertue",
+    "rundi",
+    "pukin rundi"
+   ],
+   "Vanhan Taunuksen tarina": [
+    "taunus",
+    "taunuksen tarina",
+    "vanha taunus"
+   ],
+   "Kuka Keksi Karppauksen?": [
+    "karppaus",
+    "karppauksen",
+    "karppaus laulu"
+   ],
+   "Ajetaan Tampereella": [
+    "tampere",
+    "tampereella"
+   ],
+   "Taimaasta uusi muija": [
+    "thaimaa",
+    "uusi muija"
+   ],
+   "Jaa jaa keskikaljaa": [
+    "keskikaljaa",
+    "keskikalja"
+   ],
+   "Vanha Palvikinkku": [
+    "palvikinkku"
+   ],
+   "Pakollinen joulu": [
+    "pakko joulu"
+   ]
+  },
+  "biisit-frobelin-palikat": {
+   "Huugi-Guugi": [
+    "boogie woogie",
+    "huuki kuuki",
+    "hoogie googie",
+    "hoki poki",
+    "hokey pokey"
+   ],
+   "Leijonan metsästys": [
+    "leijona",
+    "leijonaa mä metsästän",
+    "lähdetään metsästämään leijonaa",
+    "leijonametsälle",
+    "lähden leijonan metsästykseen",
+    "leijonaa metsästämään",
+    "leijonajahti",
+    "leijonat"
+   ],
+   "Jumppalaulu": [
+    "pää olkapää peppu polvet varpaat",
+    "jumppa"
+   ],
+   "Autolla ajetaan": [
+    "autolla ajetaan vaan",
+    "autolaulu"
+   ],
+   "Bussilaulu": [
+    "bussi",
+    "bussin pyörät",
+    "bussin pyörät pyörii ympäri",
+    "bussin renkaat",
+    "bussin renkaat pyörii ympäri"
+   ],
+   "Kymmenen maukasta makkaraa": [
+    "makkaraa",
+    "10 maukasta makkaraa",
+    "kymmenen makkaraa",
+    "maukasta makkaraa",
+    "makkarat",
+    "makkaralaulu",
+    "makkara"
+   ],
+   "Pumppulaulu": [
+    "pumppu"
+   ],
+   "Pii-Paa Autot": [
+    "piipaa"
+   ],
+   "Leipuri Hiiva": [
+    "hiiva leipuri",
+    "hiiva"
+   ],
+   "Kas metsämökin ikkuna": [
+    "metsämökin ikkuna",
+    "metsämökki"
+   ],
+   "Täilaulu": [
+    "täi",
+    "täit"
+   ]
+  },
+  "biisit-rauli-badding-somerjoki": {
+   "Fiilaten Ja Höyläten": [
+    "höyläten",
+    "fiilaten höyläten",
+    "viilaten"
+   ],
+   "Ja rokki soi": [
+    "rokki soi"
+   ],
+   "Kuihtuu Kesäinen Maa": [
+    "kesäinen maa"
+   ],
+   "Näin Käy Rock & Roll": [
+    "rock and roll"
+   ],
+   "Bensaa suonissa": [
+    "suonissa"
+   ],
+   "Pilvet Karkaa, Niin Minäkin": [
+    "niin minäkin",
+    "pilvet karkaavat"
+   ],
+   "Paratiisi": [
+    "paratiisissa"
+   ]
+  },
+  "biisit-apulanta": {
+   "Teit meistä kauniin": [
+    "meistä kauniin",
+    "teit meidät kauniiksi"
+   ],
+   "Anna mulle piiskaa": [
+    "piiskaa",
+    "piiska",
+    "anna piiskaa",
+    "piiskaa mulle"
+   ],
+   "Koneeseen kadonnut": [
+    "kadonnut koneeseen"
+   ],
+   "Ravistettava ennen käyttöä": [
+    "ennen käyttöä",
+    "ravista ennen käyttöä"
+   ],
+   "Valot pimeyksien reunoilla": [
+    "pimeyksien reunoilla"
+   ],
+   "Zombeja!": [
+    "zombit",
+    "zombie"
+   ],
+   "Lokin päällä lokki": [
+    "lokki",
+    "lokki lokin päällä"
+   ],
+   "Reunalla": [
+    "Reunallat"
+   ],
+   "Mitä kuuluu": [
+    "mitä sulle kuuluu",
+    "mitä kuuluu mulle"
+   ],
+   "Pahempi toistaan": [
+    "toinen toistaan pahempi"
+   ]
+  },
+  "biisit-jenni-vartiainen": {
+   "Missä muruseni on": [
+    "muruseni",
+    "muru",
+    "missä muru on",
+    "missä mun muru on",
+    "missä mun muruseni on",
+    "muruseni on"
+   ],
+   "En haluu kuolla tänä yönä": [
+    "kuolla tänä yönä",
+    "mä en haluu kuolla tänä yönä"
+   ],
+   "Nettiin": [
+    "duunaan sut nettiin",
+    "laitan sut nettiin"
+   ],
+   "Suru on kunniavieras": [
+    "kunniavieras",
+    "suru"
+   ],
+   "Minä sinua vaan": [
+    "sinua vaan"
+   ]
+  },
+  "biisit-sanni": {
+   "Että mitähän vittua": [
+    "mitähän vittua",
+    "mitä vittua",
+    "että mitä vittua",
+    "mitähän vittuu",
+    "mitä vittuu"
+   ],
+   "Me Ei Olla Enää Me": [
+    "ei olla enää me",
+    "enää me",
+    "ei olla me",
+    "ei me olla enää me"
+   ],
+   "Prinsessoja & Astronautteja": [
+    "prinsessat ja astronautit",
+    "astronautteja",
+    "prinsessat",
+    "astronautit"
+   ],
+   "2080-Luvulla": [
+    "2080",
+    "2080 luku"
+   ],
+   "Miten eskimot suutelee?": [
+    "eskimot",
+    "eskimot suutelee"
+   ],
+   "Jacuzzi": [
+    "poreallas"
+   ],
+   "Jos Mä Oon Oikee": [
+    "mä oon oikee",
+    "oikee"
+   ],
+   "Vahinko": [
+    "vahingossa"
+   ]
+  },
+  "biisit-robin-packalen": {
+   "Frontside Ollie": [
+    "frontti ollie",
+    "ollie",
+    "frontsaid olli"
+   ],
+   "Boom Kah": [
+    "boom boom kah",
+    "bum ka",
+    "puumkaa"
+   ],
+   "Puuttuva Palanen": [
+    "palanen",
+    "puuttuva pala"
+   ],
+   "Kesärenkaat": [
+    "renkaat"
+   ],
+   "Tilttaamaan": [
+    "tiltti",
+    "tilttaa"
+   ],
+   "Haluun Sun Palaavan": [
+    "palaavan",
+    "Haluan Sun Palaavan"
+   ],
+   "Milloin nään sut uudestaan?": [
+    "nään sut uudestaan",
+    "koska nään sut uudestaan"
+   ],
+   "Luupilla Mun Korvissa": [
+    "mun korvissa"
+   ],
+   "Faija Skitsoo": [
+    "skitsoo"
+   ]
+  },
+  "biisit-kuumaa": {
+   "Ylivoimainen": [
+    "ylivoimaista",
+    "oot ylivoimainen",
+    "ylivoima"
+   ],
+   "Oo vielä sekunnin mun": [
+    "sekunnin mun",
+    "vielä sekunnin",
+    "oo vielä mun",
+    "sekunnin"
+   ],
+   "Anna mulle mitä vaan": [
+    "mitä vaan",
+    "anna mitä vaan"
+   ],
+   "Tässä on kaikki": [
+    "tässä kaikki"
+   ],
+   "Hyvikset ja pahikset": [
+    "pahikset",
+    "hyvikset pahikset",
+    "pahikset ja hyvikset"
+   ],
+   "Luotan tulevaan": [
+    "tulevaan"
+   ]
+  },
+  "biisit-erika-vikman": {
+   "ICH KOMME": [
+    "ich komme ich komme",
+    "mä tulen",
+    "mä tuun"
+   ],
+   "Cicciolina": [
+    "chicholina",
+    "tsitsolina",
+    "tsitsoliina",
+    "sisoliina",
+    "cicolina",
+    "tsiktsoliina"
+   ],
+   "Aikuisten rannekkeet": [
+    "rannekkeet",
+    "ranneke"
+   ],
+   "Tääl on niin kuuma": [
+    "niin kuuma"
+   ],
+   "Syntisten pöytä": [
+    "syntiset"
+   ],
+   "Ruoska": [
+    "piiska"
+   ]
+  },
+  "biisit-juha-tapio": {
+   "Kaksi puuta": [
+    "2 puuta",
+    "kaksi puuta vierekkäin"
+   ],
+   "Mitä silmät ei nää": [
+    "silmät ei nää"
+   ],
+   "Tykkään susta niin että halkeen": [
+    "niin että halkeen",
+    "halkeen"
+   ],
+   "Jotain niin oikeaa": [
+    "niin oikeaa",
+    "jotain oikeaa"
+   ],
+   "Copacabana ja Ipanema": [
+    "Cobacabana ja Ipanema"
+   ],
+   "Sinun vuorosi loistaa": [
+    "vuorosi loistaa"
+   ]
+  },
+  "biisit-lauri-tahka": {
+   "Minun Suomeni": [
+    "mun suomi"
+   ],
+   "Blaablaa (En kuule sanaakaan)": [
+    "bla bla"
+   ],
+   "Syyskuun Kyy": [
+    "syyskuu"
+   ],
+   "Mustaherukan tuoksuinen tyttö": [
+    "mustaherukka",
+    "tuoksuinen tyttö"
+   ],
+   "Morsian": [
+    "morsiamen",
+    "morsiameni"
+   ],
+   "Sinä olet minun": [
+    "olet minun"
+   ],
+   "Jääkukkia": [
+    "jääkukat"
+   ],
+   "Polte": [
+    "poltetta"
+   ]
+  },
+  "biisit-jukka-poika": {
+   "Siideripissis": [
+    "pissis",
+    "siideri"
+   ],
+   "Pläski": [
+    "läski"
+   ],
+   "Silkkii": [
+    "silkkiä vaan",
+    "silkki poika"
+   ],
+   "Älä tyri nyt": [
+    "tyri nyt",
+    "älä tyri tätä"
+   ],
+   "Kylmästä lämpimään": [
+    "lämpimään",
+    "kylmästä kuumaan",
+    "kylmä lämmin"
+   ],
+   "Kiitollisuutta": [
+    "kiitollisuus",
+    "kiitollinen"
+   ],
+   "Souda kesämies": [
+    "kesämies"
+   ],
+   "Reggaemiehen lauantai": [
+    "reggaemies"
+   ],
+   "Savurenkaat": [
+    "savurengas"
+   ]
+  },
+  "biisit-maija-vilkkumaa": {
+   "Ingalsin Laura": [
+    "laura ingalls",
+    "laura",
+    "ingalls"
+   ],
+   "Totuutta ja tehtävää": [
+    "totuus vai tehtävä",
+    "totuus tai tehtävä",
+    "tehtävää"
+   ],
+   "Lottovoitto": [
+    "lotto"
+   ],
+   "Kissavideoita": [
+    "kissavideo"
+   ],
+   "Prinsessa jää": [
+    "jääprinsessa"
+   ],
+   "Hiuksissa hiekkaa": [
+    "hiekkaa hiuksissa"
+   ]
+  },
+  "biisit-nylon-beat": {
+   "Rakastuin mä looseriin": [
+    "looseri",
+    "rakastuin looseriin",
+    "rakastuin luuseriin",
+    "mä looseriin"
+   ],
+   "Seksi vie ja taksi tuo": [
+    "taksi vie",
+    "taksi tuo",
+    "seksi vie taksi tuo",
+    "taksi tuo ja seksi vie"
+   ],
+   "Viimeinen": [
+    "viimeinen kerta"
+   ],
+   "Teflonlove": [
+    "teflon",
+    "Teflon love"
+   ],
+   "Syytön": [
+    "syytön syytön",
+    "syyttömät",
+    "olen syytön"
+   ],
+   "12 apinaa": [
+    "kaksitoista apinaa",
+    "apinaa"
+   ],
+   "Kuumalle hiekalle": [
+    "kuuma hiekka"
+   ],
+   "Satasen laina": [
+    "lainaa satanen"
+   ]
+  },
+  "biisit-kikka": {
+   "Mä haluun viihdyttää": [
+    "haluun viihdyttää",
+    "viihdyttää",
+    "minä haluan viihdyttää",
+    "haluan viihdyttää",
+    "viihdytän"
+   ],
+   "Sukkula venukseen": [
+    "venukseen",
+    "venus"
+   ],
+   "Apinamies": [
+    "apina"
+   ],
+   "Tartu tiukasti hanuriin": [
+    "tartu hanuriin",
+    "hanuriin",
+    "hanuri",
+    "tiukasti hanuriin",
+    "tartu mun hanuriin"
+   ],
+   "Huone 105": [
+    "105"
+   ],
+   "Anna, kulta anna - Hands Up": [
+    "hands up",
+    "Anna Kulta Anna"
+   ],
+   "Kierrätä pyöritä mua": [
+    "pyöritä mua"
+   ]
+  },
+  "biisit-matti-ja-teppo": {
+   "Mä joka päivä töitä teen": [
+    "joka päivä töitä teen",
+    "joka päivä töitä",
+    "töitä teen",
+    "mä töitä teen",
+    "töitä",
+    "päivä töitä"
+   ],
+   "Kaiken takana on nainen": [
+    "takana on nainen",
+    "kaiken takana nainen"
+   ],
+   "Näitä polkuja tallaan": [
+    "polkuja",
+    "polkuja tallaan"
+   ],
+   "Et voi tulla rajan taa": [
+    "rajan taa"
+   ],
+   "Näin se kesäloma toimii": [
+    "kesäloma"
+   ],
+   "Pöytä täyteen!": [
+    "täyteen pöytä"
+   ]
+  },
+  "biisit-suvi-terasniska": {
+   "Hento kuiskaus": [
+    "kuiskaus"
+   ],
+   "Täydellinen elämä": [
+    "täydellistä elämää"
+   ],
+   "Jos mikään ei riitä": [
+    "mikään ei riitä",
+    "kun mikään ei riitä"
+   ],
+   "Lapin äidin kehtolaulu": [
+    "äidin kehtolaulu",
+    "lapin äiti",
+    "kehtolaulu"
+   ],
+   "Sitkeä sissi": [
+    "sissi"
+   ],
+   "Rikki mutta riittävä": [
+    "rikki ja riittävä"
+   ]
+  },
+  "biisit-vesala": {
+   "Tequila": [
+    "tekila",
+    "tekilaa"
+   ],
+   "Älä droppaa mun tunnelmaa": [
+    "mun tunnelmaa",
+    "droppaa",
+    "älä pilaa mun tunnelmaa"
+   ],
+   "Sinuun minä jään": [
+    "sinuun jään",
+    "minä jään"
+   ],
+   "Tytöt ei soita kitaraa": [
+    "ei soita kitaraa",
+    "tytöt eivät soita kitaraa"
+   ],
+   "Muitaki ihmisii": [
+    "muita ihmisiä",
+    "on muitaki ihmisii"
+   ],
+   "Rakkaus ja maailmanloppu": [
+    "maailmanloppu"
+   ],
+   "Ei pystyny hengittää": [
+    "ei pystynyt hengittämään"
+   ],
+   "Ruotsin euroviisut": [
+    "euroviisut"
+   ]
+  },
+  "biisit-erin": {
+   "Vanha Nainen Hunningolla": [
+    "hunningolla",
+    "nainen hunningolla"
+   ],
+   "Ei Taida Tietää Tyttö": [
+    "tietää tyttö",
+    "ei tiedä tyttö",
+    "tyttö ei taida tietää"
+   ],
+   "On Elämä Laina": [
+    "elämä on lainaa",
+    "elämä laina",
+    "elämä on laina"
+   ],
+   "Toiset Mimmit": [
+    "mimmit"
+   ],
+   "Yhtenä sunnuntaina": [
+    "sunnuntaina",
+    "sunnuntai"
+   ],
+   "Vasten Auringon Siltaa": [
+    "auringon siltaa"
+   ]
+  },
+  "biisit-chisu": {
+   "Sabotage": [
+    "sabotaasi",
+    "sapotaasi",
+    "sabotaaši"
+   ],
+   "Mun Koti Ei Oo Täällä": [
+    "koti ei oo täällä"
+   ],
+   "Yksinäisen Keijun Tarina": [
+    "yksinäinen keiju",
+    "keijun tarina",
+    "keiju"
+   ],
+   "Kohtalon Oma": [
+    "kohtalo"
+   ],
+   "Kolmas Pyörä": [
+    "pyörä"
+   ]
+  },
+  "biisit-bess": {
+   "Ram pam pam": [
+    "rampampam",
+    "ram pam pam pam",
+    "pam pam",
+    "ram pam pam pam pam"
+   ],
+   "Kuudes aisti": [
+    "6 aisti",
+    "aisti"
+   ],
+   "Lähtee käsistä": [
+    "käsistä"
+   ],
+   "Sammumaton": [
+    "sammumaton liekki"
+   ]
+  },
+  "biisit-kasmir": {
+   "Vadelmavene": [
+    "vadelma"
+   ],
+   "Vauvoja": [
+    "vauva",
+    "vauvat",
+    "tehdään vauvoja"
+   ],
+   "Wowwowwow": [
+    "wow wow wow",
+    "wow",
+    "wau wau wau",
+    "vau vau vau",
+    "wauwauwau"
+   ],
+   "Milloin nään sut uudestaan?": [
+    "nään sut uudestaan"
+   ],
+   "Nutellaa ja Jutellaa": [
+    "jutellaa"
+   ],
+   "Kuolema soitti mun luuriin": [
+    "mun luuriin"
+   ]
+  },
+  "biisit-pikku-g": {
+   "Me Ollaan Nuoriso": [
+    "nuoriso",
+    "me nuoriso"
+   ],
+   "Shala-La-La": [
+    "shalala",
+    "sha la la",
+    "salalala",
+    "shalalalala"
+   ],
+   "Romeo Ja Julia": [
+    "Romeo Ja Julia Original",
+    "romeo julia"
+   ],
+   "Räjähdysvaara": [
+    "räjähdys"
+   ]
+  },
+  "biisit-portion-boys": {
+   "Samaa taivasta katsotaan": [
+    "taivasta",
+    "taivasta katsotaan"
+   ],
+   "Elämän ABC": [
+    "abc",
+    "elämän aakkoset"
+   ],
+   "Karjala takas": [
+    "karjala takaisin",
+    "takas karjala"
+   ],
+   "Juhannusyö": [
+    "juhannus",
+    "juhannusyönä"
+   ],
+   "Näihin hommiin ei synnytä": [
+    "hommiin ei synnytä",
+    "ei synnytä"
+   ],
+   "Sierralla Nevadaan": [
+    "sierra nevada",
+    "nevadaan"
+   ],
+   "Seksi Seinäjoella": [
+    "seinäjoki",
+    "seinäjoella"
+   ],
+   "Vauhti kiihtyy": [
+    "vauhti vain kiihtyy"
+   ],
+   "Kyläbaari": [
+    "kyläbaarissa"
+   ]
+  },
+  "biisit-teflon-brothers": {
+   "Hubba Bubba": [
+    "purkka",
+    "hupa pupa"
+   ],
+   "Juhannussimaa": [
+    "simaa",
+    "juhannus"
+   ],
+   "Seksikkäin Jäbä": [
+    "seksikkäin mies",
+    "oon seksikkäin jäbä"
+   ],
+   "Lähiöunelmii": [
+    "unelmii",
+    "lähiö"
+   ],
+   "Perutaan häät": [
+    "häät peruttu"
+   ]
+  },
+  "biisit-happoradio": {
+   "Che Guevara": [
+    "che",
+    "guevara"
+   ],
+   "Pois Kalliosta": [
+    "kallio",
+    "pois kallio",
+    "kalliosta"
+   ],
+   "Sinun vaikka hajoat": [
+    "vaikka hajoat",
+    "hajoat"
+   ],
+   "Anna Anteeksi": [
+    "anteeksi"
+   ],
+   "Puhu äänellä jonka kuulen": [
+    "jonka kuulen",
+    "äänellä jonka kuulen",
+    "puhu"
+   ],
+   "Olette kauniita": [
+    "kauniita"
+   ],
+   "Tehdään jotain kaunista": [
+    "jotain kaunista"
+   ]
+  },
+  "biisit-aikakone": {
+   "Alla vaahterapuun": [
+    "vaahterapuun",
+    "vaahterapuu",
+    "vaahterapuun alla",
+    "vaahteran alla"
+   ],
+   "Tähtikaaren taa": [
+    "tähtikaari"
+   ],
+   "Anna mun bailaa": [
+    "bailaa"
+   ],
+   "Nti Groove": [
+    "neiti groove",
+    "neitigroove"
+   ],
+   "Perhosten yö": [
+    "perhonen"
+   ],
+   "Vuosisadan Rakkaustarina": [
+    "rakkaustarina"
+   ],
+   "Odota": [
+    "odotan",
+    "odota odota"
+   ]
+  }
+ },
+ "pois": {
+  "biisit-abba": [
+   "Angeleyes"
+  ],
+  "biisit-eppu-normaali": [
+   "Joka päivä ja jokaikinen yö",
+   "Näinhhän Täällä Käy",
+   "Poliisi Pamputtaa"
+  ],
+  "biisit-irwin-goodman": [
+   "Meni raha hommatpieleen"
+  ],
+  "biisit-juice-leskinen": [
+   "Siniristilippumme"
+  ],
+  "biisit-yo": [
+   "Likaiset Legendat 1"
+  ],
+  "biisit-him": [
+   "Join Me"
+  ],
+  "biisit-popeda": [
+   "Kaasua, Komisario Peppone",
+   "Beibin Kanssa Irlantin"
+  ],
+  "biisit-robin-packalen": [
+   "Haluan Sun Palaavan"
+  ],
+  "biisit-juha-tapio": [
+   "Cobacabana ja Ipanema"
+  ],
+  "biisit-vesa-matti-loiri": [
+   "Vanhojapoikia viiksekkäitä",
+   "Varpunen jouluaamuna"
+  ],
+  "biisit-kirka": [
+   "Soitin Vain Kun Taas Sua Kaipaan",
+   "Ehkä suukon antaa saan - Happy Birthday Sweet Sixteen"
+  ],
+  "biisit-nylon-beat": [
+   "Teflon love"
+  ],
+  "biisit-kikka": [
+   "Anna Kulta Anna"
+  ],
+  "biisit-frederik": [
+   "Kung Fu taistelee",
+   "Jos jotain yrittää",
+   "Junttidiscon Kuninkaat",
+   "Eero Eeros"
+  ],
+  "biisit-hector": [
+   "Kuinka voit väittää"
+  ],
+  "biisit-pikku-g": [
+   "Romeo Ja Julia Original"
+  ],
+  "biisit-apulanta": [
+   "Reunallat"
+  ],
+  "bm-frank-sinatra": [
+   "New York, New York",
+   "Santa Claus Is Coming to Town"
+  ],
+  "bm-mariah-carey": [
+   "Santa Claus Is Coming to Town"
+  ],
+  "bm-bob-marley": [
+   "Jammin'"
+  ],
+  "bm-shakira": [
+   "Te Felecito"
+  ],
+  "bm-basshunter": [
+   "Russia Privet"
+  ],
+  "bm-ac-dc": [
+   "Given the Dog a Bone"
+  ],
+  "bm-amy-winehouse": [
+   "I'm No Good",
+   "Tears Dry"
+  ],
+  "tutut-bomfunk-mc-s": [
+   "Freestyler (Rock The Microphone)"
+  ]
+ }
+}

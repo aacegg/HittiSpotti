@@ -386,6 +386,9 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   sopivaa vastausta, ja peli kysyy ensin "Tarkoititko Mikko Alatalo?". Jos
   pelaaja vastaa En, samaa ei ehdoteta uudestaan. Jos aika loppuu, ehdotus
   hyväksytään (`tunnista`, `naytaEhdotus`).
+  Samoin ehdotetaan kesken jäänyttä ("hard rock halle") ja väärin kirjoitettua
+  vastausta (`arvaus`). Isoilla listoilla tunnetuimmat ovat myös tiedostossa
+  `tutut.json`, josta löytyvät nimet, joiden alkukirjaimet menivät väärin.
 - **Hylätyn vastauksen ilmoitus**: tulossivu näyttää kysymyksen hylätyt
   vastaukset ja napin "Oli oikein" (`POST /harvinainen/ilmoita`). Ilmoitus
   ei muuta pisteitä. Ne kertyvät tauluun `harv_ilmoitus` (n = montako

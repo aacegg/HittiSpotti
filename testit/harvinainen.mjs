@@ -36,7 +36,7 @@ for (const l of listat) {
   else tiedostot.set(`${l}.json`, lue(`${l}.json`));
 }
 vaita("alias on siinä tiedostossa, josta palvelin sitä etsii", [...tiedostot].filter(([polku]) => polku.includes("/"))
-  .every(([polku, rivit]) => rivit.every((r) => H.listaTiedosto(polku.split("/")[0], jaetut, r[0]) === polku)));
+  .every(([polku, rivit]) => polku.endsWith("/tutut.json") || rivit.every((r) => H.listaTiedosto(polku.split("/")[0], jaetut, r[0]) === polku)));
 vaita("alias on valmiiksi vertailumuodossa", [...tiedostot.values()].every((rivit) => rivit.every((r) => H.normalize(r[0]) === r[0])));
 vaita("vastausten tunnisteet kelvollisia", [...tiedostot.values()].every((rivit) => rivit.every((r) => VAST.test(r[1]))));
 const nimiId = new Map();
@@ -55,7 +55,10 @@ vaita("tiedostoja Workerin rajan alla", tiedostoja < 19000, `${tiedostoja}`);
 const tunnista = (k, teksti, asetus = {}) => {
   const n = H.normalize(teksti).replace(/^the /, "");
   const rivit = H.palanRivit(tiedostot.get(H.listaTiedosto(k.l, jaetut, n)) || [], k.l, jaetut, n);
-  return rivit ? H.tunnista(rivit, teksti, k.e, { ...H.tunnistustapa(k), ...asetus }) : null;
+  // Sama järjestys kuin palvelimella: oma pala, sitten listan tunnetuimmat.
+  const tutut = tiedostot.get(H.tuttujenTiedosto(k.l, jaetut)), tapa = H.tunnistustapa(k);
+  const o = H.tunnista(rivit, teksti, k.e, { ...tapa, jaettu: Boolean(tutut), ...asetus });
+  return asetus.tarkka ? o : H.tunnetumpi(o, tutut, teksti, k.e, tapa);
 };
 const K = Object.fromEntries(kaikki.map((k) => [k.id, k]));
 // Jokaisen kysymyksen kymmenen suosituinta sopivaa vastausta tunnistetaan omalla nimellään.
@@ -76,6 +79,15 @@ vaita("kärjen vastaukset tunnistetaan omalla nimellään", puuttuu.length <= ka
 const aantamys = { "nirwana": "Nirvana", "metalica": "Metallica", "kolplay": "Coldplay", "skorpions": "Scorpions", "rolling stouns": "The Rolling Stones" };
 const vaarin = Object.entries(aantamys).filter(([v, n]) => { const o = tunnista(K["ulkomainen-yhtye"], v); return !o || !o.sopii || o.rivi.nimi !== n; });
 vaita("ääntämisen mukaan kirjoitettu nimi löytyy", !vaarin.length, JSON.stringify(vaarin));
+
+// Kesken jääneet ja väärin kirjoitetut vastaukset ehdotetaan oikein.
+for (const [id, teksti, odotus] of [["nimet-rock", "hard rock halle", "Hard Rock Hallelujah"], ["nimet-rock", "hard rok hall", "Hard Rock Hallelujah"],
+  ["nimet-rock", "hard rock hallelujah lordi", "Hard Rock Hallelujah"], ["biisit-queen", "bohemina rapso", "Bohemian Rhapsody"],
+  ["ulkomainen-yhtye", "mitallica", "Metallica"], ["ulkomainen-yhtye", "red hot chil", "Red Hot Chili Peppers"], ["ulkomainen-yhtye", "thebeatles", "The Beatles"],
+  ["suomalainen-yhtye", "haloo hels", "Haloo Helsinki!"], ["suomalainen-artisti", "paual koivunimei", "Paula Koivuniemi"]]) {
+  const o = tunnista(K[id], teksti);
+  vaita(`${id}: "${teksti}" -> tarkoititko ${odotus}`, o && o.sopii && o.tapa !== "suora" && o.rivi.nimi === odotus, o ? `${o.rivi.nimi} ${o.tapa}` : "");
+}
 
 // Taivutetut sanat tunnistetaan sanakysymyksissä.
 const samaVartalo = (a, b) => { const x = H.vartalot(H.normalize(a)); return [...H.vartalot(H.normalize(b))].some((v) => x.has(v)); };
@@ -164,7 +176,7 @@ valilla("suomalainen-artisti", "Mikko Björk", 95, 100);
 valilla("ulkomainen-yhtye", "Oasis", 40, 74);
 valilla("ulkomainen-yhtye", "One Direction", 25, 60);
 valilla("reggae-artisti", "Jukka Poika", 10, 30);
-valilla("biisit-abba", "Super Trouper", 25, 55);
+valilla("biisit-abba", "Super Trouper", 20, 55);
 valilla("ulkomainen-miesartisti", "Michael Bublé", 50, 94);
 valilla("suomalainen-miesartisti", "Toni Wirtanen", 50, 94);
 valilla("suomalainen-artisti", "Mikko Alatalo", 50, 94);

@@ -1,0 +1,126 @@
+# Käsin tarkistetut suomalaiset artistit (Deezer-artisti löytyy, suomalaisuus varma).
+# nimi|alias @ sija listalla "suomalaiset" tagit
+Jonttu Luhtavaara|Johannes Luhtavaara|Jonttu|Johannes Jonttu Luhtavaara @ 2000 mies rumpali dj
+J&J|J & J|JJ|J ja J @ 480 yhtye duo
+Emma & Matilda|emma ja matilda @ 85 yhtye duo tyttobandi
+MeNaiset|Me Naiset @ 900 yhtye naislaulu
+Tuuletar @ 650 yhtye naislaulu tyttobandi
+Joosu J @ 700 mies rappari
+Milla Rumi @ 700 nainen
+Suad @ 700 nainen
+Rosita Luu @ 1000 nainen
+RPK @ 700 mies rappari
+Sairas T @ 520 mies rappari
+Lauluyhtye Viisi|Viisi @ 1100 yhtye
+Emilia Sisco @ 700 nainen
+Kemialliset Ystävät @ 1000 yhtye
+Death Hawks @ 800 yhtye
+Mustat Kalsarit @ 1300 yhtye
+Kovaa Rasvaa @ 1100 yhtye
+Vapaa Maa @ 1200 yhtye
+Zebra and Snake @ 1000 yhtye duo
+The New Tigers @ 1200 yhtye
+Emma Salokoski Ensemble @ 800 yhtye naislaulu
+Eurocrack|Euro Crack @ 900 yhtye
+Jätkäjätkät @ 330 yhtye duo
+Edorf @ 900 mies rappari
+Lommo @ 1000 mies rappari
+Roni Bäck @ 500 mies
+Robustos @ 1200 yhtye
+Ti-Ti Nalle|Titi Nalle|Ti Ti Nalle|Titinalle @ 260 henkilo
+Kipparikvartetti @ 420 yhtye
+The Hearing @ 1200 nainen
+Rollstons @ 1300 yhtye
+Block Buster @ 900 yhtye
+Karim Z. Yskowicz @ 900 mies
+Tango-orkesteri Unto @ 1300 yhtye
+Guardia Nueva @ 1400 yhtye
+Okra Playground @ 1100 yhtye naislaulu
+Kardemimmit @ 1000 yhtye naislaulu
+Folkswagen @ 1400 yhtye
+Celenka @ 1500 yhtye
+Enkel @ 1400 yhtye naislaulu
+K-X-P @ 1000 yhtye
+Siinai @ 1200 yhtye
+Black Lizard @ 1200 yhtye
+Ghost World @ 1200 yhtye naislaulu
+Jytäjemmarit @ 1500 yhtye
+Ben’s Diapers @ 1300 yhtye
+Dimitri Keiski @ 900 mies
+Siru @ 900 nainen
+Kiki Pau @ 1300 yhtye
+Honey B @ 1100 nainen
+Tomi Leino Trio @ 1400 yhtye trio
+Jo’ Buddy @ 1300 mies kitaristi
+Vansidian @ 1200 yhtye
+Pihka Ja Myrsky|Pihka & Myrsky @ 1200 yhtye
+Trio Töykeät @ 500 yhtye trio
+Alamaailman Vasarat @ 700 yhtye
+Grave Pleasures @ 900 yhtye
+Beastmilk @ 900 yhtye
+Amnesia Scanner @ 1100 yhtye duo
+Axel Thesleff @ 800 mies
+T Swoop|T-Swoop @ 700 yhtye
+Millennium Project @ 800 yhtye
+Jenni & Juho|Jenni ja Juho @ 700 yhtye duo
+Dilemma @ 900 yhtye
+Dog Hustlers @ 1100 yhtye
+Jemina @ 1000 nainen
+Asla Jo @ 1000 mies
+Frans Harju @ 900 mies
+Satusetä @ 900 mies
+Juhana Haukkala @ 1200 mies
+Satu Sopanen & Tuttiorkesteri|Tuttiorkesteri|Satu Sopanen ja Tuttiorkesteri @ 420 yhtye
+Puistopartio @ 1100 yhtye
+Geometrix @ 1000 yhtye
+Kaveri Special @ 900 yhtye
+Hermanni Turkki @ 1000 mies
+Johannes Vatjus @ 1100 mies
+Osku Ketola @ 900 mies
+Reeta Vestman @ 900 nainen
+Tuukka Leppänen @ 700 mies
+Tidjân|Tidjan Ba @ 700 mies rappari
+Ricky-Tick Big Band|Ricky-Tick Big Band & Julkinen Sana @ 800 yhtye
+Julkinen Sana @ 900 yhtye
+Dalindèo @ 900 yhtye
+Gourmet @ 1300 yhtye
+Elifantree @ 1300 yhtye trio
+Solju @ 1000 yhtye duo naislaulu
+Vilma Talvitie @ 1200 nainen
+Rakkauden Ammattilaiset @ 800 yhtye
+Pietarin Spektaakkeli|Spektaakkeli @ 500 yhtye
+Kaustisen Purppuripelimannit|Purppuripelimannit @ 700 yhtye
+Anna-Mari Kaskinen @ 800 nainen
+Särkyneet @ 1000 yhtye
+Mika Kuokkanen @ 1200 mies
+Jarkko Honkanen & Taiga|Jarkko Honkanen ja Taiga @ 700 yhtye
+Lauri Schreck @ 1200 mies
+Laineen Kasperi & Palava Kaupunki @ 700 yhtye
+Atomic Annie @ 1300 yhtye
+Kasevat @ 420 yhtye
+Kivekkäät @ 600 yhtye
+Michael Cassette @ 1400 yhtye duo
+# ohitettavat: ei suomalainen, väärä tyyppi tai harhaanjohtava
+- Eric Bibb
+- Eddie Boyd
+- Rodrigo Campos
+- Henrik Otto Donner
+- Clem Burke
+- Katri Helena
+- Marion Rung
+- Waltteri Torikka
+- Evankelisen Ylioppilasliiton Kuoro
+- Arse
+- Genitaalinärpes
+- Dog Eat Dog
+- Dan Berglund
+- Tove Jansson
+- Timo Parvela
+- Kaarina Helakisa
+- Stina Ekblad
+- Agnus Dei
+- Dorian Gray
+- Clarissa
+- Vesa Vierikko
+- Paula Koivuniemi
+- Lea Laven

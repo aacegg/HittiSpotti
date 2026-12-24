@@ -853,6 +853,7 @@ for lid in sorted(KAYTOSSA):
             r["pop"] = 3000 / (n + 2)
         print("tasainen kärki, suosio sijasta:", lid)
 kaytetyt = set()
+karjet = {}      # lista -> jokaisen kysymyksen tunnetuimpien vastausten tunnisteet
 ulos_k = []
 # Vaikeus 1-5 (data/vaikeus.json, arvio siitä montako vastausta tavallinen
 # pelaaja keksii). Päivässä on enintään yksi vaikea (4) kysymys.
@@ -870,6 +871,7 @@ for q in K:
     if VAIKEUS.get(q["id"], 0) >= 4:
         q["v"] = 4
     kaytetyt.add(q["l"])
+    karjet.setdefault(q["l"], set()).update(r["id"] for r in sopivat[:150])
     ulos_k.append(q)
     print(f"{q['p']} {q['id']:42} {len(sopivat):5}  " + ", ".join(r["nimi"] for r in sopivat[:4]))
 
@@ -901,8 +903,15 @@ for lid in sorted(kaytetyt):
         (ULOS / f"{lid}.json").write_text(json.dumps(rivit_kaikki, ensure_ascii=False, separators=(",", ":")))
         palat += 1
         continue
+    # Listan tunnetuimmat yhdessä tiedostossa: niistä löytyy nimi, jonka
+    # ensimmäiset kirjaimet pelaaja kirjoitti väärin (palvelimen arvaus()).
+    tutut = {r["id"] for r in sorted(LISTAT[lid], key=lambda r: -r["pop"])[:600]}
+    omat = sorted(karjet[lid] - tutut, key=lambda i: tiiviste(i))
+    tutut |= set(omat[:900])
     n = jaetut[lid] = -(-len(rivit_kaikki) // RIVIA_TIEDOSTOSSA)
     (ULOS / lid).mkdir()
+    (ULOS / lid / "tutut.json").write_text(json.dumps(sorted((r for r in rivit_kaikki if r[1] in tutut), key=lambda r: -r[3]), ensure_ascii=False, separators=(",", ":")))
+    palat += 1
     jako = [[] for _ in range(n)]
     paikka = {}         # palan avain -> tiedosto
     for r in rivit_kaikki:

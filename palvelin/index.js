@@ -607,16 +607,21 @@ export default {
       const jaetut = await harvJaetut(env);
       const tiedosto = norm ? await harvTiedosto(env, H.listaTiedosto(kysymys.l, jaetut, norm)) : null;
       const pala = tiedosto && H.palanRivit(tiedosto, kysymys.l, jaetut, norm);
-      const osuma = pala ? H.tunnista(pala, sana, kysymys.e, { ...H.tunnistustapa(kysymys), tarkka: k.e === 1 }) : null;
+      const tapa = H.tunnistustapa(kysymys);
+      const tutut = H.tuttujenTiedosto(kysymys.l, jaetut);
+      let osuma = pala ? H.tunnista(pala, sana, kysymys.e, { ...tapa, tarkka: k.e === 1, jaettu: Boolean(tutut) }) : null;
+      // Alkukirjaimet väärin ("mitallica"): haetaan listan tunnetuimmista.
+      if (tutut && norm && k.e !== 1 && (!osuma || osuma.tapa !== "suora")) {
+        osuma = H.tunnetumpi(osuma, await harvTiedosto(env, tutut), sana, kysymys.e, tapa);
+      }
 
-      // Ehdotus hylättiin ja sama teksti tuli uudestaan: pyydetään koko nimi.
-      if (!osuma && k.e === 1) return vastaus('{"tila":"tarkenna"}', 200, origin);
       if (!osuma) {
         await env.DB.prepare(`
           INSERT INTO harv_tuntematon (kysymys, teksti, paiva, n) VALUES (?1, ?2, ?3, 1)
           ON CONFLICT(kysymys, teksti) DO UPDATE SET n = harv_tuntematon.n + 1, paiva = excluded.paiva`)
           .bind(avain, sana.toLowerCase(), vapaa ? new Date().toISOString().slice(0, 10) : k.p).run();
-        return vastaus('{"tila":"tuntematon"}', 200, origin);
+        // Ehdotus hylättiin ja sama teksti tuli uudestaan: pyydetään koko nimi.
+        return vastaus(k.e === 1 ? '{"tila":"tarkenna"}' : '{"tila":"tuntematon"}', 200, origin);
       }
       if (osuma.tapa !== "suora" && osuma.sopii && k.v !== 1) {
         return vastaus(JSON.stringify({ tila: "ehdotus", nimi: osuma.rivi.nimi }), 200, origin);

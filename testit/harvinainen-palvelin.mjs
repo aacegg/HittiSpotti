@@ -152,13 +152,13 @@ if (pitka) {
   vaita("ehdotus ei tallennu", db.prepare("SELECT SUM(n) s FROM harv_paiva").get().s === ennen);
   const tuntemattomia = db.prepare("SELECT COUNT(*) AS n FROM harv_tuntematon").get().n;
   v = await vastaa({ p, k: k.id, t: virhe, e: 1 });
-  vaita("hylätty ehdotus pyytää koko nimen eikä tallennu", v.data.tila === "tarkenna" && db.prepare("SELECT COUNT(*) AS n FROM harv_tuntematon").get().n === tuntemattomia);
+  vaita("hylätty ehdotus pyytää koko nimen ja jää ylläpitäjän luettavaksi", v.data.tila === "tarkenna" && db.prepare("SELECT COUNT(*) AS n FROM harv_tuntematon").get().n === tuntemattomia + 1);
   v = await vastaa({ p, k: k.id, t: virhe, v: 1 });
   vaita("vahvistettu ehdotus hyväksytään", v.data.tila === "ok" && v.data.nimi === pitka[1], JSON.stringify(v.data).slice(0, 80));
 }
 v = await vastaa({ p, k: k.id, t: "  Ei Tällaista <b>Vastausta</b> Ole\u0007 " });
 vaita("tunnistamaton", v.data.tila === "tuntematon" && Object.keys(v.data).length === 1);
-const t = db.prepare("SELECT * FROM harv_tuntematon").get();
+const t = db.prepare("SELECT * FROM harv_tuntematon ORDER BY rowid DESC").get();
 vaita("tunnistamaton teksti tallentuu siistittynä", t && t.teksti === "ei tällaista bvastausta/b ole", JSON.stringify(t));
 
 // Sopimaton: alkukirjainkysymys tai tagiehto

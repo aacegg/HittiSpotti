@@ -120,7 +120,7 @@ const jarjestysMuisti = new WeakMap();
  * Ryhmä on lista, ja lisäksi samantapaiset kysymykset eri listoista ovat
  * keskenään samaa ryhmää: kaksi euroviisukysymystä samana päivänä tylsistyttää. */
 const SAMAT = [
-  ["alkukirjain", (k) => (k.e && k.e.a) || /-kirjaimella$/.test(k.k)],
+  ["alkukirjain", (k) => (k.e && k.e.a) || /-kirjaimella$|-kirjaimeen$/.test(k.k)],
   ["viisut", (k) => /viisu/i.test(k.id)],
   ["albumi", (k) => /^(levyt|alb|albumit)-/.test(k.id) || / (studio)?albumi$/.test(k.k)],
   ["biisin nimessä", (k) => /^nimet-/.test(k.id) && !/-kirjaimella$/.test(k.k)],
@@ -316,20 +316,23 @@ export function alkuEtaisyys(a, b, raja) {
   return { koko: n === b.length ? ed[n] : Infinity, alku: Math.min(...ed) };
 }
 
+/* The-sanan voi ohittaa tai laskea mukaan: The Weeknd käy sekä T:llä että W:llä. */
+const alkaa = (n, kirjain) => n.startsWith(kirjain) || ilmanThe(n).startsWith(kirjain);
+
 /* Täyttääkö rivi kysymyksen ehdon. e.t: tagiryhmät (jokaisesta ryhmästä
- * jokin), e.a: nimen alkukirjain (the-sana ohitetaan), e.s: sana nimessä. */
+ * jokin), e.a: nimen alkukirjain, e.s: sana nimessä. */
 export function taytyy(rivi, e = {}) {
   const tagit = String(rivi.tagit || "").split(" ");
   if ((e.t || []).some((ryhma) => !ryhma.some((t) => tagit.includes(t)))) return false;
   const n = normalize(rivi.nimi);
-  if (e.a && !ilmanThe(n).startsWith(e.a)) return false;
+  if (e.a && !alkaa(n, e.a)) return false;
   if (e.s && !n.includes(e.s)) return false;
   return true;
 }
 
 export function syy(rivi, e = {}) {
   const n = normalize(rivi.nimi);
-  if (e.a && !ilmanThe(n).startsWith(e.a)) return `ei ala ${e.a.toUpperCase()}-kirjaimella`;
+  if (e.a && !alkaa(n, e.a)) return `ei ala ${e.a.toUpperCase()}-kirjaimella`;
   if (e.s && !n.includes(e.s)) return `nimessä ei ole sanaa ${e.s}`;
   return "ei sovi tähän kysymykseen";
 }

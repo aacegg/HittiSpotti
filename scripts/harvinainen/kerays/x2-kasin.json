@@ -1,0 +1,566 @@
+{
+"pois": {
+"maat-artistit": [
+"Frank Gehry"
+],
+"laulut-elo-bond": [
+"Man of War",
+"Spectre",
+"The Juvenile",
+"Tomorrow Never Lies",
+"Run James Run",
+"Dream on James, You're Winning"
+],
+"laulut-elo-disney": [
+"The Imperial March"
+],
+"ulkom-saksa-biisi": [
+"Lady in Black"
+],
+"ulkom-kantribiisi": [
+"Hotel California"
+],
+"ulkom-espanjankielinen": [
+"La Isla Bonita"
+],
+"uudet-kirjain-ulk": [
+"Maamme"
+],
+"tutut-aqua": [
+"Original Spinet Theme",
+"Denza: Funiculì, funiculà"
+],
+"uudet-etunimi-juha-jukka": [
+"Reino Helismaa"
+],
+"tapahtumat-emma-artistit": [
+"Jare & VilleGalle",
+"Ville Virtanen (Darude)",
+"VV",
+"Matti ja Teppo Ruohonen",
+"Elonkerjuu",
+"Virve (Vicky) Rosti"
+],
+"r8-artisti-ja": [
+"Danny & Armi"
+],
+"suomart-pohjanmaa": [
+"Sara Forsberg"
+],
+"tyylit-artistit-poikabandit": [
+"’N Sync",
+"TXT"
+],
+"tapahtumat-levyyhtiot": [
+"EMI RECORDS",
+"Columbia Records",
+"Warner Music Group",
+"Warner Bros. Records"
+],
+"biisit-him": [
+"Your Sweet Six Six Six"
+],
+"biisit-irwin-goodman": [
+"St. Pauli Ja Reeberbahn",
+"M*******o Ja Lakupelle"
+],
+"biisit-yo": [
+"Vie minut minne vaan",
+"Yotä Vastaanottamaan",
+"Vain Varjot Hantä Seuraa"
+],
+"bm-rammstein": [
+"Te quiero p**a!"
+],
+"bm-ed-sheeran": [
+"2014 Don't"
+],
+"biisit-hector": [
+"Ålä Tee Sitä"
+],
+"biisit-matti-ja-teppo": [
+"Hiljaisuudn Äänet"
+],
+"biisit-frederik": [
+"Eero Eros - I Was Made for Loving You / Eero - Macho Man"
+],
+"alb-the-beatles": [
+"Yellow Submarine (Remastered 2009)"
+],
+"bm-michael-jackson": [
+"Scream / Childhood"
+],
+"hitit-biisit": [
+"Kun Chicago kuoli -The Night Chicago Died"
+],
+"uudet-art-1980": [
+"Nena (saksalainen yhtye)"
+],
+"tapahtumat-musikaalit": [
+"Pieni kauhukauppa (musikaali)"
+],
+"uudet-lyhenne": [
+"Bess",
+"MØ",
+"Itzy",
+"Enhypen"
+],
+"suomart-pori": [
+"Erika Vikman"
+],
+"s8-biisi-ei": [
+"La Vie en rose"
+],
+"s8-biisi-lapsi": [
+"Mää ja tapparan mies (Tomahawk kid)"
+],
+"r8-biisi-helvetti": [
+"(You're the) Devil in Disguise / Please Don't Drag That String Around"
+],
+"r8-biisi-ystava": [
+"Girlfriend / Bless His Soul",
+"Friends Will Be Friends Will Be Friends"
+],
+"r8-biisi-vapaa": [
+"Get Off of My Cloud / I'm Free"
+]
+},
+"tagi_pois": {
+"tapahtumat-grammy-artistit": {
+"Björk": [
+"voittaja"
+]
+},
+"yhtye-kaikki": {
+"Mötley Crüe": [
+"lopettanut"
+],
+"Sabaton": [
+"vanha"
+],
+"Fintelligens": [
+"vanha"
+],
+"Aerosmith": [
+"vanha"
+],
+"Whitesnake": [
+"vanha"
+],
+"Avenged Sevenfold": [
+"vanha"
+],
+"Dreamtale": [
+"vanha"
+],
+"Warmen": [
+"vanha"
+],
+"Negative": [
+"vanha"
+],
+"Finntroll": [
+"vanha"
+],
+"Morning Musume": [
+"vanha"
+],
+"30 Seconds to Mars": [
+"vanha"
+],
+"Bomfunk MC’s": [
+"vanha"
+],
+"Mors Principium Est": [
+"vanha"
+],
+"Battlelore": [
+"vanha"
+],
+"Dolchamar": [
+"vanha"
+],
+"Satanic Warmaster": [
+"vanha"
+],
+"Before the Dawn": [
+"vanha"
+],
+"Coldplay": [
+"vanha"
+],
+"Toto": [
+"lopettanut"
+],
+"Heart": [
+"lopettanut"
+],
+"Pulp": [
+"lopettanut"
+]
+},
+"yhtye-jasenet": {
+"Jehnny Beth": [
+"suomi-y"
+],
+"Elize Ryd": [
+"suomi-y"
+]
+},
+"hitit-biisit": {
+"Sweet Dreams (Are Made of This)": [
+"v-1960",
+"ulko-1960",
+"suomi-1960"
+],
+"No Woman, No Cry": [
+"v-1960",
+"ulko-1960",
+"suomi-1960"
+],
+"Complicated": [
+"v-1960",
+"ulko-1960",
+"suomi-1960",
+"duetto"
+],
+"22": [
+"v-1960",
+"ulko-1960",
+"suomi-1960"
+],
+"Big in Japan": [
+"v-1960",
+"ulko-1960",
+"suomi-1960"
+],
+"Forever Young": [
+"v-1960",
+"ulko-1960",
+"suomi-1960"
+],
+"What's Up?": [
+"v-1960",
+"ulko-1960",
+"suomi-1960"
+],
+"Brothers in Arms": [
+"v-1960",
+"ulko-1960",
+"suomi-1960"
+],
+"Private Dancer": [
+"v-1960",
+"ulko-1960",
+"suomi-1960"
+],
+"Vasten auringon siltaa": [
+"v-1960",
+"ulko-1960",
+"suomi-1960"
+],
+"Tahroja paperilla": [
+"v-1970",
+"suomi-1970",
+"v-1980",
+"suomi-1980"
+],
+"Rockstar": [
+"v-1970",
+"suomi-1970",
+"ulko-1970"
+],
+"Africa": [
+"duetto"
+],
+"Wannabe": [
+"duetto"
+],
+"Bad": [
+"duetto"
+],
+"Purple Rain": [
+"duetto"
+],
+"Jump": [
+"duetto"
+],
+"Wrecking Ball": [
+"duetto"
+],
+"Come as You Are": [
+"duetto"
+],
+"Paranoid": [
+"duetto"
+],
+"Here I Go Again": [
+"duetto"
+],
+"Poison": [
+"duetto"
+],
+"Thunder": [
+"duetto"
+],
+"Believer": [
+"duetto"
+]
+},
+"tapahtumat-emma-artistit": {
+"Matti ja Teppo": [
+"mies"
+]
+},
+"maat-artistit": {
+"Pedro Capó": [
+"Q29"
+]
+},
+"nimet2-biisit": {
+"Here Comes the Sun": [
+"sina"
+],
+"Sleeping Sun": [
+"sina"
+],
+"Moi… Lolita": [
+"tervehdys"
+],
+"Mon manège à moi": [
+"tervehdys"
+],
+"Emmenez-moi": [
+"tervehdys"
+],
+"Rock-a-bye Baby": [
+"hyvasti"
+]
+}
+},
+"alias": {
+"tapahtumat-emma-artistit": {
+"JVG": [
+"Jare & VilleGalle"
+],
+"Darude": [
+"Ville Virtanen (Darude)"
+],
+"Ville Valo": [
+"VV"
+],
+"Matti ja Teppo": [
+"Matti ja Teppo Ruohonen"
+],
+"Lauri Tähkä & Elonkerjuu": [
+"Elonkerjuu"
+]
+},
+"r8-artisti-ja": {
+"Armi ja Danny": [
+"Danny & Armi"
+]
+},
+"suomart-pohjanmaa": {
+"Sara Maria Forsberg": [
+"Sara Forsberg"
+]
+},
+"tyylit-artistit-poikabandit": {
+"NSYNC": [
+"’N Sync"
+],
+"Tomorrow X Together": [
+"TXT"
+]
+},
+"tapahtumat-levyyhtiot": {
+"EMI": [
+"EMI RECORDS"
+],
+"Columbia": [
+"Columbia Records"
+],
+"Warner Music": [
+"Warner Music Group"
+],
+"Warner Records": [
+"Warner Bros. Records"
+]
+},
+"biisit-him": {
+"Your Sweet 666": [
+"Your Sweet Six Six Six"
+]
+},
+"biisit-irwin-goodman": {
+"St. Pauli ja Reeperbahn": [
+"St. Pauli Ja Reeberbahn"
+],
+"Mutakuono ja lakupelle": [
+"M*******o Ja Lakupelle"
+]
+},
+"biisit-yo": {
+"Vie Mut Minne Vaan": [
+"Vie minut minne vaan"
+]
+},
+"bm-rammstein": {
+"Te quiero puta!": [
+"Te quiero p**a!"
+]
+},
+"bm-ed-sheeran": {
+"Don't": [
+"2014 Don't"
+]
+},
+"bm-michael-jackson": {
+"Scream": [
+"Scream / Childhood"
+]
+},
+"r8-biisi-helvetti": {
+"(You're the) Devil in Disguise": [
+"(You're the) Devil in Disguise / Please Don't Drag That String Around"
+]
+},
+"r8-biisi-ystava": {
+"Girlfriend": [
+"Girlfriend / Bless His Soul"
+],
+"Friends Will Be Friends": [
+"Friends Will Be Friends Will Be Friends"
+]
+},
+"r8-biisi-vapaa": {
+"I'm Free": [
+"Get Off of My Cloud / I'm Free"
+]
+}
+},
+"lisaa": {
+"tapahtumat-emma-artistit": [
+{
+"n": "Matti ja Teppo",
+"a": [],
+"t": [
+"yhtye"
+]
+},
+{
+"n": "Vicky Rosti",
+"sijalle": 219,
+"a": [
+"Virve (Vicky) Rosti",
+"virve rosti",
+"virve tukia"
+],
+"t": [
+"e-2020",
+"ehdokas",
+"ihminen",
+"nainen",
+"v-2020",
+"voittaja"
+]
+}
+],
+"biisit-yo": [
+{
+"n": "Yötä vastaanottamaan",
+"sijalle": 46,
+"a": [
+"Yotä Vastaanottamaan"
+],
+"t": []
+},
+{
+"n": "Vain varjot häntä seuraa",
+"sijalle": 42,
+"a": [
+"Vain Varjot Hantä Seuraa"
+],
+"t": []
+}
+],
+"biisit-hector": [
+{
+"n": "Älä tee sitä",
+"sijalle": 48,
+"a": [
+"Ålä Tee Sitä"
+],
+"t": []
+}
+],
+"biisit-matti-ja-teppo": [
+{
+"n": "Hiljaisuuden äänet",
+"sijalle": 37,
+"a": [
+"Hiljaisuudn Äänet"
+],
+"t": []
+}
+],
+"biisit-frederik": [
+{
+"n": "Eero Eros",
+"sijalle": 37,
+"a": [
+"Eero Eros - I Was Made for Loving You / Eero - Macho Man"
+],
+"t": []
+}
+],
+"alb-the-beatles": [
+{
+"n": "Yellow Submarine",
+"sijalle": 4,
+"a": [
+"Yellow Submarine (Remastered 2009)"
+],
+"t": []
+}
+],
+"hitit-biisit": [
+{
+"n": "Kun Chicago kuoli",
+"sijalle": 4,
+"a": [
+"Kun Chicago kuoli -The Night Chicago Died"
+],
+"t": [
+"suomi",
+"suomi-1970",
+"v-1970"
+]
+}
+],
+"uudet-art-1980": [
+{
+"n": "Nena",
+"sijalle": 37,
+"a": [
+"Nena (saksalainen yhtye)"
+],
+"t": []
+}
+],
+"tapahtumat-musikaalit": [
+{
+"n": "Pieni kauhukauppa",
+"sijalle": 42,
+"a": [
+"Pieni kauhukauppa (musikaali)",
+"little shop of horrors"
+],
+"t": [
+"x"
+]
+}
+]
+}
+}

@@ -212,6 +212,16 @@
     ],
     "sijalle": 6
    }
+  ],
+  "hitit-biisit": [
+   {
+    "n": "Minne tuuli kuljettaa",
+    "t": [
+     "v-1990",
+     "suomi-1990",
+     "suomi"
+    ]
+   }
   ]
  },
  "kysymys_pois": [
@@ -519,7 +529,12 @@
   "s8-sana-kuulutus",
   "s8-sana-karnevaali",
   "s8-sana-ruokaaani",
-  "s8-sana-heittaa"
+  "s8-sana-heittaa",
+  "bm-mariah-carey",
+  "bm-basshunter",
+  "bm-bob-marley",
+  "bm-bruno-mars",
+  "bm-frank-sinatra"
  ],
  "suosio": {
   "tyylit-artistit-hiphop": {

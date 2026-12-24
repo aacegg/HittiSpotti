@@ -38,3 +38,9 @@ TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.
   v5-suomiartistit (6 000 pientä suomalaista), v6-uudet (32 uutta kysymystä, 23 löyhää jätettiin pois z-omassa)
 - järjestys: t4-artistit.py w1-jarjestys v2-jarjestys.txt v3-jarjestys.txt v4-jarjestys.txt v5-jarjestys.txt
 - Kesken: Yön, Juicen, Leevien, Baddingin, Kotiteollisuuden, Fintelligensin ja Pyhimyksen tuotannot (Deezer näytti vain osan)
+
+## 20 minuutin swarmi 24.12. klo 12.20-12.40 UTC
+- x1-suomituotanto (MusicBrainz, 24 artistia), x2-tarkistus (väärät, kaksoiskappaleet, rumat nimet), x3-nuoret, x4-vanhemmat,
+  x5-sanat, x6-uudet (25 kysymystä), x7-karjet; järjestys: t4-artistit.py y1-jarjestys x3-… x4-… x5-… x7-… x8-oma-jarjestys.txt
+- Kesken: x1:stä puuttuvat Kirka, Paula Koivuniemi, Frederik, Loiri, Pikku G, Chisu, PMMP, Erin, Apulanta (`x1-suomituotanto.py hae` jatkaa)
+- Ei käyty läpi: r8-sana ja arki vastauksilla kokeillen, s8-/r8-biisi-kärjet, alkukirjainkysymysten järjestys

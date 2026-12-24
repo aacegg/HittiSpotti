@@ -1,0 +1,994 @@
+{
+ "lisaa": {
+  "teema-humppa": [
+   {
+    "n": "Kissanpolkka",
+    "sijalle": 14,
+    "a": [
+     "kissan polkka",
+     "kissapolkka"
+    ],
+    "t": []
+   }
+  ],
+  "laulut-lasten": [
+   {
+    "n": "Aakkoslaulu",
+    "sijalle": 35,
+    "a": [
+     "abc laulu",
+     "aakkoset",
+     "aapislaulu",
+     "abc"
+    ],
+    "t": []
+   },
+   {
+    "n": "Tiu tau tilhi",
+    "sijalle": 70,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Ostakaa makkaraa",
+    "sijalle": 50,
+    "a": [
+     "makkaralaulu",
+     "ostakaa makkaraa makkarakauppiaalta",
+     "makkarakauppias"
+    ],
+    "t": []
+   }
+  ],
+  "teema-virsi": [
+   {
+    "n": "Mä taimi olen sun tarhassas",
+    "sijalle": 60,
+    "a": [
+     "mä taimi olen",
+     "taimi tarhassa",
+     "minä taimi olen sun tarhassas"
+    ],
+    "t": []
+   }
+  ],
+  "laulut-kansan": [
+   {
+    "n": "Raatikkoon",
+    "sijalle": 18,
+    "a": [
+     "raatikko"
+    ],
+    "t": []
+   },
+   {
+    "n": "Juokse sinä humma",
+    "sijalle": 17,
+    "a": [],
+    "t": []
+   }
+  ],
+  "teema-juomalaulu": [
+   {
+    "n": "Rappiolla",
+    "sijalle": 12,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Baarikärpänen",
+    "sijalle": 14,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Työmiehen lauantai",
+    "sijalle": 10,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Margaritaville",
+    "sijalle": 60,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Chandelier",
+    "sijalle": 40,
+    "a": [],
+    "t": []
+   }
+  ],
+  "suomart-tanssi": [
+   {
+    "n": "Annikki Tähti",
+    "sijalle": 60,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Metro-tytöt",
+    "sijalle": 90,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Harmony Sisters",
+    "sijalle": 90,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Finntrio",
+    "sijalle": 80,
+    "a": [
+     "finn trio"
+    ],
+    "t": []
+   },
+   {
+    "n": "Varjokuva",
+    "sijalle": 110,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Sinitaivas",
+    "sijalle": 110,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Kari Vepsä",
+    "sijalle": 110,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Aikamiehet",
+    "sijalle": 130,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Simo Silmu",
+    "sijalle": 110,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Arto Nuotio",
+    "sijalle": 130,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Kaija Lustila",
+    "sijalle": 130,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Jaska Mäkynen",
+    "sijalle": 150,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Lasse Pihlajamaa",
+    "sijalle": 120,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Esa Pakarinen",
+    "sijalle": 50,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Heidi Kyrö",
+    "sijalle": 120,
+    "a": [],
+    "t": []
+   }
+  ],
+  "hitit-biisit": [
+   {
+    "n": "California Dreamin'",
+    "sijalle": 3000,
+    "a": [],
+    "t": [
+     "v-1960",
+     "ulko-1960",
+     "ulko"
+    ]
+   },
+   {
+    "n": "Poupée de cire, poupée de son",
+    "sijalle": 3000,
+    "a": [],
+    "t": [
+     "v-1960",
+     "ulko-1960",
+     "ulko"
+    ]
+   },
+   {
+    "n": "Release Me",
+    "sijalle": 3000,
+    "a": [],
+    "t": [
+     "v-1960",
+     "ulko-1960",
+     "ulko"
+    ]
+   },
+   {
+    "n": "Be My Baby",
+    "sijalle": 3000,
+    "a": [],
+    "t": [
+     "v-1960",
+     "ulko-1960",
+     "ulko"
+    ]
+   },
+   {
+    "n": "Lapponia",
+    "sijalle": 3000,
+    "a": [],
+    "t": [
+     "v-1970",
+     "suomi-1970",
+     "suomi"
+    ]
+   },
+   {
+    "n": "Looking for Freedom",
+    "sijalle": 3000,
+    "a": [],
+    "t": [
+     "v-1980",
+     "ulko-1980",
+     "ulko"
+    ]
+   },
+   {
+    "n": "Unchained Melody",
+    "sijalle": 3000,
+    "a": [],
+    "t": [
+     "v-1990",
+     "ulko-1990",
+     "ulko"
+    ]
+   }
+  ],
+  "suomart-lasten": [
+   {
+    "n": "Ransu Karvakuono",
+    "sijalle": 18,
+    "a": [
+     "ransu"
+    ],
+    "t": []
+   }
+  ],
+  "suomart-1960": [
+   {
+    "n": "Markus Allan",
+    "sijalle": 55,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Taisto Tammi",
+    "sijalle": 55,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Markku Aro",
+    "sijalle": 45,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "The Islanders",
+    "sijalle": 80,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Ritva Kinnunen",
+    "sijalle": 80,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Tuula Siponius",
+    "sijalle": 90,
+    "a": [],
+    "t": []
+   }
+  ],
+  "suomart-1970": [
+   {
+    "n": "Jarkko ja Laura",
+    "sijalle": 80,
+    "a": [
+     "jarkko & laura"
+    ],
+    "t": []
+   },
+   {
+    "n": "Merja Rantamäki",
+    "sijalle": 110,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Briard",
+    "sijalle": 110,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Problems?",
+    "sijalle": 130,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Koivistolaiset",
+    "sijalle": 100,
+    "a": [
+     "koivisto sisters"
+    ],
+    "t": []
+   }
+  ],
+  "ulkom-diskobiisi": [
+   {
+    "n": "Love Is in the Air",
+    "sijalle": 40,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Boogie Nights",
+    "sijalle": 120,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Pop Muzik",
+    "sijalle": 90,
+    "a": [
+     "pop music"
+    ],
+    "t": []
+   },
+   {
+    "n": "Lady Bump",
+    "sijalle": 120,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Feels Like I'm in Love",
+    "sijalle": 120,
+    "a": [],
+    "t": []
+   }
+  ],
+  "ulkom-metallibiisi": [
+   {
+    "n": "Hells Bells",
+    "sijalle": 45,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "The Final Countdown",
+    "sijalle": 25,
+    "a": [
+     "final countdown"
+    ],
+    "t": []
+   },
+   {
+    "n": "Long Live Rock 'n' Roll",
+    "sijalle": 120,
+    "a": [
+     "long live rock and roll"
+    ],
+    "t": []
+   },
+   {
+    "n": "Wind of Change",
+    "sijalle": 35,
+    "a": [],
+    "t": []
+   }
+  ],
+  "levyt-albumit": [
+   {
+    "n": "Roller Coaster",
+    "sijalle": 70,
+    "a": [],
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "suomiyhtye",
+     "v-1970"
+    ]
+   }
+  ],
+  "ihmiset-kuolleet": [
+   {
+    "n": "Spede Pasanen",
+    "sijalle": 900,
+    "a": [
+     "spede",
+     "pertti pasanen",
+     "pertti spede pasanen"
+    ],
+    "t": [
+     "k-2000",
+     "kuollut",
+     "mies",
+     "nayttelija",
+     "suomi"
+    ]
+   }
+  ],
+  "nimet-biisit": [
+   {
+    "n": "Elina, mitä mä teen?",
+    "sijalle": 700,
+    "a": [],
+    "t": [
+     "naisennimi"
+    ]
+   },
+   {
+    "n": "Kersantti Karoliina",
+    "sijalle": 400,
+    "a": [],
+    "t": [
+     "naisennimi"
+    ]
+   },
+   {
+    "n": "Muistan sua Elaine",
+    "sijalle": 1200,
+    "a": [],
+    "t": [
+     "naisennimi"
+    ]
+   },
+   {
+    "n": "Oh! Susanna",
+    "sijalle": 900,
+    "a": [
+     "oh susanna"
+    ],
+    "t": [
+     "naisennimi"
+    ]
+   }
+  ],
+  "uudet-vanha-ulk": [
+   {
+    "n": "La Bamba",
+    "sijalle": 30,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Singin' in the Rain",
+    "sijalle": 45,
+    "a": [
+     "singing in the rain",
+     "laulavat sadepisarat"
+    ],
+    "t": []
+   },
+   {
+    "n": "Jingle Bells",
+    "sijalle": 35,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Kalinka",
+    "sijalle": 70,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Katjusha",
+    "sijalle": 130,
+    "a": [
+     "katjuša",
+     "katyusha",
+     "katjusa"
+    ],
+    "t": []
+   },
+   {
+    "n": "Moscow Nights",
+    "sijalle": 250,
+    "a": [
+     "moskovan illat",
+     "moskovan valot",
+     "moskovan yöt"
+    ],
+    "t": []
+   },
+   {
+    "n": "Lili Marleen",
+    "sijalle": 150,
+    "a": [
+     "lili marlene",
+     "lilli marlene"
+    ],
+    "t": []
+   },
+   {
+    "n": "Amazing Grace",
+    "sijalle": 80,
+    "a": [],
+    "t": []
+   },
+   {
+    "n": "Happy Birthday to You",
+    "sijalle": 60,
+    "a": [
+     "happy birthday",
+     "paljon onnea vaan"
+    ],
+    "t": []
+   },
+   {
+    "n": "Santa Lucia",
+    "sijalle": 300,
+    "a": [],
+    "t": []
+   }
+  ],
+  "perinne-biisit-ulk": [
+   {
+    "n": "Sommaren är kort",
+    "sijalle": 3000,
+    "a": [],
+    "t": [
+     "ruotsi"
+    ]
+   },
+   {
+    "n": "Jag vill ha en egen måne",
+    "sijalle": 4000,
+    "a": [],
+    "t": [
+     "ruotsi"
+    ]
+   },
+   {
+    "n": "Kom igen Lena!",
+    "sijalle": 5000,
+    "a": [],
+    "t": [
+     "ruotsi"
+    ]
+   },
+   {
+    "n": "Dover-Calais",
+    "sijalle": 5000,
+    "a": [],
+    "t": [
+     "ruotsi"
+    ]
+   },
+   {
+    "n": "I natt jag drömde",
+    "sijalle": 5000,
+    "a": [],
+    "t": [
+     "ruotsi"
+    ]
+   },
+   {
+    "n": "Visa Vid Vindens Ängar",
+    "sijalle": 3000,
+    "a": [],
+    "t": [
+     "ruotsi"
+    ]
+   }
+  ],
+  "tilanne-marssi": [
+   {
+    "n": "Katjusha",
+    "sijalle": 20,
+    "a": [
+     "katjuša",
+     "katyusha"
+    ],
+    "t": []
+   }
+  ],
+  "tilanne-tuutulaulu": [
+   {
+    "n": "Pium paum",
+    "sijalle": 40,
+    "a": [
+     "pium paum kehto heilahtaa",
+     "kehto heilahtaa"
+    ],
+    "t": []
+   }
+  ],
+  "maat-artistit": [
+   {
+    "n": "Hasse Andersson",
+    "sijalle": 3000,
+    "a": [
+     "hasse kvinnaböske andersson"
+    ],
+    "t": [
+     "Q34",
+     "mies",
+     "pohjola",
+     "ulk"
+    ]
+   }
+  ]
+ },
+ "alias": {
+  "teema-valssi": {
+   "Surullinen valssi": [
+    "sibeliuksen valse triste",
+    "sibeliuksen valssi"
+   ],
+   "Kukkien valssi": [
+    "kukkaisvalssi",
+    "kukkavalssi"
+   ]
+  },
+  "laulut-lasten": {
+   "Piippolan vaari": [
+    "piippolan vaarilla oli talo",
+    "vanhalla piippolalla oli farmi"
+   ],
+   "Karhu nukkuu": [
+    "karhunpoika nukkuu"
+   ],
+   "Ihahaa": [
+    "hepo hirnahtaa",
+    "ihhahhaa ihhahhaa hepo hirnahtaa",
+    "ihhahhaa"
+   ],
+   "Bussilaulu": [
+    "pyörät ne pyörii",
+    "bussin pyörät",
+    "pyörät pyörii",
+    "bussin pyörät pyörii ympäri"
+   ],
+   "Elefanttimarssi": [
+    "elefantti marssi",
+    "elefantti marssi aurinkoista tietä"
+   ],
+   "Jos sul lysti on": [
+    "jos lystikäs oot",
+    "kun lystikäs oot",
+    "jos sul lysti on niin kädet yhteen lyö",
+    "kädet yhteen lyö"
+   ],
+   "Piiri pieni pyörii": [
+    "piiri pyörii"
+   ]
+  },
+  "laulut-joulu": {
+   "Tonttujen jouluyö": [
+    "kaikki väki nukkuu",
+    "tonttujen yö"
+   ],
+   "Joulu on taas": [
+    "kattilat täynnä puuroo"
+   ],
+   "Oh Holy Night": [
+    "o helga natt",
+    "o helga natt"
+   ],
+   "The Little Drummer Boy": [
+    "rumpalipoika",
+    "pieni rumpalipoika"
+   ],
+   "Pyhä Lucia": [
+    "lucia",
+    "lucia laulu"
+   ],
+   "Jouluyö, juhlayö": [
+    "hiljainen yö"
+   ],
+   "Hei tonttu-ukot hyppikää": [
+    "hei tontut hyppikää",
+    "Hei tonttu-ukot"
+   ]
+  },
+  "teema-virsi": {
+   "Maan korvessa kulkevi": [
+    "Maan korvessa kulkevi lapsosen tie"
+   ],
+   "Käyn kohti sinua, oi Herrani": [
+    "lähemmäs sinua jumalani",
+    "lähemmäksi sinua jumalani",
+    "nearer my god to thee"
+   ]
+  },
+  "perinne-tangot": {
+   "Satumaa": [
+    "Satumaa-tango"
+   ]
+  },
+  "laulut-kansan": {
+   "Honkain keskellä": [
+    "Honkain Keskellä Mökkini Seisoo"
+   ],
+   "Yksi ruusu on kasvanut laaksossa": [
+    "Yksi ruusu"
+   ],
+   "Jos voisin laulaa kuin lintu voi": [
+    "Jos voisin laulaa"
+   ],
+   "Isontalon Antti ja Rannanjärvi": [
+    "rannanjärvi",
+    "vaasan veri ei vapise"
+   ],
+   "Härmän häät": [
+    "härmän häissä",
+    "härmäs häät"
+   ],
+   "Emma": [
+    "oi emma"
+   ]
+  },
+  "laulut-isanmaa": {
+   "Lippulaulu": [
+    "Siniristilippumme",
+    "sinivalkoinen lippu",
+    "siniristilippu"
+   ],
+   "Veteraanin iltahuuto": [
+    "hoivatkaa kohta poissa on veljet",
+    "hoivatkaa"
+   ],
+   "Jääkärimarssi": [
+    "syvä iskumme on"
+   ],
+   "Sotilaspoika": [
+    "mun isäni oli sotamies"
+   ]
+  },
+  "teema-juomalaulu": {
+   "Tubthumping": [
+    "i get knocked down"
+   ]
+  },
+  "hitit-biisit": {
+   "Stayin' Alive": [
+    "Staying Alive"
+   ],
+   "Yellow Submarine": [
+    "keltainen sukellusvene"
+   ],
+   "The Sound of Silence": [
+    "sounds of silence",
+    "sound of silence",
+    "The Sounds of Silence",
+    "Sound of Silence"
+   ]
+  },
+  "euroviisut-esittajat": {
+   "Milk and Honey": [
+    "gali atari"
+   ],
+   "Fredi ja the Friends": [
+    "fredi ja ystävät"
+   ]
+  },
+  "euroviisut-kappaleet": {
+   "Keep Me Warm": [
+    "älä mene pois"
+   ]
+  },
+  "suomart-lasten": {
+   "Rölli": [
+    "röllipeikko",
+    "rölli peikko"
+   ],
+   "Satu Sopanen": [
+    "satu sopanen ja tuttiritari",
+    "tuttiritari",
+    "tuttiritarit"
+   ],
+   "Pentti Rasinkangas": [
+    "Pentti Rasinkangas ja Ohilyönti",
+    "ohilyönti"
+   ]
+  },
+  "suomart-1970": {
+   "Teddy & The Tigers": [
+    "teddy ja tiikerit",
+    "teddy and the tigers"
+   ]
+  },
+  "ulkom-diskobiisi": {
+   "Night Fever": [
+    "saturday night fever"
+   ],
+   "Flashdance... What a Feeling": [
+    "What a Feeling"
+   ]
+  },
+  "nimet-biisit": {
+   "Tiputanssi": [
+    "ankkatanssi",
+    "lintutanssi"
+   ],
+   "Hän tanssi kanssa enkeleiden": [
+    "tanssii kanssa enkeleiden",
+    "tanssi kanssa enkeleiden"
+   ]
+  },
+  "uudet-vanha-ulk": {
+   "Zorbas": [
+    "sirtaki",
+    "zorbasin tanssi",
+    "zorba"
+   ],
+   "Never on Sunday": [
+    "ei koskaan sunnuntaisin",
+    "never on a sunday"
+   ],
+   "Blue Suede Shoes": [
+    "Blue Suede Shoes (August 13 - Dinner Show)"
+   ],
+   "Hound Dog": [
+    "Hound Dog (August 12 - Midnight Show)"
+   ],
+   "Suspicious Minds": [
+    "Suspicious Minds (Viva Elvis)"
+   ],
+   "My Way": [
+    "My Way (A Mi Manera)"
+   ]
+  },
+  "perinne-biisit-ulk": {
+   "Hooked on a Feeling": [
+    "ooga chaka",
+    "uga chaka"
+   ]
+  },
+  "tilanne-marssi": {
+   "Jääkärimarssi": [
+    "syvä iskumme on"
+   ],
+   "Suomalaisen ratsuväen marssi 30-vuotisessa sodassa": [
+    "30 vuotisen sodan marssi",
+    "hakkapeliittojen marssi",
+    "hakkapeliittain marssi",
+    "ratsuväen marssi"
+   ],
+   "Colonel Bogey": [
+    "kwai joen silta",
+    "kwai joen marssi",
+    "silta yli kwai joen"
+   ]
+  },
+  "tilanne-tuutulaulu": {
+   "Tuiki tuiki tähtönen": [
+    "tähtönen"
+   ]
+  }
+ },
+ "pois": {
+  "laulut-joulu": [
+   "Hei tonttu-ukot"
+  ],
+  "teema-virsi": [
+   "Maan korvessa kulkevi lapsosen tie"
+  ],
+  "perinne-tangot": [
+   "Satumaa-tango"
+  ],
+  "laulut-kansan": [
+   "Honkain Keskellä Mökkini Seisoo",
+   "Yksi ruusu",
+   "Jos voisin laulaa"
+  ],
+  "laulut-isanmaa": [
+   "Siniristilippumme"
+  ],
+  "hitit-biisit": [
+   "Staying Alive",
+   "The Sounds of Silence",
+   "Sound of Silence"
+  ],
+  "suomart-lasten": [
+   "Pentti Rasinkangas ja Ohilyönti"
+  ],
+  "ulkom-diskobiisi": [
+   "What a Feeling"
+  ],
+  "ulkom-metallibiisi": [
+   "Wind of Change (Re-Recorded)"
+  ],
+  "uudet-vanha-ulk": [
+   "Blue Suede Shoes (August 13 - Dinner Show)",
+   "Hound Dog (August 12 - Midnight Show)",
+   "Suspicious Minds (Viva Elvis)",
+   "My Way (A Mi Manera)"
+  ]
+ },
+ "tagi_pois": {
+  "hitit-biisit": {
+   "Sweet Dreams (Are Made of This)": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "No Woman, No Cry": [
+    "v-1930",
+    "ulko-1930",
+    "v-1940",
+    "ulko-1940",
+    "v-1950",
+    "ulko-1950",
+    "v-1960",
+    "ulko-1960"
+   ],
+   "Complicated": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "Here I Go Again": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "Big in Japan": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "22": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "It Wasn't Me": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "Hot Stuff": [
+    "v-1960",
+    "ulko-1960"
+   ],
+   "Forever Young": [
+    "v-1930",
+    "ulko-1930",
+    "v-1940",
+    "ulko-1940",
+    "v-1950",
+    "ulko-1950",
+    "v-1960",
+    "ulko-1960"
+   ],
+   "Vasten auringon siltaa": [
+    "v-1960",
+    "suomi-1960"
+   ]
+  }
+ }
+}

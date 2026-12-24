@@ -1,0 +1,61 @@
+pois["maat-artistit"] = ["Frank Gehry"]
+pois["laulut-elo-bond"] = ["Man of War", "Spectre", "The Juvenile", "Tomorrow Never Lies", "Run James Run", "Dream on James, You're Winning"]
+pois["laulut-elo-disney"] = ["The Imperial March"]
+pois["ulkom-saksa-biisi"] = ["Lady in Black"]
+pois["ulkom-kantribiisi"] = ["Hotel California"]
+pois["ulkom-espanjankielinen"] = ["La Isla Bonita"]
+pois["uudet-kirjain-ulk"] = ["Maamme"]
+pois["tutut-aqua"] = ["Original Spinet Theme", "Denza: Funiculì, funiculà"]
+pois["uudet-etunimi-juha-jukka"] = ["Reino Helismaa"]
+tp["tapahtumat-grammy-artistit"] = {"Björk": ["voittaja"]}
+tp["yhtye-kaikki"] = {"Mötley Crüe": ["lopettanut"], "Sabaton": ["vanha"], "Fintelligens": ["vanha"], "Aerosmith": ["vanha"]}
+tp["yhtye-jasenet"] = {"Jehnny Beth": ["suomi-y"], "Elize Ryd": ["suomi-y"]}
+tp["hitit-biisit"] = {}
+for n in ["Sweet Dreams (Are Made of This)", "No Woman, No Cry", "Complicated", "22", "Big in Japan", "Forever Young", "What's Up?", "Brothers in Arms", "Private Dancer", "Vasten auringon siltaa"]: tp["hitit-biisit"][n] = ["v-1960", "ulko-1960", "suomi-1960"]
+for n in ["Tahroja paperilla"]: tp["hitit-biisit"][n] = ["v-1970", "suomi-1970", "v-1980", "suomi-1980"]
+tp["hitit-biisit"]["Rockstar"] = ["v-1970", "suomi-1970", "ulko-1970"]
+for n in ["Africa", "Wannabe", "Bad", "Purple Rain", "Jump", "Complicated", "Wrecking Ball", "Come as You Are", "Paranoid", "Here I Go Again", "Poison", "Thunder", "Believer"]: tp["hitit-biisit"].setdefault(n, []).append("duetto")
+yhd("tapahtumat-emma-artistit", "Jare & VilleGalle", "JVG")
+yhd("tapahtumat-emma-artistit", "Ville Virtanen (Darude)", "Darude")
+yhd("tapahtumat-emma-artistit", "VV", "Ville Valo")
+yhd("tapahtumat-emma-artistit", "Matti ja Teppo Ruohonen", "Matti ja Teppo", ["yhtye"])
+tp["tapahtumat-emma-artistit"] = {"Matti ja Teppo": ["mies"]}
+yhd("tapahtumat-emma-artistit", "Elonkerjuu", "Lauri Tähkä & Elonkerjuu")
+yhd("r8-artisti-ja", "Danny & Armi", "Armi ja Danny")
+yhd("suomart-pohjanmaa", "Sara Forsberg", "Sara Maria Forsberg")
+yhd("tyylit-artistit-poikabandit", "’N Sync", "NSYNC")
+yhd("tyylit-artistit-poikabandit", "TXT", "Tomorrow X Together")
+yhd("tapahtumat-levyyhtiot", "EMI RECORDS", "EMI")
+yhd("tapahtumat-levyyhtiot", "Columbia Records", "Columbia")
+yhd("tapahtumat-levyyhtiot", "Warner Music Group", "Warner Music")
+yhd("tapahtumat-levyyhtiot", "Warner Bros. Records", "Warner Records")
+yhd("biisit-him", "Your Sweet Six Six Six", "Your Sweet 666")
+yhd("biisit-irwin-goodman", "St. Pauli Ja Reeberbahn", "St. Pauli ja Reeperbahn")
+yhd("biisit-irwin-goodman", "M*******o Ja Lakupelle", "Mutakuono ja lakupelle")
+yhd("biisit-yo", "Vie minut minne vaan", "Vie Mut Minne Vaan")
+yhd("bm-rammstein", "Te quiero p**a!", "Te quiero puta!")
+yhd("bm-ed-sheeran", "2014 Don't", "Don't")
+yhd("bm-backstreet-boys", "Everyone Backstreet", "Everyone") if False else None
+vaihda("biisit-yo", "Yotä Vastaanottamaan", "Yötä vastaanottamaan", 46)
+vaihda("biisit-yo", "Vain Varjot Hantä Seuraa", "Vain varjot häntä seuraa", 42)
+vaihda("biisit-hector", "Ålä Tee Sitä", "Älä tee sitä", 48)
+vaihda("biisit-matti-ja-teppo", "Hiljaisuudn Äänet", "Hiljaisuuden äänet", 37)
+vaihda("biisit-frederik", "Eero Eros - I Was Made for Loving You / Eero - Macho Man", "Eero Eros", 37)
+vaihda("alb-the-beatles", "Yellow Submarine (Remastered 2009)", "Yellow Submarine", 4)
+yhd("bm-michael-jackson", "Scream / Childhood", "Scream")
+vaihda("hitit-biisit", "Kun Chicago kuoli -The Night Chicago Died", "Kun Chicago kuoli", 4, ["suomi", "suomi-1970", "v-1970"])
+vaihda("uudet-art-1980", "Nena (saksalainen yhtye)", "Nena", 37)
+vaihda("tapahtumat-musikaalit", "Pieni kauhukauppa (musikaali)", "Pieni kauhukauppa", 42, ["x"], ["little shop of horrors"])
+vaihda("tapahtumat-emma-artistit", "Virve (Vicky) Rosti", "Vicky Rosti", 219, ["e-2020", "ehdokas", "ihminen", "nainen", "v-2020", "voittaja"], ["virve rosti", "virve tukia"])
+pois["uudet-lyhenne"] = ["Bess", "MØ", "Itzy", "Enhypen"]
+for n in ["Whitesnake", "Avenged Sevenfold", "Dreamtale", "Warmen", "Negative", "Finntroll", "Morning Musume", "30 Seconds to Mars", "Bomfunk MC’s", "Mors Principium Est", "Battlelore", "Dolchamar", "Satanic Warmaster", "Before the Dawn", "Coldplay"]: tp["yhtye-kaikki"][n] = ["vanha"]
+for n in ["Toto", "Heart", "Pulp"]: tp["yhtye-kaikki"][n] = ["lopettanut"]
+pois["suomart-pori"] = ["Erika Vikman"]
+tp["maat-artistit"] = {"Pedro Capó": ["Q29"]}
+tp["nimet2-biisit"] = {"Here Comes the Sun": ["sina"], "Sleeping Sun": ["sina"], "Moi… Lolita": ["tervehdys"], "Mon manège à moi": ["tervehdys"], "Emmenez-moi": ["tervehdys"], "Rock-a-bye Baby": ["hyvasti"]}
+pois["s8-biisi-ei"] = ["La Vie en rose"]
+pois["s8-biisi-lapsi"] = ["Mää ja tapparan mies (Tomahawk kid)"]
+yhd("r8-biisi-helvetti", "(You're the) Devil in Disguise / Please Don't Drag That String Around", "(You're the) Devil in Disguise")
+yhd("r8-biisi-ystava", "Girlfriend / Bless His Soul", "Girlfriend")
+yhd("r8-biisi-ystava", "Friends Will Be Friends Will Be Friends", "Friends Will Be Friends")
+yhd("r8-biisi-vapaa", "Get Off of My Cloud / I'm Free", "I'm Free")

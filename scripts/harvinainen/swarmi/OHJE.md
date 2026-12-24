@@ -34,9 +34,12 @@ Vain tarvitsemasi avaimet. Avaimena on LISTAN nimi (esim. "suomalaiset"), ei kys
 - "t": katso samanlaisten vastausten tagit etsi-komennolla ja anna samat. Ilman oikeita tageja
   vastaus ei kelpaa tagiehtoiseen kysymykseen. Jos vastaus on listalla mutta siltä puuttuu tagi,
   anna se "lisaa"-kohdassa samalla nimellä: tagit ja aliakset täydentyvät.
-- Normalisointi hoitaa kirjainkoon, ääkköset, välimerkit, the-sanan ja 1-2 kirjoitusvirhettä
-  (yli 6 merkin nimissä). Niitä varten EI tarvita aliaksia. Biisin/artistin osanimi
-  ("mikko") ehdottaa jo tunnetuinta.
+- Peli korjaa itse kirjoitusvirheet, kesken jääneet ja yhteen kirjoitetut vastaukset sekä
+  osanimet ("hard rock halle", "mitallica", "mikko"). Niitä varten EI tarvita aliaksia.
+- Kärkijärjestystä (noin 40 tunnetuinta) ei tehdä "suosio"-luvuilla vaan tiedostoon
+  scripts/harvinainen/kerays/<SINUN-TIEDOSTOSI>-jarjestys.txt, rivi per kysymys:
+      kysymys-id: tunnetuin; toinen; kolmas; ...
+  Pääsessio ajaa ne lopuksi. Näytettyjä lukuja [..] ei saa kopioida "suosio"-kenttään.
 Jos teet skriptin, tallenna se scripts/harvinainen/kerays/<sama-nimi>.py. Tarkista JSON lopuksi
 (json.load) ja se, että jokainen "alias"/"suosio"/"pois"-nimi löytyy listalta täsmälleen.
 

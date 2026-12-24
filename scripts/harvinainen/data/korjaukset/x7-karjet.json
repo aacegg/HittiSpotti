@@ -1,0 +1,317 @@
+{
+ "lisaa": {
+  "hitit-biisit": [
+   {
+    "n": "Liekinheitin",
+    "t": [
+     "duetto"
+    ]
+   },
+   {
+    "n": "Surun pyyhit silmistäni",
+    "t": [
+     "suomi",
+     "suomi-1980",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Sukkula Venukseen",
+    "t": [
+     "suomi",
+     "suomi-1980",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Juodaan Viinaa",
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   }
+  ],
+  "nimet-biisit": [
+   {
+    "n": "Lokki",
+    "s": 6.0,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Varpunen jouluaamuna",
+    "s": 8.0,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Baarikärpänen",
+    "s": 6.0,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Rantahärkä",
+    "s": 2.0,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Lokin päällä lokki",
+    "s": 3.0,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Pienet sammakot",
+    "s": 10.0,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Satasen laina",
+    "s": 30.0,
+    "t": [
+     "numero"
+    ]
+   },
+   {
+    "n": "Kakskytä Centtiä",
+    "s": 8.0,
+    "t": [
+     "numero"
+    ],
+    "a": [
+     "20 centtiä"
+    ]
+   },
+   {
+    "n": "Kolmekymppinen",
+    "s": 4.0,
+    "t": [
+     "numero"
+    ]
+   },
+   {
+    "n": "Kolmas Pyörä",
+    "s": 4.0,
+    "t": [
+     "numero"
+    ]
+   },
+   {
+    "n": "Viidestoista yö",
+    "s": 15.0,
+    "t": [
+     "numero"
+    ]
+   },
+   {
+    "n": "Kolmatta linjaa takaisin",
+    "s": 5.0,
+    "t": [
+     "numero"
+    ]
+   },
+   {
+    "n": "Teuvo, maanteiden kuningas",
+    "s": 30.0,
+    "t": [
+     "miehennimi"
+    ],
+    "a": [
+     "Teuvo"
+    ]
+   },
+   {
+    "n": "Kersantti Karoliina",
+    "s": 25.0,
+    "t": [
+     "naisennimi"
+    ]
+   },
+   {
+    "n": "Las Palmas",
+    "s": 15.0,
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "Baden-Baden",
+    "s": 6.0,
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "Rivers of Babylon",
+    "s": 8.0,
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "Deutschland",
+    "s": 10.0,
+    "t": [
+     "maa"
+    ]
+   },
+   {
+    "n": "Liekinheitin",
+    "s": 25.0,
+    "t": [
+     "tuli"
+    ]
+   },
+   {
+    "n": "Vanhojapoikia viiksekkäitä",
+    "s": 4.0,
+    "t": [
+     "poika"
+    ],
+    "a": [
+     "Vanhoja poikia viiksekkäitä"
+    ]
+   },
+   {
+    "n": "Orpopojan valssi",
+    "s": 4.0,
+    "t": [
+     "poika"
+    ]
+   },
+   {
+    "n": "Juomaripoikien laulu",
+    "s": 2.0,
+    "t": [
+     "poika"
+    ]
+   }
+  ],
+  "nimet2-biisit": [
+   {
+    "n": "Satasen laina",
+    "s": 30.0,
+    "t": [
+     "raha"
+    ]
+   },
+   {
+    "n": "Kakskytä Centtiä",
+    "s": 8.0,
+    "t": [
+     "raha"
+    ],
+    "a": [
+     "20 centtiä"
+    ]
+   },
+   {
+    "n": "Vadelmavene",
+    "s": 15.0,
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Kahvimaito",
+    "s": 5.0,
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Raparperitaivas",
+    "s": 5.0,
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Lentävä kalakukko",
+    "s": 8.0,
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Sokeripala",
+    "s": 3.0,
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Katsastusinssi nauraa",
+    "s": 6.0,
+    "t": [
+     "ammatti"
+    ],
+    "a": [
+     "Katsastusinssi"
+    ]
+   },
+   {
+    "n": "Palkkasoturi",
+    "s": 3.0,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Lentäjän poika",
+    "s": 5.0,
+    "t": [
+     "perhe"
+    ]
+   },
+   {
+    "n": "Viina, terva ja sauna",
+    "s": 3.0,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Pieni ryyppy",
+    "s": 3.0,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Kalja",
+    "s": 3.0,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Koskenkorva",
+    "s": 3.0,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Teuvo, maanteiden kuningas",
+    "s": 30.0,
+    "t": [
+     "tie"
+    ],
+    "a": [
+     "Teuvo"
+    ]
+   }
+  ]
+ }
+}

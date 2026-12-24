@@ -543,7 +543,8 @@ def tayttaa(r, e):
     if not e.get("a") and not e.get("s"):
         return True
     n = nrm(r["nimi"])
-    if e.get("a") and not re.sub(r"^the ", "", n).startswith(e["a"]):
+    # T-kirjaimella käy myös The Weeknd, W-kirjaimella Weeknd.
+    if e.get("a") and not n.startswith(e["a"]) and not re.sub(r"^the ", "", n).startswith(e["a"]):
         return False
     if e.get("s") and e["s"] not in n:
         return False
@@ -827,6 +828,12 @@ for polku in sorted((DATA / "korjaukset").glob("*.json")):
         pois = {nrm(n) for n in d.get("pois", {}).get(lid, [])}
         lisaa_lista(lid, [r for r in lista if nrm(r["nimi"]) not in pois])
 
+# JVG on monelle räppäri siinä missä Cheek: rap-yhtyeet kelpaavat räppärikysymyksiin.
+for q in K:
+    if q["id"] in ("rappari", "suomalainen-rappari"):
+        q["k"] = q["k"].replace("räppäri", "räppäri tai rap-yhtye")
+        q["e"]["t"] = [["r-rappari", "yhtye"] if g == ["r-rappari"] else g for g in q["e"]["t"]]
+
 # Tasainen kärki: jos moni vastaus on yhtä suosittu, ilmeisinkin antaisi paljon
 # pisteitä ("Spotify" 56 p). Silloin suosio lasketaan sijasta (1/sija).
 # Tasatilanteet ratkaisee biisin tunnettuus HittiSpotissa, sitten keruun järjestys.
@@ -852,6 +859,21 @@ for lid in sorted(KAYTOSSA):
         for n, r in enumerate(rivit):
             r["pop"] = 3000 / (n + 2)
         print("tasainen kärki, suosio sijasta:", lid)
+# Pelaajalle näkyvä nimi siistiksi: hakasulkujen lisätiedot pois ("[MTV
+# Unplugged]") ja lähteen rikkinäiset ääkköset oikeiksi. Vanha asu jää aliakseksi.
+RIKKI = {"Elžmžn Ja Kuoleman Tanssi": "Elämän ja kuoleman tanssi", "Filmitžhti": "Filmitähti",
+         "Kaukosžždin Ja Kaljapullo": "Kaukosäädin ja kaljapullo", "Mennžžn Karjalaan": "Mennään Karjalaan",
+         "Mikž Meno Tžžllž On Pžžllž": "Mikä meno täällä on päällä", "Palava Sydžn": "Palava sydän",
+         "Sitž Tai Tžtž": "Sitä tai tätä", "Tžynnž Elžmžž": "Täynnä elämää", "Yhtenž Ynž": "Yhtenä yönä",
+         "Žlž Valita (Ole Jee Jee)": "Älä valita (Ole jee jee)",
+         "(Tžstž On) Niin Turhaa Kirjoittaa - About Not Worth Writin Home About": "Niin turhaa kirjoittaa"}
+for lista in LISTAT.values():
+    for r in lista:
+        siisti = RIKKI.get(r["nimi"]) or re.sub(r"\s*\[[^\]]*\]?", "", r["nimi"]).strip()
+        if siisti != r["nimi"] and nrm(siisti):
+            r["al"] = sorted({*r["al"], nrm(r["nimi"]), nrm(siisti)})
+            r["nimi"] = siisti
+
 kaytetyt = set()
 karjet = {}      # lista -> jokaisen kysymyksen tunnetuimpien vastausten tunnisteet
 ulos_k = []

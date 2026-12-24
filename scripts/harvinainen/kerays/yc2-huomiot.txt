@@ -1,0 +1,49 @@
+YC2: koepelin huomiot (30 kierrosta x 7 kysymystä, siemen 20261224)
+
+1. KYSYMYKSET, JOIHIN OLI VAIKEA KEKSIÄ VASTAUSTA (25 s, tavallinen pelaaja)
+- tapahtumat-idols: neljän tutun nimen jälkeen ei tule mitään. Nuori ei muista Idolsia ollenkaan.
+- euroviisut-esittaja-1990: 15- ja 40-vuotias eivät keksi ketään. Celine Dion (1988) ja Umberto Tozzi (1987) tulevat mieleen, mutta ovat väärältä vuosikymmeneltä.
+- biisit-teflon-brothers, biisit-bess, biisit-kuumaa, biisit-olavi-uusivirta, biisit-elastinen: yli 40-vuotias keksii 0-1 biisiä.
+- biisit-nylon-beat, biisit-kirka, biisit-rauli-badding-somerjoki, biisit-suvi-terasniska: 15-vuotias keksii 0-1.
+- s8-biisi-mitta (vuosi, tunti, minuutti): kaikille vaikea. Mieleen tulee väkisin "Summer of 69", joka ei kelpaa.
+- s8-biisi-voima, s8-biisi-usko-toivo, s8-biisi-ovi, s8-biisi-tanssilaji: 1-2 tuttua, sen jälkeen arvailua.
+- s8-biisi-herra, s8-biisi-ilmansuunta: suomeksi ei keksi juuri mitään.
+- yhtye-sisarukset: hauska, mutta pelaaja ei tiedä, ovatko jäsenet sisaruksia.
+- suomi-ykkossingle-suomalainen: pelaaja ei voi tietää, mikä oli listaykkönen. Vastaus on arvaus.
+- yhtye-suomi-1990 ja yhtye-suomi-2010: perustamisvuosi ei ole tiedossa. Don Huonot, Neljä Ruusua, Raptori, CMX ja Kolmas Nainen (1980-luvun lopussa perustettuja) tuntuvat 90-luvun yhtyeiltä ja hylätään.
+- ihmiset-alle30: ikää ei tiedä. Moni tuttu nuori artisti on jo yli 30 (Dua Lipa, Justin Bieber, Gettomasa).
+- suomi-koti-tampere: Popedan, Eppujen ja Juicen jälkeen loppuu.
+- klassinen-ooppera: useimmat vastaavat ensin "Oopperan kummitus", joka on musikaali ja hylätään.
+
+2. PELI TOIMII OUDOSTI (koodi, ei data)
+- Osuma vastauksen alusta tai läheltä antaa pisteitä väärästä vastauksesta:
+    nimet-vaate "punainen hame" -> Punainen Hattu, 99 p
+    suomart-2020 "eetu" -> Frederik (alku), 71 p: aliaksen alkuosa riittää
+    kisat-masked-hahmo "kukko" -> Kalakukko 78 p, "ankka" -> Kylpyankka 58 p
+    s8-sana-lelu "palapeli" -> kalapeli 85 p
+    paikat-nainen "kaarina" -> Katrina 81 p
+    r8-biisi-toisto "mamma mia" -> Mama Mama 85 p
+    s8-biisi-laulaa "don't stop the music" -> Soitto seis - Stop The Music 86 p
+    yhtye-laulaja-suomi "tomi/aleksi" -tyyppiset: "aleksi kaunisvesi" -> Alex Mattson
+    s8-biisi-tanssilaji "tanssi" -> Tanssi cha cha cha 92 p, "jenkka" -> Jenkka Uskonpuhdistamisesta 88 p
+    maat-ruotsalainen-naisartisti "klara" -> Klara Hammarström julkalender (nimi on roskaa)
+  Lisäys vastauksen perään tai yhden sanan korjaus tuottaa siis usein KORKEAT pisteet, koska osuma on listan hännillä.
+  Ehdotus: jos osuma on epätarkka (alku tai lähellä) ja yli 60 p, kysy "tarkoititko ...?" tai rajaa pisteet.
+- Kun sama biisi on listalla kahdella kirjoitusasulla, tarkka osuma voittaa tunnetumman rivin:
+  "Don't Stop Believing" 89 p mutta "Don't Stop Believin'" 12 p, "Staying Alive" 93 p / "Stayin' Alive" 20 p,
+  "California Dreaming" 89 p / "California Dreamin'" 12 p, "Girls Just Wanna Have Fun" 67 p / "Girls Just Want to Have Fun" noin 20 p.
+  Näitä oli satoja. Yhdistin ne tiedostossa yc2-kierrokset.json, mutta uusi keruu tuo niitä lisää:
+  rakennusvaiheeseen kannattaa tehdä automaattinen yhdistys (in'/ing, wanna/want to, sulkeet ja " - alkuperäinen nimi", yhteen/erilleen).
+- Samannimisiä rivejä kahdesti samalla listalla (näkymätön merkki tai kirjainkoko): s8-biisi-menna My Heart Will Go On
+  ja Let Her Go, s8-biisi-puhua Say My Name, s8-biisi-stop Habits (Stay High), s8-biisi-radio The Sun Always Shines On TV,
+  s8-biisi-ruusu Fading Like A Flower. nrm on sama, joten korjaustiedosto ei saa niitä erilleen.
+- Pienissä listoissa pisteet nousevat jyrkästi: euroviisut-maa Israel (sija 12) 49 p, euroviisut-edustaja Marion Rung (sija 10) 45 p,
+  tapahtumat-grammy-nainen Tina Turner (sija 28) 46 p. Tuttu vastaus antaa yli 40 p, vaikka järjestys on kunnossa.
+
+3. EPÄVARMAT FAKTAT, JOITA EN KORJANNUT
+- biisit-suvi-terasniska "Rakkaus päällemme sataa": albumi on listoilla, nimikkobiisiä en saanut varmistettua.
+- biisit-popeda "Ukkometso": data tuntee sen Pate Mustajärven soolona, moni vastaa sen Popedalle.
+- kisat-masked-hahmo: karhu, kaktus, muumio, apina, susi, norsu, voikukka ja aave hylättiin. En tiedä, onko joku niistä ollut Suomen ohjelmassa.
+- poikabandi: The Beatles hylätään, vanhempi pelaaja vastaa sen ensimmäisenä.
+- suomi-koti-tampere: Heikki Silvennoinen hylätään. Kotipaikka pitäisi tarkistaa.
+- tapahtumat-grammy-mies: Freddie Mercury on voittajissa, vaikka palkinto lienee Queenin.

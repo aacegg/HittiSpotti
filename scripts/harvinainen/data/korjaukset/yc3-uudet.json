@@ -1,0 +1,2205 @@
+{
+ "lisaa": {
+  "s8-biisi-auto": [
+   {
+    "n": "Autobahn",
+    "sijalle": 23,
+    "t": []
+   },
+   {
+    "n": "Autopesula",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Avaruuden autokorjaamo",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Mä rakastan mun autoo",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Ride of the Valkyries",
+    "sijalle": 60,
+    "a": [
+     "valkyrioiden ratsastus"
+    ],
+    "t": []
+   },
+   {
+    "n": "Autovaras",
+    "sijalle": 150,
+    "t": []
+   },
+   {
+    "n": "Automies",
+    "sijalle": 200,
+    "t": []
+   },
+   {
+    "n": "I Got a New Car",
+    "sijalle": 300,
+    "t": []
+   }
+  ],
+  "s8-biisi-ilman": [
+   {
+    "n": "Quit Playing Games (With My Heart)",
+    "sijalle": 35,
+    "t": [],
+    "a": [
+     "quit playing games"
+    ]
+   },
+   {
+    "n": "Laula kanssain",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Tanssi kanssain",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Lähde kanssain",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Ain't Gonna Bump No More",
+    "sijalle": 300,
+    "t": []
+   }
+  ],
+  "s8-biisi-yksi": [
+   {
+    "n": "Mitä yhdestä särkyneestä sydämestä",
+    "sijalle": 39,
+    "t": []
+   },
+   {
+    "n": "Yhtenä iltana",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Yhtenä sunnuntaina",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Yks kova juttu",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Yks yö lainaa",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "One Bourbon, One Scotch, One Beer",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Yks kaks",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Yks' oli tähti taivahalla",
+    "sijalle": 150,
+    "t": []
+   },
+   {
+    "n": "Yks ja ainoo",
+    "sijalle": 130,
+    "t": []
+   },
+   {
+    "n": "Viel yks purple rain",
+    "sijalle": 120,
+    "t": []
+   }
+  ],
+  "s8-biisi-herra": [
+   {
+    "n": "Rva Ruusunen",
+    "sijalle": 25,
+    "a": [
+     "rouva ruusunen"
+    ],
+    "t": []
+   },
+   {
+    "n": "Rouva Hulda huoleton",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Neito kaunis kultalintu",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Mr. Mistoffelees",
+    "sijalle": 150,
+    "t": []
+   },
+   {
+    "n": "Neito kulki lehdossa",
+    "sijalle": 200,
+    "t": []
+   },
+   {
+    "n": "Mr. Kiss Kiss Bang Bang",
+    "sijalle": 200,
+    "t": []
+   }
+  ],
+  "s8-biisi-tama": [
+   {
+    "n": "Tästä asti aikaa",
+    "sijalle": 35,
+    "t": []
+   },
+   {
+    "n": "Tästä alkaa rakkaus",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Tästä se alkaa",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Juhlan tästä päivästä teen",
+    "sijalle": 200,
+    "t": []
+   }
+  ],
+  "s8-biisi-koira-kissa": [
+   {
+    "n": "Neljä kissanpoikaa",
+    "sijalle": 15,
+    "t": []
+   },
+   {
+    "n": "Meidän kissa",
+    "sijalle": 23,
+    "t": []
+   },
+   {
+    "n": "Kissankultaa",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Kissavideoita",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Kissimirri",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Ei säästä perheen koiraakaan",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Kissankulman kauhu Eemeli",
+    "sijalle": 45,
+    "a": [
+     "kissankulman kauhu"
+    ],
+    "t": []
+   },
+   {
+    "n": "Kissanpäivät",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Kissanpentu vain",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Kissa kehrääväinen",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Kissanminttupolkka",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Kissanpoikien saunamatka",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Koiramuonablues",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Pieni kissanpoikanen",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Leikkisät koiranpennut",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Vanha kissa",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Koiramies",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Koiratkin haukkuu kulkuria",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Kissa soitteli viulua",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Koira ikkunassa",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Copycat",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Iso musta koira",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Kissanainen",
+    "sijalle": 80,
+    "t": []
+   }
+  ],
+  "s8-biisi-ruusu": [
+   {
+    "n": "Sunflower",
+    "sijalle": 20,
+    "t": []
+   },
+   {
+    "n": "Voikukkia",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Wildflower",
+    "sijalle": 45,
+    "t": []
+   },
+   {
+    "n": "Prinsessa Ruusunen",
+    "sijalle": 20,
+    "t": []
+   },
+   {
+    "n": "Kukkivat kummut",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Pienet kukkivat kummut",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Missä kasvaa punainen kukka",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Kiikun kaakun kukkaset",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "On ruusu Iisain juuren",
+    "sijalle": 70,
+    "a": [
+     "oi ruusu iisain juuren"
+    ],
+    "t": []
+   },
+   {
+    "n": "Wildflowers",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Wallflower",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Keltaruusut",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Petri Ruusunen",
+    "sijalle": 80,
+    "t": []
+   }
+  ],
+  "s8-biisi-kuningas": [
+   {
+    "n": "Ikkunaprinsessa",
+    "sijalle": 8,
+    "t": []
+   },
+   {
+    "n": "Kun kuningas kuoli",
+    "sijalle": 35,
+    "t": []
+   },
+   {
+    "n": "Prinsessa Ruusunen",
+    "sijalle": 14,
+    "t": []
+   },
+   {
+    "n": "Asfalttiprinssi",
+    "sijalle": 45,
+    "t": []
+   },
+   {
+    "n": "Karaoke-queen",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Kristalliprinsessa",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Pikku Prinssi Päivänpaiste",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Satuprinsessa",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Tangoprinsessa",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Prince of the Punks",
+    "sijalle": 150,
+    "t": []
+   },
+   {
+    "n": "Leijonien kuningas",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Rock 'N' Roll Party Queen",
+    "sijalle": 200,
+    "t": []
+   },
+   {
+    "n": "Ikkunaprinssi",
+    "sijalle": 80,
+    "t": []
+   }
+  ],
+  "s8-biisi-menna": [
+   {
+    "n": "Sinä lähdit pois",
+    "sijalle": 32,
+    "t": []
+   },
+   {
+    "n": "Nyt on lähtö",
+    "sijalle": 30,
+    "t": []
+   },
+   {
+    "n": "Väinämöisen lähtö",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Älä mene pois",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Lähtö",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "En ole valmis vielä lähtemään",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Synnyimme lähtemään",
+    "sijalle": 70,
+    "t": []
+   },
+   {
+    "n": "Sä lähdit taas",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Mörkö se lähti piiriin",
+    "sijalle": 35,
+    "t": []
+   },
+   {
+    "n": "Lähdetään retkelle pilven päälle",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Muuttolintujen lähtö",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Junan lähtö",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Sinä yönä jona lähdit",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Lähdetkö Helsinkiin",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Lähtevät laivat",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Mene pois",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Mennään pojat",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Lähdit",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "No Tears Left to Cry",
+    "sijalle": 45,
+    "t": []
+   },
+   {
+    "n": "Left Outside Alone",
+    "sijalle": 45,
+    "t": []
+   },
+   {
+    "n": "Älä mene vielä",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Left Hand Free",
+    "sijalle": 120,
+    "t": []
+   }
+  ],
+  "s8-biisi-takaisin": [
+   {
+    "n": "Kännissä taas",
+    "sijalle": 12,
+    "t": []
+   },
+   {
+    "n": "Mestari on takas",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Joulu on tullut taas",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Taas kutsuu mua maantie",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Joulu tuo taas luoksein rakkaat",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Otan sinut takaisin",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Never Say Never Again",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Joulu takaisin",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Takaisin rantaan",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Taas on joulu",
+    "sijalle": 80,
+    "t": []
+   }
+  ],
+  "s8-biisi-nyt": [
+   {
+    "n": "Nyt juodaan",
+    "sijalle": 70,
+    "t": []
+   },
+   {
+    "n": "Nyt ryypätään",
+    "sijalle": 75,
+    "t": []
+   },
+   {
+    "n": "On syntynyt nyt lapsonen",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Nyt on aika",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Nyt seimelle pienoisen lapsen",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Nyt seisahdun mä seimelles",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "It Won't Be Long Now",
+    "sijalle": 300,
+    "t": []
+   }
+  ],
+  "s8-biisi-taalla": [
+   {
+    "n": "Tääl on niin kuuma",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "There's No Business Like Show Business",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Mitä sä teet tääl",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Tääl mä oon",
+    "sijalle": 150,
+    "t": []
+   },
+   {
+    "n": "Here We Come A-wassailing",
+    "sijalle": 400,
+    "t": []
+   }
+  ],
+  "s8-biisi-vain": [
+   {
+    "n": "Ryyppää vaan",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Just Around the Riverbend",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Olen vain pieni pilvi",
+    "sijalle": 200,
+    "t": []
+   },
+   {
+    "n": "Uinu vain",
+    "sijalle": 200,
+    "t": []
+   },
+   {
+    "n": "Vain poika Betlehemin tuo valon",
+    "sijalle": 300,
+    "t": []
+   }
+  ],
+  "s8-biisi-mita": [
+   {
+    "n": "Oh, What a Beautiful Mornin'",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Whatever",
+    "sijalle": 70,
+    "t": []
+   },
+   {
+    "n": "Whatever It Takes",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Whatever You Want",
+    "sijalle": 75,
+    "t": []
+   },
+   {
+    "n": "Whatever Gets You Thru the Night",
+    "sijalle": 150,
+    "t": []
+   },
+   {
+    "n": "Whatever You Like",
+    "sijalle": 200,
+    "t": []
+   },
+   {
+    "n": "Whatever Happens",
+    "sijalle": 250,
+    "t": []
+   }
+  ],
+  "s8-biisi-kuin": [
+   {
+    "n": "There's No Business Like Show Business",
+    "sijalle": 60,
+    "t": []
+   }
+  ],
+  "s8-biisi-yhdessa": [
+   {
+    "n": "Teit meistä kauniin",
+    "sijalle": 30,
+    "t": []
+   }
+  ],
+  "s8-biisi-ylla": [
+   {
+    "n": "Tähdet meren yllä",
+    "sijalle": 40,
+    "t": []
+   },
+   {
+    "n": "Under the Mango Tree",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Raparperin alla",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Nimensä alle",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Leija kaupungin yllä",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Jäin täryjyrän alle Pispalassa",
+    "sijalle": 90,
+    "t": []
+   }
+  ],
+  "s8-biisi-loppu": [
+   {
+    "n": "Wanna Be Startin' Somethin'",
+    "sijalle": 40,
+    "t": []
+   },
+   {
+    "n": "Alkumarssi",
+    "sijalle": 150,
+    "t": []
+   },
+   {
+    "n": "Alkutaival",
+    "sijalle": 150,
+    "t": []
+   }
+  ],
+  "s8-biisi-ihmiset": [
+   {
+    "n": "Ihmissudet",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Kaksi pientä ihmislasta",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Ihmissuhteet",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Ihmissusi",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Ihmissusi kulkee vapaana",
+    "sijalle": 120,
+    "t": []
+   }
+  ],
+  "s8-biisi-ihana": [
+   {
+    "n": "Ihanasti sanottu",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Ihanasti aikuinen",
+    "sijalle": 70,
+    "t": []
+   },
+   {
+    "n": "Ei aikaa ihanampaa",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Ihanimmat pilvilinnat",
+    "sijalle": 90,
+    "t": []
+   }
+  ],
+  "s8-biisi-kuva": [
+   {
+    "n": "Kerro kerro kuvastin",
+    "sijalle": 40,
+    "t": []
+   },
+   {
+    "n": "Muistikuvat",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Vanha ränsistynyt elokuvateatteri",
+    "sijalle": 40,
+    "t": []
+   }
+  ],
+  "s8-biisi-lintu": [
+   {
+    "n": "Lintujen joululaulu",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Vapaa kuin taivaan lintu",
+    "sijalle": 30,
+    "t": []
+   },
+   {
+    "n": "Pikkulintu riemuissaan",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Neito kaunis kultalintu",
+    "sijalle": 70,
+    "t": []
+   },
+   {
+    "n": "Unilintu",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Linnunpoika",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Lintuset",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Joulun lintu",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Toiset linnut",
+    "sijalle": 100,
+    "t": []
+   }
+  ],
+  "s8-biisi-ota-anna": [
+   {
+    "n": "Boten Anna",
+    "sijalle": 45,
+    "t": []
+   },
+   {
+    "n": "Anna sen soida",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Anna rakkautta",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Ota kiinni",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Otan sinut takaisin",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Give a Little Whistle",
+    "sijalle": 150,
+    "t": []
+   },
+   {
+    "n": "Don't Give Me Your Life",
+    "sijalle": 150,
+    "t": []
+   },
+   {
+    "n": "Aikuiset anteeksi antaa",
+    "sijalle": 120,
+    "t": []
+   }
+  ],
+  "s8-biisi-sweet": [
+   {
+    "n": "Milk and Honey",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "My Little Honey Bee",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Everything Is Honey",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Honeymoon",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "SugarCrash!",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Honeybee",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Syö karkkia vain karkkipäivänä",
+    "sijalle": 60,
+    "t": []
+   }
+  ],
+  "s8-biisi-rikki": [
+   {
+    "n": "Sydäntä särkee",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Särkyneiden sydänten kulmilla",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Rikkisuudeltu",
+    "sijalle": 70,
+    "t": []
+   },
+   {
+    "n": "Foggy Mountain Breakdown",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Breaking Up",
+    "sijalle": 150,
+    "t": []
+   },
+   {
+    "n": "Sydänsärkylääke",
+    "sijalle": 120,
+    "t": []
+   }
+  ],
+  "s8-biisi-usko-toivo": [
+   {
+    "n": "Toivottavasti",
+    "sijalle": 22,
+    "t": []
+   },
+   {
+    "n": "Uskothan",
+    "sijalle": 70,
+    "t": []
+   },
+   {
+    "n": "Uskotko ihmeisiin?",
+    "sijalle": 50,
+    "a": [
+     "uskotko ihmeisiin"
+    ],
+    "t": []
+   },
+   {
+    "n": "Uskon vielä joulupukkiin",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Satuja voi uskoa, joo",
+    "sijalle": 120,
+    "t": []
+   }
+  ],
+  "s8-biisi-ovi": [
+   {
+    "n": "Hauva ikkunassa",
+    "sijalle": 4,
+    "t": []
+   },
+   {
+    "n": "Pukki ovella kolkuttaa",
+    "sijalle": 12,
+    "t": []
+   },
+   {
+    "n": "Heilani kammarin ikkunan alla",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Joulu ikkunan takana",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Close Every Door",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Miksi Tom Tom on ovela?",
+    "sijalle": 200,
+    "t": []
+   }
+  ],
+  "s8-biisi-odottaa": [
+   {
+    "n": "Joulun odotuksessa",
+    "sijalle": 6,
+    "t": []
+   },
+   {
+    "n": "Odotan jouluvierasta",
+    "sijalle": 5,
+    "t": []
+   },
+   {
+    "n": "Vuoden vaan saan joulua odottaa",
+    "sijalle": 11,
+    "t": []
+   },
+   {
+    "n": "Waitin' on a Sunny Day",
+    "sijalle": 25,
+    "t": []
+   },
+   {
+    "n": "Odotetaan aikaa",
+    "sijalle": 70,
+    "t": []
+   },
+   {
+    "n": "Waiting on a Miracle",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Pieni odottaa",
+    "sijalle": 90,
+    "t": []
+   }
+  ],
+  "s8-biisi-muistaa": [
+   {
+    "n": "Kun muistelen",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Muistoja Pohjolasta",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Muistuta mua",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Muistijäljet",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Isä älä muistele pahalla",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Muistikuvat",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Vanha merimies muistelee",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Elämää muistellen",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Muistatko muinoin",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Kaartin muistoja",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Forget You",
+    "sijalle": 40,
+    "a": [
+     "fuck you"
+    ],
+    "t": []
+   }
+  ],
+  "s8-biisi-nukkua": [
+   {
+    "n": "Pieni nukkumatti",
+    "sijalle": 12,
+    "t": []
+   },
+   {
+    "n": "Sydän ei nuku",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Nuku lapsi",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Unessa tapahtuu kummia",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Mökit nukkuu",
+    "sijalle": 120,
+    "t": []
+   }
+  ],
+  "s8-biisi-puhua": [
+   {
+    "n": "Kerro satu",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Hyvää, hyvää iltaa sanon sulle kulta",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Never Say Never Again",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Miks' ei kukaan kerro",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Mitä kissa sanoo?",
+    "sijalle": 90,
+    "t": []
+   }
+  ],
+  "s8-biisi-katsoa": [
+   {
+    "n": "Kaikki mitä näen",
+    "sijalle": 70,
+    "t": []
+   },
+   {
+    "n": "Katselin taivaan tähtiä",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Pian nähdään",
+    "sijalle": 110,
+    "t": []
+   }
+  ],
+  "s8-biisi-feel": [
+   {
+    "n": "Dr. Feelgood",
+    "sijalle": 40,
+    "t": []
+   },
+   {
+    "n": "Feelin' So Good",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Feelin' Alright",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "The 59th Street Bridge Song (Feelin' Groovy)",
+    "sijalle": 50,
+    "a": [
+     "feelin groovy"
+    ],
+    "t": []
+   },
+   {
+    "n": "Feelin' Way Too Damn Good",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Feelin' Myself",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Feelin' On Yo Booty",
+    "sijalle": 200,
+    "t": []
+   },
+   {
+    "n": "Feelin'",
+    "sijalle": 120,
+    "t": []
+   }
+  ],
+  "s8-biisi-stop": [
+   {
+    "n": "Unstoppable",
+    "sijalle": 19,
+    "t": []
+   },
+   {
+    "n": "Ain't No Stoppin' Us Now",
+    "sijalle": 21,
+    "t": []
+   },
+   {
+    "n": "Ain't No Stopping",
+    "sijalle": 200,
+    "t": []
+   },
+   {
+    "n": "En pysty lopettaa",
+    "sijalle": 25,
+    "t": []
+   },
+   {
+    "n": "Et kai aio lopettaa?",
+    "sijalle": 80,
+    "t": []
+   }
+  ],
+  "s8-biisi-paras": [
+   {
+    "n": "Paras lahja",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Paras paikka",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Paras päivä ikinä",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Best That You Can Do",
+    "sijalle": 60,
+    "a": [
+     "arthur's theme"
+    ],
+    "t": []
+   }
+  ],
+  "s8-biisi-radio": [
+   {
+    "n": "Radiounelmii",
+    "sijalle": 32,
+    "t": []
+   },
+   {
+    "n": "Radio Avalon",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Radiolaulu",
+    "sijalle": 18,
+    "t": []
+   },
+   {
+    "n": "Crazy Frog Video",
+    "sijalle": 200,
+    "t": []
+   }
+  ],
+  "s8-biisi-liike": [
+   {
+    "n": "Hei tonttu-ukot hyppikää",
+    "sijalle": 4,
+    "a": [
+     "hei tonttu ukot"
+    ],
+    "t": []
+   },
+   {
+    "n": "Keep On Movin'",
+    "sijalle": 33,
+    "a": [
+     "keep on moving"
+    ],
+    "t": []
+   },
+   {
+    "n": "The Man Who Can't Be Moved",
+    "sijalle": 20,
+    "t": []
+   },
+   {
+    "n": "Movin' Out (Anthony's Song)",
+    "sijalle": 60,
+    "a": [
+     "movin out"
+    ],
+    "t": []
+   },
+   {
+    "n": "Movin' On",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Jump in the Line (Shake, Senora)",
+    "sijalle": 50,
+    "a": [
+     "jump in the line"
+    ],
+    "t": []
+   },
+   {
+    "n": "Summer Moved On",
+    "sijalle": 20,
+    "t": []
+   },
+   {
+    "n": "Milkshake",
+    "sijalle": 25,
+    "t": []
+   }
+  ],
+  "s8-biisi-jos": [
+   {
+    "n": "Voi jos tonttu näki",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Jos joulu tuo rintaan rauhan",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Kyllä vituttaa jos ei kiinnosta",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Jos sulla lysti on",
+    "sijalle": 25,
+    "t": []
+   }
+  ],
+  "s8-biisi-kun": [
+   {
+    "n": "Kun on oikeen hulivililuonto",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Aamulla varhain, kun aurinko nousi",
+    "sijalle": 17,
+    "a": [
+     "aamulla varhain"
+    ],
+    "t": []
+   },
+   {
+    "n": "Näinpäs minä kun joulupukki suukon sai",
+    "sijalle": 23,
+    "a": [
+     "näin kun joulupukki suukon sai"
+    ],
+    "t": []
+   },
+   {
+    "n": "Kun joulu valkeneepi",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Niin paljon kun me teihin luotettiin",
+    "sijalle": 22,
+    "t": []
+   },
+   {
+    "n": "Kun olet mennyt pois",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Quando Quando Quando",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Kun suureksi kasvan",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Kun nuoruus katoaa",
+    "sijalle": 100,
+    "t": []
+   },
+   {
+    "n": "Kun mun kultani tulisi",
+    "sijalle": 30,
+    "t": []
+   }
+  ],
+  "s8-biisi-ulk-f": [
+   {
+    "n": "The Final Countdown",
+    "sijalle": 4,
+    "t": []
+   },
+   {
+    "n": "The First Noel",
+    "sijalle": 150,
+    "t": []
+   },
+   {
+    "n": "First Cut Is the Deepest",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "The Fate of Ophelia",
+    "sijalle": 50,
+    "t": []
+   }
+  ],
+  "s8-biisi-ulk-n": [
+   {
+    "n": "The Number of the Beast",
+    "sijalle": 11,
+    "t": []
+   },
+   {
+    "n": "The Next Episode",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "The Night They Drove Old Dixie Down",
+    "sijalle": 120,
+    "t": []
+   }
+  ],
+  "s8-biisi-ulk-r": [
+   {
+    "n": "The Real Slim Shady",
+    "sijalle": 25,
+    "t": []
+   }
+  ],
+  "s8-biisi-ulk-w": [
+   {
+    "n": "The Winner Takes It All",
+    "sijalle": 20,
+    "t": []
+   },
+   {
+    "n": "The Way You Make Me Feel",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "The Way You Look Tonight",
+    "sijalle": 90,
+    "t": []
+   }
+  ],
+  "s8-biisi-fi-r": [
+   {
+    "n": "Rati riti ralla",
+    "sijalle": 20,
+    "t": []
+   },
+   {
+    "n": "Ram sam sam",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Rakkaus on ikuista",
+    "sijalle": 70,
+    "t": []
+   },
+   {
+    "n": "Rup, rup, rullaa",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Reippahasti käypi askelet",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "Ryyppää vaan",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Rytmit rikkoutuu",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Raparperin alla",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Rakkaudenkipee",
+    "sijalle": 120,
+    "t": []
+   }
+  ],
+  "s8-biisi-fi-n": [
+   {
+    "n": "Nuku nuku nurmilintu",
+    "sijalle": 4,
+    "t": []
+   },
+   {
+    "n": "Nyt juodaan",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Nyt ryypätään",
+    "sijalle": 70,
+    "t": []
+   },
+   {
+    "n": "Njet Molotoff",
+    "sijalle": 60,
+    "t": []
+   },
+   {
+    "n": "Nallereggae huumaa",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Nirunarukengät",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Näin on käynyt",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Nuku lapsi",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Neito kaunis kultalintu",
+    "sijalle": 80,
+    "t": []
+   },
+   {
+    "n": "Nikunakua",
+    "sijalle": 150,
+    "t": []
+   }
+  ],
+  "s8-biisi-ulk-g": [
+   {
+    "n": "The Good, the Bad and the Ugly",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "The Greatest Show",
+    "sijalle": 60,
+    "t": []
+   }
+  ],
+  "s8-biisi-ulk-b": [
+   {
+    "n": "The Bare Necessities",
+    "sijalle": 90,
+    "t": []
+   }
+  ],
+  "s8-biisi-fi-i": [
+   {
+    "n": "Insinöörin häävalssi",
+    "sijalle": 120,
+    "a": [
+     "insinöörin häävalissi"
+    ],
+    "t": []
+   },
+   {
+    "n": "Ison härän polska",
+    "sijalle": 130,
+    "t": []
+   },
+   {
+    "n": "Isontalon Antti ja Rannanjärvi",
+    "sijalle": 30,
+    "t": []
+   },
+   {
+    "n": "Ikävä on olla kartanolla",
+    "sijalle": 130,
+    "t": []
+   },
+   {
+    "n": "Ilta Kannaksella",
+    "sijalle": 90,
+    "t": []
+   },
+   {
+    "n": "Intiaanien laulu",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Iloinen ampiainen ja vanha rokkari",
+    "sijalle": 130,
+    "t": []
+   },
+   {
+    "n": "Iloinen tikka",
+    "sijalle": 130,
+    "t": []
+   },
+   {
+    "n": "Istun rannan kivellä",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Iltakaste",
+    "sijalle": 110,
+    "t": []
+   },
+   {
+    "n": "Inke tinke minki",
+    "sijalle": 120,
+    "t": []
+   },
+   {
+    "n": "Illan taivas tummenee",
+    "sijalle": 130,
+    "t": []
+   },
+   {
+    "n": "Istun järven rannalla",
+    "sijalle": 130,
+    "t": []
+   }
+  ],
+  "s8-biisi-alku-my": [
+   {
+    "n": "My Darling Clementine",
+    "sijalle": 50,
+    "t": []
+   },
+   {
+    "n": "My Favourite Time of Year",
+    "sijalle": 80,
+    "t": []
+   }
+  ],
+  "s8-biisi-alku-we": [
+   {
+    "n": "We Know the Way",
+    "sijalle": 50,
+    "t": []
+   }
+  ],
+  "s8-biisi-alku-ma": [
+   {
+    "n": "Minä soitan sinulle illalla",
+    "sijalle": 60,
+    "t": []
+   }
+  ]
+ },
+ "alias": {
+  "s8-biisi-nyt": {
+   "In the Army Now": [
+    "you're in the army now"
+   ]
+  },
+  "s8-biisi-auto": {
+   "Be Quiet and Drive": [
+    "be quiet and drive far away"
+   ]
+  },
+  "s8-biisi-yksi": {
+   "One Day": [
+    "reckoning song"
+   ]
+  },
+  "s8-biisi-kuin": {
+   "We Like to Party! (The Vengabus)": [
+    "we like to party"
+   ]
+  },
+  "s8-biisi-yhdessa": {
+   "We Like to Party": [
+    "the vengabus",
+    "vengabus"
+   ],
+   "We Can't Be Friends (Wait for Your Love)": [
+    "we cant be friends"
+   ],
+   "We Don't Need Another Hero (Thunderdome)": [
+    "we dont need another hero"
+   ],
+   "The Things We Do for Love": [
+    "things we do for love"
+   ]
+  },
+  "s8-biisi-ylla": {
+   "(Just Like) Starting Over": [
+    "starting over"
+   ]
+  },
+  "s8-biisi-loppu": {
+   "(Just Like) Starting Over": [
+    "starting over"
+   ]
+  },
+  "s8-biisi-voima": {
+   "The Power of Love": [
+    "power of love"
+   ]
+  },
+  "s8-biisi-tama": {
+   "Crank That (Soulja Boy)": [
+    "crank that"
+   ]
+  },
+  "s8-biisi-ota-anna": {
+   "Gimme! Gimme! Gimme! (A Man After Midnight)": [
+    "gimme gimme gimme"
+   ],
+   "The Winner Takes It All": [
+    "winner takes it all"
+   ]
+  },
+  "s8-biisi-menna": {
+   "Kun lähdet armeijaan": [
+    "youre in the army now",
+    "in the army now"
+   ]
+  },
+  "s8-biisi-sweet": {
+   "Sweet Dreams (Are Made of This)": [
+    "sweet dreams"
+   ]
+  },
+  "s8-biisi-takaisin": {
+   "Back to Life": [
+    "back to life however do you want me"
+   ]
+  },
+  "s8-biisi-rikki": {
+   "Break On Through (To the Other Side)": [
+    "break on through"
+   ]
+  },
+  "s8-biisi-nukkua": {
+   "The Lion Sleeps Tonight": [
+    "lion sleeps tonight"
+   ]
+  },
+  "s8-biisi-kun": {
+   "Kun lähdet armeijaan": [
+    "youre in the army now"
+   ]
+  },
+  "s8-biisi-alku-my": {
+   "My Songs Know What You Did in the Dark (Light Em Up)": [
+    "my songs know what you did in the dark",
+    "light em up"
+   ]
+  },
+  "s8-biisi-alku-we": {
+   "We Like to Party! (The Vengabus)": [
+    "we like to party"
+   ],
+   "We Can't Be Friends (Wait for Your Love)": [
+    "we cant be friends"
+   ]
+  },
+  "s8-biisi-ulk-w": {
+   "We Like To Party! (The Vengabus)": [
+    "we like to party"
+   ]
+  },
+  "s8-biisi-ulk-g": {
+   "Garota de Ipanema": [
+    "girl from ipanema"
+   ]
+  },
+  "s8-biisi-ulk-d": {
+   "Dr. Beat": [
+    "doctor beat"
+   ]
+  },
+  "s8-biisi-ulk-i": {
+   "I Ran (So Far Away)": [
+    "i ran"
+   ],
+   "Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini": [
+    "itsy bitsy bikini",
+    "itsy bitsy teenie weenie yellow polka dot bikini"
+   ]
+  },
+  "s8-biisi-ulk-f": {
+   "Fuck You": [
+    "forget you"
+   ]
+  }
+ },
+ "pois": {
+  "s8-biisi-liike": [
+   "Jumppalaulu",
+   "Jump in the Line",
+   "Shakespeare",
+   "Shakespeare's Sister"
+  ],
+  "s8-biisi-taalla": [
+   "Right Here, Right Now (My Heart Belongs to You)",
+   "Here She Comes Now / Venus in Furs"
+  ],
+  "s8-biisi-nyt": [
+   "Here She Comes Now / Venus in Furs",
+   "Hey Now (Girls Just Want to Have Fun)"
+  ],
+  "s8-biisi-auto": [
+   "Be Quiet and Drive (Far Away)"
+  ],
+  "s8-biisi-yksi": [
+   "One Day / Reckoning Song",
+   "One Way or Another (Teenage Kicks)"
+  ],
+  "s8-biisi-mita": [
+   "What Kind of Fool (Heard All That Before)"
+  ],
+  "s8-biisi-kuin": [
+   "Kuin Tuhka Tuuleen (Don't Pull Your Love)",
+   "We Like to Party"
+  ],
+  "s8-biisi-yhdessa": [
+   "We Like to Party! (The Vengabus)",
+   "We Can't Be Friends",
+   "We Don't Need Another Hero",
+   "Things We Do For Love"
+  ],
+  "s8-biisi-ylla": [
+   "Starting Over"
+  ],
+  "s8-biisi-loppu": [
+   "Starting Over",
+   "Yes Sir, Alkaa Polttaa (Yes Sir, I Can Boogie)",
+   "If the World Was Ending (In Support of Doctors Without Borders)"
+  ],
+  "s8-biisi-voima": [
+   "(You Got) The Power of Love",
+   "Power of Love",
+   "The Power / Kanashiki Heaven",
+   "Strong (One Direction song)",
+   "Power and the Glory",
+   "Oon Voimissain - I Will Survive -",
+   "Hautalan Heikki",
+   "Aa, aa Heikki"
+  ],
+  "s8-biisi-herra": [
+   "Mr. Bojangles / I Will Talk and Hollywood Will Listen"
+  ],
+  "s8-biisi-ihmiset": [
+   "Beautiful People (David Guetta and Sia song)"
+  ],
+  "s8-biisi-tama": [
+   "Crank That"
+  ],
+  "s8-biisi-ihana": [
+   "Lovely (Yumemiru Lovely Boy)",
+   "Ihana aamu - Top of the Bill",
+   "Pretty Please (Love Me)",
+   "Ihanaa Elämää (Raising My Family)"
+  ],
+  "s8-biisi-kuva": [
+   "Photograph (Def Leppard x Armand Van Helden)",
+   "Picture Of You (X+W)",
+   "Mirror Mirror (Look Into My Eyes)",
+   "Haavekuva (Portrait of my love)",
+   "Pictures of Lily / Doctor, Doctor",
+   "Take a Picture / Poppin' Shakin'"
+  ],
+  "s8-biisi-koira-kissa": [
+   "Hound Dog / Don't Be Cruel",
+   "Hound Dog / Night Mare",
+   "Musta kissa (Mean Eyed Cat)",
+   "Dog Eat Dog / Carry Me Home",
+   "Kuuma kissa - Hallelujah I Love Her So",
+   "Cat Food / Groon",
+   "Liisan Koira (Walkin' the Dog)",
+   "An Cat Dubh / Into the Heart"
+  ],
+  "s8-biisi-lintu": [
+   "Lintu ja lapsi - L'oiseau et l'enfant",
+   "Muuttolinnut (Migratory birds)",
+   "Pieni lintu - The Little Bird",
+   "Pieni Lintu (This Little Bird)",
+   "Linnunrata (Wintergatan)",
+   "Feed the Birds (Tuppence a Bag)"
+  ],
+  "s8-biisi-ruusu": [
+   "Life Is a Flower / No Good Lover",
+   "Fading Like a Flower (Every Time You Leave)",
+   "Kaksi ruusua - Cerisier rose et pommier blanc",
+   "Kaksi ruusua (Cerisier et pommier blanc)",
+   "Kukka hiuksissaan - San Francisco",
+   "Tuoksuvat Tuomien Valkoiset Kukkaset (Valkoakaasiat)"
+  ],
+  "s8-biisi-kuningas": [
+   "Kuningaskobra - Snake Charmer",
+   "Caribbean Queen (No More Love on the Run)",
+   "King of Kings (Triple H)",
+   "Drama Queen (That Girl)",
+   "Tien kuningas (King of the Road)"
+  ],
+  "s8-biisi-ota-anna": [
+   "Gimme, Gimme, Gimme",
+   "Winner Takes It All",
+   "Give Me Love (Give Me Peace on Earth)",
+   "Take Me Home (4 Christmas)",
+   "Sulle silmäni annan - Ti regalo gli occhi miei",
+   "Anna, kulta anna - Hands Up"
+  ],
+  "s8-biisi-menna": [
+   "Show Must Go On",
+   "Kun lähdet armeijaan - You're In The Army Now",
+   "Älä mee - Without You",
+   "Love Don't Let Me Go (Walking Away)"
+  ],
+  "s8-biisi-sweet": [
+   "Sweet Dreams",
+   "Candy / Molly's Lips",
+   "Candy (Drippin' Like Water)",
+   "Candy (XXV)",
+   "Sugar (Gimme Some)",
+   "The Sweetest Girl"
+  ],
+  "s8-biisi-takaisin": [
+   "Back to You (Louis Tomlinson song)",
+   "Back to Life (However Do You Want Me)",
+   "Soitin vain kun taas sua kaipaan - I Just Called To Say I Love You"
+  ],
+  "s8-biisi-rikki": [
+   "The Boulevard of Broken Dreams",
+   "Särkyvää (Fragile)",
+   "Särkyvää (Duetto)",
+   "Heartbreaker / C'monova",
+   "Break On Through"
+  ],
+  "s8-biisi-usko-toivo": [
+   "Minä toivon (Alegria)",
+   "Toivotaan, toivotaan - Che sara",
+   "I Hope (Rebecca Ferguson song)",
+   "Särkyneen toiveen katu - the Boulevard of Broken Dreams",
+   "Toivon varikko (Prologi)",
+   "I Believe (When I Fall in Love It Will Be Forever)"
+  ],
+  "s8-biisi-ovi": [
+   "Open the Door (Song for Judy)",
+   "Ikkunaprinssi - Glendora",
+   "A Wolf at the Door",
+   "Boy Next Door",
+   "The Man by the Window (No Vocal Refix)"
+  ],
+  "s8-biisi-odottaa": [
+   "Odotus - Can't You See What You're Doing To Me",
+   "Silmäsi odottavat minua - Spanish Eyes",
+   "Heaven Can Wait (We the Kings)",
+   "Time Won't Wait (For Me)",
+   "Mä Odotan (Jag Väntar Vid Min Mila)",
+   "Kerttu odottaa kaukana - Karin Waits for Me",
+   "Waiting Game"
+  ],
+  "s8-biisi-muistaa": [
+   "Muisto vain jää (Only a Fool Breaks His Own Heart)",
+   "Remember Me (Prima Iubire)",
+   "Muisto - Memory",
+   "Johnny, mua muistathan - Johnny, Remember Me",
+   "Muistot vain jää - Best Of Both Worlds",
+   "Muista Hyviä Aikoja (Muistathan Hyvät Ajat)",
+   "Mä en Haluu Enää Muistaa (I Don't Wanna Talk About It)",
+   "Sä muistatko metsätien (Minns du skogvägen)"
+  ],
+  "s8-biisi-nukkua": [
+   "Lion Sleeps Tonight",
+   "Tahdon kotiin nukkumaan - Lovin' You",
+   "Alles Gute kommt von unten"
+  ],
+  "s8-biisi-katsoa": [
+   "Katson Sineen Taivaan (Katson Blondin Poveen)",
+   "(He's Got) The Look",
+   "Look at Me (John Lennon)",
+   "First Time Ever I Saw Your Face"
+  ],
+  "s8-biisi-feel": [
+   "I Feel Love (Every Million Miles)",
+   "Taste the Feeling (Avicii vs. Conrad Sewell)",
+   "Feel the love / Merry-go-round"
+  ],
+  "s8-biisi-stop": [
+   "Don't Stop Me Now (...Revisited)",
+   "Stay With Me (Part 2)",
+   "Soitto seis - Stop The Music",
+   "Seis - Nimeen Rakkauden (Stop! In the Name of Love)",
+   "Antes de las Seis"
+  ],
+  "s8-biisi-paras": [
+   "Paras osa",
+   "Paras Päivä (Perfect Day)",
+   "Maailman paras levy - Who put the bomp",
+   "The Best of My Love",
+   "Best of Both Worlds",
+   "The Best of Me",
+   "A Better Love",
+   "Better Life",
+   "Better Off (Alone, Pt. III)"
+  ],
+  "s8-biisi-radio": [
+   "Video Games / Blue Jeans",
+   "This is Radio Clash (Different Lyrics)",
+   "MTV / DNA",
+   "By Radio (Do I Have to Say?)",
+   "Kuin Kielletyssä Videossa (Door de Bocht)",
+   "Shit On The Radio (Remember The Days)"
+  ],
+  "s8-biisi-jos": [
+   "Valehtelisin Jos Väittäisin (TV-ohjelmasta SuomiLOVE)",
+   "If... / Rainy Night",
+   "If I Had a Hammer (Hammer Song)",
+   "If You Were a Woman",
+   "If the World Was Ending (In Support of Doctors Without Borders)",
+   "Catch Me If You Can (Girls' Generation song)",
+   "If I Lose Myself (Alesso vs OneRepublic)"
+  ],
+  "s8-biisi-kun": [
+   "Kun joulu on (Kun maass' on hanki)",
+   "Kun kuuntelen tomppaa (Kuuntelen paulaa)",
+   "Kun lähdet armeijaan - You're In The Army Now",
+   "Kun minuun kosketat - Sometimes When We Touch",
+   "Soitin vain kun taas sua kaipaan - I Just Called To Say I Love You",
+   "Niin käy kun rakastuu - My Lonely Room",
+   "Kun sä vierelläin sateessa oot - Laughter in the Rain",
+   "Kun kuu jo nousee (The Moon Was Yellow and the Night Was Young)"
+  ],
+  "s8-biisi-alku-my": [
+   "My Songs Know What You Did in the Dark",
+   "My Turn (Martina Bárta song)",
+   "My My/Hey Hey (Out of the Blue)"
+  ],
+  "s8-biisi-alku-we": [
+   "We Like to Party",
+   "We Don't Need Another Hero (Thunderdome)",
+   "We Can't Be Friends",
+   "We Love You / Dandelion"
+  ],
+  "s8-biisi-alku-ei-en": [
+   "Ei Se Kuulu Muille (Alaway and Ever)",
+   "Ei v***u mä rakastuin taas"
+  ],
+  "s8-biisi-alku-ma": [
+   "Minä toivon (Alegria)",
+   "Minä (sunnuntailapsi)",
+   "Mä Elän Vieläkin (The Highwayman)"
+  ],
+  "s8-biisi-ulk-c": [
+   "Chasing Pavements / That's It, I Quit, I'm Moving On",
+   "Cold Shoulder / Now And Then"
+  ],
+  "s8-biisi-ulk-g": [
+   "Ghostbusters (I'm Not Afraid)"
+  ],
+  "s8-biisi-ulk-n": [
+   "November Rain / Sweet Child o' Mine"
+  ],
+  "s8-biisi-ulk-r": [
+   "Right Now (Taste the Victory)"
+  ],
+  "s8-biisi-ulk-w": [
+   "Wannabe / Bumper to Bumper",
+   "We Like to Party"
+  ],
+  "s8-biisi-fi-n": [
+   "Naurava kulkuri - Gambler's Guitar"
+  ],
+  "s8-biisi-puhua": [
+   "Kertoimia vastaan"
+  ]
+ }
+}

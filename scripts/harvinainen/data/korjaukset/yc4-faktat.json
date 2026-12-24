@@ -1,0 +1,6651 @@
+{
+ "lisaa": {
+  "maat-artistit": [
+   {
+    "n": "Will.i.am",
+    "sijalle": 492,
+    "t": [
+     "mies",
+     "Q30",
+     "ulk",
+     "v-1990"
+    ]
+   }
+  ],
+  "yhtye-kaikki": [
+   {
+    "n": "Pantera",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "The Smashing Pumpkins",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Die Toten Hosen",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Culture Club",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "The Black Crowes",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Bachman-Turner Overdrive",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "The Righteous Brothers",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Canned Heat",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Rush",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Sex Pistols",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Entombed",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "The Animals",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Gang of Four",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Twisted Sister",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Creed",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Mudvayne",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Supergrass",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "E Street Band",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Dead Kennedys",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Bikini Kill",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Sham 69",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Soft Machine",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "D12",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Dead Can Dance",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Loituma",
+    "t": [
+     "lopettanut"
+    ]
+   }
+  ],
+  "yhtye-suomi": [
+   {
+    "n": "...And Oceans",
+    "t": [
+     "per-1990"
+    ]
+   },
+   {
+    "n": "Loituma",
+    "t": [
+     "lopettanut"
+    ]
+   }
+  ],
+  "tapahtumat-grammy-artistit": [
+   {
+    "n": "Joss Stone",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Diana Krall",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Tame Impala",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Miriam Makeba",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Huey Lewis & The News",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "J. Cole",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "21 Savage",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Tim McGraw",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Ne-Yo",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Plácido Domingo",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "José Carreras",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Elvis Costello",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Gloria Gaynor",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Maren Morris",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Dave Matthews Band",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Erykah Badu",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Imogen Heap",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "DJ Khaled",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Macy Gray",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "John Mellencamp",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Corinne Bailey Rae",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "James Ingram",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Svjatoslav Richter",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Maxwell",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Ashanti",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Emmylou Harris",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Barry Manilow",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Wet Leg",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Peter Frampton",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "James Blake",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Michel Legrand",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Daniel Caesar",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Steve Lacy",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Shaboozey",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Jelly Roll",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Wings",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "The Commodores",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Peter, Paul and Mary",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Don Henley",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Amy Grant",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Anita Baker",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Brad Paisley",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Gnarls Barkley",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "André 3000",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "D’Angelo",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Sananda Maitreya",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Bill Withers",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Fiona Apple",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Alabama Shakes",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Cee Lo Green",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Petula Clark",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Helen Reddy",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Kaytranada",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Vince Gill",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Tanya Tucker",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Clipse",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Kirk Franklin",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "De La Soul",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Trisha Yearwood",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Mary Chapin Carpenter",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Chuck Mangione",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Roddy Ricch",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Baby Keem",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Peabo Bryson",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Indigo Girls",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Aaron Neville",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Joe South",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Boz Scaggs",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Ray Conniff",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Donald Fagen",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Warren Zevon",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Tori Kelly",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Lynn Anderson",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Lontoon sinfoniaorkesteri",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Nate Ruess",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Susan Tedeschi",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Erich Leinsdorf",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Ella Mai",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Jill Scott",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Michelle Branch",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Jefferson Airplane",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Eddy Arnold",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Sheila E.",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Robin Thicke",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Ledisi",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Coco Jones",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Miguel",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Jazmine Sullivan",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Sturgill Simpson",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Gretchen Wilson",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Eumir Deodato",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Prince and the Revolution",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "India Arie",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "B. J. Thomas",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Grover Washington Jr.",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "The Brothers Johnson",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Los Lonely Boys",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Sugarland",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Little Big Town",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "All-4-One",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Regina Belle",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Ray Stevens",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Ramsey Lewis",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Al Hirt",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Jeannie C. Riley",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Jimmy Dean",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Jennifer Holliday",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Vikki Carr",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Take 6",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Tony Rich",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Digable Planets",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Molly Tuttle",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "The New Christy Minstrels",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "The Kentucky Headhunters",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Allan Sherman",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Johnny Green",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Ernest Gold",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Tiësto",
+    "sijalle": 150,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ],
+    "a": [
+     "DJ Tiësto"
+    ]
+   },
+   {
+    "n": "Bono",
+    "sijalle": 68,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "The Edge",
+    "sijalle": 315,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Dave Grohl",
+    "sijalle": 300,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Stevie Nicks",
+    "sijalle": 252,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Billie Joe Armstrong",
+    "sijalle": 266,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Jimmy Page",
+    "sijalle": 185,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Dave Mustaine",
+    "sijalle": 294,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Jon Bon Jovi",
+    "sijalle": 165,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Lou Reed",
+    "sijalle": 400,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Anthony Kiedis",
+    "sijalle": 275,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Frankie Valli",
+    "sijalle": 350,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "John McLaughlin",
+    "sijalle": 355,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Will.i.am",
+    "sijalle": 172,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Afrojack",
+    "sijalle": 189,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Montserrat Caballé",
+    "sijalle": 141,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Nina Simone",
+    "sijalle": 185,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Yes",
+    "sijalle": 269,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Solange Knowles",
+    "sijalle": 287,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ],
+    "a": [
+     "Solange"
+    ]
+   },
+   {
+    "n": "Keith Urban",
+    "sijalle": 297,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Clannad",
+    "sijalle": 304,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "LCD Soundsystem",
+    "sijalle": 360,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "John Fogerty",
+    "sijalle": 348,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Kehlani",
+    "sijalle": 262,
+    "t": [
+     "voittaja",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Thelma Houston",
+    "sijalle": 304,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "The Trammps",
+    "sijalle": 323,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ],
+    "a": [
+     "Trammps"
+    ]
+   },
+   {
+    "n": "Mike Shinoda",
+    "sijalle": 311,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Amy Lee",
+    "sijalle": 309,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Van Morrison",
+    "sijalle": 247,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Tom Waits",
+    "sijalle": 264,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Justice",
+    "sijalle": 255,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Steve Vai",
+    "sijalle": 500,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Kenny G",
+    "sijalle": 412,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Serj Tankian",
+    "sijalle": 313,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Burna Boy",
+    "sijalle": 521,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Lzzy Hale",
+    "sijalle": 650,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Stevie Ray Vaughan",
+    "sijalle": 600,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Steve Earle",
+    "sijalle": 573,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Jan Hammer",
+    "sijalle": 644,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Lalo Schifrin",
+    "sijalle": 798,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Simon Rattle",
+    "sijalle": 543,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Martha Argerich",
+    "sijalle": 750,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Daniel Barenboim",
+    "sijalle": 800,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Claudio Abbado",
+    "sijalle": 850,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Lorin Maazel",
+    "sijalle": 900,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Jevgeni Kisin",
+    "sijalle": 1000,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ],
+    "a": [
+     "Evgeny Kissin",
+     "Jevgeni Kissin"
+    ]
+   },
+   {
+    "n": "Tobias Forge",
+    "sijalle": 600,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ],
+    "a": [
+     "Papa Emeritus"
+    ]
+   },
+   {
+    "n": "Chucho Valdés",
+    "sijalle": 941,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Charley Pride",
+    "sijalle": 900,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Marty Robbins",
+    "sijalle": 900,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "King Curtis",
+    "sijalle": 900,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Hiromi Uehara",
+    "sijalle": 900,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ],
+    "a": [
+     "Hiromi"
+    ]
+   },
+   {
+    "n": "Pierre Boulez",
+    "sijalle": 1000,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Merle Travis",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Michael Nesmith",
+    "sijalle": 656,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Maurice White",
+    "sijalle": 910,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Jerry Reed",
+    "sijalle": 900,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Gerry Mulligan",
+    "sijalle": 835,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Gary Burton",
+    "sijalle": 913,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Colin Davis",
+    "sijalle": 900,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Maxim Vengerov",
+    "sijalle": 1000,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Joyce DiDonato",
+    "sijalle": 1000,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Mirella Freni",
+    "sijalle": 950,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "John Adams",
+    "sijalle": 900,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Osvaldo Golijov",
+    "sijalle": 1046,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Thomas Adès",
+    "sijalle": 900,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Jay Rock",
+    "sijalle": 800,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Dweezil Zappa",
+    "sijalle": 900,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Bernard Herrmann",
+    "sijalle": 900,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Janet Baker",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Dawn Upshaw",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Roger Norrington",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Mitsuko Uchida",
+    "sijalle": 1000,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Teresa Stratas",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Bebo Valdés",
+    "sijalle": 1000,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Ildar Abdrazakov",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Yury Bashmet",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Maria Schneider",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "nainen",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "János Starker",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Kayhan Kalhor",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "mies",
+     "ihminen"
+    ]
+   },
+   {
+    "n": "Homer and Jethro",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Chanticleer",
+    "sijalle": 1050,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Annie Clark",
+    "t": [
+     "nainen"
+    ]
+   }
+  ],
+  "ihmiset-kuolleet": [
+   {
+    "n": "David Briggs",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Gianni Pettenati",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Lulu Roman",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Alice Tan Ridley",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Chris Jasper",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "D'wayne Wiggins",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Michael Hurley",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Linsey Alexander",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ole Neumann",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Richard Wernick",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "William Finn",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Geraint Jarman",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Susan Alcorn",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Ed Askew",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Claire van Kampen",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Joe Louis Walker",
+    "sijalle": 5750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Dave Bargeron",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Barry Goldberg",
+    "sijalle": 5500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Bill Fay",
+    "sijalle": 5750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Joey Molland",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Howard Riley",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Dave Jerden",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Robert John",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Elgar Howarth",
+    "sijalle": 5750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Stéphane Picq",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "John Nelson",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Herbert Henck",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jean-Michel Defaye",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Gabriel Yacoub",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "AnNa R.",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Gwen McCrae",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Song Dae Kwan",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jean-Marie Londeix",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Christfried Schmidt",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Lenny Welch",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Pierre-Antoine Mariétan",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Tommy Hunt",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Elliot Ingber",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Bob Harvey",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Herbert Léonard",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "John Weider",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "A.D.O.R.",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jimi Mbaye",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Bob Rivers",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Chad Morgan",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Johan Slager",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Gurdev Singh",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Fereydoon Shahbazyan",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Rubby Pérez",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Michel Arrignon",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Naima Samih",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Pratul Mukhopadhyay",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Tim Gorman",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "William Carter",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Young Scooter",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Cristina Buarque",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Saša Popović",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Naâman",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Issak Tavior",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Shushama Das",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Aviva Semadar",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Prabhakar Karekar",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Pasha Technique",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Sukri Bommagowda",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Wily Mignon",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Delcat Idengo",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Klaus Thunemann",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Tamas Vetö",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Raymond Guiot",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Charles Wadsworth",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Pierre Cogen",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Per Nørgård",
+    "sijalle": 2250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "David Cope",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jeannie Seely",
+    "sijalle": 5500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Patrick Walden",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Hal Galper",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Rebekah Del Rio",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Sherry Bryce",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Dave Cousins",
+    "sijalle": 5750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Helen Cornelius",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Joe Daley",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Dany Lademacher",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Celso Valli",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Laurent Kupferman",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Werenoi",
+    "sijalle": 5750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "wifiskeleton",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Nancy King",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ernst Mahle",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Stanisław Sojka",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Celso Garrido Lecca",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Bjørn Kjellemyr",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Choo Hoey",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Ingrid Figur",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Lillian Boutté",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Matthew Best",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Osvaldo Piro",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Arthur Hamilton",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "NoB",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jamshied Sharifi",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jesto",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Joe Hickerson",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Nelly Akopian-Tamarina",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Khadija Qalanjo",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Joachim Grubich",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Yuriy Parfenov",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Annette Bryn Parri",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Daddy Lumba",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Manuel de la Calva",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ingolf Gabold",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Patti Drew",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Pierre Audi",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Masao Akashi",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Verka Siderova",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Julian LeFay",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Arif Babayev",
+    "sijalle": 5500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Rustem Suleymanov",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Rüçhan Çamay",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "C. S. Radhadevi",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Mpok Alpa",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jack White",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Christoph von Dohnányi",
+    "sijalle": 2500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Rudi Spring",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Georgette Lemaire",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Archie Fisher",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Guy-Claude Burger",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Artie Kaplan",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Yury Chernavsky",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Armando Santiago",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Ida Gotkovsky",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "David Wilde",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Don Bryant",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Monic Cecconi-Botella",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Pablo Guerrero",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jonathan Powell",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Michael Conway Baker",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Raul Malo",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Joseph Byrd",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Muazzez Abacı",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Bobby Hart",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ray Lynch",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Gordon Goodwin",
+    "sijalle": 5750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Hayden Thompson",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jim McNeely",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Edward Reekers",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Hooshmand Aghili",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Pono",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Verena Keller",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Humane Sagar",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Cleto Escobedo III",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Dooz Kawa",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Carmen Moreno",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Poorstacy",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Maxon Margiela",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Andreas Martin",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Erik Marchand",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Yannig Baron",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Dieter Kaufmann",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Akiko Tsuruga",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Donna Jean Godchaux",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jean-Claude Éloy",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Judy Cheeks",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Marcie Free",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "De Aal",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Hanus G. Johansen",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Gérard Badini",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Roland Pidoux",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Csaba Szigeti",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ron Carroll",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ray Drummond",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Fosforito",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Mike Wofford",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Richard Grégoire",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Vasco Martins",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Shpat Kasapi",
+    "sijalle": 5750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Farida Parveen",
+    "sijalle": 5750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jean Guidoni",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Roberto Iniesta",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Robert Massard",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Anna Rusticano",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Christian",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Peppe Vessicchio",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "James Senese",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Sandro Giacobbe",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Young Bleed",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Irina Zolotova",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Bernhard Klee",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Anda-Louise Bogza",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ande Sri",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Chhannulal Mishra",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Dag Spantell",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Floria Márquez",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jorge Ilegal",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Thommy Price",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Lô Borges",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Niyazi Sayın",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Pam Hogg",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Richard Smallwood",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Patrick Dimon",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ramiz Guliyev",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jubilant Sykes",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ants Soots",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Augie Meyers",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "H. Robert Reynolds",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Mike Westbrook",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Ben Bartlett",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Mike Vernon",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Richie Beirach",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Beverley Martyn",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Lena Maria Gårdenäs",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Bryan Loren",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Don Schlitz",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Chuck Negron",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ken Peplowski",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Oleg Maisenberg",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Tommy DeCarlo",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Wayne Perkins",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jerry Kennedy",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Charles Gross",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Gary Walker",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Gian Paolo Chiti",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Hamid Hiraad",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Michelangelo Zurletti",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Steve Houben",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Bernard Rands",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Ron Kenoly",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Sergei Stadler",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Gerhard Schmidt-Gaden",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Álvaro Peña-Rojas",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Éliane Radigue",
+    "sijalle": 4250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Carlos Ward",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Andrew Ranken",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Alex Ligertwood",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Shinya Yamada",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Abdelhadi Belkhayat",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ferenc Sebő",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Rolf Riehm",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Dan Wall",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Daniel Huck",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Günter Pichler",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Kazuhito Yamashita",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Kenny Morris",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Sándor Kallós",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Peter Gülke",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Stanton Davis",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jacques Michel",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "John Forté",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Billy Bass Nelson",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Rob Hirst",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Sylvia Kersenbaum",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Vladislav Chernushenko",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Barbara Carr",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Mónica Cosachov",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Paul Geremia",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "S. P. Venkatesh",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Yuan Wei-jen",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Wojciech Michniewski",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Yoichiro Yoshikawa",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Oskar Petr",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ebo Taylor",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Abhijit Majumdar",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Troels Trier",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Neela Bhagwat",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ingrid Schmithüsen",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Kiyoshi Kitagawa",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Rebecca Kilgore",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Elisabeth Waldo",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Dash Crofts",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Quemil Yambay",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Sajida Obaidl",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Luci4",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Cansever",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Semjon Skrepetski",
+    "sijalle": 5500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Pierre Cao",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jack Douglas",
+    "sijalle": 5750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Frank Michael",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Foster Sylvers",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Harold Wheeler",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Philip Aaberg",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Latimore",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Vicki Wickham",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Dave Greenslade",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Dennis Locorriere",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Frank Tusa",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Gene Bertoncini",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Gary Foster",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Harry van der Kamp",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Michel Merlet",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Plas Johnson",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Chen Gang",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Joanna Rawik",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Daniel Sivan",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Geraldine Bey",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Michael Aspinall",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Phyllis Kinney",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Pinky Winters",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Tay Keith",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Maureen Jones",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Lou Koller",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Thomas Fey",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Anny Schlemm",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Irene Aebi",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Alex Bueno",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Gunter Hampel",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jeanie Bryson",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Antonino Fogliani",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Brian Doerksen",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Pepe Habichuela",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Mike Browning",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Roger Bens",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Günter Lenz",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Frankie Miller",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jim Gilstrap",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Pedro Ignacio Calderón",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Peter Giger",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "René Urtreger",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Abdelmadjid Meskoud",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Terry Trotter",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Tülay Özer",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Walter Powers",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Abdelwahab Doukkali",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jamuna Rani",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "David Knights",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "El Cabrero",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Hossein Khajeh Amiri",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Bruno Campanella",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jill Gomez",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Tofig Bakikhanov",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Leonid Margolin",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Hany Shaker",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jimmy Hughes",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "James F. Sundah",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Gunnar Þórðarson",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Joel Cohen",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jorge Calandrelli",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Lalith J. Rao",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Nanda Malini",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ruby Andrews",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Walter Parazaider",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Ralf Weikert",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Pino Presti",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Pablo Colino",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "László Vidovszky",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Elena Langer",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Frans Geysen",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "La Monte Young",
+    "sijalle": 1500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "John Bröcheler",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Geoff Whitehorn",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Richard Sterban",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Lucian Piane",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Maurice Hasson",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Benito di Paula",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Alain Lombard",
+    "sijalle": 5500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Frits Celis",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Sway",
+    "sijalle": 6250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "John Anderson",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Tommy Mars",
+    "sijalle": 6500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Chad Gilbert",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Deen Castronovo",
+    "sijalle": 5750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Tragedy Khadafi",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Eddie Friel",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ben Saunders",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Sam Noto",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Arif Mirzayev",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Lidia Grychtołówna",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Paddy Keenan",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Thérèse Brenet",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Bill Clifton",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Craig Douglas",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Miriam Klein",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Kent Carter",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Konstantin Lifschitz",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Finn Coren",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Netinho",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ronnie Dove",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "William Sheller",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Wahid Saberi",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Clem Cattini",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "André Bon",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Hossein Omoumi",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "John Christ",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Charles Calello",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Dong Abay",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Alpay",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Barbara Jay",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Jose Chameleone",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Dilshad Khan",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Freddie Jackson",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Marisa Manchado",
+    "sijalle": 6750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Jeanne Pruett",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Johnny McEvoy",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Magni Wentzel",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Molly Meldrum",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Peggy King",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Sass Jordan",
+    "sijalle": 6000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Tony Butala",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Ralphe Armstrong",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Murad Adıgözəlzadə",
+    "sijalle": 7000,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Henry Franklin",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Edith Barr",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Claudette Soares",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Bäkir Bajachunow",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Rick Sollo",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Pat Senatore",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Bernice Ofei",
+    "sijalle": 7250,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Hậu Hoàng",
+    "sijalle": 7500,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "nainen",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "BloodHound Q50",
+    "sijalle": 7750,
+    "t": [
+     "kuollut",
+     "k-2020",
+     "ulk",
+     "mies",
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Esko Elstelä",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2000",
+     "mies"
+    ]
+   },
+   {
+    "n": "Mika Ervaskari",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2000",
+     "mies"
+    ]
+   },
+   {
+    "n": "Wava Stürmer",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "nainen"
+    ]
+   },
+   {
+    "n": "K. W. Blomqvist",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2000",
+     "mies"
+    ]
+   },
+   {
+    "n": "Asko Mänttäri",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Reija Silvonen",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Vesa Valkama",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jouko Tekoniemi",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Mårten Enqvist",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Hannu Suolanen",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Tuomo Häkkilä",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Esko Nieminen",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Seppo Lemponen",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Eerik Semlek",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Anna-Maija Raittila",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2010",
+     "nainen"
+    ]
+   },
+   {
+    "n": "T. T. Oksala",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2010",
+     "mies"
+    ]
+   },
+   {
+    "n": "Aki Vilkamaa",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2000",
+     "mies"
+    ]
+   },
+   {
+    "n": "Tuomas Lintulaakso",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2000",
+     "mies"
+    ]
+   },
+   {
+    "n": "Markus Malmgren",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Safwaan Halac",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Keith Hall",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   },
+   {
+    "n": "Ilkka Karumo",
+    "sijalle": 12326,
+    "t": [
+     "kuollut",
+     "suomi",
+     "k-2020",
+     "mies"
+    ]
+   }
+  ],
+  "ihmiset-idat": [
+   {
+    "n": "Risto Pulkkinen",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "mies"
+    ]
+   },
+   {
+    "n": "Arja Sipola",
+    "sijalle": 3422,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Jari Rissanen",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "mies"
+    ]
+   },
+   {
+    "n": "Pirkko Törnqvist-Paakkanen",
+    "sijalle": 3422,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Jaana Lappo",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Juha Karastie",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "mies"
+    ]
+   },
+   {
+    "n": "Inkeri Karvonen",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "yli80",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Kait Kenner",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "mies"
+    ]
+   },
+   {
+    "n": "Rainer Kuisma",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "yli80",
+     "mies"
+    ]
+   },
+   {
+    "n": "Esko Solasaari",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "yli80",
+     "mies"
+    ]
+   },
+   {
+    "n": "Pertti Lumirae",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "yli80",
+     "mies"
+    ]
+   },
+   {
+    "n": "Robert Österberg",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "yli80",
+     "mies"
+    ]
+   },
+   {
+    "n": "Alina Jefremoff",
+    "sijalle": 5133,
+    "t": [
+     "alle30",
+     "elossa",
+     "suomi",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Viivi Helisalo",
+    "sijalle": 5133,
+    "t": [
+     "alle30",
+     "elossa",
+     "suomi",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Helena Korhonen",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Antero Honkanen",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "yli80",
+     "mies"
+    ]
+   },
+   {
+    "n": "Pekka Ainali",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "mies"
+    ]
+   },
+   {
+    "n": "Ilmo Ranta",
+    "sijalle": 3422,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "mies"
+    ]
+   },
+   {
+    "n": "Cynthia Makris",
+    "sijalle": 3422,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Risto Hemmi",
+    "sijalle": 3422,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "mies"
+    ]
+   },
+   {
+    "n": "Margit Westerlund",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Mika Leppänen",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "mies"
+    ]
+   },
+   {
+    "n": "Rainer Holmgård",
+    "sijalle": 5133,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "yli80",
+     "mies"
+    ]
+   },
+   {
+    "n": "Juha Leinonen",
+    "sijalle": 3422,
+    "t": [
+     "yli70",
+     "elossa",
+     "suomi",
+     "mies"
+    ]
+   }
+  ]
+ },
+ "tagi_pois": {
+  "ihmiset-idat": {
+   "Jarno Salomaa": [
+    "alle30"
+   ],
+   "Ike Vil": [
+    "alle30"
+   ],
+   "Kirsti Alho": [
+    "alle30"
+   ],
+   "Annika Sjölund": [
+    "alle30"
+   ],
+   "Juha Hämäläinen": [
+    "alle30"
+   ],
+   "Apollo": [
+    "alle30"
+   ]
+  },
+  "yhtye-kaikki": {
+   "Slayer": [
+    "lopettanut"
+   ],
+   "Roxette": [
+    "lopettanut"
+   ],
+   "Pantera": [
+    "lopettanut"
+   ],
+   "The Smashing Pumpkins": [
+    "lopettanut"
+   ],
+   "Die Toten Hosen": [
+    "lopettanut"
+   ],
+   "Boney M.": [
+    "lopettanut"
+   ],
+   "Culture Club": [
+    "lopettanut"
+   ],
+   "The Black Crowes": [
+    "lopettanut"
+   ],
+   "Bachman-Turner Overdrive": [
+    "lopettanut"
+   ],
+   "The Righteous Brothers": [
+    "lopettanut"
+   ],
+   "Canned Heat": [
+    "lopettanut"
+   ],
+   "Rush": [
+    "lopettanut"
+   ],
+   "Sex Pistols": [
+    "lopettanut"
+   ],
+   "Entombed": [
+    "lopettanut"
+   ],
+   "The Animals": [
+    "lopettanut"
+   ],
+   "Gang of Four": [
+    "lopettanut"
+   ],
+   "Twisted Sister": [
+    "lopettanut"
+   ],
+   "Creed": [
+    "lopettanut"
+   ],
+   "Mudvayne": [
+    "lopettanut"
+   ],
+   "Supergrass": [
+    "lopettanut"
+   ],
+   "E Street Band": [
+    "lopettanut"
+   ],
+   "Dead Kennedys": [
+    "lopettanut"
+   ],
+   "Bikini Kill": [
+    "lopettanut"
+   ],
+   "Sham 69": [
+    "lopettanut"
+   ],
+   "Soft Machine": [
+    "lopettanut"
+   ],
+   "D12": [
+    "lopettanut"
+   ],
+   "Dead Can Dance": [
+    "lopettanut"
+   ],
+   "t.A.T.u.": [
+    "lopettanut"
+   ],
+   "Delain": [
+    "lopettanut"
+   ],
+   "Fall Out Boy": [
+    "lopettanut"
+   ],
+   "My Chemical Romance": [
+    "lopettanut"
+   ],
+   "Sugababes": [
+    "lopettanut"
+   ],
+   "LCD Soundsystem": [
+    "lopettanut"
+   ],
+   "A-Teens": [
+    "lopettanut"
+   ],
+   "Al Bano & Romina Power": [
+    "lopettanut"
+   ],
+   "The Ark": [
+    "lopettanut"
+   ],
+   "Toy-Box": [
+    "lopettanut"
+   ],
+   "O-Zone": [
+    "lopettanut"
+   ],
+   "Kara": [
+    "lopettanut"
+   ],
+   "Girls Aloud": [
+    "lopettanut"
+   ],
+   "Burzum": [
+    "lopettanut"
+   ],
+   "The Sounds": [
+    "lopettanut"
+   ],
+   "JLS": [
+    "lopettanut"
+   ],
+   "Gossip": [
+    "lopettanut"
+   ],
+   "Kaizers Orchestra": [
+    "lopettanut"
+   ],
+   "T-ara": [
+    "lopettanut"
+   ],
+   "Axwell Λ Ingrosso": [
+    "lopettanut"
+   ],
+   "Karpe Diem": [
+    "lopettanut"
+   ],
+   "Ian Van Dahl": [
+    "lopettanut"
+   ],
+   "My Shameful": [
+    "lopettanut"
+   ],
+   "Stone": [
+    "lopettanut"
+   ],
+   "Charon": [
+    "lopettanut"
+   ],
+   "Kwan": [
+    "lopettanut"
+   ],
+   "Fintelligens": [
+    "lopettanut"
+   ],
+   "Amoral": [
+    "lopettanut"
+   ],
+   "Aikakone": [
+    "lopettanut"
+   ],
+   "Indica": [
+    "lopettanut"
+   ],
+   "Reflexion": [
+    "lopettanut"
+   ],
+   "Damn Seagulls": [
+    "lopettanut"
+   ],
+   "Ultra Bra": [
+    "lopettanut"
+   ],
+   "Verjnuarmu": [
+    "lopettanut"
+   ],
+   "Topi Sorsakoski & Agents": [
+    "vanha"
+   ],
+   "Wigwam": [
+    "vanha"
+   ],
+   "Loituma": [
+    "vanha"
+   ]
+  },
+  "yhtye-suomi": {
+   "Stone": [
+    "lopettanut"
+   ],
+   "Charon": [
+    "lopettanut"
+   ],
+   "Kwan": [
+    "lopettanut"
+   ],
+   "Fintelligens": [
+    "lopettanut"
+   ],
+   "Amoral": [
+    "lopettanut"
+   ],
+   "Aikakone": [
+    "lopettanut"
+   ],
+   "Indica": [
+    "lopettanut"
+   ],
+   "Reflexion": [
+    "lopettanut"
+   ],
+   "Damn Seagulls": [
+    "lopettanut"
+   ],
+   "Ultra Bra": [
+    "lopettanut"
+   ],
+   "Verjnuarmu": [
+    "lopettanut"
+   ],
+   "Wigwam": [
+    "vanha"
+   ],
+   "Loituma": [
+    "vanha"
+   ],
+   "...And Oceans": [
+    "per-1980"
+   ]
+  }
+ }
+}

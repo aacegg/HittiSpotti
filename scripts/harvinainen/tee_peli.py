@@ -874,6 +874,27 @@ for lista in LISTAT.values():
             r["al"] = sorted({*r["al"], nrm(r["nimi"]), nrm(siisti)})
             r["nimi"] = siisti
 
+# Sama vastaus kahdella kirjoitusasulla yhdeksi: Stayin' Alive = Staying Alive,
+# Wanna = Want to. Muuten tarkka osuma tuntemattomampaan riviin antaisi liikaa
+# pisteitä. Tunnetuin jää, tagit ja aliakset yhdistyvät.
+def asu(nimi):
+    n = re.sub(r"\b(\w{3,})in\b", r"\1ing", nrm(nimi))
+    return re.sub(r"\bwanna\b", "want to", re.sub(r"\bgonna\b", "going to", n))
+
+
+yhdistetty = 0
+for lid, lista in LISTAT.items():
+    asut = {}
+    for r in sorted(lista, key=lambda r: -r["pop"]):
+        k = asut.setdefault(asu(r["nimi"]), r)
+        if k is not r:
+            k["tagit"] = sorted({*k["tagit"], *r["tagit"]})
+            k["al"] = sorted({*k["al"], *r["al"], nrm(r["nimi"])} - {""})
+            yhdistetty += 1
+    pidetyt = {id(r) for r in asut.values()}
+    lista[:] = [r for r in lista if id(r) in pidetyt]
+print("kirjoitusasuja yhdistetty:", yhdistetty)
+
 kaytetyt = set()
 karjet = {}      # lista -> jokaisen kysymyksen tunnetuimpien vastausten tunnisteet
 ulos_k = []

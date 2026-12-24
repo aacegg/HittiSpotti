@@ -1,0 +1,8628 @@
+{
+ "lisaa": {
+  "r8-lastenlaulu-elain": [
+   {
+    "n": "Ihahaa",
+    "sijalle": 6,
+    "a": [
+     "ihahaa ihahaa",
+     "ihahaa hepo hirnahtaa",
+     "hepo hirnahtaa",
+     "ihahaa ihahaa hepo hirnahtaa"
+    ]
+   },
+   {
+    "n": "Hiiri mittaa maailmaa",
+    "sijalle": 35
+   },
+   {
+    "n": "Bää bää karitsa",
+    "sijalle": 18,
+    "a": [
+     "bää bää valkoinen karitsa",
+     "bää bää musta lammas",
+     "bää bää lammas"
+    ]
+   }
+  ],
+  "s8-sana-yleisohuuto": [
+   {
+    "n": "eläköön",
+    "sijalle": 22,
+    "a": [
+     "eläköön eläköön",
+     "kolminkertainen eläköön",
+     "eläköön-huuto",
+     "kauan eläköön"
+    ]
+   },
+   {
+    "n": "hakkaa päälle",
+    "sijalle": 35,
+    "a": [
+     "hakkaa päälle pohjan poika",
+     "hakkaa päälle pohjanpoika"
+    ]
+   },
+   {
+    "n": "perkele",
+    "sijalle": 55,
+    "a": [
+     "suomi perkele",
+     "saatana"
+    ]
+   },
+   {
+    "n": "hep",
+    "sijalle": 75
+   },
+   {
+    "n": "peli poikki",
+    "sijalle": 80
+   }
+  ],
+  "kisat-musiikkipalkinto": [
+   {
+    "n": "Syksyn Sävel",
+    "sijalle": 14,
+    "a": [
+     "syksyn sävel -kilpailu"
+    ]
+   }
+  ],
+  "teema-juomalaulu": [
+   {
+    "n": "Cha Cha Cha",
+    "sijalle": 8,
+    "a": [
+     "cha cha cha käärijä",
+     "tsa tsa tsa"
+    ]
+   }
+  ],
+  "s8-biisi-ruusu": [
+   {
+    "n": "Flower Duet",
+    "sijalle": 150,
+    "a": [
+     "kukkaduetto",
+     "lakme flower duet"
+    ]
+   },
+   {
+    "n": "Kaksi ruusua - Cerisier rose et pommier blanc",
+    "a": [
+     "Kaksi ruusua",
+     "Kaksi ruusua",
+     "Kaksi ruusua (Cerisier et pommier blanc)",
+     "Kaksiruusua"
+    ]
+   },
+   {
+    "n": "Tuoksuvat Tuomien Valkoiset Kukkaset (Valkoakaasiat)",
+    "a": [
+     "Tuoksuvat tuomien valkoiset kukkaset",
+     "Tuoksuvat Tuomien Valkoiset Kukkaset"
+    ]
+   },
+   {
+    "n": "Haaremin ruusu - The Harem",
+    "a": [
+     "Haaremin ruusu",
+     "Haaremin ruusu"
+    ]
+   },
+   {
+    "n": "La vie en rose",
+    "a": [
+     "La Vi en Rose"
+    ]
+   },
+   {
+    "n": "Liljankukka",
+    "a": [
+     "Lilijankukka"
+    ]
+   },
+   {
+    "n": "Ruusuja Hopeamaljassa",
+    "a": [
+     "Ruusut hopeamaljassa"
+    ]
+   }
+  ],
+  "s8-biisi-herra": [
+   {
+    "n": "Rva Ruusunen",
+    "sijalle": 24,
+    "a": [
+     "rouva ruusunen"
+    ]
+   },
+   {
+    "n": "Mr. Boombastic",
+    "sijalle": 40,
+    "a": [
+     "boombastic",
+     "mister boombastic"
+    ]
+   },
+   {
+    "n": "Hän on lady (She's a Lady)",
+    "a": [
+     "Hän on lady",
+     "Hän on lady"
+    ]
+   },
+   {
+    "n": "The Lady in Red",
+    "a": [
+     "Lady in Red"
+    ]
+   },
+   {
+    "n": "Suomi-neito",
+    "a": [
+     "Suomi neito #3",
+     "Suomi-Neito #1",
+     "Suomi-Neito #2"
+    ]
+   }
+  ],
+  "nimet2-biisit": [
+   {
+    "n": "Mikan faijan BMW",
+    "t": [
+     "kulkuneuvo"
+    ]
+   },
+   {
+    "n": "Bussilaulu",
+    "t": [
+     "kulkuneuvo"
+    ]
+   },
+   {
+    "n": "Juoppokuski",
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Pämppää",
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Lollipop (Candyman)",
+    "a": [
+     "Lollipop",
+     "Lollipop"
+    ],
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Raindrops Keep Fallin' on My Head",
+    "a": [
+     "Raindrops Keep Falling On My Head",
+     "Raindrops Keep Falling on My Head"
+    ],
+    "t": [
+     "keho"
+    ]
+   },
+   {
+    "n": "Meksikon pikajuna - Orient Express",
+    "a": [
+     "Meksikon pikajuna",
+     "Meksikon pikajuna"
+    ],
+    "t": [
+     "kulkuneuvo"
+    ]
+   },
+   {
+    "n": "Dancing Shoes",
+    "a": [
+     "Dancin' Shoes",
+     "Dancin Shoes"
+    ],
+    "t": [
+     "vaate"
+    ]
+   },
+   {
+    "n": "Pieni Rumpali (The Little Drummer Boy)",
+    "a": [
+     "Pieni rumpali",
+     "Pieni Rumpali"
+    ],
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Papa Was a Rollin' Stone",
+    "a": [
+     "Papa Was a Rolling Stone",
+     "Papa Was a Rolling Stone"
+    ],
+    "t": [
+     "perhe"
+    ]
+   },
+   {
+    "n": "Calling",
+    "a": [
+     "Callin'",
+     "Callin"
+    ],
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "Soita kelloain - Ring My Bell",
+    "a": [
+     "Soita Kelloain",
+     "Soita kelloain"
+    ],
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "Goin' Crazy",
+    "a": [
+     "Going Crazy",
+     "Going Crazy"
+    ],
+    "t": [
+     "hullu"
+    ]
+   },
+   {
+    "n": "Don't You (Forget About Me)",
+    "a": [
+     "Don't You",
+     "Don't You",
+     "Don't You"
+    ],
+    "t": [
+     "ala",
+     "you"
+    ]
+   },
+   {
+    "n": "I Was Made for Lovin' You",
+    "a": [
+     "I Was Made for Loving You",
+     "I Was Made for Loving You"
+    ],
+    "t": [
+     "you"
+    ]
+   },
+   {
+    "n": "What's Going On",
+    "a": [
+     "What's Goin On",
+     "What's Goin On"
+    ],
+    "t": [
+     "kysymys"
+    ]
+   },
+   {
+    "n": "Street Spirit (Fade Out)",
+    "a": [
+     "Street Spirit",
+     "Street Spirit"
+    ],
+    "t": [
+     "tie"
+    ]
+   },
+   {
+    "n": "Hey, Good Lookin'",
+    "a": [
+     "Hey Good Looking",
+     "Hey, Good Looking"
+    ],
+    "t": [
+     "tervehdys"
+    ]
+   },
+   {
+    "n": "Hey Hey, My My (Into the Black)",
+    "a": [
+     "Hey Hey, My My",
+     "Hey Hey, My My"
+    ],
+    "t": [
+     "tervehdys"
+    ]
+   },
+   {
+    "n": "Christmas Time (Don't Let the Bells End)",
+    "a": [
+     "Christmas Time",
+     "Christmas Time",
+     "Christmas Time"
+    ],
+    "t": [
+     "aika",
+     "joulu"
+    ]
+   },
+   {
+    "n": "Alone Again (Naturally)",
+    "a": [
+     "Alone Again",
+     "Alone Again"
+    ],
+    "t": [
+     "yksin"
+    ]
+   },
+   {
+    "n": "Quit Playing Games (With My Heart)",
+    "a": [
+     "Quit Playing Games",
+     "Quit Playing Games"
+    ],
+    "t": [
+     "peli"
+    ]
+   },
+   {
+    "n": "Kuin Tuhka Tuuleen (Don't Pull Your Love)",
+    "a": [
+     "Kuin Tuhka Tuuleen",
+     "Kuin Tuhka Tuuleen"
+    ],
+    "t": [
+     "tuuli"
+    ]
+   },
+   {
+    "n": "Don't Stop Believin'",
+    "a": [
+     "Don't Stop Believing",
+     "Don't Stop Believing"
+    ],
+    "t": [
+     "ala"
+    ]
+   },
+   {
+    "n": "Taco hej (me Gu$ta)",
+    "a": [
+     "Taco Hej",
+     "Taco hej"
+    ],
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Your Cheatin' Heart",
+    "a": [
+     "Your Cheating Heart",
+     "Your Cheating Heart"
+    ],
+    "t": [
+     "keho"
+    ]
+   },
+   {
+    "n": "Pääsi Rinnallein Painuu (Put Your Head on My Shoulder)",
+    "a": [
+     "Pääsi Rinnallein Painuu",
+     "Pääsi Rinnallein Painuu"
+    ],
+    "t": [
+     "keho"
+    ]
+   },
+   {
+    "n": "Wherever I Lay My Hat (That's My Home)",
+    "a": [
+     "Wherever I Lay My Hat",
+     "Wherever I Lay My Hat"
+    ],
+    "t": [
+     "vaate"
+    ]
+   },
+   {
+    "n": "Hot Pants (She Got to Use What She Got to Get What She Wants)",
+    "a": [
+     "Hot Pants",
+     "Hot Pants"
+    ],
+    "t": [
+     "vaate"
+    ]
+   },
+   {
+    "n": "I Got Ants In My Pants (And I Want To Dance)",
+    "a": [
+     "I Got Ants in My Pants",
+     "I Got Ants In My Pants"
+    ],
+    "t": [
+     "vaate"
+    ]
+   },
+   {
+    "n": "Kaksi vanhaa tukkijätkää (You're the One That I Want)",
+    "a": [
+     "Kaksi Vanhaa Tukkijätkää",
+     "Kaksi vanhaa tukkijätkää"
+    ],
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Fading Like a Flower (Every Time You Leave)",
+    "a": [
+     "Fading Like A Flower",
+     "Fading Like a Flower"
+    ],
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "(Somebody Else Been) Shakin' Your Tree",
+    "a": [
+     "(Somebody Else Been) Shaking Your Tree",
+     "Shaking Your Tree"
+    ],
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "December Theme (December Song)",
+    "a": [
+     "December Theme",
+     "December Theme"
+    ],
+    "t": [
+     "kuukausi"
+    ]
+   },
+   {
+    "n": "Laulu kahdesta pennistä (Canzone da due soldi)",
+    "a": [
+     "Laulu kahdesta pennistä",
+     "Laulu kahdesta pennistä"
+    ],
+    "t": [
+     "raha"
+    ]
+   },
+   {
+    "n": "My Angel (Malaika)",
+    "a": [
+     "My Angel",
+     "My Angel"
+    ],
+    "t": [
+     "enkeli"
+    ]
+   },
+   {
+    "n": "God Save Us All (Death to POP)",
+    "a": [
+     "God Save Us All",
+     "God Save Us All"
+    ],
+    "t": [
+     "jumala"
+    ]
+   },
+   {
+    "n": "The Lord Loves the One (That Loves the Lord)",
+    "a": [
+     "The Lord Loves the One",
+     "The Lord Loves the One"
+    ],
+    "t": [
+     "jumala"
+    ]
+   },
+   {
+    "n": "Mitä sä siit tiiät (Heeeyyy)",
+    "a": [
+     "Mitä sä siit tiiät",
+     "Mitä sä siit tiiät"
+    ],
+    "t": [
+     "kysymys",
+     "sina"
+    ]
+   },
+   {
+    "n": "Soitin vain kun taas sua kaipaan - I Just Called To Say I Love You",
+    "a": [
+     "Soitin Vain Kun Taas Sua Kaipaan",
+     "Soitin vain kun taas sua kaipaan"
+    ],
+    "t": [
+     "sina"
+    ]
+   },
+   {
+    "n": "Etsin kunnes löydän sun (Oasis)",
+    "a": [
+     "Etsin Kunnes Löydän Sun",
+     "Etsin kunnes löydän sun"
+    ],
+    "t": [
+     "sina"
+    ]
+   },
+   {
+    "n": "Sä mulle päivänpaisteen toit - You're the Sunshine of My Life",
+    "a": [
+     "Sä mulle päivänpaisteen toit",
+     "Sä mulle päivänpaisteen toit"
+    ],
+    "t": [
+     "mina",
+     "sina"
+    ]
+   },
+   {
+    "n": "Jos rakas sulle oisin - Ob du mich wirklich lieb hast",
+    "a": [
+     "Jos rakas sulle oisin",
+     "Jos rakas sulle oisin"
+    ],
+    "t": [
+     "sina"
+    ]
+   },
+   {
+    "n": "Sä Vain (Hello)",
+    "a": [
+     "Sä vain",
+     "Sä Vain"
+    ],
+    "t": [
+     "sina"
+    ]
+   },
+   {
+    "n": "Mä Elän Vieläkin (The Highwayman)",
+    "a": [
+     "Mä Elän Vieläkin",
+     "Mä Elän Vieläkin"
+    ],
+    "t": [
+     "mina"
+    ]
+   },
+   {
+    "n": "Minun tieni - My Way",
+    "a": [
+     "Minun tieni",
+     "Minun tieni"
+    ],
+    "t": [
+     "mina",
+     "tie"
+    ]
+   },
+   {
+    "n": "Sotke Mut (S&M)",
+    "a": [
+     "Sotke mut",
+     "Sotke Mut"
+    ],
+    "t": [
+     "mina"
+    ]
+   },
+   {
+    "n": "Do You Want To Dance?",
+    "a": [
+     "Do You Wanna Dance",
+     "Do You wanna Dance?"
+    ],
+    "t": [
+     "you"
+    ]
+   },
+   {
+    "n": "Dreaming of You",
+    "a": [
+     "Dreamin' of You",
+     "Dreamin of You"
+    ],
+    "t": [
+     "you"
+    ]
+   },
+   {
+    "n": "You've Got Another Thing Comin'",
+    "a": [
+     "You've Got Another Thing Coming",
+     "You've Got Another Thing Coming"
+    ],
+    "t": [
+     "you"
+    ]
+   },
+   {
+    "n": "You've Lost That Lovin' Feelin'",
+    "a": [
+     "You've Lost That Lovin' Feeling",
+     "You've Lost That Loving Feeling"
+    ],
+    "t": [
+     "you"
+    ]
+   },
+   {
+    "n": "My Songs Know What You Did in the Dark (Light Em Up)",
+    "a": [
+     "My Songs Know What You Did in the Dark",
+     "My Songs Know What You Did in the Dark",
+     "My Songs Know What You Did in the Dark"
+    ],
+    "t": [
+     "kysymys",
+     "you"
+    ]
+   },
+   {
+    "n": "I Just Want to Make Love to You",
+    "a": [
+     "I Just Wanna Make Love To You",
+     "I Just wanna Make Love to You"
+    ],
+    "t": [
+     "you"
+    ]
+   },
+   {
+    "n": "I Know You Want Me (Calle Ocho)",
+    "a": [
+     "I Know You Want Me",
+     "I Know You Want Me"
+    ],
+    "t": [
+     "me",
+     "you"
+    ]
+   },
+   {
+    "n": "How Sweet It Is (To Be Loved by You)",
+    "a": [
+     "How Sweet It Is",
+     "How Sweet It Is"
+    ],
+    "t": [
+     "kysymys"
+    ]
+   },
+   {
+    "n": "Who Can I Turn to (When Nobody Needs Me)",
+    "a": [
+     "Who Can I Turn To?",
+     "Who Can I Turn to"
+    ],
+    "t": [
+     "kysymys"
+    ]
+   },
+   {
+    "n": "When the Saints Go Marching In",
+    "a": [
+     "When The Saints Go Marchin' In",
+     "When the Saints Go Marchin In"
+    ],
+    "t": [
+     "kysymys"
+    ]
+   },
+   {
+    "n": "The 59th Street Bridge Song (Feelin' Groovy)",
+    "a": [
+     "59th Street Bridge Song",
+     "The 59th Street Bridge Song"
+    ],
+    "t": [
+     "tie"
+    ]
+   },
+   {
+    "n": "Jos katsot silmiini - Woman In Love",
+    "a": [
+     "Jos katsot silmiini",
+     "Jos katsot silmiini"
+    ],
+    "t": [
+     "keho",
+     "silmat"
+    ]
+   },
+   {
+    "n": "Ei itkut enää auta - The Days of Pearly Spencer",
+    "a": [
+     "Ei itkut enää auta",
+     "Ei itkut enää auta"
+    ],
+    "t": [
+     "itku"
+    ]
+   },
+   {
+    "n": "Cryin' My Heart Out for You",
+    "a": [
+     "Crying My Heart Out for You",
+     "Crying My Heart Out for You"
+    ],
+    "t": [
+     "itku",
+     "keho",
+     "you"
+    ]
+   },
+   {
+    "n": "Hyvää huomenta Suomi (City of New Orleans)",
+    "a": [
+     "Hyvää huomenta Suomi",
+     "Hyvää huomenta Suomi"
+    ],
+    "t": [
+     "tervehdys"
+    ]
+   },
+   {
+    "n": "Hey Mr. DJ (Keep Playin' This Song)",
+    "a": [
+     "Hey Mr. D.J.",
+     "Hey Mr. DJ"
+    ],
+    "t": [
+     "tervehdys"
+    ]
+   },
+   {
+    "n": "White Lightning",
+    "a": [
+     "White Lightnin'",
+     "White Lightnin"
+    ],
+    "t": [
+     "valkoinen"
+    ]
+   },
+   {
+    "n": "Tuoksuvat Tuomien Valkoiset Kukkaset (Valkoakaasiat)",
+    "a": [
+     "Tuoksuvat tuomien valkoiset kukkaset",
+     "Tuoksuvat Tuomien Valkoiset Kukkaset"
+    ],
+    "t": [
+     "kasvi",
+     "valkoinen"
+    ]
+   },
+   {
+    "n": "Little Red Rooster / Off The Hook",
+    "a": [
+     "Little Red Rooster",
+     "Little Red Rooster"
+    ],
+    "t": [
+     "punainen"
+    ]
+   },
+   {
+    "n": "Red Carpet (Pause, Flash)",
+    "a": [
+     "Red Carpet",
+     "Red Carpet"
+    ],
+    "t": [
+     "punainen"
+    ]
+   },
+   {
+    "n": "Running Out of Time",
+    "a": [
+     "Runnin' Out Of Time",
+     "Runnin Out of Time"
+    ],
+    "t": [
+     "aika"
+    ]
+   },
+   {
+    "n": "(Night Time Is) The Right Time",
+    "a": [
+     "Right Time",
+     "The Right Time"
+    ],
+    "t": [
+     "aika"
+    ]
+   },
+   {
+    "n": "Killing Time",
+    "a": [
+     "Killin' Time",
+     "Killin Time"
+    ],
+    "t": [
+     "aika"
+    ]
+   },
+   {
+    "n": "Keskiyön aikaan - I'll Meet You at Midnight",
+    "a": [
+     "Keskiyön Aikaan",
+     "Keskiyön aikaan"
+    ],
+    "t": [
+     "aika"
+    ]
+   },
+   {
+    "n": "Jo joutui armas aika (Suvivirsi)",
+    "a": [
+     "Jo Joutui Armas Aika",
+     "Jo joutui armas aika"
+    ],
+    "t": [
+     "aika"
+    ]
+   },
+   {
+    "n": "Pursuit Of Happiness (Nightmare)",
+    "a": [
+     "Pursuit of Happiness",
+     "Pursuit Of Happiness"
+    ],
+    "t": [
+     "onni"
+    ]
+   },
+   {
+    "n": "Vaarallista onnea - Dangerous Happiness",
+    "a": [
+     "Vaarallista onnea",
+     "Vaarallista onnea"
+    ],
+    "t": [
+     "onni"
+    ]
+   },
+   {
+    "n": "They Dance Alone (Gueca Solo)",
+    "a": [
+     "They Dance Alone",
+     "They Dance Alone"
+    ],
+    "t": [
+     "yksin"
+    ]
+   },
+   {
+    "n": "The Waiting Game",
+    "a": [
+     "Waiting Game",
+     "TheWaitingGame"
+    ],
+    "t": [
+     "peli"
+    ]
+   },
+   {
+    "n": "Tuuli viedä saa - Crying in the Wind",
+    "a": [
+     "Tuuli viedä saa",
+     "Tuuli viedä saa"
+    ],
+    "t": [
+     "tuuli"
+    ]
+   },
+   {
+    "n": "Mökit nukkuu lumiset (Snowbound Cottages Sleep)",
+    "a": [
+     "Mökit Nukkuu Lumiset",
+     "Mökit nukkuu lumiset"
+    ],
+    "t": [
+     "lumi"
+    ]
+   },
+   {
+    "n": "Hiljaa, Hiljaa, Joulun Kellot Kajahtaa (Softly, Softly Christmas Bells Are Chiming)",
+    "a": [
+     "Hiljaa, Hiljaa, Joulun Kellot Kajahtaa",
+     "Hiljaa, Hiljaa, Joulun Kellot Kajahtaa"
+    ],
+    "t": [
+     "joulu"
+    ]
+   },
+   {
+    "n": "The Bells Of Christmas (Greensleeves)",
+    "a": [
+     "The Bells Of Christmas",
+     "The Bells Of Christmas"
+    ],
+    "t": [
+     "joulu"
+    ]
+   },
+   {
+    "n": "Christmas Isn't Canceled (Just You)",
+    "a": [
+     "Christmas Isn't Canceled",
+     "Christmas Isn't Canceled"
+    ],
+    "t": [
+     "joulu"
+    ]
+   },
+   {
+    "n": "I Don't Wanna Wait",
+    "a": [
+     "I Don't Want to Wait",
+     "I Don't want to Wait"
+    ],
+    "t": [
+     "ala"
+    ]
+   },
+   {
+    "n": "I Don't Want to Miss a Thing",
+    "a": [
+     "I Don't Wanna Miss a Thing",
+     "I Don't wanna Miss a Thing"
+    ],
+    "t": [
+     "ala"
+    ]
+   },
+   {
+    "n": "I Don't Want to Talk About It",
+    "a": [
+     "I Don't Wanna Talk About It",
+     "I Don't wanna Talk About It"
+    ],
+    "t": [
+     "ala"
+    ]
+   },
+   {
+    "n": "(Our Love) Don't Throw It All Away",
+    "a": [
+     "Don't Throw It All Away",
+     "Don't Throw It All Away"
+    ],
+    "t": [
+     "ala"
+    ]
+   },
+   {
+    "n": "Can't Take My Eyes Off You",
+    "a": [
+     "Can't Take My Eyes Off of You"
+    ],
+    "t": [
+     "keho",
+     "silmat",
+     "you"
+    ]
+   },
+   {
+    "n": "Pikku-Pikku Bikinissä",
+    "a": [
+     "Pikku-Pikku Bikineissä"
+    ],
+    "t": [
+     "vaate"
+    ]
+   },
+   {
+    "n": "La Vie en rose",
+    "a": [
+     "La Vi en Rose"
+    ],
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "Liljankukka",
+    "a": [
+     "Lilijankukka"
+    ],
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "Rafaelin enkeli",
+    "a": [
+     "Rafaelin Enkeli '98"
+    ],
+    "t": [
+     "enkeli"
+    ]
+   },
+   {
+    "n": "Sinuun turvaan Jumala",
+    "a": [
+     "Sinuhun Turvaan Jumala"
+    ],
+    "t": [
+     "jumala",
+     "sina"
+    ]
+   },
+   {
+    "n": "Vie mut minne vaan",
+    "a": [
+     "Vie minut minne vaan"
+    ],
+    "t": [
+     "kysymys",
+     "mina"
+    ]
+   },
+   {
+    "n": "Oo Siellä Jossain Mun",
+    "a": [
+     "Oo siellä jossain mun II"
+    ],
+    "t": [
+     "mina"
+    ]
+   },
+   {
+    "n": "I Will Always Love You",
+    "a": [
+     "I'll Always Love You"
+    ],
+    "t": [
+     "you"
+    ]
+   },
+   {
+    "n": "You're Beautiful",
+    "a": [
+     "You Are Beautiful"
+    ],
+    "t": [
+     "you"
+    ]
+   },
+   {
+    "n": "You Are My Sunshine",
+    "a": [
+     "You're My Sunshine"
+    ],
+    "t": [
+     "you"
+    ]
+   },
+   {
+    "n": "You Are Not Alone",
+    "a": [
+     "You're Not Alone"
+    ],
+    "t": [
+     "yksin",
+     "you"
+    ]
+   },
+   {
+    "n": "Take Me Home, Country Roads",
+    "a": [
+     "Take Me Home Country Road"
+    ],
+    "t": [
+     "me",
+     "tie"
+    ]
+   },
+   {
+    "n": "Road to Hell",
+    "a": [
+     "The Road to Hell"
+    ],
+    "t": [
+     "tie"
+    ]
+   },
+   {
+    "n": "Eye of the Tiger",
+    "a": [
+     "The Eye of the Tiger"
+    ],
+    "t": [
+     "silmat"
+    ]
+   },
+   {
+    "n": "Sealed with a Kiss",
+    "a": [
+     "Seal Me With a Kiss"
+    ],
+    "t": [
+     "me",
+     "suudelma"
+    ]
+   },
+   {
+    "n": "I Saw Mommy Kissing Santa Claus",
+    "a": [
+     "I Saw Mummy Kissing Santa Claus"
+    ],
+    "t": [
+     "suudelma"
+    ]
+   },
+   {
+    "n": "Boys Don't Cry",
+    "a": [
+     "Boy Don't Cry"
+    ],
+    "t": [
+     "ala",
+     "itku"
+    ]
+   },
+   {
+    "n": "Every Time We Say Goodbye",
+    "a": [
+     "Ev'ry Time We Say Goodbye"
+    ],
+    "t": [
+     "aika",
+     "hyvasti"
+    ]
+   },
+   {
+    "n": "Black Dog",
+    "a": [
+     "The Black Dog"
+    ],
+    "t": [
+     "musta"
+    ]
+   },
+   {
+    "n": "Sininen ja valkoinen",
+    "a": [
+     "Sininen ja valkonen"
+    ],
+    "t": [
+     "sininen",
+     "valkoinen"
+    ]
+   },
+   {
+    "n": "The Lady in Red",
+    "a": [
+     "Lady in Red"
+    ],
+    "t": [
+     "punainen"
+    ]
+   },
+   {
+    "n": "Rudolph the Red-Nosed Reindeer",
+    "a": [
+     "Rudolph the Red Nose Reindeer"
+    ],
+    "t": [
+     "keho",
+     "punainen"
+    ]
+   },
+   {
+    "n": "Summertime",
+    "a": [
+     "Summer Time"
+    ],
+    "t": [
+     "aika"
+    ]
+   },
+   {
+    "n": "Sign of the Times",
+    "a": [
+     "Sign o' the Times"
+    ],
+    "t": [
+     "aika"
+    ]
+   },
+   {
+    "n": "The Time Warp",
+    "a": [
+     "Time Warp"
+    ],
+    "t": [
+     "aika"
+    ]
+   },
+   {
+    "n": "The Name of the Game",
+    "a": [
+     "Name of the Game"
+    ],
+    "t": [
+     "peli"
+    ]
+   },
+   {
+    "n": "Pohjantuuli",
+    "a": [
+     "Pohjatuuli"
+    ],
+    "t": [
+     "tuuli"
+    ]
+   },
+   {
+    "n": "Jouluyö, juhlayö",
+    "a": [
+     "Jouluyö, juhlalyö"
+    ],
+    "t": [
+     "joulu"
+    ]
+   },
+   {
+    "n": "Varpunen Jouluaamuna",
+    "a": [
+     "Varpunen joulu aamuna"
+    ],
+    "t": [
+     "joulu"
+    ]
+   },
+   {
+    "n": "Sydämeeni Joulun Teen",
+    "a": [
+     "Sydämmeeni joulun teen"
+    ],
+    "t": [
+     "joulu"
+    ]
+   },
+   {
+    "n": "Hallelujah",
+    "a": [
+     "Halleluja",
+     "Hallelujaa"
+    ]
+   },
+   {
+    "n": "Despacito",
+    "a": [
+     "Despacio"
+    ]
+   },
+   {
+    "n": "Dynamite",
+    "a": [
+     "Dynomite"
+    ]
+   }
+  ],
+  "yhtye-kaikki": [
+   {
+    "n": "CatCat",
+    "a": [
+     "cat cat"
+    ],
+    "t": [
+     "sisarukset"
+    ]
+   },
+   {
+    "n": "The Staves",
+    "sijalle": 3000,
+    "t": [
+     "sisarukset",
+     "trio",
+     "ulk",
+     "naislaulu",
+     "per-2000"
+    ]
+   }
+  ],
+  "artnimi-artistit": [
+   {
+    "n": "PinkPantheress",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "Blackbear",
+    "t": [
+     "n-vari"
+    ]
+   },
+   {
+    "n": "100 gecs",
+    "sijalle": 2500,
+    "t": [
+     "yhtye",
+     "n-numero"
+    ],
+    "a": [
+     "hundred gecs"
+    ]
+   }
+  ],
+  "klassinen-oopperat": [
+   {
+    "n": "Silkkirumpu",
+    "sijalle": 150,
+    "t": [
+     "Q33"
+    ],
+    "a": [
+     "silkkirumpu ooppera"
+    ]
+   }
+  ],
+  "s8-sana-soittotapa": [
+   {
+    "n": "forte",
+    "sijalle": 60,
+    "a": [
+     "fortissimo",
+     "mezzoforte"
+    ]
+   },
+   {
+    "n": "piano",
+    "sijalle": 65,
+    "a": [
+     "pianissimo",
+     "mezzopiano"
+    ]
+   }
+  ],
+  "suomart-taiteilijanimi": [
+   {
+    "n": "Dave Lindholm",
+    "sijalle": 38,
+    "a": [
+     "isokynä lindholm",
+     "isokynä"
+    ],
+    "t": [
+     "mies"
+    ]
+   }
+  ],
+  "suomi-artistit": [
+   {
+    "n": "Koria Kitten Riot",
+    "t": [
+     "yhtye"
+    ]
+   }
+  ],
+  "ulkom-brittibiisi": [
+   {
+    "n": "Rule, Britannia!",
+    "sijalle": 300,
+    "a": [
+     "rule britannia"
+    ]
+   }
+  ],
+  "s8-biisi-ulk-f": [
+   {
+    "n": "Flashdance... What a Feeling",
+    "a": [
+     "flashdance",
+     "flash dance",
+     "flashdance what a feeling"
+    ]
+   },
+   {
+    "n": "Feeling Good",
+    "a": [
+     "Feelin' Good",
+     "Feelin Good"
+    ]
+   },
+   {
+    "n": "Falling For You",
+    "a": [
+     "Fallin' for You",
+     "Fallin For You",
+     "Fallingforyou",
+     "FallingForYou"
+    ]
+   },
+   {
+    "n": "Fast Lane",
+    "a": [
+     "Fastlane",
+     "FastLane"
+    ]
+   },
+   {
+    "n": "Far Away",
+    "a": [
+     "Faraway (Hoshi ni Negai O)",
+     "FarAway"
+    ]
+   }
+  ],
+  "nimet-biisit": [
+   {
+    "n": "I Was Made for Lovin' You",
+    "a": [
+     "I Was Made for Loving You",
+     "I Was Made for Loving You"
+    ],
+    "t": [
+     "love"
+    ]
+   },
+   {
+    "n": "Villi yö - Life Is Life",
+    "a": [
+     "Villi Yö",
+     "Villi yö"
+    ],
+    "t": [
+     "yo"
+    ]
+   },
+   {
+    "n": "Keskiyön aikaan (I'll Meet You At Midnight)",
+    "a": [
+     "Keskiyön Aikaan",
+     "Keskiyön aikaan"
+    ],
+    "t": [
+     "yo"
+    ]
+   },
+   {
+    "n": "Sydämeni osuman sai (Somethings Gotten Hold of My Heart)",
+    "a": [
+     "Sydämeni Osuman Sai",
+     "Sydämeni osuman sai"
+    ],
+    "t": [
+     "sydan"
+    ]
+   },
+   {
+    "n": "Your Cheatin' Heart",
+    "a": [
+     "Your Cheating Heart",
+     "Your Cheating Heart"
+    ],
+    "t": [
+     "heart"
+    ]
+   },
+   {
+    "n": "Viisitoista Kesää - Living Next Door to Alice",
+    "a": [
+     "Viisitoista kesää",
+     "Viisitoista Kesää"
+    ],
+    "t": [
+     "kesa",
+     "numero"
+    ]
+   },
+   {
+    "n": "Dancing Shoes",
+    "a": [
+     "Dancin' Shoes",
+     "Dancin Shoes"
+    ],
+    "t": [
+     "tanssi"
+    ]
+   },
+   {
+    "n": "Dirty Dancing",
+    "a": [
+     "Dirty Dancin'",
+     "Dirty Dancin"
+    ],
+    "t": [
+     "tanssi"
+    ]
+   },
+   {
+    "n": "Istanbul (Not Constantinople)",
+    "a": [
+     "Istanbul",
+     "Istanbul"
+    ],
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "Hyvää huomenta Suomi (City of New Orleans)",
+    "a": [
+     "Hyvää huomenta Suomi",
+     "Hyvää huomenta Suomi"
+    ],
+    "t": [
+     "maa"
+    ]
+   },
+   {
+    "n": "Living in America",
+    "a": [
+     "Livin' In America",
+     "Livin in America"
+    ],
+    "t": [
+     "maa"
+    ]
+   },
+   {
+    "n": "The Fox (What Does the Fox Say?)",
+    "a": [
+     "Fox",
+     "The Fox"
+    ],
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Sunday Mornin' Comin' Down",
+    "a": [
+     "Sunday Morning Coming Down",
+     "Sunday Morning Coming Down"
+    ],
+    "t": [
+     "viikonpaiva"
+    ]
+   },
+   {
+    "n": "Etsin kunnes löydän sun (Oasis)",
+    "a": [
+     "Etsin Kunnes Löydän Sun",
+     "Etsin kunnes löydän sun"
+    ],
+    "t": [
+     "aurinko"
+    ]
+   },
+   {
+    "n": "Kuutamolla (Se Ei Mee pois)",
+    "a": [
+     "Kuutamolla",
+     "Kuutamolla",
+     "Kuutamolla (Se ei mene pois)"
+    ],
+    "t": [
+     "kuu"
+    ]
+   },
+   {
+    "n": "Talking to the Moon",
+    "a": [
+     "Talkin' to the Moon",
+     "Talkin to the Moon"
+    ],
+    "t": [
+     "kuu"
+    ]
+   },
+   {
+    "n": "Walking on the Moon",
+    "a": [
+     "Walkin' on the Moon",
+     "Walkin on the Moon"
+    ],
+    "t": [
+     "kuu"
+    ]
+   },
+   {
+    "n": "Shining Star",
+    "a": [
+     "Shinin' Star",
+     "Shinin Star"
+    ],
+    "t": [
+     "tahti"
+    ]
+   },
+   {
+    "n": "Supertähti (Superstar)",
+    "a": [
+     "Supertähti",
+     "Supertähti"
+    ],
+    "t": [
+     "tahti"
+    ]
+   },
+   {
+    "n": "Singin' in the Rain",
+    "a": [
+     "Singing in the Rain",
+     "Singing in the Rain"
+    ],
+    "t": [
+     "sade"
+    ]
+   },
+   {
+    "n": "Early Morning Rain",
+    "a": [
+     "Early Mornin' Rain",
+     "Early Mornin Rain"
+    ],
+    "t": [
+     "sade"
+    ]
+   },
+   {
+    "n": "It Never Rains (In Southern California)",
+    "a": [
+     "It Never Rains",
+     "It Never Rains"
+    ],
+    "t": [
+     "sade"
+    ]
+   },
+   {
+    "n": "Raindrops Keep Fallin' on My Head",
+    "a": [
+     "Raindrops Keep Falling On My Head",
+     "Raindrops Keep Falling on My Head"
+    ],
+    "t": [
+     "sade"
+    ]
+   },
+   {
+    "n": "Burning",
+    "a": [
+     "Burnin'",
+     "Burnin"
+    ],
+    "t": [
+     "tuli"
+    ]
+   },
+   {
+    "n": "Run the World (Girls)",
+    "a": [
+     "Run the World",
+     "Run the World",
+     "Run the World"
+    ],
+    "t": [
+     "maailma",
+     "tytto"
+    ]
+   },
+   {
+    "n": "Talking 'Bout My Baby",
+    "a": [
+     "Talkin' bout My Baby",
+     "Talkin 'Bout My Baby"
+    ],
+    "t": [
+     "baby"
+    ]
+   },
+   {
+    "n": "Everybody's Tryin' to Be My Baby",
+    "a": [
+     "Everybody's Trying To Be My Baby",
+     "Everybody's Trying to Be My Baby"
+    ],
+    "t": [
+     "baby"
+    ]
+   },
+   {
+    "n": "Coming Home",
+    "a": [
+     "Comin' Home",
+     "Comin Home"
+    ],
+    "t": [
+     "koti"
+    ]
+   },
+   {
+    "n": "Dreaming of You",
+    "a": [
+     "Dreamin' of You",
+     "Dreamin of You"
+    ],
+    "t": [
+     "dream"
+    ]
+   },
+   {
+    "n": "California Dreamin'",
+    "a": [
+     "California Dreaming",
+     "California Dreaming"
+    ],
+    "t": [
+     "dream"
+    ]
+   },
+   {
+    "n": "It's Only Rock 'n Roll (But I Like It)",
+    "a": [
+     "It's Only Rock'n'roll",
+     "It's Only Rock 'n Roll"
+    ],
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Rakkauden aika - A-Ba-Ni-Bi",
+    "a": [
+     "Rakkauden Aika",
+     "Rakkauden aika"
+    ],
+    "t": [
+     "rakkaus"
+    ]
+   },
+   {
+    "n": "Rakkauden rata - Train of Love",
+    "a": [
+     "Rakkauden rata",
+     "Rakkauden rata"
+    ],
+    "t": [
+     "rakkaus"
+    ]
+   },
+   {
+    "n": "Rakkauden liekki - You Set My Heart On Fire",
+    "a": [
+     "Rakkauden liekki",
+     "Rakkauden liekki"
+    ],
+    "t": [
+     "rakkaus",
+     "tuli"
+    ]
+   },
+   {
+    "n": "Rakkaus määräsi niin - Weil es dir liebe so will",
+    "a": [
+     "Rakkaus määräsi niin",
+     "Rakkaus määräsi niin"
+    ],
+    "t": [
+     "rakkaus"
+    ]
+   },
+   {
+    "n": "(I Like) The Way You Love Me",
+    "a": [
+     "The Way You Love Me",
+     "The Way You Love Me"
+    ],
+    "t": [
+     "love"
+    ]
+   },
+   {
+    "n": "I Just Want to Make Love to You",
+    "a": [
+     "I Just Wanna Make Love To You",
+     "I Just wanna Make Love to You"
+    ],
+    "t": [
+     "love"
+    ]
+   },
+   {
+    "n": "I Wanna Be Loved by You",
+    "a": [
+     "I Want to Be Loved by You",
+     "I want to Be Loved by You"
+    ],
+    "t": [
+     "love"
+    ]
+   },
+   {
+    "n": "Yö Katseessasi (Charade)",
+    "a": [
+     "Yö katseessasi",
+     "Yö Katseessasi"
+    ],
+    "t": [
+     "yo"
+    ]
+   },
+   {
+    "n": "Yön jälkeen - Will You Love Me Tomorrow",
+    "a": [
+     "Yön Jälkeen",
+     "Yön jälkeen"
+    ],
+    "t": [
+     "yo"
+    ]
+   },
+   {
+    "n": "Ja yö on hiljaa - My Heart",
+    "a": [
+     "Ja yö on hiljaa",
+     "Ja yö on hiljaa"
+    ],
+    "t": [
+     "yo"
+    ]
+   },
+   {
+    "n": "Yöstä toiseen - My Guy",
+    "a": [
+     "Yöstä toiseen",
+     "Yöstä toiseen"
+    ],
+    "t": [
+     "yo"
+    ]
+   },
+   {
+    "n": "Night After Night (Out of the Shadows)",
+    "a": [
+     "Night after night",
+     "Night After Night"
+    ],
+    "t": [
+     "night"
+    ]
+   },
+   {
+    "n": "Good Rocking Tonight",
+    "a": [
+     "Good Rockin' Tonight",
+     "Good Rockin Tonight"
+    ],
+    "t": [
+     "night",
+     "rock"
+    ]
+   },
+   {
+    "n": "It Had Better Be Tonight (Meglio stasera)",
+    "a": [
+     "It Had Better Be Tonight",
+     "It Had Better Be Tonight"
+    ],
+    "t": [
+     "night"
+    ]
+   },
+   {
+    "n": "Itke sydämeni (Cry My Heart)",
+    "a": [
+     "Itke sydämeni",
+     "Itke sydämeni"
+    ],
+    "t": [
+     "sydan"
+    ]
+   },
+   {
+    "n": "Sydän Suojaa Ei Saa (Unbreakable Heart)",
+    "a": [
+     "Sydän Suojaa Ei Saa",
+     "Sydän Suojaa Ei Saa"
+    ],
+    "t": [
+     "sydan"
+    ]
+   },
+   {
+    "n": "Sydämesi tyhjä huone - I ragazzi nell' amore",
+    "a": [
+     "Sydämesi tyhjä huone",
+     "Sydämesi tyhjä huone"
+    ],
+    "t": [
+     "sydan"
+    ]
+   },
+   {
+    "n": "Breaking My Heart",
+    "a": [
+     "Breakin' My Heart",
+     "Breakin My Heart"
+    ],
+    "t": [
+     "heart"
+    ]
+   },
+   {
+    "n": "This Old Heart of Mine (Is Weak for You)",
+    "a": [
+     "This Old Heart of Mine",
+     "This Old Heart of Mine"
+    ],
+    "t": [
+     "heart"
+    ]
+   },
+   {
+    "n": "Kerran kesällä - The Things We Did Last Summer",
+    "a": [
+     "Kerran kesällä",
+     "Kerran kesällä"
+    ],
+    "t": [
+     "kesa"
+    ]
+   },
+   {
+    "n": "Summer Love",
+    "a": [
+     "Summerlove",
+     "SummerLove"
+    ],
+    "t": [
+     "summer"
+    ]
+   },
+   {
+    "n": "A Summer Song",
+    "a": [
+     "A Summer Song (Kesämuisto)",
+     "ASummerSong"
+    ],
+    "t": [
+     "kesa",
+     "summer"
+    ]
+   },
+   {
+    "n": "Do You Want to Dance",
+    "a": [
+     "Do You Wanna Dance?",
+     "Do You wanna Dance"
+    ],
+    "t": [
+     "tanssi"
+    ]
+   },
+   {
+    "n": "Slow Dancing",
+    "a": [
+     "Slow Dancin'",
+     "Slow Dancin"
+    ],
+    "t": [
+     "tanssi"
+    ]
+   },
+   {
+    "n": "Dancing Days",
+    "a": [
+     "Dancin' Days",
+     "Dancin Days"
+    ],
+    "t": [
+     "tanssi"
+    ]
+   },
+   {
+    "n": "(I'll Never Be) Maria Magdalena",
+    "a": [
+     "Maria Magdalena",
+     "Maria Magdalena"
+    ],
+    "t": [
+     "naisennimi"
+    ]
+   },
+   {
+    "n": "Carol of the Bells / Shchedryk",
+    "a": [
+     "Carol of the Bells",
+     "Carol of the Bells"
+    ],
+    "t": [
+     "naisennimi"
+    ]
+   },
+   {
+    "n": "Erkki ja Leena / Sammakkalaulu",
+    "a": [
+     "Erkki & Leena",
+     "Erkki ja Leena",
+     "Erkki ja Leena"
+    ],
+    "t": [
+     "miehennimi",
+     "naisennimi"
+    ]
+   },
+   {
+    "n": "Tuolta Saapuu Charlie Brown (Charlie Brown)",
+    "a": [
+     "Tuolta saapuu Charlie Brown",
+     "Tuolta Saapuu Charlie Brown"
+    ],
+    "t": [
+     "miehennimi",
+     "vari"
+    ]
+   },
+   {
+    "n": "John the Revelator / Lilian",
+    "a": [
+     "John the Revelator",
+     "John the Revelator"
+    ],
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "(I'd Like to Get You on a) Slow Boat to China",
+    "a": [
+     "Slow Boat to China",
+     "Slow Boat to China"
+    ],
+    "t": [
+     "maa"
+    ]
+   },
+   {
+    "n": "Little Egypt (Ying-Yang)",
+    "a": [
+     "Little Egypt",
+     "Little Egypt"
+    ],
+    "t": [
+     "maa"
+    ]
+   },
+   {
+    "n": "No-One but You (Only the Good Die Young)",
+    "a": [
+     "No one but you",
+     "No-One but You"
+    ],
+    "t": [
+     "numero"
+    ]
+   },
+   {
+    "n": "Walking the Dog",
+    "a": [
+     "Walkin' the Dog",
+     "Walkin the Dog"
+    ],
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "I Wanna Be Your Dog",
+    "a": [
+     "I Want To Be Your Dog",
+     "I want to Be Your Dog"
+    ],
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Pitkä Perjantai",
+    "a": [
+     "Pitkäperjantai",
+     "PitkäPerjantai"
+    ],
+    "t": [
+     "viikonpaiva"
+    ]
+   },
+   {
+    "n": "The Sun Ain't Gonna Shine (Anymore)",
+    "a": [
+     "The Sun Ain't Gonna Shine",
+     "The Sun Ain't Gonna Shine"
+    ],
+    "t": [
+     "aurinko"
+    ]
+   },
+   {
+    "n": "East of the Sun (and West of the Moon)",
+    "a": [
+     "East of the Sun",
+     "East of the Sun"
+    ],
+    "t": [
+     "aurinko"
+    ]
+   },
+   {
+    "n": "Sunrise/Sunset (Love Is All)",
+    "a": [
+     "Sunrise, Sunset",
+     "Sunrise/Sunset"
+    ],
+    "t": [
+     "aurinko"
+    ]
+   },
+   {
+    "n": "That Lucky Old Sun (Just Rolls around Heaven All Day)",
+    "a": [
+     "That Lucky Old Sun",
+     "That Lucky Old Sun"
+    ],
+    "t": [
+     "aurinko"
+    ]
+   },
+   {
+    "n": "Howling at the Moon",
+    "a": [
+     "Howlin' At the Moon",
+     "Howlin at the Moon"
+    ],
+    "t": [
+     "kuu"
+    ]
+   },
+   {
+    "n": "Kuu-ukko - Der Mann im Mond",
+    "a": [
+     "KUU-UKKO",
+     "Kuu-ukko"
+    ],
+    "t": [
+     "kuu"
+    ]
+   },
+   {
+    "n": "I Don't Wanna Be a Star",
+    "a": [
+     "I Don't Want to Be a Star",
+     "I Don't want to Be a Star"
+    ],
+    "t": [
+     "tahti"
+    ]
+   },
+   {
+    "n": "I'm In Heaven (When You Kiss Me)",
+    "a": [
+     "I'm in Heaven",
+     "I'm In Heaven"
+    ],
+    "t": [
+     "taivas"
+    ]
+   },
+   {
+    "n": "One Night in Heaven (Mayonaka no Angel)",
+    "a": [
+     "One Night in Heaven",
+     "One Night in Heaven"
+    ],
+    "t": [
+     "night",
+     "numero",
+     "taivas"
+    ]
+   },
+   {
+    "n": "Walking in the Rain with the One I Love",
+    "a": [
+     "Walkin' in the Rain with the One I Love",
+     "Walkin in the Rain with the One I Love"
+    ],
+    "t": [
+     "love",
+     "sade"
+    ]
+   },
+   {
+    "n": "No More Rain (In This Cloud)",
+    "a": [
+     "No More Rain",
+     "No More Rain"
+    ],
+    "t": [
+     "sade"
+    ]
+   },
+   {
+    "n": "Merimies, Kotimaasi On Meri (Seeman)",
+    "a": [
+     "Merimies, kotimaasi on meri",
+     "Merimies, Kotimaasi On Meri"
+    ],
+    "t": [
+     "koti",
+     "meri"
+    ]
+   },
+   {
+    "n": "Baby I'm Burning",
+    "a": [
+     "Baby I'm Burnin'",
+     "Baby I'm Burnin"
+    ],
+    "t": [
+     "baby",
+     "tuli"
+    ]
+   },
+   {
+    "n": "Girls Just Want to Have Fun",
+    "a": [
+     "Girls Just Wanna Have Fun",
+     "Girls Just wanna Have Fun"
+    ],
+    "t": [
+     "tytto"
+    ]
+   },
+   {
+    "n": "Tule Poika Uimaan (Bylo no proshio)",
+    "a": [
+     "Tule Poika Uimaan",
+     "Tule Poika Uimaan"
+    ],
+    "t": [
+     "poika"
+    ]
+   },
+   {
+    "n": "(You're So Square) Baby I Don't Care",
+    "a": [
+     "Baby I Don't Care",
+     "Baby I Don't Care"
+    ],
+    "t": [
+     "baby"
+    ]
+   },
+   {
+    "n": "Baby I Need Your Loving",
+    "a": [
+     "Baby I Need Your Lovin'",
+     "Baby I Need Your Lovin"
+    ],
+    "t": [
+     "baby"
+    ]
+   },
+   {
+    "n": "Comin' Home Baby",
+    "a": [
+     "Coming Home Baby",
+     "Coming Home Baby",
+     "Coming Home Baby"
+    ],
+    "t": [
+     "baby",
+     "koti"
+    ]
+   },
+   {
+    "n": "One for My Baby (and One More for the Road)",
+    "a": [
+     "One For My Baby",
+     "One for My Baby"
+    ],
+    "t": [
+     "baby",
+     "numero"
+    ]
+   },
+   {
+    "n": "Walkin' My Baby Back Home",
+    "a": [
+     "Walking My Baby Back Home",
+     "Walking My Baby Back Home",
+     "Walking My Baby Back Home"
+    ],
+    "t": [
+     "baby",
+     "koti"
+    ]
+   },
+   {
+    "n": "Sitting on Top of the World",
+    "a": [
+     "Sittin' on Top of the World",
+     "Sittin on Top of the World"
+    ],
+    "t": [
+     "maailma"
+    ]
+   },
+   {
+    "n": "Hard Knock Life (Ghetto Anthem)",
+    "a": [
+     "Hard Knock Life",
+     "Hard Knock Life"
+    ],
+    "t": [
+     "elama"
+    ]
+   },
+   {
+    "n": "(There's Gotta Be) More to Life",
+    "a": [
+     "More To Life",
+     "More to Life"
+    ],
+    "t": [
+     "elama"
+    ]
+   },
+   {
+    "n": "Ihanaa Elämää (Raising My Family)",
+    "a": [
+     "Ihanaa Elämää",
+     "Ihanaa Elämää"
+    ],
+    "t": [
+     "elama"
+    ]
+   },
+   {
+    "n": "I'm Coming Home",
+    "a": [
+     "I'm Comin' Home",
+     "I'm Comin Home"
+    ],
+    "t": [
+     "koti"
+    ]
+   },
+   {
+    "n": "(How Could You) Bring Him Home",
+    "a": [
+     "Bring Him Home",
+     "Bring Him Home"
+    ],
+    "t": [
+     "koti"
+    ]
+   },
+   {
+    "n": "Darlin' Be Home Soon",
+    "a": [
+     "Darling Be Home Soon",
+     "Darling Be Home Soon"
+    ],
+    "t": [
+     "koti"
+    ]
+   },
+   {
+    "n": "Tell Me I'm Not Dreamin'",
+    "a": [
+     "Tell Me I'm Not Dreaming",
+     "Tell Me I'm Not Dreaming"
+    ],
+    "t": [
+     "dream"
+    ]
+   },
+   {
+    "n": "In My Dream (With Shiver)",
+    "a": [
+     "In My Dream",
+     "In My Dream"
+    ],
+    "t": [
+     "dream"
+    ]
+   },
+   {
+    "n": "The Impossible Dream (The Quest)",
+    "a": [
+     "The Impossible Dream",
+     "The Impossible Dream"
+    ],
+    "t": [
+     "dream"
+    ]
+   },
+   {
+    "n": "Rock the Party (Off the Hook)",
+    "a": [
+     "Rock the Party",
+     "Rock the Party"
+    ],
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Red River Rock (Rehearsal Tape)",
+    "a": [
+     "Red River Rock",
+     "Red River Rock"
+    ],
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Rock wit U (Awww Baby)",
+    "a": [
+     "Rock wit U",
+     "Rock wit U"
+    ],
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Rockin' Chair",
+    "a": [
+     "Rocking Chair",
+     "Rocking Chair"
+    ],
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "I Will Always Love You",
+    "a": [
+     "I'll Always Love You"
+    ],
+    "t": [
+     "love"
+    ]
+   },
+   {
+    "n": "You've Lost That Lovin' Feelin'",
+    "a": [
+     "You've Lost That Lovin' Feeling"
+    ],
+    "t": [
+     "love"
+    ]
+   },
+   {
+    "n": "Joka päivä ja joka ikinen yö",
+    "a": [
+     "Joka päivä ja jokaikinen yö"
+    ],
+    "t": [
+     "yo"
+    ]
+   },
+   {
+    "n": "Jouluyö, juhlayö",
+    "a": [
+     "Jouluyö, juhlalyö"
+    ],
+    "t": [
+     "yo"
+    ]
+   },
+   {
+    "n": "The Lion Sleeps Tonight",
+    "a": [
+     "Lion Sleeps Tonight"
+    ],
+    "t": [
+     "night"
+    ]
+   },
+   {
+    "n": "O Holy Night",
+    "a": [
+     "Oh Holy Night"
+    ],
+    "t": [
+     "night"
+    ]
+   },
+   {
+    "n": "Last Night a D.J. Saved My Life",
+    "a": [
+     "Last Night A DJ Saved My Life"
+    ],
+    "t": [
+     "elama",
+     "night"
+    ]
+   },
+   {
+    "n": "Sydämeeni Joulun Teen",
+    "a": [
+     "Sydämmeeni joulun teen"
+    ],
+    "t": [
+     "sydan"
+    ]
+   },
+   {
+    "n": "Summertime",
+    "a": [
+     "Summer Time"
+    ],
+    "t": [
+     "summer"
+    ]
+   },
+   {
+    "n": "Safety Dance",
+    "a": [
+     "The Safety Dance"
+    ],
+    "t": [
+     "tanssi"
+    ]
+   },
+   {
+    "n": "Dancing in the Street",
+    "a": [
+     "Dancing In the Streets"
+    ],
+    "t": [
+     "tanssi"
+    ]
+   },
+   {
+    "n": "Myrskyluodon Maija",
+    "a": [
+     "Myrskyluodon Maija 2",
+     "Myrskyloudon Maija"
+    ],
+    "t": [
+     "naisennimi",
+     "numero"
+    ]
+   },
+   {
+    "n": "Johnny B. Goode",
+    "a": [
+     "Johnny B. Good"
+    ],
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "Cotton Eye Joe",
+    "a": [
+     "Cotton-Eyed Joe"
+    ],
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "Suomi-Neito",
+    "a": [
+     "Suomi neito #3"
+    ],
+    "t": [
+     "maa",
+     "numero"
+    ]
+   },
+   {
+    "n": "Sininen ja valkoinen",
+    "a": [
+     "Sininen ja valkonen"
+    ],
+    "t": [
+     "vari"
+    ]
+   },
+   {
+    "n": "Blackbird",
+    "a": [
+     "Black Bird"
+    ],
+    "t": [
+     "elain",
+     "vari"
+    ]
+   },
+   {
+    "n": "Sunday Morning",
+    "a": [
+     "Sunday Mornin'"
+    ],
+    "t": [
+     "viikonpaiva"
+    ]
+   },
+   {
+    "n": "You Are My Sunshine",
+    "a": [
+     "You're My Sunshine"
+    ],
+    "t": [
+     "aurinko"
+    ]
+   },
+   {
+    "n": "Rockstar",
+    "a": [
+     "Rock Star"
+    ],
+    "t": [
+     "rock",
+     "tahti"
+    ]
+   },
+   {
+    "n": "Fireflies",
+    "a": [
+     "Fire Flies"
+    ],
+    "t": [
+     "tuli"
+    ]
+   },
+   {
+    "n": "Boys Don't Cry",
+    "a": [
+     "Boy Don't Cry"
+    ],
+    "t": [
+     "poika"
+    ]
+   },
+   {
+    "n": "Vanhojapoikia viiksekkäitä",
+    "a": [
+     "Vanhoja Poikia Viiksekkäitä"
+    ],
+    "t": [
+     "poika"
+    ]
+   },
+   {
+    "n": "The Little Drummer Boy",
+    "a": [
+     "Little Drummer Boy"
+    ],
+    "t": [
+     "poika"
+    ]
+   },
+   {
+    "n": "Take Me Home, Country Roads",
+    "a": [
+     "Take Me Home Country Road"
+    ],
+    "t": [
+     "koti"
+    ]
+   },
+   {
+    "n": "Wildest Dreams",
+    "a": [
+     "Wildest Dream"
+    ],
+    "t": [
+     "dream"
+    ]
+   },
+   {
+    "n": "Lucid Dreams",
+    "a": [
+     "Lucid Dream"
+    ],
+    "t": [
+     "dream"
+    ]
+   }
+  ],
+  "biisit-hector": [
+   {
+    "n": "Laura (sua kauheesti kaipaan)",
+    "a": [
+     "Laura",
+     "Laura"
+    ]
+   }
+  ],
+  "laulut-elo-biisit": [
+   {
+    "n": "Stayin' Alive",
+    "a": [
+     "Staying Alive",
+     "Staying Alive"
+    ]
+   }
+  ],
+  "r8-biisi-aamu-ilta": [
+   {
+    "n": "Early Morning Rain",
+    "a": [
+     "Early Mornin' Rain",
+     "Early Mornin Rain"
+    ]
+   },
+   {
+    "n": "Sunday Mornin' Comin' Down",
+    "a": [
+     "Sunday Morning Coming Down",
+     "Sunday Morning Coming Down"
+    ]
+   },
+   {
+    "n": "Oh, What a Beautiful Mornin'",
+    "a": [
+     "Oh, What A Beautiful Morning",
+     "Oh, What a Beautiful Morning"
+    ]
+   },
+   {
+    "n": "Good Morning",
+    "a": [
+     "Good Mornin'",
+     "Good Mornin"
+    ]
+   },
+   {
+    "n": "Early Morning",
+    "a": [
+     "Early Mornin'",
+     "Early Mornin"
+    ]
+   },
+   {
+    "n": "Kiss an Angel Good Mornin'",
+    "a": [
+     "Kiss an Angel Good Morning",
+     "Kiss an Angel Good Morning"
+    ]
+   },
+   {
+    "n": "Ensimmäinen aamu - The First Morning",
+    "a": [
+     "Ensimmäinen Aamu",
+     "Ensimmäinen aamu"
+    ]
+   },
+   {
+    "n": "Morning Star",
+    "a": [
+     "The Morningstar",
+     "MorningStar"
+    ]
+   },
+   {
+    "n": "Lauantai-Ilta",
+    "a": [
+     "Lauantaki-Ilta"
+    ]
+   },
+   {
+    "n": "Sunday Morning",
+    "a": [
+     "Sunday Mornin'"
+    ]
+   },
+   {
+    "n": "Varpunen jouluaamuna",
+    "a": [
+     "Varpunen joulu aamuna"
+    ]
+   }
+  ],
+  "r8-biisi-kaunis": [
+   {
+    "n": "Oh, What a Beautiful Mornin'",
+    "a": [
+     "Oh, What A Beautiful Morning",
+     "Oh, What a Beautiful Morning"
+    ]
+   },
+   {
+    "n": "Päivä kaunein on tullut - What a Difference a Day Made",
+    "a": [
+     "Päivä kaunein on tullut",
+     "Päivä kaunein on tullut"
+    ]
+   },
+   {
+    "n": "Kaunein Unelmain - All the Things You Are",
+    "a": [
+     "Kaunein unelmain",
+     "Kaunein Unelmain"
+    ]
+   },
+   {
+    "n": "You're Beautiful",
+    "a": [
+     "You Are Beautiful"
+    ]
+   },
+   {
+    "n": "You Are So Beautiful",
+    "a": [
+     "You're So Beautiful"
+    ]
+   }
+  ],
+  "r8-biisi-helvetti": [
+   {
+    "n": "(You're the) Devil in Disguise",
+    "a": [
+     "Devil In Disguise",
+     "Devil in Disguise"
+    ]
+   },
+   {
+    "n": "Pirun Nyrkki",
+    "a": [
+     "Pirunnyrkki",
+     "PirunNyrkki"
+    ]
+   }
+  ],
+  "r8-biisi-hyva-paha": [
+   {
+    "n": "Feeling Good",
+    "a": [
+     "Feelin' Good",
+     "Feelin Good"
+    ]
+   },
+   {
+    "n": "Good Morning",
+    "a": [
+     "Good Mornin'",
+     "Good Mornin"
+    ]
+   },
+   {
+    "n": "Hey, Good Lookin'",
+    "a": [
+     "Hey Good Looking",
+     "Hey, Good Looking"
+    ]
+   }
+  ],
+  "r8-biisi-vapaa": [
+   {
+    "n": "Free Fallin'",
+    "a": [
+     "Free Falling",
+     "Free Falling"
+    ]
+   },
+   {
+    "n": "Vapaa tyyli / Finvasion",
+    "a": [
+     "Vapaa Tyyli",
+     "Vapaa tyyli"
+    ]
+   },
+   {
+    "n": "Vapaa kuin taivaan lintu",
+    "a": [
+     "Vapaana Kuin Taivaan Lintu"
+    ]
+   }
+  ],
+  "r8-biisi-katu-oh": [
+   {
+    "n": "Oh, What a Beautiful Mornin'",
+    "a": [
+     "Oh, What A Beautiful Morning",
+     "Oh, What a Beautiful Morning"
+    ]
+   },
+   {
+    "n": "La La La",
+    "a": [
+     "Lalala",
+     "LaLaLa"
+    ]
+   },
+   {
+    "n": "O Holy Night",
+    "a": [
+     "Oh Holy Night"
+    ]
+   }
+  ],
+  "s8-biisi-saa": [
+   {
+    "n": "Raindrops Keep Fallin' on My Head",
+    "a": [
+     "Raindrops Keep Falling On My Head",
+     "Raindrops Keep Falling on My Head"
+    ]
+   },
+   {
+    "n": "Singin' in the Rain",
+    "a": [
+     "Singing in the Rain",
+     "Singing in the Rain"
+    ]
+   },
+   {
+    "n": "Raining in My Heart",
+    "a": [
+     "Rainin' in My Heart",
+     "Rainin in My Heart"
+    ]
+   },
+   {
+    "n": "Sunny Day",
+    "a": [
+     "Sunnyday",
+     "SunnyDay"
+    ]
+   },
+   {
+    "n": "Early Morning Rain",
+    "a": [
+     "Early Mornin' Rain",
+     "Early Mornin Rain"
+    ]
+   },
+   {
+    "n": "Myrskyluodon Maija",
+    "a": [
+     "Myrskyluodon Maija 2",
+     "Myrskyloudon Maija"
+    ]
+   },
+   {
+    "n": "You Are My Sunshine",
+    "a": [
+     "You're My Sunshine"
+    ]
+   }
+  ],
+  "s8-biisi-tunne": [
+   {
+    "n": "Feeling Good",
+    "a": [
+     "Feelin' Good",
+     "Feelin Good"
+    ]
+   },
+   {
+    "n": "You've Lost That Lovin' Feelin'",
+    "a": [
+     "You've Lost That Lovin' Feeling",
+     "You've Lost That Loving Feeling"
+    ]
+   },
+   {
+    "n": "Vaarallista onnea - Dangerous Happiness",
+    "a": [
+     "Vaarallista onnea",
+     "Vaarallista onnea"
+    ]
+   },
+   {
+    "n": "I Gotta Feeling",
+    "a": [
+     "I Got a Feeling",
+     "I Got a Feelin'"
+    ]
+   }
+  ],
+  "s8-biisi-ranta": [
+   {
+    "n": "Taakse taivaan rannan - Le ragazze al mare",
+    "a": [
+     "Taakse taivaan rannan",
+     "Taakse taivaan rannan"
+    ]
+   },
+   {
+    "n": "Solvikin rannalla - Afton på Solvik",
+    "a": [
+     "Solvikin rannalla",
+     "Solvikin rannalla"
+    ]
+   },
+   {
+    "n": "Tyyssaaren tyttönen - Jungfrun på jungfrusund",
+    "a": [
+     "Tyyssaaren tyttönen",
+     "Tyyssaaren tyttönen"
+    ]
+   },
+   {
+    "n": "Islands in the Stream",
+    "a": [
+     "Island in the Stream"
+    ]
+   }
+  ],
+  "s8-biisi-metsa": [
+   {
+    "n": "She'll Be Coming 'Round the Mountain",
+    "a": [
+     "She'll Be Comin' Round the Mountain",
+     "She'll Be Comin 'Round the Mountain"
+    ]
+   }
+  ],
+  "s8-biisi-lento": [
+   {
+    "n": "Flying",
+    "a": [
+     "Flyin'",
+     "Flyin"
+    ]
+   },
+   {
+    "n": "Siivet saan - Reasons",
+    "a": [
+     "Siivet Saan",
+     "Siivet saan"
+    ]
+   },
+   {
+    "n": "Flyin' High (In the Friendly Sky)",
+    "a": [
+     "Flying High",
+     "Flying High"
+    ]
+   },
+   {
+    "n": "Black Butterfly / Kaze ni Fukarete",
+    "a": [
+     "Black Butterfly",
+     "Black Butterfly"
+    ]
+   }
+  ],
+  "s8-biisi-juosta": [
+   {
+    "n": "Running",
+    "a": [
+     "Runnin'",
+     "Runnin"
+    ]
+   },
+   {
+    "n": "Walking Away",
+    "a": [
+     "Walkin' Away",
+     "Walkin Away"
+    ]
+   },
+   {
+    "n": "Long Train Runnin'",
+    "a": [
+     "Long Train Running",
+     "Long Train Running"
+    ]
+   },
+   {
+    "n": "Keep On Running",
+    "a": [
+     "Keep On Runnin'",
+     "Keep On Runnin"
+    ]
+   },
+   {
+    "n": "Walking on the Moon",
+    "a": [
+     "Walkin' on the Moon",
+     "Walkin on the Moon"
+    ]
+   },
+   {
+    "n": "Running Out of Time",
+    "a": [
+     "Runnin' Out Of Time",
+     "Runnin Out of Time"
+    ]
+   },
+   {
+    "n": "Walking the Dog",
+    "a": [
+     "Walkin' the Dog",
+     "Walkin the Dog"
+    ]
+   },
+   {
+    "n": "Keep on Walkin'",
+    "a": [
+     "Keep On Walking",
+     "Keep on Walking"
+    ]
+   },
+   {
+    "n": "Walking in the Rain with the One I Love",
+    "a": [
+     "Walkin' in the Rain with the One I Love",
+     "Walkin in the Rain with the One I Love"
+    ]
+   },
+   {
+    "n": "Walkin' My Baby Back Home",
+    "a": [
+     "Walking My Baby Back Home",
+     "Walking My Baby Back Home"
+    ]
+   },
+   {
+    "n": "Running Away",
+    "a": [
+     "Runnin' Away",
+     "Runnin Away"
+    ]
+   },
+   {
+    "n": "Running Bear",
+    "a": [
+     "Runnin' Bear",
+     "Runnin Bear"
+    ]
+   }
+  ],
+  "s8-biisi-tule": [
+   {
+    "n": "Santa Claus Is Coming To Town",
+    "a": [
+     "Santa Claus Is Comin' to Town",
+     "Santa Claus Is Comin To Town"
+    ]
+   },
+   {
+    "n": "Coming Home",
+    "a": [
+     "Comin' Home",
+     "Comin Home"
+    ]
+   },
+   {
+    "n": "Se päivä tulee kerran - The Way It Used To Be",
+    "a": [
+     "Se päivä tulee kerran",
+     "Se päivä tulee kerran"
+    ]
+   },
+   {
+    "n": "Päivä kaunein on tullut - What a Difference a Day Made",
+    "a": [
+     "Päivä kaunein on tullut",
+     "Päivä kaunein on tullut"
+    ]
+   },
+   {
+    "n": "Sunday Mornin' Comin' Down",
+    "a": [
+     "Sunday Morning Coming Down",
+     "Sunday Morning Coming Down"
+    ]
+   },
+   {
+    "n": "She'll Be Coming 'Round the Mountain",
+    "a": [
+     "She'll Be Comin' Round the Mountain",
+     "She'll Be Comin 'Round the Mountain"
+    ]
+   },
+   {
+    "n": "You've Got Another Thing Comin'",
+    "a": [
+     "You've Got Another Thing Coming",
+     "You've Got Another Thing Coming"
+    ]
+   },
+   {
+    "n": "O Come, All Ye Faithful",
+    "a": [
+     "Oh, Come All Ye Faithful"
+    ]
+   }
+  ],
+  "ulkom-kantribiisi": [
+   {
+    "n": "Hey, Good Lookin'",
+    "a": [
+     "Hey Good Looking",
+     "Hey, Good Looking"
+    ]
+   },
+   {
+    "n": "(Ghost) Riders In the Sky",
+    "a": [
+     "Riders In the Sky",
+     "Riders In the Sky"
+    ]
+   },
+   {
+    "n": "Your Cheatin' Heart",
+    "a": [
+     "Your Cheating Heart",
+     "Your Cheating Heart"
+    ]
+   },
+   {
+    "n": "Kiss an Angel Good Mornin'",
+    "a": [
+     "Kiss an Angel Good Morning",
+     "Kiss an Angel Good Morning"
+    ]
+   },
+   {
+    "n": "Take Me Home, Country Roads",
+    "a": [
+     "Take Me Home Country Road"
+    ]
+   },
+   {
+    "n": "Cotton Eye Joe",
+    "a": [
+     "Cotton-Eyed Joe"
+    ]
+   },
+   {
+    "n": "I Will Always Love You",
+    "a": [
+     "I'll Always Love You"
+    ]
+   },
+   {
+    "n": "Country Roads",
+    "a": [
+     "Country Road"
+    ]
+   }
+  ],
+  "ulkom-soulbiisi": [
+   {
+    "n": "What's Going On",
+    "a": [
+     "What's Goin' On",
+     "What's Goin On"
+    ]
+   },
+   {
+    "n": "Feeling Good",
+    "a": [
+     "Feelin' Good",
+     "Feelin Good"
+    ]
+   },
+   {
+    "n": "Don't Let Go (Love)",
+    "a": [
+     "Don't Let Go",
+     "Don't Let Go"
+    ]
+   },
+   {
+    "n": "Hold On, I'm Comin'",
+    "a": [
+     "Hold On I'm Coming",
+     "Hold On, I'm Coming"
+    ]
+   },
+   {
+    "n": "Girls Just Wanna Have Fun",
+    "a": [
+     "Girls Just Want to Have Fun",
+     "Girls Just want to Have Fun"
+    ]
+   },
+   {
+    "n": "I Will Always Love You",
+    "a": [
+     "I'll Always Love You"
+    ]
+   },
+   {
+    "n": "(Sittin' On) The Dock of the Bay",
+    "a": [
+     "(Sitting On) The Dock of the Bay"
+    ]
+   }
+  ],
+  "uudet-kirjain-ulk": [
+   {
+    "n": "Stayin' Alive",
+    "a": [
+     "Staying Alive",
+     "Staying Alive"
+    ]
+   },
+   {
+    "n": "Keep On Moving",
+    "a": [
+     "Keep on Movin'",
+     "Keep On Movin"
+    ]
+   },
+   {
+    "n": "Keep On Running",
+    "a": [
+     "Keep On Runnin'",
+     "Keep On Runnin"
+    ]
+   },
+   {
+    "n": "Kiss an Angel Good Mornin'",
+    "a": [
+     "Kiss an Angel Good Morning",
+     "Kiss an Angel Good Morning"
+    ]
+   },
+   {
+    "n": "The Fox (What Does the Fox Say?)",
+    "a": [
+     "The Fox",
+     "The Fox"
+    ]
+   },
+   {
+    "n": "Papa Was a Rollin' Stone",
+    "a": [
+     "Papa Was a Rolling Stone",
+     "Papa Was a Rolling Stone"
+    ]
+   },
+   {
+    "n": "House of the Rising Sun",
+    "a": [
+     "House of the Risin' Sun",
+     "House of the Risin Sun",
+     "The House of the Rising Sun"
+    ]
+   },
+   {
+    "n": "Living In America",
+    "a": [
+     "Livin' In America",
+     "Livin In America"
+    ]
+   },
+   {
+    "n": "Sex Bomb",
+    "a": [
+     "Sexbomb",
+     "SexBomb"
+    ]
+   },
+   {
+    "n": "Santa Claus Is Coming To Town",
+    "a": [
+     "Santa Claus Is Comin' to Town",
+     "Santa Claus Is Comin To Town"
+    ]
+   },
+   {
+    "n": "Say Something",
+    "a": [
+     "Say Somethin'",
+     "Say Somethin"
+    ]
+   },
+   {
+    "n": "Somethin' Stupid",
+    "a": [
+     "Something Stupid",
+     "Something Stupid"
+    ]
+   },
+   {
+    "n": "Street Spirit (Fade Out)",
+    "a": [
+     "Street Spirit",
+     "Street Spirit"
+    ]
+   },
+   {
+    "n": "Summer Love",
+    "a": [
+     "Summerlove",
+     "SummerLove"
+    ]
+   },
+   {
+    "n": "Signed, Sealed, Delivered (I'm Yours)",
+    "a": [
+     "Signed, Sealed, Delivered",
+     "Signed, Sealed, Delivered"
+    ]
+   },
+   {
+    "n": "Keep on Walkin'",
+    "a": [
+     "Keep On Walking",
+     "Keep on Walking"
+    ]
+   },
+   {
+    "n": "Keep on Dancing",
+    "a": [
+     "Keep On Dancin'",
+     "Keep on Dancin"
+    ]
+   },
+   {
+    "n": "Keep a Knockin'",
+    "a": [
+     "Keep a Knocking",
+     "Keep a Knocking"
+    ]
+   },
+   {
+    "n": "Komm, gib mir deine Hand / Sie liebt dich",
+    "a": [
+     "Komm, gib mir deine Hand",
+     "Komm, gib mir deine Hand"
+    ]
+   },
+   {
+    "n": "Master Blaster (Jammin')",
+    "a": [
+     "Master Blaster",
+     "Master Blaster"
+    ]
+   },
+   {
+    "n": "My Songs Know What You Did In the Dark (Light Em Up)",
+    "a": [
+     "My Songs Know What You Did in the Dark",
+     "My Songs Know What You Did In the Dark"
+    ]
+   },
+   {
+    "n": "My Life",
+    "a": [
+     "m y . l i f e",
+     "MyLife"
+    ]
+   },
+   {
+    "n": "Missing U",
+    "a": [
+     "Missin U",
+     "Missin U"
+    ]
+   },
+   {
+    "n": "Movin' Out (Anthony's Song)",
+    "a": [
+     "Movin' Out",
+     "Movin' Out",
+     "Moving Out",
+     "Moving Out"
+    ]
+   },
+   {
+    "n": "My Only Wish (This Year)",
+    "a": [
+     "My Only Wish",
+     "My Only Wish"
+    ]
+   },
+   {
+    "n": "Mele Kalikimaka",
+    "a": [
+     "Melekalikimaka",
+     "MeleKalikimaka"
+    ]
+   },
+   {
+    "n": "Tumbling Dice",
+    "a": [
+     "Tumblin' dice",
+     "Tumblin Dice"
+    ]
+   },
+   {
+    "n": "Paying the Cost to Be the Boss",
+    "a": [
+     "Payin' the Cost to Be the Boss",
+     "Payin the Cost to Be the Boss"
+    ]
+   },
+   {
+    "n": "How Does a Moment Last Forever (Music Box)",
+    "a": [
+     "How Does a Moment Last Forever",
+     "How Does a Moment Last Forever"
+    ]
+   },
+   {
+    "n": "Hey, Good Lookin'",
+    "a": [
+     "Hey Good Looking",
+     "Hey, Good Looking"
+    ]
+   },
+   {
+    "n": "How Sweet It Is (To Be Loved By You)",
+    "a": [
+     "How Sweet It Is",
+     "How Sweet It Is"
+    ]
+   },
+   {
+    "n": "Against All Odds (Take a Look at Me Now)",
+    "a": [
+     "Against All Odds",
+     "Against All Odds"
+    ]
+   },
+   {
+    "n": "All I Wanna Do",
+    "a": [
+     "All I Want to Do",
+     "All I want to Do"
+    ]
+   },
+   {
+    "n": "Aranjuez mon amour (Sur le thème du 2e mouvement du concerto de j rodrigo)",
+    "a": [
+     "Aranjuez, mon amour",
+     "Aranjuez mon amour"
+    ]
+   },
+   {
+    "n": "Alive and Kicking",
+    "a": [
+     "Alive and Kickin'",
+     "Alive and Kickin"
+    ]
+   },
+   {
+    "n": "Alabama Song (Whisky Bar)",
+    "a": [
+     "Alabama Song",
+     "Alabama Song"
+    ]
+   },
+   {
+    "n": "After Hours",
+    "a": [
+     "Afterhours",
+     "AfterHours"
+    ]
+   },
+   {
+    "n": "Leave Me Alone",
+    "a": [
+     "leavemealone",
+     "LeaveMeAlone"
+    ]
+   },
+   {
+    "n": "L'etè indien (Africa)",
+    "a": [
+     "L'Été indien",
+     "L'etè indien"
+    ]
+   },
+   {
+    "n": "La La La",
+    "a": [
+     "LALALA",
+     "LaLaLa"
+    ]
+   },
+   {
+    "n": "Look Away",
+    "a": [
+     "Lookaway",
+     "LookAway"
+    ]
+   },
+   {
+    "n": "Lover Man",
+    "a": [
+     "Loverman",
+     "LoverMan"
+    ]
+   },
+   {
+    "n": "Let It Go",
+    "a": [
+     "Letitgo",
+     "LetItGo"
+    ]
+   },
+   {
+    "n": "Long Train Runnin'",
+    "a": [
+     "Long Train Running",
+     "Long Train Running"
+    ]
+   },
+   {
+    "n": "Sweet Caroline",
+    "a": [
+     "Sweet Carolne"
+    ]
+   },
+   {
+    "n": "The Sound of Silence",
+    "a": [
+     "The Sounds of Silence"
+    ]
+   },
+   {
+    "n": "Mockingbird",
+    "a": [
+     "Mocking Bird"
+    ]
+   },
+   {
+    "n": "Take Me Home, Country Roads",
+    "a": [
+     "Take Me Home Country Road"
+    ]
+   },
+   {
+    "n": "The Rhythm of the Night",
+    "a": [
+     "The Rythm of the Night"
+    ]
+   },
+   {
+    "n": "Hallelujah",
+    "a": [
+     "Halleluja"
+    ]
+   },
+   {
+    "n": "Another Brick In the Wall, Pt. 2",
+    "a": [
+     "Another Brick In The Wall (Part 2)"
+    ]
+   },
+   {
+    "n": "Anti-Hero",
+    "a": [
+     "Antihero"
+    ]
+   },
+   {
+    "n": "Losing My Religion",
+    "a": [
+     "Losing My Religion 1"
+    ]
+   },
+   {
+    "n": "La vie en rose",
+    "a": [
+     "La Vi en Rose"
+    ]
+   }
+  ],
+  "s8-biisi-ylos": [
+   {
+    "n": "Going Down",
+    "a": [
+     "Goin' Down",
+     "Goin Down"
+    ]
+   },
+   {
+    "n": "Sunday Mornin' Comin' Down",
+    "a": [
+     "Sunday Morning Coming Down",
+     "Sunday Morning Coming Down"
+    ]
+   },
+   {
+    "n": "Giving Up",
+    "a": [
+     "Givin' Up",
+     "Givin Up"
+    ]
+   }
+  ],
+  "s8-biisi-laulaa": [
+   {
+    "n": "Soitin vain kun taas sua kaipaan - I Just Called To Say I Love You",
+    "a": [
+     "Soitin Vain Kun Taas Sua Kaipaan",
+     "Soitin vain kun taas sua kaipaan"
+    ]
+   },
+   {
+    "n": "Laula kanssain - Sing My Love Song",
+    "a": [
+     "Laula Kanssain",
+     "Laula kanssain"
+    ]
+   },
+   {
+    "n": "Singin' in the Rain",
+    "a": [
+     "Singing in the Rain",
+     "Singing in the Rain"
+    ]
+   },
+   {
+    "n": "Pappa kuplettejaan lauloi - My Daddy Was a Song and Dance Man",
+    "a": [
+     "Pappa kuplettejaan lauloi",
+     "Pappa kuplettejaan lauloi"
+    ]
+   },
+   {
+    "n": "Kun lauloin uudestaan - The Night They Drove Old Dixie Down",
+    "a": [
+     "Kun lauloin uudestaan",
+     "Kun lauloin uudestaan"
+    ]
+   }
+  ],
+  "s8-biisi-kaupunki": [
+   {
+    "n": "Santa Claus Is Comin' to Town",
+    "a": [
+     "Santa Claus Is Coming To Town",
+     "Santa Claus Is Coming to Town"
+    ]
+   },
+   {
+    "n": "Small Town",
+    "a": [
+     "Smalltown",
+     "SmallTown"
+    ]
+   },
+   {
+    "n": "Ghost Town",
+    "a": [
+     "Ghosttown",
+     "GhostTown"
+    ]
+   },
+   {
+    "n": "Smalltown Boy",
+    "a": [
+     "Small Town Boy"
+    ]
+   },
+   {
+    "n": "My Hometown",
+    "a": [
+     "My Home Town"
+    ]
+   }
+  ],
+  "s8-biisi-alku-i": [
+   {
+    "n": "I Was Made for Lovin' You",
+    "a": [
+     "I Was Made for Loving You",
+     "I Was Made for Loving You"
+    ]
+   },
+   {
+    "n": "I Wanna Be Loved by You",
+    "a": [
+     "I Want to Be Loved by You",
+     "I want to Be Loved by You"
+    ]
+   },
+   {
+    "n": "I've Been Loving You Too Long",
+    "a": [
+     "I've Been Lovin' You Too Long",
+     "I've Been Lovin You Too Long"
+    ]
+   },
+   {
+    "n": "I Just Want to Make Love to You",
+    "a": [
+     "I Just Wanna Make Love To You",
+     "I Just wanna Make Love to You"
+    ]
+   },
+   {
+    "n": "I Wanna Be Your Dog",
+    "a": [
+     "I Want To Be Your Dog",
+     "I want to Be Your Dog"
+    ]
+   },
+   {
+    "n": "I Wanna Love You",
+    "a": [
+     "I Want to Love You",
+     "I want to Love You"
+    ]
+   },
+   {
+    "n": "I Don't Want to Miss a Thing",
+    "a": [
+     "I Don't Wanna Miss a Thing",
+     "I Don't wanna Miss a Thing"
+    ]
+   },
+   {
+    "n": "I Don't Want to Talk About It",
+    "a": [
+     "I Don't Wanna Talk About It",
+     "I Don't wanna Talk About It"
+    ]
+   },
+   {
+    "n": "I Will Always Love You",
+    "a": [
+     "I'll Always Love You"
+    ]
+   },
+   {
+    "n": "I Gotta Feeling",
+    "a": [
+     "I Got a Feeling",
+     "I Got a Feelin'"
+    ]
+   },
+   {
+    "n": "I Shot the Sheriff",
+    "a": [
+     "I Shot the Sherriff"
+    ]
+   },
+   {
+    "n": "I'll Be There for You",
+    "a": [
+     "I Will Be There for You"
+    ]
+   }
+  ],
+  "s8-biisi-alku-the": [
+   {
+    "n": "The Shoop Shoop Song (It's in His Kiss)",
+    "a": [
+     "The Shoop Shoop Song",
+     "The Shoop Shoop Song"
+    ]
+   },
+   {
+    "n": "The Fox (What Does the Fox Say?)",
+    "a": [
+     "The Fox",
+     "The Fox"
+    ]
+   },
+   {
+    "n": "The Sun Ain't Gonna Shine (Anymore)",
+    "a": [
+     "The Sun Ain't Gonna Shine",
+     "The Sun Ain't Gonna Shine"
+    ]
+   },
+   {
+    "n": "The Sound of Silence",
+    "a": [
+     "The Sounds of Silence"
+    ]
+   },
+   {
+    "n": "The Way You Make Me Feel",
+    "a": [
+     "The Way U Make Me Feel"
+    ]
+   }
+  ],
+  "s8-biisi-koira-kissa": [
+   {
+    "n": "An Cat Dubh / Into the Heart",
+    "a": [
+     "An Cat Dubh",
+     "An Cat Dubh"
+    ]
+   },
+   {
+    "n": "Walking the Dog",
+    "a": [
+     "Walkin' the Dog",
+     "Walkin the Dog"
+    ]
+   },
+   {
+    "n": "I Wanna Be Your Dog",
+    "a": [
+     "I Want To Be Your Dog",
+     "I want to Be Your Dog"
+    ]
+   },
+   {
+    "n": "Everybody Wants to Be a Cat",
+    "a": [
+     "Ev'rybody Wants to Be a Cat"
+    ]
+   },
+   {
+    "n": "Black Dog",
+    "a": [
+     "The Black Dog"
+    ]
+   }
+  ],
+  "s8-biisi-lintu": [
+   {
+    "n": "Feed the Birds (Tuppence a Bag)",
+    "a": [
+     "Feed the Birds",
+     "Feed the Birds"
+    ]
+   },
+   {
+    "n": "Blackbird",
+    "a": [
+     "Black Bird"
+    ]
+   },
+   {
+    "n": "Mockingbird",
+    "a": [
+     "Mocking Bird"
+    ]
+   }
+  ],
+  "s8-biisi-ota-anna": [
+   {
+    "n": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+    "a": [
+     "Gimme, Gimme, Gimme",
+     "Gimme! Gimme! Gimme!"
+    ]
+   },
+   {
+    "n": "Anna, kulta anna - Hands Up",
+    "a": [
+     "Anna Kulta Anna",
+     "Anna, kulta anna"
+    ]
+   },
+   {
+    "n": "Take It Slow (Bullit)",
+    "a": [
+     "Take It Slow",
+     "Take It Slow"
+    ]
+   },
+   {
+    "n": "Take Me Home, Country Roads",
+    "a": [
+     "Take Me Home Country Road"
+    ]
+   },
+   {
+    "n": "The Winner Takes It All",
+    "a": [
+     "Winner Takes It All",
+     "Winner Takes All"
+    ]
+   }
+  ],
+  "s8-biisi-menna": [
+   {
+    "n": "Kun lähdet armeijaan - You're In The Army Now",
+    "a": [
+     "Kun lähdet armeijaan",
+     "Kun lähdet armeijaan"
+    ]
+   },
+   {
+    "n": "(Sweet Sweet Baby) Since You've Been Gone",
+    "a": [
+     "Since You've Been Gone",
+     "Since You've Been Gone"
+    ]
+   },
+   {
+    "n": "(Crack It) Something Going On",
+    "a": [
+     "Something Going On",
+     "Something Going On"
+    ]
+   },
+   {
+    "n": "When the Saints Go Marching In",
+    "a": [
+     "When The Saints Go Marchin' In",
+     "When the Saints Go Marchin In"
+    ]
+   },
+   {
+    "n": "The Show Must Go On",
+    "a": [
+     "Show Must Go On"
+    ]
+   },
+   {
+    "n": "Sun Täytyy Mennä",
+    "a": [
+     "Sun täytyi mennä"
+    ]
+   }
+  ],
+  "s8-biisi-sweet": [
+   {
+    "n": "Sweet Dreams (Are Made of This)",
+    "a": [
+     "Sweet Dreams",
+     "Sweet Dreams"
+    ]
+   },
+   {
+    "n": "How Sweet It Is (To Be Loved by You)",
+    "a": [
+     "How Sweet It Is",
+     "How Sweet It Is"
+    ]
+   },
+   {
+    "n": "The Sweet Hello, the Sad Goodbye (Bassflow Remake)",
+    "a": [
+     "The Sweet Hello, The Sad Goodbye",
+     "The Sweet Hello, the Sad Goodbye"
+    ]
+   },
+   {
+    "n": "Sweet Disposition (a moment, a love)",
+    "a": [
+     "Sweet Disposition",
+     "Sweet Disposition"
+    ]
+   },
+   {
+    "n": "Sweet Caroline",
+    "a": [
+     "Sweet Carolne"
+    ]
+   },
+   {
+    "n": "The Sweet Escape",
+    "a": [
+     "Sweet Escape"
+    ]
+   }
+  ],
+  "s8-biisi-takaisin": [
+   {
+    "n": "Back to Life (However Do You Want Me)",
+    "a": [
+     "Back to Life",
+     "Back to Life"
+    ]
+   },
+   {
+    "n": "Looking Back",
+    "a": [
+     "Lookin' Back",
+     "Lookin Back"
+    ]
+   },
+   {
+    "n": "Soitin vain kun taas sua kaipaan - I Just Called To Say I Love You",
+    "a": [
+     "Soitin Vain Kun Taas Sua Kaipaan",
+     "Soitin vain kun taas sua kaipaan"
+    ]
+   },
+   {
+    "n": "Alone Again (Naturally)",
+    "a": [
+     "Alone Again",
+     "Alone Again"
+    ]
+   },
+   {
+    "n": "Until You Come Back to Me (That's What I'm Gonna Do)",
+    "a": [
+     "Until You Come Back to Me",
+     "Until You Come Back to Me"
+    ]
+   },
+   {
+    "n": "Kuljen taas kotiin päin",
+    "a": [
+     "Kuljen Taas Kotiinpäin"
+    ]
+   }
+  ],
+  "s8-biisi-rikki": [
+   {
+    "n": "Break On Through (To the Other Side)",
+    "a": [
+     "Break On Through",
+     "Break On Through"
+    ]
+   },
+   {
+    "n": "Breaking My Heart",
+    "a": [
+     "Breakin' My Heart",
+     "Breakin My Heart"
+    ]
+   },
+   {
+    "n": "Breakin' Down",
+    "a": [
+     "Breaking Down",
+     "Breaking Down"
+    ]
+   },
+   {
+    "n": "Boulevard of Broken Dreams",
+    "a": [
+     "The Boulevard of Broken Dreams"
+    ]
+   }
+  ],
+  "s8-biisi-usko-toivo": [
+   {
+    "n": "Don't Stop Believin'",
+    "a": [
+     "Don't Stop Believing",
+     "Don't Stop Believing"
+    ]
+   },
+   {
+    "n": "Särkyneen toiveen katu - the Boulevard of Broken Dreams",
+    "a": [
+     "Särkyneen toiveen katu",
+     "Särkyneen toiveen katu"
+    ]
+   },
+   {
+    "n": "I Just Can't Help Believin'",
+    "a": [
+     "I Just Can't Help Believing",
+     "I Just Can't Help Believing"
+    ]
+   }
+  ],
+  "s8-biisi-ovi": [
+   {
+    "n": "Ikkunaprinssi - Glendora",
+    "a": [
+     "Ikkunaprinssi",
+     "Ikkunaprinssi"
+    ]
+   }
+  ],
+  "s8-biisi-odottaa": [
+   {
+    "n": "Wait So Long (Why Do I Have To)",
+    "a": [
+     "Wait So Long",
+     "Wait So Long"
+    ]
+   },
+   {
+    "n": "Time Won't Wait (For Me)",
+    "a": [
+     "Time Won't Wait",
+     "Time Won't Wait"
+    ]
+   },
+   {
+    "n": "I Don't Wanna Wait",
+    "a": [
+     "I Don't Want to Wait",
+     "I Don't want to Wait"
+    ]
+   }
+  ],
+  "s8-biisi-nukkua": [
+   {
+    "n": "Sleepwalking",
+    "a": [
+     "Sleepwalkin'",
+     "Sleepwalkin"
+    ]
+   },
+   {
+    "n": "Mökit nukkuu lumiset (Snowbound Cottages Sleep)",
+    "a": [
+     "Mökit nukkuu lumiset",
+     "Mökit nukkuu lumiset"
+    ]
+   },
+   {
+    "n": "Päivät kuin unta - Seasons In the Sun",
+    "a": [
+     "Päivät kuin unta",
+     "Päivät kuin unta"
+    ]
+   },
+   {
+    "n": "The Lion Sleeps Tonight",
+    "a": [
+     "Lion Sleeps Tonight"
+    ]
+   },
+   {
+    "n": "Nukkumatti",
+    "a": [
+     "Nukku-Matti"
+    ]
+   }
+  ],
+  "s8-biisi-puhua": [
+   {
+    "n": "Say Something",
+    "a": [
+     "Say Somethin'",
+     "Say Somethin"
+    ]
+   },
+   {
+    "n": "Talking to the Moon",
+    "a": [
+     "Talkin' to the Moon",
+     "Talkin to the Moon"
+    ]
+   },
+   {
+    "n": "Say It Loud – I'm Black and I'm Proud",
+    "a": [
+     "Say It Loud",
+     "Say It Loud"
+    ]
+   },
+   {
+    "n": "Tell Me I'm Not Dreamin'",
+    "a": [
+     "Tell Me I'm Not Dreaming",
+     "Tell Me I'm Not Dreaming"
+    ]
+   },
+   {
+    "n": "Talk Talk",
+    "a": [
+     "TalkTalk",
+     "TalkTalk"
+    ]
+   },
+   {
+    "n": "Talking 'Bout My Baby",
+    "a": [
+     "Talkin' bout My Baby",
+     "Talkin 'Bout My Baby"
+    ]
+   },
+   {
+    "n": "Talkin' Blues",
+    "a": [
+     "Talking Blues",
+     "Talking Blues"
+    ]
+   },
+   {
+    "n": "I Don't Want to Talk About It",
+    "a": [
+     "I Don't Wanna Talk About It",
+     "I Don't wanna Talk About It"
+    ]
+   },
+   {
+    "n": "Mama Told Me (Not to Come)",
+    "a": [
+     "Mama Told Me",
+     "Mama Told Me"
+    ]
+   }
+  ],
+  "s8-biisi-katsoa": [
+   {
+    "n": "Looking at Me",
+    "a": [
+     "Lookin' at Me",
+     "Lookin at Me"
+    ]
+   },
+   {
+    "n": "Hey, Good Lookin'",
+    "a": [
+     "Hey Good Looking",
+     "Hey, Good Looking"
+    ]
+   },
+   {
+    "n": "Looking Back",
+    "a": [
+     "Lookin' Back",
+     "Lookin Back"
+    ]
+   },
+   {
+    "n": "Look Away",
+    "a": [
+     "Lookaway",
+     "LookAway"
+    ]
+   },
+   {
+    "n": "Looking for Love",
+    "a": [
+     "Lookin' for Love",
+     "Lookin for Love"
+    ]
+   },
+   {
+    "n": "Jos katsot silmiini - Woman In Love",
+    "a": [
+     "Jos katsot silmiini",
+     "Jos katsot silmiini"
+    ]
+   },
+   {
+    "n": "The Look of Love",
+    "a": [
+     "Look of Love"
+    ]
+   },
+   {
+    "n": "I Saw Mommy Kissing Santa Claus",
+    "a": [
+     "I Saw Mummy Kissing Santa Claus"
+    ]
+   }
+  ],
+  "s8-biisi-feel": [
+   {
+    "n": "You've Lost That Lovin' Feelin'",
+    "a": [
+     "You've Lost That Lovin' Feeling",
+     "You've Lost That Loving Feeling"
+    ]
+   },
+   {
+    "n": "I Gotta Feeling",
+    "a": [
+     "I Got a Feeling"
+    ]
+   },
+   {
+    "n": "The Way You Make Me Feel",
+    "a": [
+     "The Way U Make Me Feel"
+    ]
+   }
+  ],
+  "s8-biisi-stop": [
+   {
+    "n": "Stayin' Alive",
+    "a": [
+     "Staying Alive",
+     "Staying Alive"
+    ]
+   },
+   {
+    "n": "Can't Stop Loving You",
+    "a": [
+     "Can't Stop Lovin' You",
+     "Can't Stop Lovin You"
+    ]
+   },
+   {
+    "n": "Don't Stop Believin'",
+    "a": [
+     "Don't Stop Believing",
+     "Don't Stop Believing"
+    ]
+   },
+   {
+    "n": "Non Stop",
+    "a": [
+     "Nonstop",
+     "NonStop"
+    ]
+   },
+   {
+    "n": "Staying Power",
+    "a": [
+     "Stayin' Power",
+     "Stayin Power"
+    ]
+   }
+  ],
+  "s8-biisi-liike": [
+   {
+    "n": "Shake Your Body (Down to the Ground)",
+    "a": [
+     "Shake Your Body",
+     "Shake Your Body"
+    ]
+   },
+   {
+    "n": "Shake, Rattle and Roll",
+    "a": [
+     "Shake Rattle an'roll",
+     "Shake,RattleandRoll"
+    ]
+   },
+   {
+    "n": "Shake a Tail Feather",
+    "a": [
+     "Shake Ya Tailfeather"
+    ]
+   }
+  ],
+  "s8-biisi-jos": [
+   {
+    "n": "If You Were a Woman (And I Was a Man)",
+    "a": [
+     "If You Were a Woman",
+     "If You Were a Woman"
+    ]
+   },
+   {
+    "n": "Jos jotain yrittää (Harva meistä on rautaa)",
+    "a": [
+     "Jos jotain yrittää",
+     "Jos jotain yrittää"
+    ]
+   },
+   {
+    "n": "If I Lose Myself (Alesso vs OneRepublic)",
+    "a": [
+     "If I Lose Myself",
+     "If I Lose Myself"
+    ]
+   },
+   {
+    "n": "Itke vaan jos helpottaa - Tell the Boys",
+    "a": [
+     "Itke vaan jos helpottaa",
+     "Itke vaan jos helpottaa"
+    ]
+   },
+   {
+    "n": "If I Ruled the World (Imagine That)",
+    "a": [
+     "If I Ruled the World",
+     "If I Ruled the World"
+    ]
+   },
+   {
+    "n": "Hei jos mentäis naimisiin - I Can't Give You Anything, but My Love",
+    "a": [
+     "Hei jos mentäis naimisiin",
+     "Hei jos mentäis naimisiin"
+    ]
+   },
+   {
+    "n": "Jos rakas sulle oisin - Ob du mich wirklich lieb hast",
+    "a": [
+     "Jos rakas sulle oisin",
+     "Jos rakas sulle oisin"
+    ]
+   },
+   {
+    "n": "Jos katsot silmiini - Woman In Love",
+    "a": [
+     "Jos katsot silmiini",
+     "Jos katsot silmiini"
+    ]
+   },
+   {
+    "n": "Jos Mä Oisin Sun Mies",
+    "a": [
+     "Jos mä olisin sun mies"
+    ]
+   }
+  ],
+  "s8-biisi-kun": [
+   {
+    "n": "Kun lähdet armeijaan - You're In The Army Now",
+    "a": [
+     "Kun lähdet armeijaan",
+     "Kun lähdet armeijaan"
+    ]
+   },
+   {
+    "n": "Soitin vain kun taas sua kaipaan - I Just Called To Say I Love You",
+    "a": [
+     "Soitin Vain Kun Taas Sua Kaipaan",
+     "Soitin vain kun taas sua kaipaan"
+    ]
+   },
+   {
+    "n": "When the Saints Go Marching In",
+    "a": [
+     "When The Saints Go Marchin' In",
+     "When the Saints Go Marchin In"
+    ]
+   },
+   {
+    "n": "Kun lauloin uudestaan - The Night They Drove Old Dixie Down",
+    "a": [
+     "Kun lauloin uudestaan",
+     "Kun lauloin uudestaan"
+    ]
+   }
+  ],
+  "s8-biisi-vain": [
+   {
+    "n": "It's Only Rock 'N' Roll (But I Like It)",
+    "a": [
+     "It's Only Rock'n'roll",
+     "It's Only Rock 'N' Roll"
+    ]
+   },
+   {
+    "n": "My Only Wish (This Year)",
+    "a": [
+     "My Only Wish",
+     "My Only Wish"
+    ]
+   },
+   {
+    "n": "Girls Just Want to Have Fun",
+    "a": [
+     "Girls Just Wanna Have Fun",
+     "Girls Just wanna Have Fun"
+    ]
+   },
+   {
+    "n": "Just Sing (Trolls World Tour)",
+    "a": [
+     "Just Sing",
+     "Just Sing"
+    ]
+   },
+   {
+    "n": "Käymään vain (Le stagioni dell'amore)",
+    "a": [
+     "Käymään vain",
+     "Käymään vain"
+    ]
+   },
+   {
+    "n": "Just Dropped In (To See What Condition My Condition Was In)",
+    "a": [
+     "Just Dropped In",
+     "Just Dropped In"
+    ]
+   },
+   {
+    "n": "I Just Want to Make Love to You",
+    "a": [
+     "I Just Wanna Make Love To You",
+     "I Just wanna Make Love to You"
+    ]
+   },
+   {
+    "n": "Vie mut minne vaan",
+    "a": [
+     "Vie minut minne vaan"
+    ]
+   },
+   {
+    "n": "Muisto vain jää",
+    "a": [
+     "Muistot Vain Jää"
+    ]
+   }
+  ],
+  "s8-biisi-yksi": [
+   {
+    "n": "No-One but You (Only the Good Die Young)",
+    "a": [
+     "No one but you",
+     "No-One but You"
+    ]
+   },
+   {
+    "n": "One Two Three / The Matenrō Show",
+    "a": [
+     "One Two Three",
+     "One Two Three"
+    ]
+   },
+   {
+    "n": "One for My Baby (And One More for the Road)",
+    "a": [
+     "One for My Baby",
+     "One for My Baby"
+    ]
+   }
+  ],
+  "s8-biisi-mita": [
+   {
+    "n": "My Songs Know What You Did in the Dark (Light Em Up)",
+    "a": [
+     "My Songs Know What You Did in the Dark",
+     "My Songs Know What You Did in the Dark"
+    ]
+   },
+   {
+    "n": "What's Going On",
+    "a": [
+     "What's Goin On",
+     "What's Goin On"
+    ]
+   },
+   {
+    "n": "I Know What I Like (In Your Wardrobe)",
+    "a": [
+     "I Know What I Like",
+     "I Know What I Like"
+    ]
+   },
+   {
+    "n": "I Want to Know What Love Is",
+    "a": [
+     "What Love Is",
+     "I wanna Know What Love Is"
+    ]
+   },
+   {
+    "n": "Mitä meist jää",
+    "a": [
+     "Mitä meistä jää"
+    ]
+   }
+  ],
+  "s8-biisi-kuin": [
+   {
+    "n": "Fading Like a Flower (Every Time You Leave)",
+    "a": [
+     "Fading Like A Flower",
+     "Fading Like a Flower"
+    ]
+   },
+   {
+    "n": "I Know What I Like (In Your Wardrobe)",
+    "a": [
+     "I Know What I Like",
+     "I Know What I Like"
+    ]
+   },
+   {
+    "n": "Vapaana kuin taivaan lintu",
+    "a": [
+     "Vapaa kuin taivaan lintu"
+    ]
+   }
+  ],
+  "s8-biisi-yhdessa": [
+   {
+    "n": "We Can't Be Friends (Wait for Your Love)",
+    "a": [
+     "We Can't Be Friends",
+     "We Can't Be Friends"
+    ]
+   },
+   {
+    "n": "We're Going to Ibiza",
+    "a": [
+     "We Are Going to Ibiza"
+    ]
+   }
+  ],
+  "s8-biisi-ylla": [
+   {
+    "n": "(Just Like) Starting Over",
+    "a": [
+     "Starting Over",
+     "Starting Over"
+    ]
+   },
+   {
+    "n": "Täällä Pohjantähden alla",
+    "a": [
+     "Tällä pohjantähden alla",
+     "Taalla pohjantahden alla I"
+    ]
+   }
+  ],
+  "s8-biisi-loppu": [
+   {
+    "n": "(Just Like) Starting Over",
+    "a": [
+     "Starting Over",
+     "Starting Over"
+    ]
+   },
+   {
+    "n": "Till the World Ends",
+    "a": [
+     "Til the World Ends"
+    ]
+   }
+  ],
+  "s8-biisi-ulk-b": [
+   {
+    "n": "Beggin'",
+    "a": [
+     "Begging",
+     "Begging"
+    ]
+   },
+   {
+    "n": "Beautiful Love (Free Fire)",
+    "a": [
+     "Beautiful Love",
+     "Beautiful Love"
+    ]
+   },
+   {
+    "n": "Basket Case",
+    "a": [
+     "Basketcase",
+     "BasketCase"
+    ]
+   },
+   {
+    "n": "Before This Night Is Through (Bad Things)",
+    "a": [
+     "Before This Night Is Through",
+     "Before This Night Is Through"
+    ]
+   },
+   {
+    "n": "Burning Love",
+    "a": [
+     "Burnin Love",
+     "Burnin Love"
+    ]
+   }
+  ],
+  "s8-biisi-ulk-d": [
+   {
+    "n": "Don't Stop Believin'",
+    "a": [
+     "Don't Stop Believing",
+     "Don't Stop Believing"
+    ]
+   },
+   {
+    "n": "Don't Let Go (Love)",
+    "a": [
+     "Don't Let Go",
+     "Don't Let Go"
+    ]
+   },
+   {
+    "n": "Do You Wanna",
+    "a": [
+     "Do You Want To",
+     "Do You want to"
+    ]
+   },
+   {
+    "n": "Dancing in the Moonlight (It's Caught Me in Its Spotlight)",
+    "a": [
+     "Dancing In The Moonlight",
+     "Dancing in the Moonlight"
+    ]
+   },
+   {
+    "n": "Do Somethin'",
+    "a": [
+     "Do Something",
+     "Do Something"
+    ]
+   },
+   {
+    "n": "Dream World",
+    "a": [
+     "Dreamworld",
+     "DreamWorld"
+    ]
+   },
+   {
+    "n": "Dressin' Up",
+    "a": [
+     "Dressing Up",
+     "Dressing Up"
+    ]
+   },
+   {
+    "n": "Dolce Vita",
+    "a": [
+     "Dolcevita",
+     "DolceVita"
+    ]
+   },
+   {
+    "n": "Despacito",
+    "a": [
+     "Despacio"
+    ]
+   },
+   {
+    "n": "Dynamite",
+    "a": [
+     "Dynomite"
+    ]
+   }
+  ],
+  "s8-biisi-ulk-w": [
+   {
+    "n": "What's Going On",
+    "a": [
+     "What's Goin On",
+     "What's Goin On"
+    ]
+   },
+   {
+    "n": "Wannabe",
+    "a": [
+     "Want to Believe",
+     "want tobe"
+    ]
+   },
+   {
+    "n": "Wish List",
+    "a": [
+     "Wishlist",
+     "WishList"
+    ]
+   },
+   {
+    "n": "Walking On the Moon",
+    "a": [
+     "Walkin' on the Moon",
+     "Walkin On the Moon"
+    ]
+   },
+   {
+    "n": "Wish You Were Here",
+    "a": [
+     "Wish U Were Here"
+    ]
+   }
+  ],
+  "s8-biisi-ulk-i": [
+   {
+    "n": "I Was Made for Lovin' You",
+    "a": [
+     "I Was Made for Loving You",
+     "I Was Made for Loving You"
+    ]
+   },
+   {
+    "n": "I'm Good (Blue)",
+    "a": [
+     "I'm Good",
+     "I'm Good"
+    ]
+   },
+   {
+    "n": "I Wonder (Departure)",
+    "a": [
+     "I Wonder",
+     "I Wonder"
+    ]
+   },
+   {
+    "n": "I Don't Wanna Live Forever",
+    "a": [
+     "I Don't Want to Live Forever",
+     "I Don't want to Live Forever"
+    ]
+   },
+   {
+    "n": "I Wanna Be Your Man",
+    "a": [
+     "I Want to Be Your Man",
+     "I want to Be Your Man"
+    ]
+   },
+   {
+    "n": "Ice Cream",
+    "a": [
+     "Icecream",
+     "IceCream"
+    ]
+   },
+   {
+    "n": "I'm Moving On",
+    "a": [
+     "I'm Movin' On",
+     "I'm Movin On"
+    ]
+   },
+   {
+    "n": "I Don't Want to Miss a Thing",
+    "a": [
+     "I Don't Wanna Miss a Thing",
+     "I Don't wanna Miss a Thing"
+    ]
+   },
+   {
+    "n": "I Wanna Be Your Dog",
+    "a": [
+     "I Want To Be Your Dog",
+     "I want to Be Your Dog"
+    ]
+   },
+   {
+    "n": "I Will Always Love You",
+    "a": [
+     "I'll Always Love You"
+    ]
+   },
+   {
+    "n": "I Gotta Feeling",
+    "a": [
+     "I Got A Feeling",
+     "I Got a Feelin'"
+    ]
+   }
+  ],
+  "s8-biisi-ulk-n": [
+   {
+    "n": "Norwegian Wood (This Bird Has Flown)",
+    "a": [
+     "Norwegian Wood",
+     "Norwegian Wood"
+    ]
+   },
+   {
+    "n": "No One But You (Only The Good Die Young)",
+    "a": [
+     "No-One but You",
+     "No One But You"
+    ]
+   },
+   {
+    "n": "No Good (Start the Dance)",
+    "a": [
+     "No Good",
+     "No Good"
+    ]
+   },
+   {
+    "n": "Nothing to Lose",
+    "a": [
+     "Nothin' To Lose",
+     "Nothin to Lose"
+    ]
+   },
+   {
+    "n": "Nothin' but Love",
+    "a": [
+     "Nothing but Love",
+     "Nothing but Love"
+    ]
+   },
+   {
+    "n": "Nothing New",
+    "a": [
+     "Nothin' New",
+     "Nothin New"
+    ]
+   },
+   {
+    "n": "No No No",
+    "a": [
+     "NoNoNo",
+     "NoNoNo"
+    ]
+   },
+   {
+    "n": "Never Ending",
+    "a": [
+     "Neverending",
+     "NeverEnding"
+    ]
+   },
+   {
+    "n": "Not For Sale (Polar Bear)",
+    "a": [
+     "NOT for SALE",
+     "Not For Sale"
+    ]
+   },
+   {
+    "n": "Nothing Compares 2 U",
+    "a": [
+     "Nothing Compares"
+    ]
+   }
+  ],
+  "s8-biisi-ulk-g": [
+   {
+    "n": "Get Naked (I Got a Plan)",
+    "a": [
+     "Get Naked",
+     "Get Naked"
+    ]
+   },
+   {
+    "n": "Girls Just Want to Have Fun",
+    "a": [
+     "Girls Just Wanna Have Fun",
+     "Girls Just wanna Have Fun"
+    ]
+   },
+   {
+    "n": "Green Light",
+    "a": [
+     "Greenlight",
+     "GreenLight"
+    ]
+   },
+   {
+    "n": "Growing Up (Sloane's Song)",
+    "a": [
+     "Growing Up",
+     "Growing Up",
+     "Growin' Up",
+     "Growin Up"
+    ]
+   },
+   {
+    "n": "Goin' Home",
+    "a": [
+     "Going Home",
+     "Going Home"
+    ]
+   },
+   {
+    "n": "Good Morning",
+    "a": [
+     "Good Mornin'",
+     "Good Mornin"
+    ]
+   },
+   {
+    "n": "Good Night",
+    "a": [
+     "Goodnight",
+     "GoodNight"
+    ]
+   },
+   {
+    "n": "Gold Rush",
+    "a": [
+     "Goldrush",
+     "GoldRush"
+    ]
+   }
+  ],
+  "s8-biisi-alku-you": [
+   {
+    "n": "You've Got Another Thing Comin'",
+    "a": [
+     "You've Got Another Thing Coming",
+     "You've Got Another Thing Coming"
+    ]
+   },
+   {
+    "n": "You Spin Me Round (Like a Record)",
+    "a": [
+     "You Spin Me Round",
+     "You Spin Me Round"
+    ]
+   },
+   {
+    "n": "You Don't Know What Love Is (You Just Do as You're Told)",
+    "a": [
+     "You Don't Know What Love Is",
+     "You Don't Know What Love Is"
+    ]
+   },
+   {
+    "n": "You're Mine (Eternal)",
+    "a": [
+     "You're Mine",
+     "You're Mine"
+    ]
+   },
+   {
+    "n": "You're in My Heart (The Final Acclaim)",
+    "a": [
+     "You're in My Heart",
+     "You're in My Heart"
+    ]
+   },
+   {
+    "n": "You're Beautiful",
+    "a": [
+     "You Are Beautiful"
+    ]
+   },
+   {
+    "n": "You've Lost That Lovin' Feelin'",
+    "a": [
+     "You've Lost That Lovin' Feeling"
+    ]
+   },
+   {
+    "n": "You Are Not Alone",
+    "a": [
+     "You're Not Alone"
+    ]
+   },
+   {
+    "n": "You Are My Sunshine",
+    "a": [
+     "You're My Sunshine"
+    ]
+   }
+  ],
+  "s8-biisi-alku-my": [
+   {
+    "n": "My Songs Know What You Did in the Dark (Light Em Up)",
+    "a": [
+     "My Songs Know What You Did in the Dark",
+     "My Songs Know What You Did in the Dark"
+    ]
+   },
+   {
+    "n": "My Only Wish (This Year)",
+    "a": [
+     "My Only Wish",
+     "My Only Wish"
+    ]
+   },
+   {
+    "n": "My Darlin'",
+    "a": [
+     "My Darling",
+     "My Darling"
+    ]
+   },
+   {
+    "n": "My Dirty Stream (The Hudson River Song)",
+    "a": [
+     "My Dirty Stream",
+     "My Dirty Stream"
+    ]
+   },
+   {
+    "n": "My Favorite Things",
+    "a": [
+     "My Favourite Things"
+    ]
+   },
+   {
+    "n": "My Hometown",
+    "a": [
+     "My Home Town"
+    ]
+   }
+  ],
+  "s8-biisi-alku-we": [
+   {
+    "n": "We Can't Be Friends (Wait for Your Love)",
+    "a": [
+     "We Can't Be Friends",
+     "We Can't Be Friends"
+    ]
+   },
+   {
+    "n": "We Kill the World (Don't Kill the World)",
+    "a": [
+     "We Kill the World",
+     "We Kill the World"
+    ]
+   },
+   {
+    "n": "We'll Meet Again",
+    "a": [
+     "We Will Meet Again"
+    ]
+   },
+   {
+    "n": "We're Going to Ibiza",
+    "a": [
+     "We Are Going to Ibiza"
+    ]
+   }
+  ],
+  "s8-biisi-alku-ei-en": [
+   {
+    "n": "Ei mittään (Työttömän arkiviisu)",
+    "a": [
+     "Ei Mittään",
+     "Ei mittään"
+    ]
+   },
+   {
+    "n": "Ei Sanaakaan (How Insensitive)",
+    "a": [
+     "Ei sanaakaan",
+     "Ei Sanaakaan"
+    ]
+   },
+   {
+    "n": "Ei ei ei (Hei hei hei)",
+    "a": [
+     "Ei ei ei",
+     "Ei ei ei"
+    ]
+   },
+   {
+    "n": "En milloinkaan, en koskaan - Grande Grande Grande",
+    "a": [
+     "En milloinkaan, en koskaan",
+     "En milloinkaan, en koskaan"
+    ]
+   }
+  ],
+  "soittimet": [
+   {
+    "n": "saarijärven kantele",
+    "a": [
+     "saarijärvenkantele",
+     "saarijärvenkantele"
+    ]
+   }
+  ],
+  "biisit-eppu-normaali": [
+   {
+    "n": "Vanha Poika",
+    "a": [
+     "Vanhapoika",
+     "VanhaPoika"
+    ]
+   },
+   {
+    "n": "Nyt reppuni jupiset riimisi rupiset",
+    "a": [
+     "Nyt reppu jupiset riimisi rupiset"
+    ]
+   }
+  ],
+  "biisit-kari-tapio": [
+   {
+    "n": "Ei Se Kuulu Muille (Alaway and Ever)",
+    "a": [
+     "Ei Se Kuulu Muille",
+     "Ei Se Kuulu Muille"
+    ]
+   }
+  ],
+  "arki-soitinmerkit": [
+   {
+    "n": "regal tip",
+    "a": [
+     "Regaltip",
+     "regaltip"
+    ]
+   }
+  ],
+  "bm-rihanna": [
+   {
+    "n": "Love Without Tragedy / Mother Mary",
+    "a": [
+     "Love Without Tragedy",
+     "Love Without Tragedy"
+    ]
+   }
+  ],
+  "bm-ed-sheeran": [
+   {
+    "n": "Amo Soltanto Te / This Is the Only Time",
+    "a": [
+     "Amo Soltanto Te",
+     "Amo Soltanto Te"
+    ]
+   }
+  ],
+  "biisit-jari-sillanpaa": [
+   {
+    "n": "Love Story / Rakkaustarina",
+    "a": [
+     "Love Story",
+     "Love Story"
+    ]
+   }
+  ],
+  "hitit-biisit": [
+   {
+    "n": "Girls Just Want to Have Fun",
+    "a": [
+     "Girls Just Wanna Have Fun",
+     "Girls Just wanna Have Fun",
+     "Girls Just wanna Have Fun"
+    ]
+   },
+   {
+    "n": "Earned It (Fifty Shades Of Grey)",
+    "a": [
+     "Earned It",
+     "Earned It",
+     "Earned It"
+    ]
+   },
+   {
+    "n": "Dark Side",
+    "a": [
+     "Darkside",
+     "DarkSide",
+     "DarkSide"
+    ]
+   },
+   {
+    "n": "Ihmeiden Aika (Isn't She Lovely)",
+    "a": [
+     "Ihmeiden Aika",
+     "Ihmeiden Aika"
+    ]
+   },
+   {
+    "n": "Erittäin Hyvä (Ellei Täydellinen)",
+    "a": [
+     "Erittäin Hyvä",
+     "Erittäin Hyvä"
+    ]
+   },
+   {
+    "n": "Totuus sattuu (with Pehmoaino)",
+    "a": [
+     "Totuus Sattuu",
+     "Totuus sattuu"
+    ]
+   },
+   {
+    "n": "I Gotta Feeling",
+    "a": [
+     "I Got a Feelin'"
+    ]
+   },
+   {
+    "n": "Frontside Ollie",
+    "a": [
+     "Frontside Ollien"
+    ]
+   },
+   {
+    "n": "St. Pauli ja Reeperbahn",
+    "a": [
+     "St. Pauli Ja Reeberbahn"
+    ]
+   }
+  ],
+  "kisat-keikkapaikka-suomi": [
+   {
+    "n": "G Livelab",
+    "a": [
+     "glivelab",
+     "GLivelab"
+    ]
+   }
+  ],
+  "laulut-joulu": [
+   {
+    "n": "Christmas Eve / Sarajevo 12/24",
+    "a": [
+     "Christmas Eve",
+     "Christmas Eve",
+     "Christmas Eve"
+    ]
+   },
+   {
+    "n": "Jingle Bell Rock",
+    "a": [
+     "Jingle Bells Rock"
+    ]
+   },
+   {
+    "n": "Tuikkikaa, oi joulun tähtöset",
+    "a": [
+     "Tuikkikkaa, oi joulun tähtöset"
+    ]
+   },
+   {
+    "n": "Joulun kellot",
+    "a": [
+     "Joulukellot"
+    ]
+   }
+  ],
+  "laulut-kansan": [
+   {
+    "n": "Tula tullalla",
+    "a": [
+     "Tulatullalla",
+     "Tulatullalla"
+    ]
+   }
+  ],
+  "levyt-kokoelma": [
+   {
+    "n": "More ABBA Gold – More ABBA Hits",
+    "a": [
+     "More ABBA Gold",
+     "More ABBA Gold"
+    ]
+   }
+  ],
+  "perinne-tangot": [
+   {
+    "n": "Nyt soi kitarain - Die Gitarren spielt auf",
+    "a": [
+     "Nyt soi kitarain",
+     "Nyt soi kitarain"
+    ]
+   },
+   {
+    "n": "Liljankukka",
+    "a": [
+     "Lilijankukka"
+    ]
+   }
+  ],
+  "perinne-iskelma": [
+   {
+    "n": "Ilta Saimaalla - en Afton Vid Mjörn",
+    "a": [
+     "Ilta Saimaalla",
+     "Ilta Saimaalla"
+    ]
+   }
+  ],
+  "perinne-ulk-nainen": [
+   {
+    "n": "Girls Just Want to Have Fun",
+    "a": [
+     "Girls Just Wanna Have Fun",
+     "Girls Just wanna Have Fun"
+    ]
+   }
+  ],
+  "perinne-ulk-yhtye": [
+   {
+    "n": "I Don't Want to Miss a Thing",
+    "a": [
+     "I Don't Wanna Miss a Thing",
+     "I Don't wanna Miss a Thing"
+    ]
+   }
+  ],
+  "r8-biisi-aina": [
+   {
+    "n": "Näin aina käy - My Mama Said",
+    "a": [
+     "Näin aina käy",
+     "Näin aina käy"
+    ]
+   },
+   {
+    "n": "Näinkö aina meille käy - Ain't That Just the Way That Life Goes Down",
+    "a": [
+     "Näinkö aina meille käy",
+     "Näinkö aina meille käy"
+    ]
+   },
+   {
+    "n": "I Will Always Love You",
+    "a": [
+     "I'll Always Love You"
+    ]
+   }
+  ],
+  "r8-biisi-tanaan": [
+   {
+    "n": "Käyn uudelleen eiliseen - Les Bicyclettes De Belsize",
+    "a": [
+     "Käyn Uudelleen Eiliseen",
+     "Käyn uudelleen eiliseen"
+    ]
+   },
+   {
+    "n": "Jääthän huomiseen? - No importancia",
+    "a": [
+     "Jääthän huomiseen?",
+     "Jääthän huomiseen?"
+    ]
+   },
+   {
+    "n": "Juuri Tänään - Cominciamo Ad Amarci",
+    "a": [
+     "Juuri tänään",
+     "Juuri Tänään"
+    ]
+   }
+  ],
+  "r8-biisi-laulu-song": [
+   {
+    "n": "Ystävän Laulu",
+    "a": [
+     "Ystävänlaulu",
+     "YstävänLaulu"
+    ]
+   },
+   {
+    "n": "Lapin äidin kehtolaulu",
+    "a": [
+     "Lapinäidin Kehtolaulu"
+    ]
+   },
+   {
+    "n": "Lastenlaulu",
+    "a": [
+     "Lasten Laulu"
+    ]
+   }
+  ],
+  "r8-biisi-ystava": [
+   {
+    "n": "Ystävän Laulu",
+    "a": [
+     "Ystävänlaulu",
+     "YstävänLaulu"
+    ]
+   },
+   {
+    "n": "Tuulella ei ole ystävää - Pesnja o druge",
+    "a": [
+     "Tuulella ei ole ystävää",
+     "Tuulella ei ole ystävää"
+    ]
+   }
+  ],
+  "r8-biisi-kulta": [
+   {
+    "n": "Kulta Pieni",
+    "a": [
+     "Kultapieni",
+     "KultaPieni"
+    ]
+   },
+   {
+    "n": "Ruusuja Hopeamaljassa",
+    "a": [
+     "Ruusut hopeamaljassa"
+    ]
+   }
+  ],
+  "r8-biisi-vesi": [
+   {
+    "n": "Rannanjärvi elää / Kova luu",
+    "a": [
+     "Rannanjärvi Elää!",
+     "Rannanjärvi elää"
+    ]
+   },
+   {
+    "n": "Säkkijärven Polkka",
+    "a": [
+     "Säkkijärven polka",
+     "Säkkijärven Polkkaa"
+    ]
+   },
+   {
+    "n": "Bridge over Troubled Water",
+    "a": [
+     "Bridge Over Troubled Waters"
+    ]
+   },
+   {
+    "n": "Black Water",
+    "a": [
+     "Black Waters"
+    ]
+   }
+  ],
+  "r8-biisi-koko": [
+   {
+    "n": "Suuri päivä - Den stora dagen",
+    "a": [
+     "Suuri päivä",
+     "Suuri päivä"
+    ]
+   },
+   {
+    "n": "Pikku-Pikku Bikinissä",
+    "a": [
+     "Pikku-Pikku Bikineissä"
+    ]
+   }
+  ],
+  "r8-biisi-viimeinen": [
+   {
+    "n": "Ensimmäinen aamu - The First Morning",
+    "a": [
+     "Ensimmäinen Aamu",
+     "Ensimmäinen aamu"
+    ]
+   },
+   {
+    "n": "Last Night a D.J. Saved My Life",
+    "a": [
+     "Last Night A DJ Saved My Life"
+    ]
+   }
+  ],
+  "r8-biisi-toisto": [
+   {
+    "n": "Chillaa, chillaa / Yksin mä kuljen katuja pitkin",
+    "a": [
+     "Chillaa, chillaa",
+     "Chillaa, chillaa"
+    ]
+   }
+  ],
+  "r8-biisi-viisi-sanaa": [
+   {
+    "n": "Girls Just Want to Have Fun",
+    "a": [
+     "Girls Just Wanna Have Fun",
+     "Girls Just wanna Have Fun"
+    ]
+   },
+   {
+    "n": "I Was Made for Lovin' You",
+    "a": [
+     "I Was Made for Loving You",
+     "I Was Made for Loving You"
+    ]
+   },
+   {
+    "n": "Raindrops Keep Fallin' on My Head",
+    "a": [
+     "Raindrops Keep Falling On My Head",
+     "Raindrops Keep Falling on My Head"
+    ]
+   },
+   {
+    "n": "Take Me Home, Country Roads",
+    "a": [
+     "Take Me Home Country Road"
+    ]
+   }
+  ],
+  "perinne-biisit-fi": [
+   {
+    "n": "Erkki ja Leena / Sammakkalaulu",
+    "a": [
+     "Erkki ja leena",
+     "Erkki ja Leena"
+    ]
+   },
+   {
+    "n": "Autiotalo",
+    "a": [
+     "Autio talo"
+    ]
+   },
+   {
+    "n": "Frontside Ollie",
+    "a": [
+     "Frontside Ollien"
+    ]
+   },
+   {
+    "n": "Varpunen Jouluaamuna",
+    "a": [
+     "Varpunen joulu aamuna"
+    ]
+   },
+   {
+    "n": "Vie Mut Minne Vaan",
+    "a": [
+     "Vie minut minne vaan"
+    ]
+   },
+   {
+    "n": "Jouluyö, juhlayö",
+    "a": [
+     "Jouluyö, juhlalyö"
+    ]
+   },
+   {
+    "n": "Oo Siellä Jossain Mun",
+    "a": [
+     "Oo siellä jossain mun II"
+    ]
+   },
+   {
+    "n": "On suuri sun rantas autius",
+    "a": [
+     "On suuri sun rantasi autius"
+    ]
+   }
+  ],
+  "s8-biisi-ase": [
+   {
+    "n": "Sex Bomb",
+    "a": [
+     "Sexbomb",
+     "SexBomb"
+    ]
+   }
+  ],
+  "s8-biisi-ilmansuunta": [
+   {
+    "n": "South Side",
+    "a": [
+     "Southside",
+     "SouthSide"
+    ]
+   },
+   {
+    "n": "Lännen lokari",
+    "a": [
+     "Lännenlokari",
+     "Lännenlokari"
+    ]
+   }
+  ],
+  "s8-biisi-paiva": [
+   {
+    "n": "One Day",
+    "a": [
+     "Oneday",
+     "OneDay"
+    ]
+   },
+   {
+    "n": "Se päivä tulee kerran - The Way It Used To Be",
+    "a": [
+     "Se päivä tulee kerran",
+     "Se päivä tulee kerran"
+    ]
+   },
+   {
+    "n": "Päivä kaunein on tullut - What a Difference a Day Made",
+    "a": [
+     "Päivä kaunein on tullut",
+     "Päivä kaunein on tullut"
+    ]
+   },
+   {
+    "n": "Sunny Day",
+    "a": [
+     "Sunnyday",
+     "SunnyDay"
+    ]
+   },
+   {
+    "n": "Sunday Mornin' Comin' Down",
+    "a": [
+     "Sunday Morning Coming Down",
+     "Sunday Morning Coming Down"
+    ]
+   },
+   {
+    "n": "Sä mulle päivänpaisteen toit - You're the Sunshine of My Life",
+    "a": [
+     "Sä mulle päivänpaisteen toit",
+     "Sä mulle päivänpaisteen toit"
+    ]
+   },
+   {
+    "n": "Dancing Days",
+    "a": [
+     "Dancin' Days",
+     "Dancin Days"
+    ]
+   },
+   {
+    "n": "Joka päivä ja joka ikinen yö",
+    "a": [
+     "Joka päivä ja jokaikinen yö"
+    ]
+   }
+  ],
+  "s8-biisi-mitta": [
+   {
+    "n": "Viisi viimeistä minuuttia - Los Ultimos Cinco Minutos",
+    "a": [
+     "Viisi Viimeistä Minuuttia",
+     "Viisi viimeistä minuuttia"
+    ]
+   },
+   {
+    "n": "Loving Every Minute",
+    "a": [
+     "Lovin' Every Minute",
+     "Lovin Every Minute"
+    ]
+   }
+  ],
+  "s8-biisi-ei": [
+   {
+    "n": "Tell Me I'm Not Dreamin'",
+    "a": [
+     "Tell Me I'm Not Dreaming",
+     "Tell Me I'm Not Dreaming"
+    ]
+   },
+   {
+    "n": "No-One but You (Only the Good Die Young)",
+    "a": [
+     "No one but you",
+     "No-One but You"
+    ]
+   },
+   {
+    "n": "Nothing Compares 2 U",
+    "a": [
+     "Nothing Compares"
+    ]
+   },
+   {
+    "n": "You Are Not Alone",
+    "a": [
+     "You're Not Alone"
+    ]
+   },
+   {
+    "n": "Kuutamolla (Se Ei Mee pois)",
+    "a": [
+     "Kuutamolla (Se ei mene pois)"
+    ]
+   }
+  ],
+  "s8-biisi-valo": [
+   {
+    "n": "Valon Pisaroita",
+    "a": [
+     "Valonpisaroita",
+     "ValonPisaroita"
+    ]
+   },
+   {
+    "n": "Green Light",
+    "a": [
+     "Greenlight",
+     "GreenLight"
+    ]
+   },
+   {
+    "n": "Maailman valot - Za okoshkom svetu malo",
+    "a": [
+     "Maailman valot",
+     "Maailman valot"
+    ]
+   },
+   {
+    "n": "Standing in the Shadows of Love",
+    "a": [
+     "Standin' In the Shadows of Love",
+     "Standin in the Shadows of Love"
+    ]
+   },
+   {
+    "n": "Red Light",
+    "a": [
+     "Redlight",
+     "RedLight"
+    ]
+   },
+   {
+    "n": "Traveling Light",
+    "a": [
+     "Travelin' Light",
+     "Travelin Light"
+    ]
+   },
+   {
+    "n": "Star Flight",
+    "a": [
+     "Starflight",
+     "StarFlight"
+    ]
+   }
+  ],
+  "s8-biisi-want": [
+   {
+    "n": "Do You Want To Dance?",
+    "a": [
+     "Do You Wanna Dance?",
+     "Do You wanna Dance?"
+    ]
+   },
+   {
+    "n": "Girls Just Want to Have Fun",
+    "a": [
+     "Girls Just Wanna Have Fun",
+     "Girls Just wanna Have Fun"
+    ]
+   },
+   {
+    "n": "I Wanna Be Loved by You",
+    "a": [
+     "I Want to Be Loved by You",
+     "I want to Be Loved by You"
+    ]
+   },
+   {
+    "n": "I Want to Be Evil",
+    "a": [
+     "I Wanna Be Evil!",
+     "I wanna Be Evil"
+    ]
+   },
+   {
+    "n": "I Don't Want to Be",
+    "a": [
+     "I Don't Wanna Be",
+     "I Don't wanna Be"
+    ]
+   },
+   {
+    "n": "I Just Want to Make Love to You",
+    "a": [
+     "I Just Wanna Make Love To You",
+     "I Just wanna Make Love to You"
+    ]
+   },
+   {
+    "n": "I Wanna Be Your Dog",
+    "a": [
+     "I Want To Be Your Dog",
+     "I want to Be Your Dog"
+    ]
+   },
+   {
+    "n": "I Wanna Love You",
+    "a": [
+     "I Want to Love You",
+     "I want to Love You"
+    ]
+   },
+   {
+    "n": "I Don't Want to Miss a Thing",
+    "a": [
+     "I Don't Wanna Miss a Thing",
+     "I Don't wanna Miss a Thing"
+    ]
+   },
+   {
+    "n": "I Don't Want to Talk About It",
+    "a": [
+     "I Don't Wanna Talk About It",
+     "I Don't wanna Talk About It"
+    ]
+   }
+  ],
+  "s8-biisi-kaikki": [
+   {
+    "n": "All the Works of Nature Which Adorn the World - Vista",
+    "a": [
+     "All the Works of Nature Which Adorn the World",
+     "All the Works of Nature Which Adorn the World"
+    ]
+   },
+   {
+    "n": "The Winner Takes It All",
+    "a": [
+     "Winner Takes All"
+    ]
+   }
+  ],
+  "s8-biisi-my": [
+   {
+    "n": "Breaking My Heart",
+    "a": [
+     "Breakin' My Heart",
+     "Breakin My Heart"
+    ]
+   },
+   {
+    "n": "Raindrops Keep Fallin' on My Head",
+    "a": [
+     "Raindrops Keep Falling On My Head",
+     "Raindrops Keep Falling on My Head"
+    ]
+   },
+   {
+    "n": "Losing My Religion",
+    "a": [
+     "Losing My Religion 1"
+    ]
+   },
+   {
+    "n": "Oo Siellä Jossain Mun",
+    "a": [
+     "Oo siellä jossain mun II"
+    ]
+   }
+  ],
+  "s8-biisi-han": [
+   {
+    "n": "She'll Be Coming 'Round the Mountain",
+    "a": [
+     "She'll Be Comin' Round the Mountain",
+     "She'll Be Comin 'Round the Mountain"
+    ]
+   },
+   {
+    "n": "Hän suussa sulaa - Poetry in motion",
+    "a": [
+     "Hän suussa sulaa",
+     "Hän suussa sulaa"
+    ]
+   },
+   {
+    "n": "Hän on se nainen - but If She Moves You",
+    "a": [
+     "Hän On Se Nainen",
+     "Hän on se nainen"
+    ]
+   },
+   {
+    "n": "He's Got the Whole World in His Hands",
+    "a": [
+     "He's Got the Whole World In His Hand"
+    ]
+   }
+  ],
+  "s8-biisi-tanssilaji": [
+   {
+    "n": "Disco Inferno",
+    "a": [
+     "Discoinferno",
+     "DiscoInferno"
+    ]
+   },
+   {
+    "n": "Säkkijärven Polkka",
+    "a": [
+     "Säkkijärven polka",
+     "Säkkijärvis polkka",
+     "Säkkijärven Polkkaa"
+    ]
+   }
+  ],
+  "teema-eurodance-biisi": [
+   {
+    "n": "I Don't Wanna Be a Star",
+    "a": [
+     "I Don't Want to Be a Star",
+     "I Don't want to Be a Star"
+    ]
+   },
+   {
+    "n": "The Rhythm of the Night",
+    "a": [
+     "The Rythm of the Night"
+    ]
+   },
+   {
+    "n": "Cotton Eye Joe",
+    "a": [
+     "Cotton-Eyed Joe"
+    ]
+   }
+  ],
+  "ulkom-usa-biisi": [
+   {
+    "n": "Girls Just Want to Have Fun",
+    "a": [
+     "Girls Just Wanna Have Fun",
+     "Girls Just wanna Have Fun"
+    ]
+   },
+   {
+    "n": "I Don't Want to Miss a Thing",
+    "a": [
+     "I Don't Wanna Miss a Thing",
+     "I Don't wanna Miss a Thing"
+    ]
+   },
+   {
+    "n": "I Was Made for Lovin' You",
+    "a": [
+     "I Was Made for Loving You",
+     "I Was Made for Loving You"
+    ]
+   },
+   {
+    "n": "California Dreamin'",
+    "a": [
+     "California Dreaming",
+     "California Dreaming"
+    ]
+   },
+   {
+    "n": "I Will Always Love You",
+    "a": [
+     "I'll Always Love You"
+    ]
+   }
+  ],
+  "ulkom-kanada-biisi": [
+   {
+    "n": "You Ain't Seen Nothing Yet",
+    "a": [
+     "You Ain't Seen Nothin' Yet",
+     "You Ain't Seen Nothin Yet"
+    ]
+   }
+  ],
+  "ulkom-rapbiisi": [
+   {
+    "n": "Nothin' on You",
+    "a": [
+     "Nothing on You",
+     "Nothing on You"
+    ]
+   },
+   {
+    "n": "Girls Just Wanna Have Fun",
+    "a": [
+     "Girls Just Want to Have Fun",
+     "Girls Just want to Have Fun"
+    ]
+   },
+   {
+    "n": "Mockingbird",
+    "a": [
+     "Mocking Bird"
+    ]
+   }
+  ],
+  "ulkom-rockbiisi": [
+   {
+    "n": "I Don't Want to Miss a Thing",
+    "a": [
+     "I Don't Wanna Miss a Thing",
+     "I Don't wanna Miss a Thing"
+    ]
+   }
+  ],
+  "ulkom-metallibiisi": [
+   {
+    "n": "You've Got Another Thing Comin'",
+    "a": [
+     "You've Got Another Thing Coming",
+     "You've Got Another Thing Coming"
+    ]
+   }
+  ],
+  "ulkom-popbiisi": [
+   {
+    "n": "Girls Just Want to Have Fun",
+    "a": [
+     "Girls Just Wanna Have Fun",
+     "Girls Just wanna Have Fun"
+    ]
+   },
+   {
+    "n": "Don't You (Forget About Me)",
+    "a": [
+     "Don't You",
+     "Don't You"
+    ]
+   },
+   {
+    "n": "Stayin' Alive",
+    "a": [
+     "Staying Alive",
+     "Staying Alive"
+    ]
+   },
+   {
+    "n": "I Will Always Love You",
+    "a": [
+     "I'll Always Love You"
+    ]
+   }
+  ],
+  "ulkom-hardrockbiisi": [
+   {
+    "n": "I Don't Want to Miss a Thing",
+    "a": [
+     "I Don't Wanna Miss a Thing",
+     "I Don't wanna Miss a Thing"
+    ]
+   }
+  ],
+  "uudet-kirjain-fi": [
+   {
+    "n": "Sielun veljet",
+    "a": [
+     "Sielunveljet",
+     "Sielunveljet"
+    ]
+   },
+   {
+    "n": "Kulta pieni",
+    "a": [
+     "Kultapieni",
+     "Kultapieni"
+    ]
+   },
+   {
+    "n": "Teflon love",
+    "a": [
+     "Teflonlove",
+     "Teflonlove"
+    ]
+   },
+   {
+    "n": "Tula tullalla",
+    "a": [
+     "Tulatullalla",
+     "Tulatullalla"
+    ]
+   },
+   {
+    "n": "Tuskan Tanssi",
+    "a": [
+     "TuskanTanssi",
+     "TuskanTanssi"
+    ]
+   },
+   {
+    "n": "Pirun Nyrkki",
+    "a": [
+     "Pirunnyrkki",
+     "PirunNyrkki"
+    ]
+   },
+   {
+    "n": "Lännen lokari",
+    "a": [
+     "Lännenlokari",
+     "Lännenlokari"
+    ]
+   },
+   {
+    "n": "Säkkijärven polkka",
+    "a": [
+     "Säkkijärven polka",
+     "Säkkijärven Polkkaa",
+     "Säkkijärvis polkka"
+    ]
+   },
+   {
+    "n": "Sydämeeni joulun teen",
+    "a": [
+     "Sydämmeeni joulun teen"
+    ]
+   },
+   {
+    "n": "Sinä Lähdit Pois",
+    "a": [
+     "Sä Lähdit Pois"
+    ]
+   },
+   {
+    "n": "Minun tuulessa soi",
+    "a": [
+     "Minun tuulessani soi"
+    ]
+   },
+   {
+    "n": "Työmiehen lauantai",
+    "a": [
+     "Työmiehen lauantai 2"
+    ]
+   },
+   {
+    "n": "Hämä-hämähäkki",
+    "a": [
+     "Hämä-hämä-häkki"
+    ]
+   },
+   {
+    "n": "Autiotalo",
+    "a": [
+     "Autio talo"
+    ]
+   },
+   {
+    "n": "Lapin äidin kehtolaulu",
+    "a": [
+     "Lapinäidin Kehtolaulu"
+    ]
+   }
+  ],
+  "uudet-kaksisanaa-fi": [
+   {
+    "n": "Ilta Saimaalla - en Afton Vid Mjörn",
+    "a": [
+     "Ilta Saimaalla",
+     "Ilta Saimaalla"
+    ]
+   },
+   {
+    "n": "Frontside Ollie",
+    "a": [
+     "Frontside Ollien"
+    ]
+   },
+   {
+    "n": "Säkkijärven polkka",
+    "a": [
+     "Säkkijärven polka",
+     "Säkkijärven Polkkaa",
+     "Säkkijärvis polkka"
+    ]
+   }
+  ],
+  "uudet-kaksisanaa-ulk": [
+   {
+    "n": "Stayin' Alive",
+    "a": [
+     "Staying Alive",
+     "Staying Alive"
+    ]
+   },
+   {
+    "n": "Feeling Good",
+    "a": [
+     "Feelin' Good",
+     "Feelin Good"
+    ]
+   }
+  ],
+  "s8-biisi-uusi": [
+   {
+    "n": "Vanha holvikirkko - Mälarökyrka",
+    "a": [
+     "Vanha holvikirkko",
+     "Vanha holvikirkko"
+    ]
+   },
+   {
+    "n": "Käyn uudelleen eiliseen - Les Bicyclettes De Belsize",
+    "a": [
+     "Käyn Uudelleen Eiliseen",
+     "Käyn uudelleen eiliseen"
+    ]
+   },
+   {
+    "n": "Kun lauloin uudestaan - The Night They Drove Old Dixie Down",
+    "a": [
+     "Kun lauloin uudestaan",
+     "Kun lauloin uudestaan"
+    ]
+   }
+  ],
+  "s8-biisi-kuuma": [
+   {
+    "n": "Luokses jään - Volver",
+    "a": [
+     "Luokses Jään",
+     "Luokses jään"
+    ]
+   },
+   {
+    "n": "Kuoren alle suru jää - Crying in the Rain",
+    "a": [
+     "Kuoren alle suru jää",
+     "Kuoren alle suru jää"
+    ]
+   },
+   {
+    "n": "Jääthän huomiseen? - No importancia",
+    "a": [
+     "Jääthän huomiseen?",
+     "Jääthän huomiseen?"
+    ]
+   },
+   {
+    "n": "Muisto vain jää",
+    "a": [
+     "Muistot Vain Jää"
+    ]
+   },
+   {
+    "n": "Mitä meist jää",
+    "a": [
+     "Mitä meistä jää"
+    ]
+   }
+  ],
+  "s8-biisi-kuningas": [
+   {
+    "n": "Crawling King Snake",
+    "a": [
+     "Crawlin' King Snake",
+     "Crawlin Kin Snake"
+    ]
+   }
+  ],
+  "s8-biisi-paras": [
+   {
+    "n": "Better Off (Alone, Pt. III)",
+    "a": [
+     "Better Off",
+     "Better Off"
+    ]
+   },
+   {
+    "n": "It Had Better Be Tonight (Meglio stasera)",
+    "a": [
+     "It Had Better Be Tonight",
+     "It Had Better Be Tonight"
+    ]
+   },
+   {
+    "n": "Olkoon tää päiväsi parhain - May Each Day",
+    "a": [
+     "Olkoon tää päiväsi parhain",
+     "Olkoon tää päiväsi parhain"
+    ]
+   }
+  ],
+  "s8-biisi-radio": [
+   {
+    "n": "Shit On The Radio (Remember The Days)",
+    "a": [
+     "Shit On The Radio",
+     "Shit On The Radio"
+    ]
+   },
+   {
+    "n": "By Radio (Do I Have to Say?)",
+    "a": [
+     "By Radio",
+     "By Radio"
+    ]
+   },
+   {
+    "n": "TV-GLOTZER (WHITE PUNKS ON DOPE)",
+    "a": [
+     "TV-Glotzer",
+     "TV-GLOTZER"
+    ]
+   }
+  ],
+  "s8-biisi-nyt": [
+   {
+    "n": "Right Here, Right Now (My Heart Belongs to You)",
+    "a": [
+     "Right Here, Right Now",
+     "Right Here, Right Now"
+    ]
+   },
+   {
+    "n": "Ain't No Stoppin' Us Now",
+    "a": [
+     "Ain't No Stopping Us Now",
+     "Ain't No Stopping Us Now"
+    ]
+   },
+   {
+    "n": "Now You See It (Now You Don't)",
+    "a": [
+     "Now You See It",
+     "Now You See It"
+    ]
+   },
+   {
+    "n": "Nyt reppuni jupiset riimisi rupiset",
+    "a": [
+     "Nyt reppu jupiset riimisi rupiset"
+    ]
+   },
+   {
+    "n": "All Right Now",
+    "a": [
+     "Alright Now"
+    ]
+   }
+  ],
+  "s8-biisi-auto": [
+   {
+    "n": "Hitchin' a Ride",
+    "a": [
+     "Hitching a Ride",
+     "Hitching a Ride"
+    ]
+   },
+   {
+    "n": "(Ghost) Riders In the Sky",
+    "a": [
+     "Riders In the Sky",
+     "Riders In the Sky"
+    ]
+   }
+  ],
+  "s8-biisi-taalla": [
+   {
+    "n": "Right Here, Right Now (My Heart Belongs to You)",
+    "a": [
+     "Right Here, Right Now",
+     "Right Here, Right Now"
+    ]
+   },
+   {
+    "n": "There'll Be Sad Songs (To Make You Cry)",
+    "a": [
+     "There'll Be Sad Songs",
+     "There'll Be Sad Songs"
+    ]
+   },
+   {
+    "n": "(If You're Not in It for Love) I'm Outta Here!",
+    "a": [
+     "I'm Outta Here!",
+     "I'm Outta Here!"
+    ]
+   },
+   {
+    "n": "Wish You Were Here",
+    "a": [
+     "Wish U Were Here"
+    ]
+   },
+   {
+    "n": "I'll Be There for You",
+    "a": [
+     "I Will Be There for You"
+    ]
+   },
+   {
+    "n": "Oo siellä jossain mun",
+    "a": [
+     "Oo siellä jossain mun II"
+    ]
+   }
+  ],
+  "s8-biisi-voima": [
+   {
+    "n": "Power Trip",
+    "a": [
+     "Powertrip",
+     "PowerTrip"
+    ]
+   },
+   {
+    "n": "Staying Power",
+    "a": [
+     "Stayin' Power",
+     "Stayin Power"
+    ]
+   },
+   {
+    "n": "Sun Valos On Voimaa (A Nadie Le Importa)",
+    "a": [
+     "Sun Valos On Voimaa",
+     "Sun Valos On Voimaa"
+    ]
+   },
+   {
+    "n": "The Power of Love",
+    "a": [
+     "Power of Love"
+    ]
+   },
+   {
+    "n": "Heikolla jäällä",
+    "a": [
+     "Heikoilla Jäillä"
+    ]
+   }
+  ],
+  "s8-biisi-ihmiset": [
+   {
+    "n": "I Wanna Dance with Somebody",
+    "a": [
+     "Dance with Somebody",
+     "I want to Dance with Somebody"
+    ]
+   },
+   {
+    "n": "(Somebody Else Been) Shakin' Your Tree",
+    "a": [
+     "(Somebody Else Been) Shaking Your Tree",
+     "Shaking Your Tree"
+    ]
+   },
+   {
+    "n": "Somebody's Crying",
+    "a": [
+     "Somebody's Cryin",
+     "Somebody's Cryin"
+    ]
+   }
+  ],
+  "s8-biisi-tama": [
+   {
+    "n": "(It's Just) The Way That You Love Me",
+    "a": [
+     "The Way That You Love Me",
+     "The Way That You Love Me"
+    ]
+   },
+   {
+    "n": "That's the Way (My Love Is)",
+    "a": [
+     "That's the Way",
+     "That's the Way"
+    ]
+   },
+   {
+    "n": "You've Lost That Lovin' Feelin'",
+    "a": [
+     "You've Lost That Lovin' Feeling"
+    ]
+   }
+  ],
+  "s8-biisi-ihana": [
+   {
+    "n": "Ihanaa Elämää (Raising My Family)",
+    "a": [
+     "Ihanaa Elämää",
+     "Ihanaa Elämää"
+    ]
+   }
+  ],
+  "s8-biisi-kuva": [
+   {
+    "n": "Hevosen kuva",
+    "a": [
+     "Hevosenkuva",
+     "Hevosenkuva"
+    ]
+   }
+  ],
+  "s8-biisi-ulk-c": [
+   {
+    "n": "Cry Baby",
+    "a": [
+     "Crybaby",
+     "CryBaby"
+    ]
+   },
+   {
+    "n": "Come Back",
+    "a": [
+     "Comeback",
+     "ComeBack"
+    ]
+   },
+   {
+    "n": "Cantique de Noël (O Holy Night)",
+    "a": [
+     "Cantique De Noel",
+     "Cantique de Noël"
+    ]
+   },
+   {
+    "n": "Coming Home",
+    "a": [
+     "Comin' Home",
+     "Comin Home"
+    ]
+   },
+   {
+    "n": "Christmas Time",
+    "a": [
+     "Christmastime",
+     "ChristmasTime"
+    ]
+   },
+   {
+    "n": "Cold Blooded",
+    "a": [
+     "Coldblooded",
+     "ColdBlooded"
+    ]
+   },
+   {
+    "n": "California Dreamin'",
+    "a": [
+     "California Dreaming",
+     "California Dreaming"
+    ]
+   },
+   {
+    "n": "Country Roads",
+    "a": [
+     "Country Road"
+    ]
+   }
+  ],
+  "s8-biisi-ulk-r": [
+   {
+    "n": "Roller Coaster",
+    "a": [
+     "Rollercoaster",
+     "RollerCoaster"
+    ]
+   },
+   {
+    "n": "Rose Garden",
+    "a": [
+     "Rosegarden",
+     "RoseGarden"
+    ]
+   },
+   {
+    "n": "Rock It (Prime Jive)",
+    "a": [
+     "Rock It",
+     "Rock It"
+    ]
+   },
+   {
+    "n": "Rolling Stone",
+    "a": [
+     "Rollin' Stone",
+     "Rollin Stone"
+    ]
+   },
+   {
+    "n": "Running Away",
+    "a": [
+     "Runnin' Away",
+     "Runnin Away"
+    ]
+   },
+   {
+    "n": "Rockstar",
+    "a": [
+     "Rock Star"
+    ]
+   },
+   {
+    "n": "Rumour Has It",
+    "a": [
+     "Rumor Has It"
+    ]
+   }
+  ],
+  "s8-biisi-fi-n": [
+   {
+    "n": "Nyt Tai Ei Koskaan - Innamorato",
+    "a": [
+     "Nyt tai ei koskaan",
+     "Nyt Tai Ei Koskaan",
+     "Nyt tai ei koskaan (Innamorato come un ragazzo)",
+     "NytTaiEiKoskaan"
+    ]
+   },
+   {
+    "n": "Night After Night (Out of the Shadows)",
+    "a": [
+     "Night After Night",
+     "Night After Night"
+    ]
+   },
+   {
+    "n": "Nyt reppuni jupiset riimisi rupiset",
+    "a": [
+     "Nyt reppu jupiset riimisi rupiset"
+    ]
+   }
+  ],
+  "s8-biisi-fi-i": [
+   {
+    "n": "It's All Tears (Drown In This Love)",
+    "a": [
+     "It's All Tears",
+     "It's All Tears"
+    ]
+   }
+  ],
+  "s8-biisi-alku-love": [
+   {
+    "n": "Love Trip / Shiawase wo Wakenasai",
+    "a": [
+     "LOVE TRIP",
+     "Love Trip"
+    ]
+   }
+  ],
+  "s8-biisi-alku-ma": [
+   {
+    "n": "Minä pidän susta - sinä pidät musta",
+    "a": [
+     "Minä pidän susta",
+     "Minä pidän susta"
+    ]
+   }
+  ],
+  "biisit-irwin-goodman": [
+   {
+    "n": "Työmiehen lauantai",
+    "a": [
+     "Työmiehen lauantai 2"
+    ]
+   }
+  ],
+  "biisit-kaija-koo": [
+   {
+    "n": "Minun Tuulessa Soi",
+    "a": [
+     "Minun tuulessani soi"
+    ]
+   }
+  ],
+  "biisit-pmmp": [
+   {
+    "n": "Oo Siellä Jossain Mun",
+    "a": [
+     "Oo siellä jossain mun II"
+    ]
+   }
+  ],
+  "lajit-tyylit": [
+   {
+    "n": "arabipop",
+    "a": [
+     "Arabic pop"
+    ]
+   }
+  ],
+  "biisit-robin-packalen": [
+   {
+    "n": "Frontside Ollie",
+    "a": [
+     "Frontside Ollien"
+    ]
+   }
+  ],
+  "kisat-vainelamaa-biisi": [
+   {
+    "n": "Rakastuin mä looseriin",
+    "a": [
+     "Rakastuin looseriin"
+    ]
+   }
+  ],
+  "kisat-musiikkilaite": [
+   {
+    "n": "kaiutin",
+    "a": [
+     "kaijutin"
+    ]
+   },
+   {
+    "n": "bluetooth-kaiutin",
+    "a": [
+     "bluetoothkaiutin"
+    ]
+   }
+  ],
+  "kisat-keikkakalusto": [
+   {
+    "n": "rumpukapulat",
+    "a": [
+     "rumpukapula"
+    ]
+   }
+  ],
+  "kisat-k-sana": [
+   {
+    "n": "kaiutin",
+    "a": [
+     "kaijutin"
+    ]
+   }
+  ],
+  "lajit-vaski": [
+   {
+    "n": "piccolotrumpetti",
+    "a": [
+     "pikkolotrumpetti"
+    ]
+   }
+  ],
+  "lajit-orkesteri": [
+   {
+    "n": "klarinetti",
+    "a": [
+     "klarnetti"
+    ]
+   }
+  ],
+  "lajit-aanityypit": [
+   {
+    "n": "sopraano",
+    "a": [
+     "sopraani",
+     "sopraano 1"
+    ]
+   }
+  ],
+  "perinne-fi-pop": [
+   {
+    "n": "Frontside Ollie",
+    "a": [
+     "Frontside Ollien"
+    ]
+   }
+  ],
+  "r8-biisi-rakennus": [
+   {
+    "n": "Autiotalo",
+    "a": [
+     "Autio talo"
+    ]
+   },
+   {
+    "n": "School's Out",
+    "a": [
+     "School Is Out"
+    ]
+   }
+  ],
+  "r8-joululaulu-joulu": [
+   {
+    "n": "Joulun kellot",
+    "a": [
+     "Joulukellot"
+    ]
+   },
+   {
+    "n": "Tuikkikaa, oi joulun tähtöset",
+    "a": [
+     "Tuikkikkaa, oi joulun tähtöset"
+    ]
+   }
+  ],
+  "s8-sana-puusoitin": [
+   {
+    "n": "panhuilu",
+    "a": [
+     "pan-huilu"
+    ]
+   }
+  ],
+  "sanat-hevivaate": [
+   {
+    "n": "korvakoru",
+    "a": [
+     "korvakorut"
+    ]
+   }
+  ],
+  "sanat-luontoaani": [
+   {
+    "n": "koiran haukunta",
+    "a": [
+     "koirien haukunta"
+    ]
+   }
+  ],
+  "sanat-kitaranosa": [
+   {
+    "n": "hihnatappi",
+    "a": [
+     "hihnanappi"
+    ]
+   }
+  ],
+  "sanat-festarijuoma": [
+   {
+    "n": "gintonic",
+    "a": [
+     "gin tonic"
+    ]
+   }
+  ],
+  "teema-humppa": [
+   {
+    "n": "Säkkijärven polkka",
+    "a": [
+     "Säkkijärvis polkka"
+    ]
+   }
+  ],
+  "teema-virsi": [
+   {
+    "n": "Sinuun turvaan Jumala",
+    "a": [
+     "Sinuhun turvaan, Jumala"
+    ]
+   },
+   {
+    "n": "Hyvyyden voiman ihmeelliseen suojaan",
+    "a": [
+     "Hyvyyden voiman ihmeellisen suojaan"
+    ]
+   },
+   {
+    "n": "Hoosianna",
+    "a": [
+     "Hosianna"
+    ]
+   },
+   {
+    "n": "Tule kanssani Herra Jeesus",
+    "a": [
+     "Tue kanssani Herra Jeesus"
+    ]
+   }
+  ],
+  "tilanne-tuutulaulu": [
+   {
+    "n": "Lapinäidin Kehtolaulu",
+    "a": [
+     "Lapin äidin kehtolaulu"
+    ]
+   }
+  ],
+  "ulkom-saksa-biisi": [
+   {
+    "n": "Das Model",
+    "a": [
+     "Das Modell"
+    ]
+   }
+  ],
+  "ulkom-tanssibiisi": [
+   {
+    "n": "Insomnia",
+    "a": [
+     "Insomnija"
+    ]
+   }
+  ],
+  "ulkom-reggaebiisi": [
+   {
+    "n": "I Shot the Sheriff",
+    "a": [
+     "I Shot the Sherriff"
+    ]
+   }
+  ],
+  "uudet-vanha-fi": [
+   {
+    "n": "Kulkurin valssi",
+    "a": [
+     "Kulkurinvalssi"
+    ]
+   }
+  ],
+  "uudet-vanha-ulk": [
+   {
+    "n": "House of the Rising Sun",
+    "a": [
+     "The House of the Rising Sun"
+    ]
+   }
+  ],
+  "s8-sana-yhd-tanssi": [
+   {
+    "n": "tanssinopettaja",
+    "a": [
+     "tanssiopettaja"
+    ]
+   }
+  ],
+  "s8-sana-yhd-musiikki": [
+   {
+    "n": "musiikinopettaja",
+    "a": [
+     "musiikkiopettaja"
+    ]
+   }
+  ],
+  "s8-sana-yhd-levy": [
+   {
+    "n": "levysoitin",
+    "a": [
+     "levynsoitin"
+    ]
+   }
+  ],
+  "s8-sana-yhd-soitto": [
+   {
+    "n": "levysoitin",
+    "a": [
+     "levynsoitin"
+    ]
+   },
+   {
+    "n": "mp3-soitin",
+    "a": [
+     "mp3soitin"
+    ]
+   },
+   {
+    "n": "huilunsoitto",
+    "a": [
+     "huilusoitto"
+    ]
+   }
+  ],
+  "s8-biisi-muistaa": [
+   {
+    "n": "Muisto vain jää",
+    "a": [
+     "Muistot Vain Jää"
+    ]
+   }
+  ],
+  "s8-biisi-alku-sa": [
+   {
+    "n": "Sinä lähdit pois",
+    "a": [
+     "Sä Lähdit Pois"
+    ]
+   }
+  ]
+ },
+ "alias": {
+  "lajit-tyylit": {
+   "hyperpop": [
+    "hyperpop-musiikki",
+    "hyper pop"
+   ]
+  },
+  "s8-sana-ilmakitara": {
+   "onki": [
+    "kalastusvapa",
+    "kalastusonki",
+    "heittovapa",
+    "kalavapa"
+   ],
+   "airo": [
+    "soutuairo"
+   ],
+   "harava": [
+    "haravavarsi",
+    "haravanvarsi",
+    "haravan varsi"
+   ]
+  },
+  "sanat2-soittoaani": {
+   "soittokello": [
+    "kellon pirinä",
+    "kellon pärinä",
+    "pirinää",
+    "drrr",
+    "trrr"
+   ],
+   "sade": [
+    "sadeääni",
+    "sateen ääni"
+   ],
+   "leijonien maalilaulu": [
+    "leijonien maalibiisi",
+    "maalibiisi"
+   ]
+  },
+  "nimet2-biisit": {
+   "Siniset Silmät": [
+    "ne siniset silmät"
+   ],
+   "Pikku-Pikku Bikinissä": [
+    "pikku bikinit",
+    "pikkubikinit",
+    "pikku pikku bikinit"
+   ]
+  },
+  "kisat-musiikkipalkinto": {
+   "Jussi-palkinto": [
+    "jussi patsas",
+    "jussi-patsas",
+    "jussipatsas",
+    "jussi gaala"
+   ],
+   "kultalevy": [
+    "kultainen levy"
+   ]
+  },
+  "artnimi-artistit": {
+   "Vesterinen Yhtyeineen": [
+    "vesterinen"
+   ]
+  },
+  "s8-biisi-laulaa": {
+   "Laula kanssain - Sing My Love Song": [
+    "laula kanssain"
+   ]
+  },
+  "s8-sana-yleisohuuto": {
+   "uudestaan": [
+    "yhden kerran vielä",
+    "vielä kerran",
+    "vielä yhden kerran"
+   ]
+  },
+  "r8-lastenlaulu-elain": {
+   "Elefanttimarssi": [
+    "kaksi pientä elefanttia",
+    "yksi pieni elefantti",
+    "kolme pientä elefanttia"
+   ]
+  },
+  "r8-biisi-vesi": {
+   "Swan Lake": [
+    "joutsenjärvi"
+   ]
+  },
+  "s8-biisi-metsa": {
+   "In the Hall of the Mountain King": [
+    "vuorenkuninkaan luolassa",
+    "vuoren kuninkaan luolassa",
+    "vuorenpeikkojen luolassa"
+   ]
+  },
+  "s8-biisi-ruusu": {
+   "Kiss from a Rose": [
+    "kissed by a rose",
+    "kiss by a rose",
+    "kissed from a rose"
+   ]
+  },
+  "ihmiset-kuolleet": {
+   "Lisa Lopes": [
+    "lisa left eye lopes",
+    "tlc lisa"
+   ]
+  },
+  "s8-sana-lelu": {
+   "leluauto": [
+    "pikkuauto"
+   ],
+   "mobile": [
+    "vauvan mobile"
+   ]
+  },
+  "paikat-nainen": {
+   "Barbara": [
+    "barbara ann"
+   ],
+   "Peggy": [
+    "peggy sue"
+   ],
+   "Eleanor": [
+    "eleanor rigby"
+   ],
+   "Delilah": [
+    "hey there delilah"
+   ],
+   "Maria": [
+    "maria magdalena"
+   ],
+   "Carrie": [
+    "carrie anne"
+   ]
+  },
+  "klassinen-oopperat": {
+   "Król Roger": [
+    "kuningas roger",
+    "king roger"
+   ]
+  },
+  "s8-sana-askartelu": {
+   "ruohonkorsi": [
+    "oljenkorsi",
+    "olki",
+    "heinänkorsi"
+   ]
+  },
+  "sanat-musiikkipaikka": {
+   "koti": [
+    "olkkari",
+    "mummola"
+   ],
+   "suihku": [
+    "kylppäri"
+   ],
+   "kauppa": [
+    "kaupan kassa",
+    "kassajono",
+    "kaupan kassajono"
+   ]
+  },
+  "sanat-laulupaikka": {
+   "koti": [
+    "mummola"
+   ]
+  },
+  "s8-sana-yhd-levy": {
+   "levynkansi": [
+    "levykansi",
+    "levyn kansi"
+   ]
+  },
+  "suomart-lasten": {
+   "Hevisaurus": [
+    "hevisaurukset"
+   ]
+  },
+  "r8-sana-tanssipaikka": {
+   "kuntosali": [
+    "treenisali"
+   ],
+   "heinälato": [
+    "ladon lattia",
+    "latotanssit"
+   ]
+  },
+  "r8-sana-tanssiliike": {
+   "lantion keinutus": [
+    "lonkanpyöritys",
+    "lonkan pyöritys",
+    "lanteiden pyöritys",
+    "lonkkien pyöritys"
+   ]
+  },
+  "s8-sana-heiluttaa": {
+   "huivi": [
+    "kaulaliina"
+   ],
+   "valotikku": [
+    "lightstick",
+    "light stick"
+   ],
+   "peukalo": [
+    "peukku"
+   ]
+  },
+  "r8-sana-yokerho": {
+   "shotti": [
+    "tequila shotti",
+    "tequilashotti",
+    "viinashotti"
+   ],
+   "stripparit": [
+    "striptease",
+    "strippaus"
+   ]
+  },
+  "s8-biisi-ulk-f": {
+   "Funkytown": [
+    "funky town"
+   ]
+  }
+ },
+ "pois": {
+  "lajit-tyylit": [
+   "Arabic pop",
+   "hyperpop-musiikki"
+  ],
+  "s8-biisi-laulaa": [
+   "Kun lauloin uudestaan",
+   "Laula Kanssain",
+   "Pappa kuplettejaan lauloi",
+   "Singing in the Rain",
+   "Soitin Vain Kun Taas Sua Kaipaan"
+  ],
+  "s8-sana-lelu": [
+   "pikkuauto"
+  ],
+  "sanat-musiikkipaikka": [
+   "mummola"
+  ],
+  "s8-biisi-ulk-f": [
+   "Fallin' for You",
+   "Fallingforyou",
+   "Faraway (Hoshi ni Negai O)",
+   "Fastlane",
+   "Feelin' Good",
+   "Flashdance",
+   "Funky Town"
+  ],
+  "nimet-biisit": [
+   "A Summer Song (Kesämuisto)",
+   "Baby I Don't Care",
+   "Baby I Need Your Lovin'",
+   "Baby I'm Burnin'",
+   "Black Bird",
+   "Boy Don't Cry",
+   "Breakin' My Heart",
+   "Bring Him Home",
+   "Burnin'",
+   "California Dreaming",
+   "Carol of the Bells",
+   "Comin' Home",
+   "Coming Home Baby",
+   "Cotton-Eyed Joe",
+   "Dancin' Days",
+   "Dancin' Shoes",
+   "Dancing In the Streets",
+   "Darling Be Home Soon",
+   "Dirty Dancin'",
+   "Do You Wanna Dance?",
+   "Dreamin' of You",
+   "Early Mornin' Rain",
+   "East of the Sun",
+   "Erkki & Leena",
+   "Etsin Kunnes Löydän Sun",
+   "Everybody's Trying To Be My Baby",
+   "Fire Flies",
+   "Fox",
+   "Girls Just Wanna Have Fun",
+   "Good Rockin' Tonight",
+   "Hard Knock Life",
+   "Howlin' At the Moon",
+   "Hyvää huomenta Suomi",
+   "I Don't Want to Be a Star",
+   "I Just Wanna Make Love To You",
+   "I Want To Be Your Dog",
+   "I Want to Be Loved by You",
+   "I Was Made for Loving You",
+   "I'll Always Love You",
+   "I'm Comin' Home",
+   "I'm in Heaven",
+   "Ihanaa Elämää",
+   "In My Dream",
+   "Istanbul",
+   "It Had Better Be Tonight",
+   "It Never Rains",
+   "It's Only Rock'n'roll",
+   "Itke sydämeni",
+   "Ja yö on hiljaa",
+   "John the Revelator",
+   "Johnny B. Good",
+   "Joka päivä ja jokaikinen yö",
+   "Jouluyö, juhlalyö",
+   "KUU-UKKO",
+   "Kerran kesällä",
+   "Keskiyön Aikaan",
+   "Kuutamolla",
+   "Kuutamolla (Se ei mene pois)",
+   "Last Night A DJ Saved My Life",
+   "Lion Sleeps Tonight",
+   "Little Drummer Boy",
+   "Little Egypt",
+   "Livin' In America",
+   "Lucid Dream",
+   "Maria Magdalena",
+   "Merimies, kotimaasi on meri",
+   "More To Life",
+   "Myrskyloudon Maija",
+   "Myrskyluodon Maija 2",
+   "Night after night",
+   "No More Rain",
+   "No one but you",
+   "Oh Holy Night",
+   "One For My Baby",
+   "One Night in Heaven",
+   "Pitkäperjantai",
+   "Raindrops Keep Falling On My Head",
+   "Rakkauden Aika",
+   "Rakkauden liekki",
+   "Rakkauden rata",
+   "Rakkaus määräsi niin",
+   "Red River Rock",
+   "Rock Star",
+   "Rock the Party",
+   "Rock wit U",
+   "Rocking Chair",
+   "Run the World",
+   "Shinin' Star",
+   "Singing in the Rain",
+   "Sininen ja valkonen",
+   "Sittin' on Top of the World",
+   "Slow Boat to China",
+   "Slow Dancin'",
+   "Summer Time",
+   "Summerlove",
+   "Sunday Mornin'",
+   "Sunday Morning Coming Down",
+   "Sunrise, Sunset",
+   "Suomi neito #3",
+   "Supertähti",
+   "Sydämeni Osuman Sai",
+   "Sydämesi tyhjä huone",
+   "Sydämmeeni joulun teen",
+   "Sydän Suojaa Ei Saa",
+   "Take Me Home Country Road",
+   "Talkin' bout My Baby",
+   "Talkin' to the Moon",
+   "Tell Me I'm Not Dreaming",
+   "That Lucky Old Sun",
+   "The Impossible Dream",
+   "The Safety Dance",
+   "The Sun Ain't Gonna Shine",
+   "The Way You Love Me",
+   "This Old Heart of Mine",
+   "Tule Poika Uimaan",
+   "Tuolta saapuu Charlie Brown",
+   "Vanhoja Poikia Viiksekkäitä",
+   "Viisitoista kesää",
+   "Villi Yö",
+   "Walkin' in the Rain with the One I Love",
+   "Walkin' on the Moon",
+   "Walkin' the Dog",
+   "Walking My Baby Back Home",
+   "Wildest Dream",
+   "You're My Sunshine",
+   "You've Lost That Lovin' Feeling",
+   "Your Cheating Heart",
+   "Yö katseessasi",
+   "Yön Jälkeen",
+   "Yöstä toiseen"
+  ],
+  "nimet2-biisit": [
+   "(Somebody Else Been) Shaking Your Tree",
+   "59th Street Bridge Song",
+   "Alone Again",
+   "Boy Don't Cry",
+   "Callin'",
+   "Can't Take My Eyes Off of You",
+   "Christmas Isn't Canceled",
+   "Christmas Time",
+   "Crying My Heart Out for You",
+   "Dancin' Shoes",
+   "December Theme",
+   "Despacio",
+   "Do You Wanna Dance",
+   "Don't Stop Believing",
+   "Don't Throw It All Away",
+   "Don't You",
+   "Dreamin' of You",
+   "Dynomite",
+   "Ei itkut enää auta",
+   "Etsin Kunnes Löydän Sun",
+   "Ev'ry Time We Say Goodbye",
+   "Fading Like A Flower",
+   "God Save Us All",
+   "Going Crazy",
+   "Halleluja",
+   "Hallelujaa",
+   "Hey Good Looking",
+   "Hey Hey, My My",
+   "Hey Mr. D.J.",
+   "Hiljaa, Hiljaa, Joulun Kellot Kajahtaa",
+   "Hot Pants",
+   "How Sweet It Is",
+   "Hyvää huomenta Suomi",
+   "I Don't Wanna Miss a Thing",
+   "I Don't Wanna Talk About It",
+   "I Don't Want to Wait",
+   "I Got Ants in My Pants",
+   "I Just Wanna Make Love To You",
+   "I Know You Want Me",
+   "I Saw Mummy Kissing Santa Claus",
+   "I Was Made for Loving You",
+   "I'll Always Love You",
+   "Jo Joutui Armas Aika",
+   "Jos katsot silmiini",
+   "Jos rakas sulle oisin",
+   "Jouluyö, juhlalyö",
+   "Kaksi Vanhaa Tukkijätkää",
+   "Keskiyön Aikaan",
+   "Killin' Time",
+   "Kuin Tuhka Tuuleen",
+   "La Vi en Rose",
+   "Lady in Red",
+   "Laulu kahdesta pennistä",
+   "Lilijankukka",
+   "Little Red Rooster",
+   "Lollipop",
+   "Meksikon pikajuna",
+   "Minun tieni",
+   "Mitä sä siit tiiät",
+   "My Angel",
+   "My Songs Know What You Did in the Dark",
+   "Mä Elän Vieläkin",
+   "Mökit Nukkuu Lumiset",
+   "Name of the Game",
+   "Oo siellä jossain mun II",
+   "Papa Was a Rolling Stone",
+   "Pieni rumpali",
+   "Pikku-Pikku Bikineissä",
+   "Pohjatuuli",
+   "Pursuit of Happiness",
+   "Pääsi Rinnallein Painuu",
+   "Quit Playing Games",
+   "Rafaelin Enkeli '98",
+   "Raindrops Keep Falling On My Head",
+   "Red Carpet",
+   "Right Time",
+   "Rudolph the Red Nose Reindeer",
+   "Runnin' Out Of Time",
+   "Seal Me With a Kiss",
+   "Sign o' the Times",
+   "Sininen ja valkonen",
+   "Sinuhun Turvaan Jumala",
+   "Soita Kelloain",
+   "Soitin Vain Kun Taas Sua Kaipaan",
+   "Sotke mut",
+   "Street Spirit",
+   "Summer Time",
+   "Sydämmeeni joulun teen",
+   "Sä mulle päivänpaisteen toit",
+   "Sä vain",
+   "Taco Hej",
+   "Take Me Home Country Road",
+   "The Bells Of Christmas",
+   "The Black Dog",
+   "The Eye of the Tiger",
+   "The Lord Loves the One",
+   "The Road to Hell",
+   "They Dance Alone",
+   "Time Warp",
+   "Tuoksuvat tuomien valkoiset kukkaset",
+   "Tuuli viedä saa",
+   "Vaarallista onnea",
+   "Varpunen joulu aamuna",
+   "Vie minut minne vaan",
+   "Waiting Game",
+   "What's Goin On",
+   "When The Saints Go Marchin' In",
+   "Wherever I Lay My Hat",
+   "White Lightnin'",
+   "Who Can I Turn To?",
+   "You Are Beautiful",
+   "You're My Sunshine",
+   "You're Not Alone",
+   "You've Got Another Thing Coming",
+   "You've Lost That Lovin' Feeling",
+   "Your Cheating Heart"
+  ],
+  "biisit-hector": [
+   "Laura"
+  ],
+  "laulut-elo-biisit": [
+   "Staying Alive"
+  ],
+  "r8-biisi-aamu-ilta": [
+   "Early Mornin'",
+   "Early Mornin' Rain",
+   "Ensimmäinen Aamu",
+   "Good Mornin'",
+   "Kiss an Angel Good Morning",
+   "Lauantaki-Ilta",
+   "Oh, What A Beautiful Morning",
+   "Sunday Mornin'",
+   "Sunday Morning Coming Down",
+   "The Morningstar",
+   "Varpunen joulu aamuna"
+  ],
+  "r8-biisi-kaunis": [
+   "Kaunein unelmain",
+   "Oh, What A Beautiful Morning",
+   "Päivä kaunein on tullut",
+   "You Are Beautiful",
+   "You're So Beautiful"
+  ],
+  "r8-biisi-helvetti": [
+   "Devil In Disguise",
+   "Pirunnyrkki"
+  ],
+  "r8-biisi-hyva-paha": [
+   "Feelin' Good",
+   "Good Mornin'",
+   "Hey Good Looking"
+  ],
+  "r8-biisi-vapaa": [
+   "Free Falling",
+   "Vapaa Tyyli",
+   "Vapaana Kuin Taivaan Lintu"
+  ],
+  "r8-biisi-katu-oh": [
+   "Lalala",
+   "Oh Holy Night",
+   "Oh, What A Beautiful Morning"
+  ],
+  "s8-biisi-saa": [
+   "Early Mornin' Rain",
+   "Myrskyloudon Maija",
+   "Myrskyluodon Maija 2",
+   "Raindrops Keep Falling On My Head",
+   "Rainin' in My Heart",
+   "Singing in the Rain",
+   "Sunnyday",
+   "You're My Sunshine"
+  ],
+  "s8-biisi-tunne": [
+   "Feelin' Good",
+   "I Got a Feelin'",
+   "I Got a Feeling",
+   "Vaarallista onnea",
+   "You've Lost That Lovin' Feeling"
+  ],
+  "s8-biisi-ranta": [
+   "Island in the Stream",
+   "Solvikin rannalla",
+   "Taakse taivaan rannan",
+   "Tyyssaaren tyttönen"
+  ],
+  "s8-biisi-metsa": [
+   "She'll Be Comin' Round the Mountain"
+  ],
+  "s8-biisi-lento": [
+   "Black Butterfly",
+   "Flyin'",
+   "Flying High",
+   "Siivet Saan"
+  ],
+  "s8-biisi-juosta": [
+   "Keep On Runnin'",
+   "Keep On Walking",
+   "Long Train Running",
+   "Runnin'",
+   "Runnin' Away",
+   "Runnin' Bear",
+   "Runnin' Out Of Time",
+   "Walkin' Away",
+   "Walkin' in the Rain with the One I Love",
+   "Walkin' on the Moon",
+   "Walkin' the Dog",
+   "Walking My Baby Back Home"
+  ],
+  "s8-biisi-tule": [
+   "Comin' Home",
+   "Oh, Come All Ye Faithful",
+   "Päivä kaunein on tullut",
+   "Santa Claus Is Comin' to Town",
+   "Se päivä tulee kerran",
+   "She'll Be Comin' Round the Mountain",
+   "Sunday Morning Coming Down",
+   "You've Got Another Thing Coming"
+  ],
+  "ulkom-kantribiisi": [
+   "Cotton-Eyed Joe",
+   "Country Road",
+   "Hey Good Looking",
+   "I'll Always Love You",
+   "Kiss an Angel Good Morning",
+   "Riders In the Sky",
+   "Take Me Home Country Road",
+   "Your Cheating Heart"
+  ],
+  "ulkom-soulbiisi": [
+   "(Sitting On) The Dock of the Bay",
+   "Don't Let Go",
+   "Feelin' Good",
+   "Girls Just Want to Have Fun",
+   "Hold On I'm Coming",
+   "I'll Always Love You",
+   "What's Goin' On"
+  ],
+  "uudet-kirjain-ulk": [
+   "Afterhours",
+   "Against All Odds",
+   "Alabama Song",
+   "Alive and Kickin'",
+   "All I Want to Do",
+   "Another Brick In The Wall (Part 2)",
+   "Antihero",
+   "Aranjuez, mon amour",
+   "Halleluja",
+   "Hey Good Looking",
+   "House of the Risin' Sun",
+   "How Does a Moment Last Forever",
+   "How Sweet It Is",
+   "Keep On Dancin'",
+   "Keep On Runnin'",
+   "Keep On Walking",
+   "Keep a Knocking",
+   "Keep on Movin'",
+   "Kiss an Angel Good Morning",
+   "Komm, gib mir deine Hand",
+   "L'Été indien",
+   "LALALA",
+   "La Vi en Rose",
+   "Letitgo",
+   "Livin' In America",
+   "Long Train Running",
+   "Lookaway",
+   "Losing My Religion 1",
+   "Loverman",
+   "Master Blaster",
+   "Melekalikimaka",
+   "Missin U",
+   "Mocking Bird",
+   "Movin' Out",
+   "Moving Out",
+   "My Only Wish",
+   "My Songs Know What You Did in the Dark",
+   "Papa Was a Rolling Stone",
+   "Payin' the Cost to Be the Boss",
+   "Santa Claus Is Comin' to Town",
+   "Say Somethin'",
+   "Sexbomb",
+   "Signed, Sealed, Delivered",
+   "Something Stupid",
+   "Staying Alive",
+   "Street Spirit",
+   "Summerlove",
+   "Sweet Carolne",
+   "Take Me Home Country Road",
+   "The Fox",
+   "The House of the Rising Sun",
+   "The Rythm of the Night",
+   "The Sounds of Silence",
+   "Tumblin' dice",
+   "leavemealone",
+   "m y . l i f e"
+  ],
+  "s8-biisi-ylos": [
+   "Givin' Up",
+   "Goin' Down",
+   "Sunday Morning Coming Down"
+  ],
+  "s8-biisi-kaupunki": [
+   "Ghosttown",
+   "My Home Town",
+   "Santa Claus Is Coming To Town",
+   "Small Town Boy",
+   "Smalltown"
+  ],
+  "s8-biisi-alku-i": [
+   "I Don't Wanna Miss a Thing",
+   "I Don't Wanna Talk About It",
+   "I Got a Feelin'",
+   "I Got a Feeling",
+   "I Just Wanna Make Love To You",
+   "I Shot the Sherriff",
+   "I Want To Be Your Dog",
+   "I Want to Be Loved by You",
+   "I Want to Love You",
+   "I Was Made for Loving You",
+   "I Will Be There for You",
+   "I'll Always Love You",
+   "I've Been Lovin' You Too Long"
+  ],
+  "s8-biisi-alku-the": [
+   "The Fox",
+   "The Shoop Shoop Song",
+   "The Sounds of Silence",
+   "The Sun Ain't Gonna Shine",
+   "The Way U Make Me Feel"
+  ],
+  "s8-biisi-koira-kissa": [
+   "An Cat Dubh",
+   "Ev'rybody Wants to Be a Cat",
+   "I Want To Be Your Dog",
+   "The Black Dog",
+   "Walkin' the Dog"
+  ],
+  "s8-biisi-lintu": [
+   "Black Bird",
+   "Feed the Birds",
+   "Mocking Bird"
+  ],
+  "s8-biisi-ruusu": [
+   "Haaremin ruusu",
+   "Kaksi ruusua",
+   "Kaksi ruusua (Cerisier et pommier blanc)",
+   "La Vi en Rose",
+   "Lilijankukka",
+   "Ruusut hopeamaljassa",
+   "Tuoksuvat tuomien valkoiset kukkaset"
+  ],
+  "s8-biisi-ota-anna": [
+   "Anna Kulta Anna",
+   "Gimme, Gimme, Gimme",
+   "Take It Slow",
+   "Take Me Home Country Road",
+   "Winner Takes All",
+   "Winner Takes It All"
+  ],
+  "s8-biisi-menna": [
+   "Kun lähdet armeijaan",
+   "Show Must Go On",
+   "Since You've Been Gone",
+   "Something Going On",
+   "Sun täytyi mennä",
+   "When The Saints Go Marchin' In"
+  ],
+  "s8-biisi-sweet": [
+   "How Sweet It Is",
+   "Sweet Carolne",
+   "Sweet Disposition",
+   "Sweet Dreams",
+   "Sweet Escape",
+   "The Sweet Hello, The Sad Goodbye"
+  ],
+  "s8-biisi-takaisin": [
+   "Alone Again",
+   "Back to Life",
+   "Kuljen Taas Kotiinpäin",
+   "Lookin' Back",
+   "Soitin Vain Kun Taas Sua Kaipaan",
+   "Until You Come Back to Me"
+  ],
+  "s8-biisi-rikki": [
+   "Break On Through",
+   "Breakin' My Heart",
+   "Breaking Down",
+   "The Boulevard of Broken Dreams"
+  ],
+  "s8-biisi-usko-toivo": [
+   "Don't Stop Believing",
+   "I Just Can't Help Believing",
+   "Särkyneen toiveen katu"
+  ],
+  "s8-biisi-ovi": [
+   "Ikkunaprinssi"
+  ],
+  "s8-biisi-odottaa": [
+   "I Don't Want to Wait",
+   "Time Won't Wait",
+   "Wait So Long"
+  ],
+  "s8-biisi-nukkua": [
+   "Lion Sleeps Tonight",
+   "Mökit nukkuu lumiset",
+   "Nukku-Matti",
+   "Päivät kuin unta",
+   "Sleepwalkin'"
+  ],
+  "s8-biisi-puhua": [
+   "I Don't Wanna Talk About It",
+   "Mama Told Me",
+   "Say It Loud",
+   "Say Somethin'",
+   "TalkTalk",
+   "Talkin' bout My Baby",
+   "Talkin' to the Moon",
+   "Talking Blues",
+   "Tell Me I'm Not Dreaming"
+  ],
+  "s8-biisi-katsoa": [
+   "Hey Good Looking",
+   "I Saw Mummy Kissing Santa Claus",
+   "Jos katsot silmiini",
+   "Look of Love",
+   "Lookaway",
+   "Lookin' Back",
+   "Lookin' at Me",
+   "Lookin' for Love"
+  ],
+  "s8-biisi-feel": [
+   "I Got a Feeling",
+   "The Way U Make Me Feel",
+   "You've Lost That Lovin' Feeling"
+  ],
+  "s8-biisi-stop": [
+   "Can't Stop Lovin' You",
+   "Don't Stop Believing",
+   "Nonstop",
+   "Stayin' Power",
+   "Staying Alive"
+  ],
+  "s8-biisi-liike": [
+   "Shake Rattle an'roll",
+   "Shake Ya Tailfeather",
+   "Shake Your Body"
+  ],
+  "s8-biisi-jos": [
+   "Hei jos mentäis naimisiin",
+   "If I Lose Myself",
+   "If I Ruled the World",
+   "If You Were a Woman",
+   "Itke vaan jos helpottaa",
+   "Jos jotain yrittää",
+   "Jos katsot silmiini",
+   "Jos mä olisin sun mies",
+   "Jos rakas sulle oisin"
+  ],
+  "s8-biisi-kun": [
+   "Kun lauloin uudestaan",
+   "Kun lähdet armeijaan",
+   "Soitin Vain Kun Taas Sua Kaipaan",
+   "When The Saints Go Marchin' In"
+  ],
+  "s8-biisi-vain": [
+   "Girls Just Wanna Have Fun",
+   "I Just Wanna Make Love To You",
+   "It's Only Rock'n'roll",
+   "Just Dropped In",
+   "Just Sing",
+   "Käymään vain",
+   "Muistot Vain Jää",
+   "My Only Wish",
+   "Vie minut minne vaan"
+  ],
+  "s8-biisi-yksi": [
+   "No one but you",
+   "One Two Three",
+   "One for My Baby"
+  ],
+  "s8-biisi-mita": [
+   "I Know What I Like",
+   "Mitä meistä jää",
+   "My Songs Know What You Did in the Dark",
+   "What Love Is",
+   "What's Goin On"
+  ],
+  "s8-biisi-kuin": [
+   "Fading Like A Flower",
+   "I Know What I Like",
+   "Vapaa kuin taivaan lintu"
+  ],
+  "s8-biisi-yhdessa": [
+   "We Are Going to Ibiza",
+   "We Can't Be Friends"
+  ],
+  "s8-biisi-ylla": [
+   "Starting Over",
+   "Taalla pohjantahden alla I",
+   "Tällä pohjantähden alla"
+  ],
+  "s8-biisi-loppu": [
+   "Starting Over",
+   "Til the World Ends"
+  ],
+  "s8-biisi-ulk-b": [
+   "Basketcase",
+   "Beautiful Love",
+   "Before This Night Is Through",
+   "Begging",
+   "Burnin Love"
+  ],
+  "s8-biisi-ulk-d": [
+   "Dancing In The Moonlight",
+   "Despacio",
+   "Do Something",
+   "Do You Want To",
+   "Dolcevita",
+   "Don't Let Go",
+   "Don't Stop Believing",
+   "Dreamworld",
+   "Dressing Up",
+   "Dynomite"
+  ],
+  "s8-biisi-ulk-w": [
+   "Walkin' on the Moon",
+   "Want to Believe",
+   "What's Goin On",
+   "Wish U Were Here",
+   "Wishlist"
+  ],
+  "s8-biisi-ulk-i": [
+   "I Don't Wanna Miss a Thing",
+   "I Don't Want to Live Forever",
+   "I Got A Feeling",
+   "I Got a Feelin'",
+   "I Want To Be Your Dog",
+   "I Want to Be Your Man",
+   "I Was Made for Loving You",
+   "I Wonder",
+   "I'll Always Love You",
+   "I'm Good",
+   "I'm Movin' On",
+   "Icecream"
+  ],
+  "s8-biisi-ulk-n": [
+   "NOT for SALE",
+   "Neverending",
+   "No Good",
+   "No-One but You",
+   "NoNoNo",
+   "Norwegian Wood",
+   "Nothin' New",
+   "Nothin' To Lose",
+   "Nothing Compares",
+   "Nothing but Love"
+  ],
+  "s8-biisi-ulk-g": [
+   "Get Naked",
+   "Girls Just Wanna Have Fun",
+   "Going Home",
+   "Goldrush",
+   "Good Mornin'",
+   "Goodnight",
+   "Greenlight",
+   "Growin' Up",
+   "Growing Up"
+  ],
+  "s8-biisi-alku-you": [
+   "You Are Beautiful",
+   "You Don't Know What Love Is",
+   "You Spin Me Round",
+   "You're Mine",
+   "You're My Sunshine",
+   "You're Not Alone",
+   "You're in My Heart",
+   "You've Got Another Thing Coming",
+   "You've Lost That Lovin' Feeling"
+  ],
+  "s8-biisi-alku-my": [
+   "My Darling",
+   "My Dirty Stream",
+   "My Favourite Things",
+   "My Home Town",
+   "My Only Wish",
+   "My Songs Know What You Did in the Dark"
+  ],
+  "s8-biisi-alku-we": [
+   "We Are Going to Ibiza",
+   "We Can't Be Friends",
+   "We Kill the World",
+   "We Will Meet Again"
+  ],
+  "s8-biisi-alku-ei-en": [
+   "Ei Mittään",
+   "Ei ei ei",
+   "Ei sanaakaan",
+   "En milloinkaan, en koskaan"
+  ],
+  "soittimet": [
+   "saarijärvenkantele"
+  ],
+  "biisit-eppu-normaali": [
+   "Nyt reppu jupiset riimisi rupiset",
+   "Vanhapoika"
+  ],
+  "biisit-kari-tapio": [
+   "Ei Se Kuulu Muille"
+  ],
+  "arki-soitinmerkit": [
+   "Regaltip"
+  ],
+  "bm-rihanna": [
+   "Love Without Tragedy"
+  ],
+  "bm-ed-sheeran": [
+   "Amo Soltanto Te"
+  ],
+  "biisit-jari-sillanpaa": [
+   "Love Story"
+  ],
+  "hitit-biisit": [
+   "Darkside",
+   "Earned It",
+   "Erittäin Hyvä",
+   "Frontside Ollien",
+   "Girls Just Wanna Have Fun",
+   "I Got a Feelin'",
+   "Ihmeiden Aika",
+   "St. Pauli Ja Reeberbahn",
+   "Totuus Sattuu"
+  ],
+  "kisat-keikkapaikka-suomi": [
+   "glivelab"
+  ],
+  "laulut-joulu": [
+   "Christmas Eve",
+   "Jingle Bells Rock",
+   "Joulukellot",
+   "Tuikkikkaa, oi joulun tähtöset"
+  ],
+  "laulut-kansan": [
+   "Tulatullalla"
+  ],
+  "levyt-kokoelma": [
+   "More ABBA Gold"
+  ],
+  "perinne-tangot": [
+   "Lilijankukka",
+   "Nyt soi kitarain"
+  ],
+  "perinne-iskelma": [
+   "Ilta Saimaalla"
+  ],
+  "perinne-ulk-nainen": [
+   "Girls Just Wanna Have Fun"
+  ],
+  "perinne-ulk-yhtye": [
+   "I Don't Wanna Miss a Thing"
+  ],
+  "r8-biisi-aina": [
+   "I'll Always Love You",
+   "Näin aina käy",
+   "Näinkö aina meille käy"
+  ],
+  "r8-biisi-tanaan": [
+   "Juuri tänään",
+   "Jääthän huomiseen?",
+   "Käyn Uudelleen Eiliseen"
+  ],
+  "r8-biisi-laulu-song": [
+   "Lapinäidin Kehtolaulu",
+   "Lasten Laulu",
+   "Ystävänlaulu"
+  ],
+  "r8-biisi-ystava": [
+   "Tuulella ei ole ystävää",
+   "Ystävänlaulu"
+  ],
+  "r8-biisi-kulta": [
+   "Kultapieni",
+   "Ruusut hopeamaljassa"
+  ],
+  "r8-biisi-vesi": [
+   "Black Waters",
+   "Bridge Over Troubled Waters",
+   "Rannanjärvi Elää!",
+   "Säkkijärven Polkkaa",
+   "Säkkijärven polka"
+  ],
+  "r8-biisi-koko": [
+   "Pikku-Pikku Bikineissä",
+   "Suuri päivä"
+  ],
+  "r8-biisi-viimeinen": [
+   "Ensimmäinen Aamu",
+   "Last Night A DJ Saved My Life"
+  ],
+  "r8-biisi-toisto": [
+   "Chillaa, chillaa"
+  ],
+  "r8-biisi-viisi-sanaa": [
+   "Girls Just Wanna Have Fun",
+   "I Was Made for Loving You",
+   "Raindrops Keep Falling On My Head",
+   "Take Me Home Country Road"
+  ],
+  "perinne-biisit-fi": [
+   "Autio talo",
+   "Erkki ja leena",
+   "Frontside Ollien",
+   "Jouluyö, juhlalyö",
+   "On suuri sun rantasi autius",
+   "Oo siellä jossain mun II",
+   "Varpunen joulu aamuna",
+   "Vie minut minne vaan"
+  ],
+  "s8-biisi-ase": [
+   "Sexbomb"
+  ],
+  "s8-biisi-ilmansuunta": [
+   "Lännenlokari",
+   "Southside"
+  ],
+  "s8-biisi-paiva": [
+   "Dancin' Days",
+   "Joka päivä ja jokaikinen yö",
+   "Oneday",
+   "Päivä kaunein on tullut",
+   "Se päivä tulee kerran",
+   "Sunday Morning Coming Down",
+   "Sunnyday",
+   "Sä mulle päivänpaisteen toit"
+  ],
+  "s8-biisi-mitta": [
+   "Lovin' Every Minute",
+   "Viisi Viimeistä Minuuttia"
+  ],
+  "s8-biisi-ei": [
+   "Kuutamolla (Se ei mene pois)",
+   "No one but you",
+   "Nothing Compares",
+   "Tell Me I'm Not Dreaming",
+   "You're Not Alone"
+  ],
+  "s8-biisi-valo": [
+   "Greenlight",
+   "Maailman valot",
+   "Redlight",
+   "Standin' In the Shadows of Love",
+   "Starflight",
+   "Travelin' Light",
+   "Valonpisaroita"
+  ],
+  "s8-biisi-want": [
+   "Do You Wanna Dance?",
+   "Girls Just Wanna Have Fun",
+   "I Don't Wanna Be",
+   "I Don't Wanna Miss a Thing",
+   "I Don't Wanna Talk About It",
+   "I Just Wanna Make Love To You",
+   "I Wanna Be Evil!",
+   "I Want To Be Your Dog",
+   "I Want to Be Loved by You",
+   "I Want to Love You"
+  ],
+  "s8-biisi-kaikki": [
+   "All the Works of Nature Which Adorn the World",
+   "Winner Takes All"
+  ],
+  "s8-biisi-my": [
+   "Breakin' My Heart",
+   "Losing My Religion 1",
+   "Oo siellä jossain mun II",
+   "Raindrops Keep Falling On My Head"
+  ],
+  "s8-biisi-han": [
+   "He's Got the Whole World In His Hand",
+   "Hän On Se Nainen",
+   "Hän suussa sulaa",
+   "She'll Be Comin' Round the Mountain"
+  ],
+  "s8-biisi-tanssilaji": [
+   "Discoinferno",
+   "Säkkijärven Polkkaa",
+   "Säkkijärven polka",
+   "Säkkijärvis polkka"
+  ],
+  "teema-eurodance-biisi": [
+   "Cotton-Eyed Joe",
+   "I Don't Want to Be a Star",
+   "The Rythm of the Night"
+  ],
+  "ulkom-usa-biisi": [
+   "California Dreaming",
+   "Girls Just Wanna Have Fun",
+   "I Don't Wanna Miss a Thing",
+   "I Was Made for Loving You",
+   "I'll Always Love You"
+  ],
+  "ulkom-kanada-biisi": [
+   "You Ain't Seen Nothin' Yet"
+  ],
+  "ulkom-rapbiisi": [
+   "Girls Just Want to Have Fun",
+   "Mocking Bird",
+   "Nothing on You"
+  ],
+  "ulkom-rockbiisi": [
+   "I Don't Wanna Miss a Thing"
+  ],
+  "ulkom-metallibiisi": [
+   "You've Got Another Thing Coming"
+  ],
+  "ulkom-popbiisi": [
+   "Don't You",
+   "Girls Just Wanna Have Fun",
+   "I'll Always Love You",
+   "Staying Alive"
+  ],
+  "ulkom-hardrockbiisi": [
+   "I Don't Wanna Miss a Thing"
+  ],
+  "uudet-kirjain-fi": [
+   "Autio talo",
+   "Hämä-hämä-häkki",
+   "Kultapieni",
+   "Lapinäidin Kehtolaulu",
+   "Lännenlokari",
+   "Minun tuulessani soi",
+   "Pirunnyrkki",
+   "Sielunveljet",
+   "Sydämmeeni joulun teen",
+   "Sä Lähdit Pois",
+   "Säkkijärven Polkkaa",
+   "Säkkijärven polka",
+   "Säkkijärvis polkka",
+   "Teflonlove",
+   "Tulatullalla",
+   "TuskanTanssi",
+   "Työmiehen lauantai 2"
+  ],
+  "uudet-kaksisanaa-fi": [
+   "Frontside Ollien",
+   "Ilta Saimaalla",
+   "Säkkijärven Polkkaa",
+   "Säkkijärven polka",
+   "Säkkijärvis polkka"
+  ],
+  "uudet-kaksisanaa-ulk": [
+   "Feelin' Good",
+   "Staying Alive"
+  ],
+  "s8-biisi-uusi": [
+   "Kun lauloin uudestaan",
+   "Käyn Uudelleen Eiliseen",
+   "Vanha holvikirkko"
+  ],
+  "s8-biisi-kuuma": [
+   "Jääthän huomiseen?",
+   "Kuoren alle suru jää",
+   "Luokses Jään",
+   "Mitä meistä jää",
+   "Muistot Vain Jää"
+  ],
+  "s8-biisi-kuningas": [
+   "Crawlin' King Snake"
+  ],
+  "s8-biisi-paras": [
+   "Better Off",
+   "It Had Better Be Tonight",
+   "Olkoon tää päiväsi parhain"
+  ],
+  "s8-biisi-radio": [
+   "By Radio",
+   "Shit On The Radio",
+   "TV-Glotzer"
+  ],
+  "s8-biisi-nyt": [
+   "Ain't No Stopping Us Now",
+   "Alright Now",
+   "Now You See It",
+   "Nyt reppu jupiset riimisi rupiset",
+   "Right Here, Right Now"
+  ],
+  "s8-biisi-auto": [
+   "Hitching a Ride",
+   "Riders In the Sky"
+  ],
+  "s8-biisi-taalla": [
+   "I Will Be There for You",
+   "I'm Outta Here!",
+   "Oo siellä jossain mun II",
+   "Right Here, Right Now",
+   "There'll Be Sad Songs",
+   "Wish U Were Here"
+  ],
+  "s8-biisi-voima": [
+   "Heikoilla Jäillä",
+   "Power of Love",
+   "Powertrip",
+   "Stayin' Power",
+   "Sun Valos On Voimaa"
+  ],
+  "s8-biisi-herra": [
+   "Hän on lady",
+   "Lady in Red",
+   "Suomi neito #3",
+   "Suomi-Neito #1",
+   "Suomi-Neito #2"
+  ],
+  "s8-biisi-ihmiset": [
+   "(Somebody Else Been) Shaking Your Tree",
+   "Dance with Somebody",
+   "Somebody's Cryin"
+  ],
+  "s8-biisi-tama": [
+   "That's the Way",
+   "The Way That You Love Me",
+   "You've Lost That Lovin' Feeling"
+  ],
+  "s8-biisi-ihana": [
+   "Ihanaa Elämää"
+  ],
+  "s8-biisi-kuva": [
+   "Hevosenkuva"
+  ],
+  "s8-biisi-ulk-c": [
+   "California Dreaming",
+   "Cantique De Noel",
+   "Christmastime",
+   "Coldblooded",
+   "Comeback",
+   "Comin' Home",
+   "Country Road",
+   "Crybaby"
+  ],
+  "s8-biisi-ulk-r": [
+   "Rock It",
+   "Rock Star",
+   "Rollercoaster",
+   "Rollin' Stone",
+   "Rosegarden",
+   "Rumor Has It",
+   "Runnin' Away"
+  ],
+  "s8-biisi-fi-n": [
+   "Night After Night",
+   "Nyt reppu jupiset riimisi rupiset",
+   "Nyt tai ei koskaan",
+   "Nyt tai ei koskaan (Innamorato come un ragazzo)"
+  ],
+  "s8-biisi-fi-i": [
+   "It's All Tears"
+  ],
+  "s8-biisi-alku-love": [
+   "LOVE TRIP"
+  ],
+  "s8-biisi-alku-ma": [
+   "Minä pidän susta"
+  ],
+  "biisit-irwin-goodman": [
+   "Työmiehen lauantai 2"
+  ],
+  "biisit-kaija-koo": [
+   "Minun tuulessani soi"
+  ],
+  "biisit-pmmp": [
+   "Oo siellä jossain mun II"
+  ],
+  "biisit-robin-packalen": [
+   "Frontside Ollien"
+  ],
+  "kisat-vainelamaa-biisi": [
+   "Rakastuin looseriin"
+  ],
+  "kisat-musiikkilaite": [
+   "bluetoothkaiutin",
+   "kaijutin"
+  ],
+  "kisat-keikkakalusto": [
+   "rumpukapula"
+  ],
+  "kisat-k-sana": [
+   "kaijutin"
+  ],
+  "lajit-vaski": [
+   "pikkolotrumpetti"
+  ],
+  "lajit-orkesteri": [
+   "klarnetti"
+  ],
+  "lajit-aanityypit": [
+   "sopraani",
+   "sopraano 1"
+  ],
+  "perinne-fi-pop": [
+   "Frontside Ollien"
+  ],
+  "r8-biisi-rakennus": [
+   "Autio talo",
+   "School Is Out"
+  ],
+  "r8-joululaulu-joulu": [
+   "Joulukellot",
+   "Tuikkikkaa, oi joulun tähtöset"
+  ],
+  "s8-sana-puusoitin": [
+   "pan-huilu"
+  ],
+  "sanat-hevivaate": [
+   "korvakorut"
+  ],
+  "sanat-luontoaani": [
+   "koirien haukunta"
+  ],
+  "sanat-kitaranosa": [
+   "hihnanappi"
+  ],
+  "sanat-festarijuoma": [
+   "gin tonic"
+  ],
+  "teema-humppa": [
+   "Säkkijärvis polkka"
+  ],
+  "teema-virsi": [
+   "Hosianna",
+   "Hyvyyden voiman ihmeellisen suojaan",
+   "Sinuhun turvaan, Jumala",
+   "Tue kanssani Herra Jeesus"
+  ],
+  "tilanne-tuutulaulu": [
+   "Lapin äidin kehtolaulu"
+  ],
+  "ulkom-saksa-biisi": [
+   "Das Modell"
+  ],
+  "ulkom-tanssibiisi": [
+   "Insomnija"
+  ],
+  "ulkom-reggaebiisi": [
+   "I Shot the Sherriff"
+  ],
+  "uudet-vanha-fi": [
+   "Kulkurinvalssi"
+  ],
+  "uudet-vanha-ulk": [
+   "The House of the Rising Sun"
+  ],
+  "s8-sana-yhd-tanssi": [
+   "tanssiopettaja"
+  ],
+  "s8-sana-yhd-musiikki": [
+   "musiikkiopettaja"
+  ],
+  "s8-sana-yhd-levy": [
+   "levynsoitin"
+  ],
+  "s8-sana-yhd-soitto": [
+   "huilusoitto",
+   "levynsoitin",
+   "mp3soitin"
+  ],
+  "s8-biisi-muistaa": [
+   "Muistot Vain Jää"
+  ],
+  "s8-biisi-alku-sa": [
+   "Sä Lähdit Pois"
+  ]
+ }
+}

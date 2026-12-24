@@ -25,15 +25,22 @@ def lista(l):
     return rivit[l]
 LISTAT = {q["l"] for q in Q}
 RAW = raaka(LISTAT)
-S_MUUT = defaultdict(set)      # muiden yöajojen asettamat suosiot jätetään rauhaan
-for f in glob.glob(str(HAK / "data/korjaukset/s*.json")):
+S_MUUT = defaultdict(dict)      # muiden yöajojen asettamat suosiot: ei koskaan lasketa niitä
+for f in sorted(glob.glob(str(HAK / "data/korjaukset/s*.json"))):
     if "s7-" in f: continue
-    for l, d in json.load(open(f)).get("suosio", {}).items(): S_MUUT[l] |= {nrm(n) for n in d}
+    for l, d in json.load(open(f)).get("suosio", {}).items(): S_MUUT[l].update({nrm(n): float(x) for n, x in d.items()})
 def tayttaa(r, e):
     t = r[4].split()
     if any(not any(x in t for x in g) for g in e.get("t", [])): return False
     n = nrm(r[2])
     return (not e.get("a") or the(n).startswith(e["a"])) and (not e.get("s") or e["s"] in n)
+# Listat, joilla kopion suosio on sama kuin raakasuosio (ei muunnettu sijasta).
+_sama = {}
+def sama(l):
+    if l not in _sama:
+        v = [(r[3], float(RAW[l][nrm(r[2])])) for r in lista(l)[:1500] if RAW[l].get(nrm(r[2])) is not None]
+        _sama[l] = bool(v) and sum(abs(a - b) <= 0.01 * max(a, b) for a, b in v) > 0.9 * len(v)
+    return _sama[l]
 sop = {}
 def sopivat(qid):
     if qid not in sop: q = QI[qid]; sop[qid] = [r for r in lista(q["l"]) if tayttaa(r, q["e"])]
@@ -42,7 +49,7 @@ def raw(l, rs, sija):
     """Raakasuosio, jolla uusi vastaus asettuu rivien rs sijalle sija."""
     v = []
     for r in rs[max(0, sija - 2):sija + 6]:
-        x = RAW[l].get(nrm(r[2]))
+        x = r[3] if sama(l) else RAW[l].get(nrm(r[2]))
         if x is not None: v.append(float(x))
     if not v: return None
     v.sort(); return v[len(v) // 2]
@@ -53,8 +60,8 @@ def nimio(l):
     return nimet[l]
 def nosta(l, nimi, s, pakko=False):
     if s is None: return
-    if nrm(nimi) in S_MUUT[l] and not pakko: return
-    nyt = RAW[l].get(nrm(nimi))
+    if S_MUUT[l].get(nrm(nimi), 0) >= s: return
+    nyt = nimio(l)[nrm(nimi)][3] if sama(l) else RAW[l].get(nrm(nimi))
     if nyt is not None and float(nyt) >= s: return
     suosio[l][nimi] = round(max(s, suosio[l].get(nimi, 0)), 3)
 def lis(l, n, sija=None, t=(), a=()):
@@ -70,7 +77,7 @@ Aika|lira|+suomi-iskelmä|The Chicken|anniskelualue""".replace("\n", "").split("
 for l, pieni, iso, sp, si in json.load(open(T / "dup.json")):
     if pieni in EI or re.match(r"^(r8-|sanat|laulut-|teema-|tilanne-|arki-(musiikkiel|musikaali|artistiel|tanssiel|tvoh)|levyt-sound|kisat-(festarit|keikkakal))", l): continue
     x = RAW[l].get(nrm(iso))
-    x = float(x) if x is not None else raw(l, lista(l), si)
+    x = float(x) if x is not None and not sama(l) else raw(l, lista(l), si)
     if x: nosta(l, pieni, x)
 # 2. Kokeillut vastaukset, joista tuttu vastaus sai liikaa pisteitä.
 OUDOT = {nrm(x) for x in """isa;louna;lemonator;luonteri surf;faarao pirttikangas;aikamiehet;dirty loops;yrjänä;tundramatiikka;malla;kissa;

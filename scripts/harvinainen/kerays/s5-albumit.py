@@ -393,7 +393,7 @@ SUOSIO = {
         "Killers": 50.6, "Toxicity": 49.6, "Mutter": 48.4, "Ace of Spades": 47.4, "Reign in Blood": 46.4, "Painkiller": 45.6,
         "British Steel": 44.6, "Black Sabbath": 47.8, "Tales from the Thousand Lakes": 43.6, "Slipknot": 42.6, "Iowa": 41.6,
         "Ecliptica": 40.6, "Rust in Peace": 39.6, "Blooddrunk": 40.1, "Seventh Son of a Seventh Son": 41.2, "Brave New World": 40.8,
-        "Piece of Mind": 41.4, "Faith": 33, "2001": 30, "Circus": 31, "Believe": 30.5,
+        "Piece of Mind": 41.4, "Dawn": 4, "Faith": 33, "2001": 30, "Circus": 31, "Believe": 30.5,
     },
     "albumit-eppu-normaali": {
         "Valkoinen Kupla": 160, "Kahdeksas Ihme": 125, "Rupisia Riimejä Karmeita Tarinoita": 115, "Aknepop": 105, "Reppu 2": 97,

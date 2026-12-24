@@ -581,6 +581,10 @@
   },
   "suomi-ykkossinglet": {
    "Justin Timberlake": 50
+  },
+  "suomalaiset": {
+   "Toni Wirtanen": 12.5,
+   "Jukka Virtanen": 4.0
   }
  },
  "tagi_pois": {
@@ -616,6 +620,23 @@
     "v-1990",
     "ulko-1990",
     "suomi-1990"
+   ]
+  }
+ },
+ "alias": {
+  "suomalaiset": {
+   "Toni Wirtanen": [
+    "virtanen"
+   ]
+  },
+  "suomi-artistit": {
+   "Toni Wirtanen": [
+    "virtanen"
+   ]
+  },
+  "artnimi-artistit": {
+   "Toni Wirtanen": [
+    "virtanen"
    ]
   }
  }

@@ -156,11 +156,11 @@ const kysyy = (id, teksti, odotus) => {
 };
 kysyy("suomalainen-artisti", "mikko", "Mikko Alatalo");
 kysyy("suomalainen-artisti", "Kaija", "Kaija Koo");
-kysyy("suomalainen-artisti", "anna", "Anna Puu");
+kysyy("suomalainen-artisti", "anna", "Anna Abreu");
 kysyy("suomalainen-artisti", "juha", "Juha Tapio");
 kysyy("ulkomainen-yhtye", "pink", "Pink Floyd");
 kysyy("suomalainen-artisti", "kari", "Kari Tapio");
-kysyy("suomalainen-miesartisti", "virtanen", "Veltto Virtanen");
+kysyy("suomalainen-miesartisti", "virtanen", "Toni Wirtanen");
 vaita("koko nimi ja yksiselitteinen sukunimi kelpaavat kysymättä", [["suomalainen-artisti", "Mikko Harju"], ["suomalainen-artisti", "alatalo"], ["saveltaja", "beethoven"], ["suomalainen-artisti", "Cheek"]]
   .every(([id, t]) => { const o = tunnista(K[id], t); return o && o.sopii && o.tapa === "suora"; }));
 vaita("ulkomainen tähti ei ole suomalaisen sukunimi", ["Björk", "One Direction", "Coldplay", "Drake"].every((t) => { const o = tunnista(K["suomalainen-artisti"], t); return !o || !o.sopii; }));

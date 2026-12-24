@@ -1,0 +1,695 @@
+Freestyler|F90
+Mamma Mia|U7
+Autiotalo|F8
+Sandstorm|F90
+Missä muruseni on|F1
+Blinding Lights|U12
+Nothing Else Matters|U9
+Katson sineen taivaan|F7
+(I Can't Get No) Satisfaction|U6
+Wannabe|U9
+Rakastuin mä looseriin|F9
+Stayin' Alive|U7
+Dance Monkey|U1
+Satasen laina|F9
+Joutsenlaulu|F8
+Rakkaus on lumivalkoinen|F0
+Get On|F7
+Anna mulle piiskaa|F9
+Lumi teki enkelin eteiseen|F7
+Satumaa|F6
+What Is Love|U91
+Tahroja paperilla|F8
+Teit meistä kauniin|F9
+Moottoritie on kuuma|F8
+Ihmisen poika|F9
+Hips Don't Lie|U0
+Rusketusraidat|F0
+Blue (Da Ba Dee)|U9
+Puhelinlangat laulaa|F6
+Syksyn sävel|F7
+Dark Side|F2U1
+Romeo ja Julia|F90
+Paranoid|U7
+Nahkatakkinen tyttö|F8
+Viidestoista yö|F8
+Complicated|U0
+Can't Help Falling in Love|U69
+All You Need Is Love|U6
+Tinakenkätyttö|F9
+It's My Life|U09
+Ram pam pam|F2
+Under Pressure|U8
+Rentun ruusu|F8
+Mökkitie|F1
+Suspicious Minds|U6
+It Must Have Been Love|U89
+Abracadabra|U28
+Jezebel|F2
+Sinä lähdit pois|F9
+Scatman (Ski-Ba-Bop-Ba-Dop-Bop)|U9
+The Sound of Silence|U61
+Rin Tin Tin|F8
+Jump|U892
+Bad|U81
+Jolene|F7U7
+Oo Siellä Jossain Mun|F0
+Come Together|U6
+Hei rakas|F1
+Telepatiaa|F9
+Karjala takaisin|F91
+Shake It Off|U1
+Kuka keksi rakkauden|F9
+Fernando|U7
+Light My Fire|U6
+Alla Vaahterapuun|F9
+Nuoruus on seikkailu|F7
+The House of the Rising Sun|U6
+No Limit|U9
+Don't Start Now|U12
+Hetki lyö|F6
+Tahdotko mut tosiaan|F9
+Take Me Home, Country Roads|U7
+Keinutaan|F1
+Numb|U0
+Ajetaan tandemilla|F7
+Wake Me Up!|U1
+No Woman, No Cry|U79
+My Girl|U6
+Unelmia Ja Toimistohommia|F80
+Summer Nights|U7
+Milla|F0
+Gimme! Gimme! Gimme! (A Man After Midnight)|U7
+Dynamite|U12
+Vasten auringon siltaa|F7
+Vanhojapoikia viiksekkäitä|F8
+Hehkuu|F1
+Sweet Dreams (Are Made of This)|U89
+Perfect|U81
+Cruel Summer|U812
+Roadrunner|F7U6
+Kran Turismo|F1
+Fairytale|U0
+Hengaillaan|F8
+Listen to Your Heart|U80
+Bohemian Rhapsody|U7
+Torn|U9
+Sabotage|F1U9
+You're My Heart, You're My Soul|U8
+Easy on Me|U2
+Hot Stuff|U7
+Sad!|U1
+Levoton Tuhkimo|F8
+Sata salamaa|F8
+Heart of Glass|U72
+Without Me|U01
+Unholy|U2
+Maailman Toisella Puolen|F1
+Alejandro|U0
+Your Song|U7
+Knockin' on Heaven's Door|U79
+Stand by Me|U69
+Radioactive|U1
+Believer|U1
+Don't Go Breaking My Heart|U7
+Aikuinen nainen|F8
+Oi beibi|F9
+Ghostbusters|F9U8
+Kaduilla Tuulee|F9
+Cheerleader|U1
+Toy|U1
+My Way|U601
+American Pie|U70
+Delilah|F6U6
+Lambada|F1U8
+Mestaripiirros|F01
+Lupaan|F20
+Reggae OK|F8
+Avaimet mun kiesiin|F02
+Californication|U9
+Hotline Bling|U1
+Kun katsoit minuun|F0
+Self Control|U8
+Love Story|U07
+Señorita|U1
+Let's Get It Started|U0
+Party in the U.S.A.|U0
+Rap God|U1
+Genie in a Bottle|U9
+Paint the Town Red|U2
+It's a Sin|U8
+Insomnia|U9
+Use Somebody|U0
+Mä haluun viihdyttää|F8
+Hyökyaalto|F1
+Born to Run|U7
+Whole Lotta Rosie|U7
+Nuku pommiin|F8
+Better Off Alone|U90
+Piha ilman sadettajaa|F0
+Tuulten Viemää|F9
+When Doves Cry|U8
+Ordinary|U2
+How You Remind Me|U0
+Gasolina|U0
+Kill Bill|U2
+Ring of Fire|U6
+Sunflower|U1
+Linger|U9
+Born This Way|U1
+Heroes|U71
+Kylmä Ilman Sua|F9
+I Want to Know What Love Is|U8
+Now You're Gone|U0
+If I Ain't Got You|U0
+Minun tuulessa soi|F9
+Who Let the Dogs Out?|U0
+Dancing in the Dark|U8
+Brother Louie|U8
+Girls Like You|U1
+Nettiin|F1
+Kesäkatu|F6
+Walk of Life|U8
+Love Yourself|U1
+Tango pelargonia|F6
+Yhtenä iltana|F9
+Headlights|U1
+I Will Stay|F7
+Join Me in Death|F90
+Menolippu|F7
+Tuolta Saapuu Charlie Brown (Charlie Brown)|F7
+Call on Me|U0
+Say So|U12
+All of Me|U13
+Savage Love (Laxed – Siren Beat)|U2
+Somebody Told Me|U0
+Vamos a la playa|U8
+Lush Life|U1
+Maria Magdalena|F0U8
+Kymmenen Kirosanaa|F0
+P.I.M.P.|U0
+El Bimbo|F7U7
+Maria (I Like It Loud)|U0
+The Winner Takes It All|U8
+Come Undone|U09
+Padam Padam|U2
+Lapponia|F7
+They Don't Care About Us|U9
+Everytime We Touch|U09
+The Sweet Escape|U0
+What's Up?|U9
+Ei tippa tapa|F6
+Big in Japan|U8
+Satulinna|F9
+Message in a Bottle|U72
+Down Under|U8
+The Monster|U1
+Tainted Love|U80
+Basket Case|U9
+Rock Me Amadeus|U8
+Just the Way You Are|U71
+Sata kesää, tuhat yötä|F8
+Beautiful Liar|U0
+That's What I Like|U1
+Decode|U0
+Fat Lip|U0
+Hurt|U90
+Take a Chance on Me|U7
+Lady in Black|U7
+Enjoy the Silence|U9
+In the Ghetto|U6
+Die Young|U18
+Tipi-Tii|F6
+Don't Stop Me Now|U7
+Unchained Melody|U569
+We Like to Party|U9
+Girls Just Wanna Have Fun|U8
+Rosanna|U8
+Brothers in Arms|U8
+Holding Out for a Hero|U8
+DIE ANOTHER DAY|U0
+Piece of Me|U0
+Alla Koivupuun|F9
+Riptide|U1
+Hold the Line|U7
+Sweet home Alabama|U7
+Danger Zone|U8
+Running Up That Hill|U8
+Private Dancer|U8
+Sugar Baby Love|U7
+Love Hurts|U67
+Times like These|U0
+21 Questions|U0
+Sika|F8
+You Know I'm No Good|U0
+Voi Kuinka Me Sinua Kaivataan|F8
+When the Party's Over|U1
+Drop It Like It's Hot|U0
+Voulez-Vous|U7
+1973|U0
+Still Waiting|U0
+Layla|U79
+As Long as You Love Me|U91
+Hopeinen kuu|F6
+Just Can't Get Enough|U8
+Forever Young|U81
+Don't Tell Me|U0
+It's Now or Never|U6
+Thank You for the Music|U7
+Sun Is Shining|U79
+The Pretender|U0
+Personal Jesus|U8
+Ella, elle l'a|U8
+Everything I Wanted|U12
+Shut Up and Dance|U1
+Can't Hold Us|U1
+Flashlight|U71
+Fly Me to the Moon|U56
+Smalltown Boy|U8
+Symphony|U1
+Kids in America|U8
+We Are Family|U7
+Everybody Wants to Rule the World|U8
+Seitsemän Kertaa Seitsemän|F6
+Blue Monday|U8
+Love at First Sight|U0
+Traitor|U2
+Laula Kanssain|F6
+Pure Shores|U0
+Lucy in the Sky with Diamonds|U6
+Valerie|U08
+Love Is in the Air|U7
+I Love Rock 'n' Roll|U78
+The Greatest Love of All|U78
+She's the One|U79
+Larger than Life|U9
+I Feel Love|U7
+Back for Good|U9
+Manic Monday|U8
+Xanadu|F8U8
+Likaiset Legendat I|F8
+Domino|U1
+Holy Diver|U8
+Proud Mary|U67
+Any Way You Want It|U8
+I Have Nothing|U9
+Gambler|U8
+The Gambler|U7
+China Girl|U8
+Hallelujah|U7890
+Run to You|U89
+Sunny|U67
+Whatever You Like|U0
+Teenage Dream|U1
+Stressed Out|U1
+Laiskotellen|F6
+Everybody Hurts|U90
+Naurava kulkuri|F7
+A Whiter Shade of Pale|U6
+Mad World|U80
+Candle in the Wind|U79
+Always On My Mind|U78
+Russian Roulette|U0
+Life on Mars?|U7
+I Still Haven't Found What I'm Looking For|U8
+My Sharona|U7
+Striptease Tanssija|F7
+Lay All Your Love on Me|U8
+Sunday Bloody Sunday|U8
+Drag Me Down|U1
+California Dreamin'|U6
+Matkalla Alabamaan|F8
+Bulletproof|U0
+Young and Beautiful|U15
+Born to Die|U1
+Invisible Touch|U8
+Gold Digger|U0
+Writing's on the Wall|U1
+Tango merellä|F6
+Live Your Life|U0
+Should I Stay or Should I Go|U8
+Rock the Casbah|U8
+White Wedding|U8
+Fireflies|U0
+Comfortably Numb|U70
+Vanha Holvikirkko (Mälärokyrka)|F6
+Marvin Gaye|U1
+Have You Ever Seen the Rain?|U7
+The Chain|U7
+Kauppaopiston Naiset|F7
+The Twist|U6
+Ain't No Sunshine|U7
+Go Your Own Way|U7
+Killing Me Softly|U79
+Killing Me Softly with His Song|U79
+Walk This Way|U78
+Viivakoodit|F9
+Kalajoen Hiekat (California Dreamin')|F7
+R-A-K-A-S|F7
+I'm a Believer|U60
+Annie's Song|U7
+Cold Water|U1
+All by Myself|U79
+Stick Season|U2
+Celebration|U80
+All the Things She Said|U0
+Stitches|U1
+Don't Stop Believin'|U8
+Michelle|U6
+Wind Beneath My Wings|U8
+Let's Twist Again|U6
+Sailing|U78
+Calma|U1
+Rebel Yell|U8
+Boys Don't Cry|U7
+Puppet on a String|U6
+Kaksi puuta|F0
+Fiilaten ja höyläten|F7
+Love Me Tender|U5
+Bensaa Suonissa|F7
+Vinegar|F0
+Merry Xmas Everybody|U7
+Kuihtuu kesäinen maa|F7
+Mitä Silmät Ei Nää|F0
+Massachusetts|U6
+(Just Like) Starting Over|U8
+SKYLINE|F2
+Addicted to Love|U8
+Maailma on sun|F0
+I Shot the Sheriff|U7
+Juankoski Here I Come|F7
+Cryin'|U9
+I Drove All Night|U809
+Silkkii|F12
+Black Betty|U7
+Kun Kuuntelen Tomppaa|F9
+Savanni Nukahtaa|F9
+Hound Dog|U5
+Muuttuvat Laulut|F9
+Tästä Asti Aikaa|F9
+Miss You|U71
+Elämän Nälkä|F8
+Life (Sun luo)|F2
+Valehtelisin Jos Väittäisin|F9
+Georgia on My Mind|U6
+Those Were the Days|U6
+Be My Baby|U69
+Show Me Love|U9
+You Got It|U8
+It's Oh So Quiet|U9
+Ti Amo|U7
+Minä Suojelen Sinua Kaikelta|F9
+Hyperballad|U9
+Me Ei Olla Enää Me|F1
+Autobahn|U7
+Elämän Tarkoitus|F9
+Copacabana|F7U7
+Mandy|U7
+The Funeral of Hearts|F0
+Anarkiaa Karjalassa|F7
+Luotan Sydämen Ääneen|F8
+Voitolla yöhön|F1
+Ei riidellä enää|F12
+Cannonball|U9
+Kaksoiselämää|F8
+Lemon Tree|U9
+Non, je ne regrette rien|U6
+C'est la vie|F02U9
+Lapin Jenkka|F67
+It's Too Late|U7
+Rio Ohoi|F8
+Seek & Destroy|U8
+Tahdon Sinut|F8
+Norjalainen villapaita|F9
+90210|U1
+Right Here In My Arms|F9
+The Phantom of the Opera|F0U8
+Bamboléo|U8
+Rakkauden haudalla|F9
+Käyn Ahon Laitaa|F7
+(Sittin' On) The Dock of the Bay|U6
+Hall of Fame|U1
+Red Red Wine|U68
+Tahdon Olla Sulle Hellä (with Armi)|F7
+Laura Jenna Ellinoora Alexandra Camilla Jurvanen|F9
+Don't Let Me Down|U61
+Huhhahhei|F20
+You Keep Me Hangin' On|U68
+Pop Muzik|U7
+Myrskyn jälkeen|F9
+Myrkytyksen oireet|F8
+Apinamies|F9
+Walking in the Air|F9U8
+Vamos|F2
+Tartu Tiukasti Hanuriin|F9
+My Generation|U60
+Bourbon Street|F8
+You Can't Hurry Love|U68
+Maailma on kaunis|F8
+Ruusuja Hopeamaljassa|F7
+The Loco-Motion|U68
+Until I Found You|U2
+Heartbreak Hotel|U589
+Blue Christmas|U5
+Fortunate Son|U6
+Big Girls Don't Cry|U60
+Hooked on a Feeling|U67
+I'll Be There|U79
+Seasons in the Sun|U79
+(They Long to Be) Close to You|U7
+Stand by Your Man|U6
+Beggin'|U6012
+Heartbreaker|U79
+Mitä kuuluu, Marja-Leena?|F9
+Surujen Kitara|F86
+Jestas Sentään|F7
+Kuurankukka|F90
+Naurava kulkuri - Gambler's Guitar|F7
+Njet njet|F7
+Rääväsuita Ei Haluta Suomeen|F7
+Burning Love|U7
+Kaksi lensi yli käenpesän|F792
+Over the Rainbow|U139
+Qué Será, Será|U5
+Summer Wine|F0U6
+Theme from New York, New York|U78
+Rudolph the Red-Nosed Reindeer|U45
+Louie Louie|U56
+My Boy Lollipop|F6U6
+Tallahassee Lassie|F7U5
+Baby, It's Cold Outside|U4
+Paloma Blanca|F7U7
+Tulips from Amsterdam|U5
+Greenfields|U6
+I Can't Stop Loving You|U6
+Suudelmin Suljetut Kirjeet|F6
+Palkkasoturi|F6
+Akselin ja elinan Häävalssi|F6
+Kuljen taas kotiin päin|F6
+I Will Follow Him|U6
+Smells Like Teen Spirit|U9
+Cha Cha Cha|F2
+Bara bada bastu|F2U2
+Tarkenee|F1
+Watermelon Sugar|U12
+A Little Less Conversation|U60
+Pedro|F7U82
+Marry Me|F1U1
+One Kiss|U1
+Thank U, Next|U1
+Kylmästä lämpimään|F1
+Levels|U1
+7 Rings|U1
+Sober|U01
+Lapin kesä|F7
+Paint It Black|U6
+Liekeissä|F0
+Stan|U0
+Rockstar|U012
+Whenever, Wherever|U0
+Baarikärpänen|F8
+Yksin et oo|F2
+Houdini|U21
+Ei Itketä Lauantaina|F6
+Sheikki Ali Hassan|F8
+Summertime Blues|U56
+(You're the) Devil in Disguise|U6
+Timanttei|F12
+Carrie|F1U8
+Urheiluhullu|F81
+Vauhti kiihtyy|F82
+Mombasa|F72
+Join Me|F90
+Angels|U9
+Dreams|U789
+One|U891
+Around the World|U90
+Hello|U81
+Stay|U912
+September|U7
+Golden|U21
+Paratiisi|F71
+Varrella virran|F7
+Ihanaa, Leijonat, ihanaa|F9
+Black Night|U7
+Survivor|U0
+Thunder|U1
+Unstoppable|U1
+Roxanne|U71
+I'm with You|U0
+Relax|U80
+Children|U9
+Saturday Night|U79
+Time After Time|U8
+Panama|U81
+SOS|U701
+Is This Love|U78
+Dream On|U70
+Otherside|U90
+Believe|U9
+Demons|U1
+Tässäkö tää oli|F2
+Teflon love|F1
+Feel|U0
+Ruby|U067
+Bang Bang|U619
+In Too Deep|U80
+Congratulations|U6
+Stop!|U89
+Ghost Town|U82
+Cherokee|U38
+Lucille|U57
+Moon River|U6
+Rock and Roll|U7
+Changes|U791
+Lean on Me|U7
+Let's Get It On|F0U7
+Time|U7
+I Got You Babe|U68
+Downtown|U6
+El Condor Pasa (If I Could)|U7
+Bitch|U9
+Candyman|U60
+Holiday|U80
+Mockingbird|U60
+San Francisco|F0U69
+Tears|U62
+Sunday Morning|U60
+Let's Dance|U80
+Woman|U82
+Girls Girls Girls|U80
+Where Is the Love|U70
+What's My Name?|U1
+Starlight|U0
+Peaches|U92
+Lady Marmalade|U70
+Fireball|U71
+Burnin' Up|U01
+Without You|U79812
+Photograph|U7801
+Sing|U71
+Angel|U809
+Money|U72
+What's Going On|U7
+Ebony and Ivory|U8
+Flashdance|U80
+Alright|U91
+Walk on Water|U13
+Patience|U801
+Hey Mama|U01
+Maniac|F2U80
+Take My Breath Away|U8
+Everybody|U98
+Joyride|U92
+Bailando|U91
+Story of My Life|U1
+Closer|U901
+Cool|U01
+The Box|U2
+Sugar|U91
+Delicate|U1
+Me!|U1
+Enemy|F0U2
+Hero|U90
+With You|F1U08
+Millennium|U9
+The Reason|U0
+Psycho|U12
+Treasure|U1
+Work|U1
+Rain on Me|U02
+22|U10
+Telephone|U0
+The Greatest|U12
+Sweet Nothing|U12
+When I'm Gone|U02
+When You're Gone|U90
+Roses|F1U012
+Sacrifice|U82
+Let Me Love You|U012
+Beautiful People|U91
+Unforgiven|U92
+Wake Up|U90
+Attention|U12
+Alone|F2U812
+Dicke Titten|U2
+Satellite|U12
+Boyfriend|U012
+Driving Home for Christmas|U8
+Alive|U91
+The Best|U8
+Faith|U81
+Yeah!|U0
+What's Love Got to Do with It|U82
+Magic|U78012
+Fast Car|U812
+Taste|U12
+Europapa|U2
+Porque te vas|U7
+All Night Long|U8
+Jealous Guy|U78
+Gold|U81
+Say Say Say|U8
+Breathe|U901
+Ring Ring|U7
+Rio|F2U8
+Lovefool|U9
+On My Mind|U1
+Twilight Zone|U89
+More Than A Woman|U70
+Hakuna Matata|F9U9
+Kesärenkaat|F1
+The Boys Are Back in Town|U7
+Hurricane|U7012
+Kuningaskobra|F5
+Hyvää Ja Kaunista|F9
+Sleeping in My Car|U9
+A Thousand Years|U1
+One of Us|U89
+Crazy|U6890
+Circles|U1
+Wicked Game|F9U89
+Fantasy|U79
+Hysteria|U80
+Dolce Vita|U8
+Bones|U2
+Ghost|U2
+Car Wash|U7
+Over the Hills and Far Away|F0U78
+Gone With The Sin|F9
+Beautiful|U0
+Smile|U05
+Love Song|U80
+Say My Name|U9
+Huominen on huomenna|F71
+Käymme yhdessä ain|F6
+Albatrossi|F8
+Pikkuveli|F70
+Kyllikki|F8
+Huilumies|F7
+Kakskytä Centtiä|F7
+Paperitähdet|F790
+Juodaan Viinaa|F790
+Vain Elämää|F79
+Kauas pois|F129
+Mood|F2U2

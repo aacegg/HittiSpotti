@@ -1,0 +1,2248 @@
+{
+ "lisaa": {
+  "biisit-kirka": [
+   {
+    "n": "Ehjä kuva sisälläin",
+    "sijalle": 294
+   },
+   {
+    "n": "Hymyn vain mä haluan",
+    "sijalle": 294
+   },
+   {
+    "n": "I Saw Her Standing There",
+    "sijalle": 294
+   },
+   {
+    "n": "Kun sinut nään",
+    "sijalle": 294
+   },
+   {
+    "n": "Maailman laidasta laitaan",
+    "sijalle": 294
+   },
+   {
+    "n": "Siitä Se Alkoi",
+    "sijalle": 294
+   },
+   {
+    "n": "Soulmies",
+    "sijalle": 294
+   },
+   {
+    "n": "Taidan kaataa aidan",
+    "sijalle": 294
+   },
+   {
+    "n": "Vesuvius",
+    "sijalle": 294
+   }
+  ],
+  "biisit-paula-koivuniemi": [
+   {
+    "n": "Maa rakastuneille",
+    "sijalle": 226
+   },
+   {
+    "n": "Nousee päivä",
+    "sijalle": 226
+   },
+   {
+    "n": "Hei",
+    "sijalle": 295
+   },
+   {
+    "n": "Kaksi Kitaraa",
+    "sijalle": 295
+   },
+   {
+    "n": "Kun olet mennyt pois",
+    "sijalle": 295
+   },
+   {
+    "n": "Kulkuri ja joutsen",
+    "sijalle": 295
+   },
+   {
+    "n": "Kuunnelkaa paras hän on",
+    "sijalle": 295
+   },
+   {
+    "n": "Minea",
+    "sijalle": 295
+   },
+   {
+    "n": "Ohuella Langalla",
+    "sijalle": 295
+   },
+   {
+    "n": "My Way",
+    "sijalle": 295
+   },
+   {
+    "n": "Paratiisi",
+    "sijalle": 295
+   },
+   {
+    "n": "Santa Maria",
+    "sijalle": 295
+   },
+   {
+    "n": "Yksi Vain",
+    "sijalle": 295
+   },
+   {
+    "n": "Jäin kiinni elämään",
+    "sijalle": 78,
+    "a": [
+     "jain kiinni lamaan"
+    ]
+   }
+  ],
+  "biisit-frederik": [
+   {
+    "n": "Otan sinut takaisin",
+    "sijalle": 314
+   },
+   {
+    "n": "Näin päättyy rakkaudet",
+    "sijalle": 314
+   },
+   {
+    "n": "R-A-K-A-S",
+    "sijalle": 314
+   },
+   {
+    "n": "Tuntia ennen",
+    "sijalle": 314
+   }
+  ],
+  "biisit-vesa-matti-loiri": [
+   {
+    "n": "Laulu neidistä ja herrasta",
+    "sijalle": 255
+   },
+   {
+    "n": "Ah, anteeks anna",
+    "sijalle": 334
+   },
+   {
+    "n": "Enkeli",
+    "sijalle": 334
+   },
+   {
+    "n": "Ihmisen määrä",
+    "sijalle": 334
+   },
+   {
+    "n": "Isä ja lapsi",
+    "sijalle": 334
+   },
+   {
+    "n": "Kaipaus",
+    "sijalle": 334
+   },
+   {
+    "n": "Kesäilta",
+    "sijalle": 334
+   },
+   {
+    "n": "Olit poissa",
+    "sijalle": 334
+   },
+   {
+    "n": "Orjan selkä",
+    "sijalle": 334
+   },
+   {
+    "n": "Pieni syntinen laulu",
+    "sijalle": 334
+   },
+   {
+    "n": "Pilvilaulu",
+    "sijalle": 334
+   },
+   {
+    "n": "Poikani",
+    "sijalle": 334
+   },
+   {
+    "n": "Pronssia",
+    "sijalle": 334
+   },
+   {
+    "n": "Pieni sana",
+    "sijalle": 334
+   },
+   {
+    "n": "Paljain jaloin",
+    "sijalle": 334
+   },
+   {
+    "n": "Synnyinseutu",
+    "sijalle": 334
+   },
+   {
+    "n": "Syysaamu",
+    "sijalle": 334
+   },
+   {
+    "n": "Balladi vanhoista hyvistä ajoista",
+    "sijalle": 334
+   },
+   {
+    "n": "Aarre",
+    "sijalle": 334
+   },
+   {
+    "n": "Hirmunoita",
+    "sijalle": 334
+   },
+   {
+    "n": "Fredmanin laulu No. 7",
+    "sijalle": 334
+   },
+   {
+    "n": "Homma käy kun on vehkeet",
+    "sijalle": 334
+   },
+   {
+    "n": "Jättiläishyttynen",
+    "sijalle": 334
+   },
+   {
+    "n": "Jätkien joululaulu",
+    "sijalle": 334
+   },
+   {
+    "n": "Ilotytön helmet",
+    "sijalle": 334
+   },
+   {
+    "n": "Kotoa lähtö",
+    "sijalle": 334
+   },
+   {
+    "n": "Luurankosaari",
+    "sijalle": 334
+   },
+   {
+    "n": "Miksi nään sun niinkuin ennen",
+    "sijalle": 334
+   },
+   {
+    "n": "Laulu mahtavasta isännästä",
+    "sijalle": 334
+   },
+   {
+    "n": "Myrsky",
+    "sijalle": 334
+   },
+   {
+    "n": "Naulakotkien valtakunta",
+    "sijalle": 334
+   },
+   {
+    "n": "Rosvonpyyntilaulu",
+    "sijalle": 334
+   },
+   {
+    "n": "Sinappikäärmeiden sota",
+    "sijalle": 334
+   },
+   {
+    "n": "Sukelluskalavene",
+    "sijalle": 334
+   },
+   {
+    "n": "Suklaamanner",
+    "sijalle": 334
+   },
+   {
+    "n": "Unelmat",
+    "sijalle": 334
+   },
+   {
+    "n": "Vallankumouksellinen",
+    "sijalle": 334
+   }
+  ],
+  "biisit-pikku-g": [
+   {
+    "n": "Täällä taas",
+    "sijalle": 41
+   }
+  ],
+  "biisit-erin": [
+   {
+    "n": "Kilistellään kyyneleitä",
+    "sijalle": 58
+   }
+  ],
+  "biisit-apulanta": [
+   {
+    "n": "Kuuma kesä",
+    "sijalle": 163
+   },
+   {
+    "n": "Disko",
+    "sijalle": 213
+   },
+   {
+    "n": "3/13",
+    "sijalle": 213
+   },
+   {
+    "n": "Drift Off",
+    "sijalle": 213
+   },
+   {
+    "n": "008",
+    "sijalle": 213
+   },
+   {
+    "n": "Frenzon",
+    "sijalle": 213
+   },
+   {
+    "n": "Ota minut mukaan",
+    "sijalle": 213
+   },
+   {
+    "n": "Viattomuus",
+    "sijalle": 213
+   }
+  ],
+  "biisit-anna-puu": [
+   {
+    "n": "Hallelujah",
+    "sijalle": 74
+   },
+   {
+    "n": "Eläintarha",
+    "sijalle": 74
+   },
+   {
+    "n": "Romurallin kingi",
+    "sijalle": 74
+   },
+   {
+    "n": "Kilistellään kyyneleitä",
+    "sijalle": 74
+   },
+   {
+    "n": "Love Me Tender",
+    "sijalle": 74
+   }
+  ],
+  "biisit-jenni-vartiainen": [
+   {
+    "n": "Viidestoista yö",
+    "sijalle": 71
+   }
+  ],
+  "biisit-juha-tapio": [
+   {
+    "n": "Nyt riemuiten tänne",
+    "sijalle": 183
+   },
+   {
+    "n": "Jumalan karitsa",
+    "sijalle": 183
+   },
+   {
+    "n": "Kaikki mitä näen",
+    "sijalle": 183
+   },
+   {
+    "n": "Käskylaulu",
+    "sijalle": 183
+   },
+   {
+    "n": "Käsi joka tekee",
+    "sijalle": 183
+   },
+   {
+    "n": "Aamu tullut on uusi",
+    "sijalle": 183
+   },
+   {
+    "n": "Anna anteeksi",
+    "sijalle": 183
+   },
+   {
+    "n": "En halua jäädä syrjään",
+    "sijalle": 183
+   },
+   {
+    "n": "Jeesus poika Jumalan",
+    "sijalle": 183
+   },
+   {
+    "n": "Alkutaival",
+    "sijalle": 183
+   },
+   {
+    "n": "Elämänpuu",
+    "sijalle": 183
+   },
+   {
+    "n": "Ilta hiipii",
+    "sijalle": 183
+   },
+   {
+    "n": "Jeesus kuule meitä",
+    "sijalle": 183
+   },
+   {
+    "n": "Keskelle ihmisten",
+    "sijalle": 183
+   },
+   {
+    "n": "Lähimmäinen",
+    "sijalle": 183
+   },
+   {
+    "n": "Kirja kaukaa",
+    "sijalle": 183
+   },
+   {
+    "n": "Kuolemaan päättyy kerran",
+    "sijalle": 183
+   },
+   {
+    "n": "Kuiskauksen hiljaisen",
+    "sijalle": 183
+   },
+   {
+    "n": "Kerran on koittava päivä",
+    "sijalle": 183
+   },
+   {
+    "n": "Lähdemme uudelle tielle",
+    "sijalle": 183
+   },
+   {
+    "n": "Minä ylistän",
+    "sijalle": 183
+   },
+   {
+    "n": "Minä olen minä",
+    "sijalle": 183
+   },
+   {
+    "n": "Kuka olet Jeesus",
+    "sijalle": 183
+   },
+   {
+    "n": "Pyhä henki Jumalan",
+    "sijalle": 183
+   },
+   {
+    "n": "On apu lähellä",
+    "sijalle": 183
+   },
+   {
+    "n": "Muutoksen aika",
+    "sijalle": 183
+   },
+   {
+    "n": "Vielä jatkuu luomistyö",
+    "sijalle": 183
+   },
+   {
+    "n": "Viidestoista yö",
+    "sijalle": 183
+   }
+  ],
+  "biisit-kaija-koo": [
+   {
+    "n": "Liekki",
+    "sijalle": 160
+   },
+   {
+    "n": "Risainen elämä",
+    "sijalle": 160
+   },
+   {
+    "n": "Sietämätön mies",
+    "sijalle": 160
+   }
+  ],
+  "biisit-matti-ja-teppo": [
+   {
+    "n": "Neljä vahvaa tuulta",
+    "sijalle": 353
+   },
+   {
+    "n": "Auringon lapset",
+    "sijalle": 353
+   },
+   {
+    "n": "Ja rokki soi",
+    "sijalle": 353
+   },
+   {
+    "n": "Kuulen jo soiton",
+    "sijalle": 353
+   },
+   {
+    "n": "Kertokaa se hänelle",
+    "sijalle": 353
+   },
+   {
+    "n": "Miss' soutaen tuulessa",
+    "sijalle": 353
+   },
+   {
+    "n": "Lumous",
+    "sijalle": 353
+   },
+   {
+    "n": "Onni",
+    "sijalle": 353
+   },
+   {
+    "n": "Rakkahin",
+    "sijalle": 353
+   },
+   {
+    "n": "Vanha kuu",
+    "sijalle": 353
+   },
+   {
+    "n": "Tunteitaan ei saa estää",
+    "sijalle": 353
+   }
+  ],
+  "biisit-suvi-terasniska": [
+   {
+    "n": "Mikä boogie",
+    "sijalle": 164
+   },
+   {
+    "n": "Tangoprinsessa",
+    "sijalle": 154,
+    "a": [
+     "tangoprinsesssa"
+    ]
+   }
+  ],
+  "biisit-olavi-uusivirta": [
+   {
+    "n": "Ei oltu niin kuin muut",
+    "sijalle": 98
+   },
+   {
+    "n": "Pidä itsesi miehenä",
+    "sijalle": 90,
+    "a": [
+     "pida itsesti miehena"
+    ]
+   }
+  ],
+  "biisit-vesala": [
+   {
+    "n": "Sanat",
+    "sijalle": 59
+   },
+   {
+    "n": "Tunnetko tään rakkauden",
+    "sijalle": 59
+   },
+   {
+    "n": "Lähden",
+    "sijalle": 59
+   },
+   {
+    "n": "Mikä mikä kylä",
+    "sijalle": 59
+   },
+   {
+    "n": "Lapsena",
+    "sijalle": 59
+   },
+   {
+    "n": "Oi Herra luoksein jää",
+    "sijalle": 59
+   },
+   {
+    "n": "Hiljaiset vuodet",
+    "sijalle": 59
+   },
+   {
+    "n": "Äiti",
+    "sijalle": 59
+   },
+   {
+    "n": "Mummo",
+    "sijalle": 59
+   },
+   {
+    "n": "Ukkosella",
+    "sijalle": 59
+   },
+   {
+    "n": "Valkean meren marssi",
+    "sijalle": 59
+   },
+   {
+    "n": "Pimeä tie, mukavaa matkaa",
+    "sijalle": 59
+   },
+   {
+    "n": "Häävalssi",
+    "sijalle": 59
+   },
+   {
+    "n": "Kiestinki",
+    "sijalle": 59
+   },
+   {
+    "n": "Growing Pain",
+    "sijalle": 59
+   },
+   {
+    "n": "Rukous",
+    "sijalle": 59
+   }
+  ],
+  "biisit-kasmir": [
+   {
+    "n": "Männyt",
+    "sijalle": 56
+   },
+   {
+    "n": "Magic The Gathering",
+    "sijalle": 56
+   },
+   {
+    "n": "Lumpeet",
+    "sijalle": 56
+   }
+  ],
+  "biisit-elastinen": [
+   {
+    "n": "Ei Muutu",
+    "sijalle": 161
+   },
+   {
+    "n": "All About Elaksis",
+    "sijalle": 161
+   },
+   {
+    "n": "Hetkessä",
+    "sijalle": 161
+   },
+   {
+    "n": "Kuka eka",
+    "sijalle": 161
+   },
+   {
+    "n": "Eikö juu",
+    "sijalle": 161
+   },
+   {
+    "n": "Korkki auki, kaikki hyvin",
+    "sijalle": 161
+   },
+   {
+    "n": "Hip Hop Classic",
+    "sijalle": 161
+   },
+   {
+    "n": "Ei o rakkautta keskustorilla",
+    "sijalle": 161
+   },
+   {
+    "n": "Hellsinki maan päällä",
+    "sijalle": 161
+   },
+   {
+    "n": "Hiiri",
+    "sijalle": 161
+   },
+   {
+    "n": "Ei Kiinnosta",
+    "sijalle": 161
+   },
+   {
+    "n": "Helpompaa hulluna",
+    "sijalle": 161
+   },
+   {
+    "n": "Joka ilta",
+    "sijalle": 161
+   },
+   {
+    "n": "Heinädeekis",
+    "sijalle": 161
+   },
+   {
+    "n": "Kädet likasena",
+    "sijalle": 161
+   },
+   {
+    "n": "Hell Yeah",
+    "sijalle": 161
+   },
+   {
+    "n": "Ei oo",
+    "sijalle": 161
+   },
+   {
+    "n": "Kesädeekis",
+    "sijalle": 161
+   },
+   {
+    "n": "Pullosta tullu",
+    "sijalle": 161
+   },
+   {
+    "n": "Sinä",
+    "sijalle": 161
+   },
+   {
+    "n": "Mitä ikinä",
+    "sijalle": 161
+   },
+   {
+    "n": "SoulClap Anthem",
+    "sijalle": 161
+   },
+   {
+    "n": "Okei",
+    "sijalle": 161
+   },
+   {
+    "n": "Räkis",
+    "sijalle": 161
+   },
+   {
+    "n": "Tilitapahtumia",
+    "sijalle": 161
+   },
+   {
+    "n": "Mul on rytmii",
+    "sijalle": 161
+   },
+   {
+    "n": "Luulot pois",
+    "sijalle": 161
+   },
+   {
+    "n": "Mentally Fit",
+    "sijalle": 161
+   },
+   {
+    "n": "Muistatko eilisen",
+    "sijalle": 161
+   },
+   {
+    "n": "Oma onni",
+    "sijalle": 161
+   },
+   {
+    "n": "Uu",
+    "sijalle": 161
+   },
+   {
+    "n": "Vihdoin",
+    "sijalle": 161
+   },
+   {
+    "n": "Yks eteen",
+    "sijalle": 161
+   },
+   {
+    "n": "Housut roikkuu 2",
+    "sijalle": 95,
+    "a": [
+     "Housut roikkuu",
+     "Housut roikkuu pt 2",
+     "Housut roikkuu pt2"
+    ]
+   }
+  ],
+  "biisit-cheek": [
+   {
+    "n": "Huligaani",
+    "sijalle": 130
+   },
+   {
+    "n": "I Ain't Perfect",
+    "sijalle": 130
+   },
+   {
+    "n": "Jekyll & Hyde",
+    "sijalle": 130
+   },
+   {
+    "n": "Ahdistelija",
+    "sijalle": 130
+   },
+   {
+    "n": "Ei natsaa",
+    "sijalle": 130
+   },
+   {
+    "n": "Jalanjälki",
+    "sijalle": 130
+   },
+   {
+    "n": "50/50",
+    "sijalle": 130
+   },
+   {
+    "n": "John Doe",
+    "sijalle": 130
+   },
+   {
+    "n": "First Blood",
+    "sijalle": 130
+   },
+   {
+    "n": "Act Right",
+    "sijalle": 130
+   },
+   {
+    "n": "Etkot, juhlat, jatkot",
+    "sijalle": 130
+   },
+   {
+    "n": "Home Alone",
+    "sijalle": 130
+   },
+   {
+    "n": "Ennen oli ennen",
+    "sijalle": 130
+   },
+   {
+    "n": "Furious 5",
+    "sijalle": 130
+   },
+   {
+    "n": "Kemut",
+    "sijalle": 130
+   },
+   {
+    "n": "Love to Hate",
+    "sijalle": 130
+   },
+   {
+    "n": "Mul on femma selässä",
+    "sijalle": 130
+   },
+   {
+    "n": "Makeover",
+    "sijalle": 130
+   },
+   {
+    "n": "Raspy Voice",
+    "sijalle": 130
+   },
+   {
+    "n": "Onks naiset naisii enää",
+    "sijalle": 130
+   },
+   {
+    "n": "Preachin'",
+    "sijalle": 130
+   },
+   {
+    "n": "Knowledge Increases Pain",
+    "sijalle": 130
+   },
+   {
+    "n": "Mä haluun painii",
+    "sijalle": 130
+   },
+   {
+    "n": "Make It Shake",
+    "sijalle": 130
+   },
+   {
+    "n": "Mihin luotat",
+    "sijalle": 130
+   },
+   {
+    "n": "Näin meillä",
+    "sijalle": 130
+   },
+   {
+    "n": "Kusipää ja herrasmies",
+    "sijalle": 130
+   },
+   {
+    "n": "Voi ei",
+    "sijalle": 130
+   },
+   {
+    "n": "Sä et tiedä",
+    "sijalle": 130
+   },
+   {
+    "n": "Sä et enää rakasta mua",
+    "sijalle": 130
+   },
+   {
+    "n": "Wordsmiths",
+    "sijalle": 130
+   },
+   {
+    "n": "Säkeet itkee",
+    "sijalle": 130
+   },
+   {
+    "n": "She Left When the Rain Started",
+    "sijalle": 130
+   },
+   {
+    "n": "Vasemmalla kädellä",
+    "sijalle": 130
+   },
+   {
+    "n": "Where I'm From",
+    "sijalle": 130
+   },
+   {
+    "n": "Sippin' Some",
+    "sijalle": 130
+   }
+  ],
+  "biisit-frobelin-palikat": [
+   {
+    "n": "Mustekala mummo",
+    "sijalle": 126,
+    "a": [
+     "mustekala muumo"
+    ]
+   }
+  ],
+  "hitit-biisit": [
+   {
+    "n": "Igor",
+    "sijalle": 61597,
+    "t": [
+     "suomi",
+     "suomi-1960",
+     "v-1960"
+    ]
+   },
+   {
+    "n": "Jesahel",
+    "sijalle": 62514,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Daniel",
+    "sijalle": 10854,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Ihmeihminen",
+    "sijalle": 68301,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Nousin Ristien Taa",
+    "sijalle": 75779,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Saat kaiken",
+    "sijalle": 2972,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Kaksin Rannalla Yksinäiset",
+    "sijalle": 6477,
+    "t": [
+     "suomi",
+     "suomi-1980",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Anna käsi",
+    "sijalle": 9269,
+    "t": [
+     "suomi",
+     "suomi-1980",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Ota Lähellesi",
+    "sijalle": 9230,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Kasvot peilissä",
+    "sijalle": 25138,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Luulet sä tosiaan",
+    "sijalle": 30355,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Pyydä Vain",
+    "sijalle": 9282,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Niin paljon se sattuu",
+    "sijalle": 19434,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Elämääni eksynyt",
+    "sijalle": 19540,
+    "t": [
+     "suomi",
+     "suomi-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Unohdit Tulla Takaisin",
+    "sijalle": 37799,
+    "t": [
+     "suomi",
+     "suomi-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Karvas viini",
+    "sijalle": 37435,
+    "t": [
+     "suomi",
+     "suomi-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Pari Kultarahaa",
+    "sijalle": 38335,
+    "t": [
+     "suomi",
+     "suomi-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "On Hän Niin Yksinäinen",
+    "sijalle": 58812,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Kaupungin illassa yksin",
+    "sijalle": 65310,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Sen siksi tein",
+    "sijalle": 25027,
+    "t": [
+     "suomi",
+     "suomi-1980",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Sata miestä",
+    "sijalle": 85268,
+    "t": [
+     "suomi",
+     "suomi-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Rion tumma tyttö",
+    "sijalle": 56454,
+    "t": [
+     "suomi",
+     "suomi-1980",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Silti Niin Joululta Tuntuu",
+    "sijalle": 9436,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Tähdet",
+    "sijalle": 2850,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Sydän sydän",
+    "sijalle": 12592,
+    "t": [
+     "suomi",
+     "suomi-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Toinen",
+    "sijalle": 1909,
+    "t": [
+     "suomi",
+     "suomi-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Ingalsin Laura",
+    "sijalle": 1178,
+    "t": [
+     "suomi",
+     "suomi-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Totuutta Ja Tehtävää",
+    "sijalle": 2805,
+    "t": [
+     "suomi",
+     "suomi-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Seksuaalista häirintää",
+    "sijalle": 54469,
+    "t": [
+     "suomi",
+     "suomi-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Kerro Terveiset Lapsille",
+    "sijalle": 3318,
+    "t": [
+     "suomi",
+     "suomi-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Kunnon syy",
+    "sijalle": 4900,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Planeetat, enkelit ja kuu",
+    "sijalle": 67762,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Mielentilaa",
+    "sijalle": 56978,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Ajellaan Kahden",
+    "sijalle": 56978,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Ihmisen haju",
+    "sijalle": 19513,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Nelkytviis",
+    "sijalle": 3579,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Kolikko",
+    "sijalle": 25043,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Vien sut himaan",
+    "sijalle": 3783,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Neulanen",
+    "sijalle": 38076,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Paholainen ei osaa uida",
+    "sijalle": 38076,
+    "t": [
+     "suomi",
+     "suomi-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Ansaittua",
+    "sijalle": 71904,
+    "t": [
+     "suomi",
+     "suomi-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Valkoinen valhe",
+    "sijalle": 38835,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "7. aalto",
+    "sijalle": 58024,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Ikävöin",
+    "sijalle": 65799,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Huomenna",
+    "sijalle": 3783,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Elli",
+    "sijalle": 3133,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Näinkö aina meille käy",
+    "sijalle": 53670,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Vastarakastunut",
+    "sijalle": 55239,
+    "t": [
+     "suomi",
+     "suomi-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Sä teit tän laulun",
+    "sijalle": 2011,
+    "t": [
+     "suomi",
+     "suomi-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Nopee hopee",
+    "sijalle": 37571,
+    "t": [
+     "suomi",
+     "suomi-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Teipillä tai rakkaudella",
+    "sijalle": 2752,
+    "t": [
+     "suomi",
+     "suomi-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Jättiläinen",
+    "sijalle": 2821,
+    "t": [
+     "suomi",
+     "suomi-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Ruusunoksa Ja Kyyhkynen",
+    "sijalle": 54570,
+    "t": [
+     "suomi",
+     "suomi-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Jos olet onnellinen",
+    "sijalle": 55676,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Nyt valvotaan",
+    "sijalle": 71487,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "En odottaa voi enempää",
+    "sijalle": 70399,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Ollaan näin vierekkäin",
+    "sijalle": 89463,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Missä on nyt vika",
+    "sijalle": 89432,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Hypi ja pompi",
+    "sijalle": 90470,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Paljon sain - paljon näin",
+    "sijalle": 57908,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Erehdyin kerran",
+    "sijalle": 55437,
+    "t": [
+     "suomi",
+     "suomi-1970",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Mä tanssin hullun lailla",
+    "sijalle": 38315,
+    "t": [
+     "suomi",
+     "suomi-1980",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Riisuit toiveeni",
+    "sijalle": 86723,
+    "t": [
+     "suomi",
+     "suomi-1980",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Elämä koskettaa tunteisiin",
+    "sijalle": 74820,
+    "t": [
+     "suomi",
+     "suomi-1980",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Suoraan sun luo",
+    "sijalle": 58248,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Liian hyvää ollakseen totta",
+    "sijalle": 64515,
+    "t": [
+     "suomi",
+     "suomi-2010",
+     "v-2010"
+    ]
+   }
+  ]
+ },
+ "alias": {
+  "biisit-kirka": {
+   "Itke Pois Kyyneleesi": [
+    "Itke pois kyyneleesi - Try It over Again"
+   ],
+   "Kellon soiton kuulla saan": [
+    "Kellon soiton kuulla saan - No Help from Me"
+   ],
+   "En Saa Mistään Tyydytystä": [
+    "En saa mistään tyydytystä - Satisfaction"
+   ],
+   "Sä Tiedät Yksin, Mistä Aloittaa": [
+    "Sä tiedät yksin, mistä aloittaa - Don't Let Me Be Misunderstood"
+   ],
+   "Kaikki Nyt Ohi On": [
+    "Kaikki nyt ohi on - It's All over Now"
+   ],
+   "Siskosein": [
+    "Siskosein - Sister Jane"
+   ],
+   "Bama Lama Bama Loo": [
+    "Bama Lama Bama Lou"
+   ],
+   "En tosissaan": [
+    "En Tosissaan (I'm Not In Love)"
+   ],
+   "Hei Kuka - Whodunit": [
+    "Hei kuka"
+   ],
+   "Kun alkaa rock'n and roll": [
+    "Kun Alkaa Rock And Roll"
+   ],
+   "Kun Katsoo Mua Hän Silmiin": [
+    "Kun katsoo hän mua silmiin"
+   ],
+   "Kiitos hyvästä yhteistyöstä": [
+    "Kiitos Hyvästä Yhteistyöstä (Yksi Kaikkien Ja Kaikki Yhden Puolesta)"
+   ],
+   "Kyyneleet Tyynylläin Nään": [
+    "Kyyneleet tyynylläs nään"
+   ],
+   "Lilja, ruusu ja kirsikkapuu": [
+    "Lilja, ruusu ja kirsikkapuu (Scarborough Fair)",
+    "Lilja, ruusu, kirsikkapuu"
+   ],
+   "Muistoja, muistoja vain": [
+    "Muistoja, muistoja vaan"
+   ],
+   "Mr. Wonderful": [
+    "Mr. Wonderful (Elokuvasta \"69\")"
+   ],
+   "On Turhaa Oveen Koputtaa": [
+    "On turha oveen koputtaa"
+   ],
+   "Olen Syytön": [
+    "Olen Syytön (It's Allright)"
+   ],
+   "No More Rock n Roll": [
+    "No More Rock'n Roll"
+   ],
+   "Öiseen Aikaan - Nightime": [
+    "Öiseen aikaan"
+   ],
+   "Rock'n Roll Hoochie Koo": [
+    "Rock'n Roll Hoochie Coo"
+   ],
+   "Surun pyyhit silmistäni": [
+    "Surun pyyhit silmistäin"
+   ],
+   "Soitin vain kun taas sua kaipaan": [
+    "Soitin vaan kun taas sua kaipaan",
+    "Soitin vain kun sua taas kaipaan"
+   ],
+   "Sinut Haluan Vain": [
+    "Sinut haluan vain - You're the One That I Want"
+   ],
+   "Uusiin taivasiin": [
+    "Uusiin Taivaisiin"
+   ],
+   "Yö Alla Nukkuvan Maan": [
+    "Yö yllä nukkuvan maan"
+   ],
+   "Tanssien jälkeen": [
+    "tanssien jalkeen when the music stops"
+   ]
+  },
+  "biisit-paula-koivuniemi": {
+   "Miten voi": [
+    "Miten voi (Do you know where you're going to)",
+    "Miten voi - Theme From Mahogany"
+   ],
+   "Jokainen Päivä On Liikaa": [
+    "Jokainen päivä on liikaa - Killing Me Softly"
+   ],
+   "Poika Varjoiselta Kujalta": [
+    "Poika varjoiselta kujalta - Guaglione"
+   ],
+   "Lähde Kanssain": [
+    "Lähde kanssain - Why Tell Me Why"
+   ],
+   "Laulun Sain Matkallein": [
+    "Laulun sain matkallein - Born With A Smile On My Face"
+   ],
+   "Mihin Laulumme Tuo Unohtui": [
+    "Mihin laulumme tuo unohtui - They Don't Play Our Love Song Anymore"
+   ],
+   "Bebe": [
+    "Bepe"
+   ],
+   "Antaudun": [
+    "Antaudun (kuin hullu rakkauteen)"
+   ],
+   "Jos helmiä kyyneleet ois": [
+    "Jos helmiä kyynelet ois"
+   ],
+   "Kaunein aamu": [
+    "Kauneinen aamu"
+   ],
+   "Kesän Vihreät Lehvät": [
+    "Kesän vihreät lehvät (Green leaves of summer)"
+   ],
+   "Kadotettujen sielujen maa": [
+    "Kadotetujen sielujen maa"
+   ],
+   "Kulkea sain sateenkaareni päähän": [
+    "Kulkea sain sateenkaareeni päähän",
+    "Kulkea sain sateenkaaren päähän"
+   ],
+   "Kuuleeko yö": [
+    "Kuuleko yö"
+   ],
+   "Musiikki on niinkuin se on": [
+    "Musiikki on niinku se on"
+   ],
+   "Liljankukka": [
+    "Lilijankukka"
+   ],
+   "Näen huomisen": [
+    "Näen huomiseen"
+   ],
+   "Niin se mietittiin": [
+    "Niin se mietittiin (Things)"
+   ],
+   "Playas del Sol (Goodbye Venice Goodbye)": [
+    "Playa del Sol"
+   ],
+   "Sua vasten aina painautuisin": [
+    "Sua Vasten Painautuisin"
+   ],
+   "Timantti": [
+    "Tiamantti"
+   ],
+   "Tuskin sua mä tunnen": [
+    "Tuskin mä sua tunnen"
+   ],
+   "Tähti Tähdistä Kirkkain": [
+    "Tähdistä kirkkain"
+   ]
+  },
+  "biisit-frederik": {
+   "Eero Eros": [
+    "Eero Eros - I Was Made For Loving You, Macho Man"
+   ],
+   "Mariana": [
+    "Mariana - Mariana"
+   ],
+   "Cherokee heimo": [
+    "Cherokee-heimo - Indian Reservation"
+   ],
+   "Gran canaria": [
+    "Gran Canaria (Pina Colada Boy)"
+   ],
+   "Aika Haavat Parantaa": [
+    "Aika parantaa haavat"
+   ],
+   "\"20\" Kaksikymppinen": [
+    "Kaksikymppinen"
+   ],
+   "\"60\" Kuusikymppinen": [
+    "Kuusikymppinen"
+   ],
+   "Kuupa Räjähtää": [
+    "Kuuppa räjähtää"
+   ],
+   "Miten raukea, rakkaani, katseesi on": [
+    "Miten raukea, rakkaani, katseeni on"
+   ],
+   "\"40\" Neljäkymppinen": [
+    "Neljäkymppinen"
+   ],
+   "Rakkauden aika": [
+    "Rakkauden aika (Konna antti kosu puntti)"
+   ],
+   "Rukoilen": [
+    "Rukoilen sua"
+   ],
+   "Porompompom": [
+    "Porompompon"
+   ],
+   "Sinua sinua rakastaa": [
+    "Sinua, sinua rakastan"
+   ],
+   "\"70\" Seitenkymppinen": [
+    "Seitenkymppinen"
+   ],
+   "Seksipommi": [
+    "Seksipommi (Sexbomb)"
+   ],
+   "Tralala (Achtung Tiputanssi)": [
+    "Tralalala (Achtung tiputanssi)"
+   ],
+   "Tangosta kiinni": [
+    "Tangosta kii"
+   ],
+   "Tyttöjen kanssa hietaniemen rannassa": [
+    "Tyttöjen kaa Hietaniemen rannassa"
+   ],
+   "Voittaa voit jossakin": [
+    "Voittaa voit jossain"
+   ],
+   "\"50\" Viisikymppinen": [
+    "Viisikymppinen"
+   ],
+   "Miesstrippari Y.M.C.A.": [
+    "ymca",
+    "miesstrippari ymca",
+    "y m c a"
+   ]
+  },
+  "biisit-vesa-matti-loiri": {
+   "Fiilaten ja höyläten": [
+    "Fiilaten ja höyläten - Reelin' And Rockin'"
+   ],
+   "Söteem": [
+    "Söteem - Je t'aime moi non plus"
+   ],
+   "Ei koskaan sunnuntaisin": [
+    "Ei koskaan sunnuntaisin - Never On A Sunday"
+   ],
+   "Fredmanin Laulu No.21": [
+    "Fredmanin laulu 21"
+   ],
+   "Freedmanin epistola 80": [
+    "Fredmanin epistola 80",
+    "Fredmanin epistola No. 80"
+   ],
+   "Hauska Jose - Happy Jose": [
+    "Hauska Jose"
+   ],
+   "Hyljätyn Valitus": [
+    "Hylätyn valitus"
+   ],
+   "Ja vuodet ne käy yhä vaikeammiks": [
+    "Ja vuodet ne käy yhä vaikeammiksi"
+   ],
+   "Kansanlaulu Op.90 No. 1": [
+    "Kansanlaulu"
+   ],
+   "Kirkonkylän tanssit": [
+    "Kirkonkylän tanssit (Koiviston Polska)"
+   ],
+   "Kylän tiellä Op.32 No.4": [
+    "Kylän tiellä"
+   ],
+   "Laivat puuta, miehet rautaa": [
+    "Miehet puuta, laivat rautaa",
+    "Miehet rautaa, laivat puuta"
+   ],
+   "Pää kypärään": [
+    "Pää kypärään (Vorwärts)"
+   ],
+   "On suuri sun rantas autius": [
+    "On suuri sun rantasi autius"
+   ],
+   "Nocturne": [
+    "Nocturno"
+   ],
+   "Naurava Kulkuri": [
+    "Naurava Kulkuri (Der lachende Vagabund)"
+   ],
+   "Roudari Roope ja hengari Hertta": [
+    "Roudari-Roope ja Hengarii-Hertta"
+   ],
+   "Soi vienosti murheeni soitto": [
+    "Soi hienosti murheeni soitto"
+   ]
+  },
+  "biisit-pikku-g": {
+   "Me Ollaan Nuoriso 2": [
+    "Me ollaan nuoriso II"
+   ]
+  },
+  "biisit-apulanta": {
+   "Poistuisitko mun elämästäni": [
+    "Poistuisitko mun elämästäni (Acoustica)",
+    "Poistuisitko mun elämästäni (acoustika)"
+   ],
+   "Viva la Torremolinos (Millenium)": [
+    "Viva la Torremolinos (Millennium)"
+   ],
+   "Zombeja!": [
+    "zombeja ovella",
+    "zombeja ovella zombeja"
+   ]
+  },
+  "biisit-jenni-vartiainen": {
+   "Nettiin": [
+    "Nettiin (original)"
+   ]
+  },
+  "biisit-juha-tapio": {
+   "Banzai": [
+    "Banzai (Musiikkia elokuvasta Luottomies: All In)"
+   ],
+   "Kämmenten Ihoon, Polttaviin Uniin": [
+    "Kämmentesi ihoon"
+   ],
+   "Lainaa vain": [
+    "Lainaa vaan"
+   ],
+   "Tuomikerhon Keijo": [
+    "Toimikerhon keijo"
+   ],
+   "Kaksi puuta": [
+    "kaksi vanhaa puuta"
+   ]
+  },
+  "biisit-kaija-koo": {
+   "Kahden hullun matka": [
+    "Kahden hullun matka (SuomiLOVE)"
+   ],
+   "Kenelle Kellot Soivat": [
+    "Kenelle kellot soi"
+   ],
+   "Tyhjyys": [
+    "Tyhjyys - Tyngdlös"
+   ]
+  },
+  "biisit-matti-ja-teppo": {
+   "Ei oo helppo olla mies": [
+    "Ei oo helppoa olla mies"
+   ],
+   "Jos ei tunteita ois": [
+    "Jos ei tunteita oisi",
+    "Jos ei tunteita olisi"
+   ],
+   "Kosketan valkoista liljaa": [
+    "Kosketa valkoista liljaa"
+   ],
+   "Kun sut syliin saan": [
+    "Kun sut syliini saan"
+   ],
+   "Minä rakastan sua": [
+    "Minä rakastan sinua"
+   ],
+   "Sä olet siinä": [
+    "Sä olet siinä (Ne soittaa baccaraa)"
+   ],
+   "Tänään mä yksin oon": [
+    "Tänään mä oon yksin"
+   ],
+   "Sinua sinua ainostaan": [
+    "Sinua sinua ainoastaan"
+   ],
+   "Sinä teit sen": [
+    "Sinä sen teit"
+   ],
+   "Taivaan kyyneleet": [
+    "Taivaan kyyneleet - Don't Forget to Remember"
+   ],
+   "Tanssi kanssain": [
+    "Tanssi kanssani"
+   ],
+   "Vapaita on illat ja yöt": [
+    "Vapaita illat ja yöt"
+   ],
+   "Vielä mä palaan sun luo": [
+    "Viekä mä palaan sun luo"
+   ]
+  },
+  "biisit-suvi-terasniska": {
+   "Särkyvää": [
+    "Särkyvää (duetto)"
+   ],
+   "Nuku rakkaani": [
+    "Nuku rakkaani nyt"
+   ]
+  },
+  "biisit-movetron": {
+   "Satutat": [
+    "Satutat (Piano Edition)"
+   ]
+  },
+  "biisit-elastinen": {
+   "Sun Puolella": [
+    "Sun Puolella (SuomiLOVE)"
+   ],
+   "Me ollaan ne, Pt. 2": [
+    "Me ollaan ne (Part 2)"
+   ],
+   "Mitä Tapahtuu": [
+    "Mitä Tapahtu"
+   ]
+  },
+  "biisit-cheek": {
+   "Housut roikkuu 2": [
+    "Housut roikkuu Pt2"
+   ],
+   "Etsä Tiedä Kuka Mä Luulen Olevani": [
+    "Eksä tiedä kuka mä luulen olevani"
+   ],
+   "Me ollaan ne": [
+    "Me ollaan ne (Part 2)"
+   ]
+  },
+  "biisit-portion-boys": {
+   "Perhe on sekaisin": [
+    "Perhe on sekaisin (Musiikkia elokuvasta Kulkuset kulkuset)"
+   ],
+   "Kaasu pohjaan": [
+    "Kaasu pohjaan (Musiikkia elokuvasta MC Helper beKINGs)"
+   ],
+   "Mees": [
+    "Mees (Lännen nopein mies cover)"
+   ]
+  },
+  "biisit-hevisaurus": {
+   "Naurava Portinvartia": [
+    "Naurava portinvartija"
+   ],
+   "Räyh!": [
+    "räyh räyh"
+   ]
+  },
+  "biisit-frobelin-palikat": {
+   "Rokkia Fröba": [
+    "Rockia Fröba"
+   ],
+   "Leijonan metsästys": [
+    "karhunmetsästys",
+    "karhun metsästys",
+    "leijonajahti",
+    "mennään leijonaa metsästämään"
+   ],
+   "Bussilaulu": [
+    "linja-auton pyörät",
+    "bussin pyörät",
+    "linja-auton renkaat"
+   ],
+   "Vauvahai": [
+    "baby shark",
+    "vauvahai dudududu"
+   ]
+  },
+  "biisit-jope-ruonansuu": {
+   "Kaiken takana": [
+    "Kaiken takana (on piilossa)"
+   ],
+   "Petteri Punakuono": [
+    "Petteri Punakuono - Rudolph the Red Nosed Reindeer"
+   ],
+   "Feikkipukki": [
+    "Feikkipukki - Joulupukki"
+   ],
+   "Joulupukki matkaan jo käy": [
+    "Joulupukki matkaan jo käy - Santa Claus Is Coming to Town"
+   ],
+   "Mararock": [
+    "Mararock - Kakerock"
+   ],
+   "Oula Mälkättäjä": [
+    "Oula Mälkättäjä - Räp"
+   ],
+   "Epäterveys Jenkka": [
+    "Epäterveys Jenkka (Voi hyvin)"
+   ],
+   "Pyykkipojat": [
+    "Pyykkipojat - Les Lavandiéres Du Portugal"
+   ],
+   "Pieretä, kieritä mua": [
+    "Pieretä, kieritä mua (Kierrätä, pyöritä mua)"
+   ]
+  },
+  "biisit-anna-puu": {
+   "C'est la vie": [
+    "selavii",
+    "se la vii",
+    "sela vie",
+    "selavi"
+   ]
+  }
+ },
+ "pois": {
+  "biisit-paula-koivuniemi": [
+   "Jäin kiinni lämään",
+   "Hiljainen kylätie / Siks' oon mä suruinen / Minä soitan sulle illalla / Köyhä laulaja / Muista minua / Eron hetki on kaunis / Reppu ja reissumies / Laivat puuta, miehet rautaa / Pop-Non Stop",
+   "Hittiputki"
+  ],
+  "biisit-suvi-terasniska": [
+   "Tangoprinsesssa"
+  ],
+  "biisit-olavi-uusivirta": [
+   "Pidä Itsesti Miehenä"
+  ],
+  "biisit-frobelin-palikat": [
+   "Mustekala muumo"
+  ],
+  "biisit-kirka": [
+   "SAY",
+   "Rainy",
+   "Why?",
+   "Way",
+   "Demons in the head",
+   "Say 2.0",
+   "Sunset",
+   "Choice of Life Or Death",
+   "night cloud",
+   "Hetki Lyö/Soitto Seis/Hymyhuulet/Kaikki Rakkauteni",
+   "60-Luvun Biisit",
+   "Tanssien Jîlkeen (When the Music Stops)"
+  ],
+  "biisit-frederik": [
+   "\"20\" Tausta",
+   "\"30\" Tausta",
+   "\"40\" Tausta",
+   "\"50\" Tausta",
+   "\"60\" Tausta",
+   "\"70\" Tausta",
+   "Fredemix",
+   "FysioStil",
+   "Make Shape",
+   "Kender I Den Om Rudolf?",
+   "Rubberboat River Riding",
+   "Fat Loss",
+   "Mama Mango",
+   "Go Gorilla Og Rosa",
+   "Min Madkasse",
+   "Natural Queen",
+   "Ein Männlein Steht Im Walde",
+   "Hänschen Klein",
+   "Alle Vögel Sind Schon Da",
+   "Es Tanzt Ein Bi-Ba-Butzemann",
+   "Ein Vogel Wollte Hochzeit Halten",
+   "Laterne, Laterne",
+   "Ringel, Ringel, Reihe",
+   "Dornröschen War Ein Schönes Kind",
+   "Kuckuck Kuckuck Rufts Aus Dem Wald",
+   "Backe, Backe, Kuchen",
+   "Hopp, Hopp, Hopp",
+   "Es Klappert Die Mühle",
+   "Hoppe, Hoppe Reiter",
+   "Bienchen Summ Herum",
+   "Schlaf Kindlein, Schlaf"
+  ],
+  "biisit-erin": [
+   "It's You",
+   "Always Be Your Friend",
+   "Keep Singin’ It",
+   "Mashup Song",
+   "Unstoppable",
+   "More Than Family (Erin & Aaron Theme Song)",
+   "I Already Knew It",
+   "Phenomenal"
+  ],
+  "biisit-kikka": [
+   "Immer",
+   "Speak Up",
+   "Moonlight"
+  ],
+  "biisit-maija-vilkkumaa": [
+   "Kitarasoolo",
+   "Rumpusoolo",
+   "Bassosoolo",
+   "Pianosoolo",
+   "Satumaa-Tango Albumiversio"
+  ],
+  "biisit-jari-sillanpaa": [
+   "Latinomedley 1: Bésame Mucho / Copacabana / Deirdres Samba / Conga / Kohtalokas Samba / Bamboléo",
+   "Latinomedley 2: Shake Your Bon Bo / La Copa de la Vída / She Bangs / Corazón",
+   "Joulupotpuri",
+   "Al Carino!",
+   "Bethelemin Tähti"
+  ],
+  "biisit-matti-ja-teppo": [
+   "Jollei jouluna ole lunta / Joulupukki matkaa jo käy",
+   "Jollei jouluna ole lunta / Joulupukki matkaan jo käy",
+   "Joulusikermä",
+   "Joulupukki matkaa jo käy"
+  ],
+  "biisit-apulanta": [
+   "Hidas-Demo",
+   "0010 / Kaupungissa",
+   "Syntisen pelastaja",
+   "Tyttö heikolla"
+  ],
+  "biisit-juha-tapio": [
+   "Itketa Sinakin Jumala?",
+   "Puoliski sun",
+   "Ei Ainostaan Tulta"
+  ],
+  "biisit-kaija-koo": [
+   "Jouluyö, juhlayö, toive joululaulu"
+  ],
+  "biisit-kaarija": [
+   "Cha Cha Cha / Rim Tim Tagi Dim (Battle Mashup)"
+  ],
+  "biisit-jope-ruonansuu": [
+   "\"Tarja Halosen\" Avauspuhe ja Maamme",
+   "Aarne Tanninen Täällä Washington",
+   "Aarne Tanninen jatkaa",
+   "Aarne Tanninen käymässä Pohojanmaalla",
+   "Aarne Tanninen purkautuu",
+   "Aarne Tannisen raportti",
+   "Aarne langalla",
+   "Aira Soittaa",
+   "Andy langalla",
+   "Anni Sinne Tänne soittaa",
+   "Bjurström ja Aira Samulin",
+   "Bjurström ja Juha Mieto",
+   "Bjurström ja Jukka Virtanen",
+   "Bjurström ja Kimi Räikkönen",
+   "Bjurström ja Matti Nykänen",
+   "Bjurström ja Paavo Väyrynen",
+   "Bjurström ja Remu",
+   "Bjurström ja Sakari Kuosmanen",
+   "Bjurström ja Vesa Keskinen",
+   "Bjurström liukkaalla parketilla",
+   "Columpo Soittaa",
+   "Ensio lässyttää",
+   "Esipuhe",
+   "Esko Aho puhuu",
+   "Esko Ahon tervehdys",
+   "Fagerholm:onko huomenna pouta?",
+   "Jopen vaalitoimisto 1",
+   "Jopen vaalitoimisto 2",
+   "Kahvila soittaa",
+   "Karpo protestoi",
+   "Katsastustiedotus",
+   "Kebab-Tiedotus",
+   "Kekkosen loppujuonto",
+   "Kimi langalla",
+   "Kulttuurikanisteri soittaa",
+   "Kuosmanen soittaa",
+   "Kääriäinen langalla",
+   "Manu langalla",
+   "Manun tervehdys",
+   "Mara 1",
+   "Mara 2",
+   "Mara langalla",
+   "Matti Soittaa",
+   "Matti-Esko Hytönen langalla",
+   "Matti-Esko Hytönen lausuu",
+   "Mietaa Soittaa",
+   "Nykänen soittaa",
+   "Pappa puhuu",
+   "Posti-Peku langalla",
+   "Rampe langalla",
+   "Rantaukko Soittaa",
+   "Reetu Soittaa",
+   "Remu Soittaa",
+   "STT-uutiset",
+   "Sakari Soittaa",
+   "Sarasvuo soittaa",
+   "Sivupersoona soittaa",
+   "Spiikki 11",
+   "Spiikki 5",
+   "Stressmanmies langalla",
+   "Tarja julistaa joulurauhan",
+   "Tarja langalla",
+   "Tenutähtihaastattelu",
+   "Tervetulopuhe ja Sauli soittaa",
+   "Tiedotus +35v",
+   "Tiedotus Raja-Alueesta",
+   "Timo Soini soittaa ja haukkuu eduskunnan puurot",
+   "Toivotaan, Tovotaan (Che Sara’)",
+   "Tommi 1",
+   "Tommi 2",
+   "Turkka soittaa",
+   "Uotinen soittaa",
+   "Vanhanen soittaa",
+   "Virallinen formaattiääni speak 11",
+   "Virallinen formaattiääni speak 5",
+   "Virallinen formaattiääni speak 8",
+   "Virallinen formaattiääni spek 12",
+   "Virallinen formaattiääni spek 9",
+   "Ylilääkäri kaikkonen soittaa",
+   "Äänruut Soittaa"
+  ]
+ },
+ "tagi_pois": {
+  "hitit-biisit": {
+   "Surun pyyhit silmistäni": [
+    "suomi-1970",
+    "v-1970"
+   ],
+   "Pyydä Vain": [
+    "suomi-1970",
+    "v-1970"
+   ],
+   "Kaksin Rannalla Yksinäiset": [
+    "suomi-1970",
+    "v-1970"
+   ],
+   "Ota Lähellesi": [
+    "suomi-1970",
+    "v-1970"
+   ],
+   "Niin paljon se sattuu": [
+    "suomi-1970",
+    "v-1970"
+   ],
+   "Elämääni eksynyt": [
+    "suomi-1970",
+    "v-1970"
+   ],
+   "Kasvot peilissä": [
+    "suomi-1970",
+    "v-1970"
+   ],
+   "Ingalsin Laura": [
+    "suomi-1990",
+    "v-1990"
+   ],
+   "Totuutta Ja Tehtävää": [
+    "suomi-1990",
+    "v-1990"
+   ]
+  }
+ }
+}

@@ -68,10 +68,11 @@ def main():
         if not m: continue
         q, k = m[1], kys[m[1]]
         l, e = k["l"], k["e"]
-        if e.get("a"): print("ohitetaan alkukirjainkysymys", q); continue
         tagit = [x[0] for x in e.get("t", [])]
         R = listat.setdefault(l, raaka(l))
-        sopii = lambda r: all(any(t in r[2] for t in ryhma) for ryhma in e.get("t", []))
+        a = e.get("a", "")
+        alkaa = lambda n: not a or nrm(n).startswith(a) or re.sub(r"^the ", "", nrm(n)).startswith(a)
+        sopii = lambda r: alkaa(r[0]) and all(any(t in r[2] for t in ryhma) for ryhma in e.get("t", []))
         # lempinimet ("Vesala", "2Pac") pelin aliasten kautta listan nimeen
         if l not in aliakset:
             D = T.parent / "valimuisti/peli2"

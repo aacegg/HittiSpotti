@@ -1,0 +1,4129 @@
+{
+ "lisaa": {
+  "s8-biisi-ase": [
+   {
+    "n": "Liekinheitin",
+    "sijalle": 21
+   }
+  ],
+  "s8-biisi-koira-kissa": [
+   {
+    "n": "What's New Pussycat?",
+    "sijalle": 11
+   }
+  ],
+  "s8-biisi-laulaa": [
+   {
+    "n": "Killing Me Softly with His Song",
+    "sijalle": 14
+   },
+   {
+    "n": "Soittakaa Paranoid",
+    "sijalle": 16
+   }
+  ],
+  "s8-biisi-menna": [
+   {
+    "n": "Älä mene",
+    "sijalle": 23
+   },
+   {
+    "n": "Älä mene metsään",
+    "sijalle": 36
+   }
+  ],
+  "s8-biisi-kuningas": [
+   {
+    "n": "Humppaprinsessa",
+    "sijalle": 38
+   }
+  ],
+  "s8-biisi-ruusu": [
+   {
+    "n": "Anna Kaikkien Kukkien Kukkia",
+    "sijalle": 19
+   },
+   {
+    "n": "Metsäkukkia",
+    "sijalle": 26
+   },
+   {
+    "n": "Jääkukkia",
+    "sijalle": 31
+   },
+   {
+    "n": "Kukkia",
+    "sijalle": 33
+   }
+  ],
+  "s8-biisi-taika": [
+   {
+    "n": "Taikuri",
+    "sijalle": 9
+   }
+  ],
+  "s8-biisi-takaisin": [
+   {
+    "n": "SexyBack",
+    "sijalle": 42
+   }
+  ],
+  "s8-biisi-tanssilaji": [
+   {
+    "n": "LIBERTANGO",
+    "sijalle": 49
+   }
+  ],
+  "s8-biisi-tunne": [
+   {
+    "n": "Kaipaan",
+    "sijalle": 51
+   }
+  ],
+  "s8-biisi-feel": [
+   {
+    "n": "You've Lost That Lovin' Feelin'",
+    "sijalle": 17
+   },
+   {
+    "n": "Do You Feel Like We Do",
+    "sijalle": 24
+   }
+  ],
+  "s8-biisi-jos": [
+   {
+    "n": "If I Should Fall from Grace with God",
+    "sijalle": 49
+   }
+  ],
+  "s8-biisi-katsoa": [
+   {
+    "n": "Milloin nään sut uudestaan?",
+    "sijalle": 17
+   },
+   {
+    "n": "Mä Näin Unta",
+    "sijalle": 32
+   },
+   {
+    "n": "Mitä Silmät Ei Nää",
+    "sijalle": 43
+   }
+  ],
+  "r8-biisi-aamu-ilta": [
+   {
+    "n": "Hyvää iltaa",
+    "sijalle": 36
+   }
+  ],
+  "r8-biisi-nainen-mies": [
+   {
+    "n": "The Woman in Red",
+    "sijalle": 57
+   },
+   {
+    "n": "Mies ja nainen",
+    "sijalle": 63
+   }
+  ],
+  "r8-biisi-rakennus": [
+   {
+    "n": "Metsämökin tonttu",
+    "sijalle": 15
+   },
+   {
+    "n": "Päiväkoti",
+    "sijalle": 28
+   },
+   {
+    "n": "Candy Shop",
+    "sijalle": 35
+   }
+  ],
+  "r8-biisi-toisto": [
+   {
+    "n": "Pii, pii pikkuinen lintu",
+    "sijalle": 55
+   }
+  ],
+  "r8-biisi-viimeinen": [
+   {
+    "n": "Ensisuudelma",
+    "sijalle": 43
+   }
+  ],
+  "perinne-biisit-fi": [
+   {
+    "n": "Emma-valssi",
+    "sijalle": 1818
+   },
+   {
+    "n": "Eviva España",
+    "sijalle": 1879
+   }
+  ],
+  "nimet2-biisit": [
+   {
+    "n": "Taas on aika",
+    "sijalle": 1160,
+    "t": [
+     "aika"
+    ]
+   },
+   {
+    "n": "Asfalttikukka",
+    "sijalle": 718,
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "Villejä lupiineja",
+    "sijalle": 1196,
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "Mustaherukan tuoksuinen tyttö",
+    "sijalle": 1422,
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "Norwegian Wood (This Bird Has Flown)",
+    "sijalle": 2341,
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "Niittykukkaset",
+    "sijalle": 2396,
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "Särkyneiden sydänten kulmakunta",
+    "sijalle": 143,
+    "t": [
+     "keho"
+    ]
+   },
+   {
+    "n": "Brown Eyed Girl",
+    "sijalle": 1198,
+    "t": [
+     "keho"
+    ]
+   },
+   {
+    "n": "Luupilla Mun Korvissa",
+    "sijalle": 1451,
+    "t": [
+     "keho"
+    ]
+   },
+   {
+    "n": "Linja-autossa on tunnelmaa",
+    "sijalle": 1455,
+    "t": [
+     "kulkuneuvo"
+    ]
+   },
+   {
+    "n": "Chattanooga Choo Choo",
+    "sijalle": 2151,
+    "t": [
+     "kulkuneuvo"
+    ]
+   },
+   {
+    "n": "Ferry Cross the Mersey",
+    "sijalle": 3616,
+    "t": [
+     "kulkuneuvo"
+    ]
+   },
+   {
+    "n": "Lähtisitkö",
+    "sijalle": 316,
+    "t": [
+     "kysymys"
+    ]
+   },
+   {
+    "n": "Can You Feel the Love Tonight",
+    "sijalle": 374,
+    "t": [
+     "kysymys"
+    ]
+   },
+   {
+    "n": "Tahdotko mut tosiaan",
+    "sijalle": 487,
+    "t": [
+     "kysymys"
+    ]
+   },
+   {
+    "n": "Is This Love?",
+    "sijalle": 1084,
+    "t": [
+     "kysymys"
+    ]
+   },
+   {
+    "n": "Do You Want to Know a Secret",
+    "sijalle": 1231,
+    "t": [
+     "kysymys"
+    ]
+   },
+   {
+    "n": "Join Me",
+    "sijalle": 518,
+    "t": [
+     "me"
+    ]
+   },
+   {
+    "n": "Drive Me Crazy",
+    "sijalle": 1577,
+    "t": [
+     "me"
+    ]
+   },
+   {
+    "n": "Onnenpyörä",
+    "sijalle": 3879,
+    "t": [
+     "onni"
+    ]
+   },
+   {
+    "n": "Pelihelvetti",
+    "sijalle": 2714,
+    "t": [
+     "peli"
+    ]
+   },
+   {
+    "n": "Stars In Your Eyes",
+    "sijalle": 4679,
+    "t": [
+     "silmat"
+    ]
+   },
+   {
+    "n": "Suukkosuma",
+    "sijalle": 7145,
+    "t": [
+     "suudelma"
+    ]
+   },
+   {
+    "n": "Terveisiä",
+    "sijalle": 4549,
+    "t": [
+     "tervehdys"
+    ]
+   },
+   {
+    "n": "Tuuleksi Taivaanrantaan",
+    "sijalle": 2422,
+    "t": [
+     "tuuli"
+    ]
+   },
+   {
+    "n": "Vaatteet",
+    "sijalle": 2091,
+    "t": [
+     "vaate"
+    ]
+   },
+   {
+    "n": "High Heels",
+    "sijalle": 9229,
+    "t": [
+     "vaate"
+    ]
+   },
+   {
+    "n": "(There'll Be Bluebirds Over) The White Cliffs of Dover",
+    "sijalle": 10845,
+    "t": [
+     "valkoinen"
+    ]
+   },
+   {
+    "n": "Mustaherukan tuoksuinen tyttö",
+    "sijalle": 1674,
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Yes! We Have No Bananas",
+    "sijalle": 1720,
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Jäätelöauto",
+    "sijalle": 2922,
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Banana Pancakes",
+    "sijalle": 3097,
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Ufo Tarjosi Kaakaon",
+    "sijalle": 3343,
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Jääkärimarssi",
+    "sijalle": 862,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Mandoliinimies",
+    "sijalle": 955,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Sultans Of Swing",
+    "sijalle": 1211,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Rumpalipoika",
+    "sijalle": 2058,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Piano Man",
+    "sijalle": 2121,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Kaikkihan Me Ollaan Prinsessoi",
+    "sijalle": 2148,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Metsämies",
+    "sijalle": 2652,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Jääkärin morsian",
+    "sijalle": 2692,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Rosvo-Roope",
+    "sijalle": 2721,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Two Princes",
+    "sijalle": 3245,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "She's a Lady",
+    "sijalle": 3265,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Hän on lady (She's a Lady)",
+    "sijalle": 3284,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Lady",
+    "sijalle": 3335,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Lady Madonna",
+    "sijalle": 3448,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Lady Marmalade",
+    "sijalle": 3479,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Drunken Sailor",
+    "sijalle": 3541,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Entertainer",
+    "sijalle": 3697,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Mestari",
+    "sijalle": 3920,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Pieces of April",
+    "sijalle": 11170,
+    "t": [
+     "kuukausi"
+    ]
+   },
+   {
+    "n": "It Might As Well Rain Until September",
+    "sijalle": 11916,
+    "t": [
+     "kuukausi"
+    ]
+   },
+   {
+    "n": "Pikkuveli",
+    "sijalle": 1612,
+    "t": [
+     "perhe"
+    ]
+   },
+   {
+    "n": "Peikkoäidin kehtolaulu",
+    "sijalle": 3125,
+    "t": [
+     "perhe"
+    ]
+   },
+   {
+    "n": "Isoveljen Kengis",
+    "sijalle": 4177,
+    "t": [
+     "perhe"
+    ]
+   },
+   {
+    "n": "My Brother Jake",
+    "sijalle": 5632,
+    "t": [
+     "perhe"
+    ]
+   },
+   {
+    "n": "Raha",
+    "sijalle": 5346,
+    "t": [
+     "raha"
+    ]
+   },
+   {
+    "n": "Setelit lentää",
+    "sijalle": 7701,
+    "t": [
+     "raha"
+    ]
+   },
+   {
+    "n": "Kolikko",
+    "sijalle": 9446,
+    "t": [
+     "raha"
+    ]
+   },
+   {
+    "n": "Massii",
+    "sijalle": 9724,
+    "t": [
+     "raha"
+    ]
+   },
+   {
+    "n": "Dollar Bill",
+    "sijalle": 10735,
+    "t": [
+     "raha"
+    ]
+   },
+   {
+    "n": "Ring Ring",
+    "sijalle": 1663,
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "Soitellaan!",
+    "sijalle": 1783,
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "Hang Up",
+    "sijalle": 6788,
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "Hold the Line",
+    "sijalle": 6789,
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "When I Call Your Name",
+    "sijalle": 8614,
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "Last Party",
+    "sijalle": 9187,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Dance Party",
+    "sijalle": 13810,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Linnanjuhlat",
+    "sijalle": 15183,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Ryyppy",
+    "sijalle": 3959,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Shampanjaa",
+    "sijalle": 5038,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Juomalaulu",
+    "sijalle": 5993,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Juomaripoikien laulu",
+    "sijalle": 6202,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Little Old Wine Drinker Me",
+    "sijalle": 6794,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Drunken Sailor",
+    "sijalle": 7331,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Jägermeister",
+    "sijalle": 10213,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Two Piña Coladas",
+    "sijalle": 10752,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Drunken Lullabies",
+    "sijalle": 11686,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Wine",
+    "sijalle": 12700,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Kaduilla Tuulee",
+    "sijalle": 4008,
+    "t": [
+     "tie"
+    ]
+   },
+   {
+    "n": "Backstreets",
+    "sijalle": 4361,
+    "t": [
+     "tie"
+    ]
+   },
+   {
+    "n": "The Main Street",
+    "sijalle": 4389,
+    "t": [
+     "tie"
+    ]
+   },
+   {
+    "n": "Pariisin kaduilla",
+    "sijalle": 4885,
+    "t": [
+     "tie"
+    ]
+   },
+   {
+    "n": "Roadhouse Blues",
+    "sijalle": 5364,
+    "t": [
+     "tie"
+    ]
+   },
+   {
+    "n": "Tulipunaruusut",
+    "sijalle": 2825,
+    "t": [
+     "punainen"
+    ]
+   },
+   {
+    "n": "Punainen valo",
+    "sijalle": 9392,
+    "t": [
+     "punainen"
+    ]
+   },
+   {
+    "n": "Seeing Red",
+    "sijalle": 10848,
+    "t": [
+     "punainen"
+    ]
+   },
+   {
+    "n": "Red Sails in the Sunset",
+    "sijalle": 13098,
+    "t": [
+     "punainen"
+    ]
+   },
+   {
+    "n": "I See Red",
+    "sijalle": 14887,
+    "t": [
+     "punainen"
+    ]
+   },
+   {
+    "n": "Katson sineen taivaan",
+    "sijalle": 2448,
+    "t": [
+     "sininen"
+    ]
+   },
+   {
+    "n": "Sinivuokko",
+    "sijalle": 7971,
+    "t": [
+     "sininen"
+    ]
+   },
+   {
+    "n": "Beyond the Blue Horizon",
+    "sijalle": 9282,
+    "t": [
+     "sininen"
+    ]
+   },
+   {
+    "n": "Blue Lights",
+    "sijalle": 9939,
+    "t": [
+     "sininen"
+    ]
+   },
+   {
+    "n": "Snowbound",
+    "sijalle": 16499,
+    "t": [
+     "lumi"
+    ]
+   },
+   {
+    "n": "Springtime for Hitler",
+    "sijalle": 4273,
+    "t": [
+     "vuodenaika"
+    ]
+   },
+   {
+    "n": "In the Bleak Midwinter",
+    "sijalle": 4928,
+    "t": [
+     "vuodenaika"
+    ]
+   },
+   {
+    "n": "Taikatalvi",
+    "sijalle": 6779,
+    "t": [
+     "vuodenaika"
+    ]
+   }
+  ],
+  "nimet-biisit": [
+   {
+    "n": "Kotibileet",
+    "sijalle": 885,
+    "t": [
+     "koti"
+    ]
+   },
+   {
+    "n": "Hopeakuu",
+    "sijalle": 2822,
+    "t": [
+     "kuu"
+    ]
+   },
+   {
+    "n": "School of Rock",
+    "sijalle": 1466,
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Sataa, sataa, ropisee",
+    "sijalle": 597,
+    "t": [
+     "sade"
+    ]
+   },
+   {
+    "n": "Sataa",
+    "sijalle": 2028,
+    "t": [
+     "sade"
+    ]
+   },
+   {
+    "n": "Rain Rain Go Away",
+    "sijalle": 3202,
+    "t": [
+     "sade"
+    ]
+   },
+   {
+    "n": "Summerlove",
+    "sijalle": 4438,
+    "t": [
+     "summer"
+    ]
+   },
+   {
+    "n": "Moviestar",
+    "sijalle": 1279,
+    "t": [
+     "tahti"
+    ]
+   },
+   {
+    "n": "Stargazer",
+    "sijalle": 1908,
+    "t": [
+     "tahti"
+    ]
+   },
+   {
+    "n": "Baby You're A Star",
+    "sijalle": 2830,
+    "t": [
+     "tahti"
+    ]
+   },
+   {
+    "n": "Good Morning Starshine",
+    "sijalle": 3134,
+    "t": [
+     "tahti"
+    ]
+   },
+   {
+    "n": "Vapaa kuin taivaan lintu",
+    "sijalle": 2279,
+    "t": [
+     "taivas"
+    ]
+   },
+   {
+    "n": "Rakkauden hinta",
+    "sijalle": 815,
+    "t": [
+     "rakkaus"
+    ]
+   },
+   {
+    "n": "Suuri rakkaus",
+    "sijalle": 4085,
+    "t": [
+     "rakkaus"
+    ]
+   },
+   {
+    "n": "Särkyneiden sydänten kulmakunta",
+    "sijalle": 1561,
+    "t": [
+     "sydan"
+    ]
+   },
+   {
+    "n": "Minttu sekä Ville",
+    "sijalle": 560,
+    "t": [
+     "naisennimi"
+    ]
+   },
+   {
+    "n": "Lady Marmalade",
+    "sijalle": 816,
+    "t": [
+     "naisennimi"
+    ]
+   },
+   {
+    "n": "Help Me Rhonda",
+    "sijalle": 1157,
+    "t": [
+     "naisennimi"
+    ]
+   },
+   {
+    "n": "Emma-valssi",
+    "sijalle": 1181,
+    "t": [
+     "naisennimi"
+    ]
+   },
+   {
+    "n": "Rasputin",
+    "sijalle": 300,
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "Isoo-Antti",
+    "sijalle": 558,
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "Severi Suhosen jenkka",
+    "sijalle": 698,
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "Mack the Knife",
+    "sijalle": 884,
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "You Can Call Me Al",
+    "sijalle": 1426,
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "Frère Jacques",
+    "sijalle": 1629,
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "Mikan Faijan BMW",
+    "sijalle": 1723,
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "Jerry Cotton",
+    "sijalle": 1859,
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "Seksi Seinäjoella",
+    "sijalle": 1302,
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "First We Take Manhattan",
+    "sijalle": 1605,
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "Shanghain valot",
+    "sijalle": 1672,
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "Budapest",
+    "sijalle": 1727,
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "Monte Carlo",
+    "sijalle": 2065,
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "Espanja",
+    "sijalle": 733,
+    "t": [
+     "maa"
+    ]
+   },
+   {
+    "n": "Suomi-Neito",
+    "sijalle": 1406,
+    "t": [
+     "maa"
+    ]
+   },
+   {
+    "n": "Oi kallis suomenmaa",
+    "sijalle": 2375,
+    "t": [
+     "maa"
+    ]
+   },
+   {
+    "n": "Suomi-Finland",
+    "sijalle": 2617,
+    "t": [
+     "maa"
+    ]
+   },
+   {
+    "n": "Vietnam",
+    "sijalle": 2988,
+    "t": [
+     "maa"
+    ]
+   },
+   {
+    "n": "Punainen tupa ja perunamaa",
+    "sijalle": 213,
+    "t": [
+     "vari"
+    ]
+   },
+   {
+    "n": "Punaiset kengät",
+    "sijalle": 404,
+    "t": [
+     "vari"
+    ]
+   },
+   {
+    "n": "Petteri punakuono",
+    "sijalle": 559,
+    "t": [
+     "vari"
+    ]
+   },
+   {
+    "n": "Kultaa Hiuksissa",
+    "sijalle": 817,
+    "t": [
+     "vari"
+    ]
+   },
+   {
+    "n": "Vaaleanpunainen",
+    "sijalle": 1027,
+    "t": [
+     "vari"
+    ]
+   },
+   {
+    "n": "Blackbird",
+    "sijalle": 1040,
+    "t": [
+     "vari"
+    ]
+   },
+   {
+    "n": "Evergreen",
+    "sijalle": 1153,
+    "t": [
+     "vari"
+    ]
+   },
+   {
+    "n": "Ykköset",
+    "sijalle": 332,
+    "t": [
+     "numero"
+    ]
+   },
+   {
+    "n": "Ensimmäinen",
+    "sijalle": 515,
+    "t": [
+     "numero"
+    ]
+   },
+   {
+    "n": "Joulukuun kuudes",
+    "sijalle": 725,
+    "t": [
+     "numero"
+    ]
+   },
+   {
+    "n": "Love Potion No. 9",
+    "sijalle": 784,
+    "t": [
+     "numero"
+    ]
+   },
+   {
+    "n": "Mikki Hiiri merihädässä",
+    "sijalle": 563,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Hämähäkkimies",
+    "sijalle": 636,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Lentävä Kalakukko",
+    "sijalle": 745,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "The Pink Panther Theme",
+    "sijalle": 1596,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Hepokatti",
+    "sijalle": 1716,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Pöllö",
+    "sijalle": 1880,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Hanhet",
+    "sijalle": 2059,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Puff, the Magic Dragon",
+    "sijalle": 2265,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Elämä on Tulta",
+    "sijalle": 2493,
+    "t": [
+     "tuli"
+    ]
+   },
+   {
+    "n": "California Gurls",
+    "sijalle": 1278,
+    "t": [
+     "tytto"
+    ]
+   },
+   {
+    "n": "Kotkan poikii ilman siipii",
+    "sijalle": 1015,
+    "t": [
+     "poika"
+    ]
+   },
+   {
+    "n": "Tämän kylän poikii",
+    "sijalle": 1722,
+    "t": [
+     "poika"
+    ]
+   },
+   {
+    "n": "Rhinestone Cowboy",
+    "sijalle": 3205,
+    "t": [
+     "poika"
+    ]
+   }
+  ],
+  "paikat-nainen": [
+   {
+    "n": "Marja-Leena",
+    "sijalle": 16
+   },
+   {
+    "n": "Tuulikki",
+    "sijalle": 23
+   },
+   {
+    "n": "Karoliina",
+    "sijalle": 29
+   },
+   {
+    "n": "Marjatta",
+    "sijalle": 37
+   },
+   {
+    "n": "Minttu",
+    "sijalle": 44
+   },
+   {
+    "n": "Peppi",
+    "sijalle": 46
+   },
+   {
+    "n": "Marilyn",
+    "sijalle": 48
+   },
+   {
+    "n": "Aila",
+    "sijalle": 51
+   },
+   {
+    "n": "Jossu",
+    "sijalle": 56
+   },
+   {
+    "n": "Angelique",
+    "sijalle": 58
+   },
+   {
+    "n": "Doris",
+    "sijalle": 59
+   },
+   {
+    "n": "Camilla",
+    "sijalle": 65
+   },
+   {
+    "n": "Kaija",
+    "sijalle": 71
+   },
+   {
+    "n": "Annika",
+    "sijalle": 74
+   },
+   {
+    "n": "Lolita",
+    "sijalle": 79
+   },
+   {
+    "n": "Pirkko",
+    "sijalle": 87
+   },
+   {
+    "n": "Olga",
+    "sijalle": 91
+   },
+   {
+    "n": "Orvokki",
+    "sijalle": 92
+   },
+   {
+    "n": "Miina",
+    "sijalle": 93
+   },
+   {
+    "n": "Mimmi",
+    "sijalle": 94
+   },
+   {
+    "n": "Ulla",
+    "sijalle": 95
+   },
+   {
+    "n": "Alexandra",
+    "sijalle": 96
+   },
+   {
+    "n": "Ellinoora",
+    "sijalle": 97
+   },
+   {
+    "n": "Anneli",
+    "sijalle": 98
+   },
+   {
+    "n": "Tellervo",
+    "sijalle": 99
+   },
+   {
+    "n": "Tyyne",
+    "sijalle": 100
+   },
+   {
+    "n": "Eila",
+    "sijalle": 101
+   },
+   {
+    "n": "Greta",
+    "sijalle": 102
+   },
+   {
+    "n": "Lea",
+    "sijalle": 103
+   },
+   {
+    "n": "Anja",
+    "sijalle": 104
+   },
+   {
+    "n": "Hilkka",
+    "sijalle": 105
+   },
+   {
+    "n": "Kati",
+    "sijalle": 106,
+    "a": [
+     "Posliini-Kati"
+    ]
+   },
+   {
+    "n": "Outi",
+    "sijalle": 107
+   },
+   {
+    "n": "Henna",
+    "sijalle": 108
+   },
+   {
+    "n": "Tina",
+    "sijalle": 109
+   },
+   {
+    "n": "Lempi",
+    "sijalle": 110
+   },
+   {
+    "n": "Beatrice",
+    "sijalle": 111
+   },
+   {
+    "n": "Isadora",
+    "sijalle": 112
+   },
+   {
+    "n": "Lucinda",
+    "sijalle": 113
+   },
+   {
+    "n": "Mabel",
+    "sijalle": 114
+   },
+   {
+    "n": "Nelly",
+    "sijalle": 115
+   },
+   {
+    "n": "Adelaide",
+    "sijalle": 116
+   },
+   {
+    "n": "Evelyn",
+    "sijalle": 117
+   },
+   {
+    "n": "Ofelia",
+    "sijalle": 118
+   },
+   {
+    "n": "Salome",
+    "sijalle": 119
+   },
+   {
+    "n": "Kreeta",
+    "sijalle": 120
+   }
+  ],
+  "paikat-mies": [
+   {
+    "n": "Teuvo",
+    "sijalle": 5
+   },
+   {
+    "n": "Tomppa",
+    "sijalle": 42
+   },
+   {
+    "n": "Risto",
+    "sijalle": 46
+   },
+   {
+    "n": "Uuno",
+    "sijalle": 56
+   },
+   {
+    "n": "Lasse",
+    "sijalle": 63
+   },
+   {
+    "n": "Don Juan",
+    "sijalle": 64
+   },
+   {
+    "n": "Al",
+    "sijalle": 65
+   },
+   {
+    "n": "Tuomas",
+    "sijalle": 67
+   },
+   {
+    "n": "Jaska",
+    "sijalle": 69
+   },
+   {
+    "n": "Eero",
+    "sijalle": 71
+   },
+   {
+    "n": "Jorma",
+    "sijalle": 72
+   },
+   {
+    "n": "Topi",
+    "sijalle": 73
+   },
+   {
+    "n": "Zorro",
+    "sijalle": 74
+   },
+   {
+    "n": "Jesus",
+    "sijalle": 75,
+    "a": [
+     "Jeesus"
+    ]
+   },
+   {
+    "n": "Ali",
+    "sijalle": 76
+   },
+   {
+    "n": "Bruno",
+    "sijalle": 84
+   },
+   {
+    "n": "Aarne",
+    "sijalle": 85
+   },
+   {
+    "n": "Urpo",
+    "sijalle": 86
+   },
+   {
+    "n": "Taavetti",
+    "sijalle": 88
+   },
+   {
+    "n": "Taneli",
+    "sijalle": 89
+   },
+   {
+    "n": "Kullervo",
+    "sijalle": 90
+   },
+   {
+    "n": "Tapio",
+    "sijalle": 91
+   },
+   {
+    "n": "Tommi",
+    "sijalle": 92
+   },
+   {
+    "n": "Toni",
+    "sijalle": 93
+   },
+   {
+    "n": "Santtu",
+    "sijalle": 94
+   },
+   {
+    "n": "Tuomo",
+    "sijalle": 95
+   },
+   {
+    "n": "Mauno",
+    "sijalle": 96
+   },
+   {
+    "n": "Keijo",
+    "sijalle": 97
+   },
+   {
+    "n": "Juhani",
+    "sijalle": 98
+   },
+   {
+    "n": "Vilho",
+    "sijalle": 99
+   },
+   {
+    "n": "Petri",
+    "sijalle": 100
+   },
+   {
+    "n": "Tero",
+    "sijalle": 101
+   },
+   {
+    "n": "Nikke",
+    "sijalle": 102
+   },
+   {
+    "n": "Jouni",
+    "sijalle": 103
+   },
+   {
+    "n": "Napoleon",
+    "sijalle": 104
+   },
+   {
+    "n": "Mustafa",
+    "sijalle": 105
+   },
+   {
+    "n": "Hiawatha",
+    "sijalle": 106
+   },
+   {
+    "n": "Jerry",
+    "sijalle": 107
+   },
+   {
+    "n": "Josef",
+    "sijalle": 108
+   },
+   {
+    "n": "Otis",
+    "sijalle": 109
+   },
+   {
+    "n": "Giorgio",
+    "sijalle": 110
+   },
+   {
+    "n": "Igor",
+    "sijalle": 111
+   },
+   {
+    "n": "Ludwig",
+    "sijalle": 112
+   },
+   {
+    "n": "Vesa",
+    "sijalle": 113
+   },
+   {
+    "n": "Kaaleppi",
+    "sijalle": 114
+   },
+   {
+    "n": "Sven",
+    "sijalle": 115
+   }
+  ],
+  "paikat-elain": [
+   {
+    "n": "Vasikka",
+    "sijalle": 76
+   },
+   {
+    "n": "Kulkukoira",
+    "sijalle": 91
+   },
+   {
+    "n": "Pegasus",
+    "sijalle": 92
+   },
+   {
+    "n": "Termiitti",
+    "sijalle": 93
+   },
+   {
+    "n": "Ratsu",
+    "sijalle": 94
+   },
+   {
+    "n": "Koi",
+    "sijalle": 95
+   }
+  ],
+  "paikat-ruoka": [
+   {
+    "n": "Kalakukko",
+    "sijalle": 31
+   },
+   {
+    "n": "Raparperi",
+    "sijalle": 37
+   },
+   {
+    "n": "Mustaherukka",
+    "sijalle": 48
+   },
+   {
+    "n": "Kantarelli",
+    "sijalle": 84
+   },
+   {
+    "n": "Nugetti",
+    "sijalle": 85
+   }
+  ],
+  "paikat-ammatti": [
+   {
+    "n": "Mandoliinimies",
+    "sijalle": 51
+   }
+  ]
+ },
+ "pois": {
+  "s8-biisi-liike": [
+   "Heilutaan",
+   "Heilutaan",
+   "Sedät jaksaa heilua",
+   "Bounce",
+   "Billie's Bounce",
+   "Pallit Heiluu Taas",
+   "Heiskasen kanssa kun heiluttiin",
+   "Mo Bounce",
+   "Bounce Back",
+   "More Bounce to the Ounce",
+   "Heiluttaa",
+   "Hyvä heiluu",
+   "Booty Bounce",
+   "Sorkat Heiluen Helvettiin",
+   "Bounce with Me",
+   "Hei Heilumaan",
+   "Heinät Heiluu",
+   "Hump Bounce",
+   "Heiluta Sun Joulukinkkua",
+   "Can You Bounce?",
+   "Jätkät huojuu palmut heiluu",
+   "Luudat heiluu",
+   "Jaksaa Heilua",
+   "Verkko Heiluu",
+   "Isä heiluu kirveellä",
+   "Galaxy Bounce",
+   "Flashback Bounce",
+   "Bounce It",
+   "Bounce Man",
+   "Make U Bounce"
+  ],
+  "s8-biisi-ota-anna": [
+   "Boten Anna"
+  ],
+  "s8-biisi-usko-toivo": [
+   "Hopeinen kuu",
+   "Ruusuja Hopeamaljassa",
+   "Hopeinen kuu - Guarda che luna",
+   "Hip-Hopera",
+   "Hopeinen Helminauha",
+   "Hopeahääpäivänä",
+   "Hopeakuu",
+   "Kultaa Ja Hopeaa",
+   "Kolmekymmentä hopearahaa",
+   "Hopeinen Veitsi",
+   "Kultaa-hopeaa",
+   "Ruusut hopeamaljassa",
+   "Hopeasiivet",
+   "Hopeaa ja helmiäistä",
+   "Hopeakuu, kultasantaa",
+   "Hopeat",
+   "Hopeisen Kuun Sirppi",
+   "Hopeinen Virta",
+   "Hopealanka",
+   "Hopea",
+   "Hopeahapset - Silver threads among the gold",
+   "Kultaa ja hohtavaa hopeaa",
+   "Hopeapilvet",
+   "Hopeaa hiuksille",
+   "Hopeasydän",
+   "Kun Katson Tähtiin Hopeisiin",
+   "Hillitön hopeinen kuu",
+   "30 Hopearahaa",
+   "Hopeahiukset",
+   "Hopeakengät",
+   "Sevillan hopeinen kuu",
+   "Pieni hopea-aasi",
+   "Niinkuin Hopeaa",
+   "Hopeahapset"
+  ],
+  "s8-biisi-kun": [
+   "Feels Right (I Love It)",
+   "Jotakin Jäi"
+  ],
+  "s8-biisi-lapsi": [
+   "Jotakin Jäi"
+  ],
+  "s8-biisi-ylos": [
+   "Starlight (The Fame)",
+   "Price Tag",
+   "Happy Xmas (War Is Over)",
+   "Love (Sweet Love)",
+   "Power",
+   "Maria Maria"
+  ],
+  "s8-biisi-uusi": [
+   "Sanctus (Sanities)"
+  ],
+  "s8-biisi-paiva": [
+   "It Will Take A Long Long Time"
+  ],
+  "s8-biisi-kaikki": [
+   "Tsugaru Kaikyō Fuyugeshiki",
+   "Kaikai Kitan (BIGVAVE ver.)",
+   "Kaikan to Doutaishiryoku (Under Girls)"
+  ],
+  "r8-biisi-viisi-sanaa": [
+   "Älä Pyydä Mua Jäämään",
+   "Theme from S.W.A.T.",
+   "ÄLÄ PUHU PASKAA Ä.P.P.",
+   "Tell Me, Tell Me...Baby",
+   "Sən gəlməz oldun",
+   "Tęskno Mi Tęskno",
+   "Hur Kan Jag Säga",
+   "Theme from Sparta F.C.",
+   "F****n' in the Bushes",
+   "F****n' Up The Disco",
+   "Allahaşkına / Sensiz İçime Sinmiyor",
+   "H.B. Is in Control",
+   "P.S. I Love You",
+   "Før vi går hjem",
+   "T.N.T. for the Brain",
+   "P.S. I Love U",
+   "From Denver to L.A.",
+   "Kogo Nasza Miłość Obchodzi",
+   "T.N.S.M.T.",
+   "No brand girls/START:DASH!!",
+   "Dāvāja Māriņa",
+   "Acısı Çıkıyor",
+   "Noël sans frontières",
+   "God’s S.T.A.R.",
+   "7-me niebo nienawiści",
+   "D.A.Q.C.M./1000 fan",
+   "CONSTANT Pt.1 Pt.2",
+   "Noël de la rue",
+   "Notorious B.I.G. Drop",
+   "Comme un cœur froid",
+   "God Bless the U.S.A.",
+   "C.o.s.m.o.s",
+   "Da grande sarai fr**io",
+   "G.O.D. Pt. III",
+   "T.N.T. / I'm a Rocker",
+   "Noël, que du bonheur",
+   "Kırık Kalpler Durağında",
+   "Continuous Mix By Tiësto",
+   "Kom hjem, kjære far",
+   "Kävi Miten Kävi",
+   "A Solidão Me Deixou",
+   "A Sorte da Refeição",
+   "Kansanlaulu Op.90 No. 1",
+   "Kahãn gayelavã Shyãm saloné",
+   "G.I.N.A.S.F.S.",
+   "Kara Bulutları Kaldır Aradan",
+   "Ça me fait rêver",
+   "Girl`s Day Party 3",
+   "Cây đàn sinh viên",
+   "Kaybolan Yıllar / Neye Yarar",
+   "S.O.L.O.N.E.N.",
+   "U.N.I.T.Y.",
+   "H.A.T.E.U.",
+   "P.L.U.C.K.",
+   "Nim Słońce Wstanie",
+   "So~Yu~Toko Aru Yo Ne?",
+   "Niin turhaa kirjoittaa",
+   "Some L.A. N****z",
+   "Shōri no Big Wave!",
+   "Sobe, sobe, balão sobe",
+   "W.L.S.T.D.",
+   "Amusement Parks U.S.A.",
+   "Fagurt Er Í Fjörðum",
+   "S.O.W. Sense of Wonder",
+   "Shōnen no Hitomi ni...",
+   "Soul City / E.V.A.",
+   "Sofðu Unga Ástin Mín",
+   "The Year Of Rock´n´Roll",
+   "Sou Musa do Verão",
+   "N.Y. State of Mind",
+   "Nyt Ei Leikitä..Nyt Tapetaan",
+   "Oboetete ii yo/DuDiDuWa*lalala",
+   "Una su 1.000.000",
+   "N.I.G.G.A.",
+   "Haydi Şansım / Gel Bana",
+   "Haykıracak Nefesim Kalmasa Bile",
+   "Amor Que Não Sai",
+   "Amar não É Pecado",
+   "A.D.I.D.A.S.",
+   "Jūnigatsu no Love Song",
+   "Mon rêve de toujours",
+   "One Up!!!/Ichigo Gyūnyū",
+   "Mon cœur résiste encore",
+   "Phù Đổng Thiên Vương",
+   "365 Nichi no Kamihikōki",
+   "Les épines du cœur",
+   "Wednesday Morning, 3 A.M.",
+   "Sunnuntai-iltana klo 21.00",
+   "Mon plus beau Noël",
+   "S.V.E.R. Shadow War",
+   "S.V.E.R. Global Conflict",
+   "Les enfants de Noël",
+   "Onnea matkaan, kaikkea hyvää",
+   "Le cœur trop tendre",
+   "Les amants de cœur",
+   "Mon cœur qui bat",
+   "Weiße Rosen aus Athen",
+   "Juletræet Med Sin Pynt",
+   "F.U.C.K. Rap",
+   "Fuck the U.S.A.",
+   "F**kin' Up The Disco",
+   "Le cœur qui jazze",
+   "Le Cœur en deux",
+   "Adını Bilen Yazsın",
+   "Lil' L.O.V.E.",
+   "T.W.L/Yellow Pansy Street",
+   "Linda Q:s Boat Bonanza",
+   "Tvoj dječak je tužan",
+   "Tää on vain sitä",
+   "L.I.F.E.G.O.E.S.O.N.",
+   "O.y. sanoi hän p.a.",
+   "D.I.S.C.O.",
+   "Tararan/Puffy no Tōrmen",
+   "IC:llä Karjalaan -London Lady",
+   "Black Market Blues e.p.",
+   "Täytyy Elää Miten Räppää",
+   "Vi maler byen rød",
+   "Viðrar vel til loftárása",
+   "Tatlı Çingenem / Adana Barajında",
+   "B.L.U.R.E.M.I",
+   "Wir Schließen Uns Ein",
+   "D.I.S.C.O Part 2",
+   "Tavas mājas manā azotē",
+   "Högt över havet",
+   "Elämän ja kuoleman tanssi",
+   "Bunun Adı Ayrılık",
+   "Elin Diline Sakız Ederim",
+   "El-Gīl es-Ṣāʿed",
+   "Honey Don't Leave L.A.",
+   "Back in the U.S.S.R.",
+   "M.A.A.D City",
+   "S.A.G.A.P.O.",
+   "Salına Salına Sinsice",
+   "Still...You Turn Me On",
+   "Back in the U.S.A.",
+   "The Story of O.J.",
+   "Back in the U.K.",
+   "Madeleine qu'avait du cœur",
+   "Mashed Potatoes U.S.A.",
+   "Stranger Here...Than Over There",
+   "Zawa...Zawa...Za..Zawa......Zawa",
+   "Ballada o kobiecie żołnierza",
+   "Zankyōsanka/Asa ga Kuru",
+   "In auto alle 6:00",
+   "Back in N.Y.C.",
+   "Zadnji voz za Čačak",
+   "Oldu Canım Ara Beni",
+   "Sanie cu zurgălăi",
+   "Manoir de mes rêves",
+   "Satılık Kalpler Şehri",
+   "Mazā bilžu rāmītī",
+   "Starp divām saulēm",
+   "Samhāra 〜Sei naru Chikara〜",
+   "L.O.V.E. Blue",
+   "L.O.V.E Machine",
+   "Pogledaj dom svoj, anđele",
+   "Mua älä hylkää",
+   "99 Miles from L.A.",
+   "Yūhi o Miteiru ka?",
+   "L.o.v.e U",
+   "Music S.T.A.R.T!!",
+   "Muškarac koji mrzi žene",
+   "Kevät kai syömmen sai",
+   "Kenpä Tahtois Olla M****u",
+   "G.F.G.,Pt.1",
+   "Egomama／Love Distance Long Affair",
+   "Doors: Yūki no Kiseki",
+   "Donne-moi ton cœur",
+   "P.O.H.U.I.",
+   "Yume Narishi Kūchū Teien",
+   "Yumemiru Shōjō Ja Irarenai",
+   "Aïe, aïe, anaïs",
+   "En Tunne Mitään",
+   "Kiedy Będziesz Duży",
+   "Je haïs les dimanches",
+   "Kimi+Nazo+Watashi de Jump!",
+   "Kitare! Akatsuki no Dōshi",
+   "Ain´t Love a Blast",
+   "Kylän tiellä Op.32 No.4",
+   "JENNIE on F.T.S.",
+   "Attōteki LØVE / Pink Temperature",
+   "En drøm er alt",
+   "Je Crois Mon cœur",
+   "En kväll i juni",
+   "p.u.s.s.-e",
+   "Party in the U.S.A.",
+   "Paris au mois d'août",
+   "Päivän päätteeks",
+   "Päivä Joka Meidät Pilaa",
+   "Naura Nyt, Itke Myöhemmin",
+   "P.A.S.K.A",
+   "Rock 'n' Roll N****r",
+   "P.A.S.S.I.O.N.",
+   "Aşkın Ateşi",
+   "Rock 'n' Roll Kenchōshozaichi",
+   "As Rosas não Falam",
+   "G.H.E.T.T.O.U.T.",
+   "Päivät kuin pumpulii",
+   "Aşk Bu Değil Mi",
+   "Namida ga Tomaranai Hōkago",
+   "R.O.C.K. in the U.S.A.",
+   "Romanssi f-molli Op.5",
+   "Pälvä lämpölnen",
+   "Ihan vaan käymään",
+   "Uzun İnce Bir Yoldayım",
+   "Rock a Nova e.p.",
+   "Rollin' in My 5.0",
+   "Näin vähän tunnetaan",
+   "Não Perco Meu Tempo",
+   "Pan(Live in Kitee 2023",
+   "Aşk Ölmez, Biz Ölürüz",
+   "Nante Suteki na Doyōbi",
+   "Não Dá pra Resistir",
+   "Aşk Kaç Beden Giyer?",
+   "Aşklarım Büyük Benden",
+   "Kuka Hitto Sen Päättää",
+   "Sevdanın Son Vuruşu",
+   "Kuvia Mun Kännykässä",
+   "Me and My B*tch",
+   "Zemrën e lamë peng",
+   "Chuck E.'s In Love",
+   "R.I.P. 2 My Youth",
+   "I★my★me★mine/EZ DO DANCE",
+   "S.E.O.U.L.",
+   "Sen o przyszłości",
+   "Åbne Trætte Øjne",
+   "Ce n'était qu'un rêve",
+   "Dłoń Zanurzasz We Śnie",
+   "Sevdiğim Adam / Boşvermişim Dünyaya",
+   "Mesdâmes, oh ! mesdâmes",
+   "Dur dur d'être bébé!",
+   "I Still Love H.E.R.",
+   "Oh!_What_a_Pal_Was_Mary",
+   "R.I.P./Merry Christmas",
+   "Zeigt Her Eure Füße",
+   "Ce-ți cântă dragostea",
+   "Çeşme / Muhtaç Etme Beni",
+   "Çeşme / Ne Bilirdim Ki",
+   "Du Skal Være Tro",
+   "I Natt Jag Drømde",
+   "Kusura Bakma / Yaşanmamış Yıllar",
+   "Mesajımı Almıştır O",
+   "Ljubov' v každom mgnovenii",
+   "Anarchy in the U.K.",
+   "Miesstrippari Y.M.C.A.",
+   "A.N.G.E.L",
+   "My Love Is Like...Wo",
+   "Voiko käärmeelle tulla hikka?",
+   "Red Death at 6:14",
+   "miss you/\"O\"-Sei.Han.Gō",
+   "World Quest/Pokopon Pekōrya",
+   "P.K.'s Super Market",
+   "U.O.E.N.O.",
+   "Mi zaplakalo seloto Vataša",
+   "Otra Noche en L.A.",
+   "The Anniversary Waltz, Pt.1",
+   "Você Partiu Meu Coração",
+   "Re:RISE -e.p.- 2",
+   "...Äänitys herää...Onnellinen hetki elämässä",
+   "R.E.S.P.E.C.T.",
+   "Min første kjærlighet",
+   "Mixed Up S.O.B.",
+   "Hyvää Ja Kaunista 2.0.",
+   "Hyadain no Jōjō Yūjō",
+   "Apolokia Finale Xxvii A.s",
+   "I'm Not an a*****e",
+   "D.G.I.F.U.",
+   "J'appuie sur la gâchette",
+   "Jagodinsko momče / Zabranjeni rock",
+   "Born in the U.S.A.",
+   "What Goes Around...Comes Around",
+   "Heilani kotiin Op.148 No.5",
+   "Henry's...Mountain Range or Thereabouts",
+   "Nešto što kje ostane",
+   "9.5.-N.A.S.T.Y.",
+   "10.000 Nights of Thunder",
+   "HEM SEVERSİÑ, HEM SEVMEZSİÑ",
+   "Tænker altid på dig",
+   "N.P.V.E.M.",
+   "Hep Birlikte Milli Takım",
+   "100.000.000 X 100.000.000",
+   "He Tekevät Elämästä Helmen",
+   "Boşa Ağlayan Kiz",
+   "Netter i Romania / Nopți",
+   "Nesrećnice nije te sramota",
+   "IT´S a GOOD DAY",
+   "The 3:10 to Yuma",
+   "Bossa Nova U.S.A.",
+   "Nemo(Live in Kitee 2023",
+   "N.E.V.E.R.L.A.N.D.",
+   "Tu izvēlējies palikt",
+   "Heart of Glass / 11:59",
+   "Heyamola / İstanbul Boğazı",
+   "Tørk bort dine tårer",
+   "Tiến Quân Ca",
+   "Tylko Tak Mogło Być",
+   "V.A.L.V.O.M.O. Ska",
+   "La Leçon De Charleston",
+   "La meg være ung",
+   "La minute de sîlence",
+   "Väkivalta ja päihdeongelma",
+   "Lainaan enkä palauta, Pt.2",
+   "La débâcle des sentiments",
+   "Laissez passer les rêves",
+   "La fête a loulou",
+   "La colombe de Noël",
+   "Pitäis Päästä Telkkariin / V***u",
+   "La musique des étoîles",
+   "Isi haisee rokkenrollilta feat.Francine",
+   "İstanbul Ağlıyor",
+   "Vague à l'âme sœur",
+   "Van!shment Th!s World",
+   "Iść w stronę słońca",
+   "A.G.N.E.Z",
+   "Şuşanın dağları başı dumanlı",
+   "Quand je te rêve",
+   "Suki yo, Junjō Hankōki",
+   "Shūketsu no Sono e",
+   "A*G*A*P*I",
+   "Ääretön kauneus",
+   "Ur So F**king Cool",
+   "Oman elämänsa V.I.P.",
+   "Quizàs, Quizàs, Quizàs",
+   "Que mon cœur lâche",
+   "Your Seed/Bōken Rider",
+   "Quand je te rêverrai",
+   "Quand S'Arrêtent Les Violons",
+   "Quand le bâtiment va",
+   "Det Finns en Værld",
+   "Arkadaş Şarkısını Duyunca",
+   "Q.U.E.E.N.",
+   "Surfin' U.S.A. / Shut Down",
+   "Shūketsu no Hate ni",
+   "Šuška Se, Šuška",
+   "Silêncio e tanta gente",
+   "Greatest the Hits 2011–2011",
+   "Jožin z bažin",
+   "Ivan Meets G.I. Joe",
+   "Big Bang Is V.I.P",
+   "66.6 S of Foreplay",
+   "S'il vous plaît, mademoiselle",
+   "Bir Köşede Yalnız",
+   "Grave-moi le cœur",
+   "Jōnetsu no Daishō/Escape",
+   "O Tempo não Pára",
+   "Si ja til kjærlighet",
+   "Toki o Kakeru Shōjo",
+   "R.A.M.O.N.E.S.",
+   "R***ä mun leipääni syö",
+   "Ragazza di periferia 2.0",
+   "Rääsykitara Ja Komee Nainen",
+   "Aux armes et cætera",
+   "Au cœur de moi",
+   "To, co może przyjść"
+  ],
+  "r8-biisi-hyva-paha": [
+   "Paras Haihtua Vaan",
+   "Parempi Unohtaa",
+   "Parempaa Aikaa",
+   "Parempaan päin",
+   "Paras virhe",
+   "Paras osa",
+   "Anitan parempi polkka",
+   "Parempi niin",
+   "Parempia päiviä",
+   "Paras perse (of the universe)",
+   "Petri On Paras",
+   "Paras Päivä (Perfect Day)",
+   "Parempi yksin",
+   "Parempaa",
+   "Parempi kuin kukaan muu",
+   "Paras mulle",
+   "Paras ystävä",
+   "Paras",
+   "Parempaan maailmaan",
+   "Parempi näin",
+   "Parempaa elämää",
+   "Parempii aikoja",
+   "Elämämme Paras Aika",
+   "Paras rautalankayhtye",
+   "Paras kylvää lempeä",
+   "Paras Tyttö",
+   "Paras - Beautiful Lover",
+   "Parempaa Kangasta",
+   "Parempaa annettavaa",
+   "(Meitä odottaa) Parempi maailma",
+   "Paras Kaverini",
+   "Paras kukko",
+   "Parempi On Antaa Kuin Ottaa",
+   "Parempaa kuin mikään",
+   "Paras on unohtaa",
+   "Paras päätyä sovintoon - The Highway Song",
+   "Parempi surra yksi yö",
+   "Paras aika vuodesta",
+   "Pohjola On Parempi",
+   "En Halua Parempaa",
+   "Wiklundin parempi jatsi",
+   "Ihmisen Paras Ystävä",
+   "Olen valmis aikoihin parempiin (Ready for the Times to Get Better)",
+   "Parempi on, jos kätes",
+   "On Paras Tunteet Piilottaa",
+   "Paras biisi koskaan",
+   "Paras vuosi",
+   "Parempi lentää parvessa",
+   "Parempi myöhään",
+   "Paras lääke",
+   "Onks Mitään Parempaa",
+   "Naisen Paras Ystävä",
+   "Gilly Gilly Ossenfeffer Katzenellen Bogen paras on (Neito ja prinssi)",
+   "Rakas, olet kaikista paras",
+   "En pysty parempaan",
+   "Vannomatta paras",
+   "Ehdota Jotain Parempaa",
+   "Oot paras ystäväin",
+   "Jotain Parempaa",
+   "Uudempi ja paras",
+   "Vuoden paras päivä",
+   "On vanhemmassa vara parempi",
+   "Menestys on paras tapa kostaa",
+   "Maailman paras levy",
+   "Kehumatta paras",
+   "Maailman paras levy - Who put the bomp",
+   "Maailman Paras Näyttelijä",
+   "Kaikkien Aikojen Paras",
+   "Kumpi Ompi Parempi",
+   "Ei Kaveria Parempaa",
+   "Maailman Paras",
+   "Maailman Paras Maailma",
+   "Maailman Paras Maa",
+   "Kaikki Kääntyy Parempaan",
+   "Suunta Parempaan",
+   "Konstan parempi valssi",
+   "Kantreista Paras",
+   "Mervin ja Matin parempi rakkauslaulu",
+   "Sä olet paras",
+   "Suo Jeesus, Paras Opettaja",
+   "Kohti parempaa",
+   "Keskiarvoo parempi",
+   "Uus ja parempi",
+   "Usko parempaan huomiseen"
+  ],
+  "r8-biisi-aina": [
+   "Ikurin Mimmi",
+   "Ora Tokyo Sa Ikuda",
+   "Akatsuki/Ikuoku no Chandelier",
+   "Ikurilainen Uimapatjan Tervauslaulu",
+   "Ikuchi",
+   "Ikuze! Kaitō Shōjo",
+   "Ikutsu no koro ni modoritai no ka?",
+   "Ikuzo! Godam (Gowapper 5 Godam)",
+   "Ennen Vanhaan Ikurissa",
+   "Ikujinashi Masquerade",
+   "Genshoku Gal Hade ni Ikube!",
+   "Ikuzze Kaitou Shoujo",
+   "Ikusi mendizaleak",
+   "Ikusen no Meikyū de Ikusen no Nazo o Toite"
+  ],
+  "r8-biisi-helvetti": [
+   "Maybe He'll Know",
+   "Maybe He'll Know",
+   "He'll Have to Go",
+   "He'll Have to Stay",
+   "Hän poistukoon, hän tänne jää (He'll Have To Go)",
+   "He'll Be Back"
+  ],
+  "r8-biisi-laulu-song": [
+   "Sanctus (Sanities)",
+   "Pride (In the Name of Love)",
+   "Ode to Joy"
+  ],
+  "r8-biisi-vesi": [
+   "Hurricane (Don't Come Knocking)"
+  ],
+  "r8-biisi-nainen-mies": [
+   "Yksinäinen harmonikka",
+   "Yksinäinen Pitkä Tie",
+   "Olen Yksinäinen",
+   "Yksinäinen Morsian",
+   "Rikas Rakas Ja Yksinäinen",
+   "Yksinäinen milleniaali",
+   "Kuinka voit väittää (Että yksinäinen oot)",
+   "Yksinäinen",
+   "Yksinäinen saarnipuu",
+   "Et si je m'en vais avant toi",
+   "Yksinäinen pihlaja",
+   "Yksinäinen Ratsastaja",
+   "Yksinäinen kulkija",
+   "Yksinäinen Ilta",
+   "Yksinäinen lintu",
+   "Yksinäinen ahven",
+   "Yksinäinen Kaupunki -Lonesome Town",
+   "En Yksinäinen Ollut Silloin",
+   "Niin Yksinäinen",
+   "Yksinäinen ilta - Lonely Lady",
+   "Yksinäinen kaupunki",
+   "Yksinäinen joulu",
+   "Yksinäinen ruusu",
+   "Yksinäinen cowboy",
+   "Yksinäinen Motelli",
+   "Yksinäinen tähti - the Love of Gypsy",
+   "Yksinäinen Kylä",
+   "En Ole Yksinäinen",
+   "Yksinäinen Aalto",
+   "Yksinäinen Susi",
+   "Olen yksinäinen - I'm The Lonely One",
+   "Tonttu Yksinäinen",
+   "Yksinäinen Aisakello (Odnozvutshno Gremit Kolokoltshik)",
+   "Yksin, mutten yksinäinen",
+   "Yksinäinen perjantai-ilta",
+   "En osaa olla yksinäinen",
+   "Yksinäinen vanhus",
+   "Yksinäinen Jäbä",
+   "Yksinäinen purje",
+   "Yön Yksinäinen",
+   "Suzie yksinäinen",
+   "Yö yksinäinen",
+   "Sydän On Yksinäinen Saalistaja",
+   "Ei yksinäinen unta saa",
+   "On Hän Niin Yksinäinen",
+   "Je suis venu te dire que je m'en vais",
+   "Je m'en vais",
+   "Miten Yksinäinen",
+   "Kotka, suuri yksinäinen",
+   "Joulun yksinäinen",
+   "Je M'en Vais Si Tu Veux",
+   "Oon niin yksinäinen"
+  ],
+  "r8-biisi-toisto": [
+   "Sitä tai tätä",
+   "Niin turhaa kirjoittaa",
+   "Mikä meno täällä on päällä"
+  ],
+  "s8-biisi-mitta": [
+   "Two Weeks",
+   "Sekunnit",
+   "One Week",
+   "Ten Seconds To Love",
+   "Seconds",
+   "I Could Break Your Heart Any Day of the Week",
+   "Seconds Before The Sunrise",
+   "Every Day of the Week",
+   "Kolmen Viikon Taivas",
+   "Sekunda Sami",
+   "Seven Days and One Week",
+   "Viikko Sitten",
+   "30 Seconds Over Tokyo",
+   "Muu on selvää sekundaa",
+   "Week End",
+   "Sekunti sun elämästä",
+   "Leb die Sekunde",
+   "Saturday Night (Is the Loneliest Night of the Week)",
+   "Astral Weeks",
+   "Seven Days a Week",
+   "Saturday Is the Lonliest Night of the Week",
+   "Seventeen Seconds",
+   "Viikon reissu",
+   "Viikon Vaivane",
+   "Viikon viimeinen keikka",
+   "Week Without You",
+   "4 sekunder",
+   "Half A Week Before The Winter",
+   "5 viikkoa",
+   "Viikon Verran Sankareina (It Never Rains In Southern California)",
+   "Viikon Tytöt",
+   "Jerry Springer (Parody of \"One Week\" By BareNaked Ladies)",
+   "A Week Ago",
+   "Sekunnista kii",
+   "10 Seconds",
+   "2 Weeks OST, Pt. 3",
+   "2 Weeks, Pt. 1",
+   "21 Seconds",
+   "7 Weeks",
+   "Viikko radalla",
+   "Ten Seconds Before Sunrise",
+   "Every Week's Got a Friday",
+   "In a Week or Two",
+   "Freak of the Week",
+   "One Week Alone",
+   "Viikon perehtymisjakso",
+   "Week",
+   "Viikko pieleen",
+   "Solid Rock / Four Weeks Gone",
+   "Star for a Week",
+   "Days of the Week",
+   "Week end in città",
+   "Wednesday Week",
+   "It's Good News Week",
+   "Zärtliche Sekunden (Don't Forget To Catch Me)",
+   "When Seconds Count",
+   "In a Week",
+   "A Week-End in Havana",
+   "Sekundenglück",
+   "Elän Joka Sekunnin",
+   "Bad Day All Week"
+  ],
+  "s8-biisi-menna": [
+   "Nice to Meet Ya",
+   "Nice to Meet You",
+   "Until We Meet Again",
+   "What If I Meet You",
+   "Kunhan Meet",
+   "Where The Mountains Meet",
+   "Ennen Kuin Meet",
+   "Glad To Meet You",
+   "I'll Meet You at Midnight",
+   "Fire Meet Gasoline",
+   "We'll Meet Again",
+   "If We Ever Meet Again",
+   "Heart Meet Break",
+   "Dying To Meet You",
+   "Swap Meet",
+   "Hope We Meet Again",
+   "I'll Meet You There",
+   "If You Meet Buddha On the Road, Kill Him!",
+   "You Can Finally Meet My Mom",
+   "Sinatra On We'll Meet Again",
+   "Viimeinen ilta - We'll Meet Again",
+   "How Can I Meet Her?",
+   "If We Never Meet Again",
+   "We Will Meet Once Again",
+   "We Will Meet Again",
+   "Meet Me Halfway",
+   "Meet Virginia",
+   "Meet Me on the Equinox",
+   "Meet Your Maker",
+   "Meet Me in the Morning",
+   "Boys Meet U",
+   "Meet Me in the Bathroom",
+   "Meet Me at Our Spot",
+   "Strangers When We Meet",
+   "Meet Her at the Love Parade",
+   "Boys Meet U (Shinee song)",
+   "Meet Me in the Hallway",
+   "Meet Me On the Roof",
+   "Me kaksi matkalla Tukholmaan - Meet Me In Stockholm",
+   "Meet Me Half Way",
+   "Meet Ya",
+   "On Sama Kuinka Kauas Meet",
+   "Meet Me In Purgatory",
+   "Meet Mr. Blue",
+   "Meet You There",
+   "Meet Me at the Corner",
+   "Meet Again",
+   "Meet on the Ledge",
+   "Meet Your Fate",
+   "Meet El Presidente",
+   "Meet Me on the Dark Side",
+   "(Meet) The Flintstones",
+   "Meet Me in St. Louis, Louis",
+   "Meet Me in the City",
+   "Meet Me at the River",
+   "So You Wanted to Meet the Wizard",
+   "Meet the Monster",
+   "Someday We'll Meet Again Sweetheart",
+   "Meet Me in My Dreams Tonight",
+   "Meet My Maker",
+   "Don't Meet Your Heroes",
+   "Meet Your Master",
+   "meet the grahams",
+   "Stitch Me Back/Meet Me at Eight",
+   "Meet Her",
+   "A Very Good Year for Girls / Meet Me Where We Used to Meet",
+   "Meet Martin Riggs",
+   "Meet the Enemy",
+   "Meet Mister Callaghan",
+   "Meet Me Outside",
+   "Jos ovesta meet",
+   "Til We Meet Again",
+   "A Horse with No Name /  Everyone I Meet Is From California / Sandman",
+   "A Horse with No Name / Everyone I Meet Is From California",
+   "Meet",
+   "Meet Me Inside",
+   "Meet You At the Clock"
+  ],
+  "s8-biisi-radio": [
+   "Analogue (All I Want)",
+   "Scoundrel Days",
+   "Summer Moved On",
+   "The Killing Moon"
+  ],
+  "s8-biisi-puhua": [
+   "Laura (sua kauheesti kaipaan)",
+   "Tu No Me Comprendes (You Don't Understand Me)",
+   "Puhelu"
+  ],
+  "s8-biisi-ei": [
+   "Maradona (En Español)",
+   "Hagane No Tamashii",
+   "En ledig dag",
+   "1000 Mankai no Kiss",
+   "100 Kai no Kiss",
+   "Junai No Crescendo",
+   "Danzai no Hana: Guilty Sky",
+   "Haru no Arashi",
+   "Party Time / Watashi no Tamago",
+   "Tokai no Hitorigurashi / Aitte Motto Zanshin",
+   "Hana no Image",
+   "Hana no Na",
+   "Hana no Nioi",
+   "Hana no Tō",
+   "Haru no Hi",
+   "En Vie",
+   "Anata no Koibito ni Naritai no Desu",
+   "Splash Gold (Natsu no Kiseki)/Prism of Eyes",
+   "Hajimari wa Kimi no Sora",
+   "Hana no Furu Gogo",
+   "Hana no Iro",
+   "Teka Happy no Happy! / Watashi no Lamentazione",
+   "Hatsukoi no Oto",
+   "Be Happy Koi no Yajirobee",
+   "Touch / Yume no Tsuzuki",
+   "Together / Kimi no Soba de 〜Hikari no Theme〜",
+   "No ni Saku Hana no Yō ni",
+   "Hagane no Ishi",
+   "10 Tsuki no Christmas",
+   "Hatsukoi no Bōrei / Konya wa Hearty Party",
+   "End=Start/Shūten (Kimi no Ude no Naka)",
+   "Real na Yume no Jōken",
+   "Junior Rider Tai No Uta",
+   "Glory Colors: Kaze no Tobira",
+   "Ashita no Kioku/Crazy Moon: Kimi wa Muteki",
+   "Go Girl ~Koi no Victory~",
+   "Kimi no Shiranai Monogatari",
+   "Kimi no Gin no Niwa",
+   "Kiss wa Motsushikanai no Deshōka?",
+   "Golden Chinatown / Sayonara Usotsuki no Watashi",
+   "Truth/Kaze no Mukō e",
+   "Kimi no Machi Made",
+   "Kimi no Tame ni Boku ga Iru",
+   "Kimi no Na wa Kibō",
+   "Kimi no Heart wa Marine Blue",
+   "Ashita no Prism",
+   "Kimi no Tame ni Dekiru Koto",
+   "Kimi no Uta",
+   "Kimi no Te",
+   "Kimi to Koi no Mama de Owarenai Itsumo Yume no Mama ja Irarenai",
+   "Kimi no Shinwa ~ Aquarion Dai 2 Shou",
+   "Kitakaze no Carol",
+   "22-sai no Watashi",
+   "Ashita no Sora",
+   "Kimi no Uchi ni Tsuku made Zutto Hashitte Yuku",
+   "Kimi no Naka de Odoritai",
+   "Side SunRise: Sora no Uta",
+   "Kimi no Kokoro wa Kagayaiteru kai?",
+   "Kimi no Me ni wa Utsuranai",
+   "Akatsuki no Kuruma",
+   "Ame to Yume no Ato ni",
+   "19-sai no Uta",
+   "Kimi no Soba ni Iru yo",
+   "Amenochihare no Sora no Iro",
+   "Ashita no Tame ni",
+   "Ashita wa Ashita no Kaze ga Fuku",
+   "Kimi no Matsu Sekai",
+   "Kimi no Suki na Uta",
+   "Kimi no Tonari",
+   "Kimi no Yell",
+   "Kitare! Akatsuki no Dōshi",
+   "Ashita no Tame ni Kiss wo (TeamK)",
+   "Egao no Kimi wa Taiyō sa / Kimi no Kawari wa Iyashinai / What is Love?",
+   "Yume no Ukiyo ni Saite Mi na",
+   "Yume no Uta/Futari de...",
+   "Shinku/Ai no Uta",
+   "Kimi no Doodle",
+   "Gomennasai no Kissing You",
+   "Kyoukai no Pendulum",
+   "Kimi No News",
+   "Chiisana Koi no Uta",
+   "Yume No Hajima-Ring Ring",
+   "Yūki wa Doko ni? Kimi no Mune ni!",
+   "Yume No Melody/Dreamland",
+   "Yume No Nagareboshi",
+   "Umaku Ienai / Ai no Tame Kyō Made Shinka Shite Kita Ningen, Ai no Tame Subete Taika Shita Ningen / Wasurete Ageru",
+   "Yah Yah Yah / Yume no Bannin",
+   "Yume no Chikara",
+   "Yume no Tobira",
+   "Yokaze no Shiwaza (TeamB)",
+   "Yume no Kawa",
+   "Yosougai no Story",
+   "Yume no Basho he",
+   "Yume no Kakera",
+   "Yume no Naka e",
+   "Yume no Tame ni",
+   "Yume no Tsuzuki",
+   "Kimi No Tameni Dekiru Koto",
+   "Kimi no Koe",
+   "Yume no Ukiyo ni Saitemina",
+   "Fångad av en stormvind",
+   "Tsuki No Katachi",
+   "Watashi no Mirai no Danna-sama / Ryūsei Boy",
+   "16 sai no Koi Nante",
+   "Tsuki no Uragawa",
+   "Arigatō (Sekai no Doko ni Ite mo)",
+   "Tsuki no Uta",
+   "Boku no Taiyō",
+   "Wagamama Ki no Mama Ai no Joke / Ai no Gundan",
+   "One Room Natsu no Koi Monogatari",
+   "Atashi no Machi, Ashita no Machi",
+   "Tsuki no Namida",
+   "Natsu no Yuu-utsu",
+   "Natsu no Free & Easy",
+   "25 Ji no Ai no Uta",
+   "Boku Igai no Dareka",
+   "Boku no Sensō",
+   "Deai no Tsuzuki",
+   "Boku no Mary",
+   "Natsu no Yoru wa Danger!",
+   "Tsuki no Kamen (Up Coming Girls)",
+   "Boku No Taiyoh",
+   "Dōshite Bokura niwa Yaruki ga Nai no ka",
+   "Departures: Anata ni Okuru Ai no Uta",
+   "Narihajimeta Koi no Bell",
+   "Natsu no Daisankakkei",
+   "Natsu no Maboroshi",
+   "One Summer Night: Manatsu no Kesshin / Natshuiro no Palette",
+   "Wake You Up/Ame no Hi ni wa Ame no Naka o Kaze no Hi ni wa Kaze no Naka o/Marvelous",
+   "Watashi ga Motenai no wa do Kangaetemo Omaera ga Warui! / Tears BREAKER",
+   "Ballad (Namonaki Koi no Uta)",
+   "Boku no koto",
+   "Natsu no Tomodachi",
+   "Natsu no Tropical Musume.",
+   "Boku No Taiyou",
+   "Boku no Hanbun",
+   "Boku no Oto",
+   "Boku no Tegami",
+   "Boku No Uchiage Hanabi",
+   "Deai no Hi, Wakare no Hi (Genso & Jikiso)",
+   "Nando mo Yume no Naka de Kurikaesu Love Song/Afureru Omoi",
+   "Natsu no Hi",
+   "Tsuki No Katachi (Team A Ver.)",
+   "Watashi no Aoi Tori",
+   "Watashi no Kare wa Hidarikiki",
+   "Watashi no Miryoku / Love² Paradise",
+   "Watashi no Yō ni",
+   "Sakura No Hanabira Tachi",
+   "Ai no Sono ~Touch My Heart!~",
+   "Ai wa Itsumo Kimi no Naka ni / Futsū, Idol 10nen Yatterannai Desho!?",
+   "Sakura No Rei",
+   "Sakura no Ki ni Narō",
+   "Sakura no Hanabiratachi",
+   "Sakura no Shiori",
+   "Ai no Tane",
+   "Ai no Uta",
+   "Manatsu no Kōsen",
+   "Ai no Bakudan",
+   "Ai no Hi Mittsu Orange",
+   "Ai no Uta: Magenta Rain",
+   "Ai no mama ni Wagamama ni Boku wa Kimi dake o Kizutsukenai",
+   "Ai no Beat",
+   "Ai no Dangan",
+   "Ai no Kakera",
+   "Ai no Katachi",
+   "Manatsu no Tooriame",
+   "Saikai no Chi to Bara",
+   "Ai no Tame ni.",
+   "Manatsu no Sounds Good!",
+   "Sakura no Hanabiratachi 2008",
+   "Shanghai no Kaze",
+   "Ai no Bakayarō",
+   "Ai no Imi o Oshiete!",
+   "Ai no Shirushi",
+   "Kurenai no Kisetsu",
+   "Manatsu no Tremolo",
+   "Sawayakana Kimi no Kimochi",
+   "Ai no Ai no Hoshi",
+   "Ai no Chikara",
+   "Ai no Chikyūsai",
+   "Ai no Kedamono / Dousousei",
+   "Ai no Kisetsu",
+   "Ai no Kotoba",
+   "Ai no Kotodama 〜Spiritual Message〜",
+   "Ai no Melody/Chōwa Oto",
+   "Ai no Uta Dakara",
+   "Kudaranai no Naka ni",
+   "Manatsu no Kajitsu",
+   "Manatsu no Magic",
+   "Mayutsuki no Hitsugi",
+   "Sakura no Ame, Itsuka",
+   "Ikutsu no koro ni modoritai no ka?",
+   "Ai no moufu",
+   "Gate (Sore wa Akatsuki no You ni)",
+   "Ai no Sonzai",
+   "Sakura no Ki ni Narou",
+   "Ai no Tower of Love",
+   "Ai no Uta (Words of Love)",
+   "Sakura No Hanabiratachi (Team A Ver.)",
+   "Ai no mama ni Wagamama ni Boku wa Kimi dake wo Kizutsukenai",
+   "Fyra Bugg och en Coca Cola",
+   "Peaches en Regalia",
+   "Higurashi No Koi",
+   "Vie en Rose",
+   "Wie Weit/How Far/En Vie",
+   "Hyakuman-kai no \"I Love You\"",
+   "Higurashi no Naku Koro ni",
+   "Love Fighter: Koi no Battle",
+   "HEAVENS DIVIDE/Koi no Yokushiryoku",
+   "12-tsuki no Ame",
+   "Crazy Crazy / Sakura no Mori",
+   "La Vi en Rose",
+   "For You ~Kimi no Tame ni Dekiru Koto~",
+   "Nemurenu Yoru wa Kimi no Sei",
+   "Som En Sparv",
+   "Koi no Dance Site",
+   "Koi no Bakansu",
+   "Koi no Mega Lover",
+   "Osaka Koi no Uta",
+   "Kaze no La La La",
+   "Koi no Jubaku",
+   "Kagayaku Sora no Shijima ni wa",
+   "Koi no Tsubomi",
+   "Minna Sora no Shita",
+   "Meguru Koi no Kisetsu",
+   "Mirai no Kakera",
+   "Mirai no Museum",
+   "Aozora no Shita, Kimi no Tonari",
+   "Koi no Dial 6700",
+   "Kazari Janai no yo Namida wa",
+   "Kon'ya Tsuki no Mieru Oka ni",
+   "See-Saw Game ~Yūkan na Koi no Uta~",
+   "Minna Yume no Naka",
+   "Kaze no Yō ni",
+   "Koi no Cute Beat / Mister U.S.A.",
+   "Koi no Fuga",
+   "Koi no Kisetsu",
+   "Koi no Vacance",
+   "Kore ga Watashi no Ikiru Michi",
+   "Koi no Telephone Goal",
+   "Sekai no hito e",
+   "Kagayaku Tsuki no Yō ni",
+   "Kaze no Magical",
+   "Kaze no Uwasa",
+   "Eien no Tameni Kimi no Tameni (Kamen Rider Black RX)",
+   "Koi no ABO",
+   "Koi no Nukegara",
+   "Minihams no Ai no Uta",
+   "Mirai no Bokura wa Shitteru yo",
+   "Motto Chikaku de Kimi no Yokogao Mitetai",
+   "Sekai wa Kitto Mirai no Naka",
+   "Sora no Uta ~Higher and Higher~/Hisōbi",
+   "Kanojo to Watashi no Jijō",
+   "Kaze no Gotoku",
+   "Kaze no Nai Umi de Dakishimete",
+   "Kaze no Naka de",
+   "Koi no Download",
+   "Koi no Hallelujah",
+   "Koi no Hana",
+   "Koi no Honō",
+   "Koi no Junction",
+   "Koi no Kemuri",
+   "Koi no Uta",
+   "Kotoshi Ichiban Kaze no Tsuyoi Gogo",
+   "Mirai no Theme / Uta no Kisha",
+   "Mirai wa Kaze no Yō ni",
+   "Sekai no Hon no Katasumi Kara",
+   "Soyokaze no Kuchizuke",
+   "Soyokaze no Shirabe",
+   "Sora no Shita de",
+   "Koi no America",
+   "Koi No Plan",
+   "Sora No Curtain",
+   "Sora no Curtain -ZZ ver.",
+   "Mirai No Tobira",
+   "I Believe You ~Ai no Hana~",
+   "Koi no Rock 'n' Roll Circus",
+   "Kore ga Boku no Yukai na Human Life",
+   "Eien No Tame Ni Kimi No Tame Ni",
+   "Mirai No Kajitsu",
+   "Mirai No Tobira (Team A Ver.)",
+   "Koi No Plan (Team A Ver.)",
+   "Sebangou (\"MomocloMania2019 - ROAD TO 2020 - Sijyosaidai no Prekaikaishiki\" DAY2)",
+   "Koi no Shihatsu Ressha",
+   "Mirai no Taiyou",
+   "Koi no arashi",
+   "Koi no Mahou wa Habibi no Bi!",
+   "Kaze no Bohyō",
+   "Sono Deai no Tame ni"
+  ]
+ },
+ "tagi_pois": {
+  "nimet2-biisit": {
+   "Musta aurinko nousee": [
+    "mina"
+   ],
+   "Musta Pekka": [
+    "mina"
+   ],
+   "Mie Oon Musta": [
+    "mina"
+   ],
+   "Musta ruusu": [
+    "mina"
+   ],
+   "Musta": [
+    "mina"
+   ],
+   "Musta Temppeli": [
+    "mina"
+   ],
+   "Musta Kissa": [
+    "mina"
+   ],
+   "Musta hevonen": [
+    "mina"
+   ],
+   "Musta joulu": [
+    "mina"
+   ],
+   "Musta Joutsenlaulu": [
+    "mina"
+   ],
+   "Musta Kappale": [
+    "mina"
+   ],
+   "Musta Aurinko": [
+    "mina"
+   ],
+   "Musta päivä": [
+    "mina"
+   ],
+   "Musta valo": [
+    "mina"
+   ],
+   "Musta Leski": [
+    "mina"
+   ],
+   "Luotolle On Uus Musta": [
+    "mina"
+   ],
+   "Musta Yö Ja Meri Ääretön": [
+    "mina"
+   ],
+   "Pieni musta kissa": [
+    "mina"
+   ],
+   "Musta neito Bogotan": [
+    "mina"
+   ],
+   "Vitutus on uus musta": [
+    "mina"
+   ],
+   "Murheen Musta Mieli": [
+    "mina"
+   ],
+   "Musta Lammas.": [
+    "mina"
+   ],
+   "Sikermä: Musta Rudolf / Rosvo-Roope / Aallokko kutsuu": [
+    "mina"
+   ],
+   "Se Musta Mies": [
+    "mina"
+   ],
+   "Vihan Musta Tanssi": [
+    "mina"
+   ],
+   "Musta laatikko": [
+    "mina"
+   ],
+   "Musta oras": [
+    "mina"
+   ],
+   "Musta kausi": [
+    "mina"
+   ],
+   "Musta, Metalli & Taivas": [
+    "mina"
+   ],
+   "Musta Vyö": [
+    "mina"
+   ],
+   "Musta Piste": [
+    "mina"
+   ],
+   "Musta Jaska": [
+    "mina"
+   ],
+   "Musta, Niljaisten Lehtien Kaupunki": [
+    "mina"
+   ],
+   "Musta Jalokivi": [
+    "mina"
+   ],
+   "Musta Planeetta": [
+    "mina"
+   ],
+   "Musta Mercedes —62": [
+    "mina"
+   ],
+   "Masuunimestarin Musta Maanantai": [
+    "mina"
+   ],
+   "Musta Veli": [
+    "mina"
+   ],
+   "Musta Joki": [
+    "mina"
+   ],
+   "Paha Musta Veri": [
+    "mina"
+   ],
+   "Musta Katras": [
+    "mina"
+   ],
+   "Musta Kuu": [
+    "mina"
+   ],
+   "Musta Satu": [
+    "mina"
+   ],
+   "Indiana / Musta leski": [
+    "mina"
+   ],
+   "Sä teit musta mut": [
+    "musta"
+   ],
+   "Motoristi (L'homme à la moto)": [
+    "musta"
+   ],
+   "Tuoksuvat Tuomien Valkoiset Kukkaset (Valkoakaasiat)": [
+    "musta"
+   ],
+   "Ya Soshla S Uma": [
+    "you"
+   ],
+   "Ya Bachir El Ons": [
+    "you"
+   ],
+   "Ya Laylet El-id Insitina": [
+    "you"
+   ],
+   "Ya no": [
+    "you"
+   ],
+   "Ya Tvoya Ne Pervaya": [
+    "you"
+   ],
+   "Ya Banat": [
+    "you"
+   ],
+   "Ya Hit": [
+    "you"
+   ],
+   "Ya Sabah El Kheir": [
+    "you"
+   ],
+   "Ya Tabtab Wa Dallaa": [
+    "you"
+   ],
+   "Ya Tú Me Conoces": [
+    "you"
+   ],
+   "Ya es hora": [
+    "you"
+   ],
+   "Yalla Ya Nasrallah": [
+    "you"
+   ],
+   "Ya Assia El Hay": [
+    "you"
+   ],
+   "Ya Fayetni Ouana Rouhi Ma Ak": [
+    "you"
+   ],
+   "Ya Tvoy Vrag": [
+    "you"
+   ],
+   "Ya Baghrit El Eid": [
+    "you"
+   ],
+   "Ya Bachir El On": [
+    "you"
+   ],
+   "Ya Fayetni": [
+    "you"
+   ],
+   "Pero Ya No": [
+    "you"
+   ],
+   "Lehy Ya Zaman Kana Hawaya": [
+    "you"
+   ],
+   "Fen Ya Layaly Al Hana": [
+    "you"
+   ],
+   "Helwa Ya Baladi": [
+    "you"
+   ],
+   "Helwa ya balady": [
+    "you"
+   ],
+   "Salma Ya Salama": [
+    "you"
+   ],
+   "Zachem Ya": [
+    "you"
+   ],
+   "Salma Ya Salama Sueno Flamenco": [
+    "you"
+   ],
+   "Ifrah Ya Qalbi": [
+    "you"
+   ],
+   "Ifrah Ya Albi": [
+    "you"
+   ],
+   "Mehtar Ya Nas": [
+    "you"
+   ],
+   "(Ethän Sano) Ei": [
+    "ala"
+   ],
+   "(äppäp) Älä ala": [
+    "ala"
+   ],
+   "Vaalit ala-Tölöviössä": [
+    "ala"
+   ],
+   "Sairas ala": [
+    "ala"
+   ],
+   "Haitarikilpailut ala-Tölöviössä": [
+    "ala"
+   ],
+   "Ala vetää vaan": [
+    "ala"
+   ],
+   "Ala vetää": [
+    "ala"
+   ],
+   "Ala Kiiruhda (Haste Not)": [
+    "ala"
+   ],
+   "Älä Mulle Ala": [
+    "ala"
+   ],
+   "Sally Goodin'": [
+    "onni"
+   ],
+   "Pretty Fly for a Rabbi": [
+    "valkoinen"
+   ],
+   "Ittajanaika/CloveR": [
+    "aika"
+   ],
+   "Moyo Wa Malaika": [
+    "aika"
+   ],
+   "Gynaika Einai": [
+    "aika"
+   ],
+   "Tum balalaika/Gemenskap": [
+    "aika"
+   ],
+   "Tumbalalaika": [
+    "aika"
+   ],
+   "Aqua Balalaika": [
+    "aika"
+   ],
+   "Balalaika": [
+    "aika"
+   ],
+   "Malaïka": [
+    "aika"
+   ],
+   "Eejanaika": [
+    "aika"
+   ],
+   "Muistan balalaikkaa - at the Balalaika": [
+    "aika"
+   ],
+   "My Angel (Malaika)": [
+    "aika"
+   ],
+   "Et moi dans mon coin": [
+    "tervehdys"
+   ],
+   "Et moi je reste là": [
+    "tervehdys"
+   ],
+   "Et moi, et moi, et moi": [
+    "tervehdys"
+   ],
+   "Etonnez-moi, Benoît": [
+    "tervehdys"
+   ],
+   "Chante moi": [
+    "tervehdys"
+   ],
+   "Ça plane pour moi": [
+    "tervehdys"
+   ],
+   "Monday, Tuesday... Laissez-moi danser": [
+    "tervehdys"
+   ],
+   "Casse-Moi": [
+    "tervehdys"
+   ],
+   "Chante avec moi": [
+    "tervehdys"
+   ],
+   "Karusellini (Mon manège a moi)": [
+    "tervehdys"
+   ],
+   "Mon mec à moi": [
+    "tervehdys"
+   ],
+   "Promets-moi": [
+    "tervehdys"
+   ],
+   "Prends garde à moi": [
+    "tervehdys"
+   ],
+   "Protège-Moi": [
+    "tervehdys"
+   ],
+   "Près de moi": [
+    "tervehdys"
+   ],
+   "La chanson d'une terrienne (Partout je suis chez moi)": [
+    "tervehdys"
+   ],
+   "La voix du bon Dieu / Autour de moi": [
+    "tervehdys"
+   ],
+   "Joue pas de rock'n'roll pour moi": [
+    "tervehdys"
+   ],
+   "Laissez-moi danser": [
+    "tervehdys"
+   ],
+   "La terre n'est pas mon chez moi": [
+    "tervehdys"
+   ],
+   "Joue pour moi Ianakis": [
+    "tervehdys"
+   ],
+   "Laisse-moi une chance": [
+    "tervehdys"
+   ],
+   "Pikku Lurjus (Mon mec à moi)": [
+    "tervehdys"
+   ],
+   "L'amour et moi": [
+    "tervehdys"
+   ],
+   "Laisse-moi t'aimer": [
+    "tervehdys"
+   ],
+   "Fais-moi mal Johnny": [
+    "tervehdys"
+   ],
+   "Fais-moi une place": [
+    "tervehdys"
+   ],
+   "Écoutez-moi": [
+    "tervehdys"
+   ],
+   "L'enfer et moi": [
+    "tervehdys"
+   ],
+   "Let Me Try Again (Laisse Moi le Temps)": [
+    "tervehdys"
+   ],
+   "Le blues, ma guitare et moi": [
+    "tervehdys"
+   ],
+   "Le toi du moi": [
+    "tervehdys"
+   ],
+   "Pense à moi": [
+    "tervehdys"
+   ],
+   "Emmène-moi danser ce soir": [
+    "tervehdys"
+   ],
+   "Ivan, Boris et moi": [
+    "tervehdys"
+   ],
+   "Je t'aime... moi non plus": [
+    "tervehdys"
+   ],
+   "Je ne Peux Rentrer chez moi": [
+    "tervehdys"
+   ],
+   "Après moi": [
+    "tervehdys"
+   ],
+   "Apprends-Moi": [
+    "tervehdys"
+   ],
+   "Je suis moi": [
+    "tervehdys"
+   ],
+   "Je suis chez moi": [
+    "tervehdys"
+   ],
+   "Pardonne-moi ce caprice d'enfant": [
+    "tervehdys"
+   ],
+   "Pardonne-moi": [
+    "tervehdys"
+   ],
+   "Parlez-moi d'amour": [
+    "tervehdys"
+   ],
+   "Pas pour moi": [
+    "tervehdys"
+   ],
+   "Parlez-moi de lui": [
+    "tervehdys"
+   ],
+   "Partir avec moi": [
+    "tervehdys"
+   ],
+   "Papa Achèt' Moi Un Mari": [
+    "tervehdys"
+   ],
+   "Parle-Moi D'Amour Mon Amour": [
+    "tervehdys"
+   ],
+   "Parle-moi": [
+    "tervehdys"
+   ],
+   "Pardonnez-moi": [
+    "tervehdys"
+   ],
+   "Aime moi": [
+    "tervehdys"
+   ],
+   "Aime-moi (Tant d'amour)": [
+    "tervehdys"
+   ],
+   "Un amour pour moi": [
+    "tervehdys"
+   ],
+   "What We Said (Comme moi)": [
+    "tervehdys"
+   ],
+   "Malgré moi": [
+    "tervehdys"
+   ],
+   "Damn, dis-moi": [
+    "tervehdys"
+   ],
+   "Grave-moi le cœur": [
+    "tervehdys"
+   ],
+   "Délivre-moi": [
+    "tervehdys"
+   ],
+   "De vous à moi": [
+    "tervehdys"
+   ],
+   "Vous faites partie de moi": [
+    "tervehdys"
+   ],
+   "Déshabillez-moi": [
+    "tervehdys"
+   ],
+   "Defame Moi": [
+    "tervehdys"
+   ],
+   "Dessine-moi un mouton": [
+    "tervehdys"
+   ],
+   "Lullaby of the Cossack (Spi Mladenets Moi Prekrasnyi)": [
+    "tervehdys"
+   ],
+   "Bienvenue chez moi": [
+    "tervehdys"
+   ],
+   "Plus haut que moi": [
+    "tervehdys"
+   ],
+   "Plus haut que moi (Marai Vai Com As Outras)": [
+    "tervehdys"
+   ],
+   "Dites-Moi Ma Mère": [
+    "tervehdys"
+   ],
+   "Dites-moi m'sieur chevalier": [
+    "tervehdys"
+   ],
+   "Dis-moi que l'amour": [
+    "tervehdys"
+   ],
+   "Trop grand pour moi": [
+    "tervehdys"
+   ],
+   "Ne partez pas sans moi": [
+    "tervehdys"
+   ],
+   "Reviens-Moi": [
+    "tervehdys"
+   ],
+   "Répondez-moi": [
+    "tervehdys"
+   ],
+   "Redonne-moi": [
+    "tervehdys"
+   ],
+   "Réveille-moi": [
+    "tervehdys"
+   ],
+   "Retiens-moi": [
+    "tervehdys"
+   ],
+   "Regarde-moi": [
+    "tervehdys"
+   ],
+   "Donne-moi une chance": [
+    "tervehdys"
+   ],
+   "Donnez-moi la main": [
+    "tervehdys"
+   ],
+   "Don't Go Away My Darling (Nye Oyechaiti Moi Galubchik)": [
+    "tervehdys"
+   ],
+   "Werther: \"Qui parle?.Charlotte, Ah! C'est toi, pardonne-moi!": [
+    "tervehdys"
+   ],
+   "Doneez Moi La Main Mam Zelle": [
+    "tervehdys"
+   ],
+   "Donnez-moi la main, mam'zelle": [
+    "tervehdys"
+   ],
+   "Donne-moi le temps": [
+    "tervehdys"
+   ],
+   "Donne-moi ton cœur": [
+    "tervehdys"
+   ],
+   "C'est lui (Pour moi, y a qu’un homme dans Paris)": [
+    "tervehdys"
+   ],
+   "C'est moi": [
+    "tervehdys"
+   ],
+   "C'est pas moi": [
+    "tervehdys"
+   ],
+   "Quand Tu Dors Près De Moi": [
+    "tervehdys"
+   ],
+   "Quand tu es devant moi": [
+    "tervehdys"
+   ],
+   "Il est tout pour moi": [
+    "tervehdys"
+   ],
+   "Alison (C'est ma copine à moi)": [
+    "tervehdys"
+   ],
+   "Garde-moi la dernière danse": [
+    "tervehdys"
+   ],
+   "Garde-moi (En duo avec David Hallyday)": [
+    "tervehdys"
+   ],
+   "Chiquitita dis-moi pourquoi": [
+    "tervehdys"
+   ],
+   "Anteeksi suo (Pardonne-moi ce caprice d'enfant)": [
+    "tervehdys"
+   ],
+   "Envole-moi": [
+    "tervehdys"
+   ],
+   "Comme moi": [
+    "tervehdys"
+   ],
+   "Chez moi": [
+    "tervehdys"
+   ],
+   "Optimistique-moi": [
+    "tervehdys"
+   ],
+   "Tatoue-moi": [
+    "tervehdys"
+   ],
+   "Pour moi la vie va commencer": [
+    "tervehdys"
+   ],
+   "Toi et Moi": [
+    "tervehdys"
+   ],
+   "Toi, la musique et moi": [
+    "tervehdys"
+   ],
+   "Pour moi toute seule": [
+    "tervehdys"
+   ],
+   "Tout de moi": [
+    "tervehdys"
+   ],
+   "Pour moi tu es la seule": [
+    "tervehdys"
+   ],
+   "Toi, moi, nous": [
+    "tervehdys"
+   ],
+   "Tous les enfants chantent avec moi": [
+    "tervehdys"
+   ],
+   "Toi + Moi": [
+    "tervehdys"
+   ],
+   "Toi c'est moi": [
+    "tervehdys"
+   ],
+   "Onnen maa": [
+    "yksisana"
+   ],
+   "Onnen kyyneleet": [
+    "yksisana"
+   ],
+   "Pimeä onni (Sugared)": [
+    "yksisana"
+   ],
+   "Joulun kellot": [
+    "yksisana"
+   ],
+   "Jo joutui armas aika (Suvivirsi)": [
+    "yksisana"
+   ],
+   "Oi Jouluyö (Jouluhymni)": [
+    "yksisana"
+   ],
+   "Ya Ya Ya": [
+    "yksisana"
+   ],
+   "Ya Ya": [
+    "yksisana"
+   ],
+   "Rising Son": [
+    "yksisana"
+   ],
+   "Teen Angel": [
+    "yksisana"
+   ],
+   "Jet Lag": [
+    "yksisana"
+   ],
+   "Brave Heart": [
+    "yksisana"
+   ],
+   "Sleigh Ride": [
+    "yksisana"
+   ],
+   "Party Up": [
+    "yksisana"
+   ],
+   "Party Girl": [
+    "yksisana"
+   ],
+   "Arkihuolesi kaikki heitä (Joululaulu)": [
+    "yksisana"
+   ],
+   "Baby Face": [
+    "yksisana"
+   ],
+   "Witch Doctor": [
+    "yksisana"
+   ],
+   "Frosty the Snowman": [
+    "yksisana"
+   ],
+   "Mamma Mia": [
+    "yksisana"
+   ],
+   "What Is Love": [
+    "yksisana"
+   ],
+   "Mä Elän Vieläkin (The Highwayman)": [
+    "yksisana"
+   ],
+   "Mad Woman": [
+    "yksisana"
+   ],
+   "Striptease Tanssija": [
+    "yksisana"
+   ],
+   "Green Eyes": [
+    "yksisana"
+   ],
+   "Heart Attack": [
+    "yksisana"
+   ],
+   "Body Heat": [
+    "yksisana"
+   ],
+   "Hei Hei": [
+    "yksisana"
+   ],
+   "Heart Strings": [
+    "yksisana"
+   ],
+   "Salt Water": [
+    "yksisana"
+   ],
+   "Sateenkaaren pää": [
+    "yksisana"
+   ],
+   "Half Time": [
+    "yksisana"
+   ],
+   "Train Wreck": [
+    "yksisana"
+   ],
+   "Tree House": [
+    "yksisana"
+   ],
+   "Red Light": [
+    "yksisana"
+   ],
+   "Red Lights": [
+    "yksisana"
+   ],
+   "Red Flag": [
+    "yksisana"
+   ],
+   "Cry Baby": [
+    "yksisana"
+   ],
+   "Christmas Time": [
+    "yksisana"
+   ],
+   "Bum Bum Bum": [
+    "yksisana"
+   ],
+   "House Party": [
+    "yksisana"
+   ],
+   "See Ya": [
+    "yksisana"
+   ],
+   "Sielun veljet": [
+    "yksisana"
+   ],
+   "Kiss My (Uh-Oh)": [
+    "yksisana"
+   ],
+   "Sydämen Kantaja": [
+    "yksisana"
+   ],
+   "Kylän Tiellä": [
+    "yksisana"
+   ],
+   "Angel Eyes": [
+    "yksisana"
+   ],
+   "End Game": [
+    "yksisana"
+   ],
+   "God Mode": [
+    "yksisana"
+   ],
+   "Soul Train": [
+    "yksisana"
+   ],
+   "Upper Hand": [
+    "yksisana"
+   ],
+   "Sugar Man": [
+    "yksisana"
+   ],
+   "Lion Heart": [
+    "yksisana"
+   ],
+   "Tyh - Mä": [
+    "yksisana"
+   ],
+   "Black Hole": [
+    "yksisana"
+   ],
+   "Black Heart": [
+    "yksisana"
+   ],
+   "Love Me Now": [
+    "yksisana"
+   ],
+   "Power Trip": [
+    "yksisana"
+   ],
+   "One May Never Know": [
+    "kuukausi"
+   ],
+   "Camelot: Then You May Take Me to the Fair": [
+    "kuukausi"
+   ],
+   "Prospekt's March / Poppyfields": [
+    "kuukausi"
+   ],
+   "Prospekt's March": [
+    "kuukausi"
+   ],
+   "Years May Come, Years May Go": [
+    "kuukausi"
+   ],
+   "For Emily, Whenever I May Find Her": [
+    "kuukausi"
+   ],
+   "Forever May Not Be Long Enough": [
+    "kuukausi"
+   ],
+   "(Life May Be) A Big Insanity": [
+    "kuukausi"
+   ],
+   "The Imperial March": [
+    "kuukausi"
+   ],
+   "I'm Gonna Get You (To Whom It May Concern)": [
+    "kuukausi"
+   ],
+   "You May Be Right": [
+    "kuukausi"
+   ],
+   "You May Feel Me Crying": [
+    "kuukausi"
+   ],
+   "You May Dream": [
+    "kuukausi"
+   ],
+   "Under Black Flags We March": [
+    "kuukausi"
+   ],
+   "Wherever I May Roam": [
+    "kuukausi"
+   ],
+   "May It Be": [
+    "kuukausi"
+   ],
+   "March of the Pigs": [
+    "kuukausi"
+   ],
+   "Mania Mienia (So May It May Secretly Begin)": [
+    "kuukausi"
+   ],
+   "The March of the Four": [
+    "kuukausi"
+   ],
+   "May There Always Be Sunshine": [
+    "kuukausi"
+   ],
+   "May You Never Be Alone": [
+    "kuukausi"
+   ],
+   "March of the Celts": [
+    "kuukausi"
+   ],
+   "March to War": [
+    "kuukausi"
+   ],
+   "March of the Miscreants": [
+    "kuukausi"
+   ],
+   "March of Time": [
+    "kuukausi"
+   ],
+   "May You Never": [
+    "kuukausi"
+   ],
+   "March of the Dogs": [
+    "kuukausi"
+   ],
+   "May the Times Change": [
+    "kuukausi"
+   ],
+   "March of the Damned": [
+    "kuukausi"
+   ],
+   "March To the Sea": [
+    "kuukausi"
+   ],
+   "The March of the Black Queen": [
+    "kuukausi"
+   ],
+   "May Your Will Be Done, Dear Lord": [
+    "kuukausi"
+   ],
+   "May the Bridges We Burn Light the Way": [
+    "kuukausi"
+   ],
+   "March of War": [
+    "kuukausi"
+   ],
+   "March To Glory": [
+    "kuukausi"
+   ],
+   "March of the Fire Ants": [
+    "kuukausi"
+   ],
+   "March Of The Hopeful": [
+    "kuukausi"
+   ],
+   "Wherever You May Go": [
+    "kuukausi"
+   ],
+   "March of the Heroes into Valhalla": [
+    "kuukausi"
+   ],
+   "March of the Tide of Iron": [
+    "kuukausi"
+   ],
+   "May We All": [
+    "kuukausi"
+   ],
+   "The March of the Black Queen (First Section Takes 3 & 5)": [
+    "kuukausi"
+   ],
+   "March On": [
+    "kuukausi"
+   ],
+   "Wherever You May Go (Strings Only)": [
+    "kuukausi"
+   ],
+   "May the Good Lord Bless and Keep You": [
+    "kuukausi"
+   ],
+   "Sakuji's March": [
+    "kuukausi"
+   ],
+   "If I May": [
+    "kuukausi"
+   ],
+   "We May Never Love Like This Again": [
+    "kuukausi"
+   ],
+   "Well May the World Go": [
+    "kuukausi"
+   ],
+   "365 step's march": [
+    "kuukausi"
+   ],
+   "The Wedding March": [
+    "kuukausi"
+   ],
+   "Into the Mouth of Hell We March": [
+    "kuukausi"
+   ],
+   "Anpanman's March": [
+    "kuukausi"
+   ],
+   "Soon May the Wellerman Come": [
+    "kuukausi"
+   ],
+   "Mickey Mouse March": [
+    "kuukausi"
+   ],
+   "Softly in Love -May We Always Be Us": [
+    "kuukausi"
+   ],
+   "I May Not Awaken": [
+    "kuukausi"
+   ],
+   "I May Not Be a Star (Light Piece For Vanessa)": [
+    "kuukausi"
+   ],
+   "I May Hate Myself in the Morning": [
+    "kuukausi"
+   ],
+   "Long May You Run": [
+    "kuukausi"
+   ],
+   "To Whom It May Concern": [
+    "kuukausi"
+   ],
+   "Tie Your Mother Down": [
+    "tie"
+   ],
+   "Tie My Rope": [
+    "tie"
+   ],
+   "Poupée de cire, poupée de son": [
+    "perhe"
+   ],
+   "Son de Difuntos": [
+    "perhe"
+   ],
+   "Sevdanın Son Vuruşu": [
+    "perhe"
+   ],
+   "It's Called a Heart": [
+    "puhelin"
+   ],
+   "Call You Mine": [
+    "puhelin"
+   ],
+   "The Call of Ktulu": [
+    "puhelin"
+   ],
+   "Called Out in the Dark": [
+    "puhelin"
+   ],
+   "Call of the Wild": [
+    "puhelin"
+   ],
+   "Call It What You Want": [
+    "puhelin"
+   ],
+   "Call the Man": [
+    "puhelin"
+   ],
+   "Called to Ice": [
+    "puhelin"
+   ],
+   "Call It Fate, Call It Karma": [
+    "puhelin"
+   ],
+   "Called out in the Dark (Reworked)": [
+    "puhelin"
+   ],
+   "The Call of the Wintermoon": [
+    "puhelin"
+   ],
+   "(They Call You) Gigolette": [
+    "puhelin"
+   ],
+   "Call of the Horns": [
+    "puhelin"
+   ],
+   "Call It Stormy Monday": [
+    "puhelin"
+   ],
+   "Call It Love": [
+    "puhelin"
+   ],
+   "Call It Whatever": [
+    "puhelin"
+   ],
+   "Call of the Night": [
+    "puhelin"
+   ],
+   "Call of the Steppes, Pt. 1": [
+    "puhelin"
+   ],
+   "Call It Pretending": [
+    "puhelin"
+   ],
+   "Call of the Wilderness": [
+    "puhelin"
+   ],
+   "Joku soittaa banjoo": [
+    "puhelin"
+   ],
+   "Now They Call It Swing": [
+    "puhelin"
+   ],
+   "A Warrior's Call": [
+    "puhelin"
+   ],
+   "A Thing Called Love": [
+    "puhelin"
+   ],
+   "A Man Called Sun": [
+    "puhelin"
+   ],
+   "A Town Called Hypocrisy": [
+    "puhelin"
+   ],
+   "A Cat Called Domino": [
+    "puhelin"
+   ],
+   "A Town Called Jubilee": [
+    "puhelin"
+   ],
+   "A Place Called World": [
+    "puhelin"
+   ],
+   "A Town Called Paradise": [
+    "puhelin"
+   ],
+   "Minä soitan harmonikkaa (Pesenka Krokodila Geny)": [
+    "puhelin"
+   ],
+   "Let's Just Call It Love": [
+    "puhelin"
+   ],
+   "Let's Call It Off": [
+    "puhelin"
+   ],
+   "Leash Called Love": [
+    "puhelin"
+   ],
+   "Let's Call It Quits": [
+    "puhelin"
+   ],
+   "I'm Glad You Called": [
+    "puhelin"
+   ],
+   "They Call Me the Breeze": [
+    "puhelin"
+   ],
+   "They Call Her The Cat": [
+    "puhelin"
+   ],
+   "They Call the Wind Maria": [
+    "puhelin"
+   ],
+   "You Call It Madness (But I Call It Love)": [
+    "puhelin"
+   ],
+   "Brando Soitti Congarumpuja": [
+    "puhelin"
+   ],
+   "Vieläkö Soitan Banjoa?": [
+    "puhelin"
+   ],
+   "What Is This Thing Called Love?": [
+    "puhelin"
+   ],
+   "What They Called Soulmate": [
+    "puhelin"
+   ],
+   "Main Titles (You’ve Been Called Back to Top Gun)": [
+    "puhelin"
+   ],
+   "Mauno Soittaa Stereoo": [
+    "puhelin"
+   ],
+   "The Star Called Sun": [
+    "puhelin"
+   ],
+   "Wonda Why They Call U Bytch": [
+    "puhelin"
+   ],
+   "The Lust Called Knowledge": [
+    "puhelin"
+   ],
+   "Sano Vaan (Call It Love)": [
+    "puhelin"
+   ],
+   "Happiness Is a Thing Called Joe": [
+    "puhelin"
+   ],
+   "Happiness Is Just a Thing Called Joe": [
+    "puhelin"
+   ],
+   "Trapped By a Thing Called Love": [
+    "puhelin"
+   ],
+   "Never Walk Alone... A Call to Arms": [
+    "puhelin"
+   ],
+   "Crazy Little Thing Called Love": [
+    "puhelin"
+   ],
+   "We Called It America": [
+    "puhelin"
+   ],
+   "Don't Call It Love": [
+    "puhelin"
+   ],
+   "Game They Call Love": [
+    "puhelin"
+   ],
+   "Soi vienosti murheeni soitto": [
+    "puhelin"
+   ],
+   "Minä soitan harmonikkaa": [
+    "puhelin"
+   ],
+   "Soitin vain kun taas sua kaipaan - I Just Called To Say I Love You": [
+    "puhelin"
+   ],
+   "So Called Life": [
+    "puhelin"
+   ],
+   "So-Called Chaos": [
+    "puhelin"
+   ],
+   "Soita Hiljaa Kitarain": [
+    "puhelin"
+   ],
+   "Soita mulle kitarain": [
+    "puhelin"
+   ],
+   "Soitat Viulua": [
+    "puhelin"
+   ],
+   "So Called Friend": [
+    "puhelin"
+   ],
+   "Some Call It Magic": [
+    "puhelin"
+   ],
+   "Soita ilmakitaraa!": [
+    "puhelin"
+   ],
+   "Soita Kitaraasi": [
+    "puhelin"
+   ],
+   "Soita Kitara Kaipaustani": [
+    "puhelin"
+   ],
+   "Soita hiljaa kitaraani": [
+    "puhelin"
+   ],
+   "I Just Called to Say I Love You": [
+    "puhelin"
+   ],
+   "I Guess That's Why They Call It the Blues": [
+    "puhelin"
+   ],
+   "I Call It Love": [
+    "puhelin"
+   ],
+   "I Believe in a Thing Called Love": [
+    "puhelin"
+   ],
+   "I Call It Pretty Music, but the Old People Call It the Blues": [
+    "puhelin"
+   ],
+   "I Call It Pretty Music but the Old People Call It the Blues, Pt. 1": [
+    "puhelin"
+   ],
+   "I Call It Pretty Music but the Old People Call It the Blues, Pt. 2": [
+    "puhelin"
+   ],
+   "I Just Called": [
+    "puhelin"
+   ],
+   "That Ole Devil Called Love": [
+    "puhelin"
+   ],
+   "That Old Devil Called Love": [
+    "puhelin"
+   ],
+   "Tytöt ei soita kitaraa": [
+    "puhelin"
+   ],
+   "Poro soitti taikarumpua": [
+    "puhelin"
+   ],
+   "Town Called Malice": [
+    "puhelin"
+   ],
+   "The Night We Called It a Day / Night and Day": [
+    "puhelin"
+   ],
+   "Poika Soitti Rumpuja": [
+    "puhelin"
+   ],
+   "Karjalan kunnailla": [
+    "vuodenaika"
+   ],
+   "Nyt riemuaan käy laulamaan": [
+    "vuodenaika"
+   ],
+   "Marui Taiyō": [
+    "vuodenaika"
+   ]
+  },
+  "nimet-biisit": {
+   "Niin turhaa kirjoittaa": [
+    "koti"
+   ],
+   "Little Child (Daddy Dear)": [
+    "koti"
+   ],
+   "Meri Kuri": [
+    "meri"
+   ],
+   "Vain Sydämellään Voi Kuulla Kaiken (Comme Un Appel)": [
+    "kuu"
+   ],
+   "Vain Sydämellään Voi Kuulla Kaiken (Comme un Appelz)": [
+    "kuu"
+   ],
+   "Kuulla soiton saan": [
+    "kuu"
+   ],
+   "Jos Tahdot Kuulla -If You Believe Me": [
+    "kuu"
+   ],
+   "Haluan Kuulla Sen Äänen": [
+    "kuu"
+   ],
+   "Haluun kuulla sen äänen": [
+    "kuu"
+   ],
+   "Kellon soiton kuulla saan": [
+    "kuu"
+   ],
+   "Vain sydämellään voi kuulla kaiken": [
+    "kuu"
+   ],
+   "Lasten laulavan kuulla voin": [
+    "kuu"
+   ],
+   "Crockett's Theme": [
+    "rock"
+   ],
+   "Wavy Crockett": [
+    "rock"
+   ],
+   "Agent Throckmorten Taps the Phones": [
+    "rock"
+   ],
+   "Paa-paa-palikka": [
+    "tytto"
+   ],
+   "Talikkalan markkinoilla": [
+    "tytto"
+   ],
+   "Talvella Talikkalan markkinoilla": [
+    "tytto"
+   ],
+   "Tillikkaa aina tarvitaan": [
+    "tytto"
+   ]
+  }
+ }
+}

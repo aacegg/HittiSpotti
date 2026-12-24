@@ -1,0 +1,403 @@
+@s8-sana-keikkajuliste
+=ikäraja|sallittu kaikenikäisille|ikäsuositus|kaikenikäisille|kielletty alaikäisiltä; tanssi|tanssit|lavatanssit; musiikkityyli|genre|musiikin tyyli|musiikkilaji; konsertti|keikka|live
++70 piirros|piirroskuva|kuvitus|piirretty kuva
+@s8-sana-keittiorumpu
+=siivilä|sihti; lusikka|hopealusikka|metallilusikka; kulho|kippo|kupponen|salaattikulho; maustepurkki|mausteita|mausteet|maustepurnukka; uunipelti|uunipannu; lautanen|keittolautanen|syvä lautanen|lautaset; astianpesukone|tiskikone; pesuvati|vati|pesuvadi; paistinpannu|paellapannu; vesihana|hana|keittiön hana
++48 *kahvipannu|pannu kahville|kahvipannun kansi
++75 *pizzaleikkuri|pitsaleikkuri; murokulho|muropurkki; paistomittari; ruokapurkki|maissipurkki|hernepurkki|tomaattimurskapurkki; vesikannu|vesikanisteri; pilttipurkki|vauvanruokapurkki; muffinivuoka|muffinipelti; *jääpalamuotti|jääpala-astia; kattilanalunen|pannunalunen
+@s8-sana-kaiku
+=parkkihalli|parkkis|parkkipaikka sisällä; kylpyhuone|julkinen vessa|yleinen vessa|vessakoppi|wc; uimahalli|uikkari|kylpylä|uimahallissa; stadion|urheilukenttä|jalkapallostadion; silta|sillan alla|sillan alla kulkeva|sillan alus|sillan alle; tyhjä pää|mun pää|mieheni pää|kaverin pää; putki|putkisto|viemäriputki; tyhjä huone|hiljainen huone|tyhjä sali|tyhjä tila|kalustamaton huone; ostoskeskus|ostari|kauppakeskus; vintti|ullakko; väestönsuoja|pommisuoja|pommari; studio|äänitysstudio; linnan tyrmä|tyrmä
+@s8-sana-dj
+=vinyylilevy|vinkka|vinyylilevyt; cd-levy|cd:t|cdt|seedee|seedeet|cd levyjä; kuulokkeet|korvakuulokkeet|kuuloke|isot kuulokkeet; syntetisaattori|synat|synatat|kosketinsoitin; sähkö|virta|virtajohto|virtalähde|sähköä; tabletti|ipad; sampleri|sämpleri
++85 keikkabussi|keikka-auto|pakettiauto|paku|auto
+@s8-sana-reppusoitin
+=triangeli|kolmio|trianggeli; kitara|pikku kitara|pieni kitara; kantele|minikantele|pikkukantele; säkkipilli|bagpipe; ukulele|ukulelekitara; panhuilu|panpiippu; haitari|harmonikka|minihaitari|pieni harmonikka; munniharppu|munnharppu|suuharppu; rytmimuna|kananmunashaker|munashaker; marakassit|maraca|rumbapallot|rumbapallo; pilli|orapilli
+@s8-sana-puusoitin
+=kitara|akkari|skitta|akustinen skeba|teräskielinen kitara|nailonkielinen kitara; flyygeli|siipipiano|konserttiflyygeli; klarinetti|klaneetti|klarnetti; rumpukapulat|puukapulat|klaavit|puupalikat; djembe|djembe rumpu|djembe-rumpu; cajon|cajon laatikko|kajoni|kahon; nokkahuilu|nokkis|alttohuilu|puinen nokkahuilu; piano|pianette|pianiino|pystypiano|pianet; huilu|poikkihuilu puinen|puinen huilu; haitari|harmonikka|hanuri; puulusikat|puulusikka|lusikat; bongorummut|bongot
++80 puinen helistin|vauvan helistin; *huuliharppu|munnari; puinen sammakko|puusammakko; buzuki|bouzouki; pahkahuilu
+@s8-sana-mikkiammatti
+=radiojuontaja|radioääni|radiotyöntekijä|radiohenkilö; juontaja|telkkari juontaja|telkkarin juontaja|telkkarijuontaja; koomikko|standuppari|stand upparit|standup-koomikko|stand up; pappi|rippikoulupappi|kirkkoherra; kuuluttaja|juoksukuuluttaja|rautatieaseman kuuluttaja|asemakuuluttaja|kenttäkuuluttaja; podcastaaja|podcastin pitäjä|podcast juontaja|podcastin tekijä|podcaster; dj|discjockey|discojockey|tiskijukka; jumppaohjaaja|aerobicohjaaja|ryhmäliikuntaohjaaja|spinning ohjaaja|spinningohjaaja|jumpanvetäjä|liikunnanohjaaja|zumbaohjaaja; selostaja|lätkäselostaja|jalkapalloselostaja|pesisselostaja|urheilutoimittaja; tubettaja|vloggaaja|youtuber|juutuubaaja; näyttelijä|musikaalinäyttelijä; laulaja|poppari|popparit|iskelmätähti|muusikko|laulajat; oopperalaulaja|sopraano|tenori
++45 *karaokejuontaja|karaokevetäjä|karaokeemäntä|karaokeisäntä|karaoken vetäjä|karaokepitäjä
++70 kioskimyyjä autokaistalla|autokaistan myyjä|mäkkärin myyjä|hesen kassa|drive-in myyjä; hovimestari; sotilas|kersantti|upseeri; tuomari jääkiekossa|erotuomari|jääkiekkotuomari
+@s8-sana-kaiutin
+=tabletti|tabu|täbletti; soundbar|soundboksi|soundboxi; stereot|stereosetti|stereolaitteet; syntetisaattori|synat|sähköurut; bluetooth-kaiutin|bluetooth-kajari|bluetoothkajari|kovaääninen|subwoofer|subbari; videokamera|digikamera|kamera; puhelin|siri|puhelimet|kapula; soiva kortti|onnittelukortti|musiikkikortti|synttärikortti|joulukortti; levysoitin|levari; lelu|lelupuhelin|vauvan lelu; itkuhälytin|vauvahälytin|babymonitori|baby monitor; ghettoblaster|retkimankka; tietokoneen näyttö|monitori|näyttö; projektori|videotykki; cd-soitin|musiikkisoitin; pelikonsoli|ps5|ps4|pelikone|konsoli
++60 pa-laite|pa-laitteet|pa-kaiutin; soittorasia elektroninen|soiva lelurasia; *peliautomaatti|hedelmäpeli|pajatso|ray-automaatti; pulloautomaatti|pullonpalautusautomaatti; lelukännykkä; kännykän kuori
+@s8-sana-kilisee
+=korut|ranneketju|rannekorut|nilkkakoru|hopeaketju; ketju|vitjat|kelkan ketjut|metalliketju|ankkuriketju; nitojan niitit|nitoja; lasi|häämaljat|maljat|lasien kilistely|lasin kilistys; kippis|kippistely|malja; avaimet|vessanavain|avainketju|avaimenperä|avainrengas; koiran panta|koiran hihna|koiran talutin|talutushihna|koiran remmi; haarniska|panssarihaarniska|ritarin haarniska; lusikka|metallilusikka|hopealusikka; kello|tiimalasi|pikkukello; joulukoristeet|joulukuusi|joulukuusenkoriste|kuusenkoristeet; polkupyörän kello|fillarin kello|pyörän kello; naulapurkki|naulat|naulalaatikko|ruuvipurkki; olutpullo|kaljapullo; pantti pullot|pullot|tyhjät pullot|pullokori|pullokassi|pullonkeräys|kaljakori|pullopussi; pullonpalautus|palautuspullot; mitalit|mitalli
++70 maustepurkit|mausteet|maustehylly; ovi jossa kello|kaupan ovi|kaupan ovikello; ratsastuskannukset; rikkinäinen lamppu|lamppu|hehkulamppu; ostoskärry|kauppakärry|kärry; aitan avain; metalliromu|romu|peltiromu; sormustin; kissanlelu|kissan lelu; porsliinikuppi|posliinikuppi
+@s8-sana-narisee
+=ovi|vanhat ovet|porttiovi|ovien saranat; sarana|saranat ruosteessa|ruosteinen sarana|ruostuneet saranat; portaat|askelma|porras|rappukäytävä|puuporras; lumi|nasta lumi|lumi pakkasella|pakkaslumi|lumi kenkien alla; kengät|talvikengät|sandaalit|uudet kengät|tossut; vauva|kakara|lapsi|lapset|kakarat; talo|vanha koulu|vanha talo|hirsitalo; sänky|runkopatja|patja|kerrossänky; raitiovaunu|ratikka|raitsikka|spora; lattia|lankkulattia|lattialankku|parkettilattia; juna|junan jarrut
++75 *kumisaappaat|saappaat|kumpparit; *nahkahousut; *lapset|lapsi|kakara; jää|jäätikkö|järven jää; *suitset|satula|hevosen satula; suihkukaappi|suihkun ovi; laukku|nahkalaukku; koripallokentän lattia|liikuntasalin lattia|sisäpelikengät; vaaka; mankeli; pyykkinaru|pyykkiteline; saunan lauteet|lauteet; kaapin hylly; komposti
+@s8-sana-kauhu
+=kirkuna|kuolinhuuto|kirkuva nainen|kiljuva nainen; askeleet|hiipivät askeleet|hiipiminen|askelten ääni|askelet; oven narina|naristen aukeava ovi|oven naristus|naariseva ovi|oven naraus; nauru|demoninen nauru|noidan nauru|pirullinen nauru; veitsi|puukon ääni|veitsen ääni|puukko|kirves; aseen laukaus|pyssyn laukaus|ase; tippuva vesi|tippuva hana|veden tippuminen|vesipisara; radion kohina|tietokoneen ääni|tv:n kohina; kauhumusiikki|psykon tunnari|psykon viulut|tappajahain musiikki|jännitysmusiikki|jännittävä musiikki; ovi paiskautuu|oven paukahdus|oven pamahdus; rapina|raavinta; auton käynnistysääni|jarrujen kirskunta|auton jarrut|renkaiden kirskunta; narskunta|oksan katkeaminen|risahdus|rasahdus
++45 *raapiminen|kynsien raapiminen|raavinta|kynnet liitutaululla|raapimisen ääni; *huohotus|raskas hengitys|läähätys; *ihmissusi; *lehtien kahina|oksan rasahdus|oksien kahina
++75 *aave|haamu|kummitus; *zombi|zombien örinä; *lapsen nauru|lasten nauru|lapsen itku
+@s8-sana-kouluaani
+=huuto|lasten äänet|lapset|oppilaiden huuto; tuolien kolina|tuolien siirtely|tuolin raahaus|tuolin narina|tuolit; oven paiskaus|oven kolahdus|oven sulkeutuminen; liitu|taulun raapiminen|taululle kirjoitus|liitutaulu; pilli|tuomarin pilli|liikunnanopettajan pilli; kännykän soittoääni|whatsapp ääni|viestiääni|puhelimen värinä; saha|sahan ääni|puukäsityöt|puutyöluokka|porakone|vasara; kynän rapina|kynän klikkaus|kuulakärkikynän naksutus|kynän naksuttelu|kynän naputtelu|lyijykynä; sivujen rapina|vihko|vihkon sivut|paperin repiminen; puhe|supatus|juttelu|höpötys|puheen sorina|mölinä|meteli|melu|hälinä; piereskely|pieru|pierut; vatsan kurina|mahan kurina|murina; lautasten kilinä|ruokailu|ruokala; siivouskone|lattianpesukone
++40 *välitunti|välituntiäänet|välkkä|pihaleikit; *musiikki|musiikintunti|soitto; *tappelu|riitely|kiusaaminen
++70 *ruokala|ruokajono|ruokailu; vihellys|viheltely; *haukotus; *maamme-laulu|maamme|kansallislaulu
+@s8-sana-laulu-elain
+=jänis|puputyttö|jänöjussi|jänönen; ankka|pikku ankka|viisi pientä ankanpoikaa|ankanpoika|ankanpojat; kissa|kissimirri|kattivaala; possu|kolme pientä porsasta|porsaat|pikku possu|röhkö; lammas|lammas ba ba|bää bää lammas|musta lammas; lehmä|lehmänen; hevonen|keppihevonen|keppari|ratsu|humma|humma hei|heponen; hämähäkki|hämä hämä häkki|hämähäkki imuri; karhu|karhunpoika|nalle|nallet; joutsen|joutsenet; virtahepo|hipo; kili|vuohi|kili vuohi|kolme pukkia|kilipukki; poro|petteri punakuono; kukko|kukko kiekuu; elefantti|norsu|kolme norsua|elefantti marssi; itikka|hyttynen; pörriäinen|kimalainen; hai|valkohai; kirppu|kirput; lintu|linnut|lintunen; tipu|tipuset|tipi; kana|kanat|kanaset; sammakko|sammakot|pikku sammakko; pulu|kyyhky; tiainen|talitintti|talitiainen|tintti
++60 rapu|rapuset; haisunäätä|skunkki; naali|napakettu; hirviö|mörkö; peikko; ötökkä|ötökät|kuusijalkainen; muumi|muumit
+@s8-sana-narisee
++80 ihminen|ihmiset|naapuri|valittaja; sukat|sukka|märät sukat
+@s8-sana-kaiutin
+=älykaiutin|älykäs kaiutin|google nest|alexa kaiutin; cd-soitin|soitin
+@s8-sana-kilisee
++70 kaupan ovi|ovi|ovi jossa kello
+@s8-sana-kuulosuojaimet
+=rakennustyöläinen|raksamies|raksatyöntekijä|raksatyöläinen|työmies; metsuri|puunkaataja|metsätyöläinen|metsätyöntekijä; metsäkoneenkuljettaja|metsäkonekuski|motokuski; sahaaja|puunhalkoja|halonhakkaaja|halonhakkaajat; telakkatyöläinen|telakkamies|laivanrakentaja; lentokentän työntekijä|matkatavaroiden käsittelijä|platformityöntekijä|kenttähenkilökunta; lentäjä|helikopteripilotti|hävittäjäpilotti; rumpali|bändi|bändin jäsen|rokkari; roudari|bändin roudari; miksaaja|studiomies|studioäänittäjä; maanviljelijä|maatalon isäntä|farmari|maanviljelija; sikatilallinen|sikala|sikafarmari|sikatilan työntekijä; ratatyöläinen|ratamestari|ratatyömies|raidetyöntekijä; konemestari|konehuone|konehuoneen työntekijä|laivan konemies; sotilas|sotilaat|armeijan työntekijä|intti; metallimies|metallityöntekijä|metallityöläinen|metallityö; remonttimies|remppamies; formulakuski|f1-kuski|kilpa-autoilija; formulamekaanikko|varikkomies; sahatyöntekijä|sahuri|sahalainen|sahan työntekijä; paperitehtaan työntekijä|paperityöläinen; puutarhuri|ruohonleikkuri|ruohonleikkuu|pihatyöt|nurmikonleikkaaja; purkumies|purkutyömies; poraaja|katuporaaja|poramies|porari; talonmies|pihatalkkari|kiinteistönhoitaja|huoltomies; varastotyöntekijä|varastotyö; opettaja|koulunkäynninohjaaja|kouluavustaja; nosturinkuljettaja|nostokurjen kuljettaja; peltimies|peltiseppä
++40 *bussikuski|linja-autonkuljettaja; *seppä|sepät
++75 konepajatyöläinen|konepaja|konepajatyöntekijä; kirjastonhoitaja|kirjastotyöntekijä; tuulimyllyasentaja|tuulivoima-asentaja; *siivooja|imuroija; tuomari|erotuomari|kilpailun tuomari; ilmastointiasentaja|iv-asentaja; hakkurikuski|hakkuri|hakkurin kuljettaja; ensihoitaja helikopterissa; lattiahioja; timanttiporaaja; ammattikoulun opettaja|teknisen työn opettaja|puukäsityöopettaja|käsityönopettaja; tapahtumajärjestäjä; kiihdytysajaja; moottoripyöräilijä|motoristi; mopoilija; pyrotekniikko|ilotulittaja
+@s8-sana-aanisana
+=kopina|hakkaus|takominen|kopsutus|koputus; helinä|heläjää|heleä; melu|mölytys|mölinä|meteli|mekkala|möykkä|hulina|hälinä; huokaus|hengitys|hönkäys; hyräily|jollotus|hyminä; jytinä|jumputus|komppi|tamppaus|pomppiminen|jytke; soitto|soi|sointi; jyrinä|ukkonen|jylinä|myrsky|ukkosen jyrinä; äänekäs|äänekkyys; pamaus|pamahdus|pommi|pam|pum; tömähdys|tömäys|mätkähdys; loiske|loiskahdus|molskahdus|läiske|läiskähdys|roiske; kitinä|narske; itku|parkuna; kiljunta|kirkuna|kirkaisu|kiljahdus; karjunta|ärjyntä; kolahdus|kolahtaa; säksätys|räksytys|räyskytys; hiljaisuus|hiljaisuutta|hiljainen; kalina|kilkatus; kopautus|kopsahdus
++45 *pärinä|pärisee|päristys; *ukkonen|jylinä; *koputus|kolkutus|naputus|nakutus
++60 *tärinä|värinä; *haukku|haukunta|hauhaus; *kiehuminen|kiehunta; *kaiku|kaikuna; *tuuttaus|tööttäys|tööt|tut
+@s8-sana-elainaani
+=kvak kvak|kroak kroak|kurr kurr; tirp|tipi|tipi tipi|siri siri|tirp tirp; kukkuu|käki; kraak|raakkuu|raakunta|kraa kraa|raakkuminen|raak raak; murina|öyh|muriseva|murahdus; trumpetointi|trumpettiääni|töröttää|norsun ääni|tuut; uu uu aa aa|uh uh ah ah|uuh uuh aah aah|apinan ääni|apinan huuto|uu uu; muu|möh|moo|mu|möö|mö|mööö|ammuu; bää|mee|mäkätys|määintä|määkiminen|mäkättää|mää mää|mää; tikutus|hakkaus|tikan hakkaus|tikan koputus|nakutus; kot kot|kaakatus|kotkotkot|kot kot kot|kotkotus; hau|woof|vou|wuff|wau; miau|meow|mjäy|nyau|miuku; nöf|oink|öh öh|öf; kvaak|quack|quack quack|kvaakunta; kraakunta|kraakkuminen; kukkokiekuu|kukko kiekuu|kiekuminen|kukkokiekuuuu; surina|bzz bzz; hiiiss|hisss|hiss; ulvonta|ulina|auuuu|ulvahdus; hirnunta|hihihii|hiihaa|hihiihii; ihahaa|iihahahaa|ihahahaa|hiihaahaa; ii-aa|hii-haa|iaa|ihaa|iihaa iihaa; haukunta|räksytys|haukahdus|haukkua; naukuminen|naukuna|naukua; karjunta|roaar|rääää|mur|karjuu; vikinä|vinkuna|inahdus|ininä; pip pip|piiskutus
+@r8-sana-orkesteri
+=kontrabasso|basso|bassoviulu|kontra; soittajat|sinfoniaorkesteri|muusikot|orkesteri; viulu|ensiviulu|toinen viulu; sello|sellon piikki; piano|steinway|flyygeli; patarummut|timpanit|timpani; tahtipuikko|keppi|kapellimestarin keppi; puku|mustat vaatteet|musta puku|tumma puku; pianisti|pianonsoittaja; parvi|lehteri|katsomo; hopeahiuksinen pariskunta|vanhukset|mummo|mummot; väliaika|väliaikakahvit|kahvi; puhallin|puupuhaltimet|puhaltimet|puhallinsoitin
++45 *torvi|torvet|vaskitorvi
++85 lippu|pääsylippu|liput
+@r8-sana-kirkko
+=papin kaapu|kaulus|papin kaulus|kaapu|liperit|papin puku; kolehtihaavi|kolehtipussi|kolehti|keräyshaavi; ohjelmalehtinen|konserttiohjelma|käsiohjelma|ohjelma; penkki|puupenkki|penkit|penkkirivit; jeesus|kristus|jeesuksen kuva|jeesuksen patsas; risti|ristiinnaulitseminen|ristiinnaulittu|jeesus ristillä; ikkunat|lasimaalaukset|lasimaalaus; enkeli|enkelipatsas|enkelin kuva; kivi|tiiliseinä|kiviseinä|kivimuuri|seinä; hautakivi|hauta|hautoja|hautausmaa; ehtoollinen|ehtoollispöytä; polvistumisalusta|polvistuminen|alttarikaide|polvirukous
++70 narikka|naulakko; rukous|rukoilija|rukoileminen|rukoileva ihminen; tyyny|istuinpehmuste; vessa|wc
+@r8-sana-musiikkiluokka
+=johdot|kitarapiuha|piuhat|piuha; rummut|rummut ja symbaalit|rumpupatteristo|rumpusetti; triangeli|kolmio; säveltäjien kuvat|bändikuvat|soittimien kuvat|julisteet|juliste|mozart|bach|beethoven|sibelius; kuulokkeet|tulppakuulokkeet; videotykki|tykki|projektori|valkokangas; pulpetti|opettajan pöytä|open pöytä; haitari|harmonikka|hanuri; urkuharmoni|harmooni|urut; taulu|älytaulu|liitutaulu; nokkahuilu|huilut; syntetisaattori|synat|synatat
++45 *musiikki|musa|laulu|laulaminen; *koskettimet|kosketinsoitin
++70 symbaalit|symbaali|lautaset; oppilastyöt|piirrokset; magneettinuotit|nuottimagneetit; kuorokorokkeet|korokkeet
+@r8-sana-yokerho
+=humalaiset|juopot|kännisiä|känniläisiä|humalainen; pussailu|pusuttelua|suutelua|suuteleva pari|pokailua|iskeminen; oksennus|oksentelua|oksentava ihminen; jono|jono ulkona; baaritiski|shottibaari|drinkkibaari|tiski; narikka|naulakko|takki|takit; henkkarit|henkkarien kysyminen|henkilöllisyystodistus; bilemekko|bileasut|biletoppi|paljettimekko; ihmiset|bileet|väkijoukko|tungos|ihmismassa; valot|välkkyvalot|välkkyvät valot|värivalot; dj-pöytä|dj koppi|dj-koppi; taksi|taksijono; pelikone|peliautomaatti|hedelmäpeli; jaloviina|jallu; tanssitolppa|tanko|tankotanssija
++35 *drinkki|drinkit|cocktail|cocktailit; *vessa|vessat|veski; *tanssijat|tanssijoita|tanssivat ihmiset; *viina|viinaa|alkoholi
++60 pimeys|pimeää|hämäryys; *opiskelijat|opiskelija; *nuuska|snusi; *puhelin|kännykkä|kännyköitä; *energiajuoma|red bull; tahmea lattia; korvien soiminen
+@r8-sana-karaokebaari
+=naiset|vanhempi nainen|täti; karaokeisäntä|isäntä|karaokemestari; kynä|kynä ja paperia; tietokone|läppäri ja mikki; pubiruoka|ruoka|ranskalaiset|ranskikset; tanssijat|hitaat|tangopari|tanssiva pari; laulun sanat|karaoke-sanat; laulaja|karaokelaulaja; karaokelaite|karaoke|karaokelaitteisto|karaokekone; laululista|karaokekirja|biisikansio|karaokekansio; olut|kaljaa; mikrofoni|langaton mikrofoni; humppaava pariskunta|pariskunta|suutelu|suuteleva pari
++40 *portsari|poke|ovimies; *taputus|aplodit|taputtava yleisö; *tanssilattia; *televisio|tv|telkkari
++75 känninen laulu|huono laulu|nuotin vieressä laulaminen; olen suomalainen -kappale; kansanlaulaja; sipsit|pähkinät
+@r8-sana-tanssitunti
+=ihmiset|laihat ihmiset|naiset|mummot; tanssisali|liikuntasali|jumppasali; balettisukkahousut|sukkikset|sukkahousut; musiikki|cd|rytmi|musiikin rytmi; tanko|barre; väliaika|tauko|juomatauko; tanssiaskeleet|harjoittelu|askelsarja|harjoitus|koreografian harjoittelu; hiki|huohotus|hikoilu; kompurointi|kompastuminen|kaatuminen; rakko|kipeä varvas|kipeät varpaat|laastari; hymy|nauru|ilo; tanssiaskeleet|askeleet; hiuspinnit|pampula|hiusdonitsi; tanssikengät|tanssitossut; balettitossut|kärkitossut|varvastossut
++30 *nuttura|ponnari|poninhäntä|hiusdonitsi; *lapset|lapsi|tytöt; *lattia|parketti|puulattia; *stereot|mankka|cd-soitin
++75 naru|hyppynaru; oppitunti|tunti|tunnin aikataulu; parinvaihto|roolit; tanssikortti; takki naulassa|naulakko
+@r8-sana-ooppera
+=trikoot|miehiä sukkahousuissa|mies trikoissa|mies sukkahousuissa|sukkahousut|sukkahousumies; juhlavaatteet|rikkaita ihmisiä|herrasväki|rouvia|rikkaat; narikka|naulakko|takki; kattokruunu|kristallikruunu; piruetti|pyörähdys|pyöriminen; nukkuva mies|nukkuva ihminen|torkkuva mies|nukkuva katsoja; primaballerina|ballerina|balettitanssija; tanssija|soolotanssija|balettitanssijat|baletti|balettiseurue; mezzosopraano|sopraano|altto; solisti|diiva|oopperatähti; istuin|punaiset penkit|penkki|penkit|tuolit; frakki|pukumies|smokki; kapellimestari|kapu
++35 *kuningas; *huilu; *baari|väliaikabaari|kahvila; *kahvi|väliaikakahvi|väliaikakahvit; *spagaatti
++60 peili|vessan peili; vanhukset|vanhoja ihmisiä|eläkeläiset|mummo; *rakkaus|rakkaustarina|rakastavaiset; hajuvesi|parfyymi
+@r8-sana-soitinkauppa
+=syntetisaattori|synat|synatat; rumpukapulat|palikat|rumpupalikat; haitari|hanuri|kaksirivinen; hihna|remmi|kitararemmi|kitaranhihna; kitarateline|teline|soitinteline; efektipedaali|looppi|looperi|loopperi; johdot|mikkikaapeli|mikkijohto|soitinkaapeli|kitarajohto; kaiutin|pa-kaiuttimet|pa-laitteet|monitori; kuulokkeet|kuuloke; munnharppu|munniharppu; lautanen|crash|ride-pelti|symbaali|pelti|hi-hat; urut|kirkkourut|sähköurut; kitarankielet|ukulelen kielet|varakielet; bongot|bongorummut
++35 *koskettimet|kosketinsoitin|keyboard|sähköpiano|midikeyboard|midi-koskettimisto
++60 *öljy|venttiiliöljy; rytmisoitin|rytmisoittimet; kello|käsikello|lehmänkello; pianotuoli|pianonpenkki|pianojakkara; *laulukirja|toivelaulukirja; juliste; *valot; nuottipaperi; basson hihna
+@r8-sana-katusoittaja
+=kitara|akkari|skeba; kantele|kannel; sateenvarjo|sateensuoja|varjo|aurinkovarjo; takki|lämpimät vaatteet|villapaita; vesipullo|tyhjä pullo; kyltti|juliste|lappu; olut|tuoppi|kaljatölkki; hattu|lippis rahaa varten|hattu rahaa varten; rahat|pikkurahat|kolikot|hilut; rahakuppi|kolehtikuppi|keräysastia|rahakippo|keräyspurkki; tupakka|sytkäri; djembe-rumpu|djembe; kaiutin|pa-kaiutin|kajari|bluetooth-kaiutin; kitaralaukku|kitarapussi|soitinlaukku; munniharppu|munnharppu
++45 *nokkahuilu; *tabletti|ipad; auto|pakettiauto|matkailuauto
++80 klovnin puku|asu|hassu asu
+@r8-sana-tanssilava
+=eläkeläiset|vanhoja ihmisiä|vanhukset|mummot|papat; miehet|ukkoja|poikia|ukot|pojat; naiset|tyttöjä|tytöt; penkki|seinävierusta|seinänvierus; lippukassa|lipputiski|lippuluukku|lipunmyynti; kahvi|kahvi ja pulla|kahvia|pullakahvit; makkara|buffa|grillimakkara; tanssijat|pariskunta|pari; foksi|foxtrot|foksitrotti; letkajenkka|letkis; valot|lampunvalo|lamput|lamppu; koivu|koivunlehvät|koivunoksat; deodorantti|tuoksu|hajuvesi|partavesi; auringonlasku|aurinko; hame|kellomekko|kukkamekko|kesämekko; taskumatti|taskulämmin; juomapiste|vesi
++45 *pussailu|suutelu|halailu|suuteleva pari|pusu; *hitaat|hitaita|hidas tanssi|hidas; *polkka; *bussi|linja-auto; *jäätelö|jätski; *suomen lippu|suomenlippu; *narikka
++65 flirttailu|flirtti|vikittely|iskeminen; tähdet|tähtitaivas; rantasauna|sauna; tikkataulu|tikanheitto; kesäilta|kesäyö
+@r8-sana-euroviisut
+=juontaja|naisjuontaja|juontajapari; selostaja|kommentaattori|selostus; yleisö|huutava yleisö|väkijoukko|ihmismassa; pisteet|pisteytys|puolipisteet|pistetaulu|pisteenlaskenta|pisteiden lasku; äänestysnumero|äänestäminen|äänestys; postikortti|esittelyfilmi|pätkä|esittelyvideo|postikorttivideo; väliaikaesitys|väliaikaohjelma|väliaikanumero; voittaja|voittolaulu|voittajabiisi; kyyneleet|itkeviä ihmisiä|itku; räjähdykset|erikoistehosteet|tulitus|räjähdys|pommit|pyrotekniikka; ledseinä|ledit|led-seinä|suuri ruutu; korvanappi|headset|korvamonitori; lavasteet|lavarakenteet|lavasteita; paidaton mies|miehiä ilman paitaa|lihaksikkaat miehet; puvut|vartalotrikoo|esiintymisasu; saunakiuas|sauna lavalla|vihta; venäläiset mummot|pullamummot|mummot; ebu|päätuomari; hehkuva sydän|sydänlogo|sydän; kappaleen nimi|laulun nimi|biisin nimi; taustalaulaja|taustakuoro; tanssijat|tausta tanssijat|taustatanssijat; hullut asut|oudot asut|kummalliset asut; ruotsi|ruotsalaiset|loreen; halaus|suutelu|halaaminen|pussailu
++45 *Lordi|lordin maski; *Loreen; *edustaja|suomen edustaja; *ilo|riemu; *kännykän valot|valomeri|kännykkävalot; *norja; *viro; *italia
++65 *saksa; *britannia|iso-britannia; *ranska; *espanja; *lava-hissi|hissi; soittimet|bändi; kaupunki|isäntäkaupunki|kaupunkikuvat; *joulukalkkuna|kalkkuna|dustin the turkey; *suudelma
+@r8-sana-joulujuhla
+=joulupukki|pukki ja lahjasäkki|santa claus|joulu pukki; tonttulakki|punaiset lakit|tonttulakit|punainen lakki; tontut|tonttukirkko|tonttulapset; lapset|laulavia lapsia|laulavat lapset|esiintyvät lapset; kuoro|lapsikuoro|lasten kuoro; joulunäytelmä|kuvaelma|jouluevankeliumi; lucia-neito|neito|luciakulkue|lucia kulkue; lumi|feikkilumi|pumpulilumi|tekolumi; vanhemmat|pikkusisko|pikkuveli|äiti|isä; kahvi|kahvi ja pulla|kahvia; joulukuusi|joulupuu; opettaja|varhaiskasvattaja|päiväkodin tädit|tarhatäti|hoitajat; vanhemmat|ylpeät vanhemmat; joulumuori|muori; seimi|seimiasetelma; joosef|joosefi; itkevä lapsi|itku
++30 *joululaulut|joululauluja|laulut|laulu; *puhelin|kännykkä|kännykät|puhelimet|kännykällä kuvaaminen; *tietäjät|kolme viisasta miestä|kolme tietäjää
++45 *kellot|kulkuset|kulkunen|tiuku; *karkki|karkit|karkkia|namit; *liikuntasali|juhlasali|jumppasali|koulun sali; *poro|porot|porokostyymi; *todistus|joulutodistus
++70 pissahousut|pissahätä; oksennus|oksentava lapsi; parkkipaikka|autot; ruuhka|tungos|täysi sali; kiire; *puhe|rehtorin puhe; grinch; *dino|dinosauruspuku
+@r8-sana-soittimenosa
+=pedaali|bassopedaali|rumpupedaali|bassorummun pedaali; talla|silta|tallapuu|kitaran talla|talla-aukko; kalvo|rumpukalvo|rummun nahka|rumpunahka|nahka; suukappale|huilun suukappale|torven suukappale|nokka|pilli-osa|suuosa; hi-hat|haikka|haitsu; leukatuki|leukalauta; sivut|kylki|kyljet|sivu; pistoke|sähköjohto|johto|liitin; nauha|nauhaväli|nauhat; urkupilli|pillistö|urkupillit; säkki|ilmasäkki; kieli|viulun kieli|harpun kieli; kapula|kapulat; virityskoneisto|viritin|viritysnupit|virityspultti; puukieli|puulaatat; kannatin|tuki|jalusta|teline; jouhet|jousen jouhet
++45 *kaikukoppa|kaikupohja|koppa|kopan; *viritystappi|viritystapit|virittimet|viritysnupit; *koskettimet|valkoiset koskettimet; *äänitappi|äänipuu|äänipinna; *vetoluisti|luisti|vetoputki
++75 kapo|capo|kapodasteri; tiiviste|korkki; tarra|logo; *hihnatappi; *soitinlaukku
+@r8-sana-esiintymisasu
+=paljettimekko|glitterhaalari|kimalletakki|kimallepaita|paljettipuku|kimallemekko|glitterpuku|paljetit; nahkahousut|pöksyt|nahkapöksyt; housut|pöksyt repeytyneet|verkkahousut|suorat housut|armeijahousut; legginsit|trikoot|kokovartalotrikoo|trikoo|kokovartaloasu; takki|pitkä takki|villakangastakki; lenkkarit|sneakersit|snikersit; korvakorut|renkaat|rengaskorvikset|korvarenkaat; kello|kultakello|rannekello; peruukki|irtotukka|tekotukka|afroperuukki; huivi|huivi kaulassa|kaulahuivi; korkokengät|buffalot|paksupohjaiset kengät|platformit; pyjama|yöpuku; mekko|leninki|kolttu|iltapuku; hiuspanta|hiuskoriste|panta; viitta|kaapu
++45 *niittiranneke|rannehihat|rannehihna; *silinteri|silinterihattu|knalli|tophat; *tennarit|converset; *frakki|smokki|hännystakki; *ketju|ketjut|kultaketju|kultaketjut; *panta|hiuspanta; *minihame|minimekko; *huppu|hupullinen takki; *baskeri|baretti
++70 naamiaisasu|muumipuku|eläinasu|pupupuku; verkkapuku|verkkarit|tuulipuku|adidas-verkkarit; burka|hunnut; pyyhe|pyyhe kaulassa; *villasukat; *kukkaseppele|seppele; *fetsi|fez; *mikki|langaton mikki|headset; paljaat jalat|paljasjalat|paljain jaloin; *haarniska|panssari
+@r8-sana-hiustyyli
+=musta|tumma|tummatukkainen|tummat hiukset|mustat hiukset; oranssi|oranssi tukka|punapää|porkkanapää; sateenkaaritukka|sateenkaaren väriset|sateenkaaren värit; kalju|kaljupäinen|paljas pää|ajeltu pää|kaljuuntuva|paljaaksi ajeltu|kaljupää|klanipää; siili|kone kakkonen|konetukka|siilitukka|millin siili|buzz cut; piikit|pystyssä|pystytukka|tukka pystyssä|hiukset pystyssä; otsatukka|vinootsatukka|verhotsatukka|otsis|otsahiukset; takatukka|takaraivotukka|hockey hair|mulletti|jääkiekkotukka; tuuhea|paksu tukka|tuuheat hiukset; ohut tukka|ohut|ohuet hiukset; sotkuinen|kampaamaton|sekainen|kampaamattomat|sotkuinen tukka; blondi|platinablondi|vaalea|vaaleat; hopea|hopeinen|hopea tukka|hopeanharmaa; keltainen|kultainen|kullankeltainen; ruskea|maantienvärinen|maantienharmaa|hiirenharmaa|maantienruskea|hiirenruskea; pixie|pojan tukka|poikatukka; poninhäntä|matala ponnari|korkea ponnari|sivuponnari|ponnari; letit|kaksi lettiä|letti|pikkuletit; rastat|dreadit; elvis-tukka|rasvatukka|geelitukka; samuraituukka|samurainuttura|samuraitukka; tukka auki|auki|hiukset vapaana; laineet|laineikas|lainehikas; märkä|märät hiukset
++28 *valkoinen|valkoiset hiukset|lumivalkoinen; *tumma|tummat hiukset|tumma tukka; *saparot|saparo|kaksi saparoa
++60 *parta|viikset; *punaruskea
+@r8-sana-ihmisaani
+=pieru|prööt|kämmenpieru|piereskely|piereksiminen; röyhtäys|röyhtääminen|pulautus|kulautus; taputus|kädentaputus|käsien taputtaminen; vatsan kurina|maha kurisee|mahan murina; suudelma|suutelu|pussaus|pusu; kainalopieru|kainalopiereskely; puhe|pulputus|jutustelu; nivelten naksuminen|nivelten naksutus; hyräily|jollotus|hyminä; niiskutus|nenän tuhina|tuhina; yskä|köhä|köhiminen; naksautus|napsautus|sormien napsutus|naps|napsutus; huuto|vollotus; aivastus|aivastelu|atsih|atshii; juominen|kurlaus|kurlaaminen; pureskelu|syöminen|rouskutus; hammasten kalina|hampaiden kalina|hampaiden kirskuttelu; läpsytys|läimäytys|läpsy|läimäys; vaikertaminen|vikinä|vinkuna; vihellys|viheltely|vihellellä; hengitys|puhallus|puhaltaminen|huokailu
++45 *huohotus|läähätys|puuskutus; *kikatus|hihitys|hekotus; *oksennus|yökkäys|oksentaminen; *tömistys|jalkojen tömistys|tömistely
++70 *ulvonta|ulvahdus; tuuttaus|töräytys; eläinäänet|haukkuminen|miukuminen|eläinten matkiminen; kielen naksuttelu|kieli|kielellä naksuttaminen; mahan taputus|mahan läpsyttely; *sihinä|suhina|shh; *lorina|pissan lorina
+@r8-sana-stadion
+=kannustus|yleisön kannustus|kannattajien huuto|kannustuslaulu; torvi|fanitorvi|ilmatorvi|vuvuzela|maalitorvi; taputus|tahtitaputus|taputtimet|rytmitaputus; taklaus|pelaajien törmäys|törmäys|laitataklaus; pallon potku|pomppiva pallo|pallon pomppiminen|pallo; tv-selostaja|selostus|selostajan huuto|selostaja; seven nation army|den glider in|we will rock you|jingle|kiekkoliiga; urut|stadionurut|urkumusiikki; huuto|poikien huuto|lapset huutaa|ooo|aah; valmentajan huuto|valmentajan huutaminen|valmentaja huutaa; pelaajien huudot|pelaajat huutaa|pelaajien huuto|lyö|syötä; kirosanat|solvaus|solvaaminen; tappelu|tappeluääniä|riita|nujakka; itku|lapsi itkee|lapsen itku; puhe|pulina|puheensorina; tölkin avaaminen|juomatölkit|oluttölkin avaus|tölkin sihahdus; myyjän huuto|makkaranmyyjän huuto|makkaramyyjä|kahvinmyyjä; huokaus|pettymys|voi ei; hyvä pojat|hyvä|hyvä hyvä; mailojen kolina|mailan napsahdus|lämäri|mailan pauke; nauru|lasten kiljunta; tuomarille huutaminen|ravihirvi|tuomarin haukkuminen|tuomari hihnaan; olé olé|ole ole; hyvä suomi|suomi suomi|suomi-huuto; kahina|sipsipussin rapina; luistimet|jäätä|luistinten kirskunta
++25 *sireeni|maalisireeni|maalisummeri; *summeri|loppusummeri|päätössummeri|erän päätössummeri; *pallo
++50 ei saa peittää; *ilotulitus|pyrotekniikka|soihdut; *kello|pelikello; *aplodit; *melu|meteli|hälinä
++70 *tuuletus|voittohuuto|jes; ravihirvi; *vaihto; hiihto|suksien suhina; *kahvikupin kolahdus
+@r8-sana-karaokebaari
++80 kirka|surun pyyhit silmistäni; suomi-iskelmä|iskelmä
+@r8-sana-joulujuhla
++80 maamme-laulu|maammelaulu|maamme laulu
+@r8-sana-esiintymisasu
++75 trikoopuku|kokovartalotrikoo|ihonmyötäinen puku; pyyhe kaulassa
+@r8-sana-orkesteri
+=soittajat|orkesterin jäsenet
+# Biisin nimessä olevat (kulkuneuvo, vaate, kasvi): sana löytyy pelin biisilistan biisin nimestä.
+@r8-sana-kulkuneuvo
+=Mustang|ford mustang; Bemari|beemeri|bema|bemu; Bussi|magic bus|linkki|onnikka; Reki|rekiretki|kelkka; Auto|vanha auto|kottero|automobile; Raitiovaunu|raitsikka|spora; Mersu|mersulla|mersedes; Sukellusvene|jellow submarine; Vaunu|chariot|vaunut; Pikajuna|yöjuna; Mopo|pappatunturi|pappa-tunturi; Traktori|puimuri traktori|tractor
++30 Lada|vanha lada; Skoda|škoda|skoda octavia; Hiace|toyota hiace|haise; Saab|saabi; Fiat|fiat uno
++45 Suzuki; Honda; Subaru; Citroen|sitikka|citroën; Land Rover|landrover; DeLorean; Bentley; Bugatti; Camaro|chevrolet camaro; Pontiac; Volga; Mosse|mosse-auto|moskvitsh; Wartburg|wartti; Hissi|elevator; Lautta|ferry|lossi; Jäänmurtaja; lentävä matto|magic carpet|taikamatto|matto; Thunderbird|ford thunderbird
+@r8-sana-vaate
+=Kengät|punaiset kengät|red shoes|tossut; Saappaat|saapas|kumpparit; Puku|smokki; Hattu|lierihattu|stetsoni; Mekko|valkoinen mekko|kesämekko|white dress|black dress; Farkut|farmarit; Lakki|lippis|pipo; Sormus|ring of fire|single ladies|kihlasormus|kultasormus; Housut|leather pants|nahkahousut; Hame|minihame; Hotpantsit|short shorts|shortsit; Timanttisormus|timantti; Pyjama|yöpaita|yöpuku; Bikinit|uimapuku|uikkarit|biksut; Takki|nahkatakki|farkkutakki; Sukat|villasukat|villasukka; Lakkikengät|tinakengät|tinakenkätyttö; Napit|nappi|button; Laukku|käsilaukku|kässäri; Hanskat|hansikkaat|tumput|rukkaset
++30 Timantti|diamond|diamonds; Valkolakki|ylioppilaslakki|yo-lakki; Kaulaketju|ketju|chain|ketjut
++45 Prada; Gucci; Versace; Chanel; Vetoketju|zipper; Huntu|veil|morsiushuntu; Reppu|backpack; Huppu; Tiara; Peruukki|wig; Kimono; Hiha|hihat|sleeve; Stetson; Esiliina|essu|apron
+@r8-sana-kasvi
+=Vuokko|valkovuokko|sinivuokko; Unikko|poppies|poppy; Mustikka|blueberry hill; Lumpeenkukka|water lily; Kuusi|joulupuu; Koivu|koivu ja tähti; Orkidea|orkidee; Peruna|pottu|potaatti; Syreeni|lilac; Ruusu|villiruusu|ruusupuu|metsäruusu; Ruoho|green green grass|nurmi; Kannabis|mary jane|weed|marijuana; Rosmariini|scarborough fair
++30 Kahvi|coffee|kahvipapu; Joulutähti; Päärynä|pear; Herne|herneet; Porkkana|carrot; Rypäle|viinirypäle|grape|grapes|viinirypäleet
++45 Lanttu; Valkosipuli|garlic; Kaali|cabbage; Kurkku|cucumber; Inkivääri|ginger; Pelargonia|pelakuu; Suopursu; Sokeriruoko|sugar cane; Chili|chilipippuri; Magnolia; Lime|limetti; Ananas|pineapple; Pähkinä|peanut|maapähkinä; Tee|tea; Petunia; Marigold|kehäkukka|samettikukka; Hyasintti|hyacinth; Narsissi|daffodil|daffodils; Papaija|papaya
+@r8-sana-kaupunkiaani
+=tööttäys|äänitorvi|töötti|tuuttaus; ratikka|ratikan kirskunta|raitsikka|spora; moottorin käynnistys|auton kaasuttaminen|kaasutus|moottorin kaasutus; musiikkia autosta|radio|autoradio; huuto|huutelu; humalaisen örinä|juopon mölinä|känniläiset|juopot; linnut|varpuset|pulu|lokki; kuorma-auto|kuormuri|rekka|rekan peruutusääni|peruutuspiippaus; liikennevalot|piipitys|suojatien piippaus; kirkonkellot|kellonsoitto|kirkonkellojen soitto; helikopteri|kopteri; lasten itku|lapset|lasten äänet|lasten kiljunta; askeleet|kengänkorot|korkojen kopina; auto|liikenne|pärinä|autojen humina
++50 tölkki|tyhjän tölkin kolina|pullonkerääjä; *metro|metron ääni; *lasten leikki|leikkivät lapset|lasten nauru; *lokki|lokit|lokin kirkuna
+@r8-sana-tanssiliike
+=taputus|taputtaminen|käsien taputus; nosto|lifti|lifti-nosto; ketjutanssi|letka|jono|ketju; spagaatti|haaraistunta; lantion keinutus|lantiopyöritys|lanteet|lanteiden keinutus|lantion heilutus; käsien heilutus|käden heilautus|käsiliike|käsien nosto; jenkka|jenkkahyppy; cha-cha-cha|tsatsa|cha cha|tšatša; hyppy|paikallaan hyppiminen|hyppiminen; aalto|ruumiinaalto|vartaloaalto; keinunta|hytkyminen|hetkutus|heiluminen; steppi|steppaus; twerkkaus|twerkki|pepun heilutus; päkiähyppy|päkiöille nousu|varpaille nousu; pään pyöritys|pään nyökkäys|nyökyttely; polkka|polkkahyppely; silta|siltakaato
++40 *piiritanssi|piiri|piirissä pyöriminen|ympyrä|rinki; *letkajenkka|letkis; *breakdance|breikki; *askel|askeleet|askellus; *foxtrot; *vatsantanssi
++70 lentävä suudelma|lentosuukko; tikka-askel; ketunlenkki; rintojen heilutus|rinnan heilautus; nykytanssi; *travolta|saturday night fever -liike|john travolta|diskosormi; *kyykky|kyykkyyn meno; vienti|seuraaminen|parin vienti
+@r8-sana-tanssipaikka
+=tanssilava|tanssipaviljonki|paviljonki; tanssisali|peilisali|harjoitussali|tanssistudio; kuntosali|kuntokeskus|liikuntakeskus; jää|jääkenttä|jäärata; baari|pubikierros|räkälä|kuppila|juottola|kaljabaari|kapakka|raflat|ruokaravintola|tanssiravintola; keittiö|tiskijonossa|keittiössä; piha|puutarha|avoin kenttä|takapiha; ulkomailla|etelänloma|lomamatka|ibiza; suihku|märkä lattia; sateessa|vaakasuorassa sateessa|vesisade; tähtien alla|kuutamo|kuutamolla|kuun valossa; kaupunki|helsinki|katukarnevaali; koulu|koulutunti|koulun liikuntasali; seurantalo|kerhotalo|kylätalo|kylätalolla; vanhojen tanssit|wanhat|vanhat
++30 *sauna|saunatila; *huvila|mökin laituri; *teatteri; *laituri; *kotibileet|bileet
+@r8-sana-musiikkinappi
+=plus|+|äänen lisäys; mykistys|äänettömälle|äänetön|mute-nappi; seuraava|hyppää yli|ohitus; edellinen|prev|takaisin; äänitys|nauhoitusnappi|rec-nappi; viritys|viritysnuppi|virityssäädin|taajuuden säätö; bluetooth|paritus|bluetooth-nappi; tempo|rpm|nopeussäädin|nopeuden säätö|kierrosluku; ylös|suunta|nuoli|nuoli ylös
++45 kaukosäädin|kapula; *nuoli oikealle|nuoli vasemmalle|nuolinäppäin|nuolet
++60 effect|effects|efektinappi; memory|muisti|muistinappi; *kosketusnäyttö|ruutu|näyttö
+@sanat-levykauppa
+=cd-levy|cdt|cd:t|ceedeet; vinyyli|älppäri|lp-levy|älpee; keräilijä|rokkari|musadiggari|levynkeräilijä; hylly|levyhylly; kuulokkeet|kuuntelupisteen kuulokkeet; aakkosjärjestys|genret|genrekyltit|musiikkilajit; levykotelo|kotelo|cd-kotelo; harvinaisuus|harvinainen levy|aarre|keräilyharvinaisuus; single|seiskatuumainen|sinkku; muovikassi|kassi; bändipaita|t-paita; levysoitin|soittimen neula|neula; stereot|kajarit; keräilijä|hipsteri|nörtti; konsertti-dvd|konserttidvd|musiikki-dvd; dvd|blu-ray|elokuvat; pelit|konsolipelit
++45 *asiakkaat|jono; *levylaari|laari|laatikko; *bändi|yhtye
++75 tuoksu|levyjen tuoksu|haju; vesa-matti loiri|loiri; *kotelo|levykotelo|cd-kotelo
+@sanat-musiikkipaikka
+=yökerho|yökkäri|klubi|diskoteekki; lähikauppa|kyläkauppa; hissi|hissimusiikki; kauppa|citymarketti|sale|k-market|s-market|prisma|lidl; uimahalli|vesijumppa; treenikämppä|bänditreenit|bändikämppä; naapuri|naapurin asunto|naapurissa; rautatieasema|juna-asema; juhlat|yo-juhlat|juhannusjuhla|itsenäisyyspäivän juhla|linnanjuhlat|rippijuhlat|synttärit; elokuvateatteri|kino; kuulokkeet|walkman|luurit; radio|stereot|kajari|kaiutin|mankka; urheiluottelu|urheilukisat|urheilutapahtuma; ravintola|lounasravintola|lounaspaikka; leiri|kesäleiri|rippileiri; pään sisällä|pää|oma pää; hautausmaa|hautuumaa
++45 *tanssitunti|balettitunti|balettikoulu|tanssikoulu|tanssisali; *musiikkitunti|musiikkiluokka|musiikin tunti; vaatekauppa|hoo ämmä|hm|h&m|vaateliike|henkkamaukka; *musiikkitalo; *kadulla|katusoittaja; *puisto; *tori|toriparkki
++70 soitinkauppa|musiikkikauppa|musiikkiliike; *pyöräily|lenkki|lenkillä; paraati; *youtube|netti; tietokone|läppäri; *linnut|linnunpönttö
+@sanat-laulupaikka
+=suihku|suihkulaulu|suihkun alla; kylpyhuone|ammeessa|amme|kylpyamme|kylppäri; sauna|löylyissä|saunan lauteet|saunan lauteilla; karaokebaari|karaokelaiva|karaokeilta|karaoke; lava|konserttilava; juhlat|syntymäpäiväjuhlat|nimipäivät|yo-juhlat; synttärit|syntymäpäiväjuhlat|synttärijuhlat; auto|ratissa|automatka|auton ratissa; kerho|seurakunnan kerho; sairaala|lastensairaala; sänky|kehto|kehdon vieressä|lapsen sänky|nukkumaan mennessä; urheilukatsomo|urheilutapahtuma|jalkapallo-ottelu|urheilukisat; polkupyörä|pyöräillessä|pyörän selässä; kuoro|kuorotreenit|kuoroharjoitukset; kirkko|rippikirkko|joulukirkko; treenikämppä|bänditreenit; omassa huoneessa|oma huone; laulukilpailu|idols-koelaulu|idols|the voice of finland|the voice; konsertti|keikka
++45 *ylioppilasjuhlat|yo-juhlat|lakkiaiset|ylioppilaskirjoitusjuhlat
+@sanat-tilaisuus
+=synttärit|18-vuotissynttärit|50-vuotissynttärit|syntymäpäiväjuhla; ylioppilasjuhla|lakitus|valmistujaiset|ylioppilaskirjoitusten juhla; häät|hääkirkko|hääjuhla; vappu|vapputori|vappumarssi; uusivuosi|uudenvuoden vastaanotto|uudenvuodenaatto; tupaantuliaiset|tupaantuliaisjuhla|tuparit; kyläjuhla|kylän kesäjuhla|kylätapahtuma; sadonkorjuujuhla|elojuhlat|elonkorjuujuhlat; konsertti|rock-konsertti|rokkikonsertti; teatteri|teatteriesitys|näytelmä; mm-kultajuhlat|leijonien juhlat|torijuhlat|mestaruusjuhlat; illallinen|illalliskutsut|päivälliskutsut; gaala|nobel-juhla|nobel-gaala|palkintogaala; ristiäiset|vauvan syntymä|kaste; bileet|hipat|juhlat|kestit; rapujuhlat|kräftskiva; pikkulaskiainen|laskiainen; tanssit|ballit; festarit|musiikkifestarit; karaokeilta|karaoke; sotilasvala|valatilaisuus; discotanssit|diskotanssit
++60 *avajaiset|kaupan avajaiset; kahvittelu|kahvikutsut|kahvit; *paraati|puolustusvoimain paraati|sotilasparaati; *tyky-päivä|työhyvinvointipäivä|virkistyspäivä; kävelyretki|retki
+@sanat-joululaulun-aihe
+=joulu|jouluyö|jouluaatto|aatto|joulun tulo; jeesus|marian poika|herra|jeesuslapsi|seimen lapsi; tonttu|tonttujen jouluyö|tonttulakki|saunatonttu|tiptap|tip tap|tipi tii|hiippailu|tipetipetiptap; porsaita|porsaita äidin oomme kaikki|possu|sika|saparo; joulutortut|joulutorttu|torttu; lelut|leikkijuna|auto|juna; reki|rekiretki|hevonen ja reki; jouluruoka|joulupöytä; tähti|tähdet|joulutähti
++60 joululimppu|limppu
++45 *hevonen|heppa|hepo|ratsu|polle; *paimenet|paimen; *tähdet|tähtitaivas; *himmeli|olki
++60 *sotilas|sotilaat|sodassa oleva|sota; vankila|vanki|sylvia; häkkilintu|sylvian joululaulu; *suutari|suutarin emännän pojat|tontut ja suutari; maa|maailma; laiva; *mansikka|mansikkamäki; *punanenä; *kylmä|kylmyys
+@sanat-fanituote
+=bändipaita|artistipaita|keikkapaita|jerseypaita; huppari|svetari|collegepaita|hoodie|vetoketjuhuppari; lippis|bändilippis|snapback; pipo|bändipipo; huivi|bändihuivi; vyö|niittivyö|solki; solmio|kravatti; housut|verkkahousut|collegehousut|verkkarit; juliste|seinäjuliste|signeerattu juliste; muki|kuppi|kahvimuki; valotikku|vilkkuva valo|led-rannekkeet; tatuointitarra|siirtotatuointi|väliaikainen tatuointi; pehmolelu|lelu|nalle; maski|naamio|naamari; ranneke|rannekoru|rannerengas; kännykän kuoret|kuori puhelimeen|kännykkäkotelo; olut|kalja|bändiolut; viini|bändiviini|viinipullo; kaulakoru|koru|riipus; single|seiskatuumainen
++75 kaljanjäähdytin|tölkkijäähdytin|tölkinpidike; miniatyyrikitara|minikitara; *peruukki; *peli|lautapeli|bändin peli; keikkajuliste|keikkaohjelma|ohjelmalehti
+@sanat-hevivaate
+=nahkaliivi|motoristiliivi|prätkäliivi|moottoripyöräliivi; bändipaita|jerseypaita|hevipaita; musta paita|mustat vaatteet|musta t-paita; nahkatakki|musta takki|prätkätakki|moottoripyörätakki|prätkärotsi|rotsi; farkut|kireät farkut|mustat farkut; revityt farkut|reikäiset farkut|rikkinäiset farkut; shortsit|maastoshortsit|reisitaskushortsit; kalsarit|pikkuhousut|alushousut; saappaat|saapas|ritarisaappaat|metsästyssaappaat|bootsit|buutsit; maiharit|bikerbootsit|maihari|platform-saappaat; niittiranneke|niittirannerenkaat|niittirannerengas; ketju|vitjat|ketjut; kaulakoru|vasarakoru|thorin vasara; huivi|huivi päässä|bandana; pipo|musta pipo; meikki|kasvomaalaus|corpse paint|naamamaali; aurinkolasit|mustat aurinkolasit; hanskat|käsineet|nahkakäsineet|nahkahanskat; huppari|hoodie|bändihuppari; kangasmerkit|patch-liivi|patchit; housut|mustat housut; niittivyö|panosvyö ja niitit; tatuointi|tatska|tatskat
++75 laukku|vyölaukku|olkalaukku
++45 pääkallosolki|vyönsolki; *pääkallosormus|pääkallo|pääkallokoru; *lompakkoketju|lompakon ketju|housuketju; *parta|viikset
+@sanat-kotiaani
+=pesukone|linkous|kuivuri|pyykkikone; pakastimen hurina|pakastin|pakastin hurisee; jääkaappi|jenkkikaappi; uuni|hellanlevy|liesi|hella; viestiääni|puhelimen piippaus|viesti|whatsapp; pelikonsoli|konsoli|pleikkari; ovi|ulko-ovi|oven narina|ruutuovi; portaat|narisevat portaat|portaiden narina; sade|sadepisarat|sateen ropina; koira|pentu|koiranpentu; kissa|kehräävä kissa|kissan naukuminen; lapset|kakarat|lasten itku; lelu|lasten lelut|lelut|leluauto; vatsa|oma vatsa|masu; postiluukku|posti|posteljooni; ovikello|ovisummeri|ovikellon soitto|summeri; keinutuoli|kiikkustuoli; herätyskello|radiokello|kelloradio|herätyskellon pirinä; lattia|lattialämmitys|lattian narina; astianpesukone|astianpesukoneen ääni|tiskikone; mikro|mikro kilahtaa; imuri|varsi-imuri|robotti-imuri; kuorsaus|kuorsaava mies|kuorsaaminen; vessanpönttö|wc-pönttö|vessan vetäminen; liesituuletin|ilmanvaihto|ilmastointi; palovaroitin|palovaroittimen piippaus; kahvinkeitin|kahvinkeittimen pulina; kiuas|löyly|kiukaan kohina
++60 *tuuli|tuulen ulina; *takka|tuli|takkatuli; *mies|vaimo|puoliso; varvastossut|tohvelit|tossut; sänky|vesisänky; vaaka|keittiövaaka; sähkökaappi|sähkömittari; *nokkahuilu; *vasara|vasarointi; *viemäri|putket; *kattila|kattilat; *lintu|papukaija|undulaatti|kanarialintu; *soittorasia
+@sanat-elainaani
+=peippo|peipponen; lintu|pikkulintu|linnut; orangutang|orankiulu|oranki|orankki; saksanpaimenkoira|susikoira; ihminen|mies|vaimo|lapsi|teini; apina|mölyapina; hanhi|kanadanhanhi|hanhet; mustarastas|rastas; sika|possu|porsas; jänis|pupu|jänö; kana|kanat; vuorileijona|puuma; koira|koiranpentu|hauva; beluga|maitovalas; metsäkauris|kauris|bambi; tikka|käpytikka|palokärki
++80 vesinokkaeläin; muurahaiskarhu; kala|kalat|ahven|hauki; hämähäkki; *kajava|pikkukajava; muurahainen; perhonen|pääkallokiitäjä; *härkä|sonni
+@sanat-luontoaani
+=käen kukunta|kukkuva käki|käki; joutsenen toitotus|joutsenten ääni|joutsenet; puiden humina|puiden huojunta|puun narina; puron solina|vesi|veden ääni|puron lirinä|veden liplatus|joen kohina; koski|koski kohisee; rakeet|rae|raekuuro; jään natina|jään ulina|jään ujellus|jään pauke; hirven huuto|hirven ääni; ketun huuto|kettu; kalan molskahdus|hyppäävä kala|kala|kala hyppää; kiven pyöriminen|kivi|kivien kolina; suden ulvonta|suden ulina|susi; ukkonen|ukkosmyrsky|salamanisku; tuuli|tuulenpuuska|tuulenvire|humina; aallot|meren pauhu|meri; sammakon kurnutus|sammakko; laukaus|metsästäjä|ampuminen; heinäsirkka|hepokatti; sirkan siritys|sirkka
++50 *humina|metsän humina|metsän kohina; kauriin haukunta|kauris|kauriin ääni; *karhu|karhun karjunta; *kaislikon suhina|kaislat|ruoko
++75 vyöry|lumivyöry|kivivyöry; suon ääni|suo; porokello|kulkuset|poro; *moottorisaha; *lehmän ammunta|lehmä
+@sanat-kitaranosa
+=kieli|naru|paksu kieli|ohut kieli|kitarankieli|metallikieli|bassokieli|basson kieli; kaikukoppa|kaikulaatikko|koppa; aukko|soikea reikä|pyöreä reikä|ääniaukko|reikä; otelauta|nauhat ja otelauta; lakka|lakkaus|kiilto; merkkipisteet|otelautamerkit; sivut|kylkipuu|reuna|kylki|reunat; pohja|selkä|takaosa; paristo|akku; ruuvi|mutteri|ruuvit; liitin|töpseli|jakki; tonesäädin|tone-nuppi|äänensävysäädin; mikkivalitsin|mikrofonivalitsin; volyymisäädin|nupit|säätimet|nappulat; tallasatula|tallaluu; viritystappi|viritin|virittimet; talla|silta; kansi|sointilauta
++75 bassopalkki|tukirima|rimoitus; kitaran sarvi|sarvi; kantokahva|kahva; etiketti|valmistajan lappu
+@sanat-rumpusetti
+=symbaali|peltilautaset|lautaset; kalvo|rummun nahka|nahka; teline|symbaalijalka|symbaaliständi|haitsuständi; tuplapedaali|tuplapolkimet|tuplabasaripedaali|tuplabasari; kuulokkeet|luurit; hanskat|käsineet|rumpuhanskat; tomi|tom|pikkutomi; hi-hat|haihatti; kapulat|rumpupalikat; virveli|snaredrum|snare drum; crash|crashpelti; china|china-symbaali; pedaali|kikki; rumpu|rummut
+@sanat-lava-ihminen
+=kitaristi|skebaaja|kakkoskitaristi|kitaransoittaja; roudari|tuntimies|kantaja|lavarakentaja; äänimies|av-teknikko|äänentoistaja|ääniteknikko; kitaran virittäjä|viritysmies; keikkapaikan omistaja|paikan omistaja|baarin omistaja; cateringtyöntekijä|ruoanlaittaja|ruuanlaittaja|kokki; merch-myyjä|oheistuotemyyjä|myyntipöydän hoitaja; toimittaja|lehdistö|lehtimies; järjestäjä|konsertti-isäntä|promoottori|keikkajärjestäjä|konserttijärjestäjä; laulaja|päälaulaja; basisti|bassokitaristi; bussikuski|bussinkuljettaja; ensiapu|ensihoitaja|ea-henkilö; saksofonisti|saksofoninsoittaja; tour manager|kiertuemanageri; videotekniikko|videoteknikko
++75 nosturikuski|nostokurjen kuljettaja|trukkikuski; *haitaristi|haitarinsoittaja; *pianisti
+@sanat-festarijuoma
+=olut|bira|kaljatölkki|huurteinen|pitkä|tuopillinen|hanaolut|tölkkiolut|kannu; a-olut|iso kolmonen|nelonen; kivennäisvesi|mineraalivesi|kuplavesi; mehu|sokerimehu|jäämehu|mehukatti; gini|gintti; salmiakkikossu|salmiakkikoskenkorva|salmari; viina|alkoholijuoma|taskumatti|terävä; kilju|pontu|pontikka; lonkero|greippi-lonkero|greippilonkero|lonkku; kokis|cokis; slushie|jäähilejuoma|jäähile
++45 *kossu|koskenkorva
++70 kotikalja|kalja kotikalja; calimocho|punaviinikola|kalimotxo
+@sanat-festariruoka
+=karkki|irtonamut|irtokarkit|namit; nuudelit|nuudeliannos|wokki|wokkinuudelit; kana|kana ja riisi|kanakori; hodari|hod dog|hotdog; hampurilainen|hampuri|hamppari|burgeri|juustohampurilainen; muurinpohjalettu|muurikka|lätyt|letut; crepe|lettukakku; porilainen|poriilainen; kebab|kebabannos|riisikebab|kebablautanen; makkara|lenkkimakkara|lenkki|grillilenkki; vegeburgeri|kasvisburgeri; ranskalaiset|ranet|ranskispurilainen; jäätelö|pehmis; kanansiivet|siivet; vegeruoka|kasvisruoka|vegaaninen ruoka
++60 *munkki|berliininmunkki|possumunkki; halloumi|grillijuusto; vety ja atomi|vety|atomi|veetyräinen; eväät|omat eväät; energiapatukka|proteiinipatukka; *hedelmä|omena|banaani; *burrito
++75 bagel|rinkeli; mehujää|mehujäätelö; särä
+@sanat-pakkaus
+=ilmapatja|ilmatäytteinen patja|puhallettava patja; lompakko|lompsa|kukkaro; kondomi|kortonki|kumit; sadetakki|sadekamppeet|sadevarusteet; sukat|puhtaat sukat|sukkia; vaihtovaatteet|puhtaat vaatteet; vessapaperi|vessapaperirulla; pankkikortti|kortti|luottokortti; henkkarit|ajokortti|passi; puhelin|luuri; varavirtalähde|powerbank; olut|kaljakori|kaljalaatikko|kaljakeissi; kengät|lenkkarit; ruoka|eväät; laturi|kännykän laturi; matkakaiutin|kaiutin|bluetooth-kaiutin; sukat|villasukat|lämpimät sukat
++60 *ilmapumppu|pumppu
++45 *pipo; *huivi; *lippis|lippalakki; *hammastahna; *lääkkeet|särkylääke; *hattu|aurinkohattu; *uimapuku|uikkarit|bikinit; *grilli|kertakäyttögrilli
++60 pelikortit|korttipakka|kortit; avaimet|auton avaimet|kotiavaimet; suomen lippu|lippu ja lipputanko; hyvä seura|seuralainen; *vyölaukku; puhtaat alusvaatteet
+@sanat-lastenlaulu
+=norsu|elefantti|kolme elefanttia|kolme norsua; karhu|karhunpoika|nalle; pupu|jänöjussi|jänis; laiva|lautta|purjelaiva; ankka|ankat|ankanpojat|pieni ankanpoikanen|ankanpoika; possu|saparo|sika; lammas|bää bää lammas; sammakko|pikku sammakot|pikku sammakko; aakkoset|abc-kissa|kissa kävelee|kirjaimet; kehonosat|pää olkapäät polvet varpaat|pää, olkapäät|napa|keho; kaveri|kaveruus|ystävyys|ystävä; juna|pikajuna; tähti|tuiki tuiki tähtönen; piparit|piparkakku; koira|hauva|koiranpentu; numerot|laskeminen; hirviö|mörkö; pappa|ukki|vaari|piippolan vaari; hevonen|hevosen varsa|heppa; tarha|päiväkoti|eskari; robotti|robottitanssi; synttärit|onnea|syntymäpäivä; lelu|lelut
++45 *poliisi|poliisiauto; *käärme; *susi|hukka; *lapset|lapsi; *varis; *väri|värit; *hai|vauvahai|baby shark; *joulupukki; *tuutulaulu|unilaulu
++60 *hattu|minun hattu|kolmikulmahattu|minun hattuni; *satu|sadut|satu meni saunaan; ritari ässä|ritari; frozen|elsa|elsa ja anna; tunteet|tunne; *itikka|hyttynen; *sauna|saunavihta; *hiekkalaatikko|piha|leikkipuisto; matti ja maija|maija|matti; *rapu; *kaupunki; ryhmä hau; *vauva; *ovi; puuha-pete|puuha pete; *aikuiset|aikuinen; *lampi|järvi; *mopo; aikakone; *herne; kummitus|haamu
+@sanat2-treenikamppa
+=mikkiteline|mikkitolppa|mikkiständi; johto|mikin johto|piuhat|johdot; koskettimet|kosketinsoittimet|syntikka; matto|vanha matto|itämainen matto|räsymatto; olut|kaljapullo|kaljapullot|kaljat|kaljatölkit; tyhjät pullot|tyhjät tölkit|pullot; soitinlaukku|laukku|kitarapussi|kitaralaukku|keikkalaukku; juliste|vanhat keikkajulisteet|keikkajuliste|bändijuliste; lämmitin|sähköpatteri|patteri; siivousvälineet|luuta|imuri|harja; rummut|rumpukalusto|rumpusetti; kitara|varakitara|sähkökitara; akustinen kitara|akkari; kitaravahvari|kitaravahvistin|marshall; bassovahvari|bassovahvistin; jesari|teippi|ilmastointiteippi; kasettinauhuri|äänityslaite|nauhuri; vahvistin|lauluvahvistin; hiki|hien haju|haju; pizzalaatikot|pizza; valkotaulu|ilmoitustaulu|tussitaulu; energiajuoma|energiajuomatölkki; roskis|roskakori; kahvikuppi|muki|kahvimuki
++60 kylmyys|kylmä; bändin logo|logo; lumityökalu|lumilapio; akku|paristot; hattu|pipo; *bändikaverit|kaverit; *limsa|limu; *patja; *vessapaperi|talouspaperi
+@sanat2-studio
+=mikkiteline|mikkitolppa|mikkiständi; mikrofoni|laulumikki|mikki|shure|neumann; kuulokkeet|kuulokemikrofoni|kuulokemikki; tietokone|kannettava|pc|läppäri; nappulat|nappuloita ja säätimiä|sliderit|liukusäätimet|säätimet; äänieriste|akustointi|äänieristys; tuoli|konttorituoli|työtuoli; pop-filtteri|poppisuoja|popsuoja; äänityskoppi|laulukoppi|äänikoppi|koppi; kaiutin|genelec|studiomonitorit|genelecit; mikseri|tiski|miksauspöytä|äänipöytä; äänittäjä|miksaaja|äänimies; laulaja|artisti; tupakka|tuhkakuppi
++45 *artisti|muusikko; *ikkuna|lasi-ikkuna; *monitori|studiomonitori; *kahvikuppi|kahvimuki
+@sanat2-keikkabussi
+=kuljettaja|autokuski|ajaja|bussin kuljettaja|bussikuski|kuski; merkkarit|merkkarimyyjä|fanituotteet|bändipaidat|paitoja; bändärit|groupie|fanit; vessa|haiseva vessa; jääkaappi|minibaari|baari; bändi|muusikot|bändin jäsenet; penkit|bussin penkki; sänky|bunkka; rahakassa|kassalipas|rahat; tarra|graffiti; matkalaukku|laukku; basso|bassokitara; kitara|sähkökitara|akustinen kitara|kitarat; pullot|tyhjät pullot; roudari|roudarit
++45 *tyttöystävä|poikaystävä; *tavaratila|peräkontti; *lattia|matto; *viltti|peitto; *ruoka
++75 nukkuva rumpali|nukkuva ihminen|nukkuja|kuorsaus; *vaihdekeppi; *jarru|jarrut; *käytävä; *tietokone|läppäri; makuupussi
+@sanat2-yleisossa
+=fani|diggari|fanipoika|fanityttö|superfani|faniryhmä; humalainen|känniääliö|kännikala; sammunut|sammunut ihminen|nukkuva mies; itkevä fani|itkevä tyttö|kiljuva fani|itkijä; kännykällä kuvaaja|nainen kuvaamassa|kuvaava ihminen|videon kuvaaja; tiktokkari|tiktokkaaja|somettaja; järjestyksenvalvoja|poke|vartija; kaveri|paras kaveri|bestis; ex|entinen poikaystävä|entinen tyttöystävä|eksä; äiti|äitini|mutsi|äitee; isä|isäni|faija|isukki; hevari|heviukko|hevimies; tanssija|tanssiva mies|tanssiva nainen; ukko|äijä; pussaileva pari|suuteleva pari; pitkä mies|pitkä ihminen; minä|minä itse|mä; lapsi|äiti ja lapsi|lapset; tyttö|pikkutyttö; mies|setä
++45 *mummo|isoäiti|mummi; *vaari|pappa|ukki; *vaimo; *eläkeläinen; *punkkari|punkki; *keski-ikäinen mies|keski-ikäinen; *nuori|nuoret
++70 seuralainen|deitti|treffikumppani; hattupäinen mies|hattupäinen nainen|lippisjätkä|lippispäinen mies; naamioitunut|pukeutunut ihminen|naamiaisasuinen; tylsistynyt mies|tylsistynyt puoliso; rikas|rikas ihminen; rekkakuski|rekkamies; *tytär|tyttäreni; *poikani; lyhyt ihminen|pätkä|lyhyt nainen
+@sanat2-taustamusa
+=vaatekauppa|hoo ämmä|h&m|hm|vaateliike|henkkamaukka; huoltoasema|huoltis|bensa-asema|bensis; baari|yöbaari|pubi; laiva|laivan käytävä|laivan aula; laskettelurinne|rinne|hiihtokeskus; jäähalli|luistelukenttä; museo|galleria|taidegalleria; vessa|ostoskeskuksen vessa|ravintolan vessa; koti|olohuone|keittiössä; juhlat|pikkujoulut|synttärit; radio|radio-ohjelma; hammaslääkäri|hammashoitola|hammaslääkärin vastaanotto; kauppa|prisma|k-market|s-market|s-marketti|lidl|citymarketti|sale; juna-asema|rautatieasema; puhelinjono|pankin puhelinjono|kelan puhelinjono|jonotusmusiikki; suihkussa|suihku; pihalla|piha; hotelli|hotellin aula
++70 leikkipuisto|hoplop|sisäleikkipuisto; vankila; *navetta; *rantabaari; *autopesula; *kebabpaikka|kebabravintola|pizzeria
+@sanat2-soittoaani
+=vanha puhelin|vanha puhelimen soittoääni|lankapuhelin; soittokello|perus pirinä|pirinä|vanhan puhelimen pirinä; lempibiisi|lempilaulu|suosikkikappale|suosikkibiisi|oma biisi; possu|possun röhkiminen|röhkinä|sika; puro|veden solina|puron solina|vesi; nuotio|tulen rätinä; summeri|tut tut|tuut tuut; sireeni|poliisisireeni|hälytysääni; trumpetti|trumpettifanfaari|fanfaari|torvisoitto; huuto|herätys huuto|mies huutaa|herätyshuuto; viheltely|vihellys ääni|vihellys; opening|avaus; kitara|kitaramusiikki; super mario|peliääni|pelimusiikki; elokuvan tunnari|tv-sarjan tunnari|sarjan tunnari; iphone|iphonen soittoääni|iphonen herätysääni|iphonen ääni; nokia-tune|nokian soittoääni; samsungin soittoääni|samsung|samsungin ääni; marimba|marimba-soittoääni; herätyskello|herätyskellon pirinä; kissan naukuminen|maukuminen|kissan maukuminen; piano|pianonsoitto
++60 aseen laukaus|laukaus|ase; pop|poppi|popmusiikki; by the seaside|seaside; chimes; bulletin; crystals; signal; uplift; morning flower; hymni|virsi; leijonien maalilaulu|maalilaulu; tietokone|tietokoneen ääni; *radar; *silk; *over the horizon
+@kisat-musiikkilehti
+=Soundi|soundi-lehti|soundi lehti; Rumba|rumba-lehti; Suosikki|suosikki-lehti; Sue|sue-lehti; Rolling Stone|rolling stones; Musa|musa-lehti|musalehti; Basso|basso media|basso-lehti; Kaaoszine|kaaoszine.fi|kaaos; Kerrang!|kerrang magazine
++75 Kansanmusiikki|kansanmusiikki-lehti; Friiti; Kompositio; Folk Extreme
+@kisat-musiikkipalkinto
+=Emma|emma-patsas|emat|emmagaala|emma-pysti|etno-emma|jazz-emma; Grammy|grammy award|grammi|grammi-palkinto; Brit Awards|brit-palkinto|brittiawardsit|brits; MTV Video Music Awards|mtv vma|vma; American Music Awards|amas; bet awards|bet; tangokuningatar|vuoden tangokuningatar; mercury-palkinto|mercury prize; golden globe -palkinto|golden globe; tony awards|tony-palkinto; polar|polar-palkinto|polar music prize; hall of fame|rock and roll hall of fame; vuoden levy|vuoden albumi; diamond award|timanttilevy
++90 Janne-palkinto|janne
+@kisat-keikkakalusto
+=vahvistin|nupit ja kaapit|nupit|nuppi|vahvarit; mikrofoni|mikit|langaton mikki; mikkiteline|mikkitolppa; jatkojohto|roikka|jatkoroikka|pistorasia; plektra|varaplektra; efektipedaali|kitarapedaali|säröpedaali; kitarahihna|kitararemmi|hihna; kielet|kitarankielet; jakkara|pianotuoli|rumpupenkki; kitaralaukku|soitinlaukku|kantolaukut|flightcase; rummut|rummut ja symbaalit; bassokaappi|bassovahvistin; soittimet|skeba; monitorit|monitori; myyntipöytä|merkkarit|fanituotteet; akku|laturi
++75 deodorantti|dödö; lompakko; liekinheittimet|tulet|pyrotekniikka; siivoustarvikkeet|rätti
+@kisat-festarit-asia
+=humalaiset|känniset ihmiset|känniläisiä|juopot; bajamaja|festarivessa|vessa|bajamajan haju; bajamajajono|vessajono; haju|pissan haju|virtsan haju; oksennus|oksentelu|oksentava ihminen; pisuaari|mies pissalla|pissaava mies|puskapissa; jono|ruokajono|lippujono|rannekejono; sammuminen|sammunut|sammuneita; mutapelto|kurarapakko|lätäkkö; muta|savi|kura; pukeutuminen|hassut asut|hassu hattu|hassuja asuja; korkeat hinnat|kalliita hintoja|kalliit juomat|kalliit hinnat|kallis kalja; kännykkämeri|kännyköitä|puhelimia ilmassa|kännykän valot; peruttu keikka|peruuntunut keikka|peruutus; huvipuistolaite|huvilaitteet|maailmanpyörä|benji-hyppy; paitamyynti|fanituotteet|levyjä|merkkarit; ihmispaljous|tungos|ruuhka|väkijoukko; järjestyksenvalvoja|järjestysmies|järkkäri; kipeät jalat|jalkakipu|kipeät varpaat; hyvä fiilis|hyvä meno|hyvä tunnelma|tunnelma; tupakka|nuuska; moshpit|pitti|pogo; crowdsurffaus|surffaus yleisön päällä|yleisösurffaus; pullonkerääjä|pantti|pantin kerääjä; teltta|telttakylä|telttailu; laukkutarkastus|turvatarkastus; anniskelualue|kaljateltta|baariteltta|olutteltta
++45 *aurinko|auringonpaiste|helle
++60 led-näyttö|led-ruutu|screeni|iso ruutu; pitkä ihminen edessä|pitkä mies edessä; hartioilla istuja|hartioilla istuva tyttö|reppuselässä; vessapaperi|vessapaperin puute; ruoho|nurmikko; yö|kesäyö; kortilla maksaminen|kortti|maksaminen; kauniit ihmiset|komeat miehet; *järvi|ranta|uiminen; *bussi|bussimatka; *ampiainen
+# Hahmot on tarkistettu en.wikipedian artikkelista "Masked Singer Suomi" (kaudet 1-8 ja joulujaksot): kaikki ovat jo listalla.
+@kisat-masked-hahmo
+=Dragon|lohikäärme|lohari; Peacock|riikinkukko; Alien|avaruusolio|ufo; Fenix|feenikslintu|feeniks; Tikru|tiikeri; Musta-Lammas|lammas|mustalammas; Hiirulainen|hiiri; Murkku|muurahainen; Kylpyankka|ankka|kumiankka; Vihikoira|verikoira|koira|hauva; Pupu|jänis|kani; Hevonen|heppa; Mansikki|lehmä; Sikapossu|sika|possu; Metsäpeikko|peikko; Kontiainen|myyrä|maamyyrä; Haisunäätä|skunkki; Hurja Mangusti|mangusti; Räsynukke|nukke; Kaappikello|kello; Tohtori|lääkäri|tohtori hahmo; Talkkari|talonmies; Yö ja Päivä|yö|päivä; Kruuna ja Klaava|kruunaklaava|kruuna|klaava; Pipari|piparkakku; Joulupallo|joulukuusen pallo; Ilopilleri|pilleri; Kiuas|saunan kiuas|sauna; Heinäseiväs|heinäpaali|heinä; Fikkari|taskulamppu; Papparainen|vaari|pappa|ukki; Kakka|kakkaemoji; AI|tekoäly; Co2|hiilidioksidi; Jaguar|jaguaari; Panda|pandakarhu|bilepanda; Pellet|pelle|klovni|klovnit; Poppari|popcorn|popparit|popkorni; Hertta|sydän; Geggonen|gekko; Taikahattu|hattu|taikurin hattu; Kuoriainen|koppakuoriainen; Kukkakärpänen|kärpänen; Kalakukko|kukko; Tikkari|tikkunekku; Bulldog|bulldoggi; Dino|dinosaurus; Lahjasäkki|lahja|joululahja; Poro|petteri punakuono; Örkki|örkkihahmo; Hodari|hotdog|hot dog; Hattara|hattarahahmo; Kissa|kisu|kisuli; Euroviisu|euroviisut
+@arki-radiot
+=Auran Aallot|radio auran aallot; Radio Sandels|sandels; Radio Suomipop|suomi-pop|radio suomi pop; Radio Peili|peili; Radio Classic|classic; Radio SuomiRock|suomirock
+@arki-soitinmerkit
+=Fender|fender stratocaster|fenderi; Yamaha|jamaha|clavinova|jamahaa; Petrof|petrof piano|petrof-piano; hellas-pianot|hellas|hellas piano; Roland|roland v-drums; Pro-Mark|promark
++60 Rhodes|fender rhodes|rhodes-piano; Adler; Ensoniq
+@arki-kitaramerkit
+=Yamaha|jamaha|jamahaa; Squier|fender squier|squire; Fender|fenderi|stratocaster|telecaster; Gibson|gipson|les paul|gibson les paul
+@arki-audiomerkit
+=Sennheiser|senkat|senheiser|sennheizer; Apple|earpods|airpodit|air podsit; Sony|wh-1000xm4|wh-1000xm5; Marshall|marshal; Audio-Technica|audiotechnica; Samsung|galaxy buds
++60 Google Nest|google home; Amazon Echo|alexa|echo dot
+@arki-sovellukset
+=Youtube Music|youtube premium|juutuub|jutube|juutube; FL Studio|fruity loops|fruityloops; Shazam|shazaam; SoundCloud|sound cloud|soundcloud go; TikTok|tiktok-sovellus; Supla|suppla; karaoke-sovellus|karaokesovellus|karaoke; Napster|napster-lataus
+@arki-musiikkipelit
+=Dance Dance Revolution|tanssimatto|tanssimattopeli|dance mat; Friday Night Funkin'|fnf; Piano Tiles 2|piano tiles; Beatstar|beat star; SingStar|sing star|singstar-peli|playstation karaoke; musavisa|musiikkivisa|musatietovisa
+@arki-tvohjelmat
+=Masked Singer Suomi|naamiolaulajat|maskilaulajat|maski-ohjelma; Bumtsibum|bum tsi bum|bumtsi bum; Talent Suomi|suomen talent|talent
+@arki-artistielokuvat
+=Judy|judy garland
+@arki-musikaalielokuvat
+=Laulavat sadepisarat|laulan sateessa|singin in the rain; Kaksin karkuteillä|tangled|tähkäpää; Pieni kauhukauppa|pikku kauhukauppa
+@arki-tanssielokuvat
+=full monty|housut pois|housut pois!
+@kisat-keikkapaikka-suomi
+=Helsingin olympiastadion|stadion helsinki|stadikka|olympiastadion; Helsingin jäähalli|vanha jäähalli|nordenskiöldin jäähalli; Himos|himoslomat; Törnävänsaari|provinssi|provinssirock; mehtimäki|joensuun areena|areena joensuu; Nosturi|nosturi helsinki; Kulttuuritalo|kulttuuritalo helsinki; Logomo|logomo turku; The Circus|the circus helsinki; Tanssisali Lutakko|tanssisali lutakko jyväskylä; Kirjurinluoto Arena|porin kirjurinluoto; Finlandia-talo|finlandia; Nokia Arena|tampereen kansi-areena
++150 Hyvinkään lentokenttä|hyvinkään lentokenttäalue
+@kisat-areena-maailma
+=Tallinnan laululava|laulukenttä|laululava; Camp Nou|nou camp; Tukholman olympiastadion|stadion tukholma
+@kisat-k-sana
+=komppi|komppaus|kompata|komppaaminen; kappale|kappaleen nimi; korkea ääni|kimeä ääni; kapulat|kapula
++60 komppikitara; country|kantrimusiikki; kamarikuoro; kuorolaulu|kuorolaulaja; keikkakalenteri; koreografia
++90 korotusmerkki; kitaraliike|kitarakauppa; kopina; kolina; korvanappi; kitarakoppa; kotistereot|koti-stereot
+# Peli tulkitsi nämä väärin toiseksi sanaksi (esim. "nauraminen" -> "kissa").
+@s8-sana-keittiorumpu
+=kattilankansi|padan kansi|pannunkansi
+@s8-sana-kaiutin
+=ghettoblaster|boomboxi|boomboksi|boom box; tietokone|läppäri
+@sanat-kitaranosa
+=plektrasuoja|suoja; hihnatappi|pultti; merkkipisteet|helmiäiskoristeet|koristeet
+@sanat-lava-ihminen
+=roudari|lavateknikko|lavateknikot
+@sanat-festariruoka
+=karkki|karamelli|karkit
+@sanat-lastenlaulu
+=lehmä|ammu|ammuu; peruna|pottu|perunat; uni|nukkumaan|nukkumaanmeno; koira|piski
++60 *ukko|akka|ukko nooa; *pipi|laastari
+@kisat-musiikkipalkinto
++100 Grammis-palkinto|grammis|ruotsin grammis; NRJ Music Awards|nrj awards|energy awards
+@kisat-keikkakalusto
+=kitaralaukku|laukut|laukku
+@kisat-festarit-asia
++75 puska|pusikko|puskapissa; akku loppuu|akku loppu|puhelimen akku
+@s8-sana-narisee
+=polkupyörä|polkimet; tuulilasinpyyhkijät|lasinpyyhkimet
++60 *ketju|ketjut|pyörän ketju
+@s8-sana-kauhu
+=nauru|nauraminen; moottorisaha|moottorisahan ääni|moottorisahan käynnistys
++75 *auton ääni|auto|moottorin ääni
+@s8-sana-kouluaani
++75 *veden lorina|hanan ääni|vesihana|hana; tietokoneen hurina|tietokone; *matematiikka|laskeminen
+@s8-sana-kuulosuojaimet
+=baarimikko|klubityöntekijä|yökerhon työntekijä|baarityöntekijä
+@r8-sana-musiikkiluokka
+=kynä|penaali|kynät
+@r8-sana-yokerho
+=diskopallo|pallo; narikka|takkijono|narikkajono
++60 *tytöt|tyttöjä|naisten vessa
+@r8-sana-tanssitunti
+=balettipuku|tanssiasu|tanssivaatteet; tanssija|ballerinat|ballerina
++45 *t-paita|tpaita|teepaita
++60 *naiset|naisia; *miehet|miehiä
+@r8-sana-soitinkauppa
+=rumpujakkara|soittotuoli|pianotuoli
+@r8-sana-katusoittaja
+=matto|alusta|istuinalusta
+@r8-sana-tanssilava
++60 *korkokengät|korkkarit|korkkari; *verkkarit|verkkahousut|collegehousut
+@r8-sana-euroviisut
++60 *mekko|iltapuku|upea mekko; tulkki|viittomakielen tulkki; *mikko silvennoinen|mikko|silvennoinen
+@r8-sana-joulujuhla
+=joulukoristeet|adventtikynttilät; kaiuttimet|kajarit
++45 *valokuvat|valokuvia|valokuvaus|kuvaaminen
+@r8-sana-hiustyyli
+=letit|lettitukka|bokserletit; rasvainen|likainen
+@r8-sana-ihmisaani
+=naksautus|naksahdus; nivelten naksuminen|polven naksahdus|hartioiden naksuminen|nivelten naksutus; maiskutus|maiskuttelu
+@r8-sana-stadion
+=pillin vihellys|pillin ääni|pillin soitto; nauru|nauraminen
+@r8-sana-kaupunkiaani
+=nastarenkaat|renkaiden ulina|renkaiden vinkuna
+@r8-sana-tanssiliike
+=potku|jalkapotku|korkea potku; kuperkeikka|voltti|volttti
+@r8-sana-tanssipaikka
+=tanssisali|studio
++60 *liikuntasali|urheilutalo|urheiluhalli|jumppasali; *tanssiaiset|ballit|hovitanssiaiset
+@r8-sana-kulkuneuvo
+=Porsche|porssi|porsche 911; Raketti|rocketman
+@sanat-joululaulun-aihe
+=joulupukki|santa|santa claus
+@sanat-hevivaate
+=hame|musta hame|minihame; nahkatakki|rokkitakki
+@sanat-kotiaani
++60 *kärpänen|kärpäset; *remontti|naapurin poraus|naapurin remontti
+@sanat-elainaani
+@sanat-luontoaani
+=aallot|meren ääni|merenkohina
+@sanat-lastenlaulu
++60 *jaakko kulta|jaakko
+@sanat-pakkaus
+=telttakepit|telttakiilat|kiila
+@s8-sana-keikkajuliste
+=tähti|tähdet
+@r8-sana-kasvi
+=Minttu|peppermint|piparminttu
+@kisat-musiikkilehti
+# Samat asiat kahdella nimellä kärjessä
+@sanat-pakkaus
+=hammastahna|tahna; ilmapumppu|patjapumppu
+@sanat2-yleisossa
+=humalainen|känninen mies|känninen; teini|teini-ikäinen|teinityttö|teinipoika
+@sanat2-treenikamppa
+=mikkiteline|mikrofoniteline; mikrofoni|laulumikki; johto|kitarapiuha; kaiutin|laulukaiuttimet; plektra|plektrat
+@sanat-fanituote
+=huppari|college|collegepaita; juliste|juliste seinälle; vinyyli|älppäri|signeerattu vinyyli
+@kisat-keikkakalusto
+=äänentoisto|pa-systeemi; rumpukapulat|varakapulat; korvanapit|in ear monitorit|korvamonitorit; monitorit|lattiamonitori
+@r8-sana-ihmisaani
+=huohotus|hengästyminen|hengästys
+@sanat2-studio
+=äänityskoppi|laulukaappi
+@sanat-tilaisuus
+=pikkulaskiainen|laskiainen; keikka|klubi-ilta
+@r8-sana-yokerho
+=jono|sisäänpääsyjono
+@sanat-festariruoka
+=pizza|pitsaslaissi|pizzaslice; metrilaku|lakupatukka
+@sanat2-soittoaani
+=värinä|pelkkä värinä|tärinä; sireeni|hälytysajoneuvo
+@kisat-festarit-asia
+=vesipiste|vesi
+@kisat-musiikkitermi
+=tauko|paussi|taukomerkki; intro|johdanto; risti|korotusmerkki|ylennysmerkki; interlude|välisoitto; triolit|trioli; septimisointu|seiskasointu|septimisoinnut
++60 *C-avain; *sävelkorva|absoluuttinen sävelkorva; kesto|nuotin kesto|aika-arvo; *säveltaso|sävelkorkeus; aksentti|korko; harmonisointi|soinnutus
+@kisat-ammatti
+=viulisti|viulunsoittaja; nuottien tekijä|nuotinkirjoittaja|nuotintaja; keikkajärjestäjä|keikkamyyjä
++60 *kuorolaulaja|kuorolainen|kuoron jäsen; *säestäjä|pianosäestäjä; häämuusikko|hääbändin soittaja; *musiikkitoimittaja|musiikkijournalisti

@@ -44,3 +44,8 @@ TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.
   x5-sanat, x6-uudet (25 kysymystä), x7-karjet; järjestys: t4-artistit.py y1-jarjestys x3-… x4-… x5-… x7-… x8-oma-jarjestys.txt
 - Kesken: x1:stä puuttuvat Kirka, Paula Koivuniemi, Frederik, Loiri, Pikku G, Chisu, PMMP, Erin, Apulanta (`x1-suomituotanto.py hae` jatkaa)
 - Ei käyty läpi: r8-sana ja arki vastauksilla kokeillen, s8-/r8-biisi-kärjet, alkukirjainkysymysten järjestys
+
+## Swarmi 24.12. klo 12.50-13.17 UTC
+- y2-suomituotanto (34 artistia), y3-kirjaimet, y4-sanat, y5-biisinimet, y6-vuosikymmenet; y7-katalogi palauttaa HittiSpotin biisien vuosikymmenet
+- järjestys: t4-artistit.py y9-jarjestys y2-… y4-… y6-… y5-… y3-kirjaimet-jarjestys.txt (tukee nyt myös alkukirjainkysymyksiä)
+- Älä aja y3-kirjaimet.py:tä uudelleen, kun valimuisti/peli2 on päivitetty

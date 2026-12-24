@@ -861,7 +861,7 @@ for lid in sorted(KAYTOSSA):
         print("tasainen kärki, suosio sijasta:", lid)
 # Pelaajalle näkyvä nimi siistiksi: hakasulkujen lisätiedot pois ("[MTV
 # Unplugged]") ja lähteen rikkinäiset ääkköset oikeiksi. Vanha asu jää aliakseksi.
-RIKKI = {"Elžmžn Ja Kuoleman Tanssi": "Elämän ja kuoleman tanssi", "Filmitžhti": "Filmitähti",
+RIKKI = {"Viimeinen yo": "Viimeinen yö", "Elžmžn Ja Kuoleman Tanssi": "Elämän ja kuoleman tanssi", "Filmitžhti": "Filmitähti",
          "Kaukosžždin Ja Kaljapullo": "Kaukosäädin ja kaljapullo", "Mennžžn Karjalaan": "Mennään Karjalaan",
          "Mikž Meno Tžžllž On Pžžllž": "Mikä meno täällä on päällä", "Palava Sydžn": "Palava sydän",
          "Sitž Tai Tžtž": "Sitä tai tätä", "Tžynnž Elžmžž": "Täynnä elämää", "Yhtenž Ynž": "Yhtenä yönä",

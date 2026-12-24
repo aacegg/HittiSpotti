@@ -38,7 +38,7 @@ for (const s of katalogi) {
   if (v) kirjaa("vuosikymmen", kelpaa(v, nimi), `${nimi} (${s.year})`);
 }
 for (const [avain, [n, huonot]] of Object.entries(tulos)) {
-  vaita(`kappaleluettelon biisi kelpaa: ${avain} (${n - huonot.length}/${n})`, n > 700 && huonot.length <= n * 0.005, huonot.slice(0, 15).join("; "));
+  vaita(`kappaleluettelon biisi kelpaa: ${avain} (${n - huonot.length}/${n})`, n > 700 && huonot.length <= n * 0.005, huonot.slice(0, 40).join("; "));
 }
 
 // Aiemmin puuttuneita suomalaisia biisejä (kerays/deezer.py).

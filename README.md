@@ -330,6 +330,10 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
 - **Putki ja omat tilastot** ovat vain selaimessa (`historia`) ja laskevat
   vain päivän pelin. Testisivun `?p=`-päivät ja vapaa peli eivät kuulu
   niihin. Testi: `node testit/harvinainen-tilastot.mjs`.
+- **Äänet** tehdään selaimessa (`aanet` harvinainen.js:ssä), ei tiedostoja.
+  Voimakkuus on pääpelin asetus, kaiutinnappi vaientaa.
+- **Ohjeteksti** on valmiina ohjeet.html:ssä kommentissa (`LEVYJAHTI`), ja
+  se otetaan käyttöön, kun peli julkaistaan.
 - **Vastaukset eivät näy selaimelle.** Kysymykset ja vastauslistat ovat
   tilastopalvelimen omina tiedostoina (`palvelin/harvinainen/`, Workerin
   `[assets]` ja `run_worker_first`), eivät sivustolla. Selain saa vain

@@ -21,7 +21,7 @@ Aamun kierros (kopio valimuisti/peli2, otettu 4. rakennuksesta):
 - [x] t2-tyylibiisit: ulkom-*, hitit-ulko-*, hitit-suomi-*: 60 tutuinta biisiä kysymystä kohti, puuttuvat ja järjestys
 - [x] t3-ihmiset: ihmiset-*, yhtye-*, maat-*, suomart-*, tyylien artistit: kuolleet, iät, kansalaisuudet, puuttuvat tutut nimet
 
-t3:sta jäivät käymättä suomart-, artnimi- ja tyylien artistit (käyttöraja). Kun t3-ihmiset.py ajetaan, aja sen jälkeen t3-maat.py.
+t3:sta jääneet suomart-, artnimi- ja tyylien artistit tehtiin t4-artistit.py:llä. Kun t3-ihmiset.py ajetaan, aja sen jälkeen t3-maat.py.
 
 Jokaisen kierroksen jälkeen: tee_peli.py, testit, swarmi/vertaa.mjs, commit, push ja palvelimen julkaisu
 TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.

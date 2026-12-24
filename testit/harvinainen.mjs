@@ -147,6 +147,8 @@ tunnistaa("suomalaiset-alku-k", "Kaija Koo", "Kaija Koo");
 tunnistaa("suomalaiset-alku-k", "Sanni", "Sanni", false);
 tunnistaa("maat-brittilainen-yhtye", "beatles", "The Beatles");
 tunnistaa("maat-brittilainen-yhtye", "Abba", "Abba", false);
+tunnistaa("s8-biisi-mitta", "1972", "1972");
+tunnistaa("s8-biisi-mitta", "vuonna 85", "Vuonna 85");
 tunnistaa("soitin", "kitara", "kitara");
 tunnistaa("soitin", "mikrofoni", null);
 tunnistaa("kielisoitin", "kantele", "kantele");

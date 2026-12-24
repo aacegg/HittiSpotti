@@ -47,6 +47,7 @@
   };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
+  const HIIRI = matchMedia("(pointer: fine)");
   const tila = { pvm: paivaAvain(), kysymykset: [], peli: null, nyt: 0, ajastin: 0, alkaa: 0, loppuu: 0, odottaa: false, vapaa: false, testiPaiva: false };
   const tallenna = () => store.set(tila.vapaa ? "vapaa" : tila.pvm, tila.peli);
   const yhteensa = () => tila.peli.vastaukset.reduce((a, v) => a + ((v && v.pisteet) || 0), 0);
@@ -514,7 +515,7 @@
     $("h-kysymys").classList.add("h-lukee");
     nayta("kysymys");
     // Puhelimella näppäimistö aukeaa vasta, kun pelaaja napauttaa kenttää.
-    if (matchMedia("(pointer: fine)").matches) $("h-kentta").focus();
+    if (HIIRI.matches) $("h-kentta").focus();
     clearInterval(tila.ajastin);
     tila.alkaa = Date.now() + LUKUAIKA * 1000;
     tila.loppuu = tila.alkaa + AIKA * 1000;
@@ -571,7 +572,7 @@
     piilotaEhdotus();
     $("h-viesti").textContent = "Kirjoita tarkemmin tai keksi toinen.";
     $("h-kentta").focus();
-    $("h-kentta").select();
+    if (HIIRI.matches) $("h-kentta").select();
   }
 
   async function yrita(pakota = false) {
@@ -619,7 +620,9 @@
     $("h-lomake").classList.remove("h-ravistus");
     void $("h-lomake").offsetWidth;
     $("h-lomake").classList.add("h-ravistus");
-    $("h-kentta").select();
+    // Kosketusnäytöllä kenttä tyhjenee: valittu teksti avaisi Androidissa
+    // kopiointivalikon näppäimistön päälle. Hylätty vastaus näkyy viestissä.
+    if (HIIRI.matches) $("h-kentta").select(); else $("h-kentta").value = "";
     // Aika voi loppua odotuksen aikana.
     if (Date.now() >= tila.loppuu) ohita();
   }
@@ -1018,6 +1021,9 @@
     $("h-aanet").addEventListener("click", aanet.vaihda);
     $("h-aanet").addEventListener("pointerdown", (e) => e.preventDefault());
     $("h-aloita").addEventListener("click", () => { tila.nyt = tila.peli.vastaukset.length; aloitaKysymys(); });
+    // Vastaa, Kyllä ja En eivät vie kohdistusta kentästä. Muuten näppäimistö
+    // sulkeutuisi ja nousisi heti takaisin.
+    $("h-lomake").addEventListener("mousedown", (e) => { if (e.target.closest("button")) e.preventDefault(); });
     $("h-lomake").addEventListener("submit", (e) => { e.preventDefault(); yrita(); });
     $("h-en").addEventListener("click", hylkaaEhdotus);
     // Napit eivät vie kohdistusta kentästä, joten näppäimistö ei sulkeudu.

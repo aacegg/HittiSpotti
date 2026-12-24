@@ -19,6 +19,7 @@ Aiheet tärkeysjärjestyksessä (merkitse tehdyksi):
 Aamun kierros (kopio valimuisti/peli2, otettu 4. rakennuksesta):
 - [x] t1-biisinimet: nimet-*, r8-biisi-*, s8-biisi-*: tutut suomalaiset ja ulkomaiset biisit, joilta puuttuu tagi
 - [x] t2-tyylibiisit: ulkom-*, hitit-ulko-*, hitit-suomi-*: 60 tutuinta biisiä kysymystä kohti, puuttuvat ja järjestys
+- [x] u1-nimet: nimeen perustuvat kysymykset täydennetty pelin omista listoista (aja, kun isot listat kasvavat)
 - [x] t3-ihmiset: ihmiset-*, yhtye-*, maat-*, suomart-*, tyylien artistit: kuolleet, iät, kansalaisuudet, puuttuvat tutut nimet
 
 t3:sta jääneet suomart-, artnimi- ja tyylien artistit tehtiin t4-artistit.py:llä. Kun t3-ihmiset.py ajetaan, aja sen jälkeen t3-maat.py.

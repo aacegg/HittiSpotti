@@ -14,8 +14,8 @@ from collections import defaultdict
 T = Path(sys.argv[1]); HAK = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(HAK), str(T)]
 from nimet import nrm
-from raaka import kopio, raaka
-Q = json.load(open(HAK / "valimuisti/peli/kysymykset.json"))["kysymykset"]
+from raaka import kopio      # lukee pelin kopion, johon s1-s3 on lisätty (base/)
+Q = json.load(open(T / "base/kysymykset.json"))["kysymykset"]
 QI = {q["id"]: q for q in Q}
 LAULU = re.compile(r"^(hitit-biisit|nimet2?-biisit|perinne-(?!tangokun)|ulkom-(.*biisi|espanj.*|grammy)$|uudet-(kirjain|kaksi|vanha)|(biisit|bm|tutut)-|kisat-vainelamaa-biisi|euroviisut-kappaleet|tapahtumat-(umk|emma)-biisit)")
 the = lambda s: re.sub(r"^the ", "", s)
@@ -24,23 +24,12 @@ def lista(l):
     if l not in rivit: rivit[l] = kopio(l)
     return rivit[l]
 LISTAT = {q["l"] for q in Q}
-RAW = raaka(LISTAT)
-S_MUUT = defaultdict(dict)      # muiden yöajojen asettamat suosiot: ei koskaan lasketa niitä
-for f in sorted(glob.glob(str(HAK / "data/korjaukset/s*.json"))):
-    if "s7-" in f: continue
-    for l, d in json.load(open(f)).get("suosio", {}).items(): S_MUUT[l].update({nrm(n): float(x) for n, x in d.items()})
+RAW = json.load(open(T / "base/raw.json"))
 def tayttaa(r, e):
     t = r[4].split()
     if any(not any(x in t for x in g) for g in e.get("t", [])): return False
     n = nrm(r[2])
     return (not e.get("a") or the(n).startswith(e["a"])) and (not e.get("s") or e["s"] in n)
-# Listat, joilla kopion suosio on sama kuin raakasuosio (ei muunnettu sijasta).
-_sama = {}
-def sama(l):
-    if l not in _sama:
-        v = [(r[3], float(RAW[l][nrm(r[2])])) for r in lista(l)[:1500] if RAW[l].get(nrm(r[2])) is not None]
-        _sama[l] = bool(v) and sum(abs(a - b) <= 0.01 * max(a, b) for a, b in v) > 0.9 * len(v)
-    return _sama[l]
 sop = {}
 def sopivat(qid):
     if qid not in sop: q = QI[qid]; sop[qid] = [r for r in lista(q["l"]) if tayttaa(r, q["e"])]
@@ -49,7 +38,7 @@ def raw(l, rs, sija):
     """Raakasuosio, jolla uusi vastaus asettuu rivien rs sijalle sija."""
     v = []
     for r in rs[max(0, sija - 2):sija + 6]:
-        x = r[3] if sama(l) else RAW[l].get(nrm(r[2]))
+        x = RAW[l].get(nrm(r[2]))
         if x is not None: v.append(float(x))
     if not v: return None
     v.sort(); return v[len(v) // 2]
@@ -60,8 +49,7 @@ def nimio(l):
     return nimet[l]
 def nosta(l, nimi, s, pakko=False):
     if s is None: return
-    if S_MUUT[l].get(nrm(nimi), 0) >= s: return
-    nyt = nimio(l)[nrm(nimi)][3] if sama(l) else RAW[l].get(nrm(nimi))
+    nyt = RAW[l].get(nrm(nimi))
     if nyt is not None and float(nyt) >= s: return
     suosio[l][nimi] = round(max(s, suosio[l].get(nimi, 0)), 3)
 def lis(l, n, sija=None, t=(), a=()):
@@ -76,8 +64,9 @@ Harry Crosby|Eino Rautavaara|LiSA|Emma Bunton|Bardot|Blunt|Angèle Van Laeken|We
 Aika|lira|+suomi-iskelmä|The Chicken|anniskelualue""".replace("\n", "").split("|"))
 for l, pieni, iso, sp, si in json.load(open(T / "dup.json")):
     if pieni in EI or re.match(r"^(r8-|sanat|laulut-|teema-|tilanne-|arki-(musiikkiel|musikaali|artistiel|tanssiel|tvoh)|levyt-sound|kisat-(festarit|keikkakal))", l): continue
+    if l == "hitit-biisit" and not {t for t in nimio(l)[nrm(pieni)][4].split() if t[:2] == "v-"} & set(nimio(l)[nrm(iso)][4].split()): continue
     x = RAW[l].get(nrm(iso))
-    x = float(x) if x is not None and not sama(l) else raw(l, lista(l), si)
+    x = float(x) if x is not None else raw(l, lista(l), si)
     if x: nosta(l, pieni, x)
 # 2. Kokeillut vastaukset, joista tuttu vastaus sai liikaa pisteitä.
 OUDOT = {nrm(x) for x in """isa;louna;lemonator;luonteri surf;faarao pirttikangas;aikamiehet;dirty loops;yrjänä;tundramatiikka;malla;kissa;
@@ -118,12 +107,13 @@ for rivi in open(Path(__file__).with_suffix(".txt"), encoding="utf8"):
     rivi = rivi.strip()
     if not rivi or rivi[0] == "#": continue
     k, loput = rivi.split(" ", 1); l, s = loput.split(": ", 1)
-    if k == "N":
+    if k in "NS":
         if l not in QI: print("kysymys puuttuu", l); continue
-        lid = QI[l]["l"]; so = {the(nrm(r[2])): r for r in reversed(sopivat(l))}
+        lid = QI[l]["l"]; so = {nrm(r[2]) if k == "S" else the(nrm(r[2])): r for r in reversed(sopivat(l))}
         for o in osat(s):
-            n, sija = o.rsplit("@", 1); r = so.get(the(nrm(n)))
+            n, sija = o.rsplit("@", 1); r = so.get(nrm(n) if k == "S" else the(nrm(n)))
             if not r: print("ei löydy:", l, n); continue
+            if k == "S": suosio[lid][r[2]] = raw(lid, sopivat(l), int(sija)); continue
             if sopivat(l).index(r) + 1 > int(sija): nosta(lid, r[2], raw(lid, sopivat(l), int(sija)), True)
     elif k == "L":
         for o in osat(s):
@@ -146,7 +136,8 @@ for rivi in open(Path(__file__).with_suffix(".txt"), encoding="utf8"):
                     alias[lid][r[2]] |= {x.strip() for x in a.split(",") if nrm(x) not in nimio(lid)}
             if not loytyi: print("alias, ei löydy:", l, n)
     elif k == "P":
-        for o in osat(s): pois[l].add(nimio(l)[nrm(o)][2])
+        for o in osat(s):
+            if nrm(o) in nimio(l): pois[l].add(nimio(l)[nrm(o)][2])
 ulos = {"lisaa": {l: list(d.values()) for l, d in sorted(lisaa.items())},
         "alias": {l: {n: sorted(a) for n, a in d.items() if a} for l, d in sorted(alias.items())},
         "suosio": {l: d for l, d in sorted(suosio.items()) if d},

@@ -13,8 +13,14 @@ Aiheet tärkeysjärjestyksessä (merkitse tehdyksi):
 - [ ] s4-laulut: laulut-*, teema-*, tilanne-*, kisat-vainelamaa: 40 vastausta kysymystä kohti, järjestys
 - [ ] s5-albumit: loput albumit ja vuodet MusicBrainzista, suomalaiset soundtrackit
 - [ ] s6-tarkistus: r6:n festivaalit ja keikkapaikat lähteistä (Härmärock, Valtteri, Elojazz, Bar Ruma, Brummi, Leipätehdas), levy-yhtiöt, oopperat, säveltäjät
-- [ ] s7-tavallinen-pelaaja: pelaa 200 satunnaista kysymystä kuin 15-, 35- ja 70-vuotias, 15 vastausta kuhunkin, korjaa hylätyt
+- [x] s7-tavallinen-pelaaja: pelaa 200 satunnaista kysymystä kuin 15-, 35- ja 70-vuotias, 15 vastausta kuhunkin, korjaa hylätyt
 - [ ] s8-uusia: 40 uutta helppoa kysymystä (data/kerays/s8-uudet.json, id:t s8-, lisää s8- HELPOT- ja SANAKYSYMYS-ehtoihin)
 
 Jokaisen kierroksen jälkeen: tee_peli.py, testit, swarmi/vertaa.mjs, commit, push ja palvelimen julkaisu
 TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.
+
+## Koepelin poistoehdotukset (kysy käyttäjältä, ei poistettu)
+- Kotiseutu: suomart-kuopio, suomart-lahtelainen, suomart-jyvaskyla, suomart-savo, suomi-koti-oulu, suomi-koti-turku
+- Yhtyeen perustamisvuosikymmen: maat-brittiyhtye-1960..1990, maat-yhdysvaltalainen-yhtye-1960..1990
+- Kirjaimet ja nimet: suomi-alku-u, suomi-alku-y, artnimi-samat-alkukirjaimet, uudet-etunimi-antti, uudet-etunimi-jari-jani, uudet-etunimi-anna-anne, uudet-artisti-titteli
+- Muut: suomart-suomenruotsalainen, levyt-vari, kisat-masked-hahmo

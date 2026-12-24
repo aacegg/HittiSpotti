@@ -10,11 +10,16 @@ Aiheet tärkeysjärjestyksessä (merkitse tehdyksi):
 - [x] s1-elokuvat-tv: musiikkielokuvat, tanssielokuvat, elokuvat artisteista, musikaalit (suomenkieliset nimet), tv-musiikkiohjelmat
 - [x] s2-suomivuodet: suomalaisten biisien vuosikymmenet ja puuttuvat suomalaiset hitit (katalogi.json, MusicBrainz; vihjeet swarmi/r7-biisit-fi.txt, tarkistettava)
 - [x] s3-r8-kysymykset: uusien r8-kysymysten vastaukset: puhekieli, puuttuvat, järjestys, väärät
-- [ ] s4-laulut: laulut-*, teema-*, tilanne-*, kisat-vainelamaa: 40 vastausta kysymystä kohti, järjestys
+- [x] s4-laulut: laulut-*, teema-*, tilanne-*, kisat-vainelamaa: 40 vastausta kysymystä kohti, järjestys
 - [x] s5-albumit: loput albumit ja vuodet MusicBrainzista, suomalaiset soundtrackit
 - [x] s6-tarkistus: r6:n festivaalit ja keikkapaikat lähteistä (Härmärock, Valtteri, Elojazz, Bar Ruma, Brummi, Leipätehdas), levy-yhtiöt, oopperat, säveltäjät
 - [x] s7-tavallinen-pelaaja: pelaa 200 satunnaista kysymystä kuin 15-, 35- ja 70-vuotias, 15 vastausta kuhunkin, korjaa hylätyt
 - [x] s8-uusia: 40 uutta helppoa kysymystä (data/kerays/s8-uudet.json, id:t s8-, lisää s8- HELPOT- ja SANAKYSYMYS-ehtoihin)
+
+Aamun kierros (kopio valimuisti/peli2, otettu 4. rakennuksesta):
+- [ ] t1-biisinimet: nimet-*, r8-biisi-*, s8-biisi-*: tutut suomalaiset ja ulkomaiset biisit, joilta puuttuu tagi
+- [ ] t2-tyylibiisit: ulkom-*, hitit-ulko-*, hitit-suomi-*: 60 tutuinta biisiä kysymystä kohti, puuttuvat ja järjestys
+- [ ] t3-ihmiset: ihmiset-*, yhtye-*, maat-*, suomart-*, tyylien artistit: kuolleet, iät, kansalaisuudet, puuttuvat tutut nimet
 
 Jokaisen kierroksen jälkeen: tee_peli.py, testit, swarmi/vertaa.mjs, commit, push ja palvelimen julkaisu
 TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.

@@ -1,0 +1,565 @@
+{
+ "lisaa": {
+  "laulut-lasten": [
+   {
+    "n": "Muumien tunnari",
+    "a": [
+     "Muumilaulu",
+     "Muumit",
+     "Muumilaakson tarinoita",
+     "Muumilaakson tunnari"
+    ],
+    "s": 345.08
+   },
+   {
+    "n": "Pikku Kakkosen tunnari",
+    "a": [
+     "Pikku Kakkonen",
+     "Pikku Kakkosen tunnussävel",
+     "Pikku Kakkosen tunnuslaulu"
+    ],
+    "s": 334.8
+   },
+   {
+    "n": "Hiiri mittaa maailmaa",
+    "a": [],
+    "s": 112.0
+   }
+  ],
+  "laulut-kansan": [
+   {
+    "n": "Emma",
+    "a": [
+     "Emma-valssi",
+     "Oi muistatko Emma"
+    ],
+    "s": 416.88
+   },
+   {
+    "n": "Vilho ja Bertta",
+    "a": [],
+    "s": 165.28
+   },
+   {
+    "n": "Kreivin sylissä istunut",
+    "a": [
+     "Kreivin sylissä"
+    ],
+    "s": 65.16
+   },
+   {
+    "n": "Tuku tuku lampaitani",
+    "a": [],
+    "s": 214.64
+   },
+   {
+    "n": "Jos mun tuttuni tulisi",
+    "a": [
+     "Jos mun tuttuni tulis",
+     "Jospa tuttuni tulisi"
+    ],
+    "s": 200.0
+   }
+  ],
+  "laulut-isanmaa": [
+   {
+    "n": "Njet Molotoff",
+    "a": [],
+    "s": 22.96
+   },
+   {
+    "n": "Sotilaan valssi",
+    "a": [],
+    "s": 10.0
+   }
+  ],
+  "teema-valssi": [
+   {
+    "n": "Äänisen aallot",
+    "a": [],
+    "s": 490.8608
+   },
+   {
+    "n": "Que Sera, Sera",
+    "a": [
+     "Whatever Will Be, Will Be",
+     "Que Sera Sera"
+    ],
+    "s": 171.404
+   },
+   {
+    "n": "Amélien valssi",
+    "a": [
+     "La Valse d'Amélie",
+     "Valse d'Amélie",
+     "Amelie"
+    ],
+    "s": 127.4408
+   },
+   {
+    "n": "Ramona",
+    "a": [],
+    "s": 92.8832
+   },
+   {
+    "n": "Sotilaan valssi",
+    "a": [],
+    "s": 86.396
+   },
+   {
+    "n": "Merimiesvalssi",
+    "a": [],
+    "s": 92.5024
+   },
+   {
+    "n": "Lapsuuden toverille",
+    "a": [],
+    "s": 86.34
+   }
+  ],
+  "teema-humppa": [
+   {
+    "n": "Lentävä kalakukko",
+    "a": [],
+    "s": 210.868
+   },
+   {
+    "n": "Tritsch-Tratsch-polkka",
+    "a": [],
+    "s": 89.704
+   },
+   {
+    "n": "Pizzicato-polkka",
+    "a": [],
+    "s": 87.676
+   },
+   {
+    "n": "Annen-polkka",
+    "a": [],
+    "s": 84.648
+   },
+   {
+    "n": "Beer Barrel Polka",
+    "a": [
+     "Roll Out the Barrel",
+     "Rosamunda"
+    ],
+    "s": 87.62
+   },
+   {
+    "n": "Kauhavan polkka",
+    "a": [],
+    "s": 22.736
+   }
+  ],
+  "teema-virsi": [
+   {
+    "n": "Isä meidän",
+    "a": [],
+    "s": 324.3756
+   },
+   {
+    "n": "Maan korvessa kulkevi",
+    "a": [
+     "Maan korvessa kulkevi lapsosen tie"
+    ],
+    "s": 195.25
+   }
+  ],
+  "teema-juomalaulu": [
+   {
+    "n": "Ei tippa tapa",
+    "a": [],
+    "s": 423.24
+   },
+   {
+    "n": "Tuoppi oltta",
+    "a": [],
+    "s": 88.872
+   },
+   {
+    "n": "Korkki kiinni",
+    "a": [],
+    "s": 68.888
+   },
+   {
+    "n": "Kippis kulaus",
+    "a": [
+     "Kippis"
+    ],
+    "s": 84.816
+   },
+   {
+    "n": "One Bourbon, One Scotch, One Beer",
+    "a": [
+     "One Bourbon One Scotch"
+    ],
+    "s": 78.788
+   },
+   {
+    "n": "Kaada, kaada",
+    "a": [],
+    "s": 6.692
+   }
+  ],
+  "tilanne-tuutulaulu": [
+   {
+    "n": "Maan korvessa kulkevi",
+    "a": [
+     "Maan korvessa kulkevi lapsosen tie"
+    ],
+    "s": 228.226
+   },
+   {
+    "n": "Sinisiä, punasia ruusunkukkia",
+    "a": [
+     "Sinisiä punaisia ruusunkukkia"
+    ],
+    "s": 119.1536
+   }
+  ],
+  "tilanne-marssi": [
+   {
+    "n": "Njet Molotoff",
+    "a": [],
+    "s": 198.4
+   },
+   {
+    "n": "Liisa pien",
+    "a": [],
+    "s": 119.2824
+   },
+   {
+    "n": "Pikku Irmeli",
+    "a": [],
+    "s": 102.856
+   },
+   {
+    "n": "Vartiossa",
+    "a": [],
+    "s": 102.758
+   },
+   {
+    "n": "Partiomarssi",
+    "a": [],
+    "s": 85.124
+   },
+   {
+    "n": "Yankee Doodle",
+    "a": [],
+    "s": 90.1764
+   },
+   {
+    "n": "Sotilaan valssi",
+    "a": [],
+    "s": 80.3608
+   }
+  ],
+  "teema-eurodance-biisi": [
+   {
+    "n": "Romeo & Julia",
+    "a": [],
+    "s": 102.268
+   },
+   {
+    "n": "Caramelldansen",
+    "a": [
+     "Caramelldancen"
+    ],
+    "s": 183.32
+   },
+   {
+    "n": "Happy Boys & Girls",
+    "a": [],
+    "s": 118.1232
+   }
+  ],
+  "kisat-vainelamaa-biisi": [
+   {
+    "n": "Suojelusenkeli",
+    "a": [],
+    "s": 96.5
+   }
+  ]
+ },
+ "alias": {
+  "laulut-joulu": {
+   "Valkea joulu": [
+    "Valkoinen joulu"
+   ]
+  },
+  "laulut-lasten": {
+   "Ötökkä ja loppulaulu": [
+    "Ötökkä"
+   ],
+   "Apina ja gorilla": [
+    "Apina gorilla"
+   ]
+  },
+  "laulut-isanmaa": {
+   "Savolaisten laulu": [
+    "Savolaisen laulu"
+   ]
+  },
+  "perinne-tangokuninkaalliset": {
+   "Henri Stenroth": [
+    "Henri Stenroos"
+   ]
+  },
+  "teema-valssi": {
+   "Tonavan kaunoiset": [
+    "Tonava kaunoinen",
+    "Kaunis Tonava",
+    "Kaunis tonavainen"
+   ],
+   "Jazz-sarjan valssi nro 2": [
+    "Second Waltz"
+   ]
+  },
+  "teema-humppa": {
+   "Severi Suhosen jenkka": [
+    "Severi Suhonen"
+   ]
+  },
+  "teema-virsi": {
+   "Hyvyyden voiman ihmeelliseen suojaan": [
+    "Hyvyyden voiman"
+   ],
+   "Käyn kohti sinua, oi Herrani": [
+    "Käyn kohti sinua Herrani",
+    "Nearer, My God, to Thee"
+   ],
+   "Oi Jumalan Karitsa": [
+    "Jumalan karitsa"
+   ]
+  },
+  "teema-juomalaulu": {
+   "Beer Barrel Polka": [
+    "Roll Out the Barrel"
+   ],
+   "Liikaa Viinaa": [
+    "Viinaa viinaa"
+   ],
+   "Vodka Vodka": [
+    "Vodka"
+   ]
+  },
+  "tilanne-marssi": {
+   "Surumarssi": [
+    "Hautajaismarssi"
+   ],
+   "Imperial March": [
+    "Darth Vader",
+    "Star Wars",
+    "Star Wars -marssi"
+   ]
+  },
+  "teema-eurodance-biisi": {
+   "Dragostea din tei": [
+    "Numa numa"
+   ]
+  }
+ },
+ "suosio": {
+  "laulut-joulu": {
+   "Tip-tap": 228.688,
+   "Hoosianna": 198.05,
+   "Joulupukki, joulupukki": 327.1728,
+   "Sika": 58.5668,
+   "Reippahasti käypi askelet": 129.104,
+   "Kilisee, kilisee kulkunen": 118.7672,
+   "Kello löi jo viisi": 76.3376,
+   "Juokse porosein": 84.9224,
+   "Rekiretki": 72.5664,
+   "Nisse-polkka": 76.178,
+   "Joulun tähti": 66.088,
+   "Lapsuuden joulu": 48.8512,
+   "Joulun rauhaa": 63.1968,
+   "Taas kaikki kauniit muistot": 80.0176,
+   "Joululaulu": 72.264,
+   "Ave Maria": 66.55
+  },
+  "laulut-lasten": {
+   "Pienen pieni veturi": 578.0,
+   "Leipuri Hiiva": 476.16,
+   "Hämähäkki": 378.44,
+   "Lapinäidin Kehtolaulu": 218.16,
+   "Lumiukko": 250.0,
+   "Aja hiljaa isi": 237.6,
+   "Viisi pientä ankkaa": 300.0,
+   "Kuusi pientä ankkaa": 210.0,
+   "Magdaleena": 210.0,
+   "Kolme varista": 260.0,
+   "Ystävä sä lapsien": 250.0,
+   "Karhunpoika sairastaa": 375.92,
+   "Ötökkä ja loppulaulu": 116.512,
+   "Apina ja gorilla": 165.664,
+   "Tuku, tuku lampaitani": 204.52
+  },
+  "laulut-kansan": {
+   "Sakkijarven polkka": 747.0,
+   "Tuu tuu tupakkarulla": 397.44,
+   "Velisurmaaja": 63.2,
+   "Kun minä kotoani läksin": 200.0,
+   "Hilu hilu": 151.84,
+   "Luullahan, jotta on lysti olla": 53.4,
+   "Sinisiä, punasia ruusunkukkia": 279.6
+  },
+  "laulut-isanmaa": {
+   "Veteraanin iltahuuto": 695.0,
+   "Sillanpään marssilaulu": 348.72,
+   "Sotilaspoika": 296.88,
+   "Olet maamme armahin Suomenmaa": 296.32,
+   "Narvan marssi": 273.64,
+   "Lippulaulu": 238.0,
+   "Savolaisten laulu": 236.6,
+   "Kymmenen virran maa": 235.2,
+   "Vaasan marssi": 23.38,
+   "Vartiossa": 15.0,
+   "Elämää juoksuhaudoissa": 18.1,
+   "Äänisen aallot": 123.7,
+   "Ateenalaisten laulu": 15.0
+  },
+  "perinne-tangokuninkaalliset": {
+   "Marko Maunuksela": 246.3,
+   "Eija Kantola": 258.512,
+   "Risto Nevala": 131.736,
+   "Henri Stenroth": 31.2632,
+   "Aki Samuli": 31.1,
+   "Jenna Bågeberg": 31.1,
+   "Teemu Roivainen": 31.1,
+   "Johanna Pakonen": 31.0408,
+   "Pekka Mikkola": 30.8676,
+   "Mira Sunnari": 30.5648,
+   "Petri Hervanto": 30.5,
+   "Marko Lämsä": 30.5,
+   "Jouni Keronen": 30.4564,
+   "Sebastian Ahlgren": 30.7072,
+   "Tomi Markkola": 30.4508,
+   "Elina Vettenranta": 30.448
+  },
+  "teema-valssi": {
+   "Saarenmaan Valssi": 420.2384,
+   "Kesäillan valssi": 327.1728,
+   "Akselin ja elinan Häävalssi": 578.8,
+   "Orpopojan valssi": 415.736,
+   "Surullinen valssi": 414.2352,
+   "Minuuttivalssi": 291.9192,
+   "Jazz-sarjan valssi nro 2": 173.3248,
+   "Elämää juoksuhaudoissa": 173.0504,
+   "Rantakoivun alla": 140.43,
+   "Villiruusu": 109.468,
+   "Leskiäidin tyttäret": 93.8352,
+   "Keinumorsian": 88.536,
+   "Asfalttikukka": 86.508
+  },
+  "teema-humppa": {
+   "Säkkijärven polkka": 1450.0,
+   "Ievan polkka": 968.0,
+   "Letkis": 726.6,
+   "Vesivehmaan jenkka": 294.9768,
+   "Severi Suhosen jenkka": 245.9296,
+   "Nisse-Polkka": 210.4676,
+   "Humppamaratooni": 140.066,
+   "Juhannuspolkka": 139.702
+  },
+  "teema-virsi": {
+   "Suojelusenkeli": 297.27,
+   "Hyvyyden voiman ihmeelliseen suojaan": 228.688,
+   "Oi, muistatko vielä sen virren": 129.5576,
+   "Kuljeta ja johda": 102.856,
+   "Hoosianna": 197.35,
+   "Käyn kohti sinua, oi Herrani": 141.34,
+   "Oi Jumalan Karitsa": 128.8016,
+   "Jumalan kämmenellä": 265.3452,
+   "Evankeliumi": 140.612
+  },
+  "teema-juomalaulu": {
+   "Beer Barrel Polka": 64.52,
+   "Kaljaa": 88.732,
+   "Ryyppajaiset": 78.704,
+   "Liikaa Viinaa": 78.676,
+   "In Heaven There Is No Beer": 8.0,
+   "Vodka Vodka": 78.62,
+   "Olen Kännissä": 82.592,
+   "Juomalaulu": 262.1672
+  },
+  "tilanne-tuutulaulu": {
+   "Unilaulu": 142.25,
+   "Pienen pieni veturi": 96.416,
+   "Ajomies": 417.2368,
+   "Levon Hetki Nyt Lyö": 118.896,
+   "Lapin äidin kehtolaulu": 480.8648
+  },
+  "tilanne-marssi": {
+   "Surumarssi": 270.43,
+   "Elefanttimarssi": 196.3,
+   "Imperial March": 225.454,
+   "Elämää juoksuhaudoissa": 264.074
+  },
+  "teema-eurodance-biisi": {
+   "Macarena": 492.86,
+   "Dragostea din tei": 198.4,
+   "Boten Anna": 198.05,
+   "Samba de Janeiro": 185.476,
+   "Pump It Up": 141.522,
+   "Ecuador": 129.104,
+   "Bailando": 141.158,
+   "Dr. Jones": 140.976,
+   "Maria": 102.366
+  },
+  "kisat-vainelamaa-biisi": {
+   "Vasten auringon siltaa": 114.6088,
+   "Puhu äänellä jonka kuulen": 82.8336,
+   "Tahdon rakastella sinua": 80.5104,
+   "Tuhlaajapoika": 72.6672,
+   "Pettävällä jäällä": 64.7464,
+   "Kuuleeko yö": 69.2368,
+   "In the Shadows": 109.58,
+   "Fairytale Gone Bad": 72.4656,
+   "Rakkauslaulu": 58.3204,
+   "Mun koti ei oo täällä": 72.3144
+  }
+ },
+ "pois": {
+  "laulut-kansan": [
+   "Sininen Uni"
+  ],
+  "teema-valssi": [
+   "Lapin jenkka",
+   "Säkkijärven polkka",
+   "Kotkan ruusu",
+   "What a Wonderful World",
+   "Juhannuspolkka",
+   "Muistojen jenkka",
+   "Miilunpolttajan polska",
+   "Kangastus",
+   "Sä kuulut päivään jokaiseen",
+   "valssi"
+  ],
+  "teema-humppa": [
+   "Nuoruustango",
+   "Kesäillan valssi",
+   "Tampereen valssi",
+   "Akselin ja Elinan häävalssi",
+   "Orpopojan valssi",
+   "Tulipunaruusut",
+   "Sä kuulut päivään jokaiseen"
+  ],
+  "tilanne-marssi": [
+   "Hyvin teeskennelty orgasmi",
+   "Kivekseni ovat laskeutuneet",
+   "Eukalyptustä",
+   "Jeesuskin maksa",
+   "Rujo valssi: Kuppa tai kuolema",
+   "Fraktaalipavekset",
+   "Kuikka kedolla",
+   "Matias-raukka",
+   "Rikoksen rytmi",
+   "Kulta-aika",
+   "Meri",
+   "Pimeä Maa",
+   "Viimeinen kultainen pikari"
+  ]
+ }
+}

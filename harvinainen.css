@@ -255,7 +255,7 @@ body:has(.h-vastattu) .h-tausta::before { height: 31%; }
 .h-kansi.h-perilla { top: calc(var(--ti) * 20% + 20% - 13px - var(--k) * .96); animation: h-heilahdus .6s .75s ease-out; }
 @keyframes h-heilahdus { 0% { transform: rotate(0); } 35% { transform: rotate(-4deg); } 70% { transform: rotate(1.5deg); } 100% { transform: rotate(-1deg); } }
 .h-kansi.h-perilla { transform: rotate(-1deg); }
-.h-kansi .h-pikkukansi { display: block; width: calc(var(--k) * 1.32); height: auto; }
+.h-kansi .h-pikkukansi { display: block; height: var(--k); width: auto; }
 .h-kansi.h-pieni { --k: 42px; left: clamp(6px, calc(var(--x) * 100% - var(--k) * .7), calc(100% - var(--k) * 1.4)); filter: drop-shadow(0 4px 5px rgb(0 0 0 / .5)); }
 .h-kansi.h-pieni.h-perilla { top: calc(var(--ti) * 20% + 20% - 13px - var(--k) * 1.02); }
 
@@ -289,7 +289,7 @@ body:has(.h-vastattu) .h-tausta::before { height: 31%; }
 /* Vastaukset omina levyinään, samat kannet kuin pelissä. */
 .h-rivit li { position: relative; padding: 16px 0 16px 92px; min-height: 60px; border-top: 1px solid var(--line); }
 .h-rivit li:last-child { border-bottom: 1px solid var(--line); }
-.h-rivit .h-pikkukansi { position: absolute; left: 0; top: 18px; width: 76px; height: auto; filter: drop-shadow(0 3px 4px rgb(0 0 0 / .5)); }
+.h-rivit .h-pikkukansi { position: absolute; left: 0; top: 18px; height: 57px; width: auto; filter: drop-shadow(0 3px 4px rgb(0 0 0 / .5)); }
 .h-r-tyhja { position: absolute; left: 0; top: 18px; width: 56px; height: 56px; border: 2px dashed var(--line); }
 .h-rivit p { margin: 0; }
 .h-r-kysymys { color: var(--muted); font-size: 15px; }

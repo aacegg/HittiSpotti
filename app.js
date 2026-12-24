@@ -537,6 +537,15 @@
     loadingRetry: $("#loading-retry"),
     retryBtn: $("#retry-btn"),
     feedbackLink: $("#feedback-link"),
+    palauteSheet: $("#palaute-sheet"),
+    palauteScrim: $("#palaute-scrim"),
+    palauteTitle: $("#palaute-title"),
+    palauteOhje: $("#palaute-ohje"),
+    palauteTeksti: $("#palaute-teksti"),
+    palauteVirhe: $("#palaute-virhe"),
+    palautePosti: $("#palaute-posti"),
+    palauteLaheta: $("#palaute-laheta"),
+    kotiKiitosSija: $("#koti-kiitos-sija"),
     rajaaAvaa: $("#rajaa-avaa"),
     rajausArvo: $("#rajaus-arvo"),
     haasteYht: $("#haaste-yht"),
@@ -908,6 +917,8 @@
       el.installScrim.hidden = true;
       el.uuttaSheet.hidden = true;
       el.uuttaScrim.hidden = true;
+      el.palauteSheet.hidden = true;
+      el.palauteScrim.hidden = true;
       el.aOhjeSheet.hidden = true;
       el.aOhjeScrim.hidden = true;
       el.aPaljastusSheet.hidden = true;
@@ -4411,11 +4422,13 @@
     el.kotiKiitos.hidden = !nakyy;
     if (!nakyy || jouluKiitosHaettu) return;
     jouluKiitosHaettu = true;
-    const teksti = `Pelasit ${pelattu === JOULU_LUUKKUJA ? "kaikki 24 luukkua" : pelattu === 1 ? "yhden luukun" : `${pelattu} luukkua`} ja sait ${fmt(oma)} pistettä.`;
-    el.kotiKiitosKuvaus.textContent = teksti;
+    el.kotiKiitosKuvaus.textContent = `Pelasit ${pelattu === JOULU_LUUKKUJA ? "kaikki 24 luukkua" : pelattu === 1 ? "yhden luukun" : `${pelattu} luukkua`} ja sait ${fmt(oma)} pistettä.`;
     if (!jouluSijaKaytossa()) return;
     const s = jouluSija(await haeJouluJakauma(), oma);
-    if (s && s.n > 1) el.kotiKiitosKuvaus.textContent = `${teksti} Olit sijalla ${fmt(s.sija)} / ${fmt(s.n)}.`;
+    if (s && s.n > 1) {
+      el.kotiKiitosSija.textContent = `Olit sijalla ${fmt(s.sija)} / ${fmt(s.n)}.`;
+      el.kotiKiitosSija.hidden = false;
+    }
   }
 
   /* Kalenteri näkyy valikossa ja etusivulla vain joulukuusta loppiaiseen. */
@@ -5538,17 +5551,69 @@
       + "&body=" + encodeURIComponent(runko);
   }
 
-  function asetaPalautelinkki() {
+  /* ---------- Palaute ja biisitoiveet ----------
+   *
+   * Lomake sivun sisällä: sähköpostilinkki ei auennut kaikilla mihinkään, ja
+   * harva viitsi lähettää viestiä omalla nimellään. Viestin mukana lähtee
+   * vain pelin versio ja karkea laite. Kesken jäänyt teksti säilyy kentässä,
+   * vaikka ruudun sulkisi. */
+  let palauteLahde = "valikko";
+  let palauteAvaaja = null;
+
+  function palauteVersio() {
     const skripti = document.querySelector('script[src*="app.js"]');
     const versio = (skripti && (skripti.getAttribute("src").match(/v=(\d+)/) || [])[1]) || "?";
-    // Kaksi tyhjää riviä alkuun: kohdistin on siinä missä kirjoittaminen
-    // alkaa, eikä käyttäjän tarvitse ensin poistaa mitään.
-    /* Palaute ja biisitoiveet samasta linkistä. Pohjassa on paikka
-     * biisitoiveelle, mutta sen voi myös tyhjentää ja kirjoittaa muuta. */
-    if (el.feedbackLink) {
-      el.feedbackLink.href = postilinkki("HittiSpotti-palaute",
-        `\n\nBiisitoive (artisti ja kappale):\n\n---\nversio ${TUOTEVERSIO} (${versio}), ${laite()}`);
+    return `versio ${TUOTEVERSIO} (${versio}), ${laite()}`;
+  }
+
+  function avaaPalaute(lahde, avaaja) {
+    palauteLahde = lahde;
+    palauteAvaaja = avaaja;
+    el.palauteTitle.textContent = lahde === "joulu" ? "Mitä pidit kalenterista?" : "Palaute ja biisitoiveet";
+    el.palauteOhje.textContent = lahde === "joulu"
+      ? "Kerro, mikä oli hyvää ja mitä toivot ensi jouluksi."
+      : "Kerro, mikä on hyvää, mikä ei toimi tai mikä biisi puuttuu.";
+    el.palauteVirhe.hidden = true;
+    el.palauteScrim.hidden = false;
+    el.palauteSheet.hidden = false;
+    el.body.classList.add("sheet-open");
+    // Puhelimella näppäimistö aukeaa vasta, kun pelaaja napauttaa kenttää.
+    (matchMedia("(pointer: fine)").matches ? el.palauteTeksti : el.palauteSheet).focus({ preventScroll: true });
+  }
+
+  function suljePalaute() {
+    el.palauteSheet.hidden = true;
+    el.palauteScrim.hidden = true;
+    el.body.classList.remove("sheet-open");
+    if (palauteAvaaja) palauteAvaaja.focus({ preventScroll: true });
+  }
+
+  async function lahetaPalaute(e) {
+    e.preventDefault();
+    const t = el.palauteTeksti.value.trim();
+    if (!t || el.palauteLaheta.disabled) return;
+    el.palauteLaheta.disabled = true;
+    el.palauteLaheta.textContent = "Lähetetään";
+    el.palauteVirhe.hidden = true;
+    let ok = false;
+    try {
+      const v = await fetch(`${HAASTE_PALVELIN}/palaute`, {
+        method: "POST",
+        body: JSON.stringify({ t, l: palauteLahde, v: palauteVersio() }),
+        headers: { "content-type": "text/plain" },
+      });
+      ok = v.ok;
+    } catch { /* ei verkkoa: tarjotaan sähköpostia */ }
+    el.palauteLaheta.disabled = false;
+    el.palauteLaheta.textContent = "Lähetä";
+    if (!ok) {
+      el.palautePosti.href = postilinkki("HittiSpotti-palaute", `${t}\n\n---\n${palauteVersio()}`);
+      el.palauteVirhe.hidden = false;
+      return;
     }
+    el.palauteTeksti.value = "";
+    if (!el.palauteSheet.hidden) suljePalaute();
+    toast("Kiitos! Viestisi tuli perille.");
   }
 
   /* ---------- Kotivalikkoon lisääminen ----------
@@ -5729,7 +5794,8 @@
    * mutta jätti itse ohjeen ruudulle ilman taustahimmennystä. Kolmannen
    * ruudun kanssa arvailu loppuu tähän. */
   function suljeRuutu() {
-    if (!el.rajaaSheet.hidden) suljeRajaus();
+    if (!el.palauteSheet.hidden) suljePalaute();
+    else if (!el.rajaaSheet.hidden) suljeRajaus();
     else if (!el.shareSheet.hidden) suljeJako();
     else if (!el.installSheet.hidden) suljeAsennusohje();
     else if (!el.uuttaSheet.hidden) suljeUutta();
@@ -6861,7 +6927,11 @@
       playClip(STEPS[STEPS.length - 1]);
     });
     el.retryBtn.addEventListener("click", loadAndStart);
-    asetaPalautelinkki();
+    el.feedbackLink.addEventListener("click", () => avaaPalaute("valikko", el.feedbackLink));
+    $("#koti-kiitos-palaute").addEventListener("click", (e) => avaaPalaute("joulu", e.currentTarget));
+    $("#palaute-close").addEventListener("click", suljePalaute);
+    el.palauteScrim.addEventListener("click", suljePalaute);
+    $("#palaute-lomake").addEventListener("submit", lahetaPalaute);
     if (el.dataConsent) {
       el.dataConsent.checked = dataLupa();
       el.dataConsent.addEventListener("change", () => {

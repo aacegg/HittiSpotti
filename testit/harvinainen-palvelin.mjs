@@ -18,6 +18,7 @@ const db = new DatabaseSync(":memory:");
 db.exec(fs.readFileSync("palvelin/migraatio-harvinainen.sql", "utf8"));
 db.exec(fs.readFileSync("palvelin/migraatio-harvinainen.sql", "utf8"));   // toistettava
 db.exec(fs.readFileSync("palvelin/migraatio-joulu.sql", "utf8"));
+db.exec(fs.readFileSync("palvelin/migraatio-palaute.sql", "utf8"));
 const D1 = {
   prepare(sql) {
     // ?1 voi esiintyä kyselyssä monta kertaa: arvot järjestykseen numeron mukaan.

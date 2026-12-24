@@ -15,6 +15,7 @@ import { DatabaseSync } from "node:sqlite";
 
 const db = new DatabaseSync(":memory:");
 db.exec(fs.readFileSync("palvelin/migraatio-joulu.sql", "utf8"));
+db.exec(fs.readFileSync("palvelin/migraatio-palaute.sql", "utf8"));
 db.exec(fs.readFileSync("palvelin/migraatio-harvinainen.sql", "utf8"));
 
 // Pieni D1-jäljitelmä: prepare/bind/first/all/run/batch.

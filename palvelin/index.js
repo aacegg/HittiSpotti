@@ -26,6 +26,10 @@ const SALLITUT = ["https://hittispotti.fi", "https://www.hittispotti.fi"];
 const TESTISIVU = "https://hittispotti-testi.hittispotti.workers.dev";
 const HAASTE_SALLITUT = [...SALLITUT, TESTISIVU];
 
+/* Palautelomake: viestin enimmäispituus ja viestejä yhteensä päivässä. */
+const PALAUTE_PITUUS = 2000;
+const PALAUTE_PAIVASSA = 300;
+
 /* Joulukalenterin sijoitus. Luukkuja 24, luukusta enintään 6000 pistettä.
  * Testisivun tulokset tallentuvat omaksi vuodekseen, jotta kokeilut eivät
  * sekoitu pelaajien sijoitukseen. */
@@ -216,7 +220,7 @@ async function rajoitettu(req, env, url) {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
-    const sallitut = ["/haaste", "/joulu"].includes(url.pathname) || url.pathname.startsWith("/harvinainen/")
+    const sallitut = ["/haaste", "/joulu", "/palaute"].includes(url.pathname) || url.pathname.startsWith("/harvinainen/")
       ? HAASTE_SALLITUT : SALLITUT;
     const origin = sallitut.includes(req.headers.get("origin")) ? req.headers.get("origin") : null;
 
@@ -660,6 +664,26 @@ export default {
       return vastaus('{"tila":"ok"}', 200, origin);
     }
 
+    /* Palaute ja biisitoiveet. { t: viesti, l: lähde, v: versio ja laite }.
+     * Osoite on julkinen, joten viestin pituus ja päivän viestien määrä on
+     * rajattu. IP-osoitetta ei tallenneta. */
+    if (req.method === "POST" && url.pathname === "/palaute") {
+      if (!origin) return vastaus('{"virhe":"ei sallittu"}', 403, origin);
+      const runko = await req.text();
+      if (runko.length > 9000) return vastaus('{"virhe":"liian iso"}', 413, origin);
+      let k;
+      try { k = JSON.parse(runko); } catch { return vastaus('{"virhe":"ei JSONia"}', 400, origin); }
+      const viesti = k && typeof k.t === "string" ? k.t.trim() : "";
+      if (!viesti || viesti.length > PALAUTE_PITUUS) return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
+      const paiva = new Date().toISOString().slice(0, 10);
+      const { n } = await env.DB.prepare("SELECT COUNT(*) AS n FROM palaute WHERE paiva = ?1").bind(paiva).first();
+      if (n >= PALAUTE_PAIVASSA) return vastaus('{"virhe":"liian monta viestiä"}', 429, origin);
+      await env.DB.prepare("INSERT INTO palaute (paiva, lahde, laite, teksti) VALUES (?1, ?2, ?3, ?4)")
+        .bind(paiva, (origin === TESTISIVU ? "testi:" : "") + (k.l === "joulu" ? "joulu" : "valikko"),
+          typeof k.v === "string" ? k.v.slice(0, 80) : "", viesti).run();
+      return vastaus('{"tila":"ok"}', 200, origin);
+    }
+
     /* Harvinaisin: päivän tulosten jakauma, jotta pelaaja näkee, miten
      * pärjäsi muihin verrattuna. Kymmenen pisteen korit, ei pelaajarivejä.
      * POST { p, pisteet } lisää oman tuloksen ja palauttaa jakauman, GET
@@ -842,6 +866,8 @@ export default {
       env.DB.prepare("DELETE FROM harv_ilmoitus WHERE paiva < ?1")
         .bind(new Date(Date.now() - 90 * 86400000).toISOString().slice(0, 10)),
       env.DB.prepare("DELETE FROM harv_tulos WHERE substr(paiva, -10) < ?1").bind(raja),
+      env.DB.prepare("DELETE FROM palaute WHERE paiva < ?1")
+        .bind(new Date(Date.now() - 365 * 86400000).toISOString().slice(0, 10)),
     ]);
     if (Date.now() < JOULU_POISTO) return;
     await env.DB.batch([

@@ -724,12 +724,12 @@
   function juhli(x, y) {
     if (VAHENNETTY) return;
     const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
-    const palat = Array.from({ length: 26 }, (_, i) => ({ k: (i / 26) * Math.PI * 2 + Math.random() * 0.4, v: 34 + Math.random() * 60, w: 1.6 + Math.random() * 2, c: ["#e8bd4a", "#f3d27a", "#ff5f6d", "#f2ebdf"][i % 4], r: Math.random() * 360 }));
+    const palat = Array.from({ length: 64 }, (_, i) => ({ k: (i / 64) * Math.PI * 2 + Math.random() * 0.4, v: 40 + Math.random() * 115, w: 2 + Math.random() * 3, c: ["#e8bd4a", "#f3d27a", "#ff5f6d", "#e8bd4a", "#f2ebdf"][i % 5], r: Math.random() * 360 }));
     g.innerHTML = palat.map((p) => `<rect width="${p.w}" height="${p.w * 1.7}" fill="${p.c}"/>`).join("");
     $("h-levy").parentNode.appendChild(g);
-    animoi(1300, (s) => palat.forEach((p, i) => {
+    animoi(2000, (s) => palat.forEach((p, i) => {
       const e = 1 - Math.pow(1 - s, 2.4);
-      g.children[i].setAttribute("transform", `translate(${(x + Math.cos(p.k) * p.v * e).toFixed(1)} ${(y + Math.sin(p.k) * p.v * e - 24 * e + 70 * s * s).toFixed(1)}) rotate(${(p.r + s * 400).toFixed(0)})`);
+      g.children[i].setAttribute("transform", `translate(${(x + Math.cos(p.k) * p.v * e).toFixed(1)} ${(y + Math.sin(p.k) * p.v * e - 46 * e + 120 * s * s).toFixed(1)}) rotate(${(p.r + s * 400).toFixed(0)})`);
       g.children[i].style.opacity = String(Math.min(1, (1 - s) * 2.2));
     })).then(() => g.remove());
   }

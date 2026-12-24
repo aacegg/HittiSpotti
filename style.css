@@ -2861,6 +2861,8 @@ main.wrap {
 .koti-pala { min-width: 0; grid-column: 2; grid-row: 1 / span 2; }
 .koti-pala i { font-style: normal; }
 .koti-peli:active .koti-nimi { color: var(--muted); }
+.koti-kiitos { grid-template-columns: 1fr; cursor: default; }
+.koti-kiitos:active .koti-nimi { color: inherit; }
 
 .koti-paa { grid-template-columns: 1fr; padding-top: 0; padding-bottom: var(--s6); border-top: 0; }
 .koti-paa .koti-nimi { font-size: clamp(38px, 11vw, 48px); line-height: 1; }

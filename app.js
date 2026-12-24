@@ -591,6 +591,8 @@
     kotiDaily: $("#koti-daily"),
     kotiJoulu: $("#koti-joulu"),
     kotiJouluKuvaus: $("#koti-joulu-kuvaus"),
+    kotiKiitos: $("#koti-kiitos"),
+    kotiKiitosKuvaus: $("#koti-kiitos-kuvaus"),
     navJoulu: $("#nav-joulu"),
     navJouluNote: $("#nav-joulu-note"),
     kotiVuosi: $("#koti-vuosi"),
@@ -4348,23 +4350,31 @@
     return { sija, n: Math.max(d.n, sija) };
   }
 
-  let jouluSijaVuoro = 0;
-  async function paivitaJouluSija() {
-    const vuoro = ++jouluSijaVuoro;
-    el.jouluSija.hidden = true;
-    if (!jouluSijaKaytossa()) return;
+  function jouluOmat() {
     let oma = 0, pelattu = 0;
     for (let n = 1; n <= JOULU_LUUKKUJA; n++) {
       const t = store.get(luukkuAvain(n), null);
       if (t && t.valmis) { oma += t.score || 0; pelattu += 1; }
     }
-    if (!pelattu) return;
-    await lahetaJoulu();
-    let d = null;
+    return { oma, pelattu };
+  }
+
+  async function haeJouluJakauma() {
     try {
       const v = await fetch(`${HAASTE_PALVELIN}/joulu`);
-      if (v.ok) d = await v.json();
-    } catch { /* ilman verkkoa sijoitus jää näyttämättä */ }
+      return v.ok ? await v.json() : null;
+    } catch { return null; }   // ilman verkkoa sijoitus jää näyttämättä
+  }
+
+  let jouluSijaVuoro = 0;
+  async function paivitaJouluSija() {
+    const vuoro = ++jouluSijaVuoro;
+    el.jouluSija.hidden = true;
+    if (!jouluSijaKaytossa()) return;
+    const { oma, pelattu } = jouluOmat();
+    if (!pelattu) return;
+    await lahetaJoulu();
+    const d = await haeJouluJakauma();
     if (vuoro !== jouluSijaVuoro || state.view !== "joulu") return;
     const s = jouluSija(d, oma);
     if (!s) return;
@@ -4390,9 +4400,28 @@
     return "Hyvää joulua!";
   }
 
+  /* Loppiaisen jälkeen viikon ajan kalenterin paikalla kiitetään niitä,
+   * jotka pelasivat ainakin yhden luukun. Kokeilu: ?joulupv=2027-01-08. */
+  const JOULU_KIITOS_LOPPU = `${JOULU_VUOSI + 1}-01-13`;
+  let jouluKiitosHaettu = false;
+  async function paivitaJouluKiitos() {
+    const pv = jouluTanaan();
+    const { oma, pelattu } = jouluOmat();
+    const nakyy = pv > JOULU_LOPPU && pv <= JOULU_KIITOS_LOPPU && pelattu > 0;
+    el.kotiKiitos.hidden = !nakyy;
+    if (!nakyy || jouluKiitosHaettu) return;
+    jouluKiitosHaettu = true;
+    const teksti = `Pelasit ${pelattu === JOULU_LUUKKUJA ? "kaikki 24 luukkua" : pelattu === 1 ? "yhden luukun" : `${pelattu} luukkua`} ja sait ${fmt(oma)} pistettä.`;
+    el.kotiKiitosKuvaus.textContent = teksti;
+    if (!jouluSijaKaytossa()) return;
+    const s = jouluSija(await haeJouluJakauma(), oma);
+    if (s && s.n > 1) el.kotiKiitosKuvaus.textContent = `${teksti} Olit sijalla ${fmt(s.sija)} / ${fmt(s.n)}.`;
+  }
+
   /* Kalenteri näkyy valikossa ja etusivulla vain joulukuusta loppiaiseen. */
   function paivitaJouluNakyvyys() {
     const auki = jouluAuki();
+    paivitaJouluKiitos();
     el.navJoulu.hidden = !auki;
     el.kotiJoulu.hidden = !auki;
     if (!auki) return;

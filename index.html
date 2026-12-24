@@ -51,7 +51,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="HittiSpotti">
   <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=300">
+  <link rel="stylesheet" href="style.css?v=301">
 
   <script type="application/ld+json">
   {
@@ -316,6 +316,11 @@
           <span class="koti-kuvaus" id="koti-joulu-kuvaus">Joka päivä uusi luukku.</span>
           <span class="koti-pala pala-luukut" id="koti-luukut" aria-hidden="true"></span>
         </button>
+        <!-- Kalenterin tilalla 7.–13.1. niille, jotka pelasivat sitä (paivitaJouluKiitos). -->
+        <div class="koti-peli koti-kiitos" id="koti-kiitos" hidden>
+          <span class="koti-nimi">Kiitos, kun pelasit joulukalenteria!</span>
+          <span class="koti-kuvaus" id="koti-kiitos-kuvaus"></span>
+        </div>
         <button type="button" class="koti-peli" data-go="vuosi" id="koti-vuosi" hidden>
           <span class="koti-nimi">Sinun vuosi 2026</span>
           <span class="koti-kuvaus">Vuotesi koottuna yhteen.</span>
@@ -1210,7 +1215,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=300"></script>
+  <script src="app.js?v=301"></script>
 
   <!-- Kävijälaskenta: ei evästeitä, ei henkilötietoja, ei seurantaa yli
        sivustorajojen – siksi tämä ei vaadi suostumusikkunaa. Ladataan

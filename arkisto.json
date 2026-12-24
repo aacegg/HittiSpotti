@@ -4599,6 +4599,90 @@
    "a": {
     "n": "Aurora"
    }
+  },
+  "2026-12-23": {
+   "b": [
+    {
+     "id": 1122570629,
+     "a": "Arttu Lindeman",
+     "t": "Läikkyy",
+     "v": 2016,
+     "taso": 1
+    },
+    {
+     "id": 1597368626,
+     "a": "Kuumaa",
+     "t": "Oo vielä sekunnin mun",
+     "v": 2021,
+     "taso": 2
+    },
+    {
+     "id": 1879764468,
+     "a": "Komiat",
+     "t": "Minähän vien",
+     "v": 2024,
+     "taso": 3
+    },
+    {
+     "id": 1728459166,
+     "a": "Uniklubi",
+     "t": "Näiden tähtien alla",
+     "v": 2004,
+     "taso": 4
+    },
+    {
+     "id": 1151619240,
+     "a": "Music Legends",
+     "t": "Main Menu Theme (From \"Clash Royale\")",
+     "v": 2016,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Anne Mattila"
+   }
+  },
+  "2026-12-24": {
+   "b": [
+    {
+     "id": 1443927983,
+     "a": "Robin",
+     "t": "Tilttaamaan",
+     "v": 2013,
+     "taso": 1
+    },
+    {
+     "id": 1833844156,
+     "a": "Haloo Helsinki!",
+     "t": "Voiko enkelitkin eksyä",
+     "v": 2025,
+     "taso": 2
+    },
+    {
+     "id": 860290998,
+     "a": "Eläkeläiset",
+     "t": "Humppaa Tai Kuole!",
+     "v": 1994,
+     "taso": 3
+    },
+    {
+     "id": 1648652307,
+     "a": "Roope Salminen & Koirat",
+     "t": "Sen pituinen se (feat. KIKI)",
+     "v": 2022,
+     "taso": 4
+    },
+    {
+     "id": 194672292,
+     "a": "Miljoonasade",
+     "t": "Miljoonasade",
+     "v": 1987,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Stepa"
+   }
   }
  }
 }

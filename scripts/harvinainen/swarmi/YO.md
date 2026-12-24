@@ -54,3 +54,8 @@ TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.
 - ya1-artistit, ya2-biisit, ya3-uudet (37/55 kysymystä käyttöön, loput z-omassa pois), ya4-karjet; järjestys yb-jarjestys: ya4, ya1, ya2
 - poistoehdotukset kerays/ya4-poistoehdotukset.txt: käyttäjä poisti 11 vaikeaa ja 18 albumikysymystä, muut jäävät
 - Kesken: soul-, reggae-, kantri-, tanssi- ja diskobiisit vastauksilla kokeillen
+
+## Swarmi 24.12. klo 17.25-17.52 UTC
+- yc1-biisit (hitit-biisit yhteinen järjestys JSONin suosio-kentässä), yc2-kierrokset, yc3-uudet, yc4-faktat (Wikidata)
+- järjestys yd-jarjestys: yc3, yc2-muut (ilman hitit-rivejä), yc1. Älä lisää hitit-rivejä järjestystiedostoihin: ne sekoittavat yhteisen järjestyksen
+- tee_peli.py yhdistää saman biisin kirjoitusasut (in'/ing, wanna/want to)

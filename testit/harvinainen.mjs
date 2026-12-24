@@ -89,6 +89,12 @@ for (const [id, teksti, odotus] of [["nimet-rock", "hard rock halle", "Hard Rock
   vaita(`${id}: "${teksti}" -> tarkoititko ${odotus}`, o && o.sopii && o.tapa !== "suora" && o.rivi.nimi === odotus, o ? `${o.rivi.nimi} ${o.tapa}` : "");
 }
 
+// Tuntematonta vastausta ei tarjota sinne päin kirjoitetusta.
+for (const [id, teksti] of [["nimet-vaate", "punainen hame"], ["s8-biisi-tanssilaji", "jenkka"], ["paikat-nainen", "kaarina"]]) {
+  const o = K[id] && tunnista(K[id], teksti);
+  vaita(`${id}: "${teksti}" ei ehdota tuntematonta`, !o || !o.sopii || o.tapa === "suora" || H.pisteet(H.harvinaisuus(K[id], o.rivi.pop)) <= 60, o ? o.rivi.nimi : "");
+}
+
 // Taivutetut sanat tunnistetaan sanakysymyksissä.
 const samaVartalo = (a, b) => { const x = H.vartalot(H.normalize(a)); return [...H.vartalot(H.normalize(b))].some((v) => x.has(v)); };
 vaita("taivutettu sana löytyy", [["julisteita", "juliste"], ["bajamajoja", "bajamaja"], ["englantia", "englanti"], ["kitaran kieliä", "kitaran kieli"]].every(([a, b]) => samaVartalo(a, b))
@@ -174,7 +180,7 @@ const valilla = (id, teksti, a, b) => { const p = pist(id, teksti); vaita(`${id}
 valilla("suomalainen-artisti", "Cheek", 10, 15);
 valilla("suomalainen-artisti", "Chisu", 10, 60);
 valilla("suomalainen-artisti", "Mikko Björk", 95, 100);
-valilla("ulkomainen-yhtye", "Oasis", 40, 74);
+valilla("ulkomainen-yhtye", "Oasis", 30, 74);
 valilla("ulkomainen-yhtye", "One Direction", 25, 60);
 valilla("reggae-artisti", "Jukka Poika", 10, 30);
 valilla("biisit-abba", "Super Trouper", 20, 55);

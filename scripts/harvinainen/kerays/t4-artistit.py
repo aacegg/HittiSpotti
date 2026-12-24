@@ -66,7 +66,8 @@ def main():
     for rivi in "\n".join((T / x).read_text() for x in TEKSTIT).split("\n"):
         m = re.match(r"^(\S+): (.*)$", rivi)
         if not m: continue
-        q, k = m[1], kys[m[1]]
+        q, k = m[1], kys.get(m[1])
+        if not k: continue        # kysymys on poistettu pelistä
         l, e = k["l"], k["e"]
         tagit = [x[0] for x in e.get("t", [])]
         R = listat.setdefault(l, raaka(l))

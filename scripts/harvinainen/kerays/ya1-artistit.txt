@@ -1,0 +1,257 @@
+# Ks. ya1-artistit.mjs
+# --- aliakset
+A vainelamaa: Jari Sillanpää=siltsu; Vesa-Matti Loiri=vesku loiri,vesku,loiri; Mr. Lordi=lordi,tomi putaansuu; Robin Packalen=robin; Cheek=jare tiihonen,jare; Petra=petra gargano; Suvi Teräsniska=suvi; Costello Hautamäki=costello; Käärijä=jere pöyhönen
+A kisat-voice: Sipe Santapukki=sipe
+A tapahtumat-idols: Jannike Sandström=jannike; Erika Vikman=vikman
+A tapahtumat-umk: Krista Siegfrids=siegfrids; Windows95man=teemu keisteri,windowsman
+A suomalaiset: Eppu Normaali=eput,eppujen; Ne Luumäet=luumäet; Klamydia=klamyt; 22-Pistepirkko=pistepirkko,22 pistepirkko; Eino Grön=eikka grön,eikka; Pertti Neumann=nipa neumann; Haloo Helsinki!=haloo; The Rasmus=rasmukset; Lauri Haav=haav; Eero Aven=aven
+A suomi-artistit: Eppu Normaali=eput; Ne Luumäet=luumäet; Klamydia=klamyt; 22-Pistepirkko=pistepirkko; Haloo Helsinki!=haloo; Kalevauva.fi=kalevauva
+A suomart-pop: Lauri Haav=haav
+A suomart-lappi: Angelit=angelin tytöt; Suvi Teräsniska=teräsniska
+A suomart-huumori: Windows95man=teemu keisteri; Pasi ja Anssi=pasi & anssi
+A suomart-lasten: Aarne Alligaattori=aarne alligaattori ja viidakkorumpu
+A yhtye-suomi: Ismo Alanko Säätiö=säätiö; Absoluuttinen Nollapiste=nollapiste; HIM=his infernal majesty; Leevi and the Leavings=leevit; Eppu Normaali=eput; 22-Pistepirkko=pistepirkko
+A yhtye-jasenet: Mr. Lordi=lordi; Elli=elli haloo helsinki,elli haloo; Doro Pesch=doro; Pelle Miljoona=miljoona; Johannes Brotherus=brotherus; Samu Haber=haber
+A ihmiset-kuolleet: Reino Helismaa=helismaa,reiska helismaa; Allan Tuppurainen=allu tuppurainen,rölli
+A tyylit-artistit-iskelma: Jari Sillanpää=siltsu; Rauli Badding Somerjoki=badding,rauli badding
+A tyylit-artistit-lauluntekija: Rauli Badding Somerjoki=badding,rauli badding
+A tyylit-artistit-oopperalaulaja: Fjodor Šaljapin=shaljapin,saljapin,tsaljapin
+A tyylit-artistit-dj: DJ Jazzy Jeff=jazzy jeff; Windows95man=teemu keisteri
+A tyylit-artistit-hiphop: Dr. Dre=dre; Eminem=slim shady; Wu-Tang Clan=wutang; Tupac Shakur=2pac,tupac; Loost Koos=loost koos ja matinpoika
+A tyylit-artistit-punk: Pertti Kurikan Nimipäivät=pkn
+A tyylit-artistit-tyttobandit: Girls’ Generation=snsd
+A tyylit-artistit-poikabandit: East 17=east seventeen; TVXQ=dbsk; Got7=got seven
+A tyylit-artistit-disko: ABBA=abba
+A maat-artistit: Die Fantastischen Vier=fantastischen vier
+A artnimi-artistit: 6ix9ine=tekashi 6ix9ine; 22-Pistepirkko=pistepirkko; Las Ketchup=ketchup; Dr. Dre=dre
+A euroviisut-esittajat: Linda Lampenius ja Pete Parkkonen=linda brava,lampenius,parkkonen; Ell & Nikki=ell nikki; Helena Paparizou=paparizou,elena paparizou; Måns Zelmerlöw=zelmerlöw
+A tapahtumat-grammy-artistit: Santana=carlos santana
+# --- puuttuvat tagit ja nimet: suomi
+T suomalainen-yhtye: Frontside Ollie
+T suomi-duo: Linda Lampenius & Pete Parkkonen|linda ja pete|pete ja linda|linda lampenius ja pete parkkonen|pete parkkonen ja linda lampenius; Puhti; SlowHill
+T suomi-koti-helsinki: Dallapé; Scandinavian Music Group; Regina; French Films; Giant Robot; Atomirotta; Happoradio; Rajaton; Trio Töykeät; Topmost; Pelle Miljoona Oy; Bess
+T suomi-yhtye-helsinki: Dallapé; Scandinavian Music Group; Regina; Giant Robot; Atomirotta; Happoradio; Rajaton; Trio Töykeät; Topmost; Pelle Miljoona Oy
+T suomi-koti-tampere: Alwari Tuohitorvi; Mikko Alatalo; Veltto Virtanen; Huge L; Risto; Ursus Factory; Freud Marx Engels & Jung
+T suomart-lappi: Nils-Aslak Valkeapää|Ailu|Áillohaš|Aillohas
+T suomart-rockyhtye: Block Buster
+T suomart-huumori: Kapteeni Käkkä
+T suomart-tanssi: Tommi Soidinmäki
+T suomart-2010: Ares; Jätkäjätkät; Matti Johannes Koivu; Erika Vikman; Joose Keskitalo; Samu Haber
+T suomart-2020: Johannes Brotherus|Brotherus; Knipi; Aleksanteri Hakaniemi; Jannika B; Ollie; Kaartamo; Shava
+T suomart-2000: Kapteeni Käkkä
+T suomart-1980: Neon 2; Remu & His All Stars|Remu and his All Stars; Rattus; Trio Töykeät
+T suomart-1990: Jore Marjaranta; Taikakuu; Jimsonweed; Cool Sheiks
+T suomart-1970: Seppo Hanski; Inga Sulin
+T suomart-englanniksi: Satin Circus; Kingston Wall; Samu Haber; Geir Rönning; Tasavallan Presidentti
+T suomart-taiteilijanimi: Kojo; Kauko Röyhkä; Nopsajalka; Tommy Lindgren; Emmi
+T suomart-yksinimi: Arppa; Malla; Anki; Ellips; Aksel
+T suomart-sanoittaja: Kyllikki Solanterä; Kerttu Mustonen; Jarkko Martikainen; M. A. Numminen; Tuure Kilpeläinen; Kauko Röyhkä; Matti Jurva; Hiski Salomaa; Jope Ruonansuu; J. L. Runeberg|Runeberg|Johan Ludvig Runeberg; Elvi Sinervo; Pentti Saarikoski; Tommy Tabermann|Tabermann|Tommy Taabermann; Lauri Viita; Arvo Turtiainen; Kerkko Koskinen; Timo Kiiskinen; Dave Lindholm; Asa; Georg Malmstén; Risto Asikainen; Lasse Heikkilä
+T suomart-metallilaulaja: Netta Laurenne; Antti Boman
+T yhtye-laulaja-suomi: Sakari Kuosmanen; Ville Malja; Martti Servo; Pentti Rasinkangas
+T yhtye-naislaulaja-suomi: Sari Kaasinen; Mari Kaasinen; Noora Tommila; Tuula Amberla; Astrid Swan
+T yhtye-hevilaulaja: Robert Plant; Doro Pesch; Tarja Turunen
+T yhtye-naislaulu-suomi: F3M; Neon 2; Fork; Portion Boys; Eva & Manu; Ida Paul & Kalle Lindroth; The Micragirls; Eleanoora Rosenholm; Le Futur Pompiste; Karmiini+suomi; Cumulus
+T yhtye-nimi-suomi: Varjokuva; Loituma
+T yhtye-nimi-englanti: Block Buster; Fork; Impaled Nazarene
+T yhtye-lopettanut-suomi: Charon; Kivikasvot; Finn Trio; Juice Leskinen & Coitus Int.; Problems?; Karmiini
+T yhtye-naislaulu: Wet Leg; Dolly Dots; Black Box; Neon 2; Portion Boys
+T yhtye-duo: Wet Leg; First Aid Kit; Underworld; Groove Armada; W&W; Nico & Vinz; Knife Party; Insane Clown Posse; Ashford & Simpson
+T yhtye-trio: Il Volo; The Script; SWV; Alkaline Trio; Scooter; Massive Attack; Melrose; Ricchi e Poveri
+T yhtye-sisarukset: Kool & the Gang; 22-Pistepirkko
+T yhtye-lopettanut: Hüsker Dü
+T yhtye-vanha: Roxette; The Hives; Machine Head; Cannibal Corpse; Los Lobos; Finlanders; Dallapé; Rattus; Slayer; 2 Unlimited
+T yhtye-etunimi: Ben Folds Five; Siouxsie and the Banshees; Martha & the Vandellas; Dave Dee, Dozy, Beaky, Mick & Tich; The Spencer Davis Group; The Veronicas; Sonny and Cher; Jay and the Americans; Gladys Knight & the Pips; George Thorogood & the Destroyers
+T ihmiset-yhtyeessa-suomi: Iiro Rantala+mies+elossa; Hannu Leiden+mies+elossa; Jorma Kääriäinen+mies+elossa+laulaja
+T ihmiset-yli70-suomi: Pasi Kaunisto+laulaja+mies+elossa; Pepe Ahlqvist+laulaja+mies+elossa; Teuvo Oinas+laulaja+mies+elossa
+T ihmiset-nayttelija-suomi: Jope Ruonansuu; Allan Tuppurainen|Allu Tuppurainen|Rölli; Lasse Mårtenson; Vilma Melasniemi; Sakke Järvenpää; Tuija Piepponen
+T ihmiset-nayttelija: Johnny Depp+ulk; Kevin Bacon+ulk
+T ihmiset-alle30: Marcus & Martinus|Marcus ja Martinus|Marcus Gunnarsen|Martinus Gunnarsen+ulk+mies+laulaja+elossa
+T suomalainen-iskelmalaulaja: Matti Ruohonen; Kim Lönnholm; Kai Lind; Teuvo Oinas; Matti Heinivaho; Jore Marjaranta; Kari Vepsä
+T suomalainen-laulaja-lauluntekija: Arppa; Johannes Brotherus; Jope Ruonansuu; Costi; Laura Sippola; Eero Aven; Remu Aaltonen; Tero Vaara; Vuokko Hovatta
+T suomalainen-kitaristi: Joona Björkroth
+T rumpali: Zac Hanson; Reni
+T suomalainen-hiphop-yhtye: Ruudolf & Karri Koira|Ruudolf ja Karri Koira; 3TM; BWA|B.W.A; Laineen Kasperi & Palava Kaupunki|Laineen Kasperi ja Palava Kaupunki; Eevil Stöö & Koksu Koo
+
+T naisrappari: Yeboyah; Mariska
+T suomalainen-metalliyhtye: Hautajaisyö
+T metalliyhtye: AC/DC|acdc; Guns N' Roses|guns n roses|gunnarit
+T heavy-metal-yhtye: AC/DC; Guns N' Roses
+T punkyhtye: Hybrid Children; Lapinpolthajat|Lapin Polthajat; Sensuuri; Manifesto Jukebox; I Walk the Line; Varaus; Maho Neitsyt; NRA; Vaavi; Raivoraittius
+T hardrock-yhtye: Block Buster; Saxon; Tarot
+T reggae-artisti: Puppa J & Tasottavat|Tasottavat|Puppa J ja Tasottavat; Jukka Poika & Jenkkarekka|Jukka Poika ja Jenkkarekka; Hoffmaestro
+T soul-artisti: Raye; The Blues Brothers; Martha & the Vandellas; Aki Sirkesalo; Pepe Willberg; Soul Captain Band; Paolo Nutini; Eero Raittinen; Ina Forsman; Jocelyn Brown; Johanna Försti
+T rnb-artisti: Boyz II Men; Jodeci; Karri Koira; Chuck Berry; Bo Diddley; Aki Sirkesalo; Black Eyed Peas; Steve Lacy; Tems; Diandra
+T disko-artisti: Boys Town Gang; Tavares; Wild Cherry; Bananarama; Armi ja Danny; Mona Carita; Musique
+T edm-artisti: James Hype; Rezz; Jori Hulkkonen
+T dj: DJ Mustard; DJ Casper; Fisher; Vintage Culture; DJ Gismo; Lil Tony; Tony Touch
+T jazzmuusikko: Riitta Paakki; Mirja Mäkelä; Ossi Runne; Jorma Ojanperä; Christian Schwindt; Upi Sorvali; Johanna Försti
+T eurodance: Reel 2 Real|Reel II Real; Jessy; Loft; Bass Bumpers; General Base; Doop; Rozalla; Datura; Fargetta; Neja; DJ Aligator|DJ Aligator Project; JX
+T poikabandi: Point Break; Human Nature; MN8; All-4-One; E.M.D.|EMD; Touché|Touche; Bed & Breakfast; New Hope Club
+T tyttobandi: Girlschool; L7; The Donnas; Warpaint; Vixen; No Secrets; Play; Vanilla Ninja
+T rockandroll: Eero ja Jussi; Frankie Lymon; The Chantays|Chantays; The Refreshments|Refreshments; Jackie Wilson; The Coasters; The Drifters; Jean S.|Jean S; Mistakes; Agents; Melrose; Dr. Feelgood
+T oopperalaulaja: Raili Kostia; Jaakko Kortekangas; Arttu Kataja; Marko Putkonen; Juha Hostikka
+# --- puuttuvat tagit ja nimet: ulkomaat
+T maat-ruotsalainen-naisartisti: Tone Sekelius; Peg Parnevik; Anna Book+pohjola+ulk; Stina Nordenstam+pohjola+ulk; Clara Klingenström+pohjola+ulk; Molly Hammar+pohjola+ulk; Caroline af Ugglas+pohjola+ulk; Elisabeth Andreassen
+T maat-ruotsalainen-miesartisti: Joakim Thåström|Thåström+pohjola+ulk; Owe Thörnqvist+pohjola+ulk; Oscar Zia+pohjola+ulk; Dogge Doggelito|Dogge+pohjola+ulk; Anders Bagge+pohjola+ulk; Tomas Andersson Wij+pohjola+ulk; Daniel Adams-Ray+pohjola+ulk; Albin Lee Meldau+pohjola+ulk; Newkid+pohjola+ulk; Jay-Jay Johanson+pohjola+ulk; Fredrik Kempe+pohjola+ulk
+T maat-ruotsalainen-yhtye: Solid Base; Lustans Lakejer+pohjola+ulk; Snook+pohjola+ulk; Larz-Kristerz+pohjola+ulk; Reeperbahn+pohjola+ulk; Drängarna+pohjola+ulk; Goat+pohjola+ulk; Väsen+pohjola+ulk; Just D+pohjola+ulk; The Wannadies|Wannadies+pohjola+ulk; Noice+pohjola+ulk; Freestyle
+T maat-norjalainen-artisti: Cezinando+pohjola+ulk+mies; Lars Vaular+pohjola+ulk+mies; Freddy Kalas+pohjola+ulk+mies; Tommy Tee+pohjola+ulk+mies; Rein Alexander+pohjola+ulk+mies; Katastrofe+pohjola+ulk
+T maat-tanskalainen-artisti: Thomas Helmig+pohjola+ulk+mies; Burhan G+pohjola+ulk+mies; Chanée & N'evergreen|Chanee ja N'evergreen+pohjola+ulk; Gulddreng+pohjola+ulk+mies; Tobias Rahim+pohjola+ulk+mies; Joey Moe+pohjola+ulk+mies; Dodo and the Dodos+pohjola+ulk+yhtye; Hugo Helmig+pohjola+ulk+mies; L.O.C.+pohjola+ulk+mies; Debbie Cameron+pohjola+ulk+nainen
+T maat-irlantilainen-artisti: Adam Clayton; Liam Clancy+ulk+mies
+T maat-saksalainen-artisti: Felix Mendelssohn Bartholdy; Peter Kraus+ulk+mies; Max Mutzke+ulk+mies; Malik Harris+ulk+mies; Paul Kalkbrenner+ulk+mies; Clueso+ulk+mies; Kontra K+ulk+mies; Hämatom+ulk+yhtye
+T maat-saksalainen-yhtye: Nena; Feine Sahne Fischfilet+ulk; Klaus & Klaus+ulk; Truck Stop+ulk; Overground+ulk; Pur+ulk
+T maat-italialainen-artisti: Savage; Fabri Fibra+ulk+mies; Fausto Leali+ulk+mies; Fred Buscaglione+ulk+mies; Tony Renis+ulk+mies; Marino Marini+ulk+mies; Gaetano Donizetti|Donizetti+ulk+mies; Vincenzo Bellini+ulk+mies
+T maat-espanjalainen-artisti: David Bustamante+ulk+mies; Rodolfo Chikilicuatre+ulk+mies; Macaco+ulk; Diego el Cigala+ulk+mies
+T maat-kanadalainen-artisti: Gowan+ulk+mies; Andy Kim+ulk+mies; Jack Scott+ulk+mies; Gilles Vigneault+ulk+mies
+T artnimi-elain: Echo & the Bunnymen; Caribou; Pikku Orava; Aarne Alligaattori; Pantera; Los Lobos; Dr. Dog
+T artnimi-vari: J. Karjalainen & Mustat Lasit; Yellowman; Goldfinger; Sini Yasemin; Black Lips; Black Grape; Clint Black; Blue Mink; Deep Blue Something; The White Buffalo; The Blackout; Azure Ray
+T artnimi-numero: Avenged Sevenfold; Club for Five; The Three Degrees; 702; 6lack; 5sta Family; The Five Satins; 4Him; 5 Miinust|5 Miinus
+T artnimi-ruoka: Las Ketchup; Karkkiautomaatti; Manna; Whiskey Myers; The Soup Dragons; DJ Mustard|Mustard; Bread
+T artnimi-paikka: Alabama Shakes; Karelia; Imatran Voima; Saint Etienne; L.A. Guns|LA Guns; Bethlehem; Afrika Bambaataa; Miami Sound Machine; The Georgia Satellites|Georgia Satellites; Memphis May Fire; Atlanta Rhythm Section; Orleans; Little Texas; China Crisis; Osaka Monaurail
+T artnimi-suku: Puff Daddy; The Kelly Family|Kelly Family; The Walker Brothers|Walker Brothers; The Statler Brothers|Statler Brothers; The Avett Brothers|Avett Brothers; The Louvin Brothers|Louvin Brothers; Brothers Osborne; The Partridge Family|Partridge Family; Uncle Kracker; The Bacon Brothers|Bacon Brothers; Grandaddy; Isä Mitro
+T artnimi-the: Black Eyed Peas; Gossip; Misfits; Buggles; Human League; The Crystals; The Romantics; The Outfield; The Teardrop Explodes; The Marías|The Marias
+T artnimi-yksinimi: Medina; Passenger; Raphael; Quavo; Sade; Park Jimin
+T artnimi-lyhyt: 112; O.A.R.; Lyyti
+T artnimi-etu-john: John Summit; John Philip Sousa; John Digweed
+T artnimi-etu-david: David Benoit; David Bustamante; David Axelrod; David Morales; David Crowder
+# --- Grammy-voittajat (artistin omasta työstä saatu palkinto)
+T tapahtumat-grammy-voittaja: AC/DC+yhtye; Slayer+yhtye; Megadeth+yhtye; Karita Mattila+nainen; Kaija Saariaho+nainen; Yo-Yo Ma+mies; Tyla+nainen; Kylie Minogue+nainen; Tool+yhtye; Korn+yhtye; Deftones+yhtye; Motörhead+yhtye; Rage Against the Machine+yhtye; Ariana Grande+nainen; Bruce Springsteen+mies; Prince+mies; Aerosmith+yhtye; Cher+nainen; The Police+yhtye; The White Stripes+yhtye; Black Eyed Peas+yhtye; Destiny’s Child+yhtye; Janet Jackson+nainen; Charli XCX+nainen; Zedd+mies; The Chainsmokers+yhtye
+T tapahtumat-grammy-voittaja: Soundgarden+yhtye; Stone Temple Pilots+yhtye; Living Colour+yhtye; Jethro Tull+yhtye; Judas Priest+yhtye; Slipknot+yhtye; Dream Theater+yhtye; Body Count+yhtye; Muse+yhtye; The Strokes+yhtye; The National+yhtye; Portugal. The Man+yhtye; Calvin Harris+mies; Damian Marley+mies; Shaggy+mies; Van Halen+yhtye; Duran Duran+yhtye; Bon Jovi+yhtye; Rod Stewart+mies; T-Pain+mies; Dr. Dre+mies; Future+mies; Paramore+yhtye; Twenty One Pilots+yhtye; Faith Hill+nainen; Chris Stapleton+mies; Neil Diamond+mies; James Taylor+mies; Annie Lennox+nainen; Eurythmics+yhtye; Dire Straits+yhtye; Luther Vandross+mies; Missy Elliott+nainen; The Fugees+yhtye; Lil Wayne+mies; Tyler, the Creator+mies; Train+yhtye; Robert Palmer+mies; Earth, Wind & Fire+yhtye; Dionne Warwick+nainen; Tom Petty+mies; Anderson .Paak+mies
+A uudet-art-2010: Machine Gun Kelly=mgk; Fun=fun.
+A ulkom-superbowl: The Judds=wynonna judd,wynonna,naomi judd; Tom Petty and the Heartbreakers=petty
+T uudet-artisti-1980: Ottawan; Alison Moyet; David Hasselhoff
+T uudet-artisti-2000: Rednex; Bloodhound Gang; Tenacious D; Lene Marlin
+T uudet-artisti-2010: Mark Ronson; Aloe Blacc; Mike Perry; Macklemore & Ryan Lewis|Macklemore ja Ryan Lewis; Rae Sremmurd; Silentó
+T uudet-artisti-lyhenne: OMD|Orchestral Manoeuvres in the Dark; B.B. King; k.d. lang; J.J. Cale; KT Tunstall; LL Cool J; O.A.R.; B2K; DJ Bobo; MC Hammer; MF DOOM; Suprême NTM|NTM; GBH; t.A.T.u.|Tatu; MxPx; F3M; B.W.A|BWA; VV; BTOB; BoA; OG Ulla-Maija; SMC Lähiörotat|SMC; ELP|Emerson, Lake & Palmer
+T ulkom-superbowl: Gwen Stefani; P. Diddy|Diddy|Puff Daddy|Sean Combs; DJ Mustard|Mustard; Clint Black
+T ulkom-rockhall: N.W.A|NWA; Salt-N-Pepa; Louis Armstrong; LL Cool J; New Order
+T uudet-laulukisa: Waltteri Torikka; Katri Helena; Kirka; Laura Voutilainen; Sebastian Rejman; Kojo; Riki Sorsa; Sonja Lumme; Anneli Saaristo; Kaija Kärkinen; Pave Maijanen; Nina Åström; Geir Rönning; Fredi; Markku Aro; Päivi Paunu; Monica Aspelund; Ami Aspelund; Seija Simola; Laila Kinnunen; Lasse Mårtenson; Viktor Klimenko; Kristina Hautala; Vesa-Matti Loiri; Vicky Rosti; Sandhja; Pernilla Karlsson; Windows95man; Käärijä; Bess; Robin Packalen; Benjamin; Mikael Saari; Ina Forsman; Tommi Läntinen; Lordi|Mr. Lordi; Darude
+T uudet-laulaja-piano: Justin Bieber; Dolly Parton; Pave Maijanen
+T uudet-etunimi-juha-jukka: Juha-Pekka Leppäluoto|JP Leppäluoto
+# --- tutut ylemmäs
+N suomalainen-yhtye@90: Agit Prop; The 69 Eyes; Kingston Wall; Dallapé; Don Johnson Big Band; Club for Five; Fork; Trio Töykeät; The Crash; Terveet kädet; Notkea Rotta; Mustat lasit; Regina; XL5; Taikapeili; Bogart Co.; Neljä baritonia; Finn Trio
+N suomalainen-miesartisti@70: Costello Hautamäki; Martti Syrjä; A. W. Yrjänä; Pertti Neumann; Samuli Putro; Tony Kakko; Timo Kotipelto; Mr. Lordi; Jyrki 69; Waltteri Torikka
+N suomalainen-miesartisti@100: Pantse Syrjä; Lauri Haav; Turisti; Jussi Hakulinen; Osmo Ikonen; Albert Järvinen; Ile Kallio; Iiro Rantala; Lasse Pöysti; Aaro Airola; Pekka Streng; Kaj Chydenius; Mauno Kuusisto; Martti Talvela; Paperi T
+N suomalainen-naisartisti@80: Emma Salokoski; Iisa; Vieno Kekkonen; Noora Louhimo; Ritva Oksanen; Lxandra; Eila Pellinen; Laura Sippola; Maria Ylipää; Anita Välkki
+N vainelamaa@25: Virve Rosti; Laura Voutilainen; Olli Lindholm; Mikko Kuustonen; Paula Vesala; Samu Haber; Lauri Ylönen; Mr. Lordi; Marko Hietala; Hanna Pakarinen; Pave Maijanen; Irina; Tuure Kilpeläinen; Mira Luoti; Costello Hautamäki; Mariska; Jonna Tervomaa; Ilkka Alanko; Pauli Hanhiniemi; Arja Koriseva
+N kisat-voice@22: Andrea Brosio
+N perinne-tangokuninkaalliset@12: Heidi Pakarinen; Mira Sunnari; Kaija Pohjola; Marko Lämsä; Jouni Keronen; Sebastian Ahlgren
+N tapahtumat-umk@12: Pernilla Karlsson; Sexmane; Mikael Saari; Cristal Snow; Jesse Markin; Nelli Matula; Eini; Mikko Pohjola; Shava; One Morning Left; Pete Parkkonen
+N yhtye-laulaja-suomi@25: A. W. Yrjänä; Hector; Kalle Ahola; Jarkko Ahola; Tony Kakko; Timo Kotipelto; Timo Rautiainen; Aki Tykki; Pyhimys; Joel Hokka; Topi Sorsakoski; Marko Saaresto; Anssi Kela; Mikko Kuustonen; Pave Maijanen; Tuure Kilpeläinen; Ressu Redford
+N yhtye-hevilaulaja@22: Mr. Lordi; Phil Anselmo; Max Cavalera; Udo Dirkschneider; Jonne Järvelä; King Diamond; Sharon den Adel
+N suomart-pop@30: Dingo; Danny; Kirka; Katri Helena; Vicky Rosti; Kikka; Erin; Laura Närhi; Arttu Wiskari; Samuli Edelmann; Ultra Bra; Egotrippi; Zen Café; Neon 2; Taikapeili; XL5; Gimmel; Bogart Co.; Tuure Boelius; Kasmir; Olavi Uusivirta; Happoradio; Indica; Hanna Pakarinen; Armi ja Danny; Pepe Willberg; Mariska; Ressu Redford; Eini; Meiju Suvas; Jonna Tervomaa; Lauri Ylönen; Reino Nordin; Paula Koivuniemi; Cheek; Scandinavian Music Group
+N suomart-rockyhtye@50: YUP; Tavaramarkkinat; Poets of the Fall; Ultra Bra; Viikate; Vesterinen Yhtyeineen; Juice Leskinen Slam; Absoluuttinen Nollapiste; Ne Luumäet; Aknestik; Juliet Jonesin Sydän; Melrose; Fröbelin Palikat; Hevisaurus; Santa Cruz; Noitalinna Huraa!; The Crash
+N suomart-huumori@14: Kivikasvot; Stig; Windows95man; Pasi ja Anssi; Solistiyhtye Suomi; Reino Helismaa; Seksikäs-Suklaa & Dosdela
+N suomart-lasten@14: Pentti Rasinkangas; Aarne Alligaattori; Georg Malmstén; Hanna Ekola
+N suomart-tanssi@35: Erika Vikman; Markku Aro; Jamppa Tuominen; Eini; Annika Eklund; Janne Tulkki; Erkki Junkkarinen; Varjokuva; Sinitaivas; Laila Kinnunen; Saija Varjus; Antti Ketonen; Heidi Kyrö; Marko Maunuksela; Heidi Pakarinen; Unto Mononen
+N suomart-1960@20: Juha Vainio; Vesa-Matti Loiri; Markku Aro; Pepe Willberg; Esa Pakarinen; Jukka Kuoppamäki; Metro-tytöt; Eero ja Jussi; Kivikasvot; Seija Simola; Henry Theel; Erkki Junkkarinen; Viktor Klimenko; Kristiina Hautala
+N suomart-1970@38: Reijo Taipale; Armi Aavikko; Arja Saijonmaa; Riki Sorsa; Tuomari Nurmio; M. A. Numminen; Kai Hyttinen; Anneli Saaristo; Agit Prop; Piirpauke; Jamppa Tuominen; Viktor Klimenko; Monica Aspelund; Mona Carita; Kake Singers; Ami Aspelund; Taiska; The Boys; Alwari Tuohitorvi; Tabula Rasa
+N suomart-1980@32: Frederik; Katri Helena; Tapani Kansa; Irwin Goodman; Agents; Don Huonot; Raptori; Michael Monroe; CMX; Lea Laven; Hausmylly; Tuomari Nurmio; Pertti Neumann; Dave Lindholm; Eini; Pate Mustajärvi; Tavaramarkkinat; Pelle Miljoona Oy; Anneli Saaristo; Kojo; Sonja Lumme; Kauko Röyhkä; Tarot; Tauski; Juliet Jonesin sydän; Ne Luumäet; Jussi Hakulinen; Anna Hanski; Remu Aaltonen; Souvarit; Taiska; Veltto Virtanen; Bogart Co.; 22-Pistepirkko; Aknestik; Melrose; Markku Aro; Maarit Hurmerinta
+N suomart-1990@30: Paula Koivuniemi; Kari Tapio; Matti ja Teppo; Hector; Egotrippi; YUP; Kotiteollisuus; Anna Hanski; Neon 2; Eläkeläiset; Tauski; Jaakko Teppo; Smurffit; Pate Mustajärvi; Jope Ruonansuu; Vicky Rosti; Sir Elwoodin hiljaiset värit; Waltari; Värttinä; Jonna Tervomaa; Maj Karma; Absoluuttinen Nollapiste; Timo Rautiainen; Sonata Arctica; The 69 Eyes; Aknestik; Juha Tapio; Joel Hallikainen; Suurlähettiläät; Karkkiautomaatti; Kaija Kärkinen & Ile Kallio; Meiju Suvas; Rajaton; Ne Luumäet
+N suomart-2000@30: Jari Sillanpää; Samuli Edelmann; Nylon Beat; Anna Eriksson; Laura Voutilainen; Olavi Uusivirta; Mira Luoti; Kristiina Brask; Pete Parkkonen; Pate Mustajärvi; Indica; Poets of the Fall; Tuure Kilpeläinen; Johanna Kurkela; Turmion Kätilöt; Viikate; Ruoska; Uniikki; Mamba; Jonne Aaron; Jippu; Paleface; Katri Ylander; Hevisaurus; Koop Arponen; Lapko; Disco Ensemble; The Crash; Asa; Steen1; Ezkimo; Redrama; Geir Rönning; Jarkko Ahola; Pariisin Kevät; Waldo’s People; Scandinavian Music Group; Notkea Rotta; Ruudolf; Tommi Läntinen
+N suomart-2010@30: PMMP; Petri Nygård; Popeda; Kari Tapio; Behm; Bess; Mirella; Kuumaa; Blind Channel; Lauri Haav; Erin; Stig; Benjamin; Fröbelin Palikat; Gasellit; Sexmane; Tuure Kilpeläinen; Costi; Raappana; Kube; Pertti Kurikan Nimipäivät; Antti Ketonen; Elokuu; Hevisaurus; Roope Salminen; Jesse Kaikuranta; Vilma Alina; Ida Paul; Paperi T; Lxandra; Poju; Sandhja; Jannika B; Battle Beast; Erika Vikman; Samu Haber; Ares
+N suomart-2020@30: Suvi Teräsniska; Vilma Alina; Maustetytöt; Jesse Markin; Lordi; Teflon Brothers; Nightwish; Apulanta; The Rasmus; VIIVI; Ares; Turmion Kätilöt; Stig; Kake Randelin; Linda Lampenius; Tuure Boelius; Litku Klemetti; Samuli Putro; Arppa; Pastori Pike; Tuuli; Pihlaja; Johannes Brotherus; Jannika B; Keko Salata; Joalin; Sara Siipola; Cyan Kicks
+N suomart-englanniksi@35: Ville Valo; Tuomas Holopainen; Marko Hietala; Lauri Ylönen; Samu Haber; Evelina; Laura Voutilainen; Paleface; Ari Koivunen; Tarot; Swallow the Sun; Kemopetrol; Santa Cruz; The Crash; Sandhja; Norma John; Wigwam
+N suomart-taiteilijanimi@30: Lauri Tähkä; Erin; Andy McCoy; Remu Aaltonen; Vicky Rosti; Stig; Paperi T; Tapani Kansa; J. Karjalainen; Olavi Virta; Kake Randelin; Ressu Redford; Eini; Tauski; Jyrki 69; Tuomari Nurmio; Riki Sorsa; Costi; Benjamin; Viivi; Vesta; Ruudolf; Ares; Kube; Mirella; Jippu; Freeman; Windows95man; Cledos; VilleGalle; A. W. Yrjänä; Costello Hautamäki; Pave Maijanen; Johnny Liebkind; Kojo; Kauko Röyhkä
+N suomart-yksinimi@35: Erin; Marion; Eini; Tauski; Kojo; Mirella; Costi; Kube; Benjamin; William; Ares; Vesta; Viivi; Jippu; Yona; Freeman; Taiska; Ruudolf; Ezkimo; Sani; Sandhja; Lxandra; VilleGalle; Arppa
+N suomart-sanoittaja@20: Pauli Hanhiniemi; Tuomas Holopainen; Mikko Alatalo; Pertti Neumann; Unto Mononen; Olavi Uusivirta; Tuomari Nurmio; Jouni Hynynen; Jaakko Teppo; Veikko Lavi; Jussi Hakulinen; Laura Närhi; Pelle Miljoona; Aki Tykki; Tuure Kilpeläinen; J. L. Runeberg; Hiski Salomaa; Jope Ruonansuu
+N suomart-metallilaulaja@14: Michael Monroe; Samy Elbanna; Kaarle Viikate; Jari Mäenpää; Mathias Lillmåns; Tapio Wilska; MC Raaka Pee; Niko Moilanen
+N suomi-koti-helsinki@50: Lapinlahden Linnut; Stratovarius; Tuomari Nurmio; The 69 Eyes; Sielun Veljet; Wigwam; Tasavallan Presidentti; Smack; Kingston Wall; Pariisin Kevät; Santa Cruz; Emma Salokoski; Ruudolf; Don Johnson Big Band; Ruger Hauer; Esa-Pekka Salonen; Lxandra; Ibe; Happoradio; Rajaton; Bess; Dallapé; Scandinavian Music Group
+N suomi-yhtye-helsinki@25: Happoradio; Rajaton; Scandinavian Music Group; Dallapé; Trio Töykeät
+N yhtye-naislaulu-suomi@15: Portion Boys; Neon 2; Regina; Agit Prop; Harmony Sisters; Metro-tytöt; Honey B and the T-Bones; Angelit; Karmiini; Fork; F3M
+N yhtye-naislaulu@45: Atomic Kitten; Girls Aloud; Rednex; Real McCoy; Snap!; La Bouche; Culture Beat; Army of Lovers; A-Teens; Smashing Pumpkins; Massive Attack; The Mamas & the Papas; Lady A; The B-52’s; Pentatonix; S Club 7; Steps; The Pretenders; Yeah Yeah Yeahs; Battle Beast; Ricchi e Poveri; Bucks Fizz; Hole; Guano Apes; Jinjer; Delain; Portishead; Sonic Youth; Pixies; Portion Boys
+N yhtye-nimi-suomi@50: Absoluuttinen Nollapiste; Maj Karma; Smurffit; Solistiyhtye Suomi; Piirpauke; Juliet Jonesin Sydän; Pihasoittajat; Tulipunaruusut; Lyijykomppania; Ismo Alanko Säätiö; Metro-tytöt; Neljä baritonia; Hullujussi
+N yhtye-nimi-englanti@50: Club for Five; Private Line; Flaming Sideburns; Beats and Styles; Zero Nine; Laika and the Cosmonauts; Harmony Sisters; Honey B and the T-Bones; Royals; Topmost
+N yhtye-lopettanut-suomi@40: Agit Prop; Jormas; Harmony Sisters; Metro-tytöt; Pepe & Paradise; Cumulus; Blues Section; Topmost; Hullujussi; Pihasoittajat; Kivikasvot
+N rappari@18: Fintelligens; Raptori; JVG; Teflon Brothers; Bomfunk MC’s; Ares; Black Eyed Peas; Beastie Boys; Run-D.M.C.; Wu-Tang Clan; N.W.A; OutKast; Fugees; Sean Paul; Akon; Costi; Ruudolf; Notkea Rotta; Kube; Raappana; will.i.am; Pharrell Williams; Vesta; Redrama; Cypress Hill; Ice-T; Mercedes Bentso; Sini Sabotage; VilleGalle; William; Uniikki
+N suomalainen-rappari@45: Ares; Sini Sabotage; Mercedes Bentso; Laineen Kasperi; Ezkimo; Aste; Jesse Markin; Hassan Maikal; Seksikäs-Suklaa; Dosdela; Tuomas Kauhanen; Roope Salminen & Koirat; Super Janne; Julma-Henri; Solonen
+N naisrappari@22: Mercedes Bentso; OG Ulla-Maija; Adikia
+N hiphop-yhtye@25: House of Pain; Naughty by Nature; The Sugarhill Gang; Grandmaster Flash and the Furious Five; Rae Sremmurd; Kris Kross; Body Count; Crazy Town; Die Fantastischen Vier; Onyx
+N jazzmuusikko@40: Laila Kinnunen; Lenni-Kalle Taipale; Sakari Kukko; Pekka Pohjola; Bessie Smith; Marzi Nyman; Cab Calloway; Esbjörn Svensson; Gregory Porter; Lionel Hampton; Gene Krupa
+N punkyhtye@45: Sielun Veljet; Blondie; Sleepy Sleepers; Hole; Pussy Riot; Turbonegro; The Jam; Tampere SS; The Cramps; New Found Glory; Against Me!; Kohu-63
+N metalliyhtye@60: Marilyn Manson; Evanescence; Whitesnake; Rainbow; Poison; Lost Society; The 69 Eyes; Faith No More; Rage Against the Machine; Skid Row; Norther; Kalmah; Babymetal; Cradle of Filth; Emperor; Arion; Raskasta Joulua; Maj Karma; Charon; Entwine; Poisonblack; AC/DC; Guns N' Roses
+N suomalainen-metalliyhtye@38: Raskasta Joulua; Arion; Private Line; Zero Nine; Oz; One Morning Left
+N heavy-metal-yhtye@14: Children of Bodom; HIM; Rammstein; Slipknot; Amorphis; AC/DC; Guns N' Roses; Korn; Linkin Park; Limp Bizkit; Apocalyptica; Stam1na; Mokoma; Turmion Kätilöt; Korpiklaani; Finntroll; Ensiferum; Sentenced; Ruoska
+N kantriartisti@50: Rednex; Creedence Clearwater Revival; Kid Rock; Bellamy Brothers; Bill Monroe; Jerry Reed; Bobby Bare; Carter Family; June Carter Cash
+N reggae-artisti@30: The Police; Rihanna; Elephant Man; Yellowman; Lucky Dube; Ky-Mani Marley; Lauryn Hill; Vybz Kartel; Papa Dee; Ini Kamoze; Culture; Goldfinger
+N soul-artisti@45: Earth, Wind & Fire; Joe Cocker; Hozier; Tom Jones; Donna Summer; The Blues Brothers; Ike & Tina Turner; Billy Ocean; Gnarls Barkley; Janis Joplin; Janelle Monáe; Raye; Pepe Willberg; Aki Sirkesalo
+N rnb-artisti@40: Drake; Ariana Grande; Justin Timberlake; Christina Aguilera; Lizzo; Pussycat Dolls; Nelly Furtado; Mario; Blackstreet; Montell Jordan; Kasmir; Post Malone; Tyla; Little Richard; Justin Bieber; Black Eyed Peas; Boyz II Men; Chuck Berry; Fugees; Sugababes; Omarion
+N disko-artisti@30: The Jacksons; Daft Punk; Sandra; Rose Royce; The Jackson 5; Carl Douglas; Prince; Laura Branigan; Imagination; Van McCoy; Rod Stewart; Blondie; Rick James; Candi Staton; Armi ja Danny; Bananarama; Scissor Sisters; Mona Carita
+N edm-artisti@50: Robert Miles; Snap!; Tungevaag; Mike Perry; JS16; DJ Orkidea; Fedde le Grand; Knife Party; Sash!; Imanbek; Timmy Trumpet
+N dj@50: Sash!; DJ Orkidea; Fedde le Grand; Ferry Corsten; Mike Perry; DJ Jazzy Jeff; Roger Sanchez; Mr. Oizo; Alex Mattson
+N hardrock-yhtye@45: The Who; Pearl Jam; Linkin Park; Halestorm; Soundgarden; Alice in Chains; Teräsbetoni; Negative; Lovex; The Cult; Toto; Creed; Rush; Kansas; Queens of the Stone Age; Brother Firetribe; Steel Panther; The Jimi Hendrix Experience; Tarot
+N eurodance@22: Captain Hollywood Project; O-Zone; Crazy Frog; Modern Talking; E-Rotic; Sash!; Army of Lovers; Alcazar; Smile.dk; Solid Base; Me & My; Groove Coverage; Leila K; Inna; DJ Sammy; Alexia; Gala; Günther; Taikapeili; Hausmylly; Caramell; Paradisio; N-Trance; T-Spoon; Milk Inc.; Reel 2 Real
+N suomalainen-iskelmalaulaja@45: Eini; Armi Aavikko; Johnny Liebkind; Carola; Lasse Hoikka; Joel Hallikainen; Jaakko Teppo; Vieno Kekkonen; Taiska; Mona Carita; Viktor Klimenko; Anneli Saaristo; Heidi Kyrö; Jesse Kaikuranta; Teppo Ruohonen; Matti Ruohonen; Ressu Redford; Kim Lönnholm; Seppo Tammilehto; Harri Marstio
+N kitaristi@60: Paul McCartney; Matthew Bellamy; Jeff Hanneman; Ben Granfelt; Riku Mattila; Duane Allman; Freddie King; Ry Cooder; Topi Sorsakoski
+N suomalainen-kitaristi@40: Jari Mäenpää; Jarmo Nikku; Petri Munck; Raoul Björkenheim; Juha Björninen; Timo Korhonen; Kaarle Viikate; Anton Kabanen; Miika Tenkula
+N rumpali@55: Don Henley; Josh Dun; Ashton Irwin; Clem Burke; Chris Adler; Peter Erskine
+N suomalainen-laulaja-lauluntekija@50: Lauri Ylönen; Neumann; Tuomas Holopainen; M. A. Numminen; Jussi Hakulinen; Lxandra; Aki Tykki; Jope Ruonansuu; Viivi
+N oopperalaulaja@40: Katherine Jenkins; Lauritz Melchior; Petteri Salomaa; Tuomas Katajala; Raili Viljakainen
+N saveltaja@55: Yrjö Kilpinen; Joonas Kokkonen; Max Martin; Danny Elfman; Carl Orff; Ludovico Einaudi; Tomaso Albinoni; Gustav Holst; Arcangelo Corelli
+N ihmiset-kuollut-muusikko@50: Juha Vainio; Aaliyah; Hiski Salomaa; Henry Theel; Pekka Pohjola; Ace Frehley; D’Angelo; Tauno Palo; Christine McVie; Marianne Faithfull; Kris Kristofferson; Roberta Flack; Brian Jones; Layne Staley
+N ihmiset-kuollut-suomalainen@55: Jukka Virtanen; Petri Walli; Miika Tenkula; Taisto Tammi; Matti Heinivaho; Allan Tuppurainen
+N ihmiset-kuollut-2010@55: Davy Jones; Maurice White; Peter Steele; Jeff Hanneman; Jukka Virtanen; Heavy D; Pete Burns; Bobby Womack; Ray Manzarek
+N ihmiset-yli70@60: Ile Kallio; Matti Ruohonen; Al Bano; James Taylor; Nick Mason; Chaka Khan; Mick Fleetwood; Donovan
+N ihmiset-yli70-suomi@35: Matti Ruohonen; Sami Hurmerinta; Pasi Kaunisto; Kai Lind; Sakke Järvenpää; Pepe Ahlqvist; Inga Sulin; Teuvo Oinas
+N ihmiset-nayttelija@55: Jon Bon Jovi; Nick Jonas; Joe Jonas; Drew Barrymore; Keanu Reeves; Russell Crowe; Jason Donovan; Ricky Martin; Aaliyah; Meat Loaf; Amanda Seyfried; Cynthia Erivo; Gene Kelly; Fred Astaire; Johnny Depp; The Weeknd; Kesha
+N ihmiset-nayttelija-suomi@25: Aku Hirviniemi; Martti Suosalo; Laura Malmivaara; Lasse Pöysti; Jukka Virtanen; Jope Ruonansuu; Sinikka Sokka; Eija Ahvo; Allan Tuppurainen; Vilma Melasniemi
+N ihmiset-soolo@60: Ronan Keating; Lisa; Park Jimin; Bryan Ferry; Joey Tempest; Heikki Kuula; Albert Järvinen; Sani; Jonna Geagea; Aki Tykki
+N ihmiset-yhtyeessa-suomi@50: Nasty Suicide; Pekka Pohjola; Kauko Röyhkä; Timo Rautiainen; Aki Tykki; Knipi; Iiro Rantala; Kai Hahto; Tapio Wilska; Tumppi Varonen; Eero Raittinen; Lenni-Kalle Taipale; Marzi Nyman; Jorma Kääriäinen
+N maat-ruotsalainen-artisti@55: Pandora; Lisa Nilsson; Petter; Caramell; Günther; Teddybears; Sven-Bertil Taube; Dilba; Jussi Björling; Victoria Silvstedt; Alice Babs; Birgit Nilsson; Candlemass; Hoffmaestro; Miriam Bryant; Joakim Thåström
+N maat-ruotsalainen-yhtye@45: Caramell; H.E.A.T; Millencolin; The Sounds; Hoffmaestro; Blue Swede; Style; Dead by April; Amaranthe; At the Gates; Solid Base; Marduk; Eclipse
+N maat-ruotsalainen-naisartisti@45: Pandora; Amy Deasismont; Petra Marklund; Dilba; Lisa Nilsson; Zarah Leander; Alice Babs; Birgit Nilsson; Lotta Engberg; Miriam Bryant; Meja; Jill Johnson; Elize Ryd; Victoria Silvstedt
+N maat-ruotsalainen-miesartisti@50: Joakim Brodén; Jussi Björling; Esbjörn Svensson; Mikael Åkerfeldt; Alexander Bard; Ola Salo; Joakim Thåström; Mikkey Dee
+N maat-norjalainen-artisti@45: Alessandra Mele; K-391; Tungevaag; Hanne Krogh; Elisabeth Andreassen; Stella Mwangi; Gåte; Didrik Solli-Tangen; Sivert Høyem; Tristania; Jorn; Tooji
+N maat-tanskalainen-artisti@40: S.O.A.P.; Birthe Kjær; Daze; Dizzy Mizz Lizzy; Anne Linnet; Sissal; Saba; Nephew; Ida Corr
+N maat-saksalainen-artisti@50: Georg Friedrich Händel; Captain Hollywood Project; Blümchen; Silver Convention; Trio; Monrose; Reamonn; Marusha; U.D.O.; Richard Strauss; Die Fantastischen Vier; Peter Schilling; Tic Tac Toe
+N maat-saksalainen-yhtye@45: Captain Hollywood Project; Silver Convention; U96; The BossHoss; Tic Tac Toe; Cinema Bizarre; Böhse Onkelz; Dune; Texas Lightning; Nena
+N maat-ranskalainen-artisti@50: Erik Satie; Camille Saint-Saëns; Jacques Offenbach; Mr. Oizo; Sheila; Stéphane Grappelli; Laurent Garnier; Hector Berlioz; Charles Gounod
+N maat-italialainen-artisti@55: Sophia Loren; Gala; 49ers; Ken Laszlo; Prezioso & Marvin; Savage
+N maat-espanjalainen-artisti@45: Marisol; Daniel Diges; Manuel de Falla; Soraya Arnelas; Loquillo
+N maat-kanadalainen-artisti@55: Len; Hank Snow; Bran Van 3000; Cowboy Junkies; Skye Sweetnam; Excision; Robbie Robertson
+N maat-australialainen-artisti@50: Little River Band; Divinyls; The Temper Trap; Go-Jo; Electric Fields; The Living End; Masked Wolf; The Saints; Madison Avenue; Bardot
+N maat-pohjola-artisti@60: Daði Freyr Pétursson; Eivør Pálsdóttir; Rasmus Seebach; Herreys; Lasse Berghagen; Emilíana Torrini; Páll Óskar Hjálmtýsson; Jóhanna Guðrún Jónsdóttir; Reiley; Christopher; Karpe Diem
+N artnimi-numero@55: K-391; Neon 2; Neljä Baritonia; Seitsemän seinähullua veljestä; Electric Six; Heaven 17; U96; 1G3B; F3M; MC5
+N artnimi-ruoka@50: Honey B; Las Ketchup; Karkkiautomaatti; Gin Blossoms; Candy Dulfer; Manna
+N artnimi-paikka@50: Joensuu 1685; Tampere SS; Hollywood Vampires; Saimaa; Texas Lightning; Babylon Zoo; Karelia; Imatran Voima; Pori Big Band
+N artnimi-suku@45: Seitsemän seinähullua veljestä; Papa Dee; Puff Daddy; Hukka ja Mama; The Kelly Family; Isä Mitro; Sister Nancy
+N artnimi-the@70: The Script; The Pretenders; The Stooges; The Cult; The Darkness; The Runaways; The Sisters of Mercy; The Weather Girls; The Searchers; The Tremeloes; The Platters; The Stranglers; The Hellacopters; The Refreshments; The Boppers; The Donnas
+N artnimi-yksinimi@60: Bono; Seal; Shaggy; Coolio; Stromae; Slash; Selena; Lisa; Rosé; Jennie Kim; Kojo; Eini; Neumann; Asa; Zedd; Skrillex; Brandy; Duffy; Ciara; Nena; Falco; Vangelis; Morrissey; Turisti; Paleface; Jippu; Yona; Raye; Fergie; Mika
+N artnimi-lyhyt@60: Fun; 3T; A1; Kojo; Bros; XL5; Se; Lama; Lisa; Raye; T.I.; TNT; Haim; Hole; UFO; YUP; Yona; F; Lulu; Nico; IU; Ilta; Mew
+N artnimi-etu-david@25: David Soul; David Draiman; David Vincent; David Kushner
+N artnimi-etu-john@20: John Bonham; John Deacon; John Parr; John Miles; John Kay
+N tapahtumat-emma-voittaja@45: Hanoi Rocks; Michael Monroe; Neljä Ruusua; Laura Voutilainen; Olli Lindholm; Topi Sorsakoski; Egotrippi; Don Huonot; Ismo Alanko; Kolmas Nainen; Samuli Putro; Matti ja Teppo; Pikku G; Mamba; Pertti Neumann; Hevisaurus; Fröbelin Palikat; Johanna Kurkela; Mikko Kuustonen; Kotiteollisuus; Amorphis; Stam1na; Tuure Kilpeläinen; Aki Sirkesalo; Poets of the Fall; Jonna Tervomaa; Mariska; Paperi T
+N tapahtumat-grammy-voittaja@25: Bruce Springsteen; Prince; Cher; AC/DC; Ariana Grande; Elvis Presley; Foo Fighters; Aerosmith; Destiny’s Child; Black Eyed Peas; Kendrick Lamar; Jay-Z; The Police; Toto; Eagles; Aretha Franklin; Ray Charles; Johnny Cash; Dolly Parton; Alicia Keys; Bon Jovi; Santana; Lionel Richie; Slipknot; Korn; Dire Straits; Kylie Minogue; Radiohead; Fleetwood Mac; Pearl Jam; Dr. Dre; Jimi Hendrix; The White Stripes; Macklemore; Gwen Stefani; Doja Cat; Lil Nas X; SZA; Cardi B; Chappell Roan; Skrillex; Norah Jones; Ella Fitzgerald; Simon & Garfunkel; Rage Against the Machine; Motörhead; Muse; Michael Bublé; John Legend; Karita Mattila; Esa-Pekka Salonen; TLC; Duran Duran; Rod Stewart; Kings of Leon; Calvin Harris; No Doubt
+N euroviisut-edustaja-finland@18: Laura; Pernilla; Waldo’s People; Kuunkuiskaajat; Aksel; Sandhja; Nina Åström; Geir Rönning; Seija Simola; Norma John
+N euroviisut-edustaja-sweden@14: Martin Stenmarck; Afro-Dite; Fame; Roger Pontare; Jill Johnson; Björn Skifs; Ted; Lill-Babs; Arvingarna; Monica Zetterlund; Tommy Körberg
+N euroviisut-voittaja@14: Toto Cutugno; Nemo; Salvador Sobral; Emmelie de Forest; Duncan Laurence; Jamala; Dima Bilan; Marija Šerifović; Herreys; Katrina and the Waves; Lulu; France Gall; Sandie Shaw; Brotherhood of Man; JJ
+N uudet-artisti-1980@60: Aerosmith; Dio; Paul Simon; Chris Rea; Boy George; Erasure; Manowar; Yazoo; Gazebo; Desireless; Kaoma; Technotronic; F.R. David; Ramones; Gary Moore; Enya; Huey Lewis and the News; Limahl; Bobby McFerrin; Jennifer Rush
+N uudet-artisti-1990@60: Black Eyed Peas; Lenny Kravitz; Meat Loaf; R.E.M.; Alcazar; Shaggy; Bloodhound Gang; Tina Turner; Phil Collins; Depeche Mode; Smile.dk; Solid Base; Five; Sash!; Savage Garden; Robert Miles; Sugababes; Kris Kross; Crash Test Dummies; Faith No More
+N uudet-artisti-2000@60: Adele; Kelly Clarkson; Pitbull; Eiffel 65; Justin Bieber; Norah Jones; U2; Daniel Powter; Jason Mraz; Chris Brown; Creed; The Hives; Mando Diao; Craig David; Günther; Danzel; P.O.D.; Petra Marklund; Rednex; Bloodhound Gang; Bullet for My Valentine; Drowning Pool; Travis; Ciara
+N uudet-artisti-2010@60: Doja Cat; Juice WRLD; Ylvis; Anne-Marie; Iggy Azalea; Migos; 6ix9ine; Clean Bandit; Birdy; Magic!; OMI; Rag’n’Bone Man; Tame Impala; Jonas Blue; Alexandra Stan; Inna; Machine Gun Kelly; Of Monsters and Men; Khalid; Lost Frequencies; Ava Max; Mr. Probz; Kungs; Charli XCX; Five Finger Death Punch; Mike Perry; Aloe Blacc
+N uudet-artisti-lyhenne@35: RHCP; GNR; SWV; JS16; XL5; IAM; U96; OMD; B.B. King; DJ Bobo; MC Hammer
+N ulkom-superbowl@22: Jay-Z; Enrique Iglesias; Lenny Kravitz; James Brown; Slash; Nelly; No Doubt; Kid Rock; Stevie Wonder; ZZ Top; Ricky Martin; Gloria Estefan; will.i.am; H.E.R.; New Kids on the Block; Ella Fitzgerald
+N ulkom-rockhall@35: Chuck Berry; Little Richard; James Brown; Marvin Gaye; The Police; The Cure; R.E.M.; Fleetwood Mac; Lionel Richie; Blondie; Billy Joel; Simon & Garfunkel; Santana; Eurythmics; Ramones; Run-D.M.C.; Beastie Boys; Peter Gabriel; Van Halen; Rage Against the Machine; Alice Cooper; Bill Haley; Jerry Lee Lewis; Lynyrd Skynyrd; Def Leppard; OutKast; The White Stripes; The Jackson 5; Cream; Yes; Rush; The Jimi Hendrix Experience; Willie Nelson; Wu-Tang Clan; N.W.A; Louis Armstrong; The Supremes; Soundgarden
+N uudet-laulukisa@30: Mira Luoti; Kirka; Katri Helena; Laura Voutilainen; Käärijä; Robin Packalen; Bess; Waltteri Torikka; Siru Airistola
+N yhtye-duo@40: Daryl Hall & John Oates; MGMT; La Roux; Die Antwoord; Kris Kross; Righteous Brothers; First Aid Kit; Ida Paul & Kalle Lindroth; Flight of the Conchords
+N yhtye-trio@30: Atomic Kitten; Fun; Massive Attack; The Script; Il Volo; Scooter; Dixie Chicks; Finn Trio; The Lumineers; The Ronettes; The Jam; Peter, Paul and Mary; Years & Years
+N yhtye-sisarukset@30: Bros; Herreys; First Aid Kit; Harmony Sisters; The Osmonds; Von Hertzen Brothers; Pointer Sisters; Dixie Chicks; The National; Greta Van Fleet; Spandau Ballet; 22-Pistepirkko; Kool & the Gang
+N yhtye-lopettanut@65: N.W.A; Fugees; Gyllene Tider; The Mamas & the Papas; The Monkees; The Velvet Underground; The Stone Roses; Sonic Youth
+N yhtye-vanha@32: The Offspring; Toto; Mötley Crüe; Def Leppard; Megadeth; Anthrax; Helloween; Status Quo; Nazareth; Uriah Heep; Scooter; 22-Pistepirkko; Souvarit; Agents; Waltari; Värttinä; Tarot; Blur; UB40; Simple Minds; Slayer; Roxette; The Hives; Journey; Foreigner; Kraftwerk; Tool; Jethro Tull; Dallapé; Finlanders; Weezer; Heart; Bad Religion
+N yhtye-etunimi@35: Pepe & Paradise; Jussi & the Boys; Ismo Alanko Säätiö; Jaakko Laitinen & Väärä Raha; Steve Miller Band; Derek and the Dominos; Eva & Manu; Siouxsie and the Banshees; Sonny and Cher
+A suomi-artistit: Samuli Edelmann & Sani=samuli ja sani,sani ja samuli
+A uudet-laulukisa: Robin Packalen=robin
+T rappari: P. Diddy|Puff Daddy|Diddy|Sean Combs+mies+henkilo
+A tapahtumat-emma-artistit: Zen Café=zen cafe
+# --- kärki kokonaan
+J suomalainen-yhtye: Nightwish; Eppu Normaali; HIM; The Rasmus; Haloo Helsinki!; JVG; Apulanta; Lordi; Popeda; Yö; PMMP; Dingo; Leevi and the Leavings; Hurriganes; Children of Bodom; Kolmas Nainen; Neljä Ruusua; Klamydia; Teflon Brothers; Kuumaa; Zen Café; Hassisen kone; Happoradio; Nylon Beat; Matti ja Teppo; Blind Channel; Hanoi Rocks; Don Huonot; Bomfunk MC’s; Raptori; Ultra Bra; Aikakone; Sunrise Avenue; Kotiteollisuus; CMX; Fintelligens; Portion Boys; Leningrad Cowboys; Tiktak; Maustetytöt; Mamba; Stam1na; Fröbelin Palikat; Egotrippi; Lauri Tähkä & Elonkerjuu; Poets of the Fall; Amorphis; Teräsbetoni; Apocalyptica; Sonata Arctica; Tehosekoitin; Uniklubi; Negative; Sielun Veljet; Turmion Kätilöt; Stratovarius; Hevisaurus; Movetron; Korpiklaani; Smurffit; Gasellit; Agents; Lapinlahden Linnut; Miljoonasade; Sleepy Sleepers; Eläkeläiset; Yölintu; Souvarit; Finlanders; Viikate; Mokoma; Suurlähettiläät; Armi ja Danny; Ruoska; Indica; Scandinavian Music Group; Kwan; YUP; Battle Beast; Finntroll; Ensiferum; Wigwam; Lapko; Topi Sorsakoski & Agents; Emma & Matilda; KAJ
+J suomalainen-artisti: Cheek; Nightwish; Käärijä; Eppu Normaali; HIM; Haloo Helsinki!; JVG; Antti Tuisku; Jenni Vartiainen; The Rasmus; Lordi; Juice Leskinen; J. Karjalainen; Kari Tapio; Katri Helena; Robin Packalen; Apulanta; Popeda; Yö; Kaija Koo; PMMP; Vesa-Matti Loiri; Irwin Goodman; Kirka; Danny; Chisu; Sanni; Lauri Tähkä; Juha Tapio; Elastinen; Dingo; Leevi and the Leavings; Erika Vikman; Behm; Jari Sillanpää; Olavi Virta; Hurriganes; Paula Koivuniemi; Suvi Teräsniska; Frederik; Vesala; Children of Bodom; Teflon Brothers; Arttu Wiskari; Petri Nygård; Samuli Edelmann; Darude; Gettomasa; Kikka; Laura Närhi; Matti ja Teppo; Kolmas Nainen; Klamydia; Hector; Erin; Anna Abreu; Tarja Turunen; Ville Valo; Mikael Gabriel; Isac Elliot; Happoradio; Hassisen kone; Neljä Ruusua; Zen Café; Kuumaa; Jean Sibelius; Tapio Rautavaara; Jukka Poika; Raptori; Alma; Poets of the Fall; Amorphis
+J suomalainen-naisartisti: Jenni Vartiainen; Katri Helena; Kaija Koo; Chisu; Sanni; Paula Koivuniemi; Erika Vikman; Behm; Suvi Teräsniska; Vesala; Paula Vesala; Laura Närhi; Erin; Anna Abreu; Tarja Turunen; Kikka; Maija Vilkkumaa; Mariska; Arja Koriseva; Alma; Mirella; Ellinoora; Evelina; Bess; Saara Aalto; Vicky Rosti; Laila Kinnunen; Anna Puu; Marion Rung; Laura Voutilainen; Johanna Kurkela; Hanna Pakarinen; Irina; Eini; Lea Laven
+J suomart-1980: Dingo; Eppu Normaali; Yö; Popeda; Juice Leskinen; Hanoi Rocks; Leevi and the Leavings; Hassisen kone; Sielun Veljet; Kaija Koo; Kikka; Matti ja Teppo; Kari Tapio; Kirka; Neljä Ruusua; Mamba; Miljoonasade; Meiju Suvas; Paula Koivuniemi; Topi Sorsakoski; Bogart Co.; J. Karjalainen; J. Karjalainen & Mustat Lasit; Hector; Ressu Redford; Riki Sorsa; Hurriganes; Katri Helena; Danny; Frederik; Kolmas Nainen; Vicky Rosti
+J suomart-tanssi: Jari Sillanpää; Kari Tapio; Matti ja Teppo; Paula Koivuniemi; Katri Helena; Eino Grön; Reijo Taipale; Souvarit; Finlanders; Yölintu; Topi Sorsakoski; Agents; Arja Koriseva; Suvi Teräsniska; Anne Mattila; Marita Taavitsainen; Kyösti Mäkimattila; Neljänsuora; Komiat; Dallapé; Saija Tuupanen; Eija Kantola; Jorma Kääriäinen; Charles Plogman; Danny; Frederik; Olavi Virta; Lea Laven; Tulipunaruusut; Humppa-Veikot; Kake Randelin; Amadeus Lundberg; Eläkeläiset; Tapio Rautavaara
+J soul-artisti: Aretha Franklin; Stevie Wonder; James Brown; Marvin Gaye; Ray Charles; Whitney Houston; Tina Turner; Amy Winehouse; Beyoncé; Adele; Michael Jackson; Alicia Keys; Diana Ross; Barry White; Otis Redding; Lionel Richie; Rihanna; Bruno Mars; Al Green; Sam Smith; Mariah Carey; The Supremes; Prince; Usher; Emma Salokoski; John Legend; Bill Withers; Sam Cooke; Sami Saari; Percy Sledge; Earth, Wind & Fire; The Temptations; Gladys Knight; Etta James; Nina Simone; Lauryn Hill; Joss Stone; Duffy
+J rnb-artisti: Beyoncé; Rihanna; Usher; Alicia Keys; The Weeknd; Michael Jackson; Whitney Houston; Mariah Carey; Chris Brown; Bruno Mars; Stevie Wonder; Ne-Yo; R. Kelly; Janet Jackson; Aretha Franklin; Ray Charles; John Legend; SZA; Destiny’s Child; Tina Turner; Drake; Ariana Grande; Marvin Gaye; Jason Derulo; Justin Timberlake; James Brown; Jennifer Lopez; TLC; Mary J. Blige; Akon; Christina Aguilera; Amy Winehouse; Prince; Lionel Richie; Craig David; Kelly Rowland; Ciara; Boyz II Men; Black Eyed Peas; Toni Braxton
+J artnimi-etu-john: John Lennon; John Legend; John Mayer; John Travolta; John Denver; John Lundvik; John Williams; John Fogerty; John Coltrane; John Bonham; John Lee Hooker; John Farnham; John Newman; John Paul Jones; John Mellencamp; John Frusciante; John Deacon; John Cage; John Mayall; John Entwistle; John Cale; John Barry
+J artnimi-etu-david: David Bowie; David Guetta; David Gilmour; David Hasselhoff; David Coverdale; David Lee Roth; David Byrne; David Gray; David Cassidy; David Garrett; David Foster; David Bisbal; David Crosby; David Lynch; David Essex
+J artnimi-the: The Beatles; The Rolling Stones; The Rasmus; The Doors; The Who; The Killers; The Police; The Clash; The Offspring; The Cure; The Prodigy; The Cranberries; The Kinks; The Beach Boys; The Pussycat Dolls; The Jackson 5; The Hives; Eagles; Ramones; The White Stripes; The Strokes; The 69 Eyes; The Chainsmokers; The Cardigans; The Verve; The Animals; The Supremes; The Smiths; The Monkees; The Black Keys; Black Eyed Peas; The Velvet Underground; The Stooges; The Corrs; The Crash
+J artnimi-paikka: Haloo Helsinki!; Hanoi Rocks; Leningrad Cowboys; Europe; Tokio Hotel; Lapinlahden Linnut; Pariisin Kevät; Arctic Monkeys; Nikke Ankara; Chicago; Boston; East 17; Texas; America; Asia; Finlanders; Alabama; Kansas; Hollywood Undead; Whitney Houston; Nazareth; Berlin; Portishead; Baltimora; Bay City Rollers; Captain Hollywood Project; Miami Sound Machine; Frankie Goes to Hollywood; Phoenix; Kingston Wall; Dallas Superstars; New York Dolls; Manhattan Transfer
+J artnimi-suku: Teflon Brothers; Jonas Brothers; Papa Roach; Destiny’s Child; Von Hertzen Brothers; Daddy Yankee; Twisted Sister; The Mamas & the Papas; The Chemical Brothers; Sielun Veljet; Sister Sledge; Setä Tamu; The Blues Brothers; Puff Daddy; Seitsemän seinähullua veljestä; The Everly Brothers; Scissor Sisters; Olsen Brothers; Wolfmother; The Doobie Brothers; Pointer Sisters; Brother Firetribe; Harmony Sisters; Sly and the Family Stone

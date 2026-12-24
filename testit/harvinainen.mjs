@@ -84,7 +84,7 @@ vaita("ääntämisen mukaan kirjoitettu nimi löytyy", !vaarin.length, JSON.stri
 for (const [id, teksti, odotus] of [["nimet-rock", "hard rock halle", "Hard Rock Hallelujah"], ["nimet-rock", "hard rok hall", "Hard Rock Hallelujah"],
   ["nimet-rock", "hard rock hallelujah lordi", "Hard Rock Hallelujah"], ["biisit-queen", "bohemina rapso", "Bohemian Rhapsody"],
   ["ulkomainen-yhtye", "mitallica", "Metallica"], ["ulkomainen-yhtye", "red hot chil", "Red Hot Chili Peppers"], ["ulkomainen-yhtye", "thebeatles", "The Beatles"],
-  ["suomalainen-yhtye", "haloo hels", "Haloo Helsinki!"], ["suomalainen-artisti", "paual koivunimei", "Paula Koivuniemi"]]) {
+  ["suomalainen-yhtye", "haloo hels", "Haloo Helsinki!"], ["ulkom-popbiisi", "abba dancing queen", "Dancing Queen"], ["biisit-abba", "abba dancing queen", "Dancing Queen"], ["suomalainen-artisti", "paual koivunimei", "Paula Koivuniemi"]]) {
   const o = tunnista(K[id], teksti);
   vaita(`${id}: "${teksti}" -> tarkoititko ${odotus}`, o && o.sopii && o.tapa !== "suora" && o.rivi.nimi === odotus, o ? `${o.rivi.nimi} ${o.tapa}` : "");
 }

@@ -1,0 +1,645 @@
+{
+ "lisaa": {
+  "tapahtumat-grammy-artistit": [
+   {
+    "n": "Aerosmith",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Destiny’s Child",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Black Eyed Peas",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "The Police",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Imagine Dragons",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Gorillaz",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Dire Straits",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "The White Stripes",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Paramore",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Twenty One Pilots",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "The Chainsmokers",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Earth, Wind & Fire",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "The Fugees",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Chicago",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "The Mamas & the Papas",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Los Lobos",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Cher",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Janet Jackson",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Ariana Grande",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Charli XCX",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Mary J. Blige",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Missy Elliott",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Dionne Warwick",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Gladys Knight",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Duffy",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Annie Lennox",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Bruce Springsteen",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Prince",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Barry White",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Tyler, the Creator",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Zedd",
+    "t": [
+     "voittaja"
+    ]
+   },
+   {
+    "n": "AC/DC",
+    "sijalle": 9,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ],
+    "a": [
+     "ACDC"
+    ]
+   },
+   {
+    "n": "Bon Jovi",
+    "sijalle": 25,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Korn",
+    "sijalle": 80,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Motörhead",
+    "sijalle": 55,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ],
+    "a": [
+     "Motorhead"
+    ]
+   },
+   {
+    "n": "Genesis",
+    "sijalle": 60,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Duran Duran",
+    "sijalle": 70,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Muse",
+    "sijalle": 80,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Van Halen",
+    "sijalle": 85,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Rage Against the Machine",
+    "sijalle": 90,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ],
+    "a": [
+     "RATM"
+    ]
+   },
+   {
+    "n": "Megadeth",
+    "sijalle": 100,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Slayer",
+    "sijalle": 100,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Tool",
+    "sijalle": 140,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Judas Priest",
+    "sijalle": 120,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Soundgarden",
+    "sijalle": 170,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "The Strokes",
+    "sijalle": 160,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ],
+    "a": [
+     "Strokes"
+    ]
+   },
+   {
+    "n": "Jethro Tull",
+    "sijalle": 150,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Deftones",
+    "sijalle": 230,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Salt-N-Pepa",
+    "sijalle": 190,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ],
+    "a": [
+     "Salt n Pepa"
+    ]
+   },
+   {
+    "n": "Dream Theater",
+    "sijalle": 190,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Stone Temple Pilots",
+    "sijalle": 260,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ],
+    "a": [
+     "STP"
+    ]
+   },
+   {
+    "n": "Gipsy Kings",
+    "sijalle": 140,
+    "t": [
+     "voittaja",
+     "yhtye"
+    ],
+    "a": [
+     "The Gipsy Kings"
+    ]
+   },
+   {
+    "n": "Kylie Minogue",
+    "sijalle": 40,
+    "t": [
+     "voittaja",
+     "ihminen",
+     "nainen"
+    ],
+    "a": [
+     "Kylie"
+    ]
+   },
+   {
+    "n": "Chaka Khan",
+    "sijalle": 190,
+    "t": [
+     "voittaja",
+     "ihminen",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Tyla",
+    "sijalle": 150,
+    "t": [
+     "voittaja",
+     "ihminen",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Lenny Kravitz",
+    "sijalle": 75,
+    "t": [
+     "voittaja",
+     "ihminen",
+     "mies"
+    ],
+    "a": [
+     "Kravitz"
+    ]
+   },
+   {
+    "n": "Rod Stewart",
+    "sijalle": 45,
+    "t": [
+     "voittaja",
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Dr. Dre",
+    "sijalle": 75,
+    "t": [
+     "voittaja",
+     "ihminen",
+     "mies"
+    ],
+    "a": [
+     "Dre"
+    ]
+   },
+   {
+    "n": "Shaggy",
+    "sijalle": 90,
+    "t": [
+     "voittaja",
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Michael Bolton",
+    "sijalle": 120,
+    "t": [
+     "voittaja",
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "T-Pain",
+    "sijalle": 200,
+    "t": [
+     "voittaja",
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Damian Marley",
+    "sijalle": 200,
+    "t": [
+     "voittaja",
+     "ihminen",
+     "mies"
+    ],
+    "a": [
+     "Damian \"Jr. Gong\" Marley"
+    ]
+   },
+   {
+    "n": "Yo-Yo Ma",
+    "sijalle": 200,
+    "t": [
+     "voittaja",
+     "ihminen",
+     "mies"
+    ],
+    "a": [
+     "Yo Yo Ma"
+    ]
+   },
+   {
+    "n": "Miley Cyrus",
+    "t": [
+     "nainen"
+    ]
+   }
+  ],
+  "artnimi-artistit": [
+   {
+    "n": "Juice Leskinen",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Remu Aaltonen",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Anna Abreu",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Tarja Turunen",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Ozzy Osbourne",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Puff Daddy",
+    "t": [
+     "n-suku"
+    ]
+   }
+  ],
+  "suomi-artistit": [
+   {
+    "n": "Happoradio",
+    "t": [
+     "k-helsinki"
+    ]
+   }
+  ],
+  "r8-lastenlaulu-elain": [
+   {
+    "n": "Jänöjussin mäenlasku",
+    "sijalle": 18,
+    "a": [
+     "Jänöjussin mäenlaskulaulu"
+    ]
+   }
+  ],
+  "ulkom-grammy": [
+   {
+    "n": "Skyfall",
+    "sijalle": 22
+   },
+   {
+    "n": "Let It Go",
+    "sijalle": 20
+   }
+  ],
+  "uudet-kieli-ruotsi": [
+   {
+    "n": "Leende guldbruna ögon",
+    "sijalle": 30
+   }
+  ],
+  "tapahtumat-festarit-ulko": [
+   {
+    "n": "Positivus",
+    "sijalle": 28,
+    "t": [
+     "x"
+    ],
+    "a": [
+     "Positivus Festival"
+    ]
+   }
+  ],
+  "uudet-pianolaulaja": [
+   {
+    "n": "Juice Leskinen",
+    "sijalle": 15,
+    "a": [
+     "Juice"
+    ]
+   },
+   {
+    "n": "Pave Maijanen",
+    "sijalle": 25,
+    "a": [
+     "Pave"
+    ]
+   },
+   {
+    "n": "Jukka Kuoppamäki",
+    "sijalle": 40
+   }
+  ],
+  "paikat-biisi-suomipaikka": [
+   {
+    "n": "Nummela",
+    "sijalle": 35
+   },
+   {
+    "n": "Kangasala",
+    "sijalle": 30
+   },
+   {
+    "n": "Kurikka",
+    "sijalle": 45
+   }
+  ],
+  "uudet-art-2010": [
+   {
+    "n": "Daft Punk",
+    "sijalle": 45
+   }
+  ]
+ },
+ "alias": {
+  "euroviisut-kappaleet": {
+   "Run Away": [
+    "Epic Sax Guy"
+   ],
+   "Ooh Aah... Just a Little Bit": [
+    "Just a Little Bit"
+   ]
+  },
+  "kisat-keikkapaikka-suomi": {
+   "Espoo Metro Areena": [
+    "Barona"
+   ]
+  },
+  "arki-artistielokuvat": {
+   "Teit meistä kauniin": [
+    "Apulanta-elokuva",
+    "Apulanta: Teit meistä kauniin"
+   ]
+  }
+ }
+}

@@ -49,3 +49,8 @@ TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.
 - y2-suomituotanto (34 artistia), y3-kirjaimet, y4-sanat, y5-biisinimet, y6-vuosikymmenet; y7-katalogi palauttaa HittiSpotin biisien vuosikymmenet
 - järjestys: t4-artistit.py y9-jarjestys y2-… y4-… y6-… y5-… y3-kirjaimet-jarjestys.txt (tukee nyt myös alkukirjainkysymyksiä)
 - Älä aja y3-kirjaimet.py:tä uudelleen, kun valimuisti/peli2 on päivitetty
+
+## Swarmi 24.12. klo 16.13-16.50 UTC
+- ya1-artistit, ya2-biisit, ya3-uudet (37/55 kysymystä käyttöön, loput z-omassa pois), ya4-karjet; järjestys yb-jarjestys: ya4, ya1, ya2
+- poistoehdotukset kerays/ya4-poistoehdotukset.txt: käyttäjä poisti 11 vaikeaa ja 18 albumikysymystä, muut jäävät
+- Kesken: soul-, reggae-, kantri-, tanssi- ja diskobiisit vastauksilla kokeillen

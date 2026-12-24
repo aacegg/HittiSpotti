@@ -1,0 +1,368 @@
+POISTOEHDOTUKSET (käyttäjä päättää, mitään ei ole poistettu)
+Arvio = moniko sadasta tavallisesta suomalaisesta (15-70 v) keksii 25 sekunnissa yhdenkin oikean vastauksen.
+Luvut ovat arvioita, eivät mittauksia. Kärki = pelin kolme tunnetuinta vastausta.
+Alle 40 kannattaa poistaa, 40-49 ovat rajatapauksia.
+
+=== 1. LIIAN VAIKEAT (arvio alle 50), vaikein ensin ===
+id | kysymys | arvio | perustelu
+alb-apulanta | Nimeä Apulannan studioalbumi | 7 | biisit tunnetaan, albumien nimiä tuskin kukaan muu kuin fani. Kärki: Kolme, Aivan kuin kaikki muutkin, Plastik
+alb-queen | Nimeä Queenin studioalbumi | 12 | albumien nimiä ei muisteta. Kärki: A Night at the Opera, A Kind of Magic, Innuendo
+alb-him | Nimeä HIMin studioalbumi | 12 | albumien nimiä ei muisteta. Kärki: Razorblade Romance, Love Metal, Dark Light
+alb-madonna | Nimeä Madonnan studioalbumi | 12 | albumien nimiä ei muisteta. Kärki: Like a Virgin, Like a Prayer, True Blue
+alb-cheek | Nimeä Cheekin studioalbumi | 12 | albumien nimiä ei muisteta. Kärki: Alpha Omega, Kuka muu muka, Sokka irti
+albumit-eppu-normaali | Nimeä Eppu Normaalin albumi | 14 | albumien nimiä ei muisteta. Kärki: Repullinen Hittejä, Kahdeksas Ihme, Valkoinen Kupla
+alb-nightwish | Nimeä Nightwishin studioalbumi | 16 | albumien nimiä ei muisteta. Kärki: Once, Oceanborn, Wishmaster
+levyt-suomi-2010 | Nimeä suomalainen 2010-luvun albumi | 17 | albumeja ei enää muisteta nimeltä striimausaikana. Kärki: Vain elämää, Alpha Omega, Kuka muu muka
+levyt-suomi-2000 | Nimeä suomalainen 2000-luvun albumi | 18 | sekä nimi että vuosikymmen pitäisi tietää. Kärki: Once, The Arockalypse, Wishmaster
+levyt-suomi-1990 | Nimeä suomalainen 1990-luvun albumi | 18 | sekä nimi että vuosikymmen pitäisi tietää. Kärki: Repullinen hittejä, Razorblade Romance, Oceanborn
+levyt-2010 | Nimeä 2010-luvun albumi | 20 | alun jälkeen ei tule muita vastauksia: joko muistaa kärkibiisin tai ei mitään. Kärki: 21, Vain elämää, Alpha Omega
+levyt-2000 | Nimeä 2000-luvun albumi | 22 | sekä albumin nimi että vuosikymmen pitäisi tietää. Kärki: Once, The Arockalypse, Wishmaster
+alb-metallica | Nimeä Metallican studioalbumi | 24 | muille kuin hevareille vaikea. Kärki: Metallica, Master of Puppets, Ride the Lightning
+ulkom-ranska-biisi | Nimeä ranskalaisen artistin tai yhtyeen biisi | 24 | kansallisuutta tai lajia ei muisteta heti. Kärki: La Vie en rose, Non, je ne regrette rien, Get Lucky
+levyt-numero | Nimeä albumi, jonka nimessä on numero | 25 | albumin nimi on jo valmiiksi vaikea ja lisänä ehto. Kärki: 21, 1989, 25
+euroviisut-kieli-sv | Nimeä ruotsinkielinen euroviisukappale | 25 | vain viisufaneille; moni vastaisi Euphorian, joka on englanniksi. Kärki: Diggi-Loo Diggi-Ley, Fångad av en stormvind, Bara bada bastu
+ulkom-punkbiisi | Nimeä ulkomainen punkbiisi | 26 | kansallisuutta tai lajia ei muisteta heti. Kärki: Anarchy In the U.K., God Save the Queen, Basket Case
+euroviisut-esittaja-1990 | Nimeä 1990-luvulla Euroviisuissa esiintynyt artisti | 27 | vuosikymmentä ei muisteta. Kärki: Carola, Katri Helena, Dana International
+euroviisut-kappale-1990 | Nimeä 1990-luvun euroviisukappale | 27 | vuosikymmentä ei muisteta, suomalaisille ei jäänyt vahvaa muistoa. Kärki: Take Me to Your Heaven, Insieme: 1992, Fångad av en stormvind
+levyt-1990 | Nimeä 1990-luvun albumi | 28 | alun jälkeen ei tule muita vastauksia: joko muistaa kärkibiisin tai ei mitään. Kärki: Nevermind, Repullinen hittejä, Metallica
+s8-biisi-ase | Nimeä biisi, jonka nimessä on ase tai räjähde (esim. pommi) | 28 | harva keksii ajoissa. Kärki: Pistoolisankari, T.N.T., Dynamite
+s8-biisi-mitta | Nimeä biisi, jonka nimessä on vuosi, tunti, minuutti, year, hour tai minute | 28 | kolme suomen ja kolme englannin sanaa luettavana, eikä tuttua biisiä heti tule. Kärki: Happy New Year, Sata vuotta, Minuuttivalssi
+alb-the-beatles | Nimeä The Beatlesin studioalbumi | 30 | albumien nimiä ei muisteta. Kärki: Abbey Road, Sgt. Pepper’s Lonely Hearts Club Band, Let It Be
+levyt-metalli | Nimeä metallialbumi | 30 | vain hevareille. Kärki: Once, Back in Black, Metallica
+s8-biisi-ovi | Nimeä biisi, jonka nimessä on ovi, ikkuna, door tai window | 30 | harva keksii. Kärki: Knockin' on Heaven's Door, Living Next Door to Alice, Viisitoista kesää (Living Next Door to Alice)
+teema-eurodance-biisi | Nimeä eurodance-biisi | 30 | laji ei ole kaikille tuttu sana, vaikka biisit olisivat. Kärki: Freestyler, What Is Love, Rhythm Is a Dancer
+biisit-vesala | Nimeä Vesalan biisi | 31 | laulaja tunnetaan, biisit eivät. Kärki: Älä droppaa mun tunnelmaa, Tequila, Sinuun minä jään
+s8-biisi-ilmansuunta | Nimeä biisi, jonka nimessä on ilmansuunta (esim. pohjoinen tai west) | 32 | alun jälkeen ei tule muita vastauksia: joko muistaa kärkibiisin tai ei mitään. Kärki: Go West, Villi Länsi, West End Girls
+biisit-mikael-gabriel | Nimeä Mikael Gabrielin biisi | 33 | nuorten artisti, vanhemmat eivät tiedä yhtään. Kärki: Kipua, Boom Kah, Viimeisen kerran
+biisit-bess | Nimeä Bessin biisi | 33 | nuorten artisti, vanhemmille vaikea. Kärki: Ram pam pam, Tempo, Sammumaton
+maat-ranskalainen-artisti | Nimeä ranskalainen artisti tai yhtye | 33 | kansallisuutta ei muisteta. Kärki: Édith Piaf, Daft Punk, David Guetta
+s8-biisi-puhua | Nimeä biisi, jonka nimessä on puhua, sanoa, kertoa, say, tell tai talk | 34 | pitkä sanalista, ei selvää kärkibiisiä. Kärki: I Just Called to Say I Love You, Don't Speak, What Does the Fox Say?
+s8-biisi-odottaa | Nimeä biisi, jonka nimessä odotetaan (esim. odota tai wait) | 34 | ei selvää kärkibiisiä. Kärki: Right Here Waiting, Odota, Waiting for Tonight
+klassinen-elokuvasaveltaja | Nimeä elokuvasäveltäjä | 35 | kaikille ei jää nimi mieleen; samaa tasoa kuin barokin säveltäjä. Kärki: John Williams, Hans Zimmer, Ennio Morricone
+eurodance | Nimeä eurodance-artisti | 35 | laji ei ole kaikille tuttu sana. Kärki: Haddaway, Dr. Alban, Ace of Base
+teema-valssi | Nimeä valssi | 35 | nuorille mahdoton. Kärki: Kulkurin valssi, Metsäkukkia, Tonavan kaunoiset
+suomart-lappi | Nimeä artisti tai yhtye Lapista | 35 | artistit tunnetaan, mutta kotiseutua ei. Kärki: Lordi, Antti Tuisku, Sonata Arctica
+suomart-pohjanmaa | Nimeä artisti tai yhtye Pohjanmaalta | 35 | artistit tunnetaan, mutta kotiseutua ei. Kärki: Lauri Tähkä, Lauri Tähkä & Elonkerjuu, Juha Tapio
+ulkom-italia-biisi | Nimeä italialaisen artistin tai yhtyeen biisi | 36 | vaikea nuorille. Kärki: L'italiano, Nel blu dipinto di blu, Volare
+ulkom-soulbiisi | Nimeä ulkomainen soul- tai R&B-biisi | 36 | lajiraja epäselvä. Kärki: Respect, I Feel Good, I Will Always Love You
+euroviisut-kappale-1980 | Nimeä 1980-luvun euroviisukappale | 36 | vain vanhemmille. Kärki: Diggi-Loo Diggi-Ley, Hold Me Now, Huilumies
+bm-billie-eilish | Nimeä Billie Eilishin biisi | 36 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: bad guy, BIRDS OF A FEATHER, lovely
+r8-biisi-katu-oh | Nimeä biisi, jonka nimessä on oh, yeah tai la la | 36 | outo ehto, vaikea hakea muistista. Kärki: Oh, Pretty Woman, Yeah!, La La La
+s8-biisi-taru | Nimeä biisi, jonka nimessä on satuhahmo, hirviö tai supersankari | 36 | liian monta eri asiaa samassa kysymyksessä. Kärki: Päivänsäde ja menninkäinen, Zombie, Prinsessa
+s8-biisi-metsa | Nimeä biisi, jonka nimessä on metsä, vuori, mäki, hill tai mountain | 36 | viiden sanan lista, ei selvää kärkeä. Kärki: Hollywood Hills, Metsämökin tonttu, Ain't No Mountain High Enough
+s8-biisi-soitin | Nimeä biisi, jonka nimessä on soitin (esim. kitara) | 36 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Tytöt ei soita kitaraa, Kitara, taivas ja tähdet, Jingle Bells
+s8-biisi-katsoa | Nimeä biisi, jonka nimessä on katsoa, nähdä, look, see tai watch | 36 | ei selvää kärkibiisiä. Kärki: Katson Autiota Hiekkarantaa, Katson sineen taivaan, Don't Look Back in Anger
+nimet-kuukausi | Nimeä biisi, jonka nimessä on kuukausi | 36 | suomalaisia hittejä on vähän. Kärki: Marraskuu, September, November Rain
+levyt-1980 | Nimeä 1980-luvun albumi | 36 | albumien nimiä ja vuosikymmentä ei muisteta. Kärki: Thriller, Back in Black, Bad
+biisit-kasmir | Nimeä Kasmirin biisi | 37 | alun jälkeen ei tule muita vastauksia: joko muistaa kärkibiisin tai ei mitään. Kärki: Vadelmavene, Vauvoja, Wowwowwow
+biisit-movetron | Nimeä Movetronin biisi | 37 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Romeo & Julia, Alla Koivupuun, Ei kenenkään maa
+uudet-ulk-biisi-k | Nimeä ulkomainen biisi, jonka nimi alkaa K-kirjaimella | 37 | harvinainen alkukirjain. Kärki: Killer Queen, Knockin' on Heaven's Door, Kiss
+biisit-anna-puu | Nimeä Anna Puun biisi | 38 | biisit sekoittuvat muiden artistien biiseihin. Kärki: C'est la vie, Säännöt rakkaudelle, Kaunis päivä
+biisit-kuumaa | Nimeä Kuumaa-yhtyeen biisi | 38 | vanhemmat eivät tunne yhtyettä. Kärki: Ylivoimainen, Tulipalo, Satama
+biisit-hevisaurus | Nimeä Hevisauruksen biisi | 38 | vain lapsiperheille. Kärki: Jee Hevisaurus, Räyh!, Viimeinen mammutti
+bm-coldplay | Nimeä Coldplayn biisi | 38 | samaa tasoa kuin Nirvana, jota käyttäjä piti liian vaikeana. Kärki: Viva La Vida, Yellow, A Sky Full of Stars
+bm-red-hot-chili-peppers | Nimeä Red Hot Chili Peppersin biisi | 38 | samaa tasoa kuin Nirvana, jota käyttäjä piti liian vaikeana. Kärki: Californication, Under the Bridge, Can't Stop
+tutut-scooter | Nimeä Scooterin biisi | 38 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: How Much Is The Fish?, Maria (I Like It Loud), Hyper Hyper
+ulkom-norja-biisi | Nimeä norjalaisen artistin tai yhtyeen biisi | 38 | a-ha tunnetaan, mutta harva muistaa sen olevan Norjasta. Kärki: Take On Me, Faded, The Sun Always Shines On TV
+ulkom-australia-biisi | Nimeä australialaisen artistin tai yhtyeen biisi | 38 | AC/DC tunnetaan, mutta harva muistaa sen olevan Australiasta. Kärki: Highway to Hell, Dance Monkey, Thunderstruck
+ulkom-irlanti-biisi | Nimeä irlantilaisen artistin tai yhtyeen biisi | 38 | pitää muistaa sekä irlantilainen artisti (U2) että sen biisi. Kärki: With or Without You, One, Zombie
+ulkom-kantribiisi | Nimeä ulkomainen kantribiisi | 38 | kansallisuutta tai lajia ei muisteta heti. Kärki: Jolene, Country Roads, Take Me Home, Country Roads
+nimet-vaate | Nimeä biisi, jonka nimessä on vaate tai kengät | 38 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Isoisän olkihattu, You Can Leave Your Hat On, These Boots Are Made for Walkin'
+s8-biisi-ylos | Nimeä biisi, jonka nimessä on ylös, alas, up tai down | 38 | ei selvää kärkeä. Kärki: Never Gonna Give You Up, Wake Me Up!, Wake Me Up Before You Go-Go
+s8-biisi-juosta | Nimeä biisi, jonka nimessä on juosta, kävellä, run tai walk | 38 | ei selvää kärkeä. Kärki: These Boots Are Made for Walkin', Run to the Hills, Juokse Sinä Humma
+s8-biisi-ranta | Nimeä biisi, jonka nimessä on ranta, saari, beach tai island | 38 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Katson Autiota Hiekkarantaa, Autiosaari, Vihreän joen rannalla
+s8-biisi-lapsi | Nimeä biisi, jonka nimessä on lapsi, lapsuus, child tai kid | 38 | alun jälkeen ei tule muita vastauksia: joko muistaa kärkibiisin tai ei mitään. Kärki: Sweet Child o' Mine, Kesän lapsi, Lintu ja lapsi
+s8-biisi-taika | Nimeä biisi, jonka nimessä on taika, ihme, magic, miracle tai wonder | 38 | ei selvää kärkeä. Kärki: What a Wonderful World, Wonderwall, Black Magic Woman
+s8-biisi-takaisin | Nimeä biisi, jonka nimessä on takaisin, taas, back tai again | 38 | vain rockin ystäville. Kärki: Back in Black, Back to Black, I'll Be Back
+s8-biisi-rikki | Nimeä biisi, jonka nimessä on rikki, särkynyt, särkyä, break tai broken | 38 | ei selvää kärkeä. Kärki: Boulevard of Broken Dreams, I Want to Break Free, Särkyneiden sydänten kulmakunta
+biisit-aikakone | Nimeä Aikakoneen biisi | 39 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Odota, Alla vaahterapuun, Keltainen
+teema-humppa | Nimeä humppa, jenkka tai polkka | 39 | laji on tuttu vain vanhemmille. Kärki: Säkkijärven polkka, Ievan polkka, Letkis
+ulkom-grammybiisi | Nimeä Grammy-palkittu biisi | 40 | palkittuja biisejä ei muisteta, onnistuu vain arvaamalla. Kärki: Rolling in the Deep, Bad Guy, Uptown Funk
+biisit-elastinen | Nimeä Elastisen biisi | 40 | vanhemmille vaikea. Kärki: Eteen ja ylös, Anna Soida, Supervoimii
+biisit-happoradio | Nimeä Happoradion biisi | 40 | pitkät nimet unohtuvat. Kärki: Puhu äänellä jonka kuulen, Che Guevara, Pelastaja
+biisit-jukka-poika | Nimeä Jukka Pojan biisi | 40 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Silkkii, Älä tyri nyt, Kylmästä lämpimään
+biisit-pikku-g | Nimeä Pikku G:n biisi | 40 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Me Ollaan Nuoriso, Romeo Ja Julia, Shala-La-La
+biisit-sunrise-avenue | Nimeä Sunrise Avenuen biisi | 40 | bändi tunnetaan paremmin kuin biisit. Kärki: Fairytale Gone Bad, Hollywood Hills, Forever Yours
+biisit-nightwish | Nimeä Nightwishin biisi | 40 | bändin tuntevat kaikki, biisejä eivät. Kärki: Nemo, Wish I Had an Angel, Over the Hills and Far Away
+ulkom-reggaebiisi | Nimeä ulkomainen reggaebiisi | 40 | käytännössä Bob Marleyn biisi, jota käyttäjä piti jo liian vaikeana. Kärki: No Woman, No Cry, Is This Love, Three Little Birds
+ulkom-hardrockbiisi | Nimeä ulkomainen hard rock -biisi | 40 | laji epävarma monelle. Kärki: Highway to Hell, Smoke on the Water, Thunderstruck
+klassinen-oscar-laulu | Nimeä Oscar-palkittu elokuvalaulu | 40 | laulut tunnetaan, mutta Oscareita ei muisteta. Kärki: My Heart Will Go On, Let It Go, Skyfall
+disko-artisti | Nimeä disko-artisti | 40 | nimi ei tule kaikille mieleen. Kärki: Boney M., Abba, Bee Gees
+tilanne-marssi | Nimeä marssi tai sotilaslaulu | 40 | nimi ei tule kaikille mieleen. Kärki: Porilaisten marssi, Jääkärimarssi, Sillanpään marssilaulu
+artnimi-suku | Nimeä artisti tai yhtye, jonka nimessä on sukulaisuussana | 40 | ehtoa ei hahmota nopeasti. Kärki: Teflon Brothers, Destiny’s Child, Jonas Brothers
+nimet-kysymys | Nimeä biisi, jonka nimi on kysymys tai jossa on kysymyssana | 40 | ei selvää kärkeä, vaikka vastauksia on tuhansia. Kärki: Missä muruseni on, What Is Love, Who Let the Dogs Out?
+s8-biisi-laulaa | Nimeä biisi, jonka nimessä lauletaan tai soitetaan (esim. laula tai play) | 40 | ei selvää kärkeä. Kärki: Puhelinlangat laulaa, Tytöt ei soita kitaraa, Singin' in the Rain
+s8-biisi-menna | Nimeä biisi, jonka nimessä on mennä, lähteä, go tai leave | 40 | ei selvää kärkeä. Kärki: Let It Go, My Heart Will Go On, Wake Me Up Before You Go-Go
+s8-biisi-nukkua | Nimeä biisi, jonka nimessä on nukkua, uni, sleep tai wake | 40 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Wake Me Up!, Wake Me Up Before You Go-Go, Sininen uni
+s8-biisi-stop | Nimeä biisi, jonka nimessä on stop, stay tai lopeta | 40 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Stayin' Alive, Don't Stop Me Now, Stop!
+levyt-yksisana | Nimeä albumi, jonka nimi on yksi sana | 40 | albumien nimiä ei muisteta. Kärki: Thriller, Nevermind, Once
+tapahtumat-emma-biisi-v | Nimeä Emma-palkittu kappale | 42 | palkittuja kappaleita ei muisteta, onnistuu vain arvaamalla. Kärki: Cha Cha Cha, Hard Rock Hallelujah, Autiotalo
+nimet-peli | Nimeä biisi, jonka nimessä on peli, leikki tai game | 42 | ei selvää kärkeä. Kärki: Video Games, The Name of the Game, Wicked Game
+rumpali | Nimeä rumpali | 42 | rumpaleita ei muisteta. Kärki: Ringo Starr, Phil Collins, Lars Ulrich
+yhtye-trio | Nimeä kolmihenkinen yhtye | 42 | jäsenmäärää ei muisteta. Kärki: Apulanta, Nirvana, Hurriganes
+yhtye-etunimi | Nimeä yhtye, jonka nimessä on ihmisen etunimi | 42 | ehtoa ei hahmota nopeasti. Kärki: Eppu Normaali, Leevi and the Leavings, Pink Floyd
+bm-beyonce | Nimeä Beyoncén biisi | 42 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Halo, Single Ladies (Put a Ring on It), Crazy in Love
+bm-avicii | Nimeä Aviciin biisi | 42 | vanhemmille vaikea. Kärki: Wake Me Up, Levels, Hey Brother
+uudet-fi-biisi-ennen-1970 | Nimeä suomalainen biisi ajalta ennen 1970-lukua | 42 | nuoret eivät tiedä vuosia. Kärki: Satumaa, Säkkijärven polkka, Väliaikainen
+uudet-biisi-ruotsi | Nimeä biisi, jota lauletaan ruotsiksi | 42 | ei tule nopeasti. Kärki: Du gamla, du fria, Små grodorna, Boten Anna
+uudet-ulk-biisi-p | Nimeä ulkomainen biisi, jonka nimi alkaa P-kirjaimella | 42 | alkukirjain on vaikea ehto. Kärki: Poker Face, Purple Rain, Paradise City
+suomart-1960 | Nimeä suomalainen 1960-luvun artisti tai yhtye | 42 | nuorille vaikea. Kärki: Danny, Katri Helena, Laila Kinnunen
+maat-tanskalainen-artisti | Nimeä tanskalainen artisti tai yhtye | 42 | kansallisuutta ei muisteta. Kärki: Aqua, Volbeat, Lukas Graham
+maat-espanjalainen-artisti | Nimeä espanjalainen artisti tai yhtye | 42 | kansallisuutta tai lajia ei muisteta heti. Kärki: Enrique Iglesias, Julio Iglesias, Las Ketchup
+ulkom-kanada-biisi | Nimeä kanadalaisen artistin tai yhtyeen biisi | 42 | kansallisuutta ei muisteta. Kärki: My Heart Will Go On, Baby, Blinding Lights
+ulkom-rapbiisi | Nimeä ulkomainen rap-biisi | 42 | vanhemmille vaikea. Kärki: Lose Yourself, Without Me, Old Town Road
+ulkom-poikabandibiisi | Nimeä ulkomaisen poikabändin biisi | 42 | bändi muistetaan, biisi ei. Kärki: I Want It That Way, Dynamite, What Makes You Beautiful
+ulkom-tyttobandibiisi | Nimeä ulkomaisen tyttöbändin biisi | 42 | alun jälkeen ei tule muita vastauksia: joko muistaa kärkibiisin tai ei mitään. Kärki: Wannabe, Say My Name, How You Like That
+nimet-hyvasti | Nimeä biisi, jonka nimessä sanotaan hyvästi tai heippa | 42 | ei selvää kärkeä. Kärki: Hei Hei Kesä, Hello, Goodbye, Bella Ciao
+nimet-ammatti | Nimeä biisi, jonka nimessä on ammatti tai arvonimi | 42 | ei selvää kärkeä. Kärki: Teuvo, maanteiden kuningas, Kersantti Karoliina, Poliisi pamputtaa taas
+r8-biisi-aamu-ilta | Nimeä biisi, jonka nimessä on aamu, ilta, morning tai evening | 42 | ei selvää kärkeä. Kärki: Vihaan aamuja, Aamu, Good Morning
+r8-biisi-rakennus | Nimeä biisi, jonka nimessä on rakennus tai huone (esim. hotelli) | 42 | ehtoa ei hahmota nopeasti. Kärki: Hotel California, Autiotalo, Jailhouse Rock
+r8-biisi-vesi | Nimeä biisi, jonka nimessä on joki, järvi, vesi, river, lake tai water | 42 | ehto on kuuden sanan lista. Kärki: Smoke on the Water, Säkkijärven Polkka, Bridge over Troubled Water
+r8-biisi-koko | Nimeä biisi, jonka nimessä on pieni, iso, suuri, little tai big | 42 | ei selvää kärkeä. Kärki: Big in Japan, Three Little Birds, Crazy Little Thing Called Love
+r8-biisi-fi-v | Nimeä suomalainen biisi, jonka nimi alkaa V-kirjaimella | 42 | alkukirjain on vaikea hakuehto biisille. Kärki: Vuonna 85, Vapaus käteen jää, Viidestoista yö
+r8-biisi-fi-j | Nimeä suomalainen biisi, jonka nimi alkaa J-kirjaimella | 42 | alkukirjain on vaikea hakuehto biisille. Kärki: Joutsenlaulu, Join Me, Juna Turkuun
+r8-biisi-fi-o | Nimeä suomalainen biisi, jonka nimi alkaa O-kirjaimella | 42 | yksi helppo vastaus, muuten alkukirjain on vaikea hakuehto biisille. Kärki: Olen suomalainen, Over the Hills and Far Away, Oi Beibi
+s8-biisi-valo | Nimeä biisi, jonka nimessä on valo, varjo, pimeä, light, shadow tai dark | 42 | kuuden sanan lista. Kärki: Light My Fire, Dancing in the Dark, Blinding Lights
+s8-biisi-tule | Nimeä biisi, jonka nimessä on tule, tulla, come tai coming | 42 | ei selvää kärkeä. Kärki: Come Together, Here Comes the Sun, Come as You Are
+s8-biisi-han | Nimeä biisi, jonka nimessä on hän, she, he, her tai him | 42 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: She Loves You, Hän, Minä Ja Hän
+s8-biisi-uusi | Nimeä biisi, jonka nimessä on vanha, nuori, uusi, old, young tai new | 42 | kuuden sanan lista. Kärki: Forever Young, Happy New Year, Old Town Road
+s8-biisi-kuuma | Nimeä biisi, jonka nimessä on kuuma, kylmä, jää, hot, cold tai ice | 42 | kuuden sanan lista. Kärki: Moottoritie on kuuma, Ice Ice Baby, Kuuma kesä
+s8-biisi-ota-anna | Nimeä biisi, jonka nimessä on ota, anna, take, give tai gimme | 42 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Take On Me, Gimme! Gimme! Gimme! (A Man After Midnight), Never Gonna Give You Up
+s8-biisi-paras | Nimeä biisi, jonka nimessä on paras, parempi, best tai better | 42 | kuuluisin vastaus (Simply the Best) on virallisesti The Best. Kärki: The Best, Harder, Better, Faster, Stronger, Best Day of My Life
+s8-biisi-jos | Nimeä biisi, jonka nimessä on jos tai if | 42 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: If I Were a Boy, Jos Mun Pokka Pettää, If I Could Turn Back Time
+s8-biisi-kun | Nimeä biisi, jonka nimessä on kun tai when | 42 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: When a Man Loves a Woman, Kun Chicago kuoli, Ai ai ai kun nuori ois
+levyt-suomalainen | Nimeä suomalainen albumi | 42 | albumien nimiä ei muisteta. Kärki: Repullinen hittejä, Once, Razorblade Romance
+nimet-puhelin | Nimeä biisi, jonka nimessä on puhelin tai soittaminen | 44 | yksi tuttu iskelmä vanhemmille, muuten ei tule heti mieleen. Kärki: Puhelinlangat laulaa, Call Me Maybe, Telephone
+s8-biisi-tunne | Nimeä biisi, jonka nimessä on jokin muu tunne kuin rakkaus (esim. ikävä) | 44 | kysymys on pitkä ja epämääräinen. Kärki: Don't Worry, Be Happy, Happy, Ikävä
+laulut-elo-bond | Nimeä James Bond -elokuvassa kuultu laulu | 44 | nimet ovat myös elokuvien nimiä, mikä auttaa. Kärki: Skyfall, Goldfinger, GoldenEye
+nimet-lumi | Nimeä biisi, jonka nimessä on lumi tai snow | 44 | ei tule nopeasti. Kärki: Rakkaus on lumivalkoinen, Lumi teki enkelin eteiseen, Let It Snow! Let It Snow! Let It Snow!
+s8-biisi-kaupunki | Nimeä biisi, jonka nimessä on kaupunki, kylä, city tai town | 44 | ei selvää kärkeä. Kärki: Tämän kylän poikii, Paradise City, Uptown Girl
+s8-biisi-muistaa | Nimeä biisi, jonka nimessä on muistaa, unohtaa, remember tai forget | 44 | ei selvää kärkeä. Kärki: Älä unohda minua, Always Remember Us This Way, Don't You (Forget About Me)
+yhtye-kitaralaulaja | Nimeä yhtyeen laulaja, joka soittaa myös kitaraa | 44 | vaatii miettimään, kuka soittaa mitä. Kärki: Kurt Cobain, James Hetfield, John Lennon
+biisit-chisu | Nimeä Chisun biisi | 44 | vanhemmille vaikea. Kärki: Sabotage, Baden-Baden, Mun Koti Ei Oo Täällä
+biisit-sanni | Nimeä Sannin biisi | 44 | vanhemmille vaikea. Kärki: Että mitähän vittua, Me Ei Olla Enää Me, Prinsessoja & Astronautteja
+biisit-teflon-brothers | Nimeä Teflon Brothersin biisi | 44 | vanhemmille vaikea. Kärki: Seksikkäin Jäbä, Lähiöunelmii, Hubba Bubba
+biisit-erin | Nimeä Erinin biisi | 44 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: On Elämä Laina, Toiset Mimmit, Ei Taida Tietää Tyttö
+biisit-portion-boys | Nimeä Portion Boysin biisi | 44 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Vauhti kiihtyy, Kyläbaari, Elämän ABC
+biisit-lauri-tahka | Nimeä Lauri Tähkän biisi | 44 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Palavaa vettä, Morsian, Polte
+levyt-kokoelma | Nimeä kokoelmalevy | 44 | onnistuu, jos hoksaa vastata Greatest Hits; muuten nimiä ei muisteta. Kärki: Greatest Hits, Gold, 1
+soul-artisti | Nimeä soul-artisti | 45 | laji on monelle epäselvä. Kärki: Beyoncé, Aretha Franklin, Stevie Wonder
+ulkom-rockhall | Nimeä Rock and Roll Hall of Famen jäsen | 45 | englanninkielinen termi, jota harva tuntee; arvaamalla osuu usein. Kärki: The Beatles, Michael Jackson, ABBA
+biisit-him | Nimeä HIMin biisi | 45 | alun jälkeen ei tule muita vastauksia: joko muistaa kärkibiisin tai ei mitään. Kärki: Join Me In Death, Wings of a Butterfly, Wicked Game
+biisit-juha-tapio | Nimeä Juha Tapion biisi | 45 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Kaksi puuta, Jotain niin oikeaa, Tykkään susta niin että halkeen
+biisit-suvi-terasniska | Nimeä Suvi Teräsniskan biisi | 45 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Täydellinen elämä, Hento kuiskaus, Vaiettu rakkaus
+biisit-olavi-uusivirta | Nimeä Olavi Uusivirran biisi | 45 | alun jälkeen ei tule muita vastauksia: joko muistaa kärkibiisin tai ei mitään. Kärki: On niin helppoo olla onnellinen, Me ei kuolla koskaan, Tanssit Vaikka Et Osaa
+bm-elton-john | Nimeä Elton Johnin biisi | 45 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: I'm Still Standing, Rocket Man (I Think It's Going to Be a Long Long Time), Your Song
+bm-ed-sheeran | Nimeä Ed Sheeranin biisi | 45 | vanhemmille vaikea. Kärki: Shape of You, Perfect, Thinking Out Loud
+bm-katy-perry | Nimeä Katy Perryn biisi | 45 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Roar, Firework, I Kissed a Girl
+bm-eminem | Nimeä Eminemin biisi | 45 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Lose Yourself, The Real Slim Shady, Without Me
+bm-miley-cyrus | Nimeä Miley Cyrusin biisi | 45 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Flowers, Wrecking Ball, Party In the U.S.A.
+bm-backstreet-boys | Nimeä Backstreet Boysin biisi | 45 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: I Want It That Way, Everybody, As Long as You Love Me
+hitit-suomi-1970 | Nimeä suomalainen 1970-luvun biisi | 45 | biisejä tunnetaan, vuosikymmentä ei. Kärki: Katson sineen taivaan, Get On, Syksyn sävel
+euroviisut-kappale-2000 | Nimeä 2000-luvun euroviisukappale | 45 | onnistuu, jos muistaa Lordin voittaneen 2006; muuten vuosikymmen on vaikea. Kärki: Hard Rock Hallelujah, Fairytale, Wild Dances
+euroviisut-esittaja-1980 | Nimeä 1980-luvulla Euroviisuissa esiintynyt artisti | 45 | tuttu vain vanhemmille. Kärki: Céline Dion, Carola, Kirka
+ihmiset-kuollut-2010 | Nimeä 2010-luvulla kuollut muusikko | 45 | kuolinvuotta ei muisteta. Kärki: Kari Tapio, Avicii, David Bowie
+laulut-elo-musikaali | Nimeä laulu jostakin musikaalista | 45 | laulun nimi on vaikeampi kuin musikaali. Kärki: Memory, Mamma Mia, Dancing Queen
+levyt-soundtrack | Nimeä elokuvan soundtrack-levy | 45 | onnistuu, jos hoksaa vastata elokuvan nimellä. Kärki: Grease, Titanic, Dirty Dancing
+maat-italialainen-artisti | Nimeä italialainen artisti tai yhtye | 45 | kansallisuutta tai lajia ei muisteta heti. Kärki: Måneskin, Eros Ramazzotti, Andrea Bocelli
+maat-australialainen-artisti | Nimeä australialainen artisti tai yhtye | 45 | kansallisuutta tai lajia ei muisteta heti. Kärki: AC/DC, Kylie Minogue, Sia
+rnb-artisti | Nimeä R&B-artisti | 45 | laji epäselvä vanhemmille. Kärki: Beyoncé, Aretha Franklin, Stevie Wonder
+suomart-pori | Nimeä porilainen artisti tai yhtye | 45 | artistit tunnetaan, mutta kotikaupunkia ei. Kärki: Yö, Dingo, Olli Lindholm
+yhtye-suomi-1970 | Nimeä suomalainen yhtye, joka on perustettu 1970-luvulla | 45 | perustamisvuosi on arvaus. Kärki: Eppu Normaali, Popeda, Leevi and the Leavings
+euroviisut-esittaja-2010 | Nimeä 2010-luvulla Euroviisuissa esiintynyt artisti | 46 | vuosikymmentä ei muisteta. Kärki: Loreen, Alexander Rybak, Conchita Wurst
+euroviisut-kappale-2010 | Nimeä 2010-luvun euroviisukappale | 46 | vuosia ei muisteta. Kärki: Euphoria, Heroes, Fairytale
+ihmiset-kuollut-2020 | Nimeä 2020-luvulla kuollut muusikko | 46 | kuolinvuotta ei muisteta. Kärki: Vesa-Matti Loiri, Tina Turner, Ozzy Osbourne
+klassinen-ooppera | Nimeä ooppera | 46 | aihe vieras nuorille. Kärki: Taikahuilu, Carmen, La Traviata
+ulkom-saksa-biisi | Nimeä saksalaisen artistin tai yhtyeen biisi | 46 | kansallisuutta tai lajia ei muisteta heti. Kärki: 99 Luftballons, Wind of Change, Du hast
+ulkom-metallibiisi | Nimeä ulkomainen metallibiisi | 46 | vain hevareille. Kärki: Enter Sandman, Nothing Else Matters, Master of Puppets
+hardrock-yhtye | Nimeä hard rock -yhtye | 46 | laji epäselvä monelle. Kärki: AC/DC, Guns N’ Roses, Kiss
+naisrappari | Nimeä naisräppäri | 46 | nimi ei tule kaikille mieleen. Kärki: Nicki Minaj, Cardi B, Doja Cat
+jazzmuusikko | Nimeä jazzmuusikko | 46 | nuorille vaikea. Kärki: Louis Armstrong, Miles Davis, Frank Sinatra
+yhtye-suomi-2010 | Nimeä suomalainen yhtye, joka on perustettu 2010-luvulla | 46 | perustamisvuosi on arvaus. Kärki: Kuumaa, Blind Channel, Maustetytöt
+yhtye-sisarukset | Nimeä yhtye, jossa on soittanut tai laulanut sisaruksia | 46 | nimi ei tule kaikille mieleen. Kärki: Eppu Normaali, AC/DC, U2
+r8-artisti-w | Nimeä artisti tai yhtye, jonka nimi alkaa W-kirjaimella | 46 | nimi ei tule kaikille mieleen. Kärki: Whitney Houston, The Weeknd, Will Smith
+s8-artisti-loppuu-o | Nimeä artisti tai yhtye, jonka nimi päättyy O-kirjaimeen | 46 | viimeisen kirjaimen mukaan on vaikea hakea muistista. Kärki: Kaija Koo, Juha Tapio, Kari Tapio
+artnimi-ruoka | Nimeä artisti tai yhtye, jonka nimessä on ruoka tai juoma | 46 | ei hahmotu nopeasti. Kärki: Red Hot Chili Peppers, Spice Girls, Black Eyed Peas
+nimet-viikonpaiva | Nimeä biisi, jonka nimessä on viikonpäivä | 46 | ei tule nopeasti. Kärki: Työmiehen Lauantai, Sunday Bloody Sunday, Friday
+nimet-keho | Nimeä biisi, jonka nimessä on kehonosa | 46 | sydän ja heart kelpaavat, mutta sitä ei hoksata. Kärki: Silmät, Nelisilmä, My Heart Will Go On
+nimet-ruoka | Nimeä biisi, jonka nimessä on ruoka tai juoma | 46 | ei tule nopeasti. Kärki: Juodaan Viinaa, Popsi popsi porkkanaa, Lihaa Ja Perunaa
+nimet-tuuli | Nimeä biisi, jonka nimessä on tuuli tai wind | 46 | tuttu vain vanhemmille. Kärki: Wind of Change, Blowin' in the Wind, Candle in the Wind
+nimet-meri | Nimeä biisi, jonka nimessä on meri, sea tai ocean | 46 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Under the Sea, Tähdet Meren Yllä, Beyond the Sea
+nimet-juhla | Nimeä biisi, jonka nimessä on juhla, bileet tai party | 46 | ei selvää kärkeä. Kärki: Kotibileet, Celebration, Party Rock Anthem
+nimet-jumala | Nimeä biisi, jonka nimessä on Jumala, Jeesus tai God | 46 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Jumala, Personal Jesus, My Sweet Lord
+nimet-vuodenaika | Nimeä biisi, jonka nimessä on talvi, syksy tai kevät | 46 | alun jälkeen ei tule muita vastauksia: joko muistaa kärkibiisin tai ei mitään. Kärki: Syksyn sävel, Pariisin kevät, Kevät
+r8-biisi-lyhyt | Nimeä biisi, jonka nimessä on enintään neljä kirjainta | 46 | kirjainten laskeminen vie ajan. Kärki: SOS, Help!, Y.M.C.A.
+r8-biisi-viimeinen | Nimeä biisi, jonka nimessä on ensimmäinen, viimeinen, first tai last | 46 | yksi helppo joululaulu, muuten ei selvää kärkeä. Kärki: Last Christmas, Illan viimeinen tango, Viimeinen valssi
+r8-biisi-vapaa | Nimeä biisi, jonka nimessä on vapaa, vapaus, free tai freedom | 46 | yksi helppo vastaus (Queen), muuten ei selvää kärkeä. Kärki: I Want to Break Free, Vapaus käteen jää, Vapaa
+r8-biisi-fi-e | Nimeä suomalainen biisi, jonka nimi alkaa E-kirjaimella | 46 | alkukirjain on vaikea hakuehto biisille. Kärki: Emma, Ei tippa tapa, Elämä on juhla
+s8-biisi-ei | Nimeä biisi, jonka nimessä on ei, en, no tai never | 46 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: No Woman, No Cry, Never Gonna Give You Up, Nothing Else Matters
+s8-biisi-lento | Nimeä biisi, jonka nimessä on lentää, siivet, fly tai wings | 46 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: I Believe I Can Fly, Lentäjän poika, Fly Me to the Moon
+s8-biisi-kaikki | Nimeä biisi, jonka nimessä on kaikki, all tai every | 46 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: All You Need Is Love, All I Want for Christmas Is You, The Winner Takes It All
+s8-biisi-kiitos | Nimeä biisi, jonka nimessä on kiitos, anteeksi, sorry, thank tai please | 46 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Sorry, Thank You for the Music, Thank U, Next
+s8-biisi-koira-kissa | Nimeä biisi, jonka nimessä on koira, kissa, dog tai cat | 46 | alun jälkeen ei tule muita vastauksia: joko muistaa kärkibiisin tai ei mitään. Kärki: Who Let the Dogs Out, Hound Dog, Kissa vieköön
+s8-biisi-lintu | Nimeä biisi, jonka nimessä on lintu tai bird | 46 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Lintu ja lapsi, Blackbird, Free Bird
+s8-biisi-usko-toivo | Nimeä biisi, jonka nimessä on usko, toivo, believe, faith tai hope | 46 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Believe, I Believe I Can Fly, Don't Stop Believin'
+s8-biisi-feel | Nimeä biisi, jonka nimessä on feel tai feeling | 46 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: I Gotta Feeling, I Feel Good, I Got You (I Feel Good)
+s8-biisi-liike | Nimeä biisi, jonka nimessä on jump, move, shake tai hyppää | 46 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Jump, Shake It Off, I Like to Move It
+levyt-ulkomainen | Nimeä ulkomainen albumi | 48 | albumien nimiä ei muisteta. Kärki: Thriller, Nevermind, Abbey Road
+maat-norjalainen-artisti | Nimeä norjalainen artisti tai yhtye | 48 | kansallisuutta tai lajia ei muisteta heti. Kärki: a-ha, Alexander Rybak, Alan Walker
+r8-pohjola-nainen | Nimeä pohjoismainen naisartisti Suomen ulkopuolelta | 48 | rajaus on kömpelö. Kärki: Björk, Loreen, Zara Larsson
+r8-kanada-mies | Nimeä kanadalainen miesartisti | 48 | kansallisuutta tai lajia ei muisteta heti. Kärki: Justin Bieber, Drake, Bryan Adams
+ulkom-diskobiisi | Nimeä ulkomainen diskobiisi | 48 | lajiraja epäselvä. Kärki: Stayin' Alive, Dancing Queen, Y.M.C.A.
+perinne-suomi-metalli | Nimeä suomalaisen metalliyhtyeen biisi | 48 | Lordin voittobiisi pelastaa monet, muille vaikea. Kärki: Hard Rock Hallelujah, Nemo, Join Me
+suomalainen-kitaristi | Nimeä suomalainen kitaristi | 48 | nimi ei tule kaikille mieleen. Kärki: Alexi Laiho, Emppu Vuorinen, Andy McCoy
+suomart-tanssi | Nimeä suomalainen tanssilavojen artisti tai tanssiorkesteri | 48 | nuorille vaikea. Kärki: Jari Sillanpää, Kari Tapio, Matti ja Teppo
+suomi-yhtye-helsinki | Nimeä helsinkiläinen yhtye | 48 | kotikaupunkia ei muisteta, mutta arvaus osuu usein. Kärki: Haloo Helsinki!, HIM, Teflon Brothers
+yhtye-naislaulaja-ulk | Nimeä ulkomaisessa yhtyeessä laulanut nainen | 48 | bändin laulajien nimiä ei muisteta. Kärki: Marie Fredriksson, Agnetha Fältskog, Anni-Frid Lyngstad
+r8-artisti-dj-mc-lil | Nimeä artisti tai yhtye, jonka nimessä on DJ, MC tai Lil | 48 | vanhemmille vaikea. Kärki: Lil Wayne, Lil Nas X, DJ Khaled
+artnimi-numero | Nimeä artisti tai yhtye, jonka nimessä on numero | 48 | nimi ei tule kaikille mieleen. Kärki: U2, 50 Cent, Maroon 5
+artnimi-paikka | Nimeä artisti tai yhtye, jonka nimessä on paikannimi | 48 | nimi ei tule kaikille mieleen. Kärki: Haloo Helsinki!, Whitney Houston, Europe
+lajit-rock | Nimeä rockin alalaji | 48 | punk ja heavy tunnetaan, mutta sana alalaji hämää. Kärki: hard rock, punk, death metal
+nimet-maa | Nimeä biisi, jonka nimessä on maan nimi | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Born in the U.S.A., Suomen muotoisen pilven alla, Party in the U.S.A.
+nimet-suudelma | Nimeä biisi, jonka nimessä on suudelma, pusu tai kiss | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Kiss, Kun me diskossa suudeltiin, I Kissed a Girl
+nimet-kuu | Nimeä biisi, jonka nimessä on kuu tai moon | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Fly Me to the Moon, Moonlight Shadow, Hopeinen kuu
+r8-biisi-ystava | Nimeä biisi, jonka nimessä on ystävä, kaveri tai friend | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: You've Got a Friend, You've Got a Friend in Me, You're My Best Friend
+r8-biisi-kulta | Nimeä biisi, jonka nimessä on kulta, hopea, timantti, gold, silver tai diamond | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Timantit on ikuisia, Diamonds, Goldfinger
+r8-biisi-hyva-paha | Nimeä biisi, jonka nimessä on hyvä, paha, good tai bad | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Bad, Bad Romance, You Give Love a Bad Name
+r8-biisi-laulu-song | Nimeä biisi, jonka nimessä on laulu, musiikki, song tai music | 48 | ei selvää kärkeä. Kärki: Thank You for the Music, Murheellisten laulujen maa, Joutsenlaulu
+r8-biisi-aina | Nimeä biisi, jonka nimessä on aina, ikuinen, always, forever tai eternal | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: I Will Always Love You, Forever Young, Timantit on ikuisia
+s8-biisi-paiva | Nimeä biisi, jonka nimessä on sana päivä tai day | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Yesterday, Friday, Päivänsäde ja menninkäinen
+s8-biisi-want | Nimeä biisi, jonka nimessä on haluan, tahdon, want tai need | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: All You Need Is Love, I Want to Break Free, I Want It That Way
+s8-biisi-sweet | Nimeä biisi, jonka nimessä on sweet, sugar, honey, candy tai karkki | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Sweet Dreams (Are Made of This), Sweet Child o' Mine, Sweet Home Alabama
+s8-biisi-radio | Nimeä biisi, jonka nimessä on radio, video, tv tai televisio | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: Video Killed the Radio Star, Radio Ga Ga, Radio
+bm-taylor-swift | Nimeä Taylor Swiftin biisi | 48 | vanhemmille vaikea. Kärki: Shake It Off, Love Story, Blank Space
+bm-rihanna | Nimeä Rihannan biisi | 48 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Umbrella, Diamonds, Don't Stop the Music
+bm-adele | Nimeä Adelen biisi | 48 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Hello, Someone Like You, Rolling In the Deep
+bm-justin-bieber | Nimeä Justin Bieberin biisi | 48 | vanhemmille vaikea. Kärki: Baby, Sorry, Love Yourself
+bm-guns-n-roses | Nimeä Guns N' Rosesin biisi | 48 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Sweet Child O' Mine, November Rain, Paradise City
+biisit-jenni-vartiainen | Nimeä Jenni Vartiaisen biisi | 48 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Ihmisten edessä, Missä muruseni on, En haluu kuolla tänä yönä
+biisit-maija-vilkkumaa | Nimeä Maija Vilkkumaan biisi | 48 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Ingalsin Laura, Satumaa-tango, Totuutta ja tehtävää
+biisit-jari-sillanpaa | Nimeä Jari Sillanpään biisi | 48 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Satulinna, Malagaan, Bum Bum Bum
+biisit-jope-ruonansuu | Nimeä Jope Ruonansuun biisi | 48 | esittäjä tunnetaan, mutta biisin nimi ei tule kaikille mieleen. Kärki: Kuka Keksi Karppauksen?, Sähkötupakka, Katsastusinssi Nauraa
+uudet-biisi-saksa | Nimeä biisi, jota lauletaan saksaksi | 48 | sanan perusteella on vaikea hakea biisiä muistista. Kärki: 99 Luftballons, Du hast, O Tannenbaum
+
+=== 2. OUDOT, EPÄMÄÄRÄISET TAI MIELIPITEISIIN PERUSTUVAT ===
+id | kysymys | ongelma ja ehdotus
+paikat-artistimaa | Nimeä maa, josta tulee tunnettu artisti tai yhtye | "tunnettu" on mielipide. Lähes kaikki maat käyvät. Ehdotus: poista, tai "Nimeä maa, josta tulee joku artisti tai yhtye"
+paikat-hittikieli | Nimeä kieli, jolla on tehty hittibiisi | "hittibiisi" on mielipide ja lähes kaikki kielet käyvät. Ehdotus: poista
+paikat-numero | Nimeä luku, joka on jonkin biisin nimessä | lähes mikä tahansa luku käy, joten tämä on numeroiden arvaamista. Ehdotus: poista
+paikat-nainen | Nimeä naisen etunimi, joka on jonkin biisin nimessä | vastaus on pelkkä etunimi, ja lähes jokainen nimi käy. Ehdotus: poista ja pidä nimet-naisennimi (Nimeä biisi, jonka nimessä on naisen nimi)
+paikat-mies | Nimeä miehen etunimi, joka on jonkin biisin nimessä | sama ongelma kuin edellisessä. Ehdotus: poista ja pidä nimet-miehennimi (Nimeä biisi, jonka nimessä on miehen nimi)
+paikat-viisufinaali | Nimeä maa, joka on ollut Euroviisujen finaalissa 2020-luvulla | melkein jokainen Euroopan maa käy, vuosikymmen on turha tarkennus. Ehdotus: poista ja pidä euroviisut-maa (Nimeä maa, joka on osallistunut Euroviisuihin)
+ihmiset-yhtyeessa-suomi | Nimeä suomalainen muusikko, joka soittaa tai on soittanut yhtyeessä | "soittaa tai on soittanut yhtyeessä" pätee lähes jokaiseen muusikkoon, ja pelaaja jää miettimään, mitä tarkoitetaan. Ehdotus: poista, tai "Nimeä suomalaisen yhtyeen jäsen"
+r8-biisi-katu-oh | Nimeä biisi, jonka nimessä on oh, yeah tai la la | täytesanojen hakeminen nimestä on outoa. Ehdotus: poista
+r8-biisi-toisto | Nimeä biisi, jonka nimessä sama sana on ainakin kahdesti | ehtoa joutuu miettimään ennen kuin voi hakea vastausta. Ehdotus: "Nimeä biisi, jonka nimessä sama sana toistuu (esim. Money, Money, Money)"
+r8-biisi-viisi-sanaa | Nimeä biisi, jonka nimessä on vähintään viisi sanaa | sanojen laskemista kellon käydessä. Ehdotus: poista
+r8-biisi-lyhyt | Nimeä biisi, jonka nimessä on enintään neljä kirjainta | kirjainten laskemista kellon käydessä. Ehdotus: poista
+r8-yhtye-kolme-sanaa | Nimeä yhtye, jonka nimessä on vähintään kolme sanaa | sanojen laskemista kellon käydessä. Ehdotus: poista
+artnimi-lyhyt | Nimeä artisti tai yhtye, jonka nimessä on enintään neljä kirjainta | kirjainten laskemista kellon käydessä, mutta helpohko (ABBA, U2, HIM). Rajatapaus
+s8-artisti-loppuu-a | Nimeä artisti tai yhtye, jonka nimi päättyy A-kirjaimeen | viimeisen kirjaimen miettiminen on outoa. Ehdotus: poista kaikki neljä loppuu-kysymystä
+s8-artisti-loppuu-i | Nimeä artisti tai yhtye, jonka nimi päättyy I-kirjaimeen | sama kuin edellinen
+s8-artisti-loppuu-n | Nimeä artisti tai yhtye, jonka nimi päättyy N-kirjaimeen | sama kuin edellinen, tosin -nen-sukunimet auttavat
+s8-artisti-loppuu-o | Nimeä artisti tai yhtye, jonka nimi päättyy O-kirjaimeen | sama kuin edellinen
+s8-biisi-tunne | Nimeä biisi, jonka nimessä on jokin muu tunne kuin rakkaus (esim. ikävä) | raja on epämääräinen: mikä on tunne? Ehdotus: poista
+s8-biisi-taru | Nimeä biisi, jonka nimessä on satuhahmo, hirviö tai supersankari | kolme eri asiaa niputettu, raja epäselvä. Ehdotus: poista
+nimet-kysymys | Nimeä biisi, jonka nimi on kysymys tai jossa on kysymyssana | pelaaja ei tiedä, riittääkö kysymyssana vai pitääkö nimen olla kysymys. Ehdotus: poista
+laulut-elo-biisi | Nimeä biisi, joka on tuttu elokuvasta | "tuttu elokuvasta" on mielipide, melkein kaikki biisit ovat soineet jossakin elokuvassa. Ehdotus: "Nimeä elokuvan tunnusbiisi"
+s8-sana-puhalletaan | Nimeä asia, johon puhalletaan | ei liity suoraan musiikkiin (tuutti, ilmapallo, alkometri). Ehdotus: poista
+s8-sana-kuulosuojaimet | Nimeä ammatti tai työ, jossa tarvitaan kuulosuojaimia | ei liity musiikkiin. Ehdotus: poista
+s8-sana-narisee | Nimeä asia, joka narisee, vinkuu tai kitisee | ei liity musiikkiin. Ehdotus: poista tai pidä kevyenä arkikysymyksenä
+s8-sana-kilisee | Nimeä esine, joka kilisee, helisee tai kalisee | ei liity musiikkiin. Ehdotus: poista tai pidä kevyenä arkikysymyksenä
+r8-sana-kaupunkiaani | Nimeä ääni, jonka kuulee kaupungin kadulla | ei liity musiikkiin. Rajatapaus
+sanat-elainaani | Nimeä eläin, joka laulaa tai ääntelee | lähes jokainen eläin käy, joten tämä on "Nimeä eläin". Ehdotus: poista ja pidä s8-sana-elainaani (Nimeä ääni, jonka jokin eläin päästää (esim. hau))
+r8-sana-hiustyyli | Nimeä hiustyyli tai hiusten väri, joka laulajalla voi olla | mikä tahansa hiustyyli käy, laulaja on turha tarkennus. Ehdotus: "Nimeä hiustyyli tai hiusten väri"
+sanat2-yleisossa | Nimeä ihminen, jonka näet konsertin yleisössä | kuka tahansa ihminen käy, vastausta on vaikea rajata. Ehdotus: poista
+sanat2-taustamusa | Nimeä paikka, jossa soi taustamusiikki | lähes mikä tahansa sisätila käy. Ehdotus: poista ja pidä sanat-musiikkipaikka (Nimeä paikka, jossa kuulee musiikkia)
+kisat-festarit-asia | Nimeä asia, jonka näet tai koet musiikkifestareilla | "näet tai koet" on hyvin laaja. Rajatapaus, helppo mutta oikean vastauksen hylkäämisen riski on suuri
+sanat-lastenlaulu | Nimeä asia, josta lastenlauluissa lauletaan | lähes mikä tahansa asia käy, rajaus on epämääräinen. Ehdotus: poista ja pidä s8-sana-laulu-elain (Nimeä eläin, joka esiintyy jossakin lastenlaulussa)
+sanat2-soittoaani | Nimeä ääni, jonka voi valita soittoääneksi tai herätysääneksi | lähes mikä tahansa ääni käy. Ehdotus: poista
+s8-sana-mikkiammatti | Nimeä ammatti tai tehtävä, jossa puhutaan tai lauletaan mikrofoniin | raja on epämääräinen (opettaja? pappi?). Rajatapaus
+yhtye-lopettanut | Nimeä yhtye, joka on lopettanut | moni yhtye on palannut, joten oikea vastaus muuttuu ja siitä voi olla eri mieltä. Rajatapaus
+yhtye-lopettanut-suomi | Nimeä suomalainen yhtye, joka on lopettanut | sama ongelma: Dingo, Kolmas Nainen, Aikakone, Raptori ja Teräsbetoni hylätään, koska ne ovat palanneet. Moni pelaaja vastaisi juuri niitä. Ehdotus: poista
+suomart-taiteilijanimi | Nimeä suomalainen artisti, joka esiintyy taiteilijanimellä | pelaaja joutuu miettimään, mikä on oikea nimi. Helpohko (Cheek, Danny). Rajatapaus
+uudet-laulaja-piano | Nimeä laulaja, joka soittaa myös pianoa | lähes jokainen laulaja soittaa jonkin verran pianoa, raja on tulkintaa. Ehdotus: poista
+suomi-ykkossingle-ulkomainen | Nimeä ulkomainen artisti, joka on ollut Suomen singlelistan ykkönen | lista alkaa vasta vuodesta 1995, joten ABBA, The Beatles ja Queen hylätään, vaikka pelaaja vastaisi juuri niitä. Taylor Swift ja Beyoncé eivät ole listalla, varmista. Ehdotus: poista, tai lisää tekstiin "vuoden 1995 jälkeen"
+suomi-ykkossingle-suomalainen | Nimeä suomalainen artisti, joka on noussut singlelistan ykköseksi | sama puute: lista alkaa vuodesta 1995. Ehdotus: lisää tekstiin "vuoden 1995 jälkeen"
+paikat-biisi-suomipaikka | Nimeä suomalainen paikkakunta, joka on jonkin biisin nimessä | pelaaja arvaa paikkakuntia ilman biisiä, ja moni oikea paikkakunta hylätään (Hanko, Kauhava, Viipuri, Uusikaupunki). Ehdotus: poista
+paikat-automerkki | Nimeä automerkki, joka on jonkin biisin nimessä | sama ongelma: pelaaja arvaa merkkejä, ja tutut merkit hylätään (Mazda, Peugeot, Kia, Renault). Ehdotus: poista
+
+=== 3. LÄHES SAMA KUIN TOINEN KYSYMYS ===
+id | kysymys | mikä on lähes sama
+heavy-metal-yhtye | Nimeä heavy metal -yhtye | lähes sama kuin metalliyhtye (Nimeä metalliyhtye) . Tavallinen pelaaja ei erota näitä. Pidä metalliyhtye
+rock-tyyli | Nimeä musiikkityyli, jonka nimessä on sana rock | lähes sama kuin lajit-rock (Nimeä rockin alalaji) . Pidä rock-tyyli, sen ehto on selvempi
+lajit-metalli | Nimeä metallin alalaji | lähes sama kuin metal-tyyli (Nimeä musiikkityyli, jonka nimessä on sana metal) . Pidä metal-tyyli
+hiphop-yhtye | Nimeä hiphop-yhtye | lähes sama kuin rappari (Nimeä räppäri tai rap-yhtye) . Pidä rappari
+suomalainen-hiphop-yhtye | Nimeä suomalainen hiphop-yhtye | lähes sama kuin suomalainen-rappari (Nimeä suomalainen räppäri tai rap-yhtye) . Pidä suomalainen-rappari
+perinne-suomenkielinen | Nimeä suomenkielinen biisi | lähes sama kuin perinne-suomibiisi (Nimeä suomalaisen artistin biisi) . Pidä suomenkielinen, se on selvempi
+suomi-yhtye-helsinki | Nimeä helsinkiläinen yhtye | osa kysymystä suomi-koti-helsinki (Nimeä helsinkiläinen artisti tai yhtye) . Pidä koti-helsinki
+yhtye-yksisana-suomi | Nimeä suomalainen yhtye, jonka nimi on yksi sana | lähes sama kuin suomalainen-yhtye (Nimeä suomalainen yhtye) , koska useimmat nimet ovat yksisanaisia
+yhtye-naislaulaja-suomi | Nimeä suomalaisessa yhtyeessä laulanut nainen | lähes sama kuin yhtye-naislaulu-suomi (Nimeä suomalainen yhtye, jossa laulaa tai on laulanut nainen) . Pidä se, johon vastataan yhtyeellä
+yhtye-naislaulaja-ulk | Nimeä ulkomaisessa yhtyeessä laulanut nainen | lähes sama kuin yhtye-naislaulu (Nimeä yhtye, jossa laulaa tai on laulanut nainen) . Pidä se, johon vastataan yhtyeellä
+yhtye-duo | Nimeä musiikkiduo | laajempi kuin suomi-duo (Nimeä suomalainen duo) , vastaukset pitkälti samat. Pidä yhtye-duo
+yhtye-hevilaulaja | Nimeä hevibändin laulaja | laajempi kuin suomart-metallilaulaja (Nimeä suomalaisen metallibändin laulaja) , vastaukset pitkälti samat. Pidä yhtye-hevilaulaja
+uudet-laulukisa | Nimeä suomalainen laulaja, joka on ollut laulukilpailussa | vastaukset pitkälti samat kuin kysymyksissä tapahtumat-idols (Nimeä Suomen Idolsin finalisti) ja kisat-voice (Nimeä The Voice of Finlandin valmentaja tai finaaliin päässyt laulaja) . Pidä uudet-laulukisa
+r8-joululaulu-joulu | Nimeä laulu, jonka nimessä on joulu, joulupukki tai jokin muu joulu-alkuinen sana | lähes sama kuin nimet-joulu (Nimeä biisi, jonka nimessä on joulu tai Christmas) . Pidä nimet-joulu
+laulut-suomalainen-joululaulu | Nimeä suomenkielinen joululaulu | vastaukset pitkälti samat kuin laulut-joululaulu (Nimeä joululaulu) . Pidä joululaulu ja ulkomainen
+r8-lastenlaulu-elain | Nimeä lastenlaulu, jonka nimessä on eläin | lähes sama kuin s8-sana-laulu-elain (Nimeä eläin, joka esiintyy jossakin lastenlaulussa) , toiseen vastataan laululla ja toiseen eläimellä
+paikat-elain | Nimeä eläin, joka on jonkin biisin tai artistin nimessä | sama asia toisin päin kuin nimet-elain (Nimeä biisi, jonka nimessä on eläin) ja lähes jokainen eläin käy
+paikat-ruoka | Nimeä ruoka tai juoma, joka on jonkin biisin nimessä | sama asia toisin päin kuin nimet-ruoka (Nimeä biisi, jonka nimessä on ruoka tai juoma) . Tämä on pelaajalle helpompi, joten pidä tämä
+paikat-ammatti | Nimeä ammatti tai arvonimi, joka on jonkin biisin nimessä | sama asia toisin päin kuin nimet-ammatti (Nimeä biisi, jonka nimessä on ammatti tai arvonimi) . Tämä on pelaajalle helpompi, joten pidä tämä
+paikat-keho | Nimeä kehonosa, joka on jonkin biisin nimessä | sama asia toisin päin kuin nimet-keho (Nimeä biisi, jonka nimessä on kehonosa) . Tämä on pelaajalle helpompi, joten pidä tämä
+paikat-biisi-kaupunki | Nimeä kaupunki, joka mainitaan jonkin biisin nimessä | sama asia toisin päin kuin nimet-kaupunki (Nimeä biisi, jonka nimessä on kaupungin nimi) . Pidä tämä
+paikat-biisi-maa | Nimeä maa, joka mainitaan jonkin biisin nimessä | sama asia toisin päin kuin nimet-maa (Nimeä biisi, jonka nimessä on maan nimi) . Pidä tämä
+r8-sana-vaate | Nimeä vaate tai asuste, joka on jonkin biisin nimessä | sama asia toisin päin kuin nimet-vaate (Nimeä biisi, jonka nimessä on vaate tai kengät) . Pidä tämä
+r8-sana-kasvi | Nimeä kukka, puu, marja tai muu kasvi, joka on jonkin biisin nimessä | sama asia toisin päin kuin nimet-kasvi (Nimeä biisi, jonka nimessä on kukka, puu tai muu kasvi) . Pidä tämä
+r8-sana-kulkuneuvo | Nimeä kulkuneuvo tai automerkki, joka on jonkin biisin nimessä | sama asia toisin päin kuin nimet-kulkuneuvo (Nimeä biisi, jonka nimessä on kulkuneuvo) , ja automerkeistä on lisäksi paikat-automerkki (Nimeä automerkki, joka on jonkin biisin nimessä)
+s8-biisi-ruusu | Nimeä biisi, jonka nimessä on ruusu, kukka, rose tai flower | osa kysymystä nimet-kasvi (Nimeä biisi, jonka nimessä on kukka, puu tai muu kasvi) . Pidä ruusu, se on selvempi
+s8-biisi-koira-kissa | Nimeä biisi, jonka nimessä on koira, kissa, dog tai cat | osa kysymystä nimet-elain (Nimeä biisi, jonka nimessä on eläin) . Pidä nimet-elain
+s8-biisi-lintu | Nimeä biisi, jonka nimessä on lintu tai bird | osa kysymystä nimet-elain (Nimeä biisi, jonka nimessä on eläin) . Pidä nimet-elain
+s8-biisi-kaupunki | Nimeä biisi, jonka nimessä on kaupunki, kylä, city tai town | sekoittuu kysymykseen nimet-kaupunki (Nimeä biisi, jonka nimessä on kaupungin nimi) . Pidä nimet-kaupunki
+r8-biisi-vesi | Nimeä biisi, jonka nimessä on joki, järvi, vesi, river, lake tai water | lähellä kysymystä nimet-meri (Nimeä biisi, jonka nimessä on meri, sea tai ocean) . Molemmat vaikeita, pidä korkeintaan toinen
+s8-biisi-ranta | Nimeä biisi, jonka nimessä on ranta, saari, beach tai island | lähellä kysymystä nimet-meri (Nimeä biisi, jonka nimessä on meri, sea tai ocean)
+s8-biisi-tanssilaji | Nimeä biisi, jonka nimessä on jokin tanssilaji (esim. tango) | lähellä kysymystä nimet-tanssi (Nimeä biisi, jonka nimessä on tanssi tai dance) . Pidä nimet-tanssi
+s8-biisi-mitta | Nimeä biisi, jonka nimessä on vuosi, tunti, minuutti, year, hour tai minute | lähellä kysymystä nimet-aika (Nimeä biisi, jonka nimessä on aika tai time) . Pidä nimet-aika
+nimet-alkoholi | Nimeä biisi, jonka nimessä on alkoholijuoma tai känni | lähellä kysymyksiä teema-juomalaulu (Nimeä juomalaulu tai biisi ryyppäämisestä) ja nimet-ruoka (Nimeä biisi, jonka nimessä on ruoka tai juoma) . Pidä juomalaulu
+sanat-kitaranosa | Nimeä kitaran osa tai asia, joka on kitarassa | osa kysymystä r8-sana-soittimenosa (Nimeä jonkin soittimen osa) . Pidä soittimenosa
+sanat2-treenikamppa | Nimeä asia, joka kuuluu bändin treenikämpälle | lähes sama kuin kisat-keikkakalusto (Nimeä tavara, jota bändi tarvitsee keikalla) . Pidä keikkakalusto
+sanat2-keikkabussi | Nimeä asia, joka löytyy keikkabussista | vastaukset pitkälti samat kuin kisat-keikkakalusto (Nimeä tavara, jota bändi tarvitsee keikalla)
+sanat-lava-ihminen | Nimeä ammatti tai tehtävä, jota tarvitaan keikalla | lähes sama kuin kisat-ammatti (Nimeä musiikkialan ammatti tai tehtävä) . Pidä kisat-ammatti
+sanat-hevivaate | Nimeä vaate tai asuste, jonka näet hevikeikalla | lähellä kysymystä r8-sana-esiintymisasu (Nimeä vaate tai asuste, joka artistilla voi olla yllään lavalla) . Molemmat toimivat, eri viikoille
+euroviisut-top3-esittaja | Nimeä artisti, joka on ollut Euroviisuissa kolmen parhaan joukossa | lähes sama kuin euroviisut-voittaja (Nimeä artisti, joka on voittanut Euroviisut) . Pidä voittaja, sijoituksia ei muisteta
+euroviisut-top3-kappale | Nimeä kappale, joka sijoittui Euroviisuissa kolmen parhaan joukkoon | lähes sama kuin euroviisut-voittajakappale (Nimeä euroviisujen voittajakappale) . Pidä voittajakappale
+r8-yli70-naislaulaja | Nimeä elossa oleva yli 70-vuotias naislaulaja (suomalainen tai ulkomainen) | osa kysymystä ihmiset-yli70 (Nimeä yli 70-vuotias elossa oleva artisti) . Pidä ihmiset-yli70
+r8-yli70-ulkomainen-mies | Nimeä yli 70-vuotias elossa oleva ulkomainen miesartisti | osa kysymystä ihmiset-yli70 (Nimeä yli 70-vuotias elossa oleva artisti) . Pidä ihmiset-yli70
+ihmiset-kuollut-ulkomainen-nainen | Nimeä edesmennyt ulkomainen naislaulaja | osa kysymystä ihmiset-kuollut-muusikko (Nimeä edesmennyt laulaja tai muusikko) . Molemmat helppoja, eri viikoille
+suomi-yhtye-alku-a | Nimeä suomalainen yhtye, jonka nimi alkaa A-kirjaimella | suomi-yhtye-alku-kysymykset (a, h, k, l, m, p, r, s, t) ovat lähes samat kuin suomalaiset-alku-kysymykset, esim. suomalaiset-alku-a (Nimeä suomalainen artisti tai yhtye, jonka nimi alkaa A-kirjaimella) . Pidä suomalaiset-alku-sarja, siinä myös sooloartistit käyvät
+hitit-suomi-2010 | Nimeä suomalainen 2010-luvun biisi | suomi- ja ulko-vuosikymmenet ovat osia hitit-sarjasta, esim. hitit-2010 (Nimeä 2010-luvun biisi) . Suomi-sarjaa ei tarvitse poistaa, mutta samaa vuosikymmentä ei samalle viikolle
+
+=== 4. KÖMPELÖ TEKSTI (kysymys on hyvä, teksti paremmaksi) ===
+id | kysymys | parempi teksti
+s8-biisi-alku-i | Nimeä biisi, jonka nimi alkaa englannin sanalla I (käy myös I'm tai I'll) | "Nimeä biisi, jonka nimi alkaa sanalla I, I'm tai I'll"
+r8-yli70-naislaulaja | Nimeä elossa oleva yli 70-vuotias naislaulaja (suomalainen tai ulkomainen) | "Nimeä yli 70-vuotias naislaulaja, joka elää yhä"
+r8-yli70-ulkomainen-mies | Nimeä yli 70-vuotias elossa oleva ulkomainen miesartisti | "Nimeä ulkomainen yli 70-vuotias mieslaulaja, joka elää yhä"
+ihmiset-yli70 | Nimeä yli 70-vuotias elossa oleva artisti | "Nimeä yli 70-vuotias artisti, joka elää yhä"
+ihmiset-yli70-suomi | Nimeä yli 70-vuotias elossa oleva suomalainen artisti | "Nimeä yli 70-vuotias suomalainen artisti, joka elää yhä"
+r8-pohjola-nainen | Nimeä pohjoismainen naisartisti Suomen ulkopuolelta | "Nimeä naisartisti Ruotsista, Norjasta, Tanskasta tai Islannista"
+r8-pohjola-yhtye | Nimeä pohjoismainen yhtye Suomen ulkopuolelta | "Nimeä yhtye Ruotsista, Norjasta, Tanskasta tai Islannista"
+maat-pohjola-artisti | Nimeä pohjoismainen artisti tai yhtye Suomen ulkopuolelta | "Nimeä artisti tai yhtye Ruotsista, Norjasta, Tanskasta tai Islannista"
+r8-biisi-tanaan | Nimeä biisi, jonka nimessä on tänään, huomenna, eilen, tonight, today, tomorrow tai yesterday | "Nimeä biisi, jonka nimessä on tänään, eilen, tonight tai yesterday". Muut sanat voivat silti kelvata
+r8-biisi-helvetti | Nimeä biisi, jonka nimessä on helvetti, piru, saatana, hell tai devil | "Nimeä biisi, jonka nimessä on helvetti, piru, hell tai devil"
+s8-biisi-mitta | Nimeä biisi, jonka nimessä on vuosi, tunti, minuutti, year, hour tai minute | "Nimeä biisi, jonka nimessä on vuosi, tunti tai minuutti (myös englanniksi)"
+s8-biisi-saa | Nimeä biisi, jonka nimessä on sääilmiö (esim. myrsky) | "Nimeä biisi, jonka nimessä on sää, esim. sade, myrsky tai tuuli"
+s8-biisi-tunne | Nimeä biisi, jonka nimessä on jokin muu tunne kuin rakkaus (esim. ikävä) | "Nimeä biisi, jonka nimessä on tunne, esim. ikävä tai happy"
+r8-joululaulu-joulu | Nimeä laulu, jonka nimessä on joulu, joulupukki tai jokin muu joulu-alkuinen sana | "Nimeä laulu, jonka nimessä on sana joulu"
+r8-artisti-aeoe | Nimeä suomalainen artisti tai yhtye, jonka nimessä on ä tai ö | "Nimeä suomalainen artisti tai yhtye, jonka nimessä on Ä tai Ö"
+r8-lastenohjelma | Nimeä lastenohjelma tai piirretty, jolla on tunnuslaulu tai tunnusmusiikki | "Nimeä lastenohjelma, jolla on tunnuslaulu"
+r8-animaatio | Nimeä animaatioelokuva, jossa lauletaan tai soi tunnettu laulu | "Nimeä animaatioelokuva, jossa lauletaan"
+r8-sana-ihmisaani | Nimeä ääni, jonka ihminen saa aikaan omalla kehollaan | "Nimeä ääni, jonka voi tehdä omalla kehollaan"
+r8-sana-musiikkinappi | Nimeä painike, nappula tai säädin, joka on musiikkilaitteessa | "Nimeä nappi tai säädin, joka on musiikkilaitteessa"
+suomi-ykkossingle-suomalainen | Nimeä suomalainen artisti, joka on noussut singlelistan ykköseksi | "Nimeä suomalainen artisti, jonka biisi on ollut Suomen listaykkönen"
+suomi-ykkossingle-ulkomainen | Nimeä ulkomainen artisti, joka on ollut Suomen singlelistan ykkönen | "Nimeä ulkomainen artisti, jonka biisi on ollut Suomen listaykkönen"
+ulkom-rockhall | Nimeä Rock and Roll Hall of Famen jäsen | "Nimeä artisti tai yhtye, joka on valittu Rock and Roll Hall of Fameen"
+kisat-voice | Nimeä The Voice of Finlandin valmentaja tai finaaliin päässyt laulaja | "Nimeä The Voice of Finlandin valmentaja tai finalisti"
+kisat-tallenne | Nimeä tallenne tai tiedostomuoto, jolla musiikkia kuunnellaan | "Nimeä levy, nauha tai tiedosto, jolta musiikkia kuunnellaan (esim. vinyyli)"
+euroviisut-top3-kappale | Nimeä kappale, joka sijoittui Euroviisuissa kolmen parhaan joukkoon | "Nimeä euroviisukappale, joka sijoittui kolmen parhaan joukkoon"
+hitit-duetto | Nimeä duetto tai biisi, jolla on kaksi esittäjää | "Nimeä duetto"
+uudet-fi-biisi-ennen-1970 | Nimeä suomalainen biisi ajalta ennen 1970-lukua | "Nimeä suomalainen biisi 1960-luvulta tai vanhemmalta ajalta"
+uudet-ulk-biisi-ennen-1970 | Nimeä ulkomainen biisi ajalta ennen 1970-lukua | "Nimeä ulkomainen biisi 1960-luvulta tai vanhemmalta ajalta"
+yhtye-suomi-1970 | Nimeä suomalainen yhtye, joka on perustettu 1970-luvulla | vuosikymmen lopussa jää huomaamatta: "Nimeä suomalainen yhtye, joka perustettiin 1970-luvulla" (sama muutos 1980-2010)

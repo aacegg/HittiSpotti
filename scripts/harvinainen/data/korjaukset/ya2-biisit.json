@@ -1,0 +1,983 @@
+{
+ "lisaa": {
+  "bm-michael-jackson": [
+   {
+    "n": "ABC",
+    "sijalle": 30
+   },
+   {
+    "n": "I Want You Back",
+    "sijalle": 35
+   }
+  ],
+  "bm-bon-jovi": [
+   {
+    "n": "Blaze of Glory",
+    "sijalle": 22
+   }
+  ],
+  "hitit-biisit": [
+   {
+    "n": "Maneater",
+    "t": [
+     "v-1980",
+     "ulko-1980",
+     "ulko"
+    ]
+   },
+   {
+    "n": "Boys Don't Cry",
+    "t": [
+     "v-1980",
+     "ulko-1980",
+     "ulko"
+    ]
+   },
+   {
+    "n": "What a Feeling",
+    "t": [
+     "v-1980",
+     "ulko-1980",
+     "ulko"
+    ]
+   },
+   {
+    "n": "Brown Girl in the Ring",
+    "sijalle": 700,
+    "a": [
+     "browngirl in the ring"
+    ],
+    "t": [
+     "v-1970",
+     "ulko-1970",
+     "ulko"
+    ]
+   },
+   {
+    "n": "Prayer",
+    "t": [
+     "duetto"
+    ]
+   },
+   {
+    "n": "Time to Say Goodbye",
+    "t": [
+     "duetto"
+    ]
+   },
+   {
+    "n": "Nothing's Gonna Stop Us Now",
+    "t": [
+     "duetto"
+    ]
+   }
+  ],
+  "uudet-vanha-ulk": [
+   {
+    "n": "Silent Night",
+    "sijalle": 75,
+    "a": [
+     "stille nacht",
+     "silent night holy night"
+    ]
+   }
+  ],
+  "uudet-vanha-fi": [
+   {
+    "n": "Suomen laulu",
+    "sijalle": 60
+   },
+   {
+    "n": "Isontalon Antti",
+    "sijalle": 50,
+    "a": [
+     "isontalon antti ja rannanjärvi",
+     "rannanjärvi"
+    ]
+   },
+   {
+    "n": "Härmän häät",
+    "sijalle": 70,
+    "a": [
+     "härmässä oli häät kauhiat"
+    ]
+   },
+   {
+    "n": "Sylvian joululaulu",
+    "sijalle": 60
+   },
+   {
+    "n": "Varpunen jouluaamuna",
+    "sijalle": 30
+   },
+   {
+    "n": "Kulkuset",
+    "sijalle": 45
+   },
+   {
+    "n": "Porsaita äidin oomme kaikki",
+    "sijalle": 50,
+    "a": [
+     "porsaita äidin"
+    ]
+   },
+   {
+    "n": "Jänis istui maassa",
+    "sijalle": 55
+   },
+   {
+    "n": "Piippolan vaari",
+    "sijalle": 40,
+    "a": [
+     "piippolan vaarilla oli talo"
+    ]
+   },
+   {
+    "n": "Maan korvessa kulkevi",
+    "sijalle": 90,
+    "a": [
+     "maan korvessa",
+     "maan korvessa kulkevi lapsosen tie"
+    ]
+   },
+   {
+    "n": "Oolannin sota",
+    "sijalle": 60
+   },
+   {
+    "n": "Vapaussoturin valloituslaulu",
+    "sijalle": 200
+   },
+   {
+    "n": "Varsovan laulu",
+    "sijalle": 120
+   },
+   {
+    "n": "Valse triste",
+    "sijalle": 70
+   }
+  ],
+  "laulut-isanmaa": [
+   {
+    "n": "Vapaussoturin valloituslaulu",
+    "sijalle": 20,
+    "a": [
+     "vapaussoturin laulu"
+    ]
+   }
+  ],
+  "tilanne-marssi": [
+   {
+    "n": "Vapaussoturin valloituslaulu",
+    "sijalle": 22,
+    "a": [
+     "vapaussoturin laulu"
+    ]
+   },
+   {
+    "n": "Preussens Gloria",
+    "sijalle": 40,
+    "a": [
+     "preussin kunnia"
+    ]
+   },
+   {
+    "n": "Pomp and Circumstance",
+    "sijalle": 30,
+    "a": [
+     "pomp & circumstance",
+     "land of hope and glory"
+    ]
+   },
+   {
+    "n": "Varsovan laulu",
+    "sijalle": 40,
+    "a": [
+     "varshavjanka"
+    ]
+   }
+  ],
+  "tilanne-tuutulaulu": [
+   {
+    "n": "Summertime",
+    "sijalle": 40
+   },
+   {
+    "n": "Byssan lull",
+    "sijalle": 45
+   },
+   {
+    "n": "Videvisan",
+    "sijalle": 45,
+    "a": [
+     "sov du lilla videung",
+     "sov du lilla vide ung",
+     "sov du lilla"
+    ]
+   }
+  ],
+  "teema-virsi": [
+   {
+    "n": "Ave Maria",
+    "sijalle": 25
+   },
+   {
+    "n": "Jouluyö, juhlayö",
+    "sijalle": 12,
+    "a": [
+     "jouluyö"
+    ]
+   },
+   {
+    "n": "Te Deum",
+    "sijalle": 60
+   }
+  ],
+  "teema-valssi": [
+   {
+    "n": "Livet i Finnskogarna",
+    "sijalle": 60
+   },
+   {
+    "n": "Lumihiutaleiden valssi",
+    "sijalle": 50,
+    "a": [
+     "waltz of the snowflakes"
+    ]
+   },
+   {
+    "n": "Prinsessa Ruususen valssi",
+    "sijalle": 40,
+    "a": [
+     "prinsessa ruusunen",
+     "sleeping beauty waltz"
+    ]
+   }
+  ],
+  "teema-juomalaulu": [
+   {
+    "n": "Drunken Sailor",
+    "sijalle": 25,
+    "a": [
+     "what shall we do with the drunken sailor",
+     "what shall we do with a drunken sailor"
+    ]
+   },
+   {
+    "n": "The Wild Rover",
+    "sijalle": 40,
+    "a": [
+     "wild rover",
+     "no nay never"
+    ]
+   },
+   {
+    "n": "I Drink Alone",
+    "sijalle": 50
+   },
+   {
+    "n": "Gin and Juice",
+    "sijalle": 45,
+    "a": [
+     "gin & juice"
+    ]
+   },
+   {
+    "n": "Cheers (Drink to That)",
+    "sijalle": 40,
+    "a": [
+     "cheers"
+    ]
+   },
+   {
+    "n": "Kotiviini",
+    "sijalle": 30
+   },
+   {
+    "n": "Bottoms Up",
+    "sijalle": 45
+   },
+   {
+    "n": "Pämppää",
+    "sijalle": 22
+   }
+  ],
+  "teema-eurodance-biisi": [
+   {
+    "n": "La passion",
+    "sijalle": 90
+   }
+  ],
+  "laulut-elo-musikaali": [
+   {
+    "n": "Fame",
+    "sijalle": 25
+   },
+   {
+    "n": "There's No Business Like Show Business",
+    "sijalle": 50,
+    "a": [
+     "theres no business like showbusiness"
+    ]
+   }
+  ],
+  "laulut-elo-biisit": [
+   {
+    "n": "Wild Thing",
+    "sijalle": 120
+   },
+   {
+    "n": "Blueberry Hill",
+    "sijalle": 150
+   }
+  ],
+  "perinne-ulk-nainen": [
+   {
+    "n": "Dance Monkey",
+    "sijalle": 30
+   },
+   {
+    "n": "Je veux",
+    "sijalle": 70,
+    "a": [
+     "zaz je veux"
+    ]
+   },
+   {
+    "n": "Goldfinger",
+    "sijalle": 60,
+    "a": [
+     "kultasormi"
+    ]
+   },
+   {
+    "n": "It's Raining Men",
+    "sijalle": 50
+   },
+   {
+    "n": "APT.",
+    "sijalle": 35,
+    "a": [
+     "apt",
+     "apateu"
+    ]
+   }
+  ],
+  "perinne-ulk-mies": [
+   {
+    "n": "Ice Ice Baby",
+    "sijalle": 50
+   },
+   {
+    "n": "U Can't Touch This",
+    "sijalle": 50,
+    "a": [
+     "cant touch this",
+     "you cant touch this",
+     "hammer time"
+    ]
+   }
+  ],
+  "perinne-biisit-ulk": [
+   {
+    "n": "Pass This On",
+    "sijalle": 2500,
+    "t": [
+     "ruotsi"
+    ]
+   },
+   {
+    "n": "Ooa hela natten",
+    "sijalle": 3500,
+    "a": [
+     "oa hela natten"
+    ],
+    "t": [
+     "ruotsi"
+    ]
+   },
+   {
+    "n": "7 Seconds",
+    "sijalle": 1500,
+    "a": [
+     "seven seconds"
+    ],
+    "t": [
+     "ruotsi"
+    ]
+   }
+  ],
+  "perinne-fi-nainen": [
+   {
+    "n": "Tom Tom Tom",
+    "sijalle": 40,
+    "a": [
+     "tom tom"
+    ]
+   }
+  ],
+  "kisat-vainelamaa-biisi": [
+   {
+    "n": "Ohita intro",
+    "sijalle": 150
+   },
+   {
+    "n": "Mä en tiedä mitään",
+    "sijalle": 200
+   },
+   {
+    "n": "Kai surra saan",
+    "sijalle": 250
+   },
+   {
+    "n": "Oota mua",
+    "sijalle": 60
+   },
+   {
+    "n": "Kuinka kangas kudotaan",
+    "sijalle": 300
+   }
+  ],
+  "ulkom-saksa-biisi": [
+   {
+    "n": "Das Boot",
+    "sijalle": 35,
+    "a": [
+     "u96"
+    ]
+   },
+   {
+    "n": "Captain Jack",
+    "sijalle": 30
+   },
+   {
+    "n": "Toca's Miracle",
+    "sijalle": 45,
+    "a": [
+     "tocas miracle",
+     "i need a miracle"
+    ]
+   },
+   {
+    "n": "Love Is a Shield",
+    "sijalle": 120
+   },
+   {
+    "n": "Get-A-Way",
+    "sijalle": 110,
+    "a": [
+     "get away"
+    ]
+   },
+   {
+    "n": "Baller",
+    "sijalle": 110
+   }
+  ],
+  "ulkom-italia-biisi": [
+   {
+    "n": "The Summer Is Magic",
+    "sijalle": 70
+   },
+   {
+    "n": "Dreamer",
+    "sijalle": 90
+   },
+   {
+    "n": "La notte vola",
+    "sijalle": 110
+   },
+   {
+    "n": "Così celeste",
+    "sijalle": 90
+   },
+   {
+    "n": "Supereroi",
+    "sijalle": 120
+   },
+   {
+    "n": "Sempre sempre",
+    "sijalle": 80
+   },
+   {
+    "n": "La dolce vita",
+    "sijalle": 50
+   }
+  ],
+  "ulkom-australia-biisi": [
+   {
+    "n": "A Pub with No Beer",
+    "sijalle": 90,
+    "a": [
+     "pub with no beer"
+    ]
+   },
+   {
+    "n": "Howzat",
+    "sijalle": 100
+   },
+   {
+    "n": "Innerbloom",
+    "sijalle": 110
+   },
+   {
+    "n": "Black Fingernails, Red Wine",
+    "sijalle": 130
+   },
+   {
+    "n": "I Am Australian",
+    "sijalle": 120,
+    "a": [
+     "we are australian"
+    ]
+   }
+  ],
+  "uudet-kieli-ruotsi": [
+   {
+    "n": "Tusen bitar",
+    "sijalle": 70
+   },
+   {
+    "n": "Flicka från Backafall",
+    "sijalle": 110
+   },
+   {
+    "n": "Trollhammaren",
+    "sijalle": 80
+   },
+   {
+    "n": "Var bor du lilla råtta",
+    "sijalle": 100
+   },
+   {
+    "n": "Din tid kommer",
+    "sijalle": 120
+   },
+   {
+    "n": "Ålänningens sång",
+    "sijalle": 100,
+    "a": [
+     "ålandsvisan",
+     "ålandssången"
+    ]
+   }
+  ],
+  "uudet-kieli-saksa": [
+   {
+    "n": "Schatzi schenk mir ein Foto",
+    "sijalle": 90
+   },
+   {
+    "n": "Blau blüht der Enzian",
+    "sijalle": 90,
+    "a": [
+     "blau blau blau"
+    ]
+   },
+   {
+    "n": "Holzmichl",
+    "sijalle": 100,
+    "a": [
+     "lebt denn dr alte holzmichl",
+     "lebt der alte holzmichl noch"
+    ]
+   }
+  ]
+ },
+ "alias": {
+  "alb-queen": {
+   "Queen": [
+    "queen 1",
+    "queen i",
+    "queen yksi",
+    "ensimmäinen albumi"
+   ]
+  },
+  "alb-madonna": {
+   "CONFESSIONS II": [
+    "confessions 2",
+    "confessions on a dance floor 2",
+    "confessions on a dance floor ii"
+   ]
+  },
+  "alb-metallica": {
+   "72 Seasons": [
+    "72",
+    "seventy two seasons"
+   ]
+  },
+  "bm-michael-jackson": {
+   "Will You Be There": [
+    "free willy",
+    "free willy biisi",
+    "vapauttakaa willy"
+   ]
+  },
+  "bm-lady-gaga": {
+   "Shallow": [
+    "a star is born",
+    "tähti on syntynyt"
+   ],
+   "Bloody Mary": [
+    "wednesday",
+    "wednesday biisi",
+    "wednesday tanssi"
+   ],
+   "Bad Romance": [
+    "ra ra",
+    "rah rah",
+    "ra ra ah ah ah",
+    "rah rah ah ah ah"
+   ]
+  },
+  "bm-whitney-houston": {
+   "I Will Always Love You": [
+    "bodyguard",
+    "bodyguard biisi",
+    "henkivartija"
+   ]
+  },
+  "bm-britney-spears": {
+   "I'm A Slave 4 U": [
+    "slave 4 u",
+    "slave for u"
+   ],
+   "3": [
+    "three"
+   ]
+  },
+  "bm-adele": {
+   "Skyfall": [
+    "bond biisi",
+    "bond",
+    "james bond"
+   ]
+  },
+  "bm-billie-eilish": {
+   "What Was I Made For?": [
+    "barbie",
+    "barbie biisi"
+   ],
+   "No Time To Die": [
+    "bond",
+    "bond biisi",
+    "james bond"
+   ],
+   "bad guy": [
+    "duh"
+   ]
+  },
+  "bm-celine-dion": {
+   "My Heart Will Go On": [
+    "titanic biisi",
+    "titanicin biisi",
+    "titanic laulu",
+    "titanicin tunnari"
+   ]
+  },
+  "bm-elton-john": {
+   "Can You Feel the Love Tonight": [
+    "leijonakuningas",
+    "leijonakuninkaan biisi",
+    "lion king"
+   ],
+   "Candle In the Wind": [
+    "goodbye englands rose",
+    "goodbye england's rose",
+    "diana biisi"
+   ]
+  },
+  "bm-backstreet-boys": {
+   "I Want It That Way": [
+    "tell me why"
+   ]
+  },
+  "bm-katy-perry": {
+   "Last Friday Night (T.G.I.F.)": [
+    "t g i f",
+    "tgif"
+   ]
+  },
+  "bm-ac-dc": {
+   "T.N.T.": [
+    "oi oi oi"
+   ]
+  },
+  "bm-rammstein": {
+   "Amerika": [
+    "amerika is wonderful",
+    "were all living in amerika",
+    "living in amerika",
+    "were all living in america",
+    "america"
+   ]
+  },
+  "bm-shakira": {
+   "Shakira: Bzrp Music Sessions, Vol. 53": [
+    "bzrp",
+    "bizarrap",
+    "session 53",
+    "bzrp music sessions 53",
+    "bzrp music sessions vol 53",
+    "pique biisi"
+   ]
+  },
+  "hitit-biisit": {
+   "Kuuma kesä": [
+    "pitkä kuuma kesä"
+   ],
+   "Boombastic": [
+    "mr boombastic",
+    "mister boombastic"
+   ],
+   "We Like to Party! (The Vengabus)": [
+    "vengabus",
+    "the vengabus is coming",
+    "the venga bus is coming"
+   ],
+   "Down Under": [
+    "land down under",
+    "men at work down under"
+   ],
+   "Kun Kuuntelen Tomppaa": [
+    "kuuntelen tomppaa",
+    "tomppaa"
+   ],
+   "APT.": [
+    "apateu",
+    "apt apt"
+   ]
+  },
+  "teema-eurodance-biisi": {
+   "We Like to Party": [
+    "vengabus",
+    "the vengabus is coming",
+    "the venga bus is coming"
+   ],
+   "Blue": [
+    "blue da ba dee",
+    "im blue",
+    "da ba dee",
+    "daba dee daba daa"
+   ],
+   "No Limit": [
+    "no no limit",
+    "no no no no no no there's no limit"
+   ]
+  },
+  "laulut-lasten": {
+   "Oravan pesä": [
+    "kas kuusen latvassa",
+    "kas kuusen latvassa oksien alla",
+    "kuusen latvassa"
+   ]
+  },
+  "tilanne-tuutulaulu": {
+   "Oravan pesä": [
+    "kas kuusen latvassa",
+    "kas kuusen latvassa oksien alla",
+    "kuusen latvassa"
+   ],
+   "Nukkumatti": [
+    "nukkumatin laulu",
+    "nukkumatti tulee"
+   ],
+   "Brahmsin kehtolaulu": [
+    "guten abend gut nacht",
+    "guten abend gute nacht",
+    "brahmsin tuutulaulu",
+    "tuutulaulu brahms"
+   ]
+  },
+  "tilanne-marssi": {
+   "Häämarssi": [
+    "mendelssohnin häämarssi",
+    "mendelssohn",
+    "häämarssi mendelssohn"
+   ],
+   "Colonel Bogey": [
+    "river kwai",
+    "bridge on the river kwai",
+    "kwaijoen silta",
+    "kwai"
+   ]
+  },
+  "laulut-isanmaa": {
+   "Suomen laulu": [
+    "suomis sång",
+    "suomis sang"
+   ]
+  },
+  "teema-valssi": {
+   "Emma": [
+    "oi muistatkos emma",
+    "oi muistatko emma",
+    "muistatkos emma"
+   ],
+   "Jazz-sarjan valssi nro 2": [
+    "shostakovich",
+    "shostakovitsin valssi",
+    "valssi 2",
+    "šostakovitšin valssi",
+    "shostakovich valssi"
+   ]
+  },
+  "teema-virsi": {
+   "Kumbaya": [
+    "kum ba yah",
+    "kumbajaa",
+    "kum bah yah"
+   ]
+  },
+  "laulut-kansan": {
+   "Emma": [
+    "oi muistatkos emma",
+    "oi muistatko emma"
+   ]
+  },
+  "laulut-elo-bond": {
+   "Writing's on the Wall": [
+    "spectre",
+    "spectren tunnari"
+   ],
+   "For Your Eyes Only": [
+    "vain sinun silmillesi",
+    "erittäin salainen"
+   ],
+   "Skyfall": [
+    "adele",
+    "adele skyfall",
+    "adelen skyfall"
+   ],
+   "Under the Mango Tree": [
+    "underneath the mango tree"
+   ],
+   "GoldenEye": [
+    "tina turner goldeneye",
+    "tina turner"
+   ],
+   "Live and Let Die": [
+    "paul mccartney",
+    "elä ja anna toisten kuolla"
+   ]
+  },
+  "laulut-elo-musikaali": {
+   "If I Were a Rich Man": [
+    "rikas mies jos oisin",
+    "rikas mies jos olisin",
+    "jos rikas oisin",
+    "viulunsoittaja katolla"
+   ],
+   "Aquarius": [
+    "age of aquarius",
+    "the age of aquarius",
+    "vesimiehen aika"
+   ],
+   "Superstar": [
+    "jesus christ superstar",
+    "jeesus kristus superstar"
+   ],
+   "The Phantom of the Opera": [
+    "oopperan kummitus",
+    "oopperan kummituksen tunnari"
+   ]
+  },
+  "laulut-elo-disney": {
+   "Do You Want to Build a Snowman?": [
+    "tahdotko lumiukon tehdä",
+    "haluatko lumiukon tehdä",
+    "tehdäänkö lumiukko anna"
+   ]
+  },
+  "klassinen-oopperat": {
+   "La bohème": [
+    "boheemielämää",
+    "boheemi elämää"
+   ]
+  },
+  "euroviisut-kappaleet": {
+   "Ooh Aah... Just a Little Bit": [
+    "just a little bit"
+   ],
+   "Baila el Chiki Chiki": [
+    "chiki chiki",
+    "chikichiki",
+    "chiki chiki"
+   ],
+   "Run Away": [
+    "epic sax guy",
+    "epic sax"
+   ],
+   "My Słowianie – We Are Slavic": [
+    "we are slavic"
+   ],
+   "I Can't Go On": [
+    "cant go on"
+   ],
+   "Ding-a-dong": [
+    "ding ding dong",
+    "ding dinge dong",
+    "ding dong song"
+   ],
+   "Rim Tim Tagi Dim": [
+    "baby lasagna",
+    "rimtim tagidim"
+   ]
+  },
+  "perinne-iskelma": {
+   "Muistan sua Elaine": [
+    "elaine",
+    "elaine elaine"
+   ]
+  },
+  "kisat-vainelamaa-biisi": {
+   "Lindholmin Ollie": [
+    "frontside ollie"
+   ],
+   "Menoo": [
+    "get on"
+   ]
+  },
+  "ulkom-italia-biisi": {
+   "Un'estate italiana": [
+    "notti magiche"
+   ],
+   "L'italiano": [
+    "sono un italiano",
+    "sono italiano"
+   ]
+  },
+  "ulkom-australia-biisi": {
+   "Down Under": [
+    "land down under"
+   ]
+  },
+  "ulkom-ranska-biisi": {
+   "La Marseillaise": [
+    "marseljeesi",
+    "ranskan kansallislaulu"
+   ]
+  },
+  "ulkom-norja-biisi": {
+   "In the Hall of the Mountain King": [
+    "peer gynt",
+    "vuorenkuninkaan salissa"
+   ]
+  },
+  "uudet-kieli-ruotsi": {
+   "Diggi-loo diggi-ley": [
+    "diggiloo",
+    "diggilo"
+   ],
+   "Änglamark": [
+    "kalla den änglamarken",
+    "änglamarken",
+    "den änglamarken"
+   ],
+   "Bara bada bastu": [
+    "bastu",
+    "bada bastu"
+   ]
+  }
+ }
+}

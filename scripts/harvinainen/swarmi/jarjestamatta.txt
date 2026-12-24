@@ -1,0 +1,215 @@
+biisit-anssi-kela | Nimeä Anssi Kelan biisi
+rock-tyyli | Nimeä musiikkityyli, jonka nimessä on sana rock
+metal-tyyli | Nimeä musiikkityyli, jonka nimessä on sana metal
+pop-tyyli | Nimeä musiikkityyli, jonka nimessä on sana pop
+ulkomainen-saveltaja | Nimeä ulkomainen säveltäjä
+alb-queen | Nimeä Queenin studioalbumi
+alb-madonna | Nimeä Madonnan studioalbumi
+alb-nightwish | Nimeä Nightwishin studioalbumi
+alb-metallica | Nimeä Metallican studioalbumi
+alb-him | Nimeä HIMin studioalbumi
+alb-cheek | Nimeä Cheekin studioalbumi
+arki-radiokanava | Nimeä suomalainen radiokanava
+arki-soitinmerkki | Nimeä soitinvalmistaja tai soitinmerkki
+arki-musiikkielokuva | Nimeä musiikkielokuva tai musiikista kertova elokuva
+arki-musikaalielokuva | Nimeä musikaalielokuva
+arki-artistielokuva | Nimeä artistista tai yhtyeestä kertova elokuva
+arki-tanssielokuva | Nimeä tanssielokuva
+arki-musiikkiohjelma | Nimeä television musiikkiohjelma tai laulukilpailu
+arki-musiikkipeli | Nimeä musiikkiaiheinen videopeli
+arki-musiikkisovellus | Nimeä musiikkisovellus tai suoratoistopalvelu
+artnimi-paikka | Nimeä artisti tai yhtye, jonka nimessä on paikannimi
+artnimi-suku | Nimeä artisti tai yhtye, jonka nimessä on sukulaisuussana
+artnimi-the | Nimeä yhtye, jonka nimi alkaa sanalla The
+artnimi-yksinimi | Nimeä artisti, joka tunnetaan yhdellä nimellä
+artnimi-lyhyt | Nimeä artisti tai yhtye, jonka nimessä on enintään neljä kirjainta
+artnimi-etu-david | Nimeä artisti, jonka etunimi on David
+artnimi-etu-john | Nimeä artisti, jonka etunimi on John
+bm-shakira | Nimeä Shakiran biisi
+bm-lady-gaga | Nimeä Lady Gagan biisi
+bm-metallica | Nimeä Metallican biisi
+bm-celine-dion | Nimeä Céline Dionin biisi
+bm-the-rolling-stones | Nimeä The Rolling Stonesin biisi
+bm-whitney-houston | Nimeä Whitney Houstonin biisi
+bm-britney-spears | Nimeä Britney Spearsin biisi
+bm-katy-perry | Nimeä Katy Perryn biisi
+bm-billie-eilish | Nimeä Billie Eilishin biisi
+bm-elton-john | Nimeä Elton Johnin biisi
+bm-red-hot-chili-peppers | Nimeä Red Hot Chili Peppersin biisi
+bm-coldplay | Nimeä Coldplayn biisi
+bm-ac-dc | Nimeä AC/DC:n biisi
+bm-ed-sheeran | Nimeä Ed Sheeranin biisi
+bm-guns-n-roses | Nimeä Guns N' Rosesin biisi
+bm-rammstein | Nimeä Rammsteinin biisi
+bm-avicii | Nimeä Aviciin biisi
+bm-bon-jovi | Nimeä Bon Jovin biisi
+bm-spice-girls | Nimeä Spice Girlsin biisi
+bm-backstreet-boys | Nimeä Backstreet Boysin biisi
+biisit-elastinen | Nimeä Elastisen biisi
+biisit-teflon-brothers | Nimeä Teflon Brothersin biisi
+biisit-arttu-wiskari | Nimeä Arttu Wiskarin biisi
+biisit-erika-vikman | Nimeä Erika Vikmanin biisi
+biisit-vesala | Nimeä Vesalan biisi
+biisit-happoradio | Nimeä Happoradion biisi
+biisit-erin | Nimeä Erinin biisi
+biisit-portion-boys | Nimeä Portion Boysin biisi
+biisit-kikka | Nimeä Kikan biisi
+biisit-frobelin-palikat | Nimeä Fröbelin Palikoiden biisi
+biisit-bess | Nimeä Bessin biisi
+biisit-kasmir | Nimeä Kasmirin biisi
+biisit-jope-ruonansuu | Nimeä Jope Ruonansuun biisi
+laulut-elo-disney | Nimeä laulu Disney- tai Pixar-elokuvasta
+laulut-elo-bond | Nimeä James Bond -elokuvassa kuultu laulu
+laulut-elo-biisi | Nimeä biisi, joka on tuttu elokuvasta
+euroviisut-voittaja | Nimeä artisti, joka on voittanut Euroviisut
+euroviisut-voittajakappale | Nimeä euroviisujen voittajakappale
+euroviisut-maa | Nimeä maa, joka on osallistunut Euroviisuihin
+euroviisut-kappale | Nimeä euroviisukappale
+euroviisut-esittaja | Nimeä euroviisuesiintyjä
+euroviisut-top3-kappale | Nimeä kappale, joka sijoittui Euroviisuissa kolmen parhaan joukkoon
+euroviisut-top3-esittaja | Nimeä artisti, joka on ollut Euroviisuissa kolmen parhaan joukossa
+euroviisut-kappale-1980 | Nimeä 1980-luvun euroviisukappale
+euroviisut-kappale-1990 | Nimeä 1990-luvun euroviisukappale
+euroviisut-kappale-2000 | Nimeä 2000-luvun euroviisukappale
+euroviisut-kappale-2010 | Nimeä 2010-luvun euroviisukappale
+euroviisut-kappale-2020 | Nimeä 2020-luvun euroviisukappale
+euroviisut-esittaja-1980 | Nimeä 1980-luvulla Euroviisuissa esiintynyt artisti
+euroviisut-esittaja-1990 | Nimeä 1990-luvulla Euroviisuissa esiintynyt artisti
+euroviisut-esittaja-2000 | Nimeä 2000-luvulla Euroviisuissa esiintynyt artisti
+euroviisut-esittaja-2010 | Nimeä 2010-luvulla Euroviisuissa esiintynyt artisti
+euroviisut-esittaja-2020 | Nimeä 2020-luvulla Euroviisuissa esiintynyt artisti
+euroviisut-kieli-fi | Nimeä suomenkielinen euroviisukappale
+euroviisut-kieli-sv | Nimeä ruotsinkielinen euroviisukappale
+euroviisut-edustaja-sweden | Nimeä Ruotsin euroviisuedustaja
+euroviisut-kappale-sweden | Nimeä Ruotsin euroviisukappale
+ihmiset-kuollut-muusikko | Nimeä edesmennyt laulaja tai muusikko
+ihmiset-kuollut-suomalainen | Nimeä edesmennyt suomalainen laulaja tai muusikko
+ihmiset-kuollut-2010 | Nimeä 2010-luvulla kuollut muusikko
+ihmiset-kuollut-2020 | Nimeä 2020-luvulla kuollut muusikko
+ihmiset-yli70 | Nimeä yli 70-vuotias elossa oleva artisti
+ihmiset-yli70-suomi | Nimeä yli 70-vuotias elossa oleva suomalainen artisti
+ihmiset-alle30 | Nimeä alle 30-vuotias artisti
+ihmiset-alle30-suomi | Nimeä alle 30-vuotias suomalainen artisti
+ihmiset-yhtyeessa-suomi | Nimeä suomalainen muusikko, joka soittaa tai on soittanut yhtyeessä
+kisat-keikkapaikka-suomi | Nimeä suomalainen keikkapaikka, konserttisali tai areena
+kisat-vainelamaa-biisi | Nimeä biisi, joka on kuultu Vain elämää -ohjelmassa
+kisat-musiikkilehti | Nimeä musiikkilehti
+kisat-musiikkipalkinto | Nimeä musiikkipalkinto tai musiikkialan tunnustus
+kisat-ammatti | Nimeä musiikkialan ammatti tai tehtävä
+kisat-musiikkitermi | Nimeä musiikkiin liittyvä termi
+klassinen-elokuvasaveltaja | Nimeä elokuvasäveltäjä
+klassinen-oscar-laulu | Nimeä Oscar-palkittu elokuvalaulu
+klassinen-ooppera | Nimeä ooppera
+lajit-musiikkityyli | Nimeä musiikkityyli
+lajit-tanssi | Nimeä tanssi
+laulut-joululaulu | Nimeä joululaulu
+laulut-suomalainen-joululaulu | Nimeä suomenkielinen joululaulu
+laulut-ulkomainen-joulubiisi | Nimeä ulkomainen joulubiisi
+laulut-lastenlaulu | Nimeä lastenlaulu
+laulut-kansanlaulu | Nimeä suomalainen kansanlaulu
+laulut-isanmaallinen | Nimeä isänmaallinen laulu
+levyt-1980 | Nimeä 1980-luvun albumi
+levyt-1990 | Nimeä 1990-luvun albumi
+levyt-2000 | Nimeä 2000-luvun albumi
+levyt-2010 | Nimeä 2010-luvun albumi
+levyt-suomi-1990 | Nimeä suomalainen 1990-luvun albumi
+levyt-suomi-2000 | Nimeä suomalainen 2000-luvun albumi
+levyt-suomi-2010 | Nimeä suomalainen 2010-luvun albumi
+levyt-metalli | Nimeä metallialbumi
+levyt-yksisana | Nimeä albumi, jonka nimi on yksi sana
+levyt-numero | Nimeä albumi, jonka nimessä on numero
+levyt-kokoelma | Nimeä kokoelmalevy
+levyt-soundtrack | Nimeä elokuvan soundtrack-levy
+maat-irlantilainen-artisti | Nimeä irlantilainen artisti tai yhtye
+maat-saksalainen-yhtye | Nimeä saksalainen yhtye
+paikat-biisi-kaupunki | Nimeä kaupunki, joka mainitaan jonkin biisin nimessä
+paikat-biisi-suomipaikka | Nimeä suomalainen paikkakunta, joka on jonkin biisin nimessä
+paikat-biisi-maa | Nimeä maa, joka mainitaan jonkin biisin nimessä
+paikat-automerkki | Nimeä automerkki, joka on jonkin biisin nimessä
+paikat-keho | Nimeä kehonosa, joka on jonkin biisin nimessä
+paikat-festaripaikka | Nimeä suomalainen paikkakunta, jossa järjestetään musiikkifestivaali
+paikat-viisukaupunki | Nimeä kaupunki, jossa on järjestetty Euroviisut
+paikat-viisufinaali | Nimeä maa, joka on ollut Euroviisujen finaalissa 2020-luvulla
+paikat-viisukieli | Nimeä kieli, jolla on laulettu Euroviisuissa
+paikat-hittikieli | Nimeä kieli, jolla on tehty hittibiisi
+paikat-artistimaa | Nimeä maa, josta tulee tunnettu artisti tai yhtye
+perinne-tango | Nimeä suomalainen tango
+perinne-tangokuninkaalliset | Nimeä tangokuningas tai tangokuningatar
+r8-sana-musiikkiluokka | Nimeä asia, jonka näet koulun musiikkiluokassa
+r8-sana-tanssitunti | Nimeä asia, jonka näet tanssitunnilla
+r8-sana-stadion | Nimeä ääni, jonka kuulee stadionilla tai jäähallissa pelin aikana
+r8-sana-musiikkinappi | Nimeä painike, nappula tai säädin, joka on musiikkilaitteessa
+r8-hahmo | Nimeä elokuvan, piirretyn tai lastenohjelman hahmo, joka laulaa
+r8-lastenohjelma | Nimeä lastenohjelma tai piirretty, jolla on tunnuslaulu tai tunnusmusiikki
+r8-animaatio | Nimeä animaatioelokuva, jossa lauletaan tai soi tunnettu laulu
+r8-sana-kulkuneuvo | Nimeä kulkuneuvo tai automerkki, joka on jonkin biisin nimessä
+r8-sana-vaate | Nimeä vaate tai asuste, joka on jonkin biisin nimessä
+r8-sana-kasvi | Nimeä kukka, puu, marja tai muu kasvi, joka on jonkin biisin nimessä
+r8-lastenlaulu-elain | Nimeä lastenlaulu, jonka nimessä on eläin
+r8-joululaulu-joulu | Nimeä laulu, jonka nimessä on joulu, joulupukki tai jokin muu joulu-alkuinen sana
+r8-kotipaikka-suomi | Nimeä suomalainen paikkakunta, josta tulee joku artisti tai yhtye
+r8-yli70-naislaulaja | Nimeä elossa oleva yli 70-vuotias naislaulaja (suomalainen tai ulkomainen)
+r8-yli70-ulkomainen-mies | Nimeä yli 70-vuotias elossa oleva ulkomainen miesartisti
+s8-sana-keikkajuliste | Nimeä asia, joka lukee tai näkyy keikkajulisteessa
+s8-sana-dj | Nimeä tavara, jota DJ tarvitsee tai käyttää keikalla
+s8-sana-kuulosuojaimet | Nimeä ammatti tai työ, jossa tarvitaan kuulosuojaimia
+sanat-levykauppa | Nimeä asia, jonka löydät levykaupasta
+sanat-joululaulun-aihe | Nimeä asia, josta joululauluissa lauletaan
+sanat-kitaranosa | Nimeä kitaran osa tai asia, joka on kitarassa
+sanat-rumpusetti | Nimeä rumpusetin osa tai rumpalin varuste
+sanat-lava-ihminen | Nimeä ammatti tai tehtävä, jota tarvitaan keikalla
+sanat-festarijuoma | Nimeä juoma, jota juodaan festareilla
+suomi-yhtye-helsinki | Nimeä helsinkiläinen yhtye
+suomi-ykkossingle-suomalainen | Nimeä suomalainen artisti, joka on noussut singlelistan ykköseksi
+suomi-ykkossingle-ulkomainen | Nimeä ulkomainen artisti, joka on ollut Suomen singlelistan ykkönen
+tapahtumat-grammy-voittaja | Nimeä Grammy-palkittu artisti tai yhtye
+tapahtumat-grammy-yhtye | Nimeä Grammy-palkittu yhtye
+tapahtumat-grammy-nainen | Nimeä Grammy-palkittu naisartisti
+tapahtumat-grammy-mies | Nimeä Grammy-palkittu miesartisti
+tapahtumat-festari-suomi | Nimeä suomalainen musiikkifestivaali
+tapahtumat-festari-ulko | Nimeä ulkomainen musiikkifestivaali
+tapahtumat-idols | Nimeä Suomen Idolsin finalisti
+teema-virsi | Nimeä virsi tai hengellinen laulu
+teema-juomalaulu | Nimeä juomalaulu tai biisi ryyppäämisestä
+teema-eurodance-biisi | Nimeä eurodance-biisi
+tilanne-tuutulaulu | Nimeä tuutulaulu tai unilaulu
+tilanne-marssi | Nimeä marssi tai sotilaslaulu
+tutut-scooter | Nimeä Scooterin biisi
+tutut-aqua | Nimeä Aquan biisi
+tutut-bomfunk-mc-s | Nimeä Bomfunk MC'sin biisi
+ulkom-saksa-biisi | Nimeä saksalaisen artistin tai yhtyeen biisi
+ulkom-irlanti-biisi | Nimeä irlantilaisen artistin tai yhtyeen biisi
+ulkom-ranska-biisi | Nimeä ranskalaisen artistin tai yhtyeen biisi
+ulkom-italia-biisi | Nimeä italialaisen artistin tai yhtyeen biisi
+ulkom-rockbiisi | Nimeä ulkomainen rockbiisi
+ulkom-reggaebiisi | Nimeä ulkomainen reggaebiisi
+ulkom-kantribiisi | Nimeä ulkomainen kantribiisi
+ulkom-punkbiisi | Nimeä ulkomainen punkbiisi
+ulkom-hardrockbiisi | Nimeä ulkomainen hard rock -biisi
+ulkom-soulbiisi | Nimeä ulkomainen soul- tai R&B-biisi
+ulkom-espanjankielinen | Nimeä espanjankielinen biisi
+ulkom-grammybiisi | Nimeä Grammy-palkittu biisi
+ulkom-superbowl | Nimeä Super Bowlin väliaikashow'ssa esiintynyt artisti tai yhtye
+ulkom-rockhall | Nimeä Rock and Roll Hall of Famen jäsen
+ulkom-kuollut-mieslaulaja | Nimeä edesmennyt ulkomainen mieslaulaja
+uudet-artisti-1980 | Nimeä ulkomainen 1980-luvun artisti tai yhtye
+uudet-artisti-1990 | Nimeä ulkomainen 1990-luvun artisti tai yhtye
+uudet-artisti-2000 | Nimeä ulkomainen 2000-luvun artisti tai yhtye
+uudet-artisti-2010 | Nimeä ulkomainen 2010-luvun artisti tai yhtye
+uudet-artisti-lyhenne | Nimeä artisti tai yhtye, jonka nimi on lyhenne
+uudet-laulaja-piano | Nimeä laulaja, joka soittaa myös pianoa
+uudet-biisi-saksa | Nimeä biisi, jota lauletaan saksaksi
+uudet-biisi-ruotsi | Nimeä biisi, jota lauletaan ruotsiksi
+yhtye-naislaulaja-ulk | Nimeä ulkomaisessa yhtyeessä laulanut nainen
+yhtye-hevilaulaja | Nimeä hevibändin laulaja
+yhtye-nimi-suomi | Nimeä suomalainen yhtye, jolla on suomenkielinen nimi
+yhtye-nimi-englanti | Nimeä suomalainen yhtye, jolla on englanninkielinen nimi
+yhtye-yksisana | Nimeä yhtye, jonka nimi on yksi sana
+yhtye-yksisana-suomi | Nimeä suomalainen yhtye, jonka nimi on yksi sana
+yhtye-trio | Nimeä kolmihenkinen yhtye
+yhtye-lopettanut-suomi | Nimeä suomalainen yhtye, joka on lopettanut
+yhtye-suomi-1970 | Nimeä suomalainen yhtye, joka on perustettu 1970-luvulla
+yhtye-suomi-1980 | Nimeä suomalainen yhtye, joka on perustettu 1980-luvulla
+yhtye-suomi-1990 | Nimeä suomalainen yhtye, joka on perustettu 1990-luvulla
+yhtye-suomi-2000 | Nimeä suomalainen yhtye, joka on perustettu 2000-luvulla
+yhtye-suomi-2010 | Nimeä suomalainen yhtye, joka on perustettu 2010-luvulla

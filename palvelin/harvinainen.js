@@ -389,6 +389,8 @@ export function arvaus(rivit, teksti, e = {}, { taivuta = false, nimi = false, j
     // sanasta, muuten "kissa" olisi kissankello.
     if (alkuKay && alku <= (t.length <= 8 ? 0 : raja) && (!taivuta || t.length * 2 >= b.length)) d = Math.min(d, alku + 0.3);
     if (d === Infinity && !taivuta && !nimi && b.length >= 8 && t.startsWith(b + " ")) d = 1;
+    // Artistin nimi edessä: "abba dancing queen". Pisin osuma on uskottavin.
+    if (d === Infinity && !taivuta && !nimi && b.length >= (b.includes(" ") ? 5 : 6) && t.endsWith(" " + b)) d = 1.5 - b.length / t.length;
     if (d === Infinity) continue;
     const arvo = r[3] / 10 ** d;
     if (arvo > parasArvo && taytyy({ nimi: r[2], tagit: r[4] }, e)) { paras = r; parasArvo = arvo; }

@@ -66,6 +66,8 @@ def main():
                 continue
             if arvo and arvo > suosio[oikea]:
                 ulos["suosio"].setdefault(lista, {})[oikea] = arvo
+            if sija and lista == "kisat-vainelamaa-biisi":   # s2:n raakaluvut: 1000000, 999900, ...
+                ulos["suosio"].setdefault(lista, {})[oikea] = 1000050 - 100 * int(sija) - n
             uudet = [a for a in alias if nimet.get(norm(a)) != oikea]
             varattu = [a for a in uudet if norm(a) in nimet]
             if varattu: print(f"{lista}: {varattu} on jo toinen: {[nimet[norm(a)] for a in varattu]}")

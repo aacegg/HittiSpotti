@@ -26,7 +26,7 @@ t3:sta jäivät käymättä suomart-, artnimi- ja tyylien artistit (käyttöraja
 Jokaisen kierroksen jälkeen: tee_peli.py, testit, swarmi/vertaa.mjs, commit, push ja palvelimen julkaisu
 TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.
 
-## Koepelin poistoehdotukset (kysy käyttäjältä, ei poistettu)
+## Koepelin poistoehdotukset (käyttäjä hyväksyi 24.12., poistettu; kisat-masked-hahmo jätettiin)
 - Kotiseutu: suomart-kuopio, suomart-lahtelainen, suomart-jyvaskyla, suomart-savo, suomi-koti-oulu, suomi-koti-turku
 - Yhtyeen perustamisvuosikymmen: maat-brittiyhtye-1960..1990, maat-yhdysvaltalainen-yhtye-1960..1990
 - Kirjaimet ja nimet: suomi-alku-u, suomi-alku-y, artnimi-samat-alkukirjaimet, uudet-etunimi-antti, uudet-etunimi-jari-jani, uudet-etunimi-anna-anne, uudet-artisti-titteli

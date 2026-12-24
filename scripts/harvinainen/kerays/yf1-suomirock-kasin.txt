@@ -1,0 +1,11 @@
+# Listalla jo olleet ulkomaisten samannimisten artistien biisit (Negative Serbiasta ja Indonesiasta ym.)
+vieras: Ja bih te sanjala; Vesela (I to je moj svet); Oblaci; Svet tuge; Ti me ne volis; Vreme je; Laz; Uspavanka; Abrakaduda (Barakuda); Pancir za srce; Racuni Musik Negri; Jatuh Hati; Bunuh; Daj mi ritam; Zbunjena; Još čekam ljubav; Ti si laž; Čarobni napitak; Šta kažeš sad
+vieras: Suflet și trup; Viața omului; România Mare; Nopți și zile; România mea; Toată România; Em Đã Hứa Sẽ Không Khóc Nữa 2; Mais Uma Chance; Não Precisa Prometer; Os Que Não Provaram a Morte; Não Aperta Avança; Só Hoje Não Vai Dar; MÃE LUIZA; Flôr Incendiária; REFLEJOS EN TUS SUEÑOS; Ve Haaniyaan
+pois: Fanaa Karr de; Danny (13) & The Renegades (3)– Salattu suru; Sua kutsun Maarit (2. sija Suomen Euroviisukarsinnoissa 1967
+nimi: Haureuden valtatiel => Haureuden valtatie; Becauce I Still Want You => Because I Still Want You; Hulluijen kuningas => Hullujen kuningas; Final Cuntdown => Final Cuntdown
+# tunnetut puuttuneet: sija koko suomalaislistalla
+sija: While We Sleep @5000; Neon Noir @5000; Echolocate Your Love @6000; Temple of Love @7000; Hyvä ja rauhallinen olla @4500; Viipuri pop @5500; Jytämimmi @7000; Oodi kahville @6000; Avautuu @6500; Kullankaivaja @6500; Lasi samppanjaa @8000; Suomen naiset @7000; Tallinnan-lautta @6000; Haavoittunut enkeli @7000; Eilisen jälkeen @5000; Lintumies @6000; Pitkätukkainen punaniska @6000; En koskaan mene sänkyyn ruman naisen kanssa @5500; Battle Metal @4000; Stand Up and Fight @5000; Sahti Waari @7000; Winter Madness @6000; Sons of Winter and Stars @6500; Beyond the Dark Sun @7000; Totuus löytyy kaurapuurosta @5000; Ajatuksen loppu @6000; Anarko Marko @6500; Väliaikainen @300; Sadelaulu @7000; Sheila @9000; I Feel Love @8000; Köyhän pikajuna @7500; Mä haluan elää @9000; Laitakaupungin laulu @8000; Shine On Me @5500; Kovat kundit @7000; Olen työtön @5000; Mua valvotaan @8000; Heart Like a Grave @7000; Boom Boom Boom @7000; Miks menit pois @8000; Koulu palaa @8000
+# instrumentaaliyhtyeet pois
+artisti: Alamaailman Vasarat; Laika & The Cosmonauts; Lauri Porra; Aavikko; Circle
+sija: Totuus palaa @4500; Mikä on sun taivas @9000; Mun tie @9000; Kauan kuljen @8000
+nimi: Haavoittunut Enkeli => Haavoittunut enkeli; Eilnen on mennyt => Eilinen on mennyt; Petroolienkel => Petroolienkeli; Peter gunn => Peter Gunn

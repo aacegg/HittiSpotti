@@ -834,6 +834,12 @@ for q in K:
         q["k"] = q["k"].replace("räppäri", "räppäri tai rap-yhtye")
         q["e"]["t"] = [["r-rappari", "yhtye"] if g == ["r-rappari"] else g for g in q["e"]["t"]]
 
+# Biisin nimestä näkyvät kysymykset (nimessä on kesä, alkaa K:lla, kaksi sanaa)
+# täyttyvät säännöllä: uusi biisi riittää lisätä yhdelle yleiselle listalle.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import biisisaannot  # noqa: E402
+print("biisisäännöt:", sum(biisisaannot.taydenna(LISTAT, K, nrm).values()))
+
 # Tasainen kärki: jos moni vastaus on yhtä suosittu, ilmeisinkin antaisi paljon
 # pisteitä ("Spotify" 56 p). Silloin suosio lasketaan sijasta (1/sija).
 # Tasatilanteet ratkaisee biisin tunnettuus HittiSpotissa, sitten keruun järjestys.
@@ -894,6 +900,15 @@ for lid, lista in LISTAT.items():
     pidetyt = {id(r) for r in asut.values()}
     lista[:] = [r for r in lista if id(r) in pidetyt]
 print("kirjoitusasuja yhdistetty:", yhdistetty)
+
+# Isoilla listoilla kaksi nimeä voi saada saman 32-bittisen tunnisteen.
+# Tunnetumpi pitää omansa, toinen saa uuden.
+for lid, lista in LISTAT.items():
+    varatut = {}
+    for r in sorted(lista, key=lambda r: -r["pop"]):
+        while r["id"] in varatut:
+            r["id"] = tunniste(f"{lid}:{nrm(r['nimi'])}:{r['id']}")
+        varatut[r["id"]] = 1
 
 kaytetyt = set()
 karjet = {}      # lista -> jokaisen kysymyksen tunnetuimpien vastausten tunnisteet

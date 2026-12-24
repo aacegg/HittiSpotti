@@ -1,0 +1,286 @@
+YF5: TULKINTA-AUKOT
+
+Muoto: kysymys (tunniste): tulkinta, jota peli ei hyväksynyt -> lisättyjä vastauksia
+Säännöt: kerays/yf5-saannot*.txt ja yf5-nimet-*.txt, ajo: kerays/yf5-dump.py, kerays/yf5-kasin.py, kerays/yf5-tulkinnat.py tallenna
+
+Tulkinta kertoo, mitä sanoja sääntö etsii. Lisätyistä on esimerkit rivin lopussa.
+A) ISOT AUKOT (kokonainen tulkinta puuttui)
+- Nimeä biisi, jonka nimessä on eläin (nimet-elain): eläinlajit ja -nimet laajasti (matelijat, hyönteiset, linnut, taivutukset), animal, beast, peto, eläin -> 2820 (lisättiin esim. Peto on irti, Albatrossi, Pink Pony Club, Everybody Wants to Be a Cat, Sika, Karma Chameleon)
+- Nimeä biisi, jonka nimessä on ammatti tai arvonimi (nimet-ammatti): arvonimet lady, lord, sir, kapteeni ja ammatit cowboy, merimies, rocket man, scientist, gigolo, driver, wizard -> 1695 (lisättiin esim. drivers license, Single Ladies (Put a Ring on It), The Scientist, Rocket Man, Cheri Cheri Lady, Pinball Wizard)
+- Nimeä biisi, jonka nimessä on joku sukulainen (esim. äiti) (nimet-perhe): puoliso, vaimo, leski, kaksoset, veljekset, mummo, vaari, faija, mutsi, godfather; muut kielet (Mutter, bruder, madre) -> 776 (lisättiin esim. Mutter, Daddy Issues, Papaoutai, Bruder Jakob, Olet puolisoni nyt, Onnellinen Perhe)
+- Nimeä biisi, jonka nimessä on raha tai valuutta (nimet-raha): miljoona, rikas ja rich, laina, velka, tili, tilipäivä, palkka, penny, cent, dollari -> 420 (lisättiin esim. Miljoona ruusua, Rich Flex, Paper Planes, On Elämä Laina, Soldi, In for a Penny, In for a Pound)
+- Nimeä biisi, jonka nimessä on puhelin tai soittaminen (nimet-puhelin): calling, numero, viesti, luuri, hung up, operator, 911, 112, WhatsApp, Nokia -> 260 (lisättiin esim. Hung Up, Sun numero, Iltatuulen viesti, Minä soitan sinulle illalla, Smooth Operator, Nokia)
+- Nimeä biisi, jonka nimessä on juhla, bileet tai party (nimet-juhla): juhlalajit: häät, synttärit, vappu, juhannus, uusivuosi, karnevaali, festivaali, halloween, fiesta -> 506 (lisättiin esim. Ikuinen vappu, Happy Birthday to You, Happy New Year, Fiesta Mexicana, White Wedding, Reiviluola)
+- Nimeä biisi, jonka nimessä on alkoholijuoma tai känni (nimet-alkoholi): juomalajit ja -merkit: shotti, shamppanja, kossu, siideri, tequila, drinkki; krapula, drunk, tipsy -> 370 (lisättiin esim. A Bar Song (Tipsy), Kännissä taas, Vodkaa, komisario Palmu, Shamppanjadieetillä, Krapula, Siideripissis)
+- Nimeä biisi, jonka nimessä on maan nimi (nimet-maa): maanosat (Africa, Eurooppa), johdokset (Suomi-, American, Finlandia), muut kielet (Sverige, España) -> 806 (lisättiin esim. Waka Waka (This Time for Africa), Africa, Suomi-ilmiö, American Idiot, Afrikan tähti, Walk Like An Egyptian)
+- Nimeä biisi, jonka nimessä on kaupungin nimi (nimet-kaupunki): lempinimet Stadi, Hesa, Manse, L.A., Vegas; kaupunginosat Kontula, Kallio, Harlem, Soho, Hollywood, Copacabana; Babylon, Betlehem -> 1055 (lisättiin esim. Nummela, Tokyo by Night, Pompeii, Jerusalema, Folsom Prison Blues, Varsovan laulu)
+- Nimeä biisi, jonka nimessä on sana Helsinki (nimet-helsinki): Stadi, Hesa, helsinkiläinen -> 30 (lisättiin esim. Muijii stadis, Hesan naiset, Stadi (Alicia), Stadin puistot, Tää On Mun Stadi, Stadi on Mun Stadion)
+- Nimeä biisi, jonka nimessä on naisen nimi (nimet-naisennimi): nimet laajemmin (Mia, Jezebel, Chiquitita, Clementine, Madonna, Barbie, Tuhkimo, Lissu, Amélie), taivutetut nimet -> 1628 (lisättiin esim. Levoton tuhkimo, Jezebel, Jossu, Bella's Lullaby, Pikku-Marjan eläinlaulu, Chiquitita)
+- Nimeä biisi, jonka nimessä on miehen nimi (nimet-miehennimi): sukunimi tai tunnettu mies (Mrs. Robinson, Maradona, Houdini, Casanova, Che Guevara, Sinuhe), taivutetut nimet -> 1871 (lisättiin esim. Billie Jean, Axel F, Houdini, Mrs. Robinson, Tarzan Boy, St. Pauli ja Reeperbahn)
+- Nimeä biisi, jonka nimessä on kulkuneuvo (nimet-kulkuneuvo): automerkit ja mallit, mopo, Jopo, traktori, veturi, sukkula, kanootti, vuoristorata, formula, matto (magic carpet) -> 816 (lisättiin esim. Jopo, Titanic, Sukkula Venukseen, Life Is a Rollercoaster, Rollin' (Air Raid Vehicle), Pienen pieni veturi)
+- Nimeä biisi, jonka nimessä on vaate tai kengät (nimet-vaate): osat, asusteet ja merkit: aurinkolasit, kalsarit, collar, Prada, Gucci, Levikset, huppari -> 546 (lisättiin esim. Levikset repee, Nahkatakkinen tyttö, Boot Scootin' Boogie, cardigan, Prada, Sunglasses at Night)
+- Nimeä biisi, jonka nimessä on ruoka tai juoma (nimet-ruoka): ketsuppi, fish, vesimeloni, food, dinner, lunch, kossu, tequila, chili, papaija -> 1273 (lisättiin esim. Aserejé (The Ketchup Song), The Ketchup Song, How Much Is The Fish?, I Heard It Through the Grapevine, LUNCH, Fyra Bugg och en Coca Cola)
+- Nimeä biisi, jonka nimessä on kehonosa (nimet-keho): veri, sydän ja heart yhdyssanoissa, brain, viikset, takatukka, silmäkulma, käteen, muut kielet -> 2857 (lisättiin esim. Vapaus Käteen Jää, Vanhojapoikia viiksekkäitä, My Heart Goes Boom (La Di Da Da), Särkyneiden sydänten kulmilla, My Heart Will Go On (Il mio cuore va), Mein Herz brennt)
+- Nimeä biisi, jonka nimessä on kukka, puu tai muu kasvi (nimet-kasvi): marjat ja hedelmät, sienet, cotton, vaahtera, paju, orvokki, edelweiss, iris -> 1251 (lisättiin esim. Vadelmavene, Watermelon Sugar, Cotton Eye Joe, Peaches, Strawberry Fields Forever, Iris)
+- Nimeä biisi, jonka nimi on kysymys tai jossa on kysymyssana (nimet-kysymys): kysymykset ilman kysymyssanaa (Am I Wrong, Could You Be Loved, Isn't She Lovely, Onko, Eikö), wherever ja whatever -> 2258 (lisättiin esim. Whenever, Wherever, Does Your Mother Know, Don't You (Forget About Me), W.D.Y.W.F.M?, Wherever You Will Go, Do You Want To)
+- Nimeä biisi, jonka nimessä on väri (nimet-vari): kulta ja gold, sateenkaari ja rainbow, color ja väri, blondi, rosa, muut kielet (blu, negra, rouge) -> 1821 (lisättiin esim. BLONDINA, Nel blu, dipinto di blu (Volare), Gold Digger, Black Metal, Heart of Gold, Fields Of Gold)
+- Nimeä biisi, jonka nimessä on numero (nimet-numero): järjestysluvut (first, ensimmäinen, seventh), number ja numero, million, muut kielet -> 1484 (lisättiin esim. Sun numero, First Day of My Life, The Number of the Beast, Fyra Bugg och en Coca Cola, Love at First Sight, Über sieben Brücken mußt du gehn)
+- Nimeä biisi, jonka nimessä on sana rakkaus (nimet-rakkaus): rakastaa ja sen muodot (Rakastuin mä looseriin, Sinua sinua rakastan) -> 283 (lisättiin esim. Rakastuin mä looseriin, Sinua, sinua rakastan, Me Tehtiin Tää, Hula Hula, Rakkaus On Lumivalkoinen, Rakastuin, Rakastan elämää, Rakastaja)
+- Nimeä biisi, jonka nimessä on liekki, fire tai burn (nimet-tuli): tuli, tulta, tulipalo, nuotio, flame, muut kielet (feuer, fuego, eld) -> 319 (lisättiin esim. Tulipalo, Taivas lyö tulta, Eternal Flame, Genom eld och vatten, Moth into Flame, Fuego)
+- Nimeä biisi, jonka nimessä on sana you (nimet-you): you're, you've, you'll, yourself, U -> 1904 (lisättiin esim. Lose Yourself, Good 4 U, Love Yourself, Express Yourself, I'm a Slave 4 U, Lively Up Yourself)
+- Nimeä biisi, jonka nimessä on tie, katu tai matka (nimet-tie): my way, own way, long way, lane, avenue, trip, travel, retki; muut kielet -> 927 (lisättiin esim. My Way, Go Your Own Way, Penny Lane, It's a Long Way to the Top (If You Wanna Rock 'N' Roll), One Way or Another, Are You Gonna Go My Way)
+- Nimeä biisi, jonka nimessä on aika tai time (nimet-aika): summertime, sometimes, lifetime, times; muut kielet (Zeit, tid) -> 677 (lisättiin esim. Gyllene tider, Everytime We Touch, No Time To Die (Arr. for Orchestra), Adventure of a Lifetime, Sometimes, Zeit)
+- Nimeä biisi, jonka nimessä tervehditään (esim. hei) (nimet-tervehdys): welcome, terveiset, what's up, how do you do, hyvää huomenta -> 440 (lisättiin esim. Welcome to the Jungle, What's Up?, Hej Hej Monika, Hej tomtegubbar, Welcome to the Black Parade, How Do You Do?)
+- Nimeä biisi, jonka nimessä sanotaan hyvästi tai heippa (nimet-hyvasti): hyvää yötä, goodnight, adieu, hasta siempre, leaving on a jet plane -> 326 (lisättiin esim. Hyvää yötä ja huomenta, Leaving on a Jet Plane, Ok Love You Bye, Adieu, Hasta Siempre, Goodnight N.Y.C)
+- Nimeä biisi, jonka nimessä on hullu tai crazy (nimet-hullu): mad, insane, maniac, loco ja loca, sekaisin -> 196 (lisättiin esim. Livin' la Vida Loca, Maniac, Maniac 2000, Psychosocial, Drive Me Crazy, Virtual Insanity)
+- Nimeä biisi, jonka nimessä on lintu tai bird (s8-biisi-lintu): lintulajit (joutsen, kotka, dove, raven, varis, västäräkki, kana, ankka, pingviini) -> 685 (lisättiin esim. Joutsenet, Kulkuri ja joutsen, Joutsenlaulu, Albatrossi, Habanera (L'amour est un oiseau rebelle), Eagle)
+- Nimeä biisi, jonka nimessä on ruusu, kukka, rose tai flower (s8-biisi-ruusu): kukkalajit (orvokki, lilja, daisy, violet, magnolia, päivänkakkara, sunflower, tulppaani) -> 477 (lisättiin esim. Lavender Haze, Tango pelargonia, Daisies, Hon har blommor i sitt hår, Fading Like a Flower (Every Time You Leave), syreenit)
+- Nimeä biisi, jonka nimessä on auto, ajaa, car, drive tai ride (s8-biisi-auto): automerkit (Corolla, Volvo, BMW, Cadillac, Corvette, Mercedes, Ferrari) -> 319 (lisättiin esim. Mikan Faijan BMW, Joyride, Jäätelöauto, Rekkamies, Corolla, Little Red Corvette)
+- Nimeä biisi, jonka nimessä on sääilmiö (esim. myrsky) (s8-biisi-saa): aurinko ja sunshine, sateenkaari, haze, pakkanen, tuuli ja sade yhdyssanoissa -> 1111 (lisättiin esim. Sandstorm, The House of the Rising Sun, Aurinko laskee länteen, Here Comes the Sun, Musta aurinko nousee, Vasten auringon siltaa)
+- Nimeä biisi, jonka nimessä on ase tai räjähde (esim. pommi) (s8-biisi-ase): miekka, veitsi, puukko, luoti, chainsaw, tank, bulletproof, tavallisimmat taivutukset -> 234 (lisättiin esim. Gunshit, Tommi (seksipommi), Sabre Dance, witchblades, Kumiluoti, Gunz N Smoke)
+- Nimeä biisi, jonka nimessä on satuhahmo, hirviö tai supersankari (s8-biisi-taru): sankari ja hero, joulupukki ja santa, demon, dragon, tonttu, Iron Man, Pinokkio, nukkumatti -> 914 (lisättiin esim. Sankarit, Fairytale Gone Bad, Anti-Hero, Lapsuuden sankarille, Enter Sandman, Satukirjan Sankari)
+- Nimeä biisi, jonka nimessä on jokin tanssilaji (esim. tango) (s8-biisi-tanssilaji): vogue, Gangnam Style, ketchup song, kuduro, hula, boogie, calypso, hustle -> 611 (lisättiin esim. Boot Scootin' Boogie, Aserejé (The Ketchup Song), Gangnam Style, Vogue, The Ketchup Song, Me Tehtiin Tää, Hula Hula, Rakkaus On Lumivalkoinen)
+- Nimeä biisi, jonka nimessä on jokin muu tunne kuin rakkaus (esim. ikävä) (s8-biisi-tunne): satisfaction, afraid, pride, guilty, hope, heartache, tuska, kaipaan, rauha, missing you -> 2277 (lisättiin esim. (I Can't Get No) Satisfaction, Proud Mary, Guilty, Ghostbusters (I'm Not Afraid), Miss You, Euphoria)
+- Nimeä biisi, jonka nimessä on soitin (esim. kitara) (s8-biisi-soitin): whistle ja pilli, torvi, nokkahuilu, bell, gong, cello, triangeli -> 301 (lisättiin esim. Raise Your Horns, Whistle, RMB (Ring My Bell), Nokkahuilu, Vielä Rumpu Soi Tansaniassa, Peltirumpu)
+- Nimeä biisi, jonka nimessä on ihminen, people, human, somebody tai everybody (s8-biisi-ihmiset): someone, nobody, anyone, everyone, person, muut kielet -> 616 (lisättiin esim. Someone like You, Everybody Wants to Be a Cat, Someone You Loved, Mi Gente, Tomorrow People, New Person, Same Old Mistakes)
+- Nimeä biisi, jonka nimessä on sweet, sugar, honey, candy tai karkki (s8-biisi-sweet): karkkilajit: lollipop, chocolate, bubblegum, karamelli, purkka -> 263 (lisättiin esim. Sweet and Dandy, Hunajata, BonBon, Pimeä onni (Sugared), Chocolate, Bittersweet)
+- Nimeä biisi, jonka nimessä on kaupunki, kylä, city tai town (s8-biisi-kaupunki): downtown, Stadi, lähiö, muut kielet -> 252 (lisättiin esim. Puhtoinen lähiöni, Lasikaupunki, Lähiöunelmii, Stadi (Alicia), Muijii stadis, CITYBOY)
+- Nimeä biisi, jonka nimessä on alku, loppu, start, begin tai end (s8-biisi-loppu): The Final Countdown, final, finish, muut kielet -> 336 (lisättiin esim. The Final Countdown, Det börjar verka kärlek, banne mig, Kickstart My Heart, Yes Sir, Alkaa Polttaa (Yes Sir, I Can Boogie), Viikonloppu, Aloittelijat)
+- Nimeä biisi, jonka nimessä on ylös, alas, up tai down (s8-biisi-ylos): countdown, uptown, breakdown, upside, ylöspäin -> 548 (lisättiin esim. The Final Countdown, Use It Up and Wear It Out, Uprising, Takedown, Communication Breakdown, Love Lockdown)
+- Nimeä biisi, jonka nimessä on ensimmäinen, viimeinen, first tai last (r8-biisi-viimeinen): final, eka, ensi-, muut kielet (última, premier) -> 358 (lisättiin esim. The Final Countdown, Primo Victoria, Un premier amour, Final Masquerade, Última, Contigo hasta el final)
+- Nimeä biisi, jonka nimessä on rakennus tai huone (esim. hotelli) (r8-biisi-rakennus): YMCA, thrift shop, vessa, sauna, watchtower, pyramid, stadion, kasino, prison -> 1001 (lisättiin esim. Y.M.C.A., Thrift Shop, All Along the Watchtower, Music For a Sushi Restaurant, Körö körö kirkkoon, Kirkkoon)
+- Nimeä biisi, jonka nimessä on laulu, musiikki, song tai music (r8-biisi-laulu-song): biisi, laulu yhdyssanoissa, muut kielet (chanson, sång) -> 1025 (lisättiin esim. Pikku-Marjan eläinlaulu, Modersmålets sång, Kehtolaulu kaikille, Varsovan laulu, Song-a-Long, Meidän biisi)
+- Nimeä biisi, jonka nimessä on hyvä, paha, good tai bad (r8-biisi-hyva-paha): evil, huono, goodies; muut kielet (bon, mala, gut) -> 577 (lisättiin esim. Bon Voyage, Bad Boys for Life, Hyvikset ja pahikset, Johnny Too Bad, Mala, Hyvännäköinen)
+- Nimeä lastenlaulu, jonka nimessä on eläin (r8-lastenlaulu-elain): harvemmat eläimet (västäräkki, ilves, mammutti, torakka, haisunäätä) ja taivutukset -> 48 (lisättiin esim. Viimeinen Mammutti, Ilves, Kuningaskobra – Snake Charmer, Västäräkit, Varikset, Hauki)
+
+B) SAMAN SANAN MUUT MUODOT JA BIISIT, JOTKA OLIVAT PELIN MUILLA LISTOILLA (taivutus, yhdyssana, sama sana toisella kielellä)
+- Nimeä biisi, jonka nimessä on vähintään viisi sanaa (r8-biisi-viisi-sanaa) -> 2476
+- Nimeä biisi, jonka nimi on vain yksi sana (nimet-yksisana) -> 2151
+- Nimeä biisi, jonka nimessä on yhdessä, meidän, we tai together (s8-biisi-yhdessa) -> 1288
+- Nimeä biisi, jonka nimessä on ei, en, no tai never (s8-biisi-ei) -> 1279
+- Nimeä englanninkielinen biisi, jonka nimessä on sana me (nimet-me) -> 967
+- Nimeä biisi, jonka nimessä on mun, minun tai my (s8-biisi-my) -> 885
+- Nimeä biisi, jonka nimessä on sana love (nimet-love) -> 881
+- Nimeä ulkomainen biisi, jonka nimessä on kaksi sanaa (uudet-ulk-kaksi-sanaa) -> 786
+- Nimeä suomalainen biisi, jonka nimessä on kaksi sanaa (uudet-fi-kaksi-sanaa) -> 744
+- Nimeä biisi, jonka nimessä on pieni, iso, suuri, little tai big (r8-biisi-koko) -> 697
+- Nimeä biisi, jonka nimessä on mennä, lähteä, go tai leave (s8-biisi-menna) -> 681
+- Nimeä biisi, jonka nimessä on tule, tulla, come tai coming (s8-biisi-tule) -> 632
+- Nimeä biisi, jonka nimessä on nainen, mies, woman tai man (r8-biisi-nainen-mies) -> 630
+- Nimeä biisi, jonka nimessä on Jumala, Jeesus tai God (nimet-jumala) -> 607
+- Nimeä biisi, jonka nimessä on enintään neljä kirjainta (r8-biisi-lyhyt) -> 521
+- Nimeä biisi, jonka nimessä on kaikki, all tai every (s8-biisi-kaikki) -> 504
+- Nimeä biisi, jonka nimessä on takaisin, taas, back tai again (s8-biisi-takaisin) -> 502
+- Nimeä biisi, jonka nimessä on tämä, tää, this tai that (s8-biisi-tama) -> 502
+- Nimeä biisi, jonka nimessä on sana päivä tai day (s8-biisi-paiva) -> 493
+- Nimeä biisi, jonka nimessä on elämä tai life (nimet-elama) -> 487
+- Nimeä biisi, jonka nimessä on joulu tai Christmas (nimet-joulu) -> 480
+- Nimeä biisi, jonka nimessä on sana älä tai don't (nimet-ala) -> 463
+- Nimeä biisi, jonka nimessä sama sana toistuu (esim. Money, Money, Money) (r8-biisi-toisto) -> 454
+- Nimeä biisi, jonka nimessä on vanha, nuori, uusi, old, young tai new (s8-biisi-uusi) -> 447
+- Nimeä biisi, jonka nimessä on herra, neiti, rouva, lady tai Mr (s8-biisi-herra) -> 430
+- Nimeä biisi, jonka nimessä on tanssi tai dance (nimet-tanssi) -> 422
+- Nimeä biisi, jonka nimessä on ota, anna, take, give tai gimme (s8-biisi-ota-anna) -> 420
+- Nimeä biisi, jonka nimessä on poika tai boy (nimet-poika) -> 414
+- Nimeä biisi, jonka nimessä on kun tai when (s8-biisi-kun) -> 401
+- Nimeä biisi, jonka nimessä on maailma tai world (nimet-maailma) -> 366
+- Nimeä biisi, jonka nimi alkaa sanalla The (s8-biisi-alku-the) -> 364
+- Nimeä biisi, jonka nimessä on haluan, tahdon, want tai need (s8-biisi-want) -> 358
+- Nimeä biisi, jonka nimessä on katsoa, nähdä, look, see tai watch (s8-biisi-katsoa) -> 338
+- Nimeä biisi, jonka nimessä lauletaan tai soitetaan (esim. laula tai play) (s8-biisi-laulaa) -> 324
+- Nimeä biisi, jonka nimessä on puhua, sanoa, kertoa, say, tell tai talk (s8-biisi-puhua) -> 324
+- Nimeä biisi, jonka nimessä on yli, alla, over tai under (s8-biisi-ylla) -> 317
+- Nimeä biisi, jonka nimessä on sininen tai blue (nimet-sininen) -> 316
+- Nimeä biisi, jonka nimessä on taivas, sky tai heaven (nimet-taivas) -> 303
+- Nimeä biisi, jonka nimessä on meri, sea tai ocean (nimet-meri) -> 303
+- Nimeä biisi, jonka nimessä on kuin tai like (s8-biisi-kuin) -> 293
+- Nimeä biisi, jonka nimessä on ystävä, kaveri tai friend (r8-biisi-ystava) -> 290
+- Nimeä biisi, jonka nimessä on aina, ikuinen, always, forever tai eternal (r8-biisi-aina) -> 289
+- Nimeä biisi, jonka nimessä on mitä, mikä tai what (s8-biisi-mita) -> 278
+- Nimeä biisi, jonka nimessä on itku, kyynel, cry tai tears (nimet-itku) -> 272
+- Nimeä biisi, jonka nimessä on koti tai home (nimet-koti) -> 270
+- Nimeä biisi, jonka nimessä on tyttö tai girl (nimet-tytto) -> 269
+- Nimeä biisi, jonka nimessä on valo, varjo, pimeä, light, shadow tai dark (s8-biisi-valo) -> 268
+- Nimeä biisi, jonka nimessä on aurinko tai sun (nimet-aurinko) -> 262
+- Nimeä biisi, jonka nimessä on lapsi, lapsuus, child tai kid (s8-biisi-lapsi) -> 262
+- Nimeä biisi, jonka nimessä on sana night (nimet-night) -> 260
+- Nimeä biisi, jonka nimessä on ilman, kanssa, with tai without (s8-biisi-ilman) -> 257
+- Nimeä biisi, jonka nimessä on onni, onnellinen, happy tai lucky (nimet-onni) -> 254
+- Nimeä biisi, jonka nimessä on täällä, siellä, tuolla, here tai there (s8-biisi-taalla) -> 253
+- Nimeä biisi, jonka nimessä on unelma, haave tai dream (nimet-dream) -> 251
+- Nimeä biisi, jonka nimessä on yksin, yksinäinen, alone tai lonely (nimet-yksin) -> 243
+- Nimeä biisi, jonka nimessä on kuningas, prinsessa, king, queen tai prince (s8-biisi-kuningas) -> 239
+- Nimeä biisi, jonka nimessä on kaunis, beautiful tai beauty (r8-biisi-kaunis) -> 237
+- Nimeä biisi, jonka nimessä on tähti tai star (nimet-tahti) -> 236
+- Nimeä biisi, jonka nimessä on hän, she, he, her tai him (s8-biisi-han) -> 235
+- Nimeä biisi, jonka nimessä on kiitos, anteeksi, sorry, thank tai please (s8-biisi-kiitos) -> 234
+- Nimeä biisi, jonka nimessä on kuuma, kylmä, jää, hot, cold tai ice (s8-biisi-kuuma) -> 233
+- Nimeä biisi, jonka nimessä on koira, kissa, dog tai cat (s8-biisi-koira-kissa) -> 228
+- Nimeä biisi, jonka nimessä on peli, leikki tai game (nimet-peli) -> 227
+- Nimeä biisi, jonka nimessä on vapaa, vapaus, free tai freedom (r8-biisi-vapaa) -> 227
+- Nimeä biisi, jonka nimessä on joki, järvi, vesi, river, lake tai water (r8-biisi-vesi) -> 222
+- Nimeä biisi, jonka nimessä on kuu tai moon (nimet-kuu) -> 220
+- Nimeä biisi, jonka nimessä on musta tai black (nimet-musta) -> 217
+- Nimeä biisi, jonka nimessä on jos tai if (s8-biisi-jos) -> 214
+- Nimeä biisi, jonka nimessä on aamu, ilta, morning tai evening (r8-biisi-aamu-ilta) -> 213
+- Nimeä biisi, jonka nimessä on muistaa, unohtaa, remember tai forget (s8-biisi-muistaa) -> 212
+- Nimeä biisi, jonka nimessä on nukkua, uni, sleep tai wake (s8-biisi-nukkua) -> 207
+- Nimeä biisi, jonka nimessä on lentää, siivet, fly tai wings (s8-biisi-lento) -> 204
+- Nimeä biisi, jonka nimessä on jump, move, shake tai hyppää (s8-biisi-liike) -> 204
+- Nimeä biisi, jonka nimessä on tänään, huomenna, eilen, tonight tai yesterday (r8-biisi-tanaan) -> 202
+- Nimeä biisi, jonka nimessä on yksi tai one (s8-biisi-yksi) -> 199
+- Nimeä biisi, jonka nimessä on silmät tai eyes (nimet-silmat) -> 193
+- Nimeä biisi, jonka nimessä on sade tai rain (nimet-sade) -> 191
+- Nimeä biisi, jonka nimessä on juosta, kävellä, run tai walk (s8-biisi-juosta) -> 187
+- Nimeä biisi, jonka nimessä on sana baby (nimet-baby) -> 182
+- Nimeä biisi, jonka nimessä on enkeli tai angel (nimet-enkeli) -> 182
+- Nimeä biisi, jonka nimessä on sana heart (nimet-heart) -> 178
+- Nimeä biisi, jonka nimessä on rock (nimet-rock) -> 168
+- Nimeä biisi, jonka nimessä on metsä, vuori, mäki, hill tai mountain (s8-biisi-metsa) -> 168
+- Nimeä biisi, jonka nimessä on taika, ihme, magic, miracle tai wonder (s8-biisi-taika) -> 168
+- Nimeä biisi, jonka nimi alkaa sanalla I, I'm tai I'll (s8-biisi-alku-i) -> 167
+- Nimeä biisi, jonka nimessä on usko, toivo, believe, faith tai hope (s8-biisi-usko-toivo) -> 163
+- Nimeä biisi, jonka nimessä on valkoinen, valkea tai white (nimet-valkoinen) -> 162
+- Nimeä biisi, jonka nimessä on punainen tai red (nimet-punainen) -> 161
+- Nimeä biisi, jonka nimessä on tuuli tai wind (nimet-tuuli) -> 154
+- Nimeä biisi, jonka nimessä on paras, parempi, best tai better (s8-biisi-paras) -> 153
+- Nimeä biisi, jonka nimessä on suudelma, pusu tai kiss (nimet-suudelma) -> 147
+- Nimeä biisi, jonka nimessä on vain, vaan, only tai just (s8-biisi-vain) -> 147
+- Nimeä biisi, jonka nimessä on stop, stay tai lopeta (s8-biisi-stop) -> 146
+- Nimeä biisi, jonka nimessä on kulta, hopea, timantti, gold, silver tai diamond (r8-biisi-kulta) -> 143
+- Nimeä biisi, jonka nimessä on oh, yeah tai la la (r8-biisi-katu-oh) -> 139
+- Nimeä biisi, jonka nimessä on talvi, syksy tai kevät (nimet-vuodenaika) -> 138
+- Nimeä biisi, jonka nimessä on feel tai feeling (s8-biisi-feel) -> 137
+- Nimeä biisi, jonka nimessä on kuva, peili, picture, photo tai mirror (s8-biisi-kuva) -> 130
+- Nimeä biisi, jonka nimessä odotetaan (esim. odota tai wait) (s8-biisi-odottaa) -> 126
+- Nimeä biisi, jonka nimessä on kuukausi (nimet-kuukausi) -> 124
+- Nimeä biisi, jonka nimessä on ranta, saari, beach tai island (s8-biisi-ranta) -> 124
+- Nimeä biisi, jonka nimessä on helvetti, piru, hell tai devil (r8-biisi-helvetti) -> 120
+- Nimeä biisi, jonka nimessä on ilmansuunta (esim. pohjoinen tai west) (s8-biisi-ilmansuunta) -> 117
+- Nimeä ulkomainen biisi, jonka nimi alkaa T-kirjaimella (uudet-ulk-biisi-t) -> 117
+- Nimeä biisi, jonka nimessä on rikki, särkynyt, särkyä, break tai broken (s8-biisi-rikki) -> 115
+- Nimeä biisi, jonka nimessä on viikonpäivä (nimet-viikonpaiva) -> 114
+- Nimeä suomalainen biisi, jonka nimessä on minä tai mä (nimet-mina) -> 113
+- Nimeä biisi, jonka nimessä on sana yö (nimet-yo) -> 103
+- Nimeä biisi, jonka nimessä on ovi, ikkuna, door tai window (s8-biisi-ovi) -> 92
+- Nimeä biisi, jonka nimessä on lumi tai snow (nimet-lumi) -> 91
+- Nimeä suomalainen biisi, jonka nimessä on sinä tai sä (nimet-sina) -> 74
+- Nimeä biisi, jonka nimessä on nyt tai now (s8-biisi-nyt) -> 72
+- Nimeä biisi, jonka nimessä on ihana, söpö, pretty tai lovely (s8-biisi-ihana) -> 71
+- Nimeä biisi, jonka nimessä on voima, vahva, heikko, power, strong tai weak (s8-biisi-voima) -> 57
+- Nimeä biisi, jonka nimessä on radio, video, tv tai televisio (s8-biisi-radio) -> 53
+- Nimeä biisi, jonka nimessä on sana summer (nimet-summer) -> 46
+- Nimeä biisi, jonka nimessä on sana kesä (nimet-kesa) -> 39
+- Nimeä biisi, jonka nimessä on sana sydän (nimet-sydan) -> 30
+- Nimeä biisi, jonka nimi alkaa sanalla You (käy myös You're tai You've) (s8-biisi-alku-you) -> 22
+- Nimeä ulkomainen biisi, jonka nimi alkaa B-kirjaimella (s8-biisi-ulk-b) -> 21
+- Nimeä ulkomainen biisi, jonka nimi alkaa S-kirjaimella (uudet-ulk-biisi-s) -> 19
+- Nimeä ulkomainen biisi, jonka nimi alkaa H-kirjaimella (uudet-ulk-biisi-h) -> 19
+- Nimeä ulkomainen biisi, jonka nimi alkaa C-kirjaimella (s8-biisi-ulk-c) -> 16
+- Nimeä ulkomainen biisi, jonka nimi alkaa M-kirjaimella (uudet-ulk-biisi-m) -> 15
+- Nimeä ulkomainen biisi, jonka nimi alkaa L-kirjaimella (uudet-ulk-biisi-l) -> 15
+- Nimeä biisi, jonka nimi alkaa sanalla We (käy myös We're tai We'll) (s8-biisi-alku-we) -> 12
+- Nimeä ulkomainen biisi, jonka nimi alkaa A-kirjaimella (uudet-ulk-biisi-a) -> 12
+- Nimeä ulkomainen biisi, jonka nimi alkaa I-kirjaimella (s8-biisi-ulk-i) -> 12
+- Nimeä ulkomainen biisi, jonka nimi alkaa R-kirjaimella (s8-biisi-ulk-r) -> 12
+- Nimeä ulkomainen biisi, jonka nimi alkaa F-kirjaimella (s8-biisi-ulk-f) -> 12
+- Nimeä biisi, jonka nimi alkaa sanalla My (s8-biisi-alku-my) -> 10
+- Nimeä ulkomainen biisi, jonka nimi alkaa D-kirjaimella (s8-biisi-ulk-d) -> 8
+- Nimeä ulkomainen biisi, jonka nimi alkaa N-kirjaimella (s8-biisi-ulk-n) -> 8
+- Nimeä ulkomainen biisi, jonka nimi alkaa G-kirjaimella (s8-biisi-ulk-g) -> 8
+- Nimeä ulkomainen biisi, jonka nimi alkaa P-kirjaimella (uudet-ulk-biisi-p) -> 7
+- Nimeä biisi, jonka nimi alkaa sanalla Love (s8-biisi-alku-love) -> 6
+- Nimeä suomalainen biisi, jonka nimi alkaa E-kirjaimella (r8-biisi-fi-e) -> 6
+- Nimeä ulkomainen biisi, jonka nimi alkaa W-kirjaimella (s8-biisi-ulk-w) -> 6
+- Nimeä suomalainen biisi, jonka nimi alkaa V-kirjaimella (r8-biisi-fi-v) -> 4
+- Nimeä suomalainen biisi, jonka nimi alkaa J-kirjaimella (r8-biisi-fi-j) -> 3
+- Nimeä suomalainen biisi, jonka nimi alkaa O-kirjaimella (r8-biisi-fi-o) -> 3
+- Nimeä suomalainen biisi, jonka nimi alkaa S-kirjaimella (uudet-fi-biisi-s) -> 3
+- Nimeä ulkomainen biisi, jonka nimi alkaa K-kirjaimella (uudet-ulk-biisi-k) -> 3
+- Nimeä suomalainen biisi, jonka nimi alkaa sanalla ei tai en (s8-biisi-alku-ei-en) -> 1
+- Nimeä suomalainen biisi, jonka nimi alkaa sanalla mä tai minä (s8-biisi-alku-ma) -> 1
+- Nimeä suomalainen biisi, jonka nimi alkaa K-kirjaimella (uudet-fi-biisi-k) -> 1
+- Nimeä suomalainen biisi, jonka nimi alkaa A-kirjaimella (uudet-fi-biisi-a) -> 1
+- Nimeä suomalainen biisi, jonka nimi alkaa L-kirjaimella (uudet-fi-biisi-l) -> 1
+- Nimeä suomalainen biisi, jonka nimi alkaa I-kirjaimella (s8-biisi-fi-i) -> 1
+
+C) KÄSIN JA ARTISTILISTOILLE (rivejä listaa kohti)
+- artnimi-artistit: 112 (esim. Children of Bodom, Blondie, Stray Kids, New Kids on the Block, Rainbow)
+- r8-artisti-ja: 42 (esim. Salt-N-Pepa, ’N Sync, Of Mice & Men, Remu & Hurriganes, Pasa ja Atte)
+- r8-artisti-boy-girl: 5 (esim. Shygirl, Wee Papa Girl Rappers, Aamupojat, Veljenpojat, Åttopojat)
+- r8-artisti-dj-mc-lil: 7 (esim. 2 Many DJ's, DJ FKU, MC Mane, René Angélil, Lil' Tony)
+- s8-artisti-loppuu-a: 10 (esim. Lännen-Jukka, Audrey Nuna, Surf Mesa, Heather Nova, Marie N)
+- s8-artisti-loppuu-i: 7 (esim. Rei Ami, Karmiini, BINI, Radion sinfoniaorkesteri, Lahden kaupunginorkesteri)
+- s8-artisti-loppuu-n: 19 (esim. Of Mice & Men, Omar Souleyman, SAINt JHN, Gasolin’, Ant Wan)
+- s8-artisti-loppuu-o: 29 (esim. Michel Teló, Pedro Capó, Blas Cantó, Bbno$, K-Ci & JoJo)
+- r8-yhtye-kolme-sanaa: 24 (esim. Lauri Tähkä & Elonkerjuu, Topi Sorsakoski & Agents, Of Mice & Men, Lasse Hoikka & Souvarit, Ruudolf & Karri Koira)
+- r8-yhtye-kaksi-sanaa: 8 (esim. Kauko Röyhkä, Litku Klemetti, Tapiolan kuoro, Koivisto Sisters, Wig Wam)
+- r8-artisti-aeoe: 5 (esim. Lauri Tähkä & Elonkerjuu, Anni Sinnemäki, Lännen-Jukka, Isokynä Lindholm, Hyvän Tuulen Laulajat)
+- s8-artisti-tupla: 9 (esim. Anni Sinnemäki, Emma Gaala, Ville Malja, Pernilla, Ressu ja Jussi)
+- uudet-lyhenne: 14 (esim. CCR, Run-DMC, RHCP, GNR, SOAD)
+- r8-hahmo: 3 (esim. Dori, Maija Mehiläinen, Herra Hakkarainen)
+- r8-lastenohjelma: 8 (esim. Katti Matikainen, Hopeanuoli, Hinku, Leluklinikka, Neposen talli)
+- r8-sana-tanssiliike: 4 (esim. hiusten heilutus, Käärijän tanssi, karateliike, sormimerkki)
+- r8-sana-hiustyyli: 2 (esim. samuraikampaus, leopardikuosi)
+- s8-sana-kaiutin: 2 (esim. soittokirja, drone)
+- s8-sana-puusoitin: 1 (esim. saksofoni)
+- s8-sana-reppusoitin: 1 (esim. radio)
+- s8-sana-mikkiammatti: 1 (esim. koripallokuuluttaja)
+- r8-sana-stadion: 1 (esim. kansallislaulu)
+- sanat-festarijuoma: 2 (esim. booli, boxiviini)
+- s8-sana-kauhu: 1 (esim. bää)
+- s8-sana-elainaani: 1 (esim. viserrys)
+- paikat-nainen: 113 (esim. Chiquitita, Isla, Tuhkimo, Alli, Lotta)
+- paikat-mies: 70 (esim. Eemeli, Hubert, Axel, Ringo, Robinson)
+- paikat-biisi-suomipaikka: 15 (esim. Viipuri, Lappi, Karjala, Saimaa, Hanko)
+- paikat-biisi-kaupunki: 9 (esim. Nummela, Copacabana, Vesivehmaa, Kontula, Atlantic City)
+- paikat-biisi-maa: 4 (esim. Tansania, Eurooppa, Aasia, Bosnia)
+- paikat-elain: 3 (esim. Peto, Anakonda, Poikanen)
+- paikat-ammatti: 4 (esim. Rakettimies, Viikinki, Upseeri, Barbaari)
+- r8-sana-kulkuneuvo: 2 (esim. Vuoristorata, Formula)
+- r8-sana-kasvi: 2 (esim. Pumpuli, Sieni)
+- r8-sana-vaate: 1 (esim. Sombrero)
+- paikat-keho: 3 (esim. Pallit, Takatukka, Silmäkulma)
+- paikat-numero: 2 (esim. ykkönen, 0700)
+- tapahtumat-festarit-suomi: 5 (esim. Kalajoen Juhannus, Kuudes Aisti, Odysseus Festival, Pyhä Unplugged, Metal Capital Festival)
+- paikat-hittikieli: 5 (esim. espanja, portugali, inarinsaame, viittomakieli, haitinkreoli)
+- lajit-aanityypit: 6 (esim. naisääni, miesääni, heleä ääni, kimeä ääni, möreä ääni)
+- soittimet: 1 (esim. syntetisaattori)
+
+D) SELVENNETYT KYSYMYSTEKSTIT
+- Nimeä maa, joka mainitaan jonkin biisin nimessä => Nimeä maa tai maanosa, joka mainitaan jonkin biisin nimessä
+- Nimeä biisi, jonka nimessä on sana rakkaus => Nimeä biisi, jonka nimessä on rakkaus tai rakastaa
+- Nimeä biisi, jonka nimessä on sana Helsinki => Nimeä biisi, jonka nimessä on Helsinki, Stadi tai Hesa
+- Nimeä biisi, jonka nimessä on maan nimi => Nimeä biisi, jonka nimessä on maan tai maanosan nimi
+- Nimeä biisi, jonka nimessä on raha tai valuutta => Nimeä biisi, jonka nimessä on raha, valuutta tai rikkaus
+- Nimeä biisi, jonka nimessä on juhla, bileet tai party => Nimeä biisi, jonka nimessä on juhla (esim. häät, synttärit tai party)
+- Nimeä biisi, jonka nimessä on liekki, fire tai burn => Nimeä biisi, jonka nimessä on tuli, liekki, fire tai burn
+- Nimeä biisi, jonka nimessä on lintu tai bird => Nimeä biisi, jonka nimessä on lintu (esim. joutsen tai bird)
+- Nimeä biisi, jonka nimessä on ruusu, kukka, rose tai flower => Nimeä biisi, jonka nimessä on kukka (esim. ruusu tai rose)
+- Nimeä biisi, jonka nimessä on auto, ajaa, car, drive tai ride => Nimeä biisi, jonka nimessä on auto, automerkki, ajaa, car, drive tai ride
+
+E) RAJATAPAUKSET, JOISTA KÄYTTÄJÄN PITÄISI PÄÄTTÄÄ (näitä EI lisätty, ellei toisin sanota)
+- "sana you": your (Your Song, Save Your Tears), noin 2 200 biisiä. Hyväksyin vain you're, you've, yourself ja U.
+- "ei, en, no tai never": can't, won't, ain't, nothing, nobody (Can't Stop the Feeling), noin 1 400 biisiä. Hyväksyin not ja cannot.
+- "mennä, lähteä, go tai leave": gonna (Never Gonna Give You Up), noin 440 biisiä.
+- "tie, katu tai matka": way tarkoittaa usein tapaa (I Want It That Way), noin 760 biisiä. Hyväksyin vain my way, own way, long way, one way, way home, all the way ja way back.
+- "kuu tai moon": kuukaudet (Elokuu, Toukokuu). Kirjaimet ovat nimessä, mutta tarkoitus on eri.
+- "eläin": lohikäärme, dragon ja yksisarvinen HYVÄKSYTTIIN. Käärmeen tms. kantasanan sisältäviä sukunimiä ei etsitty.
+- "tanssilaji": rock ja rock'n'roll (I Love Rock 'n' Roll). Se on myös tanssi, mutta lähes kaikki rock-biisit kävisivät.
+- "joulukuu" ei ole joulu, eikä joulu ole "juhla"-kysymyksessä mukana, koska joululla on oma kysymys.
+- "alkoholijuoma": pullo ja bottle (Message in a Bottle) jätettiin pois.
+- "kaupunki, kylä, city tai town": ghetto ja suburb jätettiin pois, lähiö HYVÄKSYTTIIN.
+- "aina, forever": endless ja ever (Best Song Ever, Endless Love) jätettiin pois.
+- "takaisin, back, again": return, paluu, one more time ja encore jätettiin pois.
+- "nukkua, uni": lullaby, insomnia ja unelma jätettiin pois.
+- "metsä, vuori": jungle, viidakko ja kallio jätettiin pois.
+- "aamu, ilta": dawn ja sunrise jätettiin pois. Tonight on kysymyksessä "tänään".
+- "helvetti, piru": demon ja evil jätettiin pois; saatana, Lucifer, inferno ja diablo HYVÄKSYTTIIN.
+- "kuningas": keisari ja emperor jätettiin pois; royal HYVÄKSYTTIIN.
+- "suomalainen duo": tilapäiset parit (Cheek ja Jukka Poika, Elastinen ja Iso H, Siiri ja Ella, Aki ja Turo). Pitääkö yhteisen biisin tehneet kaksi artistia hyväksyä duoksi? Nykyinen peli hylkää useimmat.
+- "suomalainen duo": Ruusut, Movetron ja Gimmel hylätään. Kokoonpanoa ei tarkistettu.
+- "The Voice -valmentaja tai finalisti": pelaaja vastaa myös juontajia. Heitä ei lisätty.
+- "naisen/miehen nimi": Mrs. Robinson ja Maradona HYVÄKSYTTIIN, koska sukunimikin on ihmisen nimi.
+- "soitin": merkki soittimena. Fender, Gibson, Steinway ja Hammond käyvät jo, Yamaha lisättiin syntetisaattorin rinnalle.
+- "nimessä on enintään neljä kirjainta": pelaaja voi laskea välilyönnin tai numeron mukaan. Ei muutettu.
+- "hittikieli": murteet, stadin slangi ja keksityt kielet (klingon, simlish). Slangi käy jo, keksityt eivät.

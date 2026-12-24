@@ -1,0 +1,111 @@
+# tarkennukset: "POIS sana" poistaa säännön, muut lisätään edellisen tiedoston sääntöön
+nimet-yo: -myötä, -kaamosyön, -yölöysi, -myötätuul*
+nimet-tanssi: -riddance, -guidance, -independance, -bailaa*, -bailan*, -bailaten, -abundance, -bailat*
+nimet-aurinko: -sun, en:sun, -sol, en:sol, -suns, en:suns
+nimet-kuu: -kuusamoon, -moonika, -*samoon
+nimet-tahti: -estar, -stellar, -alcastar, -monstar
+nimet-taivas: -taival, -taivahal, -skymning*, -skylar, -taivainen
+nimet-sade: -sadeness, -kitarain, -crusade, -raina, -ballade, -decade, -*crusade, -parade
+nimet-meri: -mere, -meridian, -merida, -merengue, -meriam, -merikoski, -*someri
+nimet-tuli: -flamenco, -flamingo*, -burnside
+nimet-tytto: -chicago, -chicano, -chicabum, -chicks
+nimet-baby: -babymetal, -babette, -babyshambles
+nimet-elama: -vie, en:vie, -liv
+nimet-koti: -koto, -kotoba, -kotodama, -hem, -homer*, -kotoisin
+nimet-dream: -reve*, en:reve, en:reves
+nimet-rock: -rockford, -rockwilder, -rockefeller*
+nimet-vuodenaika: -vår, -vintergatan, -springsteen, -springfield, -springer
+nimet-kuukausi: -joulukuusi*, -joulukuuse*, -julio, -junior
+nimet-raha: -visa, -fortune, -buck, -köyhä*, -dime, -racks, -lotto*, -hillo, -monet, -wealth*, -palkkasot*, -rahasta*, -tuohi, -tuohta, -femma, -centrum
+nimet-puhelin: -called, -dialet*, -microphone, -"my number", -"your number", -soittaja, -"soita kitaraa", -"soita minulle balladi", -dial*og, -textures, -context, -text, -textures
+nimet-enkeli: -engle, -angelo*, -angelus, -angele*, -angeled, -enkel, -engels, -angelic*
+nimet-jumala: -"gott nytt", -"gott slut", -lord, en:lord, -zeus, -buddha
+nimet-hullu: -loka, -sekou, -sekoit*, -psychoph*, -psychoped*, -seko
+nimet-juhla: -bile, -bilen, -rave, -prom, -gala, -reiviluola*x, -bilet
+nimet-alkoholi: -wasted, -swine, -sober, -sobriety, -rum, en:rum, -corona, -bottle*, -pullo*, -vino, en:vino, -tippaleipä, -patron, -pub, -ginibre, -juomalaulu, -wineh*, -drinkw*
+nimet-tie: -way, "my way", "own way", "long way", "one way", "way home", "way back", "all the way", -kadu, -teitä, -thootie, -rue, "rue de", "rue du", "rue la", -byway, -routeen, -trips*x, -travolta, -katua, -tieto*
+nimet-silmat: -silmitön, -silmitt*, -peye, -neye, -popeye
+nimet-suudelma: -kissun, -kissim*, -kissäid*, -kissha, -kissling, -pussailuv*x
+nimet-itku: -cryo*, -cryp*, -cryst*
+nimet-hyvasti: -"see you", -"see ya", "see you later", "see you soon", "see you tomorrow", "see you again", "see you around", "see you tonight", -hyvästä, -"i can see you", -ciao, "ciao ciao", ciao
+nimet-tervehdys: -yo, -moi, fi:moi, -tere, -ola, -salute, -päivää, -salute, -salama, -hi, en:hi
+nimet-musta: -mustasukk*, -mustard, -musti, -blackpinkx, -negro, -nero, -mustank*
+nimet-valkoinen: -vita, -vit, -blanchet, "vita lamm"
+nimet-sininen: -bluesi*, -bluesn, -bluesette, -blues*
+nimet-punainen: -remastered, -*red, red, reds, infrared, -punat, -redem*
+nimet-aika: -*ajan, ajan, -laika, -*laika*, -aikaisin, -aika*uinen, -ajaton, -ajatus
+nimet-onni: -onneks*, -onnist*, -felicit*, felicita, felicidad, felicidades, -onnettomuu*
+nimet-yksin: -solo, -yksinoik*, -yksinpuh*, -yksinää*x
+nimet-peli: -pelicula*, -pelig*, -*kappel*, -kappelin, -*temppeli, -*temppelin, -humppeli, -romppeli, -pelia, -kappeli, -leip*, -*koppeli, -peliran*
+nimet-tuuli: -tuula, -tuuled, -tuulem*x, -windsor, -rewind, -windows
+nimet-lumi: -lume, -lumie*re, -lumin*, -plumet, -lumina, -lumou*, -*illume
+nimet-ala: -ala, -elä, -alas
+r8-biisi-nainen-mies: -*man, -*men, man, men, superman, batman, postman, starman, iceman, sandman, scatman, spaceman, loverman, policeman, boogeyman, bogeyman, boogieman, snowman, madman, hangman, candyman, englishman, ironman, fireman, fisherman, wellerman, handyman, soulman, lineman, salesman, milkman, boatman, caveman, gentleman, gentlemen, horsemen, rocketman, tinman, frenchman, doorman, conman, hitman, gunman, mailman, highwayman, watchman, showman, businessman, birdman, ragman, spiderman, woman, women, wonderwoman, catwoman, manpower, -*nainen, nainen, -ukkomet*, -ukkon*, -*naiset, naiset, -*mies, mies, *imies, lumimies, supermies, *smies, *omies, -naisk*x, -karl, -jätkän*, -donna
+r8-biisi-aamu-ilta: -*ilta, ilta, -*illan, illan, -*illat, illat, -*iltana, iltana, -*iltaan, kesäilta*, kesäill*, syysilta*, syysill*, saunailta, -haamu, -dawn, -sunrise, -eve, -manana, -illall*
+r8-biisi-aina: -ever, -endless*, -ikinä, -ikinen, -"ever after", -iäks*, -"till the end of time"
+r8-biisi-tanaan: -"tänä kylmänä", -"in the ayer", -huomenlahja*, -eilinor, -"tänä vuon", -huomenen
+r8-biisi-kaunis: -handsome, -gorgeous, -bellad*
+r8-biisi-helvetti: -evil, -antichrist, -666, -jumalauta, -hitto*, -tuone*, -manal*, -demon*, -riiv*
+r8-biisi-laulu-song: -ballad*, -anthem*, -melod*, -lullaby*, -symphony*, -sinfonia*, -sävel*, -hymn*, -virsi*, -tune*, -serenad*, -sonaatti*, -rhapsod*, -rapsod*, -unisong
+r8-biisi-ystava: -kaveriini*x
+r8-biisi-vesi: -joe*, joen, joella, joelle, joet, joessa, -rio, -veter*, -vete, -skriver, -arriver, -stream, -creek, -vetel*, -vedetx, -lagoon, -olivier
+r8-biisi-koko: -pienso, -mini, -klein, -suurlähe*
+r8-biisi-hyva-paha: -paholai*, -badding, -malone, -gutenberg*, -bad*ajoz
+r8-biisi-viimeinen: -ultimat*, -ultimix, -vika, -vikan, -vikat, -finally, -lasts, -premiere, -primal, -primate*
+r8-biisi-vapaa: -libertine*, -freedman*, -liberi, -liberace
+r8-biisi-katu-oh: -oo, -"oo oo", -wo, -ye, -uu, -woo, -"hei hei", -"hey hey", -"na na", -"da da da", -"doo doo", -"du du", -"ah ah", -"hey hey", -oho, -yea
+nimet-you: -your, -u, "4 u", "4u", "2 u", u, -yoru, -bayou, -yours, -taiyou, -dyou, -kyou, -voyou, -youk*, -ya, -you*n, -mayou, -youni*, -yoro*, -yob*, -yok*, -youm*
+s8-biisi-ilmansuunta: -sur, -suden, "del sur", -southampton, -lowest, -westerw*, -westway, -nord*x, -east*er*, -west*minster, -*lowest, -southgate, -westham
+s8-biisi-paiva: -päivi, -päivin*, -tag, "guten tag", -dagny, -dagsx, -dayton
+s8-biisi-ei: -cant, -aint, -wont, -einmal, -eien, -eins, -nothing, -nobody, -nowhere, -neverending, -et, fi:et, -none, -nor, -neither, -eis, -en, fi:en
+s8-biisi-tunne: -blues, -*heartbreak*, -heartbreak*, -trust, -crazy, -"crazy in love", -joyride*, -toive*, -toivoi*, -toivo, toivo, -tuntee*x, -lust*g, -missing*x, -lustig*, -passionf*, -courage, -crush, -comfort*, -delight, -suffer*, -kadun, -surpris*, -enjoy*
+s8-biisi-ranta: -bay, -rannanjär*, -saarijär*, -rantasalmi*, -riviera, -strand*, -rantaruots*
+s8-biisi-metsa: -metsäst*, -monte, -montana, -*lywoods, -hollywoods, -berg, -vuoriin, -hillsid*x, -*sberg, -woody*
+s8-biisi-valo: -avalon, -sateenvarjo*, -valonen, -lightning, -*slight, -lightyear, -shade*d, -valov*x, -lightskin*
+s8-biisi-lento: -vogel*, -flykt*, -lepat*, -lentz, -wingdings
+s8-biisi-juosta: -*run, run, outrun, overrun, -pirun, -walkure, -walküre
+s8-biisi-tule: -vem, -komment*, -kommiss*, -comincia, -komma, -ven, -*scome, -comet*, -comed*, -tultak*, -tulen, -tulee, tulee, tulen
+s8-biisi-my: -mina, -min
+s8-biisi-han: -shei*, -händ*, -häng*, -hänsch*, -hänsel, -shed*, -shek*, -shet*, -hänkk*, -shes*h, -shell*, -shev*, -sheh*, -hän*, hän, hänen, häntä, hänet, hänelle, hänellä, hänestä, hänkin, -shep*, -shem*
+s8-biisi-taru: -alien*, -ufo*, -skeleton*, -spook*, -hero*ism, -heron, -mummy, -santa*, "santa claus", "santa baby", "santa s", santas, "dear santa", "hey santa", "for santa", -spell*, -robin
+s8-biisi-soitin: -*horn, horn, -gibson, -808, -triang*, -kannella, -kannel*la, -whistling, -synth*etic, -basson, -harpun*, -fendi, -kannelt*, -moog, -drumless
+s8-biisi-tanssilaji: -"rock and roll", -"rock n roll", -"rock 'n' roll", -twisted, -twister*, -bump, -hustler*, -swings, -ballerin*, -rock*, "aserejé", asereje, -freestyle*, -stepp*
+s8-biisi-ylos: -mashup, -*loup, -beaucoup, -hup, -alasti*, -rup, -*lup, -upper*, -*arup, -sirup, -upea*, -alaskan
+s8-biisi-uusi: -*kuusi, -kuusi, -chaeyoung, -ny, -vanhem*, -*uusi, uusi, -oldenb*, -oldfield, -kuuset, -*uuden, -newey
+s8-biisi-kuuma: -fria, -kallk*, -kall, -*ffice, -*olice, -hotell*, -iced*x
+s8-biisi-laulaa: -hum, -serenad*, -whistl*, -cantat*, -karaokev*, -playab*, -playg*, -canto, -playstation*
+s8-biisi-kaupunki: -by, -ville, -ghetto*, -getto*, -suburb*, -hoodi*, -urban, -slummi*, -metropol*, -*town*send
+s8-biisi-lapsi: -nin*, -nina, -nino, -laps, -lapset*on, -kakar*x
+s8-biisi-taika: -under, -voodoo*, -wunderh*, -wunderb*um, -witchcraft
+s8-biisi-kiitos: -pyyd*, -tackl*, -favour*, -favor*, -pleasure*, -"excuse me", "excuse me"
+s8-biisi-koira-kissa: -gator*, -*kissa, kissa, kesäkiss*, emokissa, kollikissa, -*kissat, kissat, -chat, -cane, -facebookissa, -catalog*, -gaton
+s8-biisi-kuningas: -re, -cinderella, -emperor*, -keisar*, -empress, -mcqueen, -queenie*, -kungsleden, -rey*kjavik
+s8-biisi-ota-anna: -*ottaa, ottaa, -luottaa, -antoine*, -annawa, -annie, -annie*, -takeda, -antoinet*, -givenchy, -annal*, -annabella
+s8-biisi-menna: -gonna, -menne*, -vamos, vamos, -departed, -departure*, -meno*mesta, -goe*the, -menningen, -mene, fi:mene, -mein, -mee, fi:mee, -meet, -meen, fi:meen
+s8-biisi-takaisin: -return*, -encore, -"one more time", -"once more", -backing, -paluu*, -*paluu, -backdr*, -backbon*, -singback, -backseat*x
+s8-biisi-rikki: -*rikki, rikki, -rikkom*, -rikast*, -*erikki
+s8-biisi-usko-toivo: -hopea*, -hopei*, -hopera, -iltarusko, -*rusko, -hopeah*, -trot*, -hopsan
+s8-biisi-ovi: -tur, -*ovi, ovi, etuovi, takaovi, kotiovi, -*oven, oven, -portia
+s8-biisi-odottaa: -"hold on", -attendant*, -attend, -wartes*, -esperan*, -warten*b, -attention*
+s8-biisi-muistaa: -muistut*, -nostal*
+s8-biisi-nukkua: -lullab*, -insomn*, -snooz*, -unist*, -unil*ever, -*unta, unta, -*unet, unet, -*uni, uni, painajaisuni, talviuni, kaunosieluni
+s8-biisi-puhua: -sayang, -parole, -tellement, -kertoim*, -kertosäk*, -talkoo*, -sayon*, -tellus*, -sagan
+s8-biisi-katsoa: -se, -mirai*, -näkemi*, -nää, -mirac*, -miram*, -miran*, -seeing*x, -miria*, -mirella, -kattav*, -kattoon, -miraf*
+s8-biisi-stop: -seis, fi:seis, -wanderstop, -staydom, -stopa*
+s8-biisi-paras: -bestr*, -består, -bleib*, -bestä*, -ledbetter, -"number one", -bestsel*, -bestman, -besteht*, -bestimm*, -bestel*, -bestie*, -bestä*
+s8-biisi-radio: -*tv, tv, mtv, -montevideo, -wstv, -videodr*
+s8-biisi-liike: -bounc*, -wiggl*, -mover*, -movetron*, -pomp, -jumppa*, -jumping*x, -"rock your body", -movem*x
+s8-biisi-kun: -kunhan
+s8-biisi-nyt: -*now, now, -nytt*, -nytänd*
+s8-biisi-auto: -*ajo, ajo, -azucar, -screwdriver*, -kupla*, -*driver, driver, -*bajo, -*car, car, -kuplam*, -autotun*, -autor*, -autos*ug, -fordoma, -*ajot, ajot, kilpa*, -kilpa*, -ajaxi*
+s8-biisi-taalla: -alla, -tuollai*, -tuollas*, -therefore, -sinnen*, -heresy, -chere, -phere, -*here, here, -*there, there, -därf*, -ther*mal
+s8-biisi-yksi: -1, "become 1", "1 wish", "1 thing", "1 more", -ett, -una, -une, -eine, -ein, -un, -*one, one, anyone*x
+s8-biisi-kuin: -likely, -likey, -slike, -glike
+s8-biisi-yhdessa: -were, -well, -weve, -wed, -well, -vår*, -yhteisv*
+s8-biisi-ylla: -overture*, -underbar*, -*alla, -alla, fi:alla, -alle, fi:alle, -alta, fi:alta, -*over, over, hangover, takeover, leftover*, crossover, -sekunder, -kaikkialla, -overn*x, -underground*x, -*sunder*, -ylle, fi:yllä
+s8-biisi-loppu: -enda, -*ending, ending, -finals*x, -endless*, endless*, -finlandia*, -finally, -end*ast, -alkover*, -*sending
+s8-biisi-voima: -macht, -starkl*, -krafts*, -krafty, -starkw*, -mighty, -might, -energ*, -poderos*x, -heikko*la
+s8-biisi-herra: -"miss *", re:^(little |hey |oh |ms |dear )?miss (?!you|me|the|a|your|my|it|this|these|that|us|him|her|out|everything|being|those|when|what|home|love|an|to|and|u|ya|misery|is|missing|those|ing|at|in|on|how|of), -ladyb*, -herrain*x
+s8-biisi-ihmiset: -jokainen, -joku, joku, -jok*, -hombres
+nimet-vari: -väritt*
+nimet-ammatti: -kuninga*nx

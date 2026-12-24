@@ -1,0 +1,826 @@
+# nimi|mies/nainen/yhtye|tyylit|muut hakunimet
+Tapio Rautavaara|mies|isk
+Olavi Virta|mies|isk
+Annikki Tähti|nainen|isk
+Laila Kinnunen|nainen|isk,pop
+Ritva Kinnunen|nainen|isk
+Tamara Lund|nainen|isk
+Danny|mies|isk,pop
+Markku Aro|mies|isk,pop
+Fredi|mies|isk,pop
+Marion Rung|nainen|isk,pop|Marion
+Seija Simola|nainen|isk,pop
+Eino Grön|mies|isk
+Reijo Taipale|mies|isk
+Eini|nainen|isk,pop
+Meiju Suvas|nainen|isk,pop
+Kake Randelin|mies|isk
+Tauski|mies|isk|Tauski Peltonen
+Finlanders|yhtye|isk
+Souvarit|yhtye|isk
+Topi Sorsakoski|mies|isk|Topi Sorsakoski & Agents
+Agents|yhtye|isk
+Arja Koriseva|nainen|isk,pop
+Jamppa Tuominen|mies|isk
+Juha Vainio|mies|isk
+Esa Pakarinen|mies|isk
+Matti Esko|mies|isk
+Marita Taavitsainen|nainen|isk
+Anneli Mattila|nainen|isk
+Joel Hallikainen|mies|isk,pop
+Tapani Kansa|mies|isk,pop
+Virve Rosti|nainen|isk,pop|Vicky Rosti
+Lea Laven|nainen|isk,pop
+Saija Tuupanen|nainen|isk
+Johnny|mies|isk
+Ilkka Lipsanen|mies|isk
+Pasi Kaunisto|mies|isk
+Pepe Willberg|mies|isk,pop
+Ann Christine|nainen|isk,pop|Ann-Christine Nyström;Ann Christine Nyström
+Carola|nainen|isk,pop|Carola Standertskjöld
+Lasse Mårtenson|mies|isk,pop
+Erkki Junkkarinen|mies|isk
+Henry Theel|mies|isk
+Georg Malmstén|mies|isk
+Harmony Sisters|yhtye|isk
+Metro-Tytöt|yhtye|isk
+Brita Koivunen|nainen|isk
+Helena Siltala|nainen|isk
+Maynie Sirén|nainen|isk
+Vieno Kekkonen|nainen|isk
+Pirkko Mannola|nainen|isk
+Eila Pellinen|nainen|isk
+Eila Pienimäki|nainen|isk
+Marjatta Leppänen|nainen|isk
+Taisto Tammi|mies|isk
+Veikko Tuomi|mies|isk
+Kauko Käyhkö|mies|isk
+Matti Jurva|mies|isk
+Ture Ara|mies|isk
+Eugen Malmstén|mies|isk
+A. Aimo|mies|isk
+Matti Louhivuori|mies|isk
+Tuula Siponius|nainen|isk
+Eija Merilä|nainen|isk
+Jouko ja Kosti|yhtye|isk|Jouko & Kosti
+Kai Hyttinen|mies|isk
+Rainer Friman|mies|isk,pop
+Kisu|mies|isk|Kisu Jernström
+Riki Sorsa|mies|pop,isk
+Pave Maijanen|mies|pop
+Hannu Lehtonen|mies|isk
+Lasse Hoikka & Souvarit|yhtye|isk
+Teuvo Oinas|mies|isk
+Tomi Markkola|mies|isk
+Tommi Soidinmäki|mies|isk
+Pekka Himanka|mies|isk
+Kyösti Mäkimattila|mies|isk|Kyösti Mäkimattila & Varjokuva
+Varjokuva|yhtye|isk
+Yölintu|yhtye|isk
+Simo Silmu|mies|isk
+Hanna Talikainen|nainen|isk
+Ressu Redford|mies|pop,isk
+Bogart Co.|yhtye|pop
+Janne Hurme|mies|isk
+Janne Tulkki|mies|isk
+Jani Jalkanen|mies|isk
+Jani & Jetsetters|yhtye|isk
+Heidi Pakarinen|nainen|isk
+Heidi Kyrö|nainen|isk
+Kaija Lustila|nainen|isk
+Eija Kantola|nainen|isk
+Kaija Pohjola|nainen|isk
+Taiska|nainen|isk,pop
+Sari Nieminen|nainen|isk
+Mervi Koponen|nainen|isk
+Aija Puurtinen|nainen|pop
+Susanna Heikki|nainen|isk
+Tarja Lunnas|nainen|isk
+Taina Kokkonen|nainen|isk
+Paula Koskinen|nainen|isk
+Marita Taavitsainen Ja Eija Kantola|yhtye|isk
+Sonja Lumme|nainen|pop,isk
+Kaija Kärkinen|nainen|pop
+Ami Aspelund|nainen|pop
+Monica Aspelund|nainen|pop,isk
+Kirsi Ranto|nainen|isk
+Mikko Alatalo|mies|isk,pop
+Kikka Sirén|nainen|isk
+Jukka Raitanen|mies|isk
+Jukka Kuoppamäki|mies|isk,pop
+Mika Pohjonen|mies|isk
+Mikko Mäkeläinen|mies|isk
+Myrskylyhty|yhtye|isk
+Neljänsuora|yhtye|isk,pop
+Neljä Ruusua|yhtye|pop
+Charles Plogman|mies|isk,pop
+Marko Maunuksela|mies|isk
+Antti Ketonen|mies|isk,pop
+Tomi Metsäketo|mies|isk
+Johanna Debreczeni|nainen|isk
+Jonna Tervomaa|nainen|pop
+Amadeus Lundberg|mies|isk
+Kyösti Mäkimattila ja Varjokuva|yhtye|isk
+Jouni Keronen|mies|isk
+Henri Stén|mies|isk
+Aleksanteri Hakaniemi|mies|isk
+Pekka Mikkola|mies|isk
+Jenna Bågeberg|nainen|isk
+Marika Krook|nainen|pop
+Edea|yhtye|pop
+Marco Lundberg|mies|isk
+Sinitaivas|yhtye|isk
+Taikakuu|yhtye|isk
+Komiat|yhtye|isk
+Pekkaniskan Pojat|yhtye|isk
+Tulipunaruusut|yhtye|isk
+Mari Laasonen|nainen|isk
+Arja Havakka|nainen|isk
+Kristiina Hautala|nainen|isk,pop
+Päivi Paunu|nainen|isk,pop
+Viktor Klimenko|mies|isk
+Kim Lönnholm|mies|pop,isk
+Harri Marstio|mies|isk,pop
+Markku Suominen|mies|isk
+Eero Aven|mies|isk
+Eero Avén|mies|isk
+Esko Rahkonen|mies|isk
+Kalevi Korpi|mies|isk
+Four Cats|yhtye|isk
+Jörgen Petersen|mies|isk
+Eero Raittinen|mies|pop
+Eero ja Jussi|yhtye|pop,isk|Eero & Jussi;Eero, Jussi & The Boys
+Kivikasvot|yhtye|isk
+Solistiyhtye Suomi|yhtye|isk
+Reijo Kallio|mies|isk
+Hiski Salomaa|mies|isk
+Arthur Kylander|mies|isk
+Reino Helismaa|mies|isk
+Justeeri|yhtye|isk
+Erkki Liikanen|mies|isk
+Simo Salminen|mies|isk
+Matti Kuusla|mies|isk
+Jorma Kääriäinen|mies|isk
+Vexi Salmi|mies|isk
+Kojo|mies|pop
+Jean S.|yhtye|isk
+Jore Marjaranta|mies|pop
+Samuli Edelmann|mies|pop,isk
+Sani|nainen|pop
+Laura Voutilainen|nainen|pop,isk
+Jarkko Ahola|mies|isk
+Waltteri Torikka|mies|isk,pop
+Diandra|nainen|pop,isk
+Jannika B|nainen|pop
+Fintelligens|yhtye|rap
+Kapasiteettiyksikkö|yhtye|rap
+Tippa-T|mies|rap|Tippa
+Gettomasa|mies|rap
+Pyhimys|mies|rap
+Ruger Hauer|yhtye|rap
+Ibe|mies|rap
+Turisti|mies|rap
+Sexmane|mies|rap
+Cledos|mies|rap
+Uniikki|mies|rap
+Brädi|mies|rap
+Spekti|mies|rap
+Paperi T|mies|rap
+Asa|mies|rap|Avain
+Steen1|mies|rap
+Notkea Rotta|mies|rap
+Raptori|yhtye|rap
+Mercedes Bentso|nainen|rap
+F3M|nainen|rap
+Costee|mies|rap
+averagekidluke|mies|rap
+Gasellit|yhtye|rap
+Redrama|mies|rap
+Tasis|mies|rap
+Iso H|mies|rap
+Andu|mies|rap
+Eevil Stöö|mies|rap
+Koksu Koo|mies|rap
+DJ Kridlokk|mies|rap
+Kube|mies|rap
+Stig|mies|pop,rap|Stig Dogg
+Särre|mies|rap
+Lord Est|mies|rap
+Tuomas Kauhanen|mies|rap
+Aste|mies|rap
+Timo Pieni Huijaus|mies|rap
+Kemmuru|yhtye|rap
+Jontti & Shaka|yhtye|rap
+Joosu J|mies|rap
+Solonen & Kosola|yhtye|rap
+Ezkimo|mies|rap
+Seremoniamestari|yhtye|rap|Ceebrolistics
+Nikke Ankara|mies|rap
+Kaucas|yhtye|rap
+Lauri Haav|mies|pop
+Yeboyah|nainen|rap,pop
+Sofa|nainen|rap,pop
+Adikia|nainen|rap
+Sini Sabotage|nainen|rap
+Nöyrä|nainen|rap
+Mariska|nainen|rap,pop
+Julma Henri|mies|rap
+Ruudolf|mies|rap
+Karri Koira|mies|rap,pop
+Julma-Henri & RPK|yhtye|rap
+Laineen Kasperi|mies|rap
+Ameeba|mies|rap
+Rähinä Live|yhtye|rap
+Kuningas Pähkinä|mies|rap
+Eedee|mies|rap
+Prinssi Jusuf|mies|rap
+Musta Barbaari|mies|rap
+Matinpoika|mies|rap
+Jodarok|mies|rap
+VilleGalle|mies|rap|Ville Galle
+Jare & VilleGalle|yhtye|rap
+Hassan Maikal|mies|rap
+Melo|mies|rap
+BIZI|mies|rap
+Ahmed Ahne|mies|rap
+Vesterinen Yhtyeineen|yhtye|pop
+Lukas Leon|mies|pop,rap
+Pajafella|mies|rap
+MKN|mies|rap
+Skandaali|mies|rap
+Kingfish|mies|rap
+Uusi Fantasia|yhtye|pop
+Heikki Kuula|mies|rap
+Super Janne|mies|rap
+Aztra|mies|rap
+Bill Skins Fifth|mies|rap
+Etta|nainen|pop,rap
+Behm|nainen|pop
+Mirella|nainen|pop
+Isac Elliot|mies|pop
+Ellinoora|nainen|pop
+Evelina|nainen|pop
+Abreu|nainen|pop|Anna Abreu
+Reino Nordin|mies|pop
+Pete Parkkonen|mies|pop
+Tuure Boelius|mies|pop
+Vesta|nainen|pop
+View|nainen|pop
+Nelli Matula|nainen|pop
+Aki Tykki|mies|pop
+Hanna Pakarinen|nainen|pop
+Kristiina Brask|nainen|pop
+Ari Koivunen|mies|pop
+Tiktak|yhtye|pop
+Gimmel|yhtye|pop
+XL5|yhtye|pop
+Jippu|nainen|pop
+Johanna Kurkela|nainen|pop
+Saara Aalto|nainen|pop
+Ida Paul & Kalle Lindroth|yhtye|pop
+Ida Paul|nainen|pop
+Kalle Lindroth|mies|pop
+Benjamin|mies|pop|Benjamin Peltonen
+Tuuli Okkonen|nainen|pop
+Maria Lund|nainen|pop
+Mira Luoti|nainen|pop
+Johanna Försti|nainen|pop
+Jonne Aaron|mies|pop
+Kasperi Kouki|mies|pop
+Knipi|mies|pop
+Ilta|nainen|pop
+Emma Salokoski|nainen|pop
+Emma Salokoski Ensemble|yhtye|pop
+Koop Arponen|mies|pop
+Mikko Harju|mies|pop
+Elias Kaskinen|mies|pop
+Elias Kaskinen & Päivän Sankarit|yhtye|pop
+Kaisa Ranta|nainen|pop
+Krista Siegfrids|nainen|pop
+Softengine|yhtye|pop
+Satin Circus|yhtye|pop
+Roope Salminen & Koirat|yhtye|rap,pop
+Atomirotta|yhtye|rap,pop
+Elokuu|yhtye|rap,pop
+Raappana|mies|pop
+Nopsajalka|mies|pop
+Jontte Valosaari|mies|pop
+Jesse Kaikuranta|mies|pop,isk
+Sara Siipola|nainen|pop
+Keko Salata|mies|rap,pop
+Windows95man|mies|pop
+Joalin|nainen|pop
+Alma|nainen|pop
+Sofia Zida|nainen|pop
+Pihlaja|mies|pop
+Topi Saha|mies|pop
+Mikko Kuustonen|mies|pop
+Saimaa|yhtye|pop
+Kaartamo|mies|pop
+Jannika Wirtanen|nainen|pop
+Iisa|nainen|pop
+Scandinavian Music Group|yhtye|pop
+Ultra Bra|yhtye|pop
+Kerkko Koskinen Kollektiivi|yhtye|pop
+Samae Koskinen|mies|pop
+Taikapeili|yhtye|pop
+Ainoa|yhtye|pop
+Hausmylly|yhtye|pop
+Mamba|yhtye|pop
+Tuuliajolla|yhtye|pop
+Antti Railio|mies|pop
+Suvi Vesamo|nainen|pop
+Ronya|nainen|pop
+Rosita Luu|nainen|pop
+Lxandra|nainen|pop
+Oku Luukkainen|mies|pop
+Emilia Vikman|nainen|pop
+Viivi|nainen|pop
+Ege Zulu|mies|pop
+Jenni Rope|nainen|pop
+Kiki Hurula|nainen|pop
+Laura Närhi|nainen|pop
+Kemopetrol|yhtye|pop
+Aki Sirkesalo|mies|pop
+Tuomari Nurmio|mies|pop
+Leif Lindeman|mies|isk
+Kerkko Koskinen|mies|pop
+Johanna Iivanainen|nainen|pop
+Petri Munck|mies|isk
+Petri Laaksonen|mies|isk,pop
+Osmo Ikonen|mies|pop
+Mikael Konttinen|mies|pop
+Eläkeläiset|yhtye|isk
+Kuunkuiskaajat|yhtye|isk,pop
+Taneli Mäkelä|mies|isk
+Dallapé|yhtye|isk
+Mikko Hollmén|mies|isk
+Tapio Heinonen|mies|isk
+Rauli Somerjoki|mies|isk
+Liisa Tavi|nainen|pop
+Anki Lindqvist|nainen|pop
+Cumulus|yhtye|isk,pop
+Hortto Kaalo|yhtye|isk
+Seitsemän Seinähullua Veljestä|yhtye|isk
+Kristian|mies|isk
+Merja Rantamäki|nainen|isk
+Leena Rantanen|nainen|isk
+Muska|nainen|pop,isk
+Sammy Babitzin|mies|isk
+Anna Babitzin|nainen|isk
+Anna Hanski|nainen|isk,pop
+Lea Laven & Tapani Kansa|yhtye|isk
+Irina|nainen|pop
+Irina Milan|nainen|isk,pop
+Sakari Kuosmanen|mies|isk,pop
+Turo's Hevi Gee|yhtye|isk
+Aarne Tenkanen|mies|isk
+# laajennus: pelin iskelmä-, rap- ja pop-artistilistoilta
+Anne Mattila|nainen|isk
+Armi Aavikko|nainen|isk
+Danny & Armi|yhtye|isk
+Jaakko Teppo|mies|isk
+Mona Carita|nainen|isk
+Anneli Saaristo|nainen|isk
+Teppo Ruohonen|mies|isk
+Matti Ruohonen|mies|isk
+Antti Huovila|mies|isk
+Anita Hirvonen|nainen|isk
+Mira Sunnari|nainen|isk
+Annika Eklund|nainen|isk
+Saija Varjus|nainen|isk
+Veikko Lavi|mies|isk
+Sauli Lehtonen|mies|isk
+Jukka Hallikainen|mies|isk
+Kristina Hautala|nainen|isk
+Martti Innanen|mies|isk
+Eemeli|mies|isk
+Martti Servo|mies|isk
+Martti Servo & Napander|yhtye|isk
+Markus Allan|mies|isk
+Tarja Ylitalo|nainen|isk
+Eveliina Kurki|nainen|isk
+Kai Lind|mies|isk
+Matti Heinivaho|mies|isk
+Kari Vepsä|mies|isk
+Lasse Liemola|mies|isk
+Aki Samuli|mies|isk
+Hanna Ekola|nainen|isk
+Ritva Oksanen|nainen|isk
+Tauno Palo|mies|isk
+Marko Haavisto|mies|isk
+Marko Haavisto & Poutahaukat|yhtye|isk
+Vera Telenius|nainen|isk
+Timo Koivusalo|mies|isk
+Laila Halme|nainen|isk
+Ragni Malmstén|nainen|isk
+Kim Floor|mies|isk
+Ansa Ikonen|nainen|isk
+Tea Hiilloste|nainen|isk
+Leif Wager|mies|isk
+Tuula Amberla|nainen|isk
+Kari Kuuva|mies|isk
+Jarkko ja Laura|yhtye|isk
+Matti Salminen|mies|isk
+Juhamatti|mies|isk
+Teijo Joutsela|mies|isk
+Arja Saijonmaa|nainen|isk
+Ferry Graf|mies|isk
+Humppa-Veikot|yhtye|isk
+Teemu Roivainen|mies|isk
+Seppo Ruohonen|mies|isk
+Nina Tapio|nainen|isk
+Jaakko Gauriloff|mies|isk
+Seija Lampila|nainen|isk
+Elina Vettenranta|nainen|isk
+Marja-Liisa Kuosmanen|nainen|isk
+Charlies|yhtye|isk
+Hurma|yhtye|isk
+Aikamiehet|yhtye|isk
+Topi ja Toivottomat|yhtye|isk
+Vilperin Perikunta|yhtye|isk
+Risto Nevala|mies|isk
+Dimitri Sjöberg|mies|isk
+Johanna Pakonen|nainen|isk
+Maria Tyyster|nainen|isk
+Antti Raiski|mies|isk
+Rita Elmgren|nainen|isk
+Arto Nuotio|mies|isk
+Helka Hynninen|nainen|isk
+Irmeli Mäkelä|nainen|isk
+Jokke Seppälä|mies|isk
+Jaska Mäkynen|mies|isk
+Jani Jalkanen ja Hänen Orkesterinsa|yhtye|isk
+Neitoset|yhtye|isk
+Isto Hiltunen|mies|isk
+Kike Elomaa|nainen|isk
+Matti Nykänen|mies|isk
+Seppo Närhi|mies|isk
+Johanna Tukiainen|nainen|isk
+Aarne Salonen|mies|isk
+Aapo Similä|mies|isk
+Viola Turpeinen|nainen|isk
+Eija Sinikka|nainen|isk
+Tommy Tuomikoski|mies|isk
+Ritva Mustonen|nainen|isk
+Seija Karpiomaa|nainen|isk
+Tiina Räsänen|nainen|isk
+Ville Alanko|mies|isk
+Seminaarinmäen mieslaulajat|yhtye|isk
+Jore & Zpoppa|yhtye|rap
+Paleface|mies|rap
+Setä Tamu|mies|rap
+Kuningas Pähkinä & Setä Tamu|yhtye|rap
+Jambo|mies|rap
+William|mies|rap
+Adi L Hasla|mies|rap
+Ares|mies|rap
+Jesse Markin|mies|rap
+Seksikäs-Suklaa|mies|rap
+Dosdela|mies|rap
+Seksikäs-Suklaa & Dosdela|yhtye|rap
+Solonen|mies|rap
+Costi|nainen|rap
+Stepa|mies|rap
+Jare Brand|mies|rap
+Aivovuoto|yhtye|rap
+Pehmoaino|nainen|rap
+Ahti|mies|rap
+OG Ulla-Maija|mies|rap
+MKDMSK|mies|rap
+Gracias|mies|rap
+Pasi ja Anssi|yhtye|rap
+Kymppilinja|yhtye|rap
+Kuningasidea|yhtye|rap
+Mäkki|mies|rap
+Voli|mies|rap
+Juno|mies|rap
+Tuuttimörkö|mies|rap
+Noah Kin|mies|rap
+Arttu Lindeman|mies|rap
+Mouhous|yhtye|rap
+TCT|yhtye|rap
+YB026|mies|rap
+Signmark|mies|rap
+Amoc|mies|rap
+F3miii|nainen|rap
+Mansesteri|yhtye|rap
+Tommishock|mies|rap
+Lommo|mies|rap
+Hugo|mies|rap
+Edorf|mies|rap
+HesaÄijä|mies|rap
+Justimus|yhtye|rap
+RPK|mies|rap
+RosvoSektori|yhtye|rap
+Profeetat|yhtye|rap
+PastoriPike|mies|rap
+Blacflaco|mies|rap
+Likanen Etelä|yhtye|rap
+Jokrates|mies|rap
+Överi|yhtye|rap
+Jore|mies|rap
+Zpoppa|mies|rap
+Davy|mies|rap
+Ramses II|mies|rap
+Rockin da North|yhtye|rap
+Lähiöbotox|yhtye|rap
+Roope Salminen|mies|rap
+keiju|nainen|rap
+Axel Kala|mies|rap
+Van Hegen|mies|rap
+Lage|mies|rap
+Bat & Ryyd|yhtye|rap
+Horse Attack Sqwad|yhtye|rap
+Hank Solo|mies|rap
+Cavallini|mies|rap
+Veljenpojat|yhtye|rap
+Yön Polte|yhtye|rap
+Kapteeni Ä-ni|mies|rap
+Puhuva Kone|mies|rap
+Kirka Rapitzin|mies|rap
+Louie Blue|mies|rap
+Töölön Ketterä|yhtye|rap
+Kosola|mies|rap
+Vepu|mies|rap
+Mikael Laurent|mies|rap
+Hussa|mies|rap
+Karim B|mies|rap
+Ritarikunta|yhtye|rap
+Louna0nline|nainen|rap
+Áilu Valle|mies|rap
+Sere|mies|rap
+Mäk Gälis|mies|rap
+Kana|nainen|rap
+OG Ikonen|mies|rap
+Liisanpuisto|yhtye|rap
+Hannibal & Soppa|yhtye|rap
+Laineen Kasperi & Palava Kaupunki|yhtye|rap
+Are|mies|rap
+SMC Lähiörotat|yhtye|rap
+5th Element|yhtye|rap
+Joniveli|mies|rap
+Soul Captain Band|yhtye|rap
+Ruudolf & Karri Koira|yhtye|rap
+Euro Crack|yhtye|rap
+Edu Kehäkettunen|mies|rap
+Markat Takas!|yhtye|rap
+Reilukerho|yhtye|rap
+Päkä|mies|rap
+Musta Hanhi|mies|rap
+Kolmiodraama|yhtye|rap
+Jami Faltin|mies|rap
+Trilogia|yhtye|rap
+Luomuhappo|mies|rap
+Eino Antiwäkki|mies|rap
+Draama-Helmi|nainen|rap
+Ossi Ketola|mies|rap
+Karoliina Niskanen|nainen|rap
+Memmy Posse|yhtye|rap
+Emma & Matilda|yhtye|pop
+Lyyti|nainen|pop
+Aksel Kankaanranta|mies|pop
+KAJ|yhtye|pop
+Poju|mies|pop
+Cristal Snow|mies|pop
+Tiisu|yhtye|pop
+helmi marleena|nainen|pop
+Tuuli|nainen|pop
+Aliisa Syrjä|nainen|pop
+Antti Paalanen|mies|pop
+Mascara|yhtye|pop
+Samuell|mies|pop
+Waldo's People|yhtye|pop
+Eino ja Aapeli|yhtye|pop
+Munamies|mies|pop
+HurHur|mies|pop
+Lissut|yhtye|pop
+Marilii|nainen|pop
+Smurffit|yhtye|pop
+A-tyyppi|mies|pop
+Janna|nainen|pop
+Ruusut|yhtye|pop
+Maarit Hurmerinta|nainen|pop
+Maarit|nainen|pop
+Suurlähettiläät|yhtye|pop
+Valvomo|yhtye|pop
+2. Maanantai|yhtye|pop
+Puolikuu|yhtye|pop
+Sandhja|nainen|pop
+Aamupojat|yhtye|pop
+Ikuinenkesä|yhtye|pop
+Arppa|mies|pop
+Teleks|yhtye|pop
+CatCat|yhtye|pop
+Helly Luv|nainen|pop
+Herrat|yhtye|pop
+Minttu|nainen|pop
+Finnish Hockey Mafia|yhtye|pop
+Axel Ehnström|mies|pop
+Pernilla Karlsson|nainen|pop
+Sebastian Rejman|mies|pop
+Nina Åström|nainen|pop
+Eurooppa 3|yhtye|pop
+Norma John|yhtye|pop
+Alina Burnet|nainen|pop
+Yona|nainen|pop
+PistePiste|mies|pop
+ellimei|nainen|pop
+Lilja Lundén|nainen|pop
+Laura Sippola|nainen|pop
+Laura Moisio|nainen|pop
+Kristiina Wheeler|nainen|pop
+Younghearted|yhtye|pop
+Ronja Stanley|nainen|pop
+Malla Malmivaara|nainen|pop
+Irina Björklund|nainen|pop
+Milana Misic|nainen|pop
+Kari Kuivalainen|mies|pop
+Jonna Geagea|nainen|pop
+Erika Sirola|nainen|pop
+Kalevauva.fi|yhtye|pop
+Antti Autio|mies|pop
+My First Band|yhtye|pop
+Lokku|yhtye|pop
+Samuli Laiho|mies|pop
+Maakuntaradio|yhtye|pop
+Mikki Kauste|mies|pop
+Ninni Poijärvi|nainen|pop
+Essi Wuorela|nainen|pop
+Minä ja Ville Ahonen|yhtye|pop
+Mikael Saari|mies|pop
+Masa Mainds|yhtye|pop
+Kauniit & Uhkarohkeat|yhtye|pop
+Belaboris|yhtye|pop
+Sima|yhtye|pop
+Pikku Kukka|yhtye|pop
+Paukkumaissi|yhtye|pop
+Marjo Leinonen|nainen|pop
+Tupakan Ystävät|yhtye|pop
+Emmi|nainen|pop
+Freeman|mies|pop
+Linda Lampenius|nainen|pop
+Samu Haber|mies|pop
+Rajaton|yhtye|pop
+Club For Five|yhtye|pop
+Ultramariini|yhtye|pop
+Kwan|yhtye|pop
+
+# käsin tarkistetut
+pois: I Wanna Know What Love Is; Ruma-Rilluma-Rei-Do Wah Diddy Diddy; Nose que debo hacer; Ode to Bilie Joe; Je t'aime, je t'adore; Mä vaikka lähtös voisin sstää; Mulle toimii se näin -It's Alright With Me; Piipi-Piipi; Uutta ja vanhaa 2; Finlanders tanssittaa; Yaeh Yeah; Strauss-tuokio 1; Uudelleen eilisee
+id: Raptori = 793916; Laineen Kasperi = 419145; Yeboyah = 10760334; Johanna Försti = 1668983; Redrama = 240944
+väärä artisti: View
+sija: Njet molotoff = 1500; Riipun = 5000; Kolmatta linjaa = 5000; Hiljaa virtaa joki = 5000; Kesäkuume = 6000
+# soittolistoilta löytyneet
+Juha Metsäperä|mies|isk
+Pasi Vainionperä|mies|isk
+Myrskytuuli|yhtye|isk
+Janne Raappana|mies|isk
+Olli Halonen|mies|isk
+T.T. Purontaka|mies|isk
+Mikko Mäkeläinen ja Myrskylyhty|yhtye|isk
+Lasse Hoikka|mies|isk
+Korsuorkesteri|yhtye|isk
+Armi ja Danny|yhtye|isk
+Unelmavävyt|yhtye|isk
+Channel Four|yhtye|isk
+Tanssiorkesteri Channel Four|yhtye|isk
+Tanssiorkesteri Syke|yhtye|isk
+Tanssiorkesteri Ässät|yhtye|isk
+Heikki Koskelo|mies|isk
+Anneli Pasanen|nainen|isk
+Jorma Juselius|mies|isk
+Kalevi Nyqvist|mies|isk
+Arto Sotavalta|mies|isk
+Markus Törmälä|mies|isk
+Riku Torkkeli|mies|isk
+Heli Ruotsalainen|nainen|isk
+FBI-Beat|yhtye|isk
+Martti Saarinen|mies|isk
+Anitta Mattila|nainen|isk
+Marko Lämsä|mies|isk
+Jukka Ruusumaa|mies|isk
+Mikko Pohjola|mies|isk
+Sami Keskitalo|mies|isk
+Raija Ruuska|nainen|isk
+Seppo Hanski|mies|isk
+Olli Helenius|mies|isk
+Janne Leino|mies|isk
+Kipparikvartetti|yhtye|isk
+Pepe Lauanne|mies|isk
+Esko Könönen|mies|isk
+Remonttimies|mies|isk
+Lemmenpyssyt|yhtye|isk
+Maarit Peltoniemi|nainen|isk
+Annika Pudas|nainen|isk
+Jules Varjola|mies|isk
+Miska Sebastian|mies|isk
+Faija|mies|isk
+Keijo-Antero|mies|isk
+Tapani Kansalainen|mies|isk
+Georg Ots|mies|isk
+Susanna Haavisto|nainen|isk
+Neljä Baritonia|yhtye|isk
+Hopeasiivet|yhtye|isk
+Huge L|mies|rap
+JuJu|mies|rap
+Joe L|mies|rap
+M//O|mies|rap
+Senya|nainen|rap
+Sliki|mies|rap
+Chebaleba|mies|rap
+Victor Nordis|mies|rap
+Sairas T|mies|rap
+Danitello|mies|rap
+JXO|mies|rap
+Aaro630|mies|rap
+MD$|mies|rap
+DAVI|mies|rap
+Pesso|mies|rap
+Saurus|yhtye|rap
+T Swoop|mies|rap
+KERZA|mies|rap
+Fabe|mies|rap
+Raama|mies|rap
+Wil|mies|rap
+Bablo|mies|rap
+Timi Lexikon|mies|rap
+Yksi totuus|yhtye|rap
+Majuri|mies|rap
+Lyttä|mies|rap
+Ex Tuuttiz|yhtye|rap
+El Migu|mies|rap
+Pyrythekid|mies|rap
+Kalle Kinos|mies|rap
+Leo Stillman|mies|rap
+Epelit|yhtye|rap
+Ernos|mies|rap
+Färmy|mies|rap
+HKI Crates|yhtye|rap
+MC Taakibörsta|yhtye|rap
+DJ Polarsoul|mies|rap
+Herra Huu|mies|rap
+Silkinpehmee|yhtye|rap
+Lucas|mies|rap
+T.O.A.|yhtye|rap
+Avain|mies|rap
+Joosu|mies|rap
+Lakko|mies|rap
+Konala Cartelli|yhtye|rap
+MEGA-Ertsi|mies|rap
+Sara Bee|nainen|rap
+Elias Gould|mies|rap
+OG Ikonen|mies|rap
+Epidemic|mies|rap
+Bee|nainen|pop
+Jani Wickholm|mies|pop
+Katri Ylander|nainen|pop
+Vilma Alina|nainen|pop
+Aurora|nainen|pop
+stella|nainen|pop
+Antti Kleemola|mies|pop
+DISCO|yhtye|pop
+Goldielocks|nainen|pop
+Ollie|mies|pop
+Rebekka Holi|nainen|pop
+Ina|nainen|pop
+AK|mies|pop
+HUGO|mies|pop
+Lili & Luna|yhtye|pop
+Ilpo Kaikkonen|mies|pop
+Kristian Meurman|mies|pop
+Stina Girs|nainen|pop
+Siiri Nordin|nainen|pop
+Retropop|yhtye|pop
+Chorale|yhtye|pop
+Heli Kajo|nainen|pop
+Sini Yasemin|nainen|pop
+Matti Johannes Koivu|mies|pop
+Sami Saari|mies|pop
+Ruusut|yhtye|pop
+Valovuosi|yhtye|pop
+Anki|nainen|pop
+Piritta|nainen|pop
+Titta|nainen|pop
+Kaksio|yhtye|pop
+Anna Järvinen|nainen|pop
+Regina|yhtye|pop
+Lemon|yhtye|pop
+Ida|nainen|pop
+Jonna|nainen|pop
+Berit|nainen|pop
+Lassi Valtonen|mies|pop
+Maxin|mies|pop
+Herrasmiesliiga|yhtye|pop
+Anneli Sari|nainen|pop
+Mariska & Pahat Sudet|yhtye|pop
+GG Caravan|yhtye|pop
+Vuokko Hovatta|nainen|pop
+Neon 2|yhtye|pop
+Anna Eriksson|nainen|pop
+Jussi Hakulinen|mies|pop
+Eva + Manu|yhtye|pop
+Hullujussi|yhtye|pop
+Figaro|yhtye|pop
+id: Alma = 10478743; Isac Elliot = 4452991
+nimi: Pa 2001 = PA 2001; Mc Rambo = MC Rambo

@@ -59,3 +59,9 @@ TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.
 - yc1-biisit (hitit-biisit yhteinen järjestys JSONin suosio-kentässä), yc2-kierrokset, yc3-uudet, yc4-faktat (Wikidata)
 - järjestys yd-jarjestys: yc3, yc2-muut (ilman hitit-rivejä), yc1. Älä lisää hitit-rivejä järjestystiedostoihin: ne sekoittavat yhteisen järjestyksen
 - tee_peli.py yhdistää saman biisin kirjoitusasut (in'/ing, wanna/want to)
+
+## Swarmi 24.12. klo 21.12-22.10 UTC
+- yf1-suomirock ja yf2-iskelmarap (30 000 suomalaista biisiä), yf3-ulkomaiset (32 000; aja yf3-rajaus.py, jos JSON tehdään uudelleen),
+  biisisaannot.py (automaattinen: uusi biisi yhdelle yleiselle listalle riittää), yf5-tulkinnat (kysymysten muut tulkinnat)
+- käyttäjän päätettävät rajatapaukset: kerays/yf5-huomiot.txt osa E
+- kesken: MusicBrainz-täydennys (yf2-iskelmarap.py mb + kokoa; yf1 noin 100-150 artistia)

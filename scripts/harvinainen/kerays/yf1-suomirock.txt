@@ -1,0 +1,638 @@
+# nimi | tyylit | laatu | kieli (fi/en/fien) | [Deezer-id:t]
+Pelle Miljoona | rock | mies | fi
+Pelle Miljoona Oy | rock | yhtye | fi
+Pelle Miljoona & 1980 | rock | yhtye | fi
+Pelle Miljoona & N.U.S. | rock | yhtye | fi
+Kolmas Nainen | rock | yhtye | fi
+Neljä Ruusua | rock pop | yhtye | fi
+CMX | rock | yhtye | fi
+Miljoonasade | rock pop | yhtye | fi
+Don Huonot | rock | yhtye | fi
+Zen Café | rock pop | yhtye | fi
+Egotrippi | rock pop | yhtye | fi
+Ultra Bra | pop | yhtye | fi
+Kemopetrol | pop | yhtye | en
+Klamydia | rock | yhtye | fi
+Ne Luumäet | rock | yhtye | fi
+Raptori | pop | yhtye | fi
+Tuomari Nurmio | rock | mies | fi
+Dave Lindholm | rock | mies | fien
+Sielun Veljet | rock | yhtye | fi
+Hassisen Kone | rock | yhtye | fi
+Ismo Alanko | rock | mies | fi
+Ismo Alanko Säätiö | rock | yhtye | fi
+Ismo Alanko Teholla | rock | yhtye | fi
+Kauko Röyhkä | rock | mies | fi
+Kauko Röyhkä & Narttu | rock | yhtye | fi
+Mamba | rock pop | yhtye | fi
+Neon 2 | pop | yhtye | fi
+Tehosekoitin | rock | yhtye | fi
+Kotiteollisuus | metalli rock | yhtye | fi
+Mokoma | metalli rock | yhtye | fi
+Viikate | metalli rock | yhtye | fi
+Stam1na | metalli rock | yhtye | fi
+Turmion Kätilöt | metalli rock | yhtye | fi
+Ruoska | metalli rock | yhtye | fi
+Timo Rautiainen & Trio Niskalaukaus | metalli rock | yhtye | fi
+Trio Niskalaukaus | metalli rock | yhtye | fi
+Timo Rautiainen | rock metalli | mies | fi
+Tiktak | pop rock | yhtye nainen | fi
+Irina | pop rock | nainen | fi
+Mira Luoti | pop | nainen | fi
+Scandinavian Music Group | pop | yhtye | fi
+Aknestik | rock | yhtye | fi
+Samuli Putro | pop rock | mies | fi
+Jonna Tervomaa | pop rock | nainen | fi
+Laura Närhi | pop | nainen | fi
+Maarit | pop rock | nainen | fi
+Mikko Alatalo | pop | mies | fi
+Hurriganes | rock | yhtye | en
+Sleepy Sleepers | rock | yhtye | fi
+Lapinlahden Linnut | pop | yhtye | fi
+Eläkeläiset | pop | yhtye | fi
+Kaseva | pop | yhtye | fi
+Wigwam | rock | yhtye | en
+Pantse Syrjä | rock | mies | fi
+Martti Syrjä | rock | mies | fi
+Pate Mustajärvi | rock | mies | fi
+Pave Maijanen | pop rock | mies | fi
+Mikko Kuustonen | pop rock | mies | fi
+Edu Kettunen | pop rock | mies | fi
+Hanoi Rocks | rock | yhtye | en
+Negative | rock | yhtye | en
+Apocalyptica | metalli rock | yhtye | en
+Children Of Bodom | metalli rock | yhtye | en
+Sonata Arctica | metalli rock | yhtye | en
+Stratovarius | metalli rock | yhtye | en
+Amorphis | metalli rock | yhtye | en
+Sentenced | metalli rock | yhtye | en
+Poets of the Fall | rock | yhtye | en
+Disco Ensemble | rock | yhtye | en
+French Films | rock pop | yhtye | en
+Yölintu | iskelma pop | yhtye | fi
+Uniklubi | rock | yhtye | fi
+Lovex | rock | yhtye | en
+Indica | pop rock | yhtye nainen | fien
+Tarot | metalli rock | yhtye | en
+Tarja | metalli rock | nainen | en
+Tarja Turunen | metalli rock | nainen | en
+Yö ja Olli Lindholm | rock | yhtye | fi
+Olli Lindholm | rock pop | mies | fi
+Michael Monroe | rock | mies | en
+The 69 Eyes | rock | yhtye | en
+Impaled Nazarene | metalli | yhtye | en
+Finntroll | metalli | yhtye | en
+Ensiferum | metalli rock | yhtye | en
+Korpiklaani | metalli | yhtye | fien
+Moonsorrow | metalli | yhtye | fi
+Turisas | metalli | yhtye | en
+Wintersun | metalli | yhtye | en
+Insomnium | metalli | yhtye | en
+Swallow the Sun | metalli | yhtye | en
+Battle Beast | metalli rock | yhtye | en
+Beast In Black | metalli rock | yhtye | en
+Brother Firetribe | rock | yhtye | en
+Santa Cruz | rock | yhtye | en
+Reckless Love | rock | yhtye | en
+Von Hertzen Brothers | rock | yhtye | en
+Rytmihäiriö | metalli | yhtye | fi
+Maj Karma | rock | yhtye | fi
+Kwan | pop | yhtye | en
+Bomfunk MC's | pop | yhtye | en
+Darude | pop | mies | en
+Husky Rescue | pop | yhtye | en
+Pepe Willberg | pop | mies | fi
+Tasavallan Presidentti | rock | yhtye | en
+Tabula Rasa | rock | yhtye | fi
+Alwari Tuohitorvi | rock | yhtye | fi
+Virtanen | rock | yhtye | fi
+Karma to Burn FI | rock | yhtye | en
+Kari Peitsamo | rock | mies | fi
+Ratsia | rock | yhtye | fi
+Ypö-Viis | rock | yhtye | fi
+Kollaa Kestää | rock | yhtye | fi
+Se | rock | yhtye | fi
+Lama | rock | yhtye | fi
+Terveet Kädet | rock | yhtye | fi
+Rattus | rock | yhtye | fi
+Kaaos | rock | yhtye | fi
+Apulanta | rock | yhtye | fi | SKIP
+Lapko | rock | yhtye | en
+The Crash | rock pop | yhtye | en
+The Flaming Sideburns | rock | yhtye | en
+22-Pistepirkko | rock | yhtye | en
+Leningrad Cowboys | rock | yhtye | en
+Agents | rock | yhtye | fi
+Topi Sorsakoski & Agents | rock iskelma | yhtye mies | fi
+Topi Sorsakoski | rock iskelma | mies | fi
+Jorma Kääriäinen | rock iskelma | mies | fi
+Remu | rock | mies | fien
+Remu Aaltonen | rock | mies | en
+Albert Järvinen | rock | mies | en
+Ville Leinonen | pop | mies | fi
+Liekki | rock pop | yhtye | fi
+Absoluuttinen Nollapiste | rock | yhtye | fi
+YUP | rock | yhtye | fi
+Jarkko Martikainen | rock | mies | fi
+Kingston Wall | rock | yhtye | en
+Waltari | rock metalli | yhtye | en
+Waldo's People | pop | yhtye | en
+Smack | rock | yhtye | en
+Peer Günt | rock | yhtye | en
+Zero Nine | rock | yhtye | en
+Havana Black | rock | yhtye | en
+Boycott | rock | yhtye | en
+Gringos Locos | rock | yhtye | en
+Melrose | rock | yhtye | en
+Broadcast | rock | yhtye | en | SKIP
+Bogart Co. | pop | yhtye | en
+Tauski | iskelma pop | mies | fi
+Kojo | rock | mies | en
+Riki Sorsa | pop rock | mies | fien
+Kim Lönnholm | pop | mies | fi
+Kaija Kärkinen | pop | nainen | fi
+Arja Koriseva | pop iskelma | nainen | fi
+Anna Hanski | pop iskelma | nainen | fi
+Anna Eriksson | pop iskelma | nainen | fi
+Sanna Kurki-Suonio | pop | nainen | fi
+Värttinä | pop | yhtye | fi
+Hausmylly | pop | yhtye | fi
+XL5 | pop | yhtye | fi
+Mikko Leppilampi | pop | mies | fi
+Mikael Konttinen | pop | mies | fi
+Johanna Kurkela | pop | nainen | fi
+Tommi Läntinen | rock | mies | fi
+Boogie Down | rock | yhtye | fi | SKIP
+Ressu Redford | pop | mies | en
+Hearthill | rock | yhtye | en
+Sir Elwoodin Hiljaiset Värit | rock | yhtye | fi
+Juha Lehti | rock | mies | fi
+Heikki Salo | rock pop | mies | fi
+Ville Valo | rock | mies | en
+VV | rock | mies | en
+Ville Valo & Agents | rock | yhtye | fi
+Lemmy & Co FI | rock | yhtye | en | SKIP
+Lyijykomppania | metalli rock | yhtye | fi
+Stone | metalli | yhtye | en
+Amoral | metalli | yhtye | en
+Norther | metalli | yhtye | en
+Kalmah | metalli | yhtye | en
+Diablo | metalli | yhtye | en
+Teräsbetoni | metalli rock | yhtye | fi
+Poisonblack | metalli rock | yhtye | en
+Charon | metalli rock | yhtye | en
+To/Die/For | metalli rock | yhtye | en
+Entwine | metalli rock | yhtye | en
+Before The Dawn | metalli | yhtye | en
+Shape of Despair | metalli | yhtye | en
+Oranssi Pazuzu | metalli | yhtye | fi
+Verjnuarmu | metalli | yhtye | fi
+Kivimetsän Druidi | metalli | yhtye | en
+Blind Channel | rock metalli | yhtye | en
+One Desire | rock | yhtye | en
+Arion | metalli | yhtye | en
+Amaranthe | metalli | yhtye | en | SKIP
+Lost Society | metalli | yhtye | en
+Bloodred Hourglass | metalli | yhtye | en
+Omnium Gatherum | metalli | yhtye | en
+Damn Seagulls | rock | yhtye | en
+Rubik | rock pop | yhtye | en
+Satellite Stories | pop rock | yhtye | en
+Magenta Skycode | rock pop | yhtye | en
+Regina | pop | yhtye | fi
+Pariisin Kevät | pop rock | yhtye | fi
+Ruger Hauer | pop | yhtye | fi | SKIP
+Pää Kii | rock | yhtye | fi
+Pertti Kurikan Nimipäivät | rock | yhtye | fi
+Lasten Hautausmaa | rock | yhtye | fi
+Risto | rock pop | yhtye | fi
+Jätkäjätkät | pop rock | yhtye | fi
+Litku Klemetti | pop rock | nainen | fi
+Ursus Factory | rock | yhtye | fi
+Maustetytöt | pop | yhtye nainen | fi
+Vesta | pop | nainen | fi
+Paperi T | pop | mies | fi | SKIP
+Pyhimys | pop | mies | fi | SKIP
+Ellinoora | pop | nainen | fi
+Mariska | pop | nainen | fi
+Mariska & Pahat Sudet | pop | yhtye nainen | fi
+Tuure Kilpeläinen ja Kaihon Karavaani | pop | yhtye mies | fi
+Tuure Kilpeläinen | pop | mies | fi
+Johannes Brotherus | pop | mies | fi
+Lauri Haav | pop | mies | fi
+Knipi | pop rock | mies | fi
+Mikko Pohjola | pop | mies | fi
+Emma Salokoski Ensemble | pop | yhtye nainen | fi
+Tommy Lindgren | pop | mies | fi | SKIP
+Don Johnson Big Band | pop | yhtye | en
+Asa | rap | mies | fi | SKIP
+Lauri Ylönen | rock pop | mies | en
+Lauri | rock pop | mies | en
+Dallas Superstars | pop | yhtye | en
+Private Line | rock | yhtye | en
+Bloodpit | rock | yhtye | en
+Technicolour | rock | yhtye | en
+End of You | rock | yhtye | en
+Iconcrash | rock | yhtye | en
+Sara | rock | yhtye | fi
+Kuusumun Profeetta | rock pop | yhtye | fi
+Moog Rock FI | rock | yhtye | en | SKIP
+Piirpauke | pop | yhtye | fi
+Pepe Ahlqvist | rock | mies | en
+Mikko Herranen | rock | mies | fi
+Hynynen | rock | mies | fi
+Jouni Hynynen | rock | mies | fi
+Jarkko Ahola | rock metalli | mies | fien
+Ari Koivunen | rock metalli | mies | en
+Raskasta Joulua | metalli rock | yhtye | fi
+Marko Hietala | rock metalli | mies | fien
+Tapio Wilska | metalli | mies | fi
+Suburban Tribe | rock metalli | yhtye | en
+Sub-Urban Tribe | rock metalli | yhtye | en
+Killer | pop | yhtye | en | SKIP
+Gimmel | pop | yhtye nainen | fi
+Hanna Pakarinen | pop rock | nainen | fien
+Jippu | pop | nainen | fi
+Kristiina Brask | pop | nainen | fi
+Mira | pop | nainen | fi | SKIP
+Astrid Swan | pop | nainen | en
+Lauri Tähkä & Elonkerjuu | pop | yhtye | fi
+Elonkerjuu | pop | yhtye | fi
+Eevil Stöö | rap | mies | fi | SKIP
+Loiri | pop | mies | fi | SKIP
+Kaj Chydenius | pop | mies | fi
+Freud Marx Engels & Jung | rock | yhtye | fi
+Trio Töykeät | pop | yhtye | fi | SKIP
+Nypykät | rock | yhtye | fi
+Juliet Jonesin Sydän | rock pop | yhtye | fi
+Matti Johannes Koivu | rock pop | mies | fi
+Karri Koira | pop | mies | fi | SKIP
+Lapinpolthajat | rock | yhtye | fi
+Keuhkot | rock | mies | fi
+Vilddas FI | pop | yhtye | fi | SKIP
+Noitalinna Huraa! | rock pop | yhtye nainen | fi
+Liikkuvat Lapset | rock pop | yhtye nainen | fi
+Sig | pop | yhtye | fi
+Kassu Halonen | pop | mies | fi
+Beat | pop | yhtye | fi | SKIP
+Ella ja Aleksi | pop | yhtye | fi | SKIP
+Ella Eronen | pop | nainen | fi | SKIP
+Kim Lonnholm | pop | mies | fi | SKIP
+Mikko Alatalo ja Rohkeat | pop | yhtye | fi | SKIP
+Finlanders | iskelma pop | yhtye | fi
+Taikakuu | iskelma pop | yhtye | fi
+Souvarit | iskelma pop | yhtye | fi
+Marita Taavitsainen | iskelma pop | nainen | fi
+Lea Laven | iskelma pop | nainen | fi
+Cisse Häkkinen | rock | mies | en
+Rock-Jerry | rock | mies | fi
+Matti Eskon Yhtye | iskelma | yhtye | fi | SKIP
+Pekka Ruuska | pop rock | mies | fi
+Pekka Streng | rock | mies | fi
+Jukka Tolonen | rock | mies | en | SKIP
+Jim Pembroke | rock | mies | en
+Finnforest | rock | yhtye | en | SKIP
+Royals | rock | yhtye | en | SKIP
+Elokuu | pop rap | yhtye | fi
+Jarkko Honkanen & Taiga | rock | yhtye | fi
+Bablo | rock | yhtye | fi
+Stella | pop | nainen | fi | SKIP
+Loost Koos | rap | yhtye | fi
+Atomirotta | rock pop | yhtye | fi
+Kakkahätä-77 | rock | yhtye | fi
+Haisuli | rap | mies | fi | SKIP
+Matti Jurva | pop | mies | fi | SKIP
+Hiidenkivi | rock | yhtye | fi | SKIP
+Kurjat | rock | yhtye | fi | SKIP
+Luonteri Surf | rock | yhtye | fi
+Notkea Rotta | rap | yhtye | fi | SKIP
+Jukka Nousiainen | rock | mies | fi
+Rauli Badding Somerjoki | rock | mies | fi | SKIP
+Pekka Simojoki | pop | mies | fi
+Block Buster | rock | yhtye | en
+Temple Balls | rock | yhtye | en
+Shiraz Lane | rock | yhtye | en
+Tuple | rock | yhtye | en
+Killer Aspect FI | rock | yhtye | en | SKIP
+Hidria Spacefolk | rock | yhtye | en | SKIP
+Jess And The Ancient Ones | rock | yhtye | en
+Children of the Sün | rock | yhtye | en | SKIP
+Kiuas | metalli | yhtye | en
+Thunderstone | metalli | yhtye | en
+Reverend Bizarre | metalli | yhtye | en
+Beherit | metalli | yhtye | en
+Dingo & Neumann FI | pop | yhtye | fi | SKIP
+Neumann | pop rock | mies | fi
+Pertti Neumann | pop rock | mies | fi
+Mirja Vesala | pop | nainen | fi | SKIP
+Yari | pop | mies | en
+Jani Wickholm | pop rock | mies | fi
+Stig | pop | mies | fi
+Antti Railio | rock | mies | fi
+Tuure Boelius | pop | mies | fi
+Diandra | pop | nainen | fi
+Saara Aalto | pop | nainen | fien
+Jannika B | pop | nainen | fi
+Kaisa Ranta | pop | nainen | fi | SKIP
+Osmo's Cosmos FI | pop | yhtye | fi
+Osmo Ikonen | pop | mies | en | SKIP
+Lenni-Kalle Taipale | pop | mies | fi | SKIP
+Iina Kuustonen | pop | nainen | fi | SKIP
+Herra Ylppö & Ihmiset | rock | yhtye | fi
+Herra Ylppö | rock | mies | fi
+Kerkko Koskinen Kollektiivi | pop | yhtye | fi
+Kerkko Koskinen | pop | mies | fi
+Vuokko Hovatta | pop | nainen | fi
+Terhi Kokkonen | pop | nainen | fi
+Paula Vesala | pop | nainen | fi
+Matti Mikkola FI | pop | mies | fi | SKIP
+Leri Leskinen | pop | mies | en | SKIP
+Aki Sirkesalo | pop | mies | fi
+Tarharyhmä | pop rap | yhtye | fi
+Värttinä & co | pop | yhtye | fi | SKIP
+Karjalan Sissit | metalli | yhtye | fi | SKIP
+Kuolleet Intiaanit | rock | yhtye | fi
+Tyrävyö | rock | yhtye | fi
+Vapaat Kädet | rock pop | yhtye | fi
+Kivikasvot | pop | yhtye | fi
+Cumulus | pop | yhtye | sv
+Finntrio | pop | yhtye | fi
+Agit-Prop | pop | yhtye | fi
+Hullujussi | pop | yhtye | fi
+Bepop | pop | yhtye | fi
+Meiju Suvas | pop iskelma | nainen | fi
+Kake Randelin | iskelma pop | mies | fi
+Armi ja Danny | pop | duo | fi
+Danny | pop | mies | fi
+Seppo Tammilehto | pop | mies | fi
+Tapani Kansa | pop iskelma | mies | fi
+Markku Aro | iskelma pop | mies | fi
+# toinen erä
+Pelle Miljoona & Rockers | rock | yhtye | fi
+Pelle Miljoona Unabomber | rock | yhtye | fi
+Kauko Röyhkä & Riku Mattila | rock | yhtye | fi
+Problems? | rock | yhtye | fi
+Appendix | rock | yhtye | fi
+Karanteeni | rock | yhtye | fi
+Loose Prick | rock | yhtye | fi
+Vandaalit | rock | yhtye | fi
+Sensuuri | rock | yhtye | fi
+Briard | rock | yhtye | en
+Maukka Perusjätkä | rock | mies | fi
+Geisha | rock | yhtye | fi
+Bluesounds | rock | yhtye | en
+Jussi & The Boys | rock | yhtye | fien
+Kontra | rock | yhtye | fi
+Pojat | rock | yhtye | fi
+Punk Lurex O.K. | rock | yhtye | fi
+Kumikameli | rock | yhtye | fi
+Radiopuhelimet | rock | yhtye | fi
+Aavikko | pop | yhtye | en
+Giant Robot | pop | yhtye | en
+Jimi Tenor | pop | mies | en
+Laika & The Cosmonauts | rock | yhtye | en
+Sweatmaster | rock | yhtye | en
+Xysma | metalli rock | yhtye | en
+Convulse | metalli | yhtye | en
+Demilich | metalli | yhtye | en
+Barathrum | metalli | yhtye | en
+Horna | metalli | yhtye | fi
+Behexen | metalli | yhtye | en
+Archgoat | metalli | yhtye | en
+Catamenia | metalli | yhtye | en
+Eternal Tears of Sorrow | metalli | yhtye | en
+Sinergy | metalli | yhtye | en
+Silentium | metalli | yhtye | en
+MyGrain | metalli | yhtye | en
+Profane Omen | metalli | yhtye | en
+Medeia | metalli | yhtye | en
+Fear of Domination | metalli | yhtye | en
+Wolfheart | metalli | yhtye | en
+Dawn of Solace | metalli | yhtye | en
+Black Sun Aeon | metalli | yhtye | en
+Hanging Garden | metalli | yhtye | en
+Ghost Brigade | metalli | yhtye | en
+Callisto | metalli | yhtye | en
+Rotten Sound | metalli | yhtye | en
+Kypck | metalli | yhtye | ru
+Ajattara | metalli | yhtye | fi
+Azaghal | metalli | yhtye | fi
+Crimfall | metalli | yhtye | en
+Celesty | metalli | yhtye | en
+Dreamtale | metalli | yhtye | en
+Altaria | metalli | yhtye | en
+Excalion | metalli | yhtye | en
+Burning Point | metalli | yhtye | en
+Heavy Metal Perse | metalli | yhtye | fi
+Whispered | metalli | yhtye | en
+Everfrost | metalli | yhtye | en
+Northern Kings | metalli rock | yhtye | en
+Machine Men | metalli | yhtye | en
+Sturm Und Drang | metalli rock | yhtye | en
+Huora | rock | yhtye | fi
+Vesterinen Yhtyeineen | rock pop | yhtye | fi
+Kairon; IRSE! | rock | yhtye | en
+Pintandwefall | rock | yhtye | en
+Plutonium 74 | rock | yhtye | fi
+Kumma Heppu & Lopunajan Voidellut | rock | yhtye | fi
+Mikko Joensuu | pop | mies | en
+Joensuu 1685 | rock | yhtye | en
+Siiri Nordin | pop | nainen | fi
+Uhrijuhla | rock | yhtye | fi
+Kauriinmetsästäjät | rock pop | yhtye | fi
+Pauli Hanhiniemi | rock | mies | fi
+Perunateatteri | rock | yhtye | fi
+Hehkumo | rock | yhtye | fi
+Sakari Kuosmanen | rock pop | mies | fi
+Heikki Silvennoinen | rock | mies | fi
+Q.Stone | rock | yhtye | en
+Honey B. & T-Bones | rock | yhtye | en
+Erja Lyytinen | rock | nainen | en
+Muska | pop rock | nainen | fi
+Jukka Kuoppamäki | pop | mies | fi
+Topmost | rock pop | yhtye | en
+Jormas | rock pop | yhtye | en
+Blues Section | rock | yhtye | en
+M.A. Numminen | pop | mies | fi
+Tumppi Varonen | rock | mies | fi
+Softengine | rock pop | yhtye | en
+Satin Circus | pop | yhtye | en
+Reino Nordin | pop | mies | fi
+Sami Saari | pop | mies | fi
+Jonne Aaron | pop rock | mies | fi
+Kotipelto | metalli rock | mies | en
+Cain's Offering | metalli | yhtye | en
+S-Tool | metalli | yhtye | en
+Samuli Edelmann | pop | mies | fi
+Tero Vaara | pop rock | mies | fi
+Jaakko Löytty | pop | mies | fi
+Terapia | pop rock | yhtye | fi
+Bass 'N Helen | pop | yhtye | en
+Jaakko Laitinen & Väärä Raha | pop | yhtye | fi
+Alivaltiosihteeri | pop | yhtye | fi
+Auri | metalli pop | yhtye | en
+Mikko Saarela | rock | mies | fi
+Sehr Schnell | rock | yhtye | fi
+Nolla Nolla Nolla | rock | yhtye | fi
+Harri Marstio | rock pop | mies | fi
+Kuudes Silmä | rock | yhtye | fi
+Keba | pop rock | yhtye | fi
+Dumari ja Spuget | rock | yhtye | fi
+Dumari & Spuget | rock | yhtye | fi
+Edu Kettunen & Fortune Riders | pop rock | yhtye | fi
+Rauli Badding Somerjoki & The Agents | rock | yhtye | fi
+Coitus Int | rock | yhtye | fi
+Juice Leskinen & Coitus Int | rock | yhtye | fi
+Eero Raittinen | rock pop | mies | fi
+Jussi Raittinen | rock pop | mies | fien
+Harmaat Pantterit | rock | yhtye | fi
+Yhdeksäs Aalto | pop | yhtye | fi
+Rockin' Horse FI | rock | yhtye | en
+Pate Mustajärvi & Agents | rock | yhtye | fi
+Clifters | rock pop | yhtye | fi
+Timo Kiiskinen | pop | mies | fi
+Juha Vainio | pop | mies | fi
+Esa Pulliainen | rock | mies | fi
+Esa Eloranta | pop | mies | fi
+Kim Herold | pop rock | mies | en
+Anna Abreu | pop | nainen | en
+Katri Ylander | pop rock | nainen | fi
+Pete Parkkonen | pop rock | mies | fien
+Jesse Kaikuranta | pop | mies | fi
+Kristian Meurman | pop | mies | fi
+Tomi Metsäketo | pop | mies | fi
+Ville Pusa | pop | mies | en
+Rajaton | pop | yhtye | fien
+Club for Five | pop | yhtye | fi
+Loituma | pop | yhtye | fi
+Ultramariini | pop | yhtye | fi
+Mustasch FI | rock | yhtye | en
+Dead by April FI | rock | yhtye | en
+Isac Elliot | pop | mies | en
+Evelina | pop | nainen | fi
+Ida Paul & Kalle Lindroth | pop | duo mies nainen | fi
+Tippa | rap | mies | fi
+Nelli Matula | pop | nainen | fi
+Vilma Alina | pop | nainen | fi
+Benjamin | pop | mies | en
+Karma FI | rock | yhtye | en
+# kolmas erä
+Mana Mana | rock | yhtye | fi
+Valvomo | rock | yhtye | fi
+Turo's Hevi Gee | rock metalli | yhtye | fi
+Nyrkkitappelu | rock | yhtye | fi
+Warmen | metalli | yhtye | en
+Cyan Kicks | rock | yhtye | en
+Battlelore | metalli | yhtye | en
+Martti Vainaa & Sallitut Aineet | rock | yhtye | fi
+Kylähullut | rock | yhtye | fi
+Jean S. | rock pop | yhtye | fi
+Penniless | rock | yhtye | en
+Studio Killers | pop | yhtye | en
+Räjäyttäjät | rock | yhtye | fi
+Steve 'n' Seagulls | rock | yhtye | en
+Circle | rock | yhtye | en
+Hevein | metalli | yhtye | en
+Amberian Dawn | metalli | yhtye | en
+Frontside Ollie | pop | yhtye | fi
+Deathchain | metalli | yhtye | en
+Lullacry | metalli rock | yhtye | en
+Dark Sarah | metalli | yhtye | en
+Skepticism | metalli | yhtye | en
+Mors Principium Est | metalli | yhtye | en
+Deep Turtle | rock | yhtye | en
+Tenhi | rock | yhtye | fi
+Brymir | metalli | yhtye | en
+Old Gods Of Asgard | rock metalli | yhtye | en
+Sotajumala | metalli | yhtye | fi
+Puolikuu | pop rock | yhtye | fi
+Kari Peitsamo ja Ankkuli | rock | yhtye | fi
+Kari Peitsamo & Ankkuli | rock | yhtye | fi
+Kari Peitsamon Skootteri | rock | yhtye | fi
+Oz | metalli rock | yhtye | en
+Ruusut | pop rock | yhtye | fi
+Death Hawks | rock | yhtye | en
+Tiisu | rock pop | yhtye | fi
+Blake | metalli rock | yhtye | en
+Elonkorjuu | rock | yhtye | en
+Velcra | metalli rock | yhtye | en
+Deuteronomium | metalli | yhtye | en
+Barren Earth | metalli | yhtye | en
+Shade Empire | metalli | yhtye | en
+One Morning Left | metalli | yhtye | en
+Los Bastardos Finlandeses | rock | yhtye | en
+Herra Heinämäen Lato-orkesteri | pop | yhtye | fi
+Stala & So. | rock | yhtye | en
+Endstand | rock | yhtye | en
+Grave Pleasures | rock | yhtye | en
+Beastmilk | rock | yhtye | en
+Flinch | rock | yhtye | fi
+The Black League | metalli rock | yhtye | en
+Daniel Lioneye | rock metalli | yhtye | en
+Bitch Alert | rock | yhtye | en
+The Dark Element | metalli rock | yhtye | en
+Carmen Gray | rock | yhtye | en
+Twilightning | metalli | yhtye | en
+Ember Falls | metalli | yhtye | en
+Leverage | metalli rock | yhtye | en
+Hexvessel | rock | yhtye | en
+Bodom After Midnight | metalli | yhtye | en
+Snow White's Poison Bite | rock | yhtye | en
+Marko Haavisto & Poutahaukat | rock | yhtye | fi
+Mannhai | rock | yhtye | en
+Ghost World | rock | yhtye | en
+Kuolemanlaakso | metalli | yhtye | fi
+Sinamore | metalli | yhtye | en
+Teddy & The Tigers | rock | yhtye | en
+1G3B | rock | yhtye | sv
+Kaunis Kuolematon | metalli | yhtye | fi
+Bob Malmström | metalli | yhtye | sv
+Sarcofagus | metalli rock | yhtye | en
+Retropop | pop | yhtye | fi
+Francine | rock | yhtye | en
+Hooded Menace | metalli | yhtye | en
+I Walk The Line | rock | yhtye | en
+Stalingrad Cowgirls | rock | yhtye | en
+Pepe Deluxé | pop | yhtye | en
+Saimaa | pop rock | yhtye | fi
+Tavaramarkkinat | pop rock | yhtye | fi
+Taikapeili | pop | yhtye | fi
+Younghearted | pop | yhtye | fi
+Remu & Hurriganes | rock | yhtye | en
+Jimsonweed | rock | yhtye | en
+Solonen & Kosola | rock pop | yhtye | fi
+Pihasoittajat | pop | yhtye | fien
+Hootenanny Trio | pop | yhtye | fi
+Eero ja Jussi | rock pop | yhtye | fi
+Norma John | pop | yhtye | en
+Yön Polte | rock | yhtye | fi
+Alamaailman Vasarat | rock | yhtye | fi
+The Verkkars | pop | yhtye | fi
+Virta | rock | yhtye | fi
+Arppa | pop rock | mies | fi
+Profeetat | rock | yhtye | fi
+HB | metalli | yhtye | fien
+Wheel | metalli rock | yhtye | en
+Marianas Rest | metalli | yhtye | en
+Lauri Porra | rock | mies | en
+Tuomas Holopainen | metalli | mies | en
+Emppu Vuorinen | metalli | mies | en
+Troy Donockley FI | rock | mies | en
+Kotipelto & Liimatainen | metalli rock | yhtye | en
+Kiki FI | rock | nainen | fi
+Kolme Naista FI | pop | yhtye | fi
+Olavi Uusivirta & FI | rock | mies | fi
+Mikko Mattila | rock | mies | fi
+Puntti Valtonen | rock | mies | fi
+Suurlähettiläät | rock | yhtye | fi
+Pohjannaula | rock | yhtye | fi
+Veeti & The Velvets | pop rock | yhtye | fi
+Mustat Lasit | rock | yhtye | fi
+Musta Paraati | rock | yhtye | fi
+Pyhät Nuket | rock | yhtye | fi
+500 Kg Lihaa | rock | yhtye | fi
+Särkyneet | rock | yhtye | fi
+Kohu-63 | rock | yhtye | fi
+Haavat | rock | yhtye | fi
+Kaihoro | rock pop | yhtye | fi
+Vasas Flora Och Fauna | pop rock | yhtye | sv

@@ -192,6 +192,12 @@ body:has(.h-vastattu) .h-tausta::before { height: 31%; }
 #h-kauppa .h-levy-etiketti, #h-kauppa .h-levy-tarra { fill: var(--tc); }
 #h-kauppa .h-levykansi text { font: 800 6.6px var(--display); fill: #17120a; }
 #h-kauppa .h-levykansi .h-levy-pisteet { font-size: 6.2px; text-anchor: middle; }
+/* Kaiutin: painettava ala 44 px, mutta rivi ei kasva. */
+.h-aanet { flex: none; display: grid; place-items: center; width: 44px; height: 44px; margin: -12px -10px; padding: 0; border: 0; background: none; color: var(--muted); cursor: pointer; }
+.h-aanet svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.h-aanet svg path:first-child { fill: currentColor; }
+.h-aanet[aria-pressed="true"] .h-aani-pois, .h-aanet[aria-pressed="false"] .h-aani-soi { display: none; }
+.h-aanet:focus-visible { outline: 2px solid var(--text); outline-offset: -6px; border-radius: 8px; }
 .h-takaisin { font-size: 22px; line-height: 1; color: var(--muted); text-decoration: none; }
 
 /* Vastausrivi pelinäkymän alalaidassa. Viesti rivin yläpuolella. */

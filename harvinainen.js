@@ -51,6 +51,78 @@
   const tallenna = () => store.set(tila.vapaa ? "vapaa" : tila.pvm, tila.peli);
   const yhteensa = () => tila.peli.vastaukset.reduce((a, v) => a + ((v && v.pisteet) || 0), 0);
 
+  /* Äänet tehdään selaimessa (Web Audio), joten ladattavia tiedostoja ei
+   * ole. Voimakkuus on sama kuin pääpelissä (hittispotti:aani), ja
+   * kaiutinnappi vaientaa ne kokonaan. iPhonen äänettömän kytkin vaientaa
+   * ne myös. Selain sallii äänen vasta painalluksesta, joten heraa()
+   * kutsutaan napeista. */
+  const aanet = (() => {
+    let c = null, ulos = null, kohina = null;
+    const paalla = () => store.get("aanet", true);
+    const taso = () => {
+      try { const v = Number(JSON.parse(localStorage.getItem("hittispotti:aani") ?? "0.7")); return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : 0.7; } catch { return 0.7; }
+    };
+    function heraa() {
+      if (!paalla()) return;
+      try {
+        if (!c) {
+          c = new (window.AudioContext || window.webkitAudioContext)();
+          ulos = c.createGain();
+          const raja = c.createDynamicsCompressor();
+          ulos.connect(raja).connect(c.destination);
+          kohina = c.createBuffer(1, c.sampleRate, c.sampleRate);
+          const d = kohina.getChannelData(0);
+          for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+        }
+        ulos.gain.value = taso() * 0.8;
+        if (c.state !== "running") c.resume();
+      } catch { c = null; }
+    }
+    const valmis = () => c && c.state === "running" && paalla() && !document.hidden;
+    // Yksi ääni: taajuus (ja mihin se liukuu), alku ja kesto sekunteina.
+    function savel(f, alku, kesto, { voima = 0.2, muoto = "triangle", liuku = 0, tumma = 3200 } = {}) {
+      const t = c.currentTime + alku, o = c.createOscillator(), g = c.createGain(), s = c.createBiquadFilter();
+      o.type = muoto; o.frequency.setValueAtTime(f, t);
+      if (liuku) o.frequency.exponentialRampToValueAtTime(liuku, t + kesto);
+      s.type = "lowpass"; s.frequency.value = tumma;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(voima, t + 0.008);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + kesto);
+      o.connect(s).connect(g).connect(ulos); o.start(t); o.stop(t + kesto + 0.02);
+    }
+    function suhina(alku, kesto, { voima = 0.15, f = 900, liuku = 0, q = 0.8 } = {}) {
+      const t = c.currentTime + alku, b = c.createBufferSource(), s = c.createBiquadFilter(), g = c.createGain();
+      b.buffer = kohina; s.type = "bandpass"; s.Q.value = q; s.frequency.setValueAtTime(f, t);
+      if (liuku) s.frequency.exponentialRampToValueAtTime(liuku, t + kesto);
+      g.gain.setValueAtTime(voima, t); g.gain.exponentialRampToValueAtTime(0.0001, t + kesto);
+      b.connect(s).connect(g).connect(ulos); b.start(t, Math.random() * 0.5, kesto + 0.02);
+    }
+    const NUOTIT = [392, 493.88, 587.33, 783.99, 987.77, 1174.66];
+    const soitot = {
+      // Levy osuu hyllyyn, ja mitä harvinaisempi taso, sitä pidempi nousu.
+      levy(t) {
+        suhina(0, 0.09, { voima: 0.32, f: 420 });
+        savel(120, 0, 0.16, { voima: 0.35, muoto: "sine", liuku: 62 });
+        for (let i = 0; i <= t; i++) savel(NUOTIT[i], 0.12 + i * 0.085, i === t ? 0.75 : 0.32, { voima: 0.15 });
+        if (t === 5) for (let i = 0; i < 6; i++) savel(1568 * (1 + (i % 3) * 0.25), 0.72 + i * 0.07, 0.4, { voima: 0.05, muoto: "sine", tumma: 9000 });
+      },
+      hylatty() { savel(196, 0, 0.11, { voima: 0.2, tumma: 900 }); savel(155.56, 0.11, 0.2, { voima: 0.2, tumma: 900 }); },
+      ehdotus() { savel(523.25, 0, 0.12, { voima: 0.11 }); savel(659.25, 0.1, 0.22, { voima: 0.11 }); },
+      sekunti() { savel(880, 0, 0.05, { voima: 0.08, muoto: "sine" }); },
+      // Neula nousee levyltä.
+      loppui() { suhina(0, 0.3, { voima: 0.25, f: 2600, liuku: 300, q: 2 }); savel(311, 0.02, 0.42, { voima: 0.16, liuku: 98, tumma: 1200 }); },
+      tulos() { [[392, 493.88, 587.33], [440, 523.25, 659.25], [493.88, 587.33, 783.99]].forEach((a, i) => a.forEach((f) => savel(f, i * 0.17, i === 2 ? 1.2 : 0.22, { voima: 0.1 }))); },
+    };
+    const soi = (nimi, ...a) => { if (valmis()) try { soitot[nimi](...a); } catch { /* ääni ei saa kaataa peliä */ } };
+    function piirra() {
+      const n = $("h-aanet"), p = paalla();
+      n.setAttribute("aria-pressed", String(p));
+      n.setAttribute("aria-label", p ? "Vaienna äänet" : "Laita äänet päälle");
+    }
+    function vaihda() { store.set("aanet", !paalla()); piirra(); heraa(); setTimeout(() => soi("ehdotus"), 60); }
+    return { heraa, soi, vaihda, piirra };
+  })();
+
   async function palvelin(polku, runko) {
     const r = await fetch(PALVELIN + polku, runko
       ? { method: "POST", body: JSON.stringify(runko), headers: { "content-type": "text/plain" } } : undefined);
@@ -376,6 +448,8 @@
       if (tila.lahetaAlussa) { tila.lahetaAlussa = false; yrita(); }
     }
     const jaljella = Math.max(0, tila.loppuu - nyt);
+    const sek = Math.ceil(jaljella / 1000);
+    if (sek !== tila.sek) { tila.sek = sek; if (sek > 0 && sek <= 5 && !tila.odottaa) aanet.soi("sekunti"); }
     $("h-kaari").style.strokeDashoffset = String(119.4 * (1 - jaljella / (AIKA * 1000)));
     $("h-aika-teksti").textContent = String(Math.ceil(jaljella / 1000));
     $("h-kysymys").classList.toggle("h-kiire", jaljella < 8000);
@@ -393,6 +467,7 @@
    * koko ajan; jos aika loppuu, ehdotus hyväksytään. */
   function naytaEhdotus(nimi) {
     tila.ehdotus = nimi;
+    aanet.soi("ehdotus");
     $("h-viesti").innerHTML = `Tarkoititko <b>${esc(nimi)}</b>?`;
     $("h-valinta").hidden = false;
     $("h-lomake").classList.add("h-ehdottaa");
@@ -449,6 +524,7 @@
     }
     piilotaEhdotus();
     if (v.tila !== "tarkenna") muistaHylatty(teksti);
+    aanet.soi("hylatty");
     $("h-viesti").textContent = v.tila === "tarkenna" ? "Kirjoita tarkemmin tai keksi toinen."
       : v.tila === "eisovi" ? `${v.nimi} ${v.syy}. Keksi toinen.`
       : `Ei löydy hyllystä: "${teksti}". Kokeile toista.`;
@@ -511,6 +587,7 @@
     piirraTila();
     $("h-kysymys").classList.add("h-vastattu");
     $("h-kysymys").classList.remove("h-kiire");
+    if (!t) aanet.soi("loppui");
     await lenna(hyllyAsento(), 1100);
     $("h-lomake").hidden = true;
     if (t) {
@@ -518,7 +595,9 @@
       levy.innerHTML = levySvg(t.t, tulos.nimi);
       const loppuY = lautaY(ti) - LEVY_K - 0.3;
       const alkuY = HY.y - 150;
+      let osui = false;
       await animoi(650, (s) => {
+        if (s >= 0.55 && !osui) { osui = true; aanet.soi("levy", t.t); }
         // Putoaa ylhäältä ja pomppaa kevyesti tasolle.
         const c1 = 1.5, e = 1 + (c1 + 1) * Math.pow(s - 1, 3) + c1 * Math.pow(s - 1, 2);
         levy.setAttribute("transform", `translate(${LEVY_X} ${(alkuY + (loppuY - alkuY) * e).toFixed(2)}) rotate(${(-6 * (1 - s)).toFixed(2)} 22 22)`);
@@ -705,6 +784,7 @@
   async function naytaTulos() {
     clearInterval(tila.ajastin);
     nayta("tulos");
+    aanet.soi("tulos");
     const yht = yhteensa();
     $("h-tulos-otsikko").textContent = tila.vapaa ? "Vapaa levyjahti" : "Päivän levyjahti";
     $("h-uusi").textContent = tila.vapaa ? "Uusi kierros" : "Pelaa vapaata peliä";
@@ -815,6 +895,11 @@
     addEventListener("resize", () => {
       if (!$("h-kysymys").classList.contains("h-vastattu")) { const a = kokoAsento(); asetaKamera(a.k, a.x, a.y); }
     });
+    aanet.piirra();
+    // Selain päästää äänen läpi vasta painalluksesta, ja iPhone voi katkaista sen taustalla.
+    for (const tapahtuma of ["pointerup", "keydown"]) document.addEventListener(tapahtuma, () => aanet.heraa(), { passive: true });
+    $("h-aanet").addEventListener("click", aanet.vaihda);
+    $("h-aanet").addEventListener("pointerdown", (e) => e.preventDefault());
     $("h-aloita").addEventListener("click", () => { tila.nyt = tila.peli.vastaukset.length; aloitaKysymys(); });
     $("h-lomake").addEventListener("submit", (e) => { e.preventDefault(); yrita(); });
     $("h-en").addEventListener("click", hylkaaEhdotus);

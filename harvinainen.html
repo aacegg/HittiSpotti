@@ -13,8 +13,8 @@
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sivut.css?v=5">
-  <link rel="stylesheet" href="harvinainen.css?v=46">
-  <script src="harvinainen.js?v=50" defer></script>
+  <link rel="stylesheet" href="harvinainen.css?v=47">
+  <script src="harvinainen.js?v=51" defer></script>
 </head>
 <body>
   <div class="h-tausta" id="h-tausta" aria-hidden="true"></div>
@@ -50,6 +50,7 @@
       <div class="h-tila">
         <a class="h-takaisin" href="/" aria-label="HittiSpotin etusivulle">←</a>
         <div class="h-edistys" id="h-edistys" aria-label="Edistyminen"></div>
+        <button type="button" class="h-aanet" id="h-aanet" aria-pressed="true" aria-label="Vaienna äänet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="h-aani-soi" d="M15 9a4.2 4.2 0 0 1 0 6M17.6 6.5a7.8 7.8 0 0 1 0 11"/><path class="h-aani-pois" d="m15.5 9.5 5 5m0-5-5 5"/></svg></button>
         <p class="h-summa"><span id="h-summa">0</span> p</p>
       </div>
       <p class="h-numero" id="h-numero"></p>

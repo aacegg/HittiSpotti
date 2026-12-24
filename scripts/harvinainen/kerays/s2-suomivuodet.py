@@ -327,12 +327,393 @@ kym = lambda v: v // 10 * 10
 VARMAT = ("kat", "mb", "wd", "wiki", "alb")
 
 
-def vuosikymmenet(x):
-    """Vuosikymmenet, jotka lähde vahvistaa: varhaisin varma vuosi ja jokainen katalogin tai listaykkösen vuosi."""
+def vuosikymmenet(x, odotettu=None):
+    """Vuosikymmenet, jotka lähde vahvistaa: varhaisin varma vuosi ja jokainen katalogin tai listaykkösen vuosi.
+    odotettu: arvattu vuosi. Paljon sitä myöhempi vuosi on uusintajulkaisu eikä kelpaa ilman katalogia."""
     ulos = {kym(x[s]) for s in ("kat", "wiki") if s in x}
     v = [x[s] for s in VARMAT + ("bv",) if s in x and x[s] < 9999]
     if v:
-        ulos.add(kym(min(v)))
-    elif x.get("dz", 9999) < 9999:
+        if odotettu is None or min(v) <= odotettu + 5:
+            ulos.add(kym(min(v)))
+    elif x.get("dz", 9999) < 9999 and (odotettu is None or abs(x["dz"] - odotettu) <= 5):
         ulos.add(kym(x["dz"]))
     return ulos
+
+
+# Kansan- ja isänmaallisia lauluja, joiden ikä on yleistä tietoa (perinteisiä tai ennen vuotta 1945 syntyneitä).
+PERINTEISIA = set("""maamme|finlandia|jaakarimarssi|porilaisten marssi|kesapaiva kangasalla|minun kultani kaunis on|tuoll on mun kultani|
+ievan polkka|kalliolle kukkulalle|karjalan kunnailla|sillanpaan marssilaulu|taivas on sininen ja valkoinen|yksi ruusu on kasvanut laaksossa|
+laksin mina kesayona kaymaan|isontalon antti ja rannanjarvi|arvon mekin ansaitsemme|kotimaani ompi suomi|nalkamaan laulu|oolannin sota|
+ol kaunis kesailta|niin mina neitonen sinulle laulan|kaksipa poikaa kurikasta|matalan torpan balladi|suomen laulu|raatikkoon|
+saimaan valssi|emma|lannen lokari|vaasan marssi|savolaisten laulu""".replace("\n", "").split("|"))
+VE = re.compile(r"kausi \d+|vain elämää \d{1,2}\b(?!\d|-)", re.I)
+# Suomalaisen esittämä ulkomainen hitti ei ole suomalainen biisi: suomi-tagi pois vuosikymmenkysymyksistä.
+ULKOMAISIA = """Eye of the Tiger|Paint It Black|Every Breath You Take|Boulevard of Broken Dreams|Bye Bye Bye|Oops!... I Did It Again|Piano Man|
+Born in the U.S.A.|Let It Go|Money for Nothing|Lean On|Starboy|Rockstar|Tik Tok|Gimme! Gimme! Gimme! (A Man After Midnight)|Trap Queen|
+Diggi-Loo Diggi-Ley""".replace("\n", "").split("|")
+
+
+class Lista:
+    def __init__(self, lid):
+        self.lid, self.r = lid, lista(lid)
+        self.oma, self.al, self.alku = {}, {}, {}
+        for i, r in enumerate(self.r):
+            r["i"] = i
+            self.oma.setdefault(nrm(r["nimi"]), r)
+            self.oma.setdefault(puhdas(r["nimi"]), r)
+            for a in {nrm(r["nimi"]), *r["al"]}:
+                self.al.setdefault(a, []).append(r)
+                s = a.split()
+                for j in range(1, len(s)):
+                    self.alku.setdefault(" ".join(s[:j]), []).append(r)
+
+    def rivit(self, n):
+        """Kaikki rivit, jotka peli hyväksyisi tekstillä n."""
+        return self.al.get(n, []) + (self.alku.get(n, []) if len(n) >= 5 else [])
+
+    def etsi(self, n):
+        return self.oma.get(n) or min((r for r in self.al.get(n, [])), key=lambda r: r["i"], default=None) or \
+            min((r for r in self.alku.get(n, []) if nrm(re.split(r" [-–]|\s*[\(\[]", r["nimi"])[0]) == n), key=lambda r: r["i"], default=None)
+
+
+def tee():
+    e = todisteet()
+    ulos = {"lisaa": {}, "alias": {}, "suosio": {}, "tagi_pois": {}}
+    tilasto = {}
+    kaikki = karki("s2-karki.txt")
+    listat = karki("s2-listat.txt")
+    olemassa = {b for (a, b), x in e.items() if x}
+    epavarmat = []
+    vanhat_iskelmat, vanhat_laulut = [], []
+
+    tila = [""]
+
+    def lisaa(lid, n, tagit=(), al=()):
+        """Uusi vastaus tai puuttuva tagi/alias (sama nimi täydentää nykyistä)."""
+        d = ulos["lisaa"].setdefault(lid, {})
+        x = d.setdefault(nrm(n), {"n": n, "t": set(), "a": set(), "syy": tila[0]})
+        x["t"] |= set(tagit)
+        x["a"] |= set(al)
+
+    # ---- vuosikymmenet
+    h, v = Lista("hitit-biisit"), Lista("uudet-vanha-fi")
+    tagissa = lambda n, d: any(f"suomi-{d}" in r["tagit"] for r in h.rivit(n))
+
+    def vuosi(biisi, d, syy):
+        n = nrm(biisi)
+        tila[0] = syy
+        if len(n) < 2:
+            return
+        if d < 1970 and not v.rivit(n):
+            lisaa("uudet-vanha-fi", biisi)
+            tilasto["ennen 1970"] = tilasto.get("ennen 1970", 0) + 1
+        if d >= 1960 and not tagissa(n, d):
+            r = h.oma.get(n)
+            if r is None:
+                r = next((r for r in h.rivit(n) if "suomi" in r["tagit"]), None)
+            lisaa("hitit-biisit", r["nimi"] if r else biisi, ["suomi", f"suomi-{d}", f"v-{d}"])
+            avain = f"{syy}: {'vuosikymmen' if r else 'uusi biisi'}"
+            tilasto[avain] = tilasto.get(avain, 0) + 1
+
+    vahvistettu = {}
+    for osio, biisit in kaikki.items():
+        for biisi, artisti in biisit:
+            n = nrm(biisi)
+            vv = vuosikymmenet(e.get((nrm(artisti), n), {}), 1964 if osio == "vanha" else int(osio) + 9) if artisti else set()
+            if osio == "vanha":
+                on = bool(v.rivit(n)) or n in PERINTEISIA or any(d < 1970 for d in vv)
+                if on and not v.rivit(n):
+                    vuosi(biisi, 1900 if not vv else min(vv), "kärki")
+            else:
+                on = tagissa(n, int(osio)) or int(osio) in vv
+            for d in vv:
+                vuosi(biisi, d, "kärki")
+            vahvistettu[(osio, n)] = on
+            if not on:
+                epavarmat.append(f"{osio} {biisi}|{artisti}")
+    for a, tyyppi, tyylit, b, y, taso, eng, du in vihjeet():
+        for d in vuosikymmenet(e.get((nrm(a), nrm(b)), {}), y):
+            vuosi(b, d, "vihje")
+    fi = suomalaiset()
+    for s in katalogi():
+        if any(nrm(a) in fi for a in esittajat(s["artist"])):
+            vuosi(re.sub(r"\s*[\(\[].*?[\)\]]", "", s["title"]).strip(), kym(s["year"]), "katalogi")
+    # Biisin varhaisin vuosikymmen sen artistin albumista, kun pelissä on vain myöhempi.
+    raidat = lue("s2-raidat.json", {})
+    yleiset = {nrm(r["nimi"]) for r in lista("perinne-biisit-fi") if "suomalainen" in r["tagit"]}
+    vanhat = {nrm(a) for _, a in kaikki["vanha"]}
+    for (a, b), x in e.items():
+        if a not in vanhat and a in raidat and b in raidat[a] and ({"alb", "wiki"} & set(x)) and len(b) > 2 and not b.isdigit():
+            nimi = re.sub(r"\s+(feat|ft)\b.*", "", raidat[a][b], flags=re.I)
+            if re.search(r"intro|outro|remix|live|medley|karaoke|instrumental|osa \d|part|sikermä|\bmix\b|demo|versio|potpuri|radio edit", nimi, re.I) or len(nimi) > 60:
+                continue
+            d = kym(min(x[s] for s in VARMAT if s in x))
+            r = h.oma.get(b)
+            if (r and "suomi" in r["tagit"]) or (not h.rivit(b) and b in yleiset):
+                vuosi(nimi, d, "albumi")
+
+    # Suomen myydyimmät singlet (en.wikipedia) ja listaykköset vuodesta 1990.
+    yk, muu, myydyimmat = lue("s2-wikivuodet.json", [[], [], []])
+    for y, a, b in myydyimmat:
+        if y < 1997 and a not in ("Elvis Presley", "Renegades"):
+            vuosi(b, kym(y), "myydyimmät")
+            vahvistettu[("vanha", nrm(b))] = vahvistettu.get(("vanha", nrm(b))) or y < 1970
+    for y, a, b in yk + muu:
+        if any(nrm(x) in fi for x in esittajat(a)) and len(b) < 50:
+            vuosi(re.sub(r"\s*[\(\[].*?[\)\]]", "", b).strip("* "), kym(y), "listaykkönen")
+    # Artistit, jotka lopettivat levyttämisen ennen vuotta 1970: jokainen biisi kelpaa.
+    for a, bb in lue("s2-vanhat-artistit.json", {}).items():
+        for b, _ in bb:
+            if re.search(r"\d|potpuri|osa\b|sarja", b, re.I):
+                continue
+            vahvistettu[("vanha", nrm(b))] = True
+            vuosi(b, 1900, "vanha artisti")
+            if a not in ("Viljo Vesterinen", "Tatu Pekkarinen", "Hiski Salomaa"):
+                vanhat_iskelmat.append((b, "y" if "Sisters" in a else "m"))
+            else:
+                vanhat_laulut.append((b, "m"))
+    # The Sounds hajosi 1965 (Wikidata).
+    vuosi("Mandschurian Beat", 1960, "vanha artisti")
+    vahvistettu[("vanha", nrm("Mandschurian Beat"))] = True
+
+    # ---- tagit pois: vuosikymmen on vain arvattu kokoelmalevyn perusteella (biisivuodet.json: [alku, loppu]) ja
+    # vähintään kaksi lähdettä kertoo, että artisti julkaisi biisin vasta myöhemmin
+    muualta = {}
+    for (a, b), x in e.items():
+        muualta.setdefault(b, {}).setdefault(a, set()).update(kym(y) for y in x.values() if y < 9999)
+    kasin = set()
+    for p in (HAK / "data" / "korjaukset").glob("*.json"):
+        if p.name != TULOS.name:
+            kasin |= {nrm(x["n"]) for x in json.loads(p.read_text()).get("lisaa", {}).get("hitit-biisit", [])}
+    arvattu = {}
+    for a, bb in json.loads((HAK / "data" / "biisivuodet.json").read_text())["suomi"].items():
+        for b, (alku, loppu) in bb.items():
+            x = e.get((nrm(a.replace("-", " ")), b), {})
+            v2 = [x[s] for s in VARMAT if s in x]
+            if alku != loppu:
+                varma = v2 and len({kym(y) for y in v2}) == 1 and ("kat" in x or len(v2) >= 2)
+                arvattu.setdefault(b, []).append({d for d in range(kym(alku), loppu + 1, 10) if varma and (d > kym(v2[0]) or d < kym(v2[0]) and len(v2) >= 2)})
+    for r in h.r:
+        n = nrm(r["nimi"])
+        if n in arvattu and len(arvattu[n]) == 1 and n not in kasin and n not in ulos["lisaa"].get("hitit-biisit", {}):
+            tuettu = {d for dd in muualta.get(n, {}).values() for d in dd}
+            vaarat = {d for d in arvattu[n][0] - tuettu if f"suomi-{d}" in r["tagit"]}
+            if vaarat:
+                ulos["tagi_pois"].setdefault("hitit-biisit", {})[r["nimi"]] = sorted(
+                    [f"suomi-{d}" for d in vaarat] + [f"v-{d}" for d in vaarat if f"ulko-{d}" not in r["tagit"]])
+    for n in ULKOMAISIA:
+        r = h.oma.get(nrm(n))
+        if r and "ulko" in r["tagit"]:
+            ulos["tagi_pois"].setdefault("hitit-biisit", {})[r["nimi"]] = sorted(
+                t for t in r["tagit"] if t.startswith("suomi") or t.startswith("v-") and "ulko-" + t[2:] not in r["tagit"])
+
+    # "Menolippu" ja "Menolippu - One Way Ticket to the Blues" ovat sama biisi: lyhyelle nimelle molempien vuosikymmenet.
+    tila[0] = "sama biisi"
+    for r in h.r:
+        osat = re.split(r" [-–] |\s*\(", r["nimi"], maxsplit=1)
+        lyhyt = h.oma.get(nrm(osat[0])) if len(osat) > 1 and "vain elämää" not in r["nimi"].lower() else None
+        if lyhyt and lyhyt is not r and nrm(lyhyt["nimi"]) == nrm(osat[0]) and "suomi" in lyhyt["tagit"]:
+            uudet = {x for x in r["tagit"] if x.startswith("suomi-")} - lyhyt["tagit"]
+            if uudet:
+                lisaa("hitit-biisit", lyhyt["nimi"], ["suomi", *uudet, *("v-" + x[6:] for x in uudet)])
+                tilasto["sama biisi: vuosikymmen"] = tilasto.get("sama biisi: vuosikymmen", 0) + 1
+
+    # Lyhyt nimi kelpaa myös listaykkösissä.
+    ulos["alias"]["hitit-biisit"] = {h.oma["join me in death"]["nimi"]: ["join me"]}
+
+    # ---- järjestys
+    tila[0] = ""
+    # Kokeilussa puuttuneet, Deezeristä varmistetut.
+    for lid, b in (("perinne-fi-metalli", "Battle Metal"), ("perinne-fi-metalli", "Stand Up and Fight"),
+                   ("perinne-fi-rock", "Mitä yhdestä särkyneestä sydämestä"), ("perinne-fi-pop", "Olisitpa sylissäni"),
+                   ("uudet-vanha-fi", "Reppu ja reissumies")):     # sanoittaja Reino Helismaa kuoli 1965
+        lisaa(lid, b)
+    vahvistettu[("vanha", nrm("Reppu ja reissumies"))] = True
+    def jarjesta(L, tavoite, n=1500):
+        """tavoite: {nimi: sija}. Kirjoittaa listan kärjen uudestaan niin, että tavoitteet toteutuvat."""
+        avaimet = {}
+        for r in L.r:
+            avaimet[r["nimi"]] = (r["i"], 1)
+        for nimi, sija in tavoite.items():
+            avaimet[nimi] = (sija, 0)
+        uudet = ulos["lisaa"].get(L.lid, {})
+        nimet = {nrm(r["nimi"]) for r in L.r}
+        jono = [x for x in sorted(avaimet, key=lambda x: avaimet[x]) if nrm(x) in nimet or nrm(x) in uudet][:n]
+        ulos["suosio"][L.lid] = {x: 1_000_000 - 100 * i for i, x in enumerate(jono)}
+
+    siirtyvat = {}
+    for osio, biisit in kaikki.items():
+        for i, (b, a) in enumerate(biisit):
+            n = nrm(b)
+            if osio != "vanha" and a and not vahvistettu[(osio, n)]:
+                for d in vuosikymmenet(e.get((nrm(a), n), {}), int(osio) + 9):
+                    if str(d) in kaikki and not any(nrm(x) == n for x, _ in kaikki[str(d)]):
+                        siirtyvat.setdefault(str(d), []).append((i, b, a))
+                        vahvistettu[(str(d), n)] = True
+    for d, x in siirtyvat.items():
+        for i, b, a in sorted(x, reverse=True):
+            kaikki[d].insert(i, (b, a))
+    # Vuosikymmenlista: kärki joka toiselle sijalle vuosikymmenen kaikkien biisien joukossa.
+    tav = {}
+    for osio, biisit in kaikki.items():
+        if osio == "vanha":
+            continue
+        d_rivit = [r["i"] for r in h.r if f"v-{osio}" in r["tagit"]]
+        s_rivit = [r for r in h.r if f"suomi-{osio}" in r["tagit"]]
+        sija, omat = 0, set()
+        for biisi, artisti in biisit:
+            n = nrm(biisi)
+            if not vahvistettu[(osio, n)] or n in omat:
+                continue
+            omat.add(n)
+            r = next((r for r in [h.oma.get(n)] if r and "suomi" in r["tagit"]), None) or next((r for r in h.rivit(n) if f"suomi-{osio}" in r["tagit"]), None) or h.oma.get(n)
+            nimi = r["nimi"] if r else biisi
+            paikka = d_rivit[min(2 * sija + 1, len(d_rivit) - 1)] + 0.5 if sija < 100 else 10 ** 9
+            tav[nimi] = min(paikka, tav.get(nimi, 10 ** 9))
+            sija += 1
+        # Muut suomalaiset biisit vasta kärjen 45 jälkeen.
+        raja = d_rivit[min(90, len(d_rivit) - 1)] + 0.7
+        for r in s_rivit[:400]:
+            if puhdas(r["nimi"]) not in omat and nrm(r["nimi"]) not in omat and "ulko" not in r["tagit"] and r["nimi"] not in tav and r["i"] < raja:
+                tav.setdefault("~" + r["nimi"], raja + r["i"] / 1e6)
+    for k in [k for k in tav if k.startswith("~")]:
+        s = tav.pop(k)
+        tav.setdefault(k[1:], s)
+    jarjesta(h, {k: s for k, s in tav.items() if s < 10 ** 9}, 3000)
+
+    # Yleiset listat: käsin järjestetty kärki ensin, sitten nykyinen järjestys.
+    def karkeen(L, biisit, lisattava):
+        tav, sija = {}, 0
+        for biisi, artisti in biisit:
+            n = nrm(biisi)
+            r = L.etsi(n)
+            if not r:
+                if not lisattava(n, artisti):
+                    epavarmat.append(f"{L.lid} {biisi}|{artisti}")
+                    continue
+                lisaa(L.lid, biisi)
+                tilasto[f"{L.lid} uusi"] = tilasto.get(f"{L.lid} uusi", 0) + 1
+            nimi = r["nimi"] if r else biisi
+            if nimi not in tav:
+                tav[nimi] = -1000 + sija
+                sija += 1
+        jarjesta(L, tav)
+
+    karkeen(v, [(b, a) for b, a in kaikki["vanha"]], lambda n, a: vahvistettu.get(("vanha", n)))
+    ve = {k: x for k, x in lue("s2-ve.json", {}).items() if VE.search(x[2] + " " + x[0]) and "1992" not in x[2]}
+    tunnettu = lambda n, a: bool(a) and bool(e.get((nrm(a), n)))
+    for lid, biisit in listat.items():
+        if lid == "englanniksi":
+            continue
+        L = Lista(lid)
+        if lid == "kisat-vainelamaa-biisi":
+            for k, x in ve.items():
+                nimi = re.sub(r"\s*[\(\[].*?[\)\]]", "", x[0]).strip(" -")
+                if not L.rivit(k) and k and not re.search(r"vain elämää|intro|remix|karaoke", nimi, re.I):
+                    lisaa(lid, nimi)
+                    tilasto["Vain elämää uusi"] = tilasto.get("Vain elämää uusi", 0) + 1
+            karkeen(L, biisit, lambda n, a: n in ve)
+        else:
+            karkeen(L, biisit, tunnettu)
+
+    # Yhteislista ja sen osat (kieli, mies, yhtye), alkukirjaimet ja kaksisanaiset: sama biisi samalle paikalle.
+    paras = {}
+    for luettelo, paino in ((kaikki, 1), ({k: x for k, x in listat.items() if k not in ("kisat-vainelamaa-biisi", "perinne-tangot", "perinne-fi-metalli")}, 1)):
+        for osio, biisit in luettelo.items():
+            for i, (b, a) in enumerate(biisit):
+                if osio not in kaikki or vahvistettu.get((osio, nrm(b))):
+                    s = paras.setdefault(nrm(b), [0, b, a])
+                    s[0] += 1 / (i + 4)
+                    s[2] = s[2] or a
+    jono = sorted(paras.values(), key=lambda s: -s[0])
+    tyypit = {nrm(a): (t, ty) for a, t, ty, *_ in vihjeet()}
+    eng = {nrm(b) for _, _, _, b, _, _, en, _ in vihjeet() if en}
+    LAJI = {"m": ["mies"], "n": ["nainen"], "y": ["yhtye"], "d": ["yhtye", "duo"]}
+    TYYLI = {"r": "perinne-fi-rock", "p": "perinne-fi-pop", "i": "perinne-iskelma", "h": "perinne-fi-rap", "k": "perinne-fi-metalli"}
+    pf = Lista("perinne-biisit-fi")
+    muut = {l: Lista(l) for l in ("uudet-kirjain-fi", "uudet-kaksisanaa-fi")}
+    osa = {l: Lista(l) for l in [*TYYLI.values(), "perinne-fi-nainen"]}
+    kirjaimet = {q["e"].get("a") for q in json.loads((PELI / "kysymykset.json").read_text())["kysymykset"] if q["l"] == "uudet-kirjain-fi"}
+
+    def kaikkialle(b, a, tyyppi, tyylit):
+        """Varmasti olemassa oleva biisi niille listoille, joille artisti kuuluu."""
+        n = nrm(b)
+        if tyyppi not in LAJI or not e.get((nrm(a), n)):
+            return
+        tagit = ["suomalainen", *LAJI[tyyppi], "englanniksi" if n in eng else "suomeksi"]
+        rr = pf.rivit(n)
+        if not rr or not any(set(tagit) <= r["tagit"] for r in rr):
+            r = pf.oma.get(n)
+            lisaa(pf.lid, r["nimi"] if r else b, tagit)
+            tilasto["suomibiisit uusi" if not rr else "suomibiisit tagit"] = tilasto.get("suomibiisit uusi" if not rr else "suomibiisit tagit", 0) + 1
+        for l in {TYYLI[t] for t in tyylit if t in TYYLI} | ({"perinne-fi-nainen"} if tyyppi == "n" else set()):
+            if not osa[l].rivit(n):
+                lisaa(l, b)
+                tilasto[f"{l} uusi"] = tilasto.get(f"{l} uusi", 0) + 1
+        for l, on in (("uudet-kirjain-fi", n[0] in kirjaimet), ("uudet-kaksisanaa-fi", len(n.split()) == 2)):
+            if on and not muut[l].rivit(n):
+                lisaa(l, b)
+                tilasto[f"{l} uusi"] = tilasto.get(f"{l} uusi", 0) + 1
+
+    for a, tyyppi, tyylit, b, *_ in vihjeet():
+        kaikkialle(b, a, tyyppi, tyylit)
+    for rivit, lajit in ((vanhat_iskelmat, "i"), (vanhat_laulut, "")):
+        for b, tyyppi in rivit:
+            e.setdefault(("", nrm(b)), {"dz": 9999})
+            kaikkialle(b, "", tyyppi, lajit)
+    for _, b, a in jono:
+        if nrm(a) in tyypit:
+            kaikkialle(b, a, *tyypit[nrm(a)])
+    laji = {}
+    for r in lista("suomalaiset"):
+        for a in {nrm(r["nimi"]), *r["al"]}:
+            laji.setdefault(a, set()).update(r["tagit"] & {"mies", "nainen", "yhtye", "duo"})
+    laulajat = {}
+    for (a, b), x in e.items():
+        if a and set(x) - {"dz"}:
+            laulajat.setdefault(b, set()).add(a)
+    for _, b, a in jono[:500]:
+        n = nrm(b)
+        r = pf.etsi(n)
+        if not r or nrm(a) not in tyypit or tyypit[nrm(a)][0] not in LAJI:
+            continue
+        omat = set(LAJI[tyypit[nrm(a)][0]]) | {"duo"}
+        for x in laulajat.get(n, ()):
+            omat |= laji.get(x, {"mies", "nainen", "yhtye"})
+        pois = sorted((r["tagit"] & {"mies", "nainen", "yhtye"}) - omat)
+        if pois and r["tagit"] & omat:
+            ulos["tagi_pois"].setdefault(pf.lid, {})[r["nimi"]] = pois
+    for n in ("ICH KOMME", "Makso Mitä Makso", "SKYLINE", "Tempo"):
+        r = pf.oma.get(nrm(n))
+        if r and "englanniksi" in r["tagit"]:
+            ulos["tagi_pois"].setdefault(pf.lid, {}).setdefault(r["nimi"], []).append("englanniksi")
+            lisaa(pf.lid, r["nimi"], ["suomeksi"])
+    if "suomeksi" in pf.oma["join me"]["tagit"]:
+        ulos["tagi_pois"].setdefault(pf.lid, {})["Join Me"] = ["suomeksi"]
+    tilasto["väärä esittäjätyyppi pois"] = len(ulos["tagi_pois"].get(pf.lid, {}))
+    for L in (pf, *muut.values()):
+        tav, sija = {}, 0
+        for s, b, a in jono:
+            n = nrm(b)
+            r = L.etsi(n)
+            if r or n in ulos["lisaa"].get(L.lid, {}):
+                nimi = r["nimi"] if r else ulos["lisaa"][L.lid][n]["n"]
+                if nimi not in tav:
+                    tav[nimi] = 2 * sija + 0.5 if sija > 40 else -1000 + sija
+                    sija += 1
+        jarjesta(L, tav, 2500)
+
+    # ---- kirjoitus
+    for lid, d in ulos["lisaa"].items():
+        m = len(lista(lid))
+        ulos["lisaa"][lid] = [{"n": x["n"], "sijalle": m * 7 // 10 if x["syy"] in ("albumi", "vanha artisti") else m // 3, **({"a": sorted(x["a"])} if x["a"] else {}), **({"t": sorted(x["t"])} if x["t"] else {})}
+                              for x in sorted(d.values(), key=lambda x: nrm(x["n"]))]
+    ulos = {k: x for k, x in ulos.items() if x}
+    TULOS.write_text(json.dumps(ulos, ensure_ascii=False, indent=0) + "\n")
+    print(json.dumps(tilasto, ensure_ascii=False, indent=1))
+    print("tagi_pois", len(ulos.get("tagi_pois", {}).get("hitit-biisit", {})))
+    return ulos, epavarmat
+
+
+if __name__ == "__main__" and "tee" in sys.argv:
+    (HAK / "valimuisti" / "s2-epavarmat.txt").write_text("\n".join(tee()[1]))

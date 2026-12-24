@@ -1,0 +1,86 @@
+# Käsin tehdyt korjaukset (s7-pelaaja.py lukee). Rivit:
+# N kysymys: nimi@sija; ...            nosta vastaus kysymyksen sijalle (ei koskaan laske)
+# L lista: Nimi@sija {tagit} (alias, alias); ...   uusi vastaus tai lisää tageja; sija koko listalla; {=Nimi} kopioi tagit
+# A lista: Nimi = alias, alias; ...    (lista * = kaikki biisilistat)
+# P lista: Nimi; ...                   pois
+L suomalaiset: F3miii@170 {nainen} (femiii, femii, f3mi)
+L suomi-artistit: F3miii@170 {nainen syn-2000} (femiii, femii, f3mi)
+L ihmiset-idat: F3miii@75 {alle30 elossa laulaja nainen suomi} (femiii, femii)
+L suomart-yksinimi: F3miii@60 {nainen} (femiii); Marion@22 {nainen}
+L suomart-taiteilijanimi: F3miii@55 {nainen} (femiii)
+L suomart-2020: F3miii@50 {nainen} (femiii)
+L tyylit-artistit-hiphop: F3miii@75 {Q33 henkilo nainen r-laulaja r-rappari} (femiii, femii)
+L suomart-lappi: Suvi Teräsniska@2 {nainen}; Andy McCoy@6 {mies}
+L suomart-pohjanmaa: Lauri Tähkä & Elonkerjuu@6 {yhtye} (elonkerjuu); Komiat@12 {yhtye}
+L suomart-savo: Lapinlahden Linnut@8 {yhtye}
+L suomart-jyvaskyla: Gettomasa@1 {mies}
+L suomart-suomenruotsalainen: Finntroll@14 {yhtye}; 1G3B@30 {yhtye}
+L suomart-huumori: Klamydia@12 {yhtye}; Stig@16 {mies}
+L suomart-lasten: Soili Perkiö@18 {nainen}; Kengurumeininki@20 {yhtye}; Maikki Länsiö@45 {nainen}
+L suomart-sanoittaja: Pyhimys@12 {mies}; Paperi T@22 {mies}; Vilma Alina@40 {nainen}; Toni Wirtanen@14 {mies}; Sana Mustonen@50 {nainen}; Cheek@10 {mies} (jare tiihonen); Elastinen@20 {mies}; Chisu@9 {nainen}; Sanni@16 {nainen}; Paula Vesala@10 {nainen} (vesala); Mira Luoti@40 {nainen}; Kasmir@45 {mies}; Olavi Uusivirta@30 {mies}; Samuli Putro@15 {mies}; Ismo Alanko@15 {mies}; J. Karjalainen@12 {mies} (karjalainen); Tuomari Nurmio@25 {mies}; Pauli Hanhiniemi@25 {mies}; Gösta Sundqvist@12 {mies}; Martti Syrjä@18 {mies}; Pelle Miljoona@30 {mies}; A. W. Yrjänä@20 {mies} (yrjänä); Anssi Kela@25 {mies}; Juha Tapio@20 {mies}; Tuomas Holopainen@25 {mies}; Ville Valo@25 {mies}; Mikko Alatalo@30 {mies}; Jussi Hakulinen@25 {mies}; Edu Kettunen@35 {mies}; Laura Närhi@45 {nainen}; Jaakko Teppo@40 {mies}; Veikko Lavi@30 {mies}; Jukka Virtanen@30 {mies}; Mariska@15 {nainen}; Behm@40 {nainen}; Ellinoora@45 {nainen}; Irwin Goodman@60 {mies} (irwin); Tommi Läntinen@60 {mies}; Olli Lindholm@50 {mies}; Lauri Tähkä@45 {mies}; Erin@50 {nainen}; Kaija Koo@70 {nainen}; Gettomasa@50 {mies}; Jukka Poika@50 {mies}; Pave Maijanen@55 {mies}
+L yhtye-kaikki: Greta Van Fleet {etunimi}; Manfred Mann {etunimi}; Alice Cooper@150 {etunimi ulk rock per-1960}
+L uudet-lyhenne: ELO@30 (e.l.o., electric light orchestra); NKOTB@90 (new kids on the block); BMTH@80 (bring me the horizon)
+L uudet-pianolaulaja: Jussi Hakulinen@60 (hakulinen)
+L uudet-laulukisa: Martti Saarinen@60 (martti saari)
+L uudet-art-1990: Scatman John@90 (scatman)
+L maat-artistit: Bananarama {v-1980}; Simply Red {v-1980}; Aerosmith {v-1970}; The Supremes {v-1960}
+A maat-artistit: Simon & Garfunkel = simon garfunkel; Pharrell Williams = pharrell
+A ulkomaiset: Simon & Garfunkel = simon garfunkel
+A yhtye-kaikki: Simon & Garfunkel = simon garfunkel
+N ulkomainen-miesartisti: justin timberlake@45; alex warren@110; central cee@130; benson boone@90
+N ulkomainen-naisartisti: connie francis@150
+N maat-ruotsalainen-artisti: felix sandman@90
+N suomalainen-yhtye: topmost@120
+N suomalainen-artisti: neumann@250
+N vainelamaa: neumann@25; maarit hurmerinta@30
+N suomart-huumori: spede pasanen@9
+N suomart-suomenruotsalainen: benny törnroos@30
+L tapahtumat-festarit-ulko: Parookaville@25 {Q183 x}
+A tapahtumat-festarit-ulko: Isle of Wight Festival = wight, isle of wight
+A arki-radiot: Radio Voima = voima radio, voima
+A arki-kitaramerkit: Fender = stratocaster, telecaster, strato, fender stratocaster
+N arki-kitaramerkki: harley benton@18
+A kisat-keikkapaikka-suomi: Turun konserttitalo = konserttitalo
+A kisat-musiikkipalkinto: MTV Europe Music Awards = mtv, mtv palkinto, mtv awards
+A kisat-ammatti: haitaristi = hanuristi, harmonikkataiteilija
+N kisat-ammatti: harmonikansoittaja@40; haitaristi@38
+N kisat-musiikkilaite: kasettimankka@17
+N kisat-musiikkitermi: droppi@40
+A soittimet: nokkahuilu = blokkihuilu; gongi = gong; akustinen kitara = akkari, akustinen; sähkökitara = skeba, skebat, sähkökepakko
+N soitin: kannel@22; timpani@45; lautaset@42
+P tapahtumat-levyyhtiot: Universal; Johanna
+A tapahtumat-levyyhtiot: Johanna Kustannus = johanna, johanna records; Fazer Music = fazer, fazer musiikki, musiikki fazer, fazer records; Universal Music = universal; Scandia-Musiikki = scandia
+N tapahtumat-levyyhtio: monsp records@11; rähinä records@12; pme records@14; poko rekords@15; love records@18; johanna kustannus@22; fazer music@24; finnlevy@28; scandia-musiikki@32; warner music finland@20; def jam recordings@16
+N tapahtumat-umk: teflon brothers and pandora@14
+N tapahtumat-umk-biisi: ylivoimainen@6; hoida mut@13; ram pam pam@11; i love you@20
+N tapahtumat-idols: anna puustjärvi@6; diandra@7; ilkka jääskeläinen@12; jani wickholm@10
+N euroviisut-edustaja-finland: geir rönning@18; lasse mårtenson@12; pave@19
+N euroviisut-kappale-finland: reggae o.k.@14; nuku pommiin@11; huilumies@13; tom tom tom@10
+N euroviisut-kappale: tornerò@150
+N euroviisut-maa: australia@17
+N suomalainen-iskelmalaulaja: lauri tähkä@16
+N metalliyhtye: sleep token@55
+N naisrappari: adikia@30
+N suomalainen-rappari: pastori pike@45
+N paikat-festaripaikka: jämsä@22
+N genret-alku-p: pelimannimusiikki@28
+N genret-alku-k: kansanmusiikki@1
+N saveltaja: toivo kärki@45; kaj chydenius@60; georg malmstén@60; oskar merikanto@28; toivo kuula@50; fredrik pacius@40; kaija saariaho@30; einojuhani rautavaara@45; aulis sallinen@70; esa-pekka salonen@50; tuomas holopainen@45; leevi madetoja@70; lauri porra@110; unto mononen@80; rauno lehtinen@75; kassu halonen@130
+N klassinen-ooppera: punainen viiva@22; viimeiset kiusaukset@20
+N biisit-kaarija: it's crazy it's party@6; trafik@9
+N biisit-antti-tuisku: ei aikaa@14
+N biisit-cheek: fresh@18
+N biisit-kari-tapio: laula kanssain@16
+N biisit-j-karjalainen: sinisten tähtien alla@30
+N biisit-paula-koivuniemi: timantti@30
+N bm-metallica: st. anger@14
+N bm-the-weeknd: often@15
+N bm-guns-n-roses: since i don't have you@20
+N levyt-yksisana: ruusut@200
+L nimet-biisit: Mambo No. 5 (A Little Bit of...)@90 {numero} (mambo no 5, mambo number five, mambo number 5, mambo nro 5, mambo 5); Party in the U.S.A.@95 {maa} (party in the usa); Born in the U.S.A.@100 {maa} (born in the usa); Back in the U.S.S.R.@150 {maa} (back in the ussr); Stargazing@180 {tahti}; Tuiki tuiki tähtönen@110 {tahti} (tuiki tuiki, tuiki tuiki tähtönen kaukaa katsot minua); Rockstar@120 {tahti} (rock star); Sunflower (Spider-Man: Into the Spider-Verse) {aurinko}; Kotiinpäin (One More Mile) {koti}; Kuuhullu Julia {kuu}; Rockstar 101 {tahti}; (Rock) Superstar {tahti}; Yks' oli tähti taivahalla {taivas}; Kaksi kotia {koti}; Kotisatamani Meri On {koti}
+L nimet2-biisit: Escape (The Piña Colada Song)@200 {alkoholi ruoka} (pina colada, the pina colada song, pina colada song, escape); Pätäkkää {raha}; Billionaire {raha}; Margaritaville {alkoholi}; Sangria {alkoholi}; Tuulensuojaan {tuuli}; Valkovuokot {kasvi}; Sotilaspoika {ammatti}; Operator {puhelin}; Jouluyö, juhlayö {juhla}; Urheiluhullu {hullu}; Kalsarikännit {alkoholi}; Naisten kaljailta {alkoholi}; Kaljavauva {alkoholi}; Yksinpuhelu {puhelin}; Katujen kuningatar {tie}; Katusoittaja {tie}; Matkalaulu {tie}; Matkustaja {tie}; Christmasland {joulu}; Kissavideoita {}
+L ulkom-espanjankielinen: Suavemente@30
+L hitit-biisit: You Are Not Alone {v-1990 ulko-1990}; It Must Have Been Love {v-1990 ulko-1990}; When You Say Nothing at All {v-1990 ulko-1990}; Mercy {v-2000 ulko-2000}; Flashdance {v-1980 ulko-1980}; Watermelon Sugar {v-2020 ulko-2020}; Touch in the Night {v-1980 ulko ulko-1980}; I Got You Babe {duetto}; Infinity 2008@600 {ulko ulko-2000 v-2000} (infinity); Paratiisi {v-2010 suomi-2010}
+L perinne-biisit-fi: Missä se Väinö on?@150 {g-rock mies suomalainen suomeksi} (missä se väinö on, väinö); Tom Tom Tom@300 {g-iskelma nainen suomalainen englanniksi}
+L perinne-fi-rap: Voittamaton@25; Stockholm-Helsinki@30 (stockholm helsinki)
+A *: Doctor Jones = dr jones; A Kind of Magic = its a kind of magic, kind of magic; Take Me Home, Country Roads = country roads take me home, country roads, country road; ...Baby One More Time = hit me baby one more time, hit me baby; Beyond the Sea = somewhere beyond the sea; Dragostea din tei = numa numa, numa numa, maya hii; Gangnam Style = oppa gangnam style; Axel F = crazy frog; Cotton Eye Joe = cotton eyed joe; Another Brick in the Wall = we dont need no education, another brick; Blue (Da Ba Dee) = im blue, da ba dee, blue da ba dee; Tuhansien murheellisten laulujen maa = murheellisten laulujen maa; Murheellisten laulujen maa = tuhansien murheellisten laulujen maa; Sata kesää, tuhat yötä = 100 kesää 1000 yötä; Viidestoista yö = 15 yö; Freestyler = rock the microphone; Kaksi vanhaa tukkijätkää = 2 vanhaa tukkijätkää; 99 Luftballons = 99 red balloons, 99 ilmapalloa; Seven Nation Army = 7 nation army; Over the Rainbow = somewhere over the rainbow; Sandstorm = darude sandstorm; Stayin' Alive = staying alive; We Will Rock You = we will we will rock you; Who Let the Dogs Out = who let the dogs out who who; Rasputin = ra ra rasputin; Umbrella = ella ella; Poika Saunoo = kun poika saunoo; Timantit on ikuisia = timantit on ikuisii, timantit; Karjala takaisin = karjala takas; Rusketusraidat = rusketusraitoja; Olen suomalainen = oon suomalainen; Mökkitie = mökkitiellä; Ievan polkka = levan polkka; Ikuinen vappu = ikunen vappu; Hard Rock Hallelujah = hardrock hallelujah

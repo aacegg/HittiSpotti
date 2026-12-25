@@ -3663,7 +3663,7 @@
  },
  "kysymykset": [
   {
-   "id": "comeback",
+   "id": "yhtye-comeback",
    "k": "Nimeä artisti tai yhtye, joka on tehnyt comebackin",
    "l": "comeback-artistit",
    "p": "maailma",
@@ -3671,7 +3671,7 @@
    "vajaa": true
   },
   {
-   "id": "comeback-suomi",
+   "id": "yhtye-comeback-suomi",
    "k": "Nimeä suomalainen artisti tai yhtye, joka on tehnyt comebackin",
    "l": "comeback-artistit",
    "p": "suomi",

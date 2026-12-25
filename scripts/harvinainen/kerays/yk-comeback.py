@@ -112,8 +112,8 @@ def main():
         r["a"] = [x for x in r["a"] if (nrm(x) not in omat or nrm(x) == nrm(r["n"])) and kaytossa.setdefault(nrm(x), r["n"]) == r["n"]]
     d = {"aihe": "yk-comeback", "lahteet": ["ks. kerays/yk-comeback.py"], "listat": {"comeback-artistit": out},
          "kysymykset": [
-             {"id": "comeback", "k": "Nimeä artisti tai yhtye, joka on tehnyt comebackin", "l": "comeback-artistit", "p": "maailma", "e": {}, "vajaa": True},
-             {"id": "comeback-suomi", "k": "Nimeä suomalainen artisti tai yhtye, joka on tehnyt comebackin", "l": "comeback-artistit", "p": "suomi", "e": {"t": [["fi"]]}, "vajaa": True}]}
+             {"id": "yhtye-comeback", "k": "Nimeä artisti tai yhtye, joka on tehnyt comebackin", "l": "comeback-artistit", "p": "maailma", "e": {}, "vajaa": True},
+             {"id": "yhtye-comeback-suomi", "k": "Nimeä suomalainen artisti tai yhtye, joka on tehnyt comebackin", "l": "comeback-artistit", "p": "suomi", "e": {"t": [["fi"]]}, "vajaa": True}]}
     (HAK / "data/kerays/yk-comeback.json").write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
 
     def loyda(l, nimi):

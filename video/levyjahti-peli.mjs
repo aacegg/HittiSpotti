@@ -19,7 +19,8 @@
 //   { pvm, kysymys, kysymysolio, maara, rivit: [{vastaus, nimi, e, n}], kesto, korkeus,
 //     alku: [toimet ennen ensimmäistä kuvaa], toimet: [{t, a, ...}], peitto: {...} }
 // kysymysolio: videon oma esimerkkikysymys (ei pankissa), lisätään palvelimen kysymyksiin.
-// Toimet: aloita, kirjoita {teksti, nopeus}, vastaa, seuraava, vapaa, hyppy {s}, odota {s}.
+// Toimet: aloita, kirjoita {teksti, nopeus}, syota {teksti} (heti), vastaa, seuraava, vapaa,
+// hyppy {s}, odota {s}, lataa (sivu alusta alkunäkymään).
 // Tulossivun vertailu muihin pelaajiin jätetään pois (/harvinainen/tulos ei vastaa), koska
 // muistissa olevassa kannassa ei ole muita pelaajia ja vertailu olisi keksitty.
 // Tarkistukset (video/TYYLI.md) koskevat videon omaa tekstikerrosta: turva-alue,
@@ -137,7 +138,10 @@ await sivu.addInitScript(() => {
       unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
     @font-face { font-family: "Roboto"; font-weight: 100 900; src: url(/video-fontit/roboto-latin-ext.woff2) format("woff2");
       unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-    :root { --sans: "Roboto", "Noto Color Emoji", sans-serif !important; }`;
+    :root { --sans: "Roboto", "Noto Color Emoji", sans-serif !important; }
+    /* Videossa sama kysymys annetaan kahdesti: kysymyslaskuri, edistymispalkki,
+       enimmäispisteet ja putki eivät vastaisi oikeaa peliä, joten ne piilotetaan. */
+    #h-numero, #h-edistys, #h-maksimi, #h-tulos-putki, #h-alku-putki { visibility: hidden !important; }`;
   document.addEventListener("DOMContentLoaded", () => document.head.appendChild(tyyli));
 });
 await sivu.addInitScript(`window.VP = ${JSON.stringify(K.peitto || {})}; window.VP_KORKEUS = ${KORKEUS};`);
@@ -161,7 +165,13 @@ async function toimi(x, t) {
   if (x.a === "aloita") await sivu.click("#h-aloita");
   else if (x.a === "vapaa") await sivu.click("#h-vapaa");
   else if (x.a === "seuraava") await sivu.click("#h-seuraava");
-  else if (x.a === "kirjoita") { await sivu.focus("#h-kentta"); kirjoitukset.push({ ...x, t, n: 0 }); }
+  else if (x.a === "syota") { await sivu.focus("#h-kentta"); await sivu.keyboard.insertText(x.teksti); }
+  else if (x.a === "lataa") {
+    // Sivu alusta (alkunäkymä): selaimen muisti tyhjennetään, kello jatkaa samaa aikaa.
+    await sivu.goto(`${SIVU}harvinainen.html?kokeile&p=${K.pvm}`);
+    await odotaEhto(() => document.fonts.status === "loaded" && document.getElementById("h-lataus").hidden);
+    await sivu.evaluate(() => window.vpSynkronoi());
+  } else if (x.a === "kirjoita") { await sivu.focus("#h-kentta"); kirjoitukset.push({ ...x, t, n: 0 }); }
   else if (x.a === "vastaa") {
     await sivu.evaluate(() => document.getElementById("h-lomake").requestSubmit());
     // Palvelinvastaus tulee oikeassa ajassa: odotetaan se, jotta tulos on joka kerta sama.

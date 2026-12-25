@@ -261,12 +261,12 @@ class Kasikirjoitus:
             self.K["kysymysolio"] = kysymysolio
         self.V = self.K["peitto"]
 
-    def sano(self, teksti, t, tekstitys=True, y=None, naytto=None):
+    def sano(self, teksti, t, tekstitys=True, y=None, naytto=None, peita=None):
         r = self.kertoja.sano(sanat(teksti))
         self.puheet.append((t, r, tekstitys))
         if tekstitys:
             self.V["repliikit"].append({"a": round(t, 3), "b": round(t + r.kesto, 3), "teksti": naytto or teksti,
-                                        "y": y or TEKSTITYS_Y})
+                                        "y": y or TEKSTITYS_Y, **({"peita": peita} if peita else {})})
         return t + r.kesto
 
     def toimi(self, t, a, **kw):
@@ -320,32 +320,32 @@ def haaste(kertoja, v, oikea):
     e = K.kirjoita(e + 0.9, y["teksti"])
     K.V["ylarivi"]["loppu"] = round(e + 0.3, 3)
     lasku = K.vastaa(e + 0.3)
-    e = K.sano(f"Yleisin vastaus: {y['nimi']}!", lasku - 0.15, y=TEKSTITYS_PALJASTUS_Y)
+    # Paljastuksessa yksi laatikko: nimi ja osuus. Kertojan repliikki sanoo saman, joten sitä ei tekstitetä erikseen.
+    e = K.sano(f"Yleisin vastaus: {y['nimi']}!", lasku - 0.15, tekstitys=False)
     seur = max(e + 0.45, lasku + 2.4)
     pros = round(100 * y["n"] / v["yhteensa"])
-    K.teksti(lasku + 0.05, seur, PALJASTUS_Y, [("Yleisin vastaus", 15, 600, SIVU), (f"{pros} %", 36, 800, y["taso"], 2),
-                                              ("vastanneista", 15, 600, None, 2)])
+    K.teksti(lasku + 0.05, seur, PALJASTUS_Y, [("Yleisin vastaus", 15, 600, SIVU), (y["nimi"], 24, 800, None, 3),
+                                              (f"{pros} % vastanneista", 19, 700, y["taso"], 4)])
     t = K.seuraava(seur)
     e = K.kirjoita(t + 0.25, h["teksti"])
     lasku = K.vastaa(e + 0.3)
     n = "vain yksi pelaaja" if h["n"] == 1 else f"vain {sanoin(h['n']) if h['n'] <= 100 else h['n']} pelaajaa"
     nn = "vain yksi pelaaja" if h["n"] == 1 else f"vain {h['n']} pelaajaa"
-    e = K.sano(f"Mutta tämän keksi {n}: {h['nimi']}!", lasku - 0.15, y=TEKSTITYS_PALJASTUS_Y,
-               naytto=f"Mutta tämän keksi {nn}: {h['nimi']}!")
+    e = K.sano(f"Mutta tämän keksi {n}: {h['nimi']}!", lasku - 0.15, tekstitys=False)
     seur = max(e + 0.45, lasku + 2.4)
-    K.teksti(lasku + 0.05, seur, PALJASTUS_Y, [("Harvinainen vastaus", 15, 600, SIVU),
-                                              ("Vain 1 pelaaja" if h["n"] == 1 else f"Vain {h['n']} pelaajaa", 28, 800, h["taso"], 2),
-                                              ("keksi tämän", 15, 600, None, 2)])
+    K.teksti(lasku + 0.05, seur, PALJASTUS_Y, [("Harvinainen vastaus", 15, 600, SIVU), (h["nimi"], 24, 800, None, 3),
+                                              (f"{nn[0].upper() + nn[1:]} keksi tämän", 19, 700, h["taso"], 4)])
     K.seuraava(seur, kysymys=False)
     e = K.sano("Kirjoita harvinaisin vastauksesi kommentteihin!", seur + 0.7, tekstitys=False)
     K.V["lopetus"] = {"alku": round(seur + 0.8, 3), "otsikko": "Kirjoita harvinaisin vastauksesi kommentteihin! 👇",
-                      "osoite": "hittispotti.fi/levyjahti", "y": LOPETUS_Y}
+                      "osoite": "hittispotti.fi/levyjahti", "pohja": LOPETUS_POHJA, "peita": ".h-tulos-otsikko, .h-pisteet"}
     K.K["kesto"] = round(e + 1.1, 3)
     tapahtumat = [("isku", "paljastus", x["t"] + LASKEUTUU - 0.7, -10) for x in K.K["toimet"] if x["a"] == "vastaa"]
     return K, tapahtumat
 
 
-LOPETUS_Y = 300      # tulosnäkymässä pisteiden alla, hyllyn päällä
+LOPETUS_POHJA = 296  # tulosnäkymässä alareuna tähän: leveä laatikko, hylly levyineen jää alle näkyviin
+KOUKKU_ENNEN = 0.6   # julkaisuvideon koukku: kameralennosta ohitetaan alku
 ALKU_Y = 158         # alkunäkymässä pelin esittelytekstin kohdalla
 
 
@@ -377,8 +377,8 @@ def teaser(kertoja, osa, pvm):
         K.V["himmennys"].append({"alku": 0, "loppu": 2.9, "maara": 0.8})
         K.teksti(0, 2.9, 190, [("Uusi peli", 44, 800), (f"tulossa {VIIKONPAIVA}", 22, 700, SIVU, 4)], tausta=False)
         e = K.sano(f"HittiSpottiin tulee {VIIKONPAIVA} uusi peli.", 0.2, tekstitys=False)
-        e = K.sano("Levyjahti!", max(e + 0.3, 3.1), y=ALKU_Y)
-        e = K.sano("Keksi vastaus, jota kukaan muu ei keksi.", e + 0.4, y=ALKU_Y)
+        e = K.sano("Levyjahti!", max(e + 0.3, 3.1), y=ALKU_Y, peita=".h-ingressi")
+        e = K.sano("Keksi vastaus, jota kukaan muu ei keksi.", e + 0.4, y=ALKU_Y, peita=".h-ingressi")
         K.toimi(e + 0.3, "aloita")
         K.toimi(e + 0.3 + 1 / FPS, "hyppy", s=LUKUAIKA)
         K.V["ylarivi"] = {"vasen": "Levyjahti", "oikea": "Uusi peli", "alku": round(e + 0.35, 3)}
@@ -427,10 +427,16 @@ def julkaisu(kertoja, pvm):
     """Pelin idea alkunäkymästä ja yksi esimerkkikierros alusta tulosnäkymään."""
     K, olio, v = _esimerkki(kertoja, "julkaisu", pvm)
     y, h = v["yleisin"], v["harvinainen"]
-    # Alkunäkymässä tekstitys pelin esittelytekstin päällä, jotta tasot jäävät näkyviin.
-    e = K.sano("Uusi peli Levyjahti on nyt HittiSpotissa!", 0.15, y=ALKU_Y)
-    e = K.sano("Keksi vastaus, jota kukaan muu ei keksi.", e + 0.3, y=ALKU_Y)
-    e = K.sano("Mitä harvinaisempi vastaus, sitä syvemmälle levyhyllyyn!", e + 0.3, y=ALKU_Y)
+    # Koukku: kultainen Keräilykappale putoaa hyllyn pohjalle (kameralento alkaa jo ennen
+    # ensimmäistä kuvaa), sitten sivu alusta alkunäkymään.
+    K.K["alku"] = [{"a": "aloita"}, {"a": "hyppy", "s": LUKUAIKA}, {"a": "syota", "teksti": h["teksti"]},
+                   {"a": "vastaa"}, {"a": "odota", "s": KOUKKU_ENNEN}]
+    koukku = LASKEUTUU - KOUKKU_ENNEN + 0.75
+    K.toimi(koukku, "lataa")
+    hook_isku = 1.1 - KOUKKU_ENNEN
+    # Alkunäkymässä tekstitys (peittävä laatikko) pelin esittelytekstin päällä, jotta tasot jäävät näkyviin.
+    e = K.sano("Uusi peli Levyjahti on nyt HittiSpotissa!", koukku + 0.15, y=ALKU_Y, peita=".h-ingressi")
+    e = K.sano("Keksi vastaus, jota kukaan muu ei keksi.", e + 0.3, y=ALKU_Y, peita=".h-ingressi")
     K.toimi(e + 0.3, "aloita")
     K.toimi(e + 0.3 + 1 / FPS, "hyppy", s=LUKUAIKA)
     K.V["ylarivi"] = {"vasen": "Levyjahti", "oikea": "Esimerkki", "alku": round(e + 0.35, 3)}
@@ -448,11 +454,12 @@ def julkaisu(kertoja, pvm):
     K.seuraava(seur, kysymys=False)
     e = K.sano("Pelaa Levyjahtia nyt!", seur + 0.9, tekstitys=False)
     K.V["lopetus"] = {"alku": round(seur + 1.0, 3), "otsikko": "Pelaa Levyjahtia nyt!", "osoite": "hittispotti.fi/levyjahti",
-                      "y": LOPETUS_Y}
+                      "pohja": LOPETUS_POHJA, "peita": ".h-tulos-otsikko, .h-pisteet"}
     K.K["kesto"] = round(e + 1.6, 3)
     if y["pisteet"] != 10 or y["taso"] != 1 or h["taso"] != 5:
         raise SystemExit("Julkaisuvideon esimerkin tasot eivät ole enää Radiohitti 10 p ja Keräilykappale; tarkista levyjahti.json.")
     tapahtumat = [("isku", "paljastus", x["t"] + LASKEUTUU - 0.7, -10) for x in K.K["toimet"] if x["a"] == "vastaa"]
+    tapahtumat.append(("isku", "paljastus", hook_isku, -10))
     return K, tapahtumat
 
 

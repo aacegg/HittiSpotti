@@ -80,3 +80,8 @@ Tehty 25.12. klo 10.40: yh1-yh6 koottu (yi-jarjestys: yh2-muut, yh3, yh4), yj-vu
 - kerays/yk-comeback.py: yhtye-comeback ja yhtye-comeback-suomi (yhteinen lista comeback-artistit), säännöt tiedoston alussa
 - lopettaneet-kysymys on nyt "ei ole enää toiminnassa" (käyttäjän idea): ratkaisee, onko yhtye nyt toiminnassa, ei comeback
 - uuden kysymyksen tunnuksen pitää alkaa tee_peli.py:n HELPOT-listan alkuosalla, muuten kysymys putoaa pois ilman varoitusta
+
+## Swarmi 25.12. iltapäivä (käyttäjä: SWARMAA)
+- yl1-toiminnassa (comeback ja toiminnassa olevat), yl2-tapahtumat (Emmat, Vain elämää, iät ym. lähteistä), yl3-artistipisteet, yl4-biisipisteet,
+  yl5 ja yl6 (pelaajina, kysymykset A ja B), yl7-uudet (uusia kysymyksiä), yl8-vaarat (väärät vastaukset, jotka peli hyväksyy)
+- järjestys: t4-artistit.py ym-jarjestys <yl*-jarjestys.txt, yl3 ja yl4 viimeisinä>, sitten tee_peli.py

@@ -797,7 +797,41 @@
     store.set("nahdyt", [...store.get("nahdyt", []).filter((id) => !nyt.includes(id)), ...nyt].slice(-1500));
   }
 
+  /* Ankkurimainos ruudun alareunaan, vain tulossivulla. Kysymysten aikana
+   * vastauskenttä on alareunassa, eikä mainos saa olla sen tiellä.
+   *
+   * AdSense kieltää omat kelluvat mainokset puhelimella, joten ankkuri on
+   * Googlen oma: collapsed-bottom = vain matala, vain alareunassa, vain tällä
+   * sivulla (support.google.com/adsense/answer/7478225). Se jää ruudulle,
+   * kunnes sivu ladataan, joten seuraava kierros alkaa uudella latauksella
+   * (?vapaa). ?mainos=1 näyttää paikanvaraajan ilman Googlea. */
+  let ankkuri = false;
+  function naytaAnkkuri() {
+    const esikatselu = new URLSearchParams(location.search).get("mainos") === "1";
+    if (ankkuri || !(esikatselu || /(^|\.)hittispotti\.fi$/.test(location.hostname))) return;
+    ankkuri = true;
+    if (esikatselu) {
+      const d = document.createElement("div");
+      d.className = "h-ankkuri-esikatselu";
+      d.textContent = "Ankkurimainos";
+      document.body.append(d);
+      return;
+    }
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2029070076507506";
+    s.crossOrigin = "anonymous";
+    s.dataset.overlays = "collapsed-bottom";
+    document.head.append(s);
+  }
+
   async function pelaaVapaata() {
+    if (ankkuri) {
+      const q = new URLSearchParams(location.search);
+      q.set("vapaa", "1");
+      location.href = `${location.pathname}?${q}`;
+      return;
+    }
     const napit = [$("h-vapaa"), $("h-uusi")];
     if (napit.some((n) => n.disabled)) return;
     napit.forEach((n) => { n.disabled = true; });
@@ -942,6 +976,7 @@
     $("h-kayra").style.display = tila.vapaa ? "none" : "";
     $("h-tilasto").hidden = $("h-ennatys").hidden = true;
     $("h-tulos-putki").textContent = $("h-palaute-tila").textContent = "";
+    naytaAnkkuri();
     if (tila.vapaa) { vapaaTulos(yht); return; }
     piirraTilastot(kirjaaPaiva(yht), yht);
     let jakauma = null;
@@ -1020,8 +1055,12 @@
     tila.peli = tallennettu && tallennettu.idt === idt ? tallennettu : { idt, vastaukset: [] };
     $("h-lataus").hidden = true;
     muistaNahdyt(tila.kysymykset);
-    if (tila.peli.vastaukset.length >= tila.kysymykset.length) { naytaTulos(); return; }
+    const valmis = tila.peli.vastaukset.length >= tila.kysymykset.length;
+    const vapaaAlku = valmis && new URLSearchParams(location.search).has("vapaa");
+    if (valmis && !vapaaAlku) { naytaTulos(); return; }
     piirraAlku();
+    // Päivän peli on jo pelattu, joten ainoa nappi aloittaa vapaan pelin.
+    if (vapaaAlku) { $("h-aloita").hidden = true; $("h-vapaa").textContent = "Aloita vapaa peli"; $("h-vapaa").classList.add("h-nappi-paa", "h-nappi-koko"); }
     nayta("alku");
   }
 
@@ -1058,7 +1097,7 @@
     $("h-uusi").addEventListener("click", pelaaVapaata);
     // Vapaasta pelistä nuoli vie Levyjahdin alkuun, päivän pelistä etusivulle.
     document.querySelector(".h-takaisin").addEventListener("click", (e) => {
-      if (tila.vapaa) { e.preventDefault(); location.reload(); }
+      if (tila.vapaa) { e.preventDefault(); location.href = location.pathname; }
     });
     kaynnista().catch((e) => { console.error(e); $("h-lataus").textContent = "Lataus ei onnistunut. Päivitä sivu."; });
   });

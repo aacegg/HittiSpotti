@@ -369,17 +369,15 @@
    * summana. */
   const UUTTA = {
     /* Uusi tunnus, joten kaikki saavat tämän kerran. */
-    id: "2026-12-joulukalenteri",
-    /* Ei ennen kuin ensimmäinen luukku aukeaa, eikä enää viikon päästä:
-     * silloin kalenteri on jo tuttu niille jotka pelaavat. */
-    alkaa: "2026-12-01",
-    loppuu: "2026-12-08",
-    alaotsikko: "Joulukalenteri on auki",
-    /* Nappi vie suoraan kalenteriin. Rastilla sulkeminen jättää pelaajan
-     * siihen mitä hän oli tekemässä. */
-    nappi: { teksti: "Avaa kalenteri", go: "joulu" },
+    id: "2026-12-levyjahti-beta",
+    alkaa: "2026-12-25",
+    loppuu: "2027-01-10",
+    alaotsikko: "Uusi peli betassa",
+    /* Nappi vie peliin. Rastilla sulkeminen jättää pelaajan siihen mitä hän
+     * oli tekemässä. */
+    nappi: { teksti: "Kokeile Levyjahtia", osoite: "/levyjahti" },
     kohdat: [
-      { ik: "ik-lahja", vari: "#d63b46", otsikko: "Joulukalenteri", teksti: "Joka päivä 24.12. asti aukeaa uusi luukku ja viisi joulubiisiä, suomalaisia ja ulkomaisia. Avatut luukut voi pelata myöhemminkin." },
+      { ik: "ik-hylly", vari: "#c98a00", otsikko: "Levyjahti", teksti: "Seitsemän musiikkikysymystä päivässä. Mitä harvempi muu keksii saman vastauksen, sitä enemmän saat pisteitä. Kerro pelin lopussa, mitä pidit." },
     ],
   };
 
@@ -6999,6 +6997,7 @@
     el.uuttaOk.addEventListener("click", () => {
       suljeUutta();
       if (UUTTA && UUTTA.nappi && UUTTA.nappi.go) go(UUTTA.nappi.go);
+      if (UUTTA && UUTTA.nappi && UUTTA.nappi.osoite) location.href = UUTTA.nappi.osoite;
     });
     // Rajaus elää tilassa, joten "uusi sarja" saa sen mukaansa itsestään.
     /* Sama nappi, eri merkitys pelimuodon mukaan: haasteessa se vie

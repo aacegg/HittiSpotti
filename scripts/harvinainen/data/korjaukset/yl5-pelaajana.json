@@ -2567,6 +2567,32 @@
      "muffin"
     ]
    }
+  ],
+  "paikat-hittikieli": [
+   {
+    "n": "somali",
+    "s": 34.49655,
+    "a": [
+     "somalia"
+    ]
+   },
+   {
+    "n": "malaiji",
+    "s": 34.49655,
+    "a": [
+     "malesia"
+    ]
+   }
+  ],
+  "paikat-artistimaa": [
+   {
+    "n": "Neuvostoliitto",
+    "s": 24.597540000000002
+   },
+   {
+    "n": "Jugoslavia",
+    "s": 24.597540000000002
+   }
   ]
  },
  "alias": {
@@ -5211,6 +5237,391 @@
    "Porkkana": [
     "porkkanat"
    ]
+  },
+  "paikat-ammatti": {
+   "Kapteeni": [
+    "kippari",
+    "major tom",
+    "skipper"
+   ],
+   "Kersantti": [
+    "sergeant pepper",
+    "sgt pepper"
+   ],
+   "Kuningatar": [
+    "dancing queen",
+    "killer queen"
+   ],
+   "Herttua": [
+    "duke",
+    "duke of earl"
+   ],
+   "Pappi": [
+    "papa don't preach",
+    "preacher",
+    "son of a preacher man"
+   ],
+   "Taksikuski": [
+    "taksi",
+    "taxi",
+    "taxi driver"
+   ],
+   "Rekkamies": [
+    "rekkamiehet",
+    "truck driver",
+    "truckin"
+   ],
+   "Rakettimies": [
+    "rocket man",
+    "rocketman"
+   ],
+   "Astronautti": [
+    "avaruusmies",
+    "spaceman",
+    "starman"
+   ],
+   "Tanssija": [
+    "dancing",
+    "private dancer",
+    "tiny dancer"
+   ],
+   "Malli": [
+    "das model",
+    "model",
+    "supermodel",
+    "the model"
+   ],
+   "Kirjailija": [
+    "paperback writer",
+    "writer"
+   ],
+   "Huora": [
+    "prostituoitu",
+    "roxanne"
+   ],
+   "Gigolo": [
+    "just a gigolo"
+   ],
+   "Rosvo": [
+    "bandiitti",
+    "gangsta",
+    "gangsteri",
+    "thief",
+    "varkaat"
+   ],
+   "Postimies": [
+    "mister postman",
+    "please mr postman",
+    "posteljooni",
+    "postman"
+   ],
+   "Tiedemies": [
+    "scientist",
+    "the scientist",
+    "tutkija"
+   ],
+   "Sheriffi": [
+    "i shot the sheriff",
+    "seriffi"
+   ],
+   "Vakooja": [
+    "james bond",
+    "secret agent",
+    "secret agent man",
+    "spy"
+   ]
+  },
+  "paikat-automerkki": {
+   "Mersu": [
+    "benz",
+    "mercedes-benz",
+    "mese"
+   ],
+   "Mustang": [
+    "ford mustang",
+    "mustang sally"
+   ]
+  },
+  "paikat-numero": {
+   "5": [
+    "mambo no 5",
+    "mambo no. 5",
+    "mambo number 5"
+   ],
+   "7": [
+    "7 rings",
+    "seiska",
+    "seittemän",
+    "seven nation army",
+    "seven rings"
+   ],
+   "10": [
+    "kymmenen vuotta",
+    "kymppi"
+   ],
+   "17": [
+    "dancing queen 17",
+    "seventeen"
+   ],
+   "24": [
+    "24 hours",
+    "24k",
+    "24k magic",
+    "kaksikymmentäneljä"
+   ],
+   "50": [
+    "50 ways",
+    "50 ways to leave your lover",
+    "viisikymmentä",
+    "viiskyt"
+   ],
+   "64": [
+    "kuusikymmentäneljä",
+    "when i'm 64",
+    "when im sixty four"
+   ],
+   "66": [
+    "kuusikymmentäkuusi",
+    "route 66"
+   ],
+   "69": [
+    "kuusikymmentäyhdeksän",
+    "kuuskytyhdeksän",
+    "summer of 69"
+   ],
+   "85": [
+    "kahdeksankymmentäviisi",
+    "kasiviis",
+    "vuonna 85"
+   ],
+   "99": [
+    "99 luftballons",
+    "99 problems",
+    "99 red balloons",
+    "yhdeksänkymmentäyhdeksän",
+    "ysiysi"
+   ],
+   "100": [
+    "100 years",
+    "satanen"
+   ],
+   "123": [
+    "abc 123",
+    "one two three",
+    "yksi kaksi kolme"
+   ],
+   "500": [
+    "500 miles",
+    "viisisataa"
+   ],
+   "666": [
+    "kuusi kuusi kuusi",
+    "number of the beast",
+    "pedon luku"
+   ],
+   "1001": [
+    "tuhannen ja yhden yön",
+    "tuhat ja yksi",
+    "tuhat ja yksi yötä"
+   ],
+   "1000": [
+    "1000 miles",
+    "thousand miles",
+    "tuhat yötä"
+   ],
+   "8": [
+    "8 days a week",
+    "eight days a week",
+    "kasi"
+   ],
+   "9": [
+    "9 to 5",
+    "nine to five",
+    "ysi"
+   ],
+   "25": [
+    "25 or 6 to 4",
+    "kaksikymmentäviisi"
+   ],
+   "2": [
+    "kakkonen"
+   ],
+   "3": [
+    "kolmonen"
+   ],
+   "4": [
+    "nelonen"
+   ],
+   "22": [
+    "kaksikymmentäkaksi"
+   ],
+   "20": [
+    "kaksikymmentä",
+    "kakskyt"
+   ],
+   "18": [
+    "eighteen",
+    "kahdeksantoista"
+   ],
+   "16": [
+    "kuusitoista",
+    "sixteen",
+    "sweet sixteen"
+   ],
+   "13": [
+    "kolmetoista",
+    "thirteen"
+   ],
+   "40": [
+    "neljäkymmentä",
+    "nelkyt"
+   ],
+   "30": [
+    "kolkyt",
+    "kolmekymmentä"
+   ]
+  },
+  "paikat-keho": {
+   "Silmä": [
+    "bette davis eyes"
+   ],
+   "Käsi": [
+    "i want to hold your hand"
+   ],
+   "Jalka": [
+    "feet",
+    "footloose",
+    "jalkaterä"
+   ],
+   "Kasvot": [
+    "naamat",
+    "poker face",
+    "pokerface"
+   ],
+   "Lantio": [
+    "hip",
+    "hips don't lie",
+    "lanteet"
+   ],
+   "Veri": [
+    "bad blood"
+   ],
+   "kyynel": [
+    "kyyneleet",
+    "tear",
+    "tears"
+   ],
+   "Vatsa": [
+    "belly",
+    "mahalaukku",
+    "masu"
+   ],
+   "Pallit": [
+    "Munat",
+    "balls",
+    "kivekset",
+    "kives",
+    "munat"
+   ],
+   "Hius": [
+    "hiuksia",
+    "letti",
+    "tukka"
+   ]
+  },
+  "paikat-festaripaikka": {
+   "Turku": [
+    "dbtl",
+    "ruisrock"
+   ],
+   "Seinäjoki": [
+    "provinssi",
+    "provinssirock",
+    "tangomarkkinat"
+   ],
+   "Joensuu": [
+    "ilosaarirock"
+   ],
+   "Helsinki": [
+    "flow",
+    "flow festival",
+    "tuska"
+   ],
+   "Pori": [
+    "pori jazz",
+    "porispere"
+   ],
+   "Oulu": [
+    "qstock"
+   ],
+   "Vantaa": [
+    "ankkarock",
+    "tikkurila"
+   ],
+   "Mikkeli": [
+    "jurassic rock"
+   ],
+   "Tampere": [
+    "blockfest",
+    "tammerfest"
+   ],
+   "Kuopio": [
+    "kuopiorock"
+   ],
+   "Hyvinkää": [
+    "rockfest"
+   ],
+   "Jämsä": [
+    "himos juhannus"
+   ],
+   "Savonlinna": [
+    "oopperajuhlat"
+   ],
+   "Järvenpää": [
+    "puistoblues"
+   ],
+   "Maarianhamina": [
+    "ahvenanmaa",
+    "rockoff"
+   ]
+  },
+  "paikat-viisukaupunki": {
+   "Düsseldorf": [
+    "dusseldorf"
+   ]
+  },
+  "paikat-hittikieli": {
+   "kiina": [
+    "kiinaa",
+    "mandariinikiina"
+   ],
+   "hollanti": [
+    "belgia"
+   ],
+   "suomi": [
+    "fingliska",
+    "suomee"
+   ],
+   "tagalog": [
+    "filipino",
+    "filippiinit"
+   ],
+   "jamaikan patois": [
+    "jamaika"
+   ]
+  },
+  "paikat-artistimaa": {
+   "Yhdysvallat": [
+    "amerikan yhdysvallat",
+    "jenkeistä",
+    "jenkkilä",
+    "us"
+   ],
+   "Iso-Britannia": [
+    "britit",
+    "brittilä",
+    "isobritannia"
+   ]
   }
  },
  "pois": {
@@ -5416,6 +5827,9 @@
   ],
   "tapahtumat-levyyhtiot": [
    "Ranka Recordings"
+  ],
+  "paikat-keho": [
+   "Munat"
   ]
  }
 }

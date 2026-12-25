@@ -932,3 +932,112 @@ C arki-artistielokuvat | Get On Up;Janis: Little Girl Blue;George Michael: Freed
 + Muffini | 90 | muffin man;muffin
 = Porkkana | porkkanat
 ^ 24 Voi; 26 Tee; 28 Kaakao; 30 Rommi; 31 Tomaatti; 32 Siideri; 33 Kinkku; 34 Suola; 35 Pulla; 36 Pirtelö; 37 Muna; 38 Sipuli; 39 Hampurilainen; 40 Keitto; 41 Tikkari; 42 Lettu; 43 Riisi; 44 Meloni
+@paikat-ammatti
+= Kapteeni | major tom;kippari;skipper
+= Kersantti | sergeant pepper;sgt pepper
+= Kuningatar | dancing queen;killer queen
+= Herttua | duke of earl;duke
+= Pappi | preacher;son of a preacher man;papa don't preach
+= Taksikuski | taxi driver;taxi;taksi
+= Rekkamies | truckin;truck driver;rekkamiehet
+= Rakettimies | rocket man;rocketman
+= Astronautti | avaruusmies;starman;spaceman
+= Tanssija | tiny dancer;private dancer;dancing
+= Malli | model;the model;supermodel;das model
+= Kirjailija | paperback writer;writer
+= Huora | roxanne;prostituoitu
+= Gigolo | just a gigolo
+= Rosvo | thief;gangsta;gangsteri;bandiitti;varkaat
+= Postimies | mister postman;please mr postman;postman;posteljooni
+= Tiedemies | the scientist;scientist;tutkija
+= Sheriffi | i shot the sheriff;seriffi
+= Vakooja | secret agent man;secret agent;spy;james bond
+^ 18 Sairaanhoitaja; 24 Pelle; 26 Kenraali; 28 Keisari; 29 Ritari; 30 Suutari; 31 Lordi; 32 Taksikuski; 33 Kalastaja; 34 Maanviljelijä
+@paikat-automerkki
+= Mersu | benz;mercedes-benz;mese
+= Mustang | mustang sally;ford mustang
+= Harley-Davidson | harley davidson;harrikka;harley
+@paikat-numero
+= 5 | mambo no 5;mambo number 5;mambo no. 5
+= 7 | seven nation army;7 rings;seven rings;seittemän;seiska
+= 10 | kymmenen vuotta;kymppi
+= 17 | dancing queen 17;seventeen
+= 24 | 24k;24k magic;24 hours;kaksikymmentäneljä
+= 50 | 50 ways;50 ways to leave your lover;viisikymmentä;viiskyt
+= 64 | when i'm 64;when im sixty four;kuusikymmentäneljä
+= 66 | route 66;kuusikymmentäkuusi
+= 69 | summer of 69;kuusikymmentäyhdeksän;kuuskytyhdeksän
+= 85 | vuonna 85;kahdeksankymmentäviisi;kasiviis
+= 99 | 99 luftballons;99 problems;99 red balloons;yhdeksänkymmentäyhdeksän;ysiysi
+= 100 | 100 years;satanen
+= 123 | abc 123;yksi kaksi kolme;one two three
+= 500 | 500 miles;viisisataa
+= 666 | number of the beast;pedon luku;kuusi kuusi kuusi
+= 1001 | tuhat ja yksi;tuhat ja yksi yötä;tuhannen ja yhden yön
+= 1000 | tuhat yötä;thousand miles;1000 miles
+= 8 | 8 days a week;eight days a week;kasi
+= 9 | 9 to 5;nine to five;ysi
+= 25 | 25 or 6 to 4;kaksikymmentäviisi
+= 2 | kakkonen
+= 3 | kolmonen
+= 4 | nelonen
+= 22 | kaksikymmentäkaksi
+= 20 | kaksikymmentä;kakskyt
+= 18 | kahdeksantoista;eighteen
+= 16 | kuusitoista;sixteen;sweet sixteen
+= 13 | thirteen;kolmetoista
+= 40 | neljäkymmentä;nelkyt
+= 30 | kolmekymmentä;kolkyt
+^ 28 11; 29 14; 30 19; 31 30; 32 40; 33 500; 34 666; 35 60; 36 66; 37 90; 38 80; 39 911; 40 1984; 41 64; 42 365; 43 70; 44 1985
+@paikat-keho
+= Silmä | bette davis eyes
+= Käsi | i want to hold your hand
+= Jalka | feet;jalkaterä;footloose
+= Kasvot | poker face;pokerface;naamat
+= Lantio | hips don't lie;lanteet;hip
+= Veri | bad blood
+= kyynel | tears;kyyneleet;tear
+= Vatsa | mahalaukku;belly;masu
+= Pallit | kivekset;munat;balls
+> Pallit | Munat
+= Hius | tukka;letti;hiuksia
+^ 20 Olkapää; 22 Parta; 24 Vatsa; 26 Iho; 28 Varvas; 30 Peukalo; 32 Niska; 34 Leuka; 36 Vartalo
+@paikat-festaripaikka
+= Turku | ruisrock;dbtl
+= Seinäjoki | provinssi;provinssirock;tangomarkkinat
+= Joensuu | ilosaarirock
+= Helsinki | tuska;flow;flow festival
+= Pori | pori jazz;porispere
+= Oulu | qstock
+= Vantaa | ankkarock;tikkurila
+= Mikkeli | jurassic rock
+= Tampere | blockfest;tammerfest
+= Kuopio | kuopiorock
+= Hyvinkää | rockfest
+= Jämsä | himos juhannus
+= Savonlinna | oopperajuhlat
+= Järvenpää | puistoblues
+= Maarianhamina | ahvenanmaa;rockoff
+^ 26 Hyvinkää; 32 Järvenpää; 33 Kerava; 34 Kajaani; 35 Imatra; 36 Hamina; 38 Salo; 40 Hanko; 42 Lohja; 44 Kalajoki
+_ 45 Pietarsaari
+@paikat-viisukaupunki
+= Düsseldorf | dusseldorf
+^ 18 Rooma; 20 Napoli; 22 Pariisi; 24 Amsterdam; 28 Madrid
+@paikat-viisufinaali
+^ 20 Tanska; 24 Irlanti; 28 Romania
+@paikat-viisukieli
+^ 9 norja; 10 venäjä; 12 tanska; 26 saame; 27 unkari
+@paikat-hittikieli
+= kiina | mandariinikiina;kiinaa
+= hollanti | belgia
+= suomi | fingliska;suomee
+= tagalog | filippiinit;filipino
+= jamaikan patois | jamaika
++ somali | 95 | somalia
++ malaiji | 95 | malesia
+@paikat-artistimaa
+= Yhdysvallat | jenkkilä;us;amerikan yhdysvallat;jenkeistä
+= Iso-Britannia | brittilä;britit;isobritannia
++ Neuvostoliitto | 120
++ Jugoslavia | 120
+^ 28 Sveitsi; 30 Skotlanti; 31 Ukraina; 32 Portugali; 33 Turkki; 34 Romania; 35 Uusi-Seelanti; 36 Intia; 37 Kiina; 38 Unkari; 39 Latvia; 40 Liettua; 41 Wales; 42 Israel; 43 Thaimaa; 44 Egypti

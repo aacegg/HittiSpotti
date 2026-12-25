@@ -72,8 +72,6 @@ body.h-alussa .s-yla { position: relative; z-index: 2; background: var(--bg); }
 /* Alkuruudun napit rinnakkain, jotta molemmat näkyvät puhelimella ilman vieritystä. */
 .h-alku-napit { display: grid; grid-template-columns: 1.7fr 1fr; gap: 0 10px; margin-top: 4px; }
 .h-alku-napit .h-nappi { margin-top: 0; padding-left: 4px; padding-right: 4px; white-space: nowrap; }
-.h-nappi-koko { grid-column: 1 / -1; }
-.h-nappi[hidden] { display: none; }
 .h-vapaa-viesti { grid-column: 1 / -1; margin: 8px 0 0; color: var(--t4); font-size: 14px; }
 .h-vapaa-viesti:empty { display: none; }
 .h-nappi:disabled { opacity: .6; }
@@ -306,8 +304,16 @@ body:has(.h-vastattu) .h-tausta::before { height: 31%; }
 .h-r-hylatty button { min-height: 44px; padding: 0 6px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg-lift); color: var(--text); font: 600 14px var(--sans); cursor: pointer; }
 .h-r-hylatty button:disabled { border-color: transparent; background: none; color: var(--muted); cursor: default; }
 .h-beta { color: var(--t3); font-size: .5em; letter-spacing: 0; vertical-align: .55em; }
-/* Ankkurimainoksen paikka, vain osoitteella ?mainos=1. */
-.h-ankkuri-esikatselu { position: fixed; inset: auto 0 0; z-index: 50; display: grid; place-items: center; height: 60px; border-top: 1px solid var(--line); background: var(--bg-lift); color: var(--muted); font-size: 14px; }
+/* Mainos nappien alla, erotettuna viivoilla ja otsikolla. Korkeus on varattu,
+   jotta sivu ei liiku, ja täyttymätön paikka katoaa kokonaan. */
+.h-mainos { margin: 28px 0; padding: 16px 0 20px; border-top: 1px solid var(--line); }
+.h-mainos[hidden], .h-mainos:has(ins[data-ad-status="unfilled"]) { display: none; }
+.h-mainos-otsikko { margin: 0 0 10px; color: var(--muted); font-size: 14px; font-weight: 600; }
+.h-mainos-tila { display: flex; align-items: center; justify-content: center; min-height: 250px; overflow: hidden; }
+.h-mainos-tila > * { width: 100%; max-width: 100%; }
+.h-mainos-tila > .h-mainos-banneri { display: inline-block; width: 320px; height: 100px; min-height: 0; }
+.h-mainos-esikatselu { display: grid !important; place-items: center; min-height: 250px; border: 1px dashed var(--line); border-radius: 12px; color: var(--muted); font-size: 14px; }
+@media (max-width: 599px) { .h-mainos-tila { min-height: 100px; } }
 /* Palautelaatikko tulossivulla */
 .h-palaute { margin: 0 0 32px; }
 .h-palaute h2 { margin: 0 0 6px; font-family: var(--display); font-size: 22px; }

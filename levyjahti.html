@@ -13,8 +13,8 @@
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sivut.css?v=5">
-  <link rel="stylesheet" href="harvinainen.css?v=51">
-  <script src="harvinainen.js?v=58" defer></script>
+  <link rel="stylesheet" href="harvinainen.css?v=52">
+  <script src="harvinainen.js?v=59" defer></script>
 </head>
 <body>
   <div class="h-tausta" id="h-tausta" aria-hidden="true"></div>
@@ -92,6 +92,10 @@
         <button type="button" class="h-nappi h-nappi-paa" id="h-jaa">Jaa tulos</button>
         <button type="button" class="h-nappi" id="h-uusi">Pelaa vapaata peliä</button>
       </div>
+      <aside class="h-mainos" id="h-mainos" hidden>
+        <p class="h-mainos-otsikko">Mainos</p>
+        <div class="h-mainos-tila" id="h-mainos-tila"></div>
+      </aside>
       <ol class="h-rivit" id="h-rivit"></ol>
       <!-- Palaute menee samaan tauluun kuin pelin palautelomake (lahde levyjahti). -->
       <form class="h-palaute" id="h-palaute">

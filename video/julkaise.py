@@ -4,7 +4,7 @@
     python3 video/julkaise.py --julkaisupaiva 2026-12-22
     python3 video/julkaise.py --julkaisupaiva 2026-12-22 --kuiva   ei latausta, tulostaa JSONin
 
-Yöajo tekee klo 20.00 (varmistus 21.15) seuraavan päivän videot (.github/workflows/video.yml):
+Yöajo tekee klo 20 jälkeen (useita ajastuksia) seuraavan päivän videot (.github/workflows/video.yml):
 aamuvideo kuluvan pelipäivän biiseistä ja seuraavan päivän iltavideo.
 Ylläpitäjä hyväksyy ne illalla, ja vidIQ julkaisee ne julkaisupäivänä.
 
@@ -14,7 +14,8 @@ Mitä tekee:
 2. Lataa ne bucketin kansioon videot/. Nimessä on päivä, tyyppi ja pitkä
    satunnainen osa (32 tavua, 43 merkkiä), joten osoitetta ei voi arvata.
 3. Kirjoittaa salaiseen, pysyvään osoitteeseen j/<R2_JSON_AVAIN>/julkaisut.json
-   videoiden osoitteet, tyypin ja ehdotetun kuvatekstin. Osoite on salainen,
+   videoiden osoitteet, tyypin ja ehdotetun kuvatekstin, sekä poikkeavan
+   julkaisuajan (julkaisuaika, esim. Levyjahdin julkaisuvideo klo 19.00). Osoite on salainen,
    koska aamuvideossa ovat vielä käynnissä olevan pelipäivän vastaukset.
 4. Poistaa vanhan julkisen tanaan.json:n ja yli 14 päivää vanhat videot.
 
@@ -44,9 +45,11 @@ KANSIO = "videot/"
 VANHA_TANAAN = "tanaan.json"     # ennen 21.12.2026 julkinen; poistetaan
 JSON_NIMI = "julkaisut.json"
 SAILYTYS_PAIVIA = 14
+# Tavallisesta poikkeava julkaisuaika Suomen aikaa (vidIQ:n tehtävä lukee kentän julkaisuaika).
+JULKAISUAIKA = {"levyjahti-julkaisu": "19:00"}
 
 AAMU = re.compile(r"^hittispotti-paiva-(\d{4}-\d{2}-\d{2})\.mp4$")
-ILTA = re.compile(r"^hittispotti-ilta-(\d{4}-\d{2}-\d{2})-(joulupikakierros|pikakierros|kumpi|artisti|unohdettu|vaikein)\.mp4$")
+ILTA = re.compile(r"^hittispotti-ilta-(\d{4}-\d{2}-\d{2})-(joulupikakierros|pikakierros|kumpi|artisti|unohdettu|vaikein|levyjahti|levyjahti-teaser|levyjahti-julkaisu)\.mp4$")
 
 def loyda_videot(kansio):
     """[(aika, tyyppi, sisällön päivä, polku)] aamu ensin. Vain tämän ajon perusnimet."""
@@ -118,6 +121,8 @@ def main():
                 "ContentType": "video/mp4", "CacheControl": "public, max-age=86400"})
         tiedot.append({"aika": aika, "tyyppi": tyyppi, "pvm": pvm, "url": f"{perus}/{avain}",
                        "kuvateksti": kuvateksti.kuvateksti(tyyppi, julk, kuvateksti.lue(polku)), "koko_mt": round(polku.stat().st_size / 1e6, 1)})
+        if tyyppi in JULKAISUAIKA:
+            tiedot[-1]["julkaisuaika"] = JULKAISUAIKA[tyyppi]
         if s3:
             print(f"Ladattu {aika}video ({tyyppi}, {tiedot[-1]['koko_mt']} Mt).")
 

@@ -72,11 +72,16 @@ POHJA = P.TAALLA / "pohjat" / "automaatti" / "ilta.html"
 TULEVAT_PV = 90
 
 TYYPIT = ["pikakierros", "kumpi", "artisti", "unohdettu", "vaikein"]
-POIKKEUKSET = {"2026-12-24": "joulupikakierros"}   # päivä -> tyyppi (ks. POIKKEUSPÄIVÄT)
-TEHDYT = set(TYYPIT) | {"joulupikakierros"}
+POIKKEUKSET = {"2026-12-24": "joulupikakierros",   # päivä -> tyyppi (ks. POIKKEUSPÄIVÄT)
+               "2027-01-04": "levyjahti-teaser", "2027-01-05": "levyjahti-teaser",
+               "2027-01-06": "levyjahti-teaser", "2027-01-07": "levyjahti-julkaisu"}
+LEVYJAHTI = ("levyjahti", "levyjahti-teaser", "levyjahti-julkaisu")   # video/levyjahti.py
+LEVYJAHTI_VKL = date(2027, 1, 16)   # lauantai; siitä alkaen levyjahti joka viikonloppu (7.1. on silloin viikon vanha)
+TEHDYT = set(TYYPIT) | {"joulupikakierros"} | set(LEVYJAHTI)
 PIKAT = {"pikakierros", "joulupikakierros"}       # sama rakenne ja ajoitus
 NIMET = {"pikakierros": "Pikakierros", "joulupikakierros": "Joulupikakierros", "kumpi": "Kumpi on vanhempi?", "artisti": "Tunnistatko artistin?",
-         "unohdettu": "Unohdettu hitti", "vaikein": "Viikon vaikein"}
+         "unohdettu": "Unohdettu hitti", "vaikein": "Viikon vaikein", "levyjahti": "Levyjahti",
+         "levyjahti-teaser": "Levyjahti", "levyjahti-julkaisu": "Levyjahti"}
 VIIKKO0 = date(2026, 1, 5)   # maanantai, viikkolaskurin alku
 
 
@@ -87,7 +92,9 @@ def tyyppi_paivalle(pvm):
 
     Lauantai ei ole perjantain "vaikein", sunnuntai ei ole lauantain tyyppi
     eikä maanantain "pikakierros", joten sama tyyppi ei koskaan osu kahdelle
-    peräkkäiselle päivälle. Poikkeuspäivinä (POIKKEUKSET) oma tyyppi."""
+    peräkkäiselle päivälle. Poikkeuspäivinä (POIKKEUKSET) oma tyyppi.
+    LEVYJAHTI_VKL alkaen levyjahti on joka viikonloppu yhtenä päivänä,
+    vuorotellen lauantaina ja sunnuntaina."""
     if pvm in POIKKEUKSET:
         return POIKKEUKSET[pvm]
     d = date.fromisoformat(pvm)
@@ -96,9 +103,25 @@ def tyyppi_paivalle(pvm):
         return TYYPIT[vp]
     vk = (d - VIIKKO0).days // 7
     la = [t for t in TYYPIT if t != "vaikein"][vk % 4]
+    if d - timedelta(days=vp - 5) >= LEVYJAHTI_VKL:
+        # Levyjahti joka viikonloppu, vuorotellen lauantaina ja sunnuntaina.
+        lj_la = (d - timedelta(days=vp - 5) - LEVYJAHTI_VKL).days // 7 % 2 == 0
+        if vp == 5:
+            return "levyjahti" if lj_la else la
+        if lj_la:
+            return [t for t in TYYPIT if t != "pikakierros"][vk % 4]
+        return "levyjahti"
     if vp == 5:
         return la
     return [t for t in TYYPIT if t not in (la, "pikakierros")][vk % 3]
+
+
+def korvaava_tyyppi(pvm):
+    """Levyjahdin tilalle, kun vastausdataa ei vielä ole: tyyppi, joka ei ole
+    edellisen eikä seuraavan päivän tyyppi (kierron sääntö säilyy)."""
+    d = date.fromisoformat(pvm)
+    naapurit = {tyyppi_paivalle((d + timedelta(days=k)).isoformat()) for k in (-1, 1)}
+    return next(t for t in ["artisti", "unohdettu", "kumpi", "pikakierros", "vaikein"] if t not in naapurit)
 
 
 def tarkista_kierto(alku="2026-01-01", paivia=800):
@@ -106,7 +129,7 @@ def tarkista_kierto(alku="2026-01-01", paivia=800):
     d = date.fromisoformat(alku)
     for _ in range(paivia):
         t = tyyppi_paivalle(d.isoformat())
-        if t == edellinen:
+        if t == edellinen and t != "levyjahti-teaser":   # kolme eri teaseria peräkkäin
             raise SystemExit(f"Tyyppikierto: {t} kahtena päivänä peräkkäin ({d}).")
         edellinen, d = t, d + timedelta(days=1)
 
@@ -693,6 +716,15 @@ def tee(args):
     if tyyppi not in TEHDYT:
         print(f"Tyyppiä {tyyppi} ei ole vielä tehty, iltavideo jää tältä päivältä väliin.")
         return []
+    if tyyppi in LEVYJAHTI:
+        import levyjahti
+        try:
+            return levyjahti.tee(args, tyyppi, pvm)
+        except levyjahti.EiDataa as e:
+            if args.tyyppi:
+                raise SystemExit(str(e))
+            tyyppi = korvaava_tyyppi(pvm)
+            print(f"{e} Iltavideo on tänään {tyyppi}.")
 
     songs = {s["id"]: s for s in json.loads((P.JUURI / "songs.json").read_text(encoding="utf-8"))}
     kertoja = Kertoja(P.VALIMUISTI / "puhe", hiljainen=args.ei_puhetta)

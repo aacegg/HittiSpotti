@@ -20,7 +20,7 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 | `video/pohjat/automaatti/paivittainen.html` | Päivittäisen videon pohja (ulkoasu ja animaatiot) |
 | `video/tee_tehosteet.py`, `video/aanet/` | ElevenLabs-tehosteet (jännite, paljastus, suhahdus), repossa valmiina |
 | `video/pohjat/mainokset/aanet.py` | Syntetisoitu taustamusiikki (`kappale`) |
-| `.github/workflows/video.yml` | Ajo klo 20.00 (varmistus 21.15) Suomen aikaa seuraavan päivän videoille, mp4 artefaktiksi ja R2:een |
+| `.github/workflows/video.yml` | Ajo klo 20 jälkeen Suomen aikaa (useita ajastuksia, myöhästynytkin tekee) seuraavan päivän videoille, mp4 artefaktiksi ja R2:een |
 | `video/kuvateksti.py` | Kuvatekstit: 9 avausta + 8 kommenttipyyntöä per tyyppi, kierto julkaisupäivän mukaan (ei toistoa viikossa), päivän data ilman nimiä (`<video>.kuvateksti.json`) |
 | `video/julkaise.py` | Videot Cloudflare R2:een (vidIQ hakee), salainen `j/<R2_JSON_AVAIN>/julkaisut.json`, yli 14 pv vanhat pois |
 
@@ -67,6 +67,16 @@ pelin tulevat ja eilinen ohitetaan), taso kalenterin oma, vuotta ei näytetä. J
 auki (rajat app.js:stä), lopputaulussa ja kuvatekstissä maininta siitä. Nimiä ei tulosteta. Jouluinen ilme
 (vihreä tausta, lumi, joulun väriset pylväät, tähti) ja oma syntetisoitu jouluinstrumentaali
 (`aanet.joulukappale`); ruudulla näytettävän nimen voi korjata `kirjoitusasu`-avaimella.
+
+**Levyjahti** (`video/levyjahti.py`, pohja `levyjahti.html`, apuri `levyjahti.mjs` käyttää pelin
+`palvelin/harvinainen.js`:ää, asetukset `video/levyjahti.json`): teaserit 4.-6.1.2027 (osat 1-3,
+ei osoitetta /levyjahti), julkaisuvideo 7.1. (julkaisut.json `julkaisuaika` 19:00, esimerkin
+harvinainen on pelin ennuste, ei lukuja) ja 16.1. alkaen haaste joka viikonloppu, vuorotellen la/su.
+Haaste lukee vastausmäärät D1:stä (CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_D1_ID),
+vain päättyneiltä päiviltä (mieluiten >= 7 pv), ei tulevien 90 päivän kysymyksiä; yleisin ja
+osuus vastanneista, harvinaisena tunnetuin Keräilykappale (ei estolistalla, ei sopimaton). Jos
+dataa ei ole, päivälle tehdään toinen tyyppi (`korvaava_tyyppi`). Vastauksia ei tulosteta lokiin.
+Koevideo testisivun datalla: `--levyjahti-testi [--levyjahti-data tiedosto]` (ylätunniste "Testidata").
 
 **Ääntäminen:** `video/aantaminen.json` vaihtaa nimet foneettiseen asuun vain puhesynteesille
 (esim. Chisu -> Khisu); ruudulla ja tekstityksissä alkuperäinen. Vanhat puheet, joissa avain on
@@ -121,10 +131,11 @@ hittispotti-tilastot.hittispotti.workers.dev, api.elevenlabs.io.
 
 ## Yöajo
 
-`.github/workflows/video.yml` ajaa klo 20.00 Suomen aikaa, varmistus klo 21.15 (cron 17:00/18:00 ja
-18:15/19:15 UTC kesä/talvi; väärän vuodenajan ajo tunnistetaan Suomen UTC-erosta ja ohitetaan, ja
-ajastettu ajo lopettaa heti, jos julkaisut.json:ssa on jo julkaisupäivä; GitHubin ajastus myöhästyy
-usein ja 22.12.2026 jäi kokonaan tulematta, vidIQ julkaisee klo 22.01) ja tekee SEURAAVAN päivän videot: aamuvideon kuluvan pelipäivän biiseistä (`--pvm` tänään, tilastot ajohetkeen asti) ja julkaisupäivän iltavideon (`ilta --pvm` huominen; spoilerisuojat lasketaan siitä, ja kuluvan päivän biisit on suljettu). Ylläpitäjä hyväksyy julkaisut illalla. Mp4 ja kaappaukset tallentuvat artefaktiksi 30 päiväksi. Lopuksi `video/julkaise.py --julkaisupaiva` lataa videot R2:een satunnaisilla nimillä ja kirjoittaa salaiseen osoitteeseen `j/<R2_JSON_AVAIN>/julkaisut.json`:n (julkaisupaiva = huominen, osoitteet, tyyppi, kuvateksti). Osoite on salainen, koska aamuvideossa ovat käynnissä olevan pelipäivän vastaukset: videoiden eikä JSONin osoitteita tulosteta lokiin. Salaisuudet R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET, R2_JULKINEN_URL ja R2_JSON_AVAIN; ilman niitä julkaisu ohitetaan. Käsiajo (Run workflow)
+`.github/workflows/video.yml` ajastetaan viidesti (17.07, 18.07, 18.37, 19.07 ja 19.37 UTC). Ajastettu
+ajo tekee videot, kun se käynnistyy klo 20 jälkeen Suomen aikaa (myös myöhästyneenä yöllä tai aamulla
+ennen klo 12) ja julkaisut.json:ssa ei vielä ole julkaisupäivää; klo 12-20 käynnistynyt ja jo tehty
+lopettavat heti. GitHubin ajastus myöhästyy tunteja (22.12.2026 ei tullut lainkaan, 23.-24.12. vasta
+klo 23.45-01.45); vidIQ julkaisee klo 22.01) ja tekee SEURAAVAN päivän videot: aamuvideon kuluvan pelipäivän biiseistä (`--pvm` tänään, tilastot ajohetkeen asti) ja julkaisupäivän iltavideon (`ilta --pvm` huominen; spoilerisuojat lasketaan siitä, ja kuluvan päivän biisit on suljettu). Ylläpitäjä hyväksyy julkaisut illalla. Mp4 ja kaappaukset tallentuvat artefaktiksi 30 päiväksi. Lopuksi `video/julkaise.py --julkaisupaiva` lataa videot R2:een satunnaisilla nimillä ja kirjoittaa salaiseen osoitteeseen `j/<R2_JSON_AVAIN>/julkaisut.json`:n (julkaisupaiva = huominen, osoitteet, tyyppi, kuvateksti). Osoite on salainen, koska aamuvideossa ovat käynnissä olevan pelipäivän vastaukset: videoiden eikä JSONin osoitteita tulosteta lokiin. Salaisuudet R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET, R2_JULKINEN_URL ja R2_JSON_AVAIN; ilman niitä julkaisu ohitetaan. Käsiajo (Run workflow)
 ottaa valinnaisen julkaisupäivän ja siemenen. Salaisuus `ELEVENLABS_API_KEY` repon asetuksissa;
 ilman sitä ajo kaatuu (`--vaadi-puhe`) eikä tee hiljaista videota.
 

@@ -6,7 +6,7 @@
 
 Levyjahti (hittispotti.fi/levyjahti, tiedostoissa harvinainen) julkaistaan
 to 7.1.2027. Videot ovat oikeaa pelikuvaa: video/levyjahti-peli.mjs nauhoittaa
-pelin (harvinainen.html) puhelimen näkymässä 360 x 540 @3x (kuva 1080 x 1620,
+pelin (levyjahti.html) puhelimen näkymässä 360 x 540 @3x (kuva 1080 x 1620,
 alle jää TikTokin kuvausalue), pelin oma ulkoasu, animaatiot ja kello. Päälle
 vain tekstikerros (pohjat/automaatti/levyjahti-peli.js): ylätunniste, kertojan
 tekstitys, tilastot, joita peli ei itse näytä, ja loppukehote. Pelissä ei ole

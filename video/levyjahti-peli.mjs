@@ -1,4 +1,4 @@
-// Nauhoittaa oikeaa Levyjahtia (harvinainen.html) puhelimen näkymässä kuva kerrallaan
+// Nauhoittaa oikeaa Levyjahtia (levyjahti.html) puhelimen näkymässä kuva kerrallaan
 // ja koostaa kuvat äänettömäksi mp4:ksi. Pelikuvan päälle piirretään vain videon oma
 // tekstikerros (levyjahti-peli.js): ylätunniste, tekstitys, tilastot ja loppukehote.
 //
@@ -150,7 +150,7 @@ await sivu.addInitScript({ path: JUURI + "video/pohjat/automaatti/levyjahti-peli
 const ALKU = Date.parse(`${K.pvm}T12:00:00+02:00`);
 await sivu.clock.install({ time: ALKU });
 await sivu.clock.pauseAt(ALKU + 1000);
-await sivu.goto(`${SIVU}harvinainen.html?kokeile&p=${K.pvm}`);
+await sivu.goto(`${SIVU}levyjahti.html?kokeile&p=${K.pvm}`);
 const nuku = (ms) => new Promise((r) => setTimeout(r, ms));
 async function odotaEhto(f, ms = 4000) {
   for (let i = 0; i < ms / 10; i++) { if (await sivu.evaluate(f)) return; await nuku(10); }
@@ -168,7 +168,7 @@ async function toimi(x, t) {
   else if (x.a === "syota") { await sivu.focus("#h-kentta"); await sivu.keyboard.insertText(x.teksti); }
   else if (x.a === "lataa") {
     // Sivu alusta (alkunäkymä): selaimen muisti tyhjennetään, kello jatkaa samaa aikaa.
-    await sivu.goto(`${SIVU}harvinainen.html?kokeile&p=${K.pvm}`);
+    await sivu.goto(`${SIVU}levyjahti.html?kokeile&p=${K.pvm}`);
     await odotaEhto(() => document.fonts.status === "loaded" && document.getElementById("h-lataus").hidden);
     await sivu.evaluate(() => window.vpSynkronoi());
   } else if (x.a === "kirjoita") { await sivu.focus("#h-kentta"); kirjoitukset.push({ ...x, t, n: 0 }); }

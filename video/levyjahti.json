@@ -1,0 +1,6 @@
+{
+  "_ohje": "Levyjahti-videot (video/levyjahti.py). teaser ja julkaisu: esimerkkikysymykset (palvelin/harvinainen/kysymykset.json) pankin järjestyksen lopusta, ei päivän pelissä 90 päivään julkaisusta. julkaisu.harvinainen: vastauksen tunniste, jonka peli ennustaa Keräilykappaleeksi (video/levyjahti.mjs ennuste). esto: vastausten tunnisteet, joita haastevideo ei koskaan näytä harvinaisena.",
+  "teaser": {"kysymys": "hitit-1990"},
+  "julkaisu": {"kysymys": "hitit-suomi-listaykkonen", "harvinainen": "zknij6"},
+  "esto": []
+}

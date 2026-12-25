@@ -5,6 +5,7 @@
     python3 video/generoi.py paiva --pvm 2026-12-18 --ei-puhetta
     python3 video/generoi.py ilta              iltavideo, tyyppi viikonpäivän mukaan (video/ilta.py)
     python3 video/generoi.py ilta --tyyppi kumpi --pvm 2026-12-22
+    python3 video/generoi.py ilta --tyyppi levyjahti --pvm 2027-01-16   Levyjahti (video/levyjahti.py)
     python3 video/generoi.py teaser            tämän päivän viisi biisiä
     python3 video/generoi.py teaser --sivu http://127.0.0.1:8765/
 
@@ -245,8 +246,13 @@ def main():
     ap.add_argument("tila", choices=["paiva", "ilta", "teaser"])
     ap.add_argument("--sivu", default=SIVU, help="teaser: pelin osoite (oletus hittispotti.fi)")
     ap.add_argument("--pvm", help="paiva: mennyt päivä VVVV-KK-PP (oletus eilinen); ilta: päivä (oletus tänään)")
-    ap.add_argument("--tyyppi", choices=["pikakierros", "kumpi", "artisti", "unohdettu", "vaikein", "joulupikakierros"],
+    ap.add_argument("--tyyppi", choices=["pikakierros", "kumpi", "artisti", "unohdettu", "vaikein", "joulupikakierros",
+                                         "levyjahti", "levyjahti-teaser", "levyjahti-julkaisu"],
                     help="ilta: pakota tyyppi (oletus viikkorytmin mukaan)")
+    ap.add_argument("--osa", type=int, choices=[1, 2, 3], help="ilta, levyjahti-teaser: teaserin osa (oletus päivän mukaan)")
+    ap.add_argument("--levyjahti-testi", action="store_true",
+                    help="ilta, levyjahti: testisivun vastaukset (testi:-avaimet), ylätunnisteessa \"Testidata\"")
+    ap.add_argument("--levyjahti-data", help="ilta, levyjahti: vastaukset tiedostosta {\"rivit\": [...]} D1:n sijaan")
     ap.add_argument("--ei-puhetta", action="store_true", help="paiva: ei ElevenLabsia, puheen ajat arvioidaan")
     ap.add_argument("--siemen", default="", help="paiva: vaihtaa repliikkien arvontaa")
     ap.add_argument("--tehosteet", choices=["kylla", "ei", "molemmat"], default="kylla",

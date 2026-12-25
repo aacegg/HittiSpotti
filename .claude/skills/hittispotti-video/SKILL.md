@@ -68,14 +68,19 @@ auki (rajat app.js:stä), lopputaulussa ja kuvatekstissä maininta siitä. Nimi�
 (vihreä tausta, lumi, joulun väriset pylväät, tähti) ja oma syntetisoitu jouluinstrumentaali
 (`aanet.joulukappale`); ruudulla näytettävän nimen voi korjata `kirjoitusasu`-avaimella.
 
-**Levyjahti** (`video/levyjahti.py`, pohja `levyjahti.html`, apuri `levyjahti.mjs` käyttää pelin
-`palvelin/harvinainen.js`:ää, asetukset `video/levyjahti.json`): teaserit 4.-6.1.2027 (osat 1-3,
-ei osoitetta /levyjahti), julkaisuvideo 7.1. (julkaisut.json `julkaisuaika` 19:00, esimerkin
-harvinainen on pelin ennuste, ei lukuja) ja 16.1. alkaen haaste joka viikonloppu, vuorotellen la/su.
-Haaste lukee vastausmäärät D1:stä (CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_D1_ID),
-vain päättyneiltä päiviltä (mieluiten >= 7 pv), ei tulevien 90 päivän kysymyksiä; yleisin ja
-osuus vastanneista, harvinaisena tunnetuin Keräilykappale (ei estolistalla, ei sopimaton). Jos
-dataa ei ole, päivälle tehdään toinen tyyppi (`korvaava_tyyppi`). Vastauksia ei tulosteta lokiin.
+**Levyjahti** (`video/levyjahti.py`, asetukset `video/levyjahti.json`) on oikeaa pelikuvaa:
+`video/levyjahti-peli.mjs` nauhoittaa pelin (`harvinainen.html`) Playwrightilla puhelimen näkymässä
+(360 x 540 @3x) kuva kerrallaan virtuaalikellolla, ja palvelinkutsut ajetaan `palvelin/index.js`:llä
+muistissa olevaa kantaa vasten (ei tuotannon tilastoihin). Pelin fontti näytetään Androidin tapaan
+Robotona (`video/fontit/`). Päälle vain tekstikerros `pohjat/automaatti/levyjahti-peli.js`
+(ylätunniste, tekstitys, tilastot, loppukehote; turva-alue ja 40 px tarkistetaan, rike kaataa ajon).
+Teaserit 4.-6.1.2027 (osat 1-3, ei osoitetta /levyjahti), julkaisuvideo 7.1. (julkaisut.json
+`julkaisuaika` 19:00) ja 16.1. alkaen haaste joka viikonloppu, vuorotellen la/su. Haaste lukee
+vastausmäärät D1:stä (CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_D1_ID), vain päättyneiltä
+päiviltä (mieluiten >= 7 pv), ei tulevien 90 päivän kysymyksiä; yleisin ja osuus vastanneista,
+harvinaisena tunnetuin Keräilykappale, joka tunnistuu kirjoitettuna suoraan (ei estolistalla, ei
+sopimaton). Teaserit ja julkaisu käyttävät videon omia esimerkkikysymyksiä, jotka eivät ole pankissa.
+Jos dataa ei ole, päivälle tehdään toinen tyyppi (`korvaava_tyyppi`). Vastauksia ei tulosteta lokiin.
 Koevideo testisivun datalla: `--levyjahti-testi [--levyjahti-data tiedosto]` (ylätunniste "Testidata").
 
 **Ääntäminen:** `video/aantaminen.json` vaihtaa nimet foneettiseen asuun vain puhesynteesille

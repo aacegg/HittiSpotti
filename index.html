@@ -51,7 +51,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="HittiSpotti">
   <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=304">
+  <link rel="stylesheet" href="style.css?v=305">
 
   <script type="application/ld+json">
   {
@@ -86,24 +86,25 @@
       <!-- Pelimuodot kahdessa ryhmässä pelin mukaan. Valikko oli kasvanut
            seitsemään samanarvoiseen riviin, eikä mikään kertonut mitkä
            kuuluvat samaan peliin. Väri on otsikon tukena, ei ainoa erottaja. -->
-      <!-- Joulukalenteri ylimpänä joulukuusta loppiaiseen, muulloin piilossa. -->
-      <button type="button" class="navitem navitem-kortti navitem-joulu" data-go="joulu" id="nav-joulu" hidden>
-        <i class="ik ik-lahja" aria-hidden="true"></i>
-        <span class="navitem-name">Joulukalenteri</span>
-        <span class="navitem-note" id="nav-joulu-note">luukku auki</span>
-      </button>
-      <!-- Vuosikooste vuodenvaihteessa, jos päiviä on tarpeeksi. -->
-      <button type="button" class="navitem navitem-kortti" data-go="vuosi" id="nav-vuosi" hidden>
-        <i class="ik ik-palkit" aria-hidden="true"></i>
-        <span class="navitem-name">Sinun vuosi 2026</span>
-        <span class="navitem-note">kooste</span>
-      </button>
-
       <button type="button" class="navitem navitem-kortti" data-go="daily">
         <i class="ik ik-levy" aria-hidden="true"></i>
         <span class="navitem-name">Päivän biisit</span>
         <span class="navitem-note" id="nav-daily-note">viisi biisiä</span>
       </button>
+
+      <!-- Levyjahti on ennen julkaisua oikealla sivulla ennakko ilman linkkiä.
+           Testisivulla app.js näyttää sen tilalla linkin.
+           Julkaisussa ennakko pois ja linkistä hidden pois. -->
+      <a class="navitem navitem-kortti" href="harvinainen.html" id="nav-levyjahti" hidden>
+        <i class="ik ik-hylly" aria-hidden="true"></i>
+        <span class="navitem-name">Levyjahti</span>
+        <span class="navitem-note">seitsemän kysymystä</span>
+      </a>
+      <div class="navitem navitem-kortti navitem-tulossa" id="nav-levyjahti-tulossa">
+        <i class="ik ik-hylly" aria-hidden="true"></i>
+        <span class="navitem-name">Levyjahti</span>
+        <span class="navitem-note">uusi peli, tulossa pian</span>
+      </div>
 
       <!-- Järjestys: käytetyin ensin, uudet omana parinaan perässä.
            Aiemmin ArtistiSpotti oli toisena ja Kaverihaaste vuosikymmenten
@@ -147,14 +148,19 @@
         <span class="navitem-note" id="nav-artisti-note">seitsemän arvausta</span>
       </button>
 
-      <!-- Ennakko tulevasta pelistä. Ei nappi eikä linkki eikä nuolta, koska
-           peliä ei voi vielä avata. Julkaisussa tästä tulee tavallinen rivi. -->
-      <div class="navitem navitem-kortti navitem-tulossa">
-        <i class="ik ik-hylly" aria-hidden="true"></i>
-        <span class="navitem-name">Levyjahti</span>
-        <span class="navitem-note">uusi peli, tulossa pian</span>
-      </div>
-
+      <!-- Joulukalenteri joulukuusta loppiaiseen, muulloin piilossa. Kausipelit
+           ovat jokapäiväisten alla. -->
+      <button type="button" class="navitem navitem-kortti navitem-joulu" data-go="joulu" id="nav-joulu" hidden>
+        <i class="ik ik-lahja" aria-hidden="true"></i>
+        <span class="navitem-name">Joulukalenteri</span>
+        <span class="navitem-note" id="nav-joulu-note">luukku auki</span>
+      </button>
+      <!-- Vuosikooste vuodenvaihteessa, jos päiviä on tarpeeksi. -->
+      <button type="button" class="navitem navitem-kortti" data-go="vuosi" id="nav-vuosi" hidden>
+        <i class="ik ik-palkit" aria-hidden="true"></i>
+        <span class="navitem-name">Sinun vuosi 2026</span>
+        <span class="navitem-note">kooste</span>
+      </button>
 
       <hr class="drawer-rule">
 
@@ -309,6 +315,27 @@
           <span class="koti-pala pala-tasot" id="koti-tasot" aria-hidden="true"></span>
           <span class="koti-nappi" id="koti-daily-nappi">Pelaa</span>
         </button>
+        <!-- Piilossa julkaisuun asti, testisivulla näkyvissä (app.js). -->
+        <a class="koti-peli" href="harvinainen.html" id="koti-levyjahti" hidden>
+          <span class="koti-nimi">Levyjahti</span>
+          <span class="koti-kuvaus">Keksi vastaus, jota muut eivät keksi.</span>
+          <span class="koti-pala pala-hylly" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        </a>
+        <button type="button" class="koti-peli" data-go="artisti">
+          <span class="koti-nimi">ArtistiSpotti</span>
+          <span class="koti-kuvaus">Seitsemän arvausta päivän artistista.</span>
+          <span class="koti-pala pala-rivi" aria-hidden="true"><i></i><i class="osui"></i><i class="osui"></i><i class="lahella"></i><i class="lahella"></i></span>
+        </button>
+        <button type="button" class="koti-peli" data-go="free">
+          <span class="koti-nimi">Vapaa peli</span>
+          <span class="koti-kuvaus">Biisejä niin paljon kuin jaksat.</span>
+          <span class="koti-pala pala-vuodet" aria-hidden="true"><i>70</i><i>80</i><b>90</b><i>00</i><i>10</i></span>
+        </button>
+        <button type="button" class="koti-peli" data-go="haaste">
+          <span class="koti-nimi">Kaverihaaste</span>
+          <span class="koti-kuvaus">Samat biisit, kumpi saa enemmän pisteitä?</span>
+          <span class="koti-pala pala-kisa" aria-hidden="true"><i>Sinä</i><b style="--w: 92%"></b><i>Kaveri</i><b class="kaveri" style="--w: 70%"></b></span>
+        </button>
         <button type="button" class="koti-peli" data-go="joulu" id="koti-joulu" hidden>
           <span class="koti-nimi">Joulukalenteri</span>
           <span class="koti-kuvaus" id="koti-joulu-kuvaus">Joka päivä uusi luukku.</span>
@@ -325,21 +352,6 @@
           <span class="koti-nimi">Sinun vuosi 2026</span>
           <span class="koti-kuvaus">Vuotesi koottuna yhteen.</span>
           <span class="koti-pala pala-vuosi" aria-hidden="true"><b id="koti-vuosi-n"></b> päivää</span>
-        </button>
-        <button type="button" class="koti-peli" data-go="artisti">
-          <span class="koti-nimi">ArtistiSpotti</span>
-          <span class="koti-kuvaus">Seitsemän arvausta päivän artistista.</span>
-          <span class="koti-pala pala-rivi" aria-hidden="true"><i></i><i class="osui"></i><i class="osui"></i><i class="lahella"></i><i class="lahella"></i></span>
-        </button>
-        <button type="button" class="koti-peli" data-go="free">
-          <span class="koti-nimi">Vapaa peli</span>
-          <span class="koti-kuvaus">Biisejä niin paljon kuin jaksat.</span>
-          <span class="koti-pala pala-vuodet" aria-hidden="true"><i>70</i><i>80</i><b>90</b><i>00</i><i>10</i></span>
-        </button>
-        <button type="button" class="koti-peli" data-go="haaste">
-          <span class="koti-nimi">Kaverihaaste</span>
-          <span class="koti-kuvaus">Samat biisit, kumpi saa enemmän pisteitä?</span>
-          <span class="koti-pala pala-kisa" aria-hidden="true"><i>Sinä</i><b style="--w: 92%"></b><i>Kaveri</i><b class="kaveri" style="--w: 70%"></b></span>
         </button>
       </div>
       <!-- Etusivun mainos pelien alla. Etusivulle tullaan kun päivän
@@ -1237,7 +1249,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=304"></script>
+  <script src="app.js?v=305"></script>
 
   <!-- Kävijälaskenta: ei evästeitä, ei henkilötietoja, ei seurantaa yli
        sivustorajojen – siksi tämä ei vaadi suostumusikkunaa. Ladataan

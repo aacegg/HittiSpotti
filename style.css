@@ -2845,7 +2845,7 @@ main.wrap {
    kaikkia vasten vähintään 4,5:1. */
 /* Pelimuodoilla ei omia värejä (palaute: liikaa värejä). Laatta on hillitty
    ja kuvake tekstin värinen. */
-[data-go] { --muoto: color-mix(in srgb, var(--text) 10%, var(--bg-lift)); }
+[data-go], #nav-levyjahti { --muoto: color-mix(in srgb, var(--text) 10%, var(--bg-lift)); }
 .navitem-kortti .ik { color: var(--text) !important; }
 
 /* Pelit isoina riveinä ilman laatikoita: nimi vasemmalla, pala pelistä
@@ -2865,6 +2865,7 @@ main.wrap {
   cursor: pointer;
 }
 .koti-peli[hidden] { display: none; }
+a.koti-peli { text-decoration: none; }
 .koti-peli:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .koti-nimi { align-self: end; font-family: var(--display); font-size: clamp(20px, 6vw, 25px); font-weight: 700; line-height: 1.1; letter-spacing: -.02em; }
 .koti-kuvaus { align-self: start; margin-top: var(--s2); color: var(--muted); font-size: var(--f4); line-height: 1.35; }
@@ -2900,6 +2901,14 @@ main.wrap {
 .pala-kisa { display: grid; grid-template-columns: auto 1fr; gap: 7px 8px; align-items: center; color: var(--muted); font-size: var(--f3); }
 .pala-kisa b { width: var(--w); height: 13px; border-radius: 3px; background: var(--text); }
 .pala-kisa .kaveri { background: var(--vapaa); }
+/* Levyhylly selkä edellä, yksi levy puoliksi vedettynä esiin. */
+.pala-hylly { display: flex; align-items: flex-end; gap: 3px; height: 46px; border-bottom: 3px solid var(--text); }
+.pala-hylly i { flex: 1; height: 80%; border-radius: 2px 2px 0 0; background: var(--line); }
+.pala-hylly i:nth-child(3n) { height: 88%; }
+.pala-hylly i:nth-child(2) { background: var(--t1); }
+.pala-hylly i:nth-child(4) { background: var(--t3); }
+.pala-hylly i:nth-child(6) { height: 100%; background: var(--t5); }
+.pala-hylly i:nth-child(8) { background: var(--t2); }
 .pala-vuosi { justify-self: end; color: var(--muted); font-size: var(--f4); }
 .pala-vuosi b { color: var(--text); font-family: var(--num); font-size: 38px; font-weight: 800; line-height: 1; }
 

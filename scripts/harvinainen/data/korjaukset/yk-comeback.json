@@ -1,19 +1,14 @@
 {
+ "teksti": {
+  "yhtye-lopettanut": "Nimeä yhtye, joka ei ole enää toiminnassa",
+  "yhtye-lopettanut-suomi": "Nimeä suomalainen yhtye, joka ei ole enää toiminnassa"
+ },
  "tagi_pois": {
   "yhtye-suomi": {
-   "PMMP": [
-    "lopettanut"
-   ],
    "Nylon Beat": [
     "lopettanut"
    ],
-   "Tiktak": [
-    "lopettanut"
-   ],
    "Zen Café": [
-    "lopettanut"
-   ],
-   "Don Huonot": [
     "lopettanut"
    ],
    "Tehosekoitin": [
@@ -31,9 +26,6 @@
    "Suurlähettiläät": [
     "lopettanut"
    ],
-   "Kingston Wall": [
-    "lopettanut"
-   ],
    "XL5": [
     "lopettanut"
    ],
@@ -41,15 +33,6 @@
     "lopettanut"
    ],
    "Pelle Miljoona Oy": [
-    "lopettanut"
-   ],
-   "Sleepy Sleepers": [
-    "lopettanut"
-   ],
-   "Suburban Tribe": [
-    "lopettanut"
-   ],
-   "Kapasiteettiyksikkö": [
     "lopettanut"
    ],
    "Norther": [
@@ -66,19 +49,10 @@
    ]
   },
   "yhtye-kaikki": {
-   "PMMP": [
-    "lopettanut"
-   ],
    "Nylon Beat": [
     "lopettanut"
    ],
-   "Tiktak": [
-    "lopettanut"
-   ],
    "Zen Café": [
-    "lopettanut"
-   ],
-   "Don Huonot": [
     "lopettanut"
    ],
    "Tehosekoitin": [
@@ -96,9 +70,6 @@
    "Suurlähettiläät": [
     "lopettanut"
    ],
-   "Kingston Wall": [
-    "lopettanut"
-   ],
    "XL5": [
     "lopettanut"
    ],
@@ -106,15 +77,6 @@
     "lopettanut"
    ],
    "Pelle Miljoona Oy": [
-    "lopettanut"
-   ],
-   "Sleepy Sleepers": [
-    "lopettanut"
-   ],
-   "Suburban Tribe": [
-    "lopettanut"
-   ],
-   "Kapasiteettiyksikkö": [
     "lopettanut"
    ],
    "Norther": [
@@ -129,19 +91,10 @@
    "CatCat": [
     "lopettanut"
    ],
-   "Spice Girls": [
-    "lopettanut"
-   ],
-   "The Police": [
-    "lopettanut"
-   ],
    "The Fugees": [
     "lopettanut"
    ],
    "Gyllene Tider": [
-    "lopettanut"
-   ],
-   "Kent": [
     "lopettanut"
    ],
    "Boyzone": [
@@ -204,6 +157,30 @@
     "t": [
      "lopettanut"
     ]
+   },
+   {
+    "n": "Ultra Bra",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Raptori",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Fintelligens",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kwan",
+    "t": [
+     "lopettanut"
+    ]
    }
   ],
   "yhtye-kaikki": [
@@ -215,6 +192,30 @@
    },
    {
     "n": "22-Pistepirkko",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Ultra Bra",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Raptori",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Fintelligens",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kwan",
     "t": [
      "lopettanut"
     ]

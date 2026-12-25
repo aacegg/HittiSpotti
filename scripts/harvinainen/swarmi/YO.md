@@ -78,5 +78,5 @@ Tehty 25.12. klo 10.40: yh1-yh6 koottu (yi-jarjestys: yh2-muut, yh3, yh4), yj-vu
 
 ## Comeback-kysymykset 25.12. (käyttäjän idea)
 - kerays/yk-comeback.py: yhtye-comeback ja yhtye-comeback-suomi (yhteinen lista comeback-artistit), säännöt tiedoston alussa
-- comebackin tehneet pois lopettaneista, paitsi selvästi uudestaan lopettaneet (Eppu Normaali, Black Sabbath, ABBA, Hassisen kone ...)
+- lopettaneet-kysymys on nyt "ei ole enää toiminnassa" (käyttäjän idea): ratkaisee, onko yhtye nyt toiminnassa, ei comeback
 - uuden kysymyksen tunnuksen pitää alkaa tee_peli.py:n HELPOT-listan alkuosalla, muuten kysymys putoaa pois ilman varoitusta

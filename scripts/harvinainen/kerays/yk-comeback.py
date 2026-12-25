@@ -6,8 +6,10 @@ data/korjaukset/yk-comeback.json (tagi "lopettanut" pois tai lisää).
 Säännöt:
 - comeback kelpaa miltä vuodelta tahansa, vaikka yhtye olisi sen jälkeen lopettanut uudestaan
 - pitkältä, selvältä tauolta palaaminen kelpaa, samoin yksittäinen paluukonsertti
-- "lopettanut" ei kelpaa, jos yhtye on tehnyt comebackin (käyttäjän sääntö), paitsi jos se on
-  comebackin jälkeen selvästi lopettanut uudestaan (Eppu Normaali 2026, Black Sabbath 2025, ABBA)
+- "lopettanut"-kysymys on nyt "ei ole enää toiminnassa" (käyttäjän idea): comeback ei ratkaise,
+  vaan se, onko yhtye nyt toiminnassa. Tagi "lopettanut" lähtee vain niiltä palanneilta, joilla on
+  keikkoja tai uutta musiikkia 2026 tai sovittuna 2027. Jos comeback näyttää jääneen siihen
+  (PMMP 2024, Ultra Bra 2025, Tiktak 2018-2019), yhtye kelpaa.
 Kotimaiset paluut: MTV Uutiset, Ylen Elävä arkisto ("He tekivät comebackin"), Gramex, Kaleva,
 festivaalien sivut 25.12.2026. Ulkomaiset: Songfactsin reunions-kalenteri, Ultimate Classic Rock,
 Loudwire ja yleisesti tunnetut paluut. Järjestys = kuinka moni suomalainen keksisi vastauksen.
@@ -63,13 +65,15 @@ ALIAS = {"Robin Packalen": ["Robin"], "Hanoi Rocks": ["Hanoi"], "'N Sync": ["NSY
          "E Street Band": ["Bruce Springsteen and the E Street Band", "Bruce Springsteen & E Street Band"], "Rage Against the Machine": ["RATM"]}
 POIS_COMEBACKISTA = {"Jeff Lynne's ELO", "Spinal Tap"}    # sama kuin ELO / keksitty yhtye
 
-# Palanneet, jotka eivät ole enää lopettaneita.
-EI_LOPETTANUT_SUOMI = """PMMP; Nylon Beat; Tiktak; Zen Café; Don Huonot; Tehosekoitin; Ruoska; Timo Rautiainen & Trio Niskalaukaus; Kaseva;
-Suurlähettiläät; Kingston Wall; XL5; Technicolour; Pelle Miljoona Oy; Sleepy Sleepers; Suburban Tribe; Kapasiteettiyksikkö; Norther;
+# Palanneet, jotka ovat yhä toiminnassa.
+EI_LOPETTANUT_SUOMI = """Nylon Beat; Zen Café; Tehosekoitin; Ruoska; Timo Rautiainen & Trio Niskalaukaus; Kaseva;
+Suurlähettiläät; XL5; Technicolour; Pelle Miljoona Oy; Norther;
 Tasavallan Presidentti; Valvomo; CatCat"""    # CatCat ei ole lopettanut lainkaan (keikkoja 2026)
-EI_LOPETTANUT_ULK = """Spice Girls; The Police; The Fugees; Gyllene Tider; Kent; Boyzone; L7; Pavement; Clipse; Mr. Bungle; Phish; Sublime; Leningrad;
+EI_LOPETTANUT_ULK = """The Fugees; Gyllene Tider; Boyzone; L7; Pavement; Clipse; Mr. Bungle; Phish; Sublime; Leningrad;
 Three 6 Mafia; The Academy Is…; Something Corporate; 4 Non Blondes; Agalloch; Da Weasel; The Guess Who"""
-LOPETTANUT_SUOMI = ["Eppu Normaali", "22-Pistepirkko"]    # viimeiset keikat 2026 ja 17.8.2024
+# Viimeiset keikat: Eput 2026, 22-Pistepirkko 17.8.2024, Ultra Bra elokuu 2025, Raptori kesä 2025,
+# Fintelligens kesäkuu 2025 (kertakeikka). Kwanin keikkoja ei löytynyt vuoden 2024 jälkeen.
+LOPETTANUT_SUOMI = ["Eppu Normaali", "22-Pistepirkko", "Ultra Bra", "Raptori", "Fintelligens", "Kwan"]
 
 
 def jaa(s):
@@ -122,7 +126,9 @@ def main():
                 return x
         print("ei listalla:", l, nimi)
     suomi, kaikki = jaa(EI_LOPETTANUT_SUOMI), jaa(EI_LOPETTANUT_SUOMI) + jaa(EI_LOPETTANUT_ULK)
-    k = {"tagi_pois": {"yhtye-suomi": {x: ["lopettanut"] for n in suomi if (x := loyda("yhtye-suomi", n))},
+    k = {"teksti": {"yhtye-lopettanut": "Nimeä yhtye, joka ei ole enää toiminnassa",
+                    "yhtye-lopettanut-suomi": "Nimeä suomalainen yhtye, joka ei ole enää toiminnassa"},
+         "tagi_pois": {"yhtye-suomi": {x: ["lopettanut"] for n in suomi if (x := loyda("yhtye-suomi", n))},
                        "yhtye-kaikki": {x: ["lopettanut"] for n in kaikki if (x := loyda("yhtye-kaikki", n))}},
          "lisaa": {l: [{"n": x, "t": ["lopettanut"]} for n in LOPETTANUT_SUOMI if (x := loyda(l, n))] for l in ("yhtye-suomi", "yhtye-kaikki")}}
     (HAK / "data/korjaukset/yk-comeback.json").write_text(json.dumps(k, ensure_ascii=False, indent=1) + "\n")

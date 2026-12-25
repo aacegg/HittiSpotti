@@ -82,7 +82,9 @@ const { kysymykset: kaikki, jaetut } = JSON.parse(fs.readFileSync("palvelin/harv
 const listanRivit = (l) => (jaetut[l]
   ? fs.readdirSync(`palvelin/harvinainen/${l}`).flatMap((f) => JSON.parse(fs.readFileSync(`palvelin/harvinainen/${l}/${f}`, "utf8")))
   : JSON.parse(fs.readFileSync(`palvelin/harvinainen/${l}.json`, "utf8")));
-const paivan = H.paivanKysymykset(kaikki, p);
+// Päivät on kiinnitetty (kiinnita.mjs), kuten palvelimella.
+const paivat = fs.existsSync("palvelin/harvinainen/paivat.json") ? JSON.parse(fs.readFileSync("palvelin/harvinainen/paivat.json", "utf8")) : null;
+const paivan = H.paivanKysymykset(kaikki, p, paivat);
 const k = paivan.find((x) => x.p === "biisit" && !jaetut[x.l]) || paivan.find((x) => x.p === "biisit") || paivan[0];
 const kRivit = listanRivit(k.l).filter((r) => H.taytyy({ nimi: r[2], tagit: r[4] }, k.e));
 const jarj = [...new Map(kRivit.map((r) => [r[1], r])).values()].sort((a, b) => b[3] - a[3]);
@@ -105,7 +107,7 @@ vaita("määrät kertyvät", rivi && rivi.n === 4, JSON.stringify(rivi));
 {
   const vapaa = async (n) => { const r = await palvelin.fetch(new Request("https://x/harvinainen/vapaa", { method: "POST", headers: { origin: PELI }, body: JSON.stringify({ n }) }), env, ctx); return { status: r.status, data: await r.json() }; };
   const tulevat = new Set();
-  for (let i = -1; i <= H.VARAUS_PV; i++) for (const x of H.paivanKysymykset(kaikki, new Date(Date.now() + i * 86400000).toISOString().slice(0, 10))) tulevat.add(x.id);
+  for (let i = -1; i <= H.VARAUS_PV; i++) for (const x of H.paivanKysymykset(kaikki, new Date(Date.now() + i * 86400000).toISOString().slice(0, 10), paivat)) tulevat.add(x.id);
   const nahdyt = [];
   let ok = true, toisto = false;
   for (let i = 0; i < 20; i++) {
@@ -120,7 +122,7 @@ vaita("määrät kertyvät", rivi && rivi.n === 4, JSON.stringify(rivi));
   vaita("kun kaikki on nähty, alkaa alusta", data.alusta === true && data.kysymykset.length === 7);
   // 200 kierrosta peräkkäin kuten selain: sama kysymys ei tule pian uudestaan.
   let muisti = [], lyhin = Infinity, samantapaisia = 0;
-  const vapaat = H.vapaatKysymykset(kaikki, p), viimeksi = new Map();
+  const vapaat = H.vapaatKysymykset(kaikki, p, paivat), viimeksi = new Map();
   for (let i = 0; i < 200; i++) {
     const ids = H.arvoKierros(vapaat, new Set(muisti)).kierros;
     const r = ids.flatMap(H.ryhmat);
@@ -134,7 +136,7 @@ vaita("määrät kertyvät", rivi && rivi.n === 4, JSON.stringify(rivi));
   const paras = [...listanRivit(vk.l)].filter((r) => H.taytyy({ nimi: r[2], tagit: r[4] }, vk.e)).sort((a, b) => b[3] - a[3])[0];
   const v2 = await vastaa({ p: "vapaa", k: vk.id, t: paras[2] });
   vaita("vapaan pelin vastaus tarkistetaan", v2.data.tila === "ok" && v2.data.pisteet >= 10, JSON.stringify(v2.data));
-  const huominen2 = H.paivanKysymykset(kaikki, new Date(Date.now() + 3 * 86400000).toISOString().slice(0, 10))[0];
+  const huominen2 = H.paivanKysymykset(kaikki, new Date(Date.now() + 3 * 86400000).toISOString().slice(0, 10), paivat)[0];
   vaita("tulevan päivän kysymykseen ei voi vastata vapaassa pelissä", (await vastaa({ p: "vapaa", k: huominen2.id, t: "a" })).status === 400);
 }
 
@@ -173,7 +175,7 @@ vaita("ohitus ei kerro mitään", v.status === 400);
 await vastaa({ p, k: k.id, t: ylin[1] }, TESTI);
 vaita("testisivun vastaukset erillään", db.prepare("SELECT n FROM harv_paiva WHERE kysymys = ?").get("testi:" + k.id).n === 1);
 vaita("vieras osoite hylätään", (await vastaa({ p, k: k.id, t: "x" }, "https://huijari.example")).status === 403);
-const eiPaivan = kaikki.find((x) => !paivan.some((y) => y.id === x.id) && !H.paivanKysymykset(kaikki, huominen).some((y) => y.id === x.id));
+const eiPaivan = kaikki.find((x) => !paivan.some((y) => y.id === x.id) && !H.paivanKysymykset(kaikki, huominen, paivat).some((y) => y.id === x.id));
 vaita("muun päivän kysymys hylätään", (await vastaa({ p, k: eiPaivan.id, t: "x" })).status === 400);
 vaita("tuleva päivä hylätään", (await vastaa({ p: ylihuominen, k: k.id, t: "x" })).status === 400);
 vaita("tyhjä vastaus hylätään", (await vastaa({ p, k: k.id, t: "  " })).status === 400);

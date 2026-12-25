@@ -58,7 +58,14 @@ const tunnista = (k, teksti, asetus = {}) => {
   // Sama järjestys kuin palvelimella: oma pala, sitten listan tunnetuimmat.
   const tutut = tiedostot.get(H.tuttujenTiedosto(k.l, jaetut)), tapa = H.tunnistustapa(k);
   const o = H.tunnista(rivit, teksti, k.e, { ...tapa, jaettu: Boolean(tutut), ...asetus });
-  return asetus.tarkka ? o : H.tunnetumpi(o, tutut, teksti, k.e, tapa);
+  if (asetus.tarkka) return o;
+  const osuma = H.tunnetumpi(o, tutut, teksti, k.e, tapa);
+  if (osuma && osuma.sopii || asetus.toinen) return osuma;
+  for (const t of H.toisinSanoin(teksti, tapa)) {
+    const toinen = tunnista(k, t, { toinen: true });
+    if (toinen && toinen.sopii && toinen.tapa === "suora") return toinen;
+  }
+  return osuma;
 };
 const K = Object.fromEntries(kaikki.map((k) => [k.id, k]));
 // Jokaisen kysymyksen kymmenen suosituinta sopivaa vastausta tunnistetaan omalla nimellään.
@@ -148,6 +155,10 @@ tunnistaa("suomalaiset-alku-k", "Sanni", "Sanni", false);
 tunnistaa("maat-brittilainen-yhtye", "beatles", "The Beatles");
 tunnistaa("maat-brittilainen-yhtye", "Abba", "Abba", false);
 tunnistaa("s8-biisi-mitta", "1972", "1972");
+// Täytesana, väärä nimijärjestys ja tunnettu biisi tuntemattoman samannimisen sijaan.
+tunnistaa("suomalainen-yhtye", "lordi yhtye", "Lordi");
+tunnistaa("suomalainen-miesartisti", "tuisku antti", "Antti Tuisku");
+tunnistaa("suomalainen-artisti", "tapio juha", "Juha Tapio");
 tunnistaa("s8-biisi-mitta", "kesä 86", "Kesä -86");
 tunnistaa("s8-biisi-mitta", "maradona", "Maradona (kesä '86)");
 tunnistaa("s8-biisi-mitta", "vuonna 85", "Vuonna 85");

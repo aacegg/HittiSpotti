@@ -412,6 +412,16 @@ export function arvaus(rivit, teksti, e = {}, { taivuta = false, nimi = false, j
 
 /* Ison listan toinen haku: tunnettu vastaus tutut-riveistä, jos se on
  * uskottavampi kuin oman palan ehdotus. Suoraa osumaa ei muuteta. */
+/* Artistin nimi muilla sanoilla, kun sellaisenaan ei löydy: täytesana pois
+ * ("lordi yhtye") tai nimi väärin päin ("tuisku antti"). Kelpaa vain, jos
+ * tulos on täsmälleen jonkin sopivan vastauksen nimi. */
+const TAYTE = / (yhtye|bandi|band|orkesteri|laulaja|artisti|rappari|duo|muusikko)$/;
+export function toisinSanoin(teksti, { nimi = false } = {}) {
+  if (!nimi) return [];
+  const n = ilmanThe(normalize(teksti)), ilman = n.replace(TAYTE, "");
+  const osat = ilman.split(" ");
+  return [ilman, osat.length === 2 && osat.every((o) => o.length > 1) ? `${osat[1]} ${osat[0]}` : ""].filter((x) => x && x !== n);
+}
 export function tunnetumpi(osuma, tutut, teksti, e, asetukset) {
   if (!tutut || (osuma && osuma.tapa === "suora")) return osuma;
   const a = arvaus(tutut, teksti, e, asetukset);
@@ -462,7 +472,9 @@ export function tunnista(rivit, teksti, e = {}, { taivuta = false, nimi = false,
       // Samalla lempinimellä tunnetumpi: "virtanen" on Toni Wirtanen eikä yhtye Virtanen.
       const muu = suora.filter((r) => r[1] !== s.rivi.id && r[3] > osa.rivi.pop && taytyy(olio(r), e)).sort((a, b) => b[3] - a[3])[0];
       const paremmin = muu ? { ...osa, rivi: olio(muu) } : osa;
-      return nimi && paremmin.rivi.pop >= (s.sopii ? 10 : 1) * s.rivi.pop ? paremmin : s;
+      // Biisillä ero on isompi: "timantit" on Timantit on ikuisia, ei tuntematon Timantit.
+      const kerroin = !s.sopii ? 1 : nimi ? 10 : 100;
+      return (nimi || (!taivuta && s.sopii)) && paremmin.rivi.pop >= kerroin * s.rivi.pop ? paremmin : s;
     }
     if (!s.sopii || osa.rivi.pop > s.rivi.pop) return osa;
     const muita = [...osat.values()].some((r) => r[1] !== s.rivi.id && r[3] >= s.rivi.pop / 10);

@@ -605,14 +605,24 @@ export default {
       if (!sana) return vastaus('{"virhe":"kelpaamaton"}', 400, origin);
       const norm = H.normalize(sana).replace(/^the /, "");
       const jaetut = await harvJaetut(env);
-      const tiedosto = norm ? await harvTiedosto(env, H.listaTiedosto(kysymys.l, jaetut, norm)) : null;
-      const pala = tiedosto && H.palanRivit(tiedosto, kysymys.l, jaetut, norm);
+      const haePala = async (n) => {
+        const tiedosto = n ? await harvTiedosto(env, H.listaTiedosto(kysymys.l, jaetut, n)) : null;
+        return tiedosto && H.palanRivit(tiedosto, kysymys.l, jaetut, n);
+      };
+      const pala = await haePala(norm);
       const tapa = H.tunnistustapa(kysymys);
       const tutut = H.tuttujenTiedosto(kysymys.l, jaetut);
       let osuma = pala ? H.tunnista(pala, sana, kysymys.e, { ...tapa, tarkka: k.e === 1, jaettu: Boolean(tutut) }) : null;
       // Alkukirjaimet väärin ("mitallica"): haetaan listan tunnetuimmista.
       if (tutut && norm && k.e !== 1 && (!osuma || osuma.tapa !== "suora")) {
         osuma = H.tunnetumpi(osuma, await harvTiedosto(env, tutut), sana, kysymys.e, tapa);
+      }
+      // "lordi yhtye", "tuisku antti"
+      if ((!osuma || !osuma.sopii) && k.e !== 1) {
+        for (const toinen of H.toisinSanoin(sana, tapa)) {
+          const p = await haePala(toinen), o = p && H.tunnista(p, toinen, kysymys.e, { ...tapa, jaettu: Boolean(tutut) });
+          if (o && o.sopii && o.tapa === "suora") { osuma = o; break; }
+        }
       }
 
       if (!osuma) {

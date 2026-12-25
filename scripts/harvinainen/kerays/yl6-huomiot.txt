@@ -1,0 +1,30 @@
+yl6: yleisiä tunnistuksen puutteita (palvelin/harvinainen.js). Koodia ei ole muutettu. Yleisimmät on paikattu aliaksilla.
+
+1. LYHYT BIISIN NIMI + ARTISTI EI KELPAA. arvaus() tunnistaa artistin biisin vieressä vain, kun biisin nimi on
+   vähintään 6 merkkiä (nimi lopussa) tai 8 merkkiä (nimi alussa). Kokeessa artisti+biisi molemmin päin toimi noin
+   92 prosentissa, ja viat olivat lyhyissä nimissä: "hello adele", "halo beyonce", "abba sos", "nightwish nemo"
+   (-> biisi Nightwish, 100 p), "bad michael jackson". Ehdotus: jos koko teksti = tunnettu artisti + tarkka biisin
+   nimi, raja voi olla 2 merkkiä. Aliakset lisätty 90 biisille.
+2. TÄYTESANA NIMEN PERÄSSÄ. Artistikysymyksessä "yö yhtye", "him bändi", "lordi yhtye", "eppu normaali yhtye"
+   -> ei löydy. Ehdotus: poista lopusta yhtye, bändi, orkesteri, laulaja, räppäri, duo, dj, jos koko teksti ei osu.
+   Aliakset lisätty vain lyhytnimisille.
+3. NIMI VÄÄRIN PÄIN. "tuisku antti", "tapio juha" -> ei löydy. Ehdotus: kahden tai kolmen sanan
+   tekstistä kokeillaan myös toinen sanajärjestys. Sama pareille: "teppo ja matti", "mira ja paula". Biiseillä samoin:
+   "höyläten ja fiilaten".
+4. NUMEROT. "4 ruusua", "3. nainen", "100 salamaa", "seven rings", "two unlimited", "fifty cent", "maroon five"
+   -> ei löydy. Ehdotus: normalisointi 1-10, 50, 100 ja 1000 sanoiksi molemmilla puolilla (suomi ja englanti).
+5. TUNTEMATON SAMANNIMINEN VIE TUNNETUN. Biisikysymyksissä oma nimi voittaa aina, joten tunnetun lyhennys antaa
+   liikaa pisteitä: "timantit" -> Timantit 100 p, "likaiset legendat" -> 100 p, "tähdet" -> 79 p, "vapaus" -> 78 p.
+   Artisteilla tunnettu ohittaa jo 10-kertaisella suosiolla (ehto nimi && ...). Alias ei auta, koska oma nimi menee
+   edelle. Ehdotus: jos toinen vastaus, jonka alku teksti on, on yli 100 kertaa tunnetumpi, kysytään "Tarkoititko".
+6. TUNTEMATON ALIAS VIE LEMPINIMEN. "jare" -> Jare Brand 100 p, "kisu" -> Kisu Jernström 76 p, "dani" -> Dani Juris
+   100 p. Etunimi- ja sukunimialiaksia voisi poistaa nimiltä, joiden suosio on listan hännillä.
+7. SUOMALAINEN ÄÄNNEASU ENGLANNISTA. aanne() tasoittaa c/k/s, mutta ei näitä: ai/ei -> i/a ("maili sairus",
+   "blainding laits"), sh/ch -> s/ts ("sällou", "tsop sui"), j -> ts/dz ("tsouliin", "dzonni kääs"),
+   oo/u -> uu ("smuut kriminal"), w -> v + ou ("gou", "rouling"), er -> ör/a ("trilleri"). Toinen, vain
+   tunnetuille (tutut.json) tehty karkea äänneavain auttaisi. Tunnetuimmille lisätty aliaksia.
+8. HYLÄTTY OSUMA TOISEN LAJIN NIMEEN. "kviin" -> EI SOVI (Eimear Quinn), "jon bon jovi" yhtyekysymyksessä -> EI SOVI
+   (Jon Bon Jovi). Jos osuma ei sovi, voisi ehdottaa samankaltaista sopivaa: Queen, Bon Jovi.
+9. LEMPINIMET (tee_peli.py) lisätään ennen data/korjaukset-tiedostoja. Korjauksissa myöhemmin tulleet nimet jäävät
+   ilman: "beethoven" ei löytynyt ulkomaisten miesartistien listalta. Lisätty tässä aliaksena, mutta lempinimet
+   kannattaisi ajaa uudelleen korjausten jälkeen.

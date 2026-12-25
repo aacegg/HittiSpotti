@@ -1,0 +1,91 @@
+@a
+Elvis Presley|elvis
+Ludwig van Beethoven|beethoven
+Wolfgang Amadeus Mozart|mozart
+Johann Sebastian Bach|bach
+Irwin Goodman|irwin;hammarberg
+Juice Leskinen|juice;leskinen
+The Rolling Stones|stones;rollarit
+Ozzy Osbourne|ozzy
+Britney Spears|britney
+a-ha|aha
+Michael Jackson|mj
+Leevi and the Leavings|leevit;leevi
+Vesa-Matti Loiri|vesku;loiri
+Guns N' Roses|gnr;guns n roses;guns and roses;guns
+Haloo Helsinki!|haloo
+Whitney Houston|whitney
+Céline Dion|celine
+Mariah Carey|mariah
+Miley Cyrus|miley
+Selena Gomez|selena gomes
+Ariana Grande|ariana
+Billie Eilish|billie;eilish
+Justin Bieber|bieber
+Lady Gaga|gaga
+Taylor Swift|taylor;swift
+Jennifer Lopez|jlo;j lo
+Lana Del Rey|lana
+Dua Lipa|dua
+Freddie Mercury|freddie;mercury
+Jimi Hendrix|jimi;hendrix
+Kurt Cobain|cobain;kurt
+Amy Winehouse|amy;winehouse
+Bruce Springsteen|springsteen;bruce
+Marilyn Manson|manson
+Tupac Shakur|tupac;2pac;2 pac
+Jennie Kim|jennie
+Carola Häggkvist|carola
+The Notorious B.I.G.|biggie
+Pink Floyd|floyd
+Led Zeppelin|zeppelin;led zeppelin
+Iron Maiden|maiden
+Black Sabbath|sabbath
+Red Hot Chili Peppers|chili peppers;rhcp
+The Weeknd|weeknd
+Depeche Mode|depeche
+Spice Girls|spaissarit
+Backstreet Boys|bakkarit
+The Beatles|biitlesit;beatlesit
+Remu Aaltonen|remu
+Ismo Alanko|ismo
+Jope Ruonansuu|jope
+Pate Mustajärvi|pate
+Rauli Badding Somerjoki|badding
+Robin Packalen|robin
+Marko Hietala|hietala
+Lauri Ylönen|ylonen
+Ville Valo|valo
+Tuomas Holopainen|holopainen
+Tarja Turunen|tarja;turunen
+Arja Koriseva|arja;koriseva
+Katri Helena|katri
+Marion Rung|marion
+Sting|sting
+Madonna|madonna
+Prince|prince
+Cher|cher
+Sia|sia
+Adele|adele
+Pink|pink
+David Bowie|bowie
+Bob Dylan|dylan
+Bob Marley|marley
+John Lennon|lennon
+Paul McCartney|mccartney
+Ringo Starr|ringo
+Frank Sinatra|sinatra
+Bryan Adams|adams
+Elton John|elton
+Eric Clapton|clapton
+Carlos Santana|santana
+Mick Jagger|jagger
+Ed Sheeran|sheeran
+David Guetta|guetta
+Avicii|avicii
+Hans Zimmer|zimmer
+Luciano Pavarotti|pavarotti
+Andrea Bocelli|bocelli
+Jean Sibelius|sibelius
+Antonio Vivaldi|vivaldi
+Pjotr Tšaikovski|tsaikovski

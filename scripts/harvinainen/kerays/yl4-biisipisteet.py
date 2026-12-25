@@ -146,7 +146,8 @@ J = {"lisaa": {}, "alias": {
   "ulkom-saksa-biisi": {"Sonne": ["hier kommt die sonne"]},
   "perinne-biisit-ulk": {"Diggi-Loo Diggi-Ley": ["diggiloo", "diggi loo", "diggiloo diggiley"]},
   "nimet2-biisit": {"Terve, Sirkka Lautamies": ["terve sirkka"]},
- }, "suosio": {}, "tagi_pois": {"nimet-biisit": {"Siniset tikkaat": ["elain"], "Kotkan poikii ilman siipii": ["kaupunki"]}}, "pois": {
+ }, "suosio": {"hitit-biisit": {"Boten Anna": 2135993.25, "Hei rakas": 2082227.27, "Jippikayjei": 2082226.27, "Blue (Da Ba Dee)": 2063575.93, "No Limit": 2063574.93, "Mr. Vain": 2063573.93, "Odota": 2063572.93, "Wake Me Up!": 2093708.2, "Get Lucky": 2093707.2, "Sukkula Venukseen": 2028800.25, "Missä se Väinö on?": 2028799.25, "Ihmisten edessä": 2051234.62, "Puistossa": 2051233.62, "Dragostea din tei": 2051232.62, "Selvä päivä": 2060483.66, "Silkkii": 2060482.66, "Boom Kah": 2060481.66, "Waka Waka (This Time for Africa)": 2060480.66, "Mä haluun viihdyttää": 1983673.08, "Alla Koivupuun": 1983672.08, "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)": 1983671.08, "Coco Jamboo": 1983670.08, "Me Ollaan Nuoriso": 1981690.9, "Satumaa-tango": 1981689.9, "Blondina": 1977732.46, "Cruel Summer": 1977731.46, "Beautiful Things": 1977730.46, "Elämän ABC": 1938580.41, "Paidaton riehuja": 1938579.41, "Zitti e buoni": 1938578.41}}   # raaka-asteikko: yh3-pisteet.json:n naapurin luku - 1
+ , "tagi_pois": {"nimet-biisit": {"Siniset tikkaat": ["elain"], "Kotkan poikii ilman siipii": ["kaupunki"]}}, "pois": {
   "bm-whitney-houston": ["I Wanna Dance with Somebody (Who Loves Me)"],
   "bm-ac-dc": ["For Those About to Rock", "It's a Long Way to the Top (If You Wanna Wanna Rock 'N' Roll)"],
  }, "teksti": {"nimet-juhla": "Nimeä biisi, jonka nimessä on juhla (esim. häät tai party, ei joulu)"}}

@@ -873,9 +873,16 @@ RIKKI = {"Viimeinen yo": "Viimeinen yö", "Elžmžn Ja Kuoleman Tanssi": "Eläm�
          "Sitž Tai Tžtž": "Sitä tai tätä", "Tžynnž Elžmžž": "Täynnä elämää", "Yhtenž Ynž": "Yhtenä yönä",
          "Žlž Valita (Ole Jee Jee)": "Älä valita (Ole jee jee)",
          "(Tžstž On) Niin Turhaa Kirjoittaa - About Not Worth Writin Home About": "Niin turhaa kirjoittaa"}
-for lista in LISTAT.values():
+# Biisien lisätiedot pois (feat., Radio Edit, From the film ...): kerays/yh4-nimisaannot.txt.
+import importlib.util as _iu  # noqa: E402
+_m = _iu.spec_from_file_location("nimisiisti", Path(__file__).resolve().parent / "kerays/yh4-nimet.py")
+nimisiisti = _iu.module_from_spec(_m)
+_m.loader.exec_module(nimisiisti)
+for lid, lista in LISTAT.items():
+    biiseja = bool(nimisiisti.BIISILISTA.match(lid))
     for r in lista:
         siisti = RIKKI.get(r["nimi"]) or re.sub(r"\s*\[[^\]]*\]?", "", r["nimi"]).strip()
+        siisti = nimisiisti.siisti(siisti, biiseja, bool(re.search("[ÄÖ]", siisti)))
         if siisti != r["nimi"] and nrm(siisti):
             r["al"] = sorted({*r["al"], nrm(r["nimi"]), nrm(siisti)})
             r["nimi"] = siisti
@@ -883,16 +890,24 @@ for lista in LISTAT.values():
 # Sama vastaus kahdella kirjoitusasulla yhdeksi: Stayin' Alive = Staying Alive,
 # Wanna = Want to. Muuten tarkka osuma tuntemattomampaan riviin antaisi liikaa
 # pisteitä. Tunnetuin jää, tagit ja aliakset yhdistyvät.
-def asu(nimi):
+ASUT = [(re.compile(rf"\b{a}\b"), b) for a, b in (("wanna", "want to"), ("gonna", "going to"), ("u", "you"), ("ur", "your"),
+        ("colour", "color"), ("favourite", "favorite"), ("til", "till"))]
+
+
+def asu(nimi, biisi=False):
     n = re.sub(r"\b(\w{3,})in\b", r"\1ing", nrm(nimi))
-    return re.sub(r"\bwanna\b", "want to", re.sub(r"\bgonna\b", "going to", n))
+    if not biisi:
+        return n
+    for r, b in ASUT:
+        n = r.sub(b, n)
+    return n.replace(" ", "")       # Un-Break = Unbreak, Suomi-Neito = Suomineito
 
 
 yhdistetty = 0
 for lid, lista in LISTAT.items():
-    asut = {}
+    asut, biiseja = {}, bool(nimisiisti.BIISILISTA.match(lid))
     for r in sorted(lista, key=lambda r: -r["pop"]):
-        k = asut.setdefault(asu(r["nimi"]), r)
+        k = asut.setdefault(asu(r["nimi"], biiseja), r)
         if k is not r:
             k["tagit"] = sorted({*k["tagit"], *r["tagit"]})
             k["al"] = sorted({*k["al"], *r["al"], nrm(r["nimi"])} - {""})

@@ -73,3 +73,5 @@ Kierros 2 (04.13 alkaen): yh5-uudet (noin 40 helppoa kysymystä), yh6-artistit (
   yh7-loppupeluu (uusi rakennus läpi eri-ikäisten vastauksilla), sitten kokoaminen
 Kokoaminen: t4-artistit.py yi-jarjestys <yh*-jarjestys.txt, yh3 viimeisenä>, tee_peli.py, kärkivertailu, testit, commit, push, palvelimen ajo
 Tiedostonimet yh*, jotta ne tulevat yg:n jälkeen ja ennen z-omaa. Ei hitit-rivejä järjestystiedostoihin paitsi yh3 (tarkistaa yhteisvaikutuksen).
+Tehty 25.12. klo 10.40: yh1-yh6 koottu (yi-jarjestys: yh2-muut, yh3, yh4), yj-vuosikymmenet korjaa tuttujen biisien vuosikymmenet,
+  nimien siistiminen yh4-nimet.py ja kirjoitusasujen yhdistys ilman välejä tee_peli.py:ssä, yh5:n kysymyksistä 38/46 käytössä

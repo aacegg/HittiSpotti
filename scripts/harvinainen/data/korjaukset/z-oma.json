@@ -599,7 +599,15 @@
   "levyt-1990",
   "levyt-1980",
   "levyt-numero",
-  "levyt-metalli"
+  "levyt-metalli",
+  "s8-biisi-huonekalu",
+  "s8-biisi-musiikkityyli",
+  "s8-biisi-kivi",
+  "s8-biisi-kansalaisuus",
+  "s8-artisti-kivi",
+  "s8-artisti-keho",
+  "s8-sana-lauluaani",
+  "s8-biisi-nopea"
  ],
  "suosio": {
   "tyylit-artistit-hiphop": {

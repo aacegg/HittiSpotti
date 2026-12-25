@@ -102,7 +102,8 @@ rivit = []
 for i, ns in JARJ.items():
     q = KY[i]; pois = set(D["pois"].get(q["l"], [])); uudet = {n for _, n in ns}
     k = [n for n, v in lista(q["l"]).items() if kay((n, v), q) and n not in pois and n not in uudet][:50]
-    for s, n in sorted(ns): k.insert(s - 1, n)
+    for s, n in sorted(ns):
+        if n not in pois: k.insert(s - 1, n)
     rivit.append(f"{i}: " + "; ".join(k[:max(45, max(s for s, _ in ns))]))
 for i, k in RIVIT.items(): rivit.append(f"{i}: " + "; ".join(n for n in k if n not in D["pois"].get(KY[i]["l"], [])))
 (J / "kerays/yl5-pelaajana-jarjestys.txt").write_text("\n".join(rivit) + "\n")

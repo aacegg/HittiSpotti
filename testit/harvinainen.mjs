@@ -183,25 +183,28 @@ const pist = (id, teksti, rivit = []) => { const o = tunnista(K[id], teksti); re
 const valilla = (id, teksti, a, b) => { const p = pist(id, teksti); vaita(`${id}: ${teksti} antaa ${a}-${b} p`, p >= a && p <= b, `${p}`); };
 valilla("suomalainen-artisti", "Cheek", 10, 15);
 valilla("suomalainen-artisti", "Chisu", 10, 60);
-valilla("suomalainen-artisti", "Mikko Björk", 95, 100);
+valilla("suomalainen-artisti", "Mikko Björk", 100, 100);
 valilla("ulkomainen-yhtye", "Oasis", 30, 74);
 valilla("ulkomainen-yhtye", "One Direction", 25, 60);
 valilla("reggae-artisti", "Jukka Poika", 10, 30);
 valilla("biisit-abba", "Super Trouper", 20, 55);
-valilla("ulkomainen-miesartisti", "Michael Bublé", 50, 94);
-valilla("suomalainen-miesartisti", "Toni Wirtanen", 50, 94);
-valilla("suomalainen-artisti", "Mikko Alatalo", 50, 94);
+valilla("ulkomainen-miesartisti", "Michael Bublé", 45, 80);
+valilla("suomalainen-miesartisti", "Toni Wirtanen", 45, 80);
+valilla("suomalainen-artisti", "Mikko Alatalo", 45, 80);
 {
   // Ennusteen mukaan harvinaisin 0,5 % vastauksista on Keräilykappaleita, joka kysymyksessä.
+  let valissa = 0;
   const osuudet = kaikki.map((k) => {
     const suosiot = new Map(kaikkiRivit(k.l).filter((r) => H.taytyy({ nimi: r[2], tagit: r[4] }, k.e)).map((r) => [r[1], r[3]]));
     let kera = 0, summa = 0, radio = 0;
     for (const pop of suosiot.values()) {
       const h = H.harvinaisuus(k, pop), p = H.pisteet(h);
-      summa += h.osuus; if (p >= 95) kera += h.osuus; if (p < 25) radio += h.osuus;
+      if (p > 80 && p < 100) valissa++;
+      summa += h.osuus; if (p === 100) kera += h.osuus; if (p < 25) radio += h.osuus;
     }
     return { id: k.id, kera: kera / summa, radio: radio / summa };
   });
+  vaita("81-99 pistettä ei saa kukaan: Keräilykappale erottuu", !valissa, `${valissa}`);
   const yli = osuudet.filter((x) => x.kera > 0.03);
   const ka = osuudet.reduce((a, x) => a + x.kera, 0) / osuudet.length;
   vaita("Keräilykappaleita keskimäärin alle 1 % vastauksista", ka > 0 && ka < 0.01, `${(ka * 100).toFixed(2)} %`);
@@ -216,7 +219,7 @@ valilla("suomalainen-artisti", "Mikko Alatalo", 50, 94);
   vaita("yksi aiempi sama vastaus ei romahduta pisteitä", toka < eka && toka >= eka - 20, `${eka} -> ${toka}`);
   const cheek = tunnista(k, "Cheek").rivi;
   const muut = Array.from({ length: 200 }, (_, i) => ({ vastaus: `x${i}`, e: 1e-5, n: 50 }));
-  vaita("tuttu vastaus, jota kukaan ei anna, nousee ylemmäs", H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut)) >= 50, `${H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut))}`);
+  vaita("tuttu vastaus, jota kukaan ei anna, nousee ylemmäs", H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut)) >= 45, `${H.pisteet(H.harvinaisuus(k, cheek.pop, cheek.id, muut))}`);
 }
 
 console.log(ok ? "\nKaikki kunnossa." : "\nVIRHEITÄ.");

@@ -140,8 +140,7 @@
 @sanat2-keikkabussi
 = merkkarit | myyntikamat;fanikamat;myyntitavarat;bändipaidat;myytävät paidat;fanipaidat
 > krapula | darra
-> likaiset sukat | haju
-= likaiset sukat | haisevat sukat;hiki;hikiset vaatteet;haju
+= likaiset sukat | haisevat sukat;hikiset vaatteet
 > roskat | roskapussi
 ^ 18 eväät; 26 puhelin; 28 ruoka; 30 sohva; 32 roskat; 34 settilista; 36 laturi; 38 kaverit; 40 pelikonsoli; 41 kuulokkeet; 42 verhot; 43 merkkarit; 44 sipsit
 @sanat2-yleisossa
@@ -240,7 +239,7 @@
 @r8-sana-joulujuhla
 + peikko | 90 | peikkoja;hiiri;possu;eläinhahmo
 + musiikkiesitys | 60 | soitto;soittaminen;soittoesitys;bändiesitys;oppilaiden esitys;esitys
-^ 25 kitara; 27 paimen; 28 siivet; 30 mummo; 31 tanssiesitys; 32 jeesus; 33 poro; 34 lumihiutale; 35 tuolit; 36 liikuntasali; 37 suklaa; 38 nokkahuilu; 39 todistus; 40 runo; 41 joulukortti; 42 lammas; 43 kamera; 44 aasi
+^ 25 kitara; 26 puhelin; 27 paimen; 28 siivet; 30 mummo; 31 tanssiesitys; 32 jeesus; 33 poro; 34 lumihiutale; 35 tuolit; 36 karkki; 36 liikuntasali; 37 suklaa; 38 nokkahuilu; 39 todistus; 40 runo; 41 joulukortti; 42 lammas; 43 kamera; 44 aasi
 @r8-sana-soittimenosa
 = talla | tallanpala
 = kieli | strings;string;teräskieli;nailonkieli
@@ -315,7 +314,6 @@
 ^ 22 järjestäjä; 24 konsertti; 26 tähti; 27 väri; 28 some; 30 aikataulu; 32 pääkallo; 34 puhelinnumero; 35 festivaalin nimi; 36 olut; 38 narikka; 39 kuukausi
 @s8-sana-keittiorumpu
 > paistinpannu | wokkipannu
-> uunipelti | uunivuoka
 > survin | lihavasara
 > aterimet | ruokailuvälineet
 ^ 20 vuoka; 26 aterimet; 28 kahvipurkki; 30 survin; 31 kahvinkeitin; 33 teekannu; 34 pihdit; 36 tiskiharja; 38 desilitranmitta; 40 keksipurkki
@@ -714,12 +712,12 @@ G soitin,kielisoitin,puhallinsoitin,lyomasoitin,kosketinsoitin,soittimet-alku-k,
 G lajit-musiikkityyli,lajit-rock,lajit-metalli,lajit-elektro,genret-alku-b,genret-alku-f,genret-alku-p,genret-alku-s,rock-tyyli,metal-tyyli: pop; rock; rap; metalli; iskelmä; jazz; punk; blues; klassinen musiikki; tekno; reggae; country; soul; funk; disko; elektroninen musiikki; R&B; hard rock; kansanmusiikki; house; rock and roll; K-pop; ooppera; gospel; humppa; tango; suomirock; death metal; black metal; suomipop; suomirap; punk rock; dubstep; trance; EDM; grunge; indie; folk; ska; polkka; valssi; swing; drum and bass; progressiivinen rock; rockabilly; lastenmusiikki; joulumusiikki; suomi-iskelmä; power metal; pop rock; folk metal; thrash metal; indie rock; glam rock; schlager; eurodance; jenkka; salsa; indie pop; reggaeton; trap; ambient; rautalanka; nu metal; doom metal; speed metal; pop-punk; bossa nova; barokkimusiikki; country rock; folk rock; hyperpop; emo; kasarirock; psykedeelinen rock; bluesrock; vaihtoehtorock; garage rock; post-punk; elokuvamusiikki; samba; bigband-jazz; hengellinen musiikki; virsi; brittipop; balladi; bilemusiikki; sinfoninen metalli; metalcore; soft rock; progressiivinen metalli; synthpop; glam metal; suomimetalli; latinomusiikki; J-pop; Phonk; Lo-fi; electro; hardstyle; Drill; beat; tanssimusiikki; suomipunk; barokkipop; bubblegum pop; bluegrass; breakbeat; bebop; boogie woogie; flamenco; foksi; fado; fuusiojazz; free jazz; stoner rock; surf rock; southern rock; post-rock; synthwave; singer-songwriter; shoegaze; sinfoninen musiikki; soundtrack; surf; purkkapop; pop-rap; psytrance; power pop; psykedeelinen musiikki; power ballad; pianomusiikki; pelimannimusiikki; pelimusiikki; pop-iskelmä; popballadi; hardcore punk; hardcore; industrial; industrial metal; grindcore; melodinen death metal; viikinkimetalli; pagan metal; goottimetalli; metalcore; deathcore; sludge metal; groove metal; alternative metal; rap metal; deep house; jungle; elektropop; tanssipop; italodisko; happyhardcore; chiptune; trip hop; teknohumppa; klassinen rock; stadionrock; goottirock; uusi aalto; brittirock; taiderock; krautrock; funkrock; rap rock; jazz rock; math rock; space rock; suomireggae; ska punk; screamo; filmimusiikki; funk metal; folk punk; folk pop; future bass; french house; big beat; brostep; boogie; bolero; bachata; paso doble; perinnemusiikki; puhallinmusiikki; post-hardcore; progressiivinen house; acid house; UK garage; Rave music; drum'n'bass; Trooppinen house; tech house; minimal techno; stoner metal; battle metal; pirate metal; humppametalli; kristillinen metalli; kristillinen rock; post-metal; brutaali death metal; melodinen metalli; uk drill; amapiano; afrobeat; musikaali
 @lajit-metalli
 @metal-tyyli
-+ southern metal | 70
-+ jazz metal | 80 | jazzmetalli;jatsimetalli
-+ space metal | 90
++ southern metal | 70 |  | metal rock
++ jazz metal | 80 | jazzmetalli;jatsimetalli | metal rock
++ space metal | 90 |  | metal rock
 @rock-tyyli
-+ desert rock | 60 | aavikkorock
-+ ska rock | 80 | skarock
++ desert rock | 60 | aavikkorock | rock
++ ska rock | 80 | skarock | rock
 @lajit-elektro
 + Bounce | 60 |  | elektro
 + Freestyle | 60 |  | elektro
@@ -856,6 +854,7 @@ C arki-artistielokuvat | Get On Up;Janis: Little Girl Blue;George Michael: Freed
 = Notre Damen kellonsoittaja | notre dame;notre damen kellosoittaja
 = Vampyyrien tanssi | vampyyrintanssi;vampyyrien tanssii
 = Peppi Pitkätossu | pippi;pippi pitkätossu;peppi
+= Charlie and the Chocolate Factory | charlie ja suklaatehdas;jali ja suklaatehdas;suklaatehdas
 = Myrskyluodon Maija | myrskyluodon maija musikaali
 ^ 24 Vuonna 85; 26 Myrskyluodon Maija; 28 Notre Damen kellonsoittaja; 30 Peppi Pitkätossu; 32 School of Rock; 34 Fame; 35 Footloose; 36 Oliver!; 38 Ihmemaa Oz; 40 Vampyyrien tanssi; 41 Piukat paikat; 42 Sister Act; 43 The Bodyguard; 44 Priscilla, Queen of the Desert
 @paikat-biisi-kaupunki
@@ -883,7 +882,7 @@ C arki-artistielokuvat | Get On Up;Janis: Little Girl Blue;George Michael: Freed
 = Billie Jean | billie;michael jackson billie jean
 = Peggy | peggy sue
 
-^ 22 Carmen; 24 Johanna; 26 Julia; 27 Elisa; 28 Helena; 29 Aino; 30 Marjatta; 31 Bella; 32 Sofia; 34 Susanna; 35 Carrie; 36 Jenny; 37 Anneli; 38 Satu; 39 Sara; 40 Linda; 41 Lilja; 42 Nina; 43 Anita; 44 Sanna
+^ 22 Carmen; 24 Johanna; 26 Julia; 27 Elisa; 28 Helena; 29 Aino; 30 Marjatta; 31 Bella; 32 Sofia; 34 Susanna; 35 Carrie; 36 Jenny; 37 Anneli; 38 Satu; 39 Sara; 40 Linda; 42 Nina; 43 Anita; 44 Sanna
 @paikat-mies
 + Jaakko | 40 | jaakko kulta;jaska jokunen
 + Kaarlo | 90
@@ -956,7 +955,8 @@ C arki-artistielokuvat | Get On Up;Janis: Little Girl Blue;George Michael: Freed
 @paikat-automerkki
 = Mersu | benz;mercedes-benz;mese
 = Mustang | mustang sally;ford mustang
-= Harley-Davidson | harley davidson;harrikka;harley
++ Harley-Davidson | 40 | harley davidson;harrikka;harley
++ Ferguson | 80 | massey ferguson;harmaa ferguson
 @paikat-numero
 = 5 | mambo no 5;mambo number 5;mambo no. 5
 = 7 | seven nation army;7 rings;seven rings;seittemän;seiska
@@ -989,6 +989,8 @@ C arki-artistielokuvat | Get On Up;Janis: Little Girl Blue;George Michael: Freed
 = 40 | neljäkymmentä;nelkyt
 = 30 | kolmekymmentä;kolkyt
 ^ 28 11; 29 14; 30 19; 31 30; 32 40; 33 500; 34 666; 35 60; 36 66; 37 90; 38 80; 39 911; 40 1984; 41 64; 42 365; 43 70; 44 1985
+@paikat-numero
++ 0,5 | 90 | puolikas;puoli
 @paikat-keho
 = Silmä | bette davis eyes
 = Käsi | i want to hold your hand
@@ -1041,3 +1043,102 @@ _ 45 Pietarsaari
 + Neuvostoliitto | 120
 + Jugoslavia | 120
 ^ 28 Sveitsi; 30 Skotlanti; 31 Ukraina; 32 Portugali; 33 Turkki; 34 Romania; 35 Uusi-Seelanti; 36 Intia; 37 Kiina; 38 Unkari; 39 Latvia; 40 Liettua; 41 Wales; 42 Israel; 43 Thaimaa; 44 Egypti
+@levyt-albumi
+= The Beatles | valkoinen albumi;white album
+G levyt-ulkomainen,levyt-yksisana: Thriller; Abbey Road; Nevermind; The Wall; The Dark Side of the Moon; Back in Black; Bad; Metallica; Master of Puppets; Hotel California; Purple Rain; Rumours; Appetite for Destruction; Born in the U.S.A.; Sgt. Pepper's Lonely Hearts Club Band; 21; 1989; Back to Black; Meteora; Hybrid Theory; Highway to Hell; Aquarium; American Idiot; Californication; The Number of the Beast; Let It Be; Spice; Lover; Midnights; Reputation; Folklore; The Joshua Tree; 25; A Night at the Opera; Arrival; Like a Virgin; Help!; Dangerous; Brothers in Arms; Led Zeppelin IV; Brat; The Beatles; Toxicity; Dookie; OK Computer; Fear of the Dark; Revolver; Wish You Were Here; In Utero; Iron Maiden; Ride the Lightning; Lemonade; Happier Than Ever; When We All Fall Asleep, Where Do We Go?; The Eminem Show; Sour; Guts; Waterloo; Divide; Graduation; After Hours; Fallen; Mutter; Kill 'Em All; Load; Reload; Super Trouper; Red; 30; Blackout; Ray of Light; Evermore; Loud; Recovery; Powerslave; Dookie; Scorpion; Renaissance; Future Nostalgia; Starboy; Discovery; Millennium; Hysteria; Ten; Damn; Fever; Homework
+@levyt-suomalainen
+^ 20 Follow the Reaper; 22 Plastik; 24 Century Child; 26 Love Metal; 28 Ihmisten edessä; 30 Per Vers, runoilija; 31 Seili; 32 Terra; 33 Vapaaherran elämää; 34 Kroketti; 35 Kalifornia; 36 Cocktail Bar; 37 Hate Crew Deathroll; 38 Keskitysleirin ruokavalio; 39 Timantit on ikuisia; 40 Dark Light
+@levyt-kokoelma
+= Now That's What I Call Music! | now 100;now;now musiikki
+^ 24 The Very Best Of; 26 Singles; 32 Tanssihitit; 36 Decade; 38 Parhaat; 40 Joululevy
+@levyt-soundtrack
+T Nimeä elokuva, josta on julkaistu soundtrack-levy
++ Häjyt | 90
++ Spider-Man: Into the Spider-Verse | 60 | into the spider-verse;spiderverse;spider-verse
+^ 22 High School Musical; 24 Moulin Rouge!; 26 Interstellar; 28 Moana; 30 The Matrix; 31 Twilight; 32 Aladdin; 33 Space Jam; 34 Kill Bill Vol. 2; 35 Skyfall; 36 Encanto; 37 Wicked; 38 Pahat pojat; 39 Romeo + Juliet; 40 Gladiator
+@klassinen-oscar-laulu
+_ 40 Al otro lado del río; 41 Man or Muppet; 42 Never on Sunday; 43 High Noon
+^ 18 Moon River; 19 Beauty and the Beast; 20 Under the Sea; 21 I Just Called to Say I Love You; 22 Colors of the Wind; 23 You'll Be in My Heart; 24 City of Stars; 26 Raindrops Keep Fallin' on My Head; 28 Say You, Say Me; 30 Que Sera, Sera; 32 Jai Ho; 33 Evergreen; 34 The Way We Were
+@sanat-kitaranosa
+T Nimeä kitaran osa tai kitaran varuste
+@sanat2-treenikamppa
+T Nimeä asia, jonka näet bändin treenikämpällä
+@sanat2-studio
+T Nimeä asia, jonka näet äänitysstudiossa
+@sanat-elainaani
+T Nimeä eläin, joka ääntelee tai laulaa
+@sanat2-soittoaani
+T Nimeä ääni, joka voi olla puhelimen soittoäänenä tai herätysäänenä
+@s8-sana-keikkajuliste
+T Nimeä asia, joka lukee keikkajulisteessa tai näkyy siinä
+@paikat-numero
+T Nimeä numero tai luku, joka on jonkin biisin nimessä
+@paikat-viisufinaali
+T Nimeä maa, joka on päässyt Euroviisujen finaaliin 2020-luvulla
+@paikat-artistimaa
+T Nimeä maa, josta on kotoisin joku tunnettu artisti tai yhtye
+@lajit-metalli
+T Nimeä metallimusiikin tyyli
+@lajit-rock
+T Nimeä rockin tyyli
+@lajit-aanityyppi
+T Nimeä lauluääni (esim. sopraano)
+@tapahtumat-musikaali
+T Nimeä teatterissa esitetty musikaali
+@metal-tyyli
+# Mukana myös suomeksi "metalli" (sinfoninen metalli), vaikka kysymys vaatii sanan metal. Päällekkäinen kysymyksen lajit-metalli kanssa; tavallinen pelaaja keksii 2-4. Ehdotus: pois tai harvemmin.
+@lajit-elektro
+# Yli 50-vuotias keksii vain teknon ja diskon. "Konemusiikki" ja "tanssimusiikki" hylätään, vaikka ne tulevat ensin mieleen. Parempi: "Nimeä konemusiikin tyyli (esim. tekno)".
+@genret-alku-f
+# Funkin ja folkin jälkeen useimmat eivät keksi mitään; fado ja flamenco ovat seuraavat.
+@genret-alku-b
+# Bluesin ja black metalin jälkeen vaikea. 14-vuotias keksii 1-2.
+@soittimet-alku-t
+# Trumpetin, triangelin, tuuban ja tamburiinin jälkeen loppuu. Juuri viisi keksii.
+@kosketinsoitin
+# Pianon, urkujen, flyygelin ja syntikan jälkeen loppuu. Moni yrittää merkkiä (Yamaha), se tulkitaan syntetisaattoriksi.
+@lajit-vaskisoitin
+# Tavallinen pelaaja keksii 3-4 ja yrittää saksofonia, joka hylätään (puupuhallin). Vaikeus 4.
+@lajit-aanityyppi
+# Kuusi tuttua (sopraano, altto, tenori, basso, baritoni, falsetti), sen jälkeen arvailua. Lisäsin kuvailevat vastaukset (ala-ääni, viskibasso, scream).
+@klassinen-oscar-laulu
+# Pelaaja ei tiedä, mikä laulu voitti: Eye of the Tiger, Circle of Life, Happy, Footloose ja Ghostbusters olivat vain ehdolla ja hylätään. Parempi olisi "Nimeä tunnettu elokuvalaulu" (ehdolla olleet mukaan).
+@klassinen-ooppera
+# Oopperan kummitus (musikaali), Joutsenlampi ja Pähkinänsärkijä (baletteja) tulevat ensin mieleen ja hylätään oikein. Nuori keksii 1-2.
+@levyt-suomalainen
+# Nuori ja iskelmän kuuntelija eivät muista albumien nimiä, vaan kirjoittavat biisin tai artistin. Vaikeus 4.
+@levyt-yksisana
+# Vaatii ulkoa muistettuja albumeja. Vaikeus 4.
+@levyt-soundtrack
+# Vastauksena kirjoitetaan elokuvan nimi, joten vaihdoin tekstin kysymään elokuvaa.
+@levyt-kokoelma
+# Lähes kaikki vastaavat "Greatest Hits". Artistin nimi ("Abban kokoelma") olisi luonteva, mutta ei kelpaa. Vaikeus 4.
+@paikat-automerkki
+# Suomeksi mieleen tulee Mersu, Lada ja Datsun. Loput ovat arvausta: Mazda, Peugeot, Kia ja Seat hylätään, koska niistä ei löytynyt biisiä.
+@paikat-biisi-suomipaikka
+# Pelaaja arvaa paikkakuntia tietämättä biisiä: Hyvinkää, Ylöjärvi, Uusikaupunki ja Outokumpu hylätään. Data tietää enemmän kuin pelaaja.
+@paikat-festaripaikka
+# Lähes jokainen kaupunki käy järkeen; hylkäys (Siilinjärvi, Ruovesi, Mäntyharju) tuntuu väärältä. Lisäsin festarin nimen kaupungin aliakseksi (ruisrock = Turku).
+@paikat-viisukaupunki
+# Turku, Berliini ja Barcelona tulevat mieleen ja hylätään oikein. Keksii noin viisi.
+@paikat-viisufinaali
+# Melkein kaikki maat kelpaavat, joten vastaus on helppo mutta pisteet sattumaa. Pelaaja ei voi tietää, pääsikö maa finaaliin.
+@paikat-hittikieli
+# Käytännössä sama kysymys kuin paikat-viisukieli. "Hittibiisi" on epäselvä; parempi: "Nimeä kieli, jolla lauletaan tunnettu biisi".
+T Nimeä kieli, jolla on laulettu tunnettu biisi
+@tapahtumat-levyyhtio
+# 14-vuotias keksii 1-3 (Universal, Sony, Warner), iskelmän kuuntelija Fazerin ja Love Recordsin. Vaikeus 4.
+@tapahtumat-festari-ulko
+# 68-vuotias keksii Woodstockin. Tavallinen pelaaja 3-5.
+@arki-tanssielokuva
+# Miltei kaikki vastaavat Dirty Dancing, Grease, Flashdance. Viides on jo vaikea.
+@arki-soitinmerkki
+# Hyvä, mutta päällekkäinen kysymyksen arki-kitaramerkki kanssa. Lisäsin puuttuvat kitaramerkit (Ovation, LTD ym.) molempiin.
+@s8-sana-yhd-keikka
+# Viiden jälkeen vaikea. Peli tulkitsee usein väärin samalla alulla alkavaksi (keikkaliksa -> keikkamiksaaja, keikkakuski -> keikkabussi). Lisäsin omat vastaukset, mutta sama vika koskee kaikkia yhdyssanakysymyksiä: -levy, -laulu, -tanssi, -ääni, -radio, -soitto.
+@s8-sana-mikrofoni
+# dildo ja vibraattori hylätään yhä (sama huomio YH2:lla). Päätös ylläpidolle.
+@s8-sana-yleisohuuto
+# Lisäsin "vittu"-huudot aliaksina vastaukseen perkele, koska pelaajat kirjoittavat ne. Poista, jos ette halua.
+@lyomasoitin
+# Piano ja flyygeli kelpaavat lyömäsoittimiksi ja olivat kärjessä (piano 10 p). Moni pitää sitä virheenä; harkitse tagin lyomä poistoa pianoilta.

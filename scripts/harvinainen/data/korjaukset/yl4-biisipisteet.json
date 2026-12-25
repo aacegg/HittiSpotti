@@ -1,5 +1,764 @@
 {
- "lisaa": {},
+ "lisaa": {
+  "laulut-elo-biisit": [
+   {
+    "n": "Tähdet, Tähdet",
+    "sijalle": 48,
+    "a": [
+     "Tähdet tähdet"
+    ]
+   },
+   {
+    "n": "Who Let the Dogs Out?",
+    "sijalle": 53
+   },
+   {
+    "n": "The Ecstasy of Gold",
+    "sijalle": 120
+   }
+  ],
+  "laulut-isanmaa": [
+   {
+    "n": "Minun Suomeni",
+    "sijalle": 36
+   },
+   {
+    "n": "Sun kätes, Herra, voimakkaan",
+    "sijalle": 24,
+    "a": [
+     "Isänmaan virsi"
+    ]
+   }
+  ],
+  "laulut-joulu": [
+   {
+    "n": "Winter Wonderland",
+    "sijalle": 24,
+    "a": [
+     "Talven ihmemaa"
+    ],
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Winter Wonderland",
+    "sijalle": 24,
+    "a": [
+     "Talven ihmemaa"
+    ],
+    "t": [
+     "suom"
+    ]
+   }
+  ],
+  "laulut-lasten": [
+   {
+    "n": "Linja-autossa on tunnelmaa",
+    "sijalle": 37
+   },
+   {
+    "n": "Sataa, sataa, ropisee",
+    "sijalle": 31
+   },
+   {
+    "n": "Etana, etana",
+    "sijalle": 60,
+    "a": [
+     "Etana etana näytä sarves"
+    ]
+   },
+   {
+    "n": "Hokipoki",
+    "sijalle": 70,
+    "a": [
+     "Hoki poki",
+     "Hokey Pokey"
+    ]
+   }
+  ],
+  "nimet-biisit": [
+   {
+    "n": "Juokse sinä humma",
+    "sijalle": 1460,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Jyrki Boy",
+    "sijalle": 1780,
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "Kalajoen Hiekat (California Dreamin')",
+    "sijalle": 1620,
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "Kolme cowboyta",
+    "sijalle": 1620,
+    "t": [
+     "poika"
+    ]
+   },
+   {
+    "n": "Lähiöunelmii",
+    "sijalle": 1220,
+    "t": [
+     "dream"
+    ]
+   },
+   {
+    "n": "Malagaan",
+    "sijalle": 1220,
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "Rakastettu",
+    "sijalle": 1620,
+    "t": [
+     "rakkaus"
+    ]
+   },
+   {
+    "n": "Reetu on rautaa",
+    "sijalle": 2460,
+    "t": [
+     "miehennimi"
+    ]
+   },
+   {
+    "n": "Rivariunelmii",
+    "sijalle": 1780,
+    "t": [
+     "dream"
+    ]
+   },
+   {
+    "n": "Rokkenroll-elämää",
+    "sijalle": 2180,
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Stadin kesä",
+    "sijalle": 1940,
+    "t": [
+     "helsinki"
+    ]
+   },
+   {
+    "n": "Suomirokkia",
+    "sijalle": 2100,
+    "t": [
+     "rock"
+    ]
+   },
+   {
+    "n": "Tahdon rakastella sinua",
+    "sijalle": 1460,
+    "t": [
+     "rakkaus"
+    ]
+   },
+   {
+    "n": "Tähtitaivas",
+    "sijalle": 1060,
+    "t": [
+     "taivas"
+    ]
+   },
+   {
+    "n": "Ukkometso",
+    "sijalle": 2540,
+    "t": [
+     "elain"
+    ]
+   },
+   {
+    "n": "Gonna Make You Sweat (Everybody Dance Now)",
+    "sijalle": 900,
+    "a": [
+     "Gonna Make You Sweat",
+     "Everybody Dance Now"
+    ],
+    "t": [
+     "tanssi"
+    ]
+   }
+  ],
+  "nimet2-biisit": [
+   {
+    "n": "Appelsiinipuita aavikkoon",
+    "sijalle": 2580,
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "Bailantai",
+    "sijalle": 1620,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Bikini",
+    "sijalle": 2260,
+    "t": [
+     "vaate"
+    ]
+   },
+   {
+    "n": "Häissä",
+    "sijalle": 620,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Hääkellot soi",
+    "sijalle": 1380,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Häämarssi",
+    "sijalle": 1220,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Juhannussimaa",
+    "sijalle": 980,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Juuret",
+    "sijalle": 2100,
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "Kippis Kulaus",
+    "sijalle": 1300,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Luutarhahäät",
+    "sijalle": 2340,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Maalari",
+    "sijalle": 2820,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Mansikkapaikka",
+    "sijalle": 2660,
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "Matkalla Omiin Hautajaisiin",
+    "sijalle": 2180,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Neljä vuodenaikaa",
+    "sijalle": 980,
+    "t": [
+     "vuodenaika"
+    ]
+   },
+   {
+    "n": "Nutellaa ja jutellaa",
+    "sijalle": 1780,
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Oodi Jaloviinalle",
+    "sijalle": 1540,
+    "t": [
+     "alkoholi"
+    ]
+   },
+   {
+    "n": "Paperilennokki",
+    "sijalle": 2020,
+    "t": [
+     "kulkuneuvo"
+    ]
+   },
+   {
+    "n": "Pianomies",
+    "sijalle": 2580,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Pikkujoulut kiihtyy",
+    "sijalle": 1300,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Polttarit",
+    "sijalle": 2260,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Professori",
+    "sijalle": 2500,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Raparperitaivas",
+    "sijalle": 1380,
+    "t": [
+     "kasvi"
+    ]
+   },
+   {
+    "n": "Sorateiden sankarit",
+    "sijalle": 1500,
+    "t": [
+     "tie"
+    ]
+   },
+   {
+    "n": "Syysmyrsky",
+    "sijalle": 2260,
+    "t": [
+     "vuodenaika"
+    ]
+   },
+   {
+    "n": "Tinakenkätyttö",
+    "sijalle": 620,
+    "t": [
+     "vaate"
+    ]
+   },
+   {
+    "n": "Tuu mun vaimoksen",
+    "sijalle": 1700,
+    "t": [
+     "perhe"
+    ]
+   },
+   {
+    "n": "Vakosamettihousuinen mies",
+    "sijalle": 1220,
+    "t": [
+     "vaate"
+    ]
+   },
+   {
+    "n": "Velisurmaaja",
+    "sijalle": 2620,
+    "t": [
+     "perhe"
+    ]
+   },
+   {
+    "n": "Verkkareis",
+    "sijalle": 1300,
+    "t": [
+     "vaate"
+    ]
+   },
+   {
+    "n": "Viihdyttäjä",
+    "sijalle": 2420,
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Hautajaiset",
+    "sijalle": 2600,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Uusivuosi",
+    "sijalle": 2600,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Pääsiäinen",
+    "sijalle": 2800,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Syntymäpäivät",
+    "sijalle": 2400,
+    "t": [
+     "juhla"
+    ]
+   },
+   {
+    "n": "Talvitie",
+    "sijalle": 2800,
+    "t": [
+     "vuodenaika"
+    ]
+   },
+   {
+    "n": "Fall",
+    "sijalle": 3000,
+    "t": [
+     "vuodenaika"
+    ]
+   }
+  ],
+  "r8-biisi-aina": [
+   {
+    "n": "Ikivihree",
+    "sijalle": 36
+   }
+  ],
+  "r8-biisi-kulta": [
+   {
+    "n": "Kissankultaa",
+    "sijalle": 16
+   }
+  ],
+  "r8-biisi-vesi": [
+   {
+    "n": "Kymmenen virran maa",
+    "sijalle": 20
+   },
+   {
+    "n": "Laatokka",
+    "sijalle": 40
+   },
+   {
+    "n": "Veden varaan",
+    "sijalle": 32
+   },
+   {
+    "n": "Volga",
+    "sijalle": 8
+   }
+  ],
+  "s8-biisi-ase": [
+   {
+    "n": "Spagettipyssyt",
+    "sijalle": 20
+   }
+  ],
+  "s8-biisi-auto": [
+   {
+    "n": "Avaimet mun kiesiin",
+    "sijalle": 4,
+    "a": [
+     "Avaimet mun kiesii"
+    ]
+   },
+   {
+    "n": "Lada",
+    "sijalle": 45
+   },
+   {
+    "n": "Pieni Hiace",
+    "sijalle": 10
+   },
+   {
+    "n": "Vanhan Taunuksen tarina",
+    "sijalle": 20
+   }
+  ],
+  "s8-biisi-ilmansuunta": [
+   {
+    "n": "Pohjantuuli",
+    "sijalle": 28
+   }
+  ],
+  "s8-biisi-kaupunki": [
+   {
+    "n": "Hiljainen kylätie",
+    "sijalle": 14
+   },
+   {
+    "n": "Kyläbaari",
+    "sijalle": 8
+   },
+   {
+    "n": "Kylähäät",
+    "sijalle": 18
+   }
+  ],
+  "s8-biisi-kun": [
+   {
+    "n": "Siks ku mä halusin",
+    "sijalle": 38
+   },
+   {
+    "n": "Sit ku mä oon vapaa",
+    "sijalle": 24
+   }
+  ],
+  "s8-biisi-laulaa": [
+   {
+    "n": "Hääkellot soi",
+    "sijalle": 12
+   }
+  ],
+  "s8-biisi-lento": [
+   {
+    "n": "Paperilennokki",
+    "sijalle": 32
+   }
+  ],
+  "s8-biisi-lintu": [
+   {
+    "n": "Kotkan poikii ilman siipii",
+    "sijalle": 8
+   }
+  ],
+  "s8-biisi-loppu": [
+   {
+    "n": "Maailmanlopun reunalla",
+    "sijalle": 34
+   }
+  ],
+  "s8-biisi-menna": [
+   {
+    "n": "Läksin minä kesäyönä käymään",
+    "sijalle": 24
+   }
+  ],
+  "s8-biisi-metsa": [
+   {
+    "n": "Kalliolle, kukkulalle",
+    "sijalle": 10
+   },
+   {
+    "n": "Karjalan kunnailla",
+    "sijalle": 14
+   },
+   {
+    "n": "Kukkulan kuningas",
+    "sijalle": 28
+   }
+  ],
+  "s8-biisi-ranta": [
+   {
+    "n": "Kalajoen hiekat",
+    "sijalle": 8
+   }
+  ],
+  "s8-biisi-ruusu": [
+   {
+    "n": "Villejä lupiineja",
+    "sijalle": 12
+   }
+  ],
+  "s8-biisi-saa": [
+   {
+    "n": "Tuulisii",
+    "sijalle": 22
+   }
+  ],
+  "s8-biisi-soitin": [
+   {
+    "n": "Hääkellot soi",
+    "sijalle": 22
+   }
+  ],
+  "s8-biisi-taru": [
+   {
+    "n": "Mörri-Möykky",
+    "sijalle": 10,
+    "a": [
+     "Mörri (Möykky)"
+    ]
+   }
+  ],
+  "s8-biisi-tule": [
+   {
+    "n": "Tulisitko",
+    "sijalle": 32
+   }
+  ],
+  "s8-biisi-tunne": [
+   {
+    "n": "Ei saa surettaa",
+    "sijalle": 22
+   }
+  ],
+  "s8-biisi-voima": [
+   {
+    "n": "Supervoimii",
+    "sijalle": 4
+   },
+   {
+    "n": "Väkevänä kuin metsä",
+    "sijalle": 24
+   }
+  ],
+  "teema-eurodance-biisi": [
+   {
+    "n": "#eurodab",
+    "sijalle": 55,
+    "a": [
+     "eurodab"
+    ]
+   }
+  ],
+  "teema-juomalaulu": [
+   {
+    "n": "Ein Prosit",
+    "sijalle": 39
+   },
+   {
+    "n": "Juhannussimaa",
+    "sijalle": 16
+   },
+   {
+    "n": "Kyläbaari",
+    "sijalle": 26
+   },
+   {
+    "n": "Minttu sekä Ville",
+    "sijalle": 27,
+    "a": [
+     "Minttu ja Ville"
+    ]
+   },
+   {
+    "n": "Siideripissis",
+    "sijalle": 12
+   },
+   {
+    "n": "In München steht ein Hofbräuhaus",
+    "sijalle": 45,
+    "a": [
+     "Hofbräuhaus"
+    ]
+   },
+   {
+    "n": "Swimming Pools (Drank)",
+    "sijalle": 60,
+    "a": [
+     "Swimming Pools"
+    ]
+   },
+   {
+    "n": "Ikuinen vappu",
+    "sijalle": 30
+   }
+  ],
+  "tilanne-marssi": [
+   {
+    "n": "When the Saints Go Marching In",
+    "sijalle": 41
+   }
+  ],
+  "tilanne-tuutulaulu": [
+   {
+    "n": "Tuuti lasta tuonelahan",
+    "sijalle": 40
+   },
+   {
+    "n": "Baby Mine",
+    "sijalle": 60
+   }
+  ],
+  "uudet-kieli-saksa": [
+   {
+    "n": "Heidi",
+    "sijalle": 49
+   },
+   {
+    "n": "In München steht ein Hofbräuhaus",
+    "sijalle": 41,
+    "a": [
+     "Hofbräuhaus"
+    ]
+   },
+   {
+    "n": "Alles nur geklaut",
+    "sijalle": 60
+   },
+   {
+    "n": "Hulapalu",
+    "sijalle": 65
+   },
+   {
+    "n": "Barbaras Rhabarberbar",
+    "sijalle": 62
+   },
+   {
+    "n": "So ein Tag, so wunderschön wie heute",
+    "sijalle": 80,
+    "a": [
+     "So ein Tag"
+    ]
+   },
+   {
+    "n": "Tanz der Moleküle",
+    "sijalle": 75
+   }
+  ],
+  "laulut-kansan": [
+   {
+    "n": "Voi äiti parka ja raukka",
+    "sijalle": 60,
+    "a": [
+     "Voi äiti parka"
+    ]
+   }
+  ],
+  "uudet-kieli-ruotsi": [
+   {
+    "n": "Alla vill till himmelen men ingen vill dö",
+    "sijalle": 80,
+    "a": [
+     "Alla vill till himmelen",
+     "Alla vill till himlen"
+    ]
+   }
+  ]
+ },
  "alias": {
   "biisit-eppu-normaali": {
    "Vuonna 85": [
@@ -29,9 +788,52 @@
    "For Those About to Rock (We Salute You)": [
     "For Those About to Rock"
    ]
+  },
+  "laulut-elo-musikaali": {
+   "Money, Money": [
+    "money makes the world go round",
+    "money makes the world go around"
+   ],
+   "Time Warp": [
+    "lets do the time warp again",
+    "let's do the time warp again"
+   ]
+  },
+  "laulut-joulu": {
+   "Joulupukki, joulupukki": [
+    "valkoparta vanha ukki",
+    "joulupukki joulupukki valkoparta vanha ukki"
+   ]
+  },
+  "ulkom-saksa-biisi": {
+   "Sonne": [
+    "hier kommt die sonne"
+   ]
+  },
+  "perinne-biisit-ulk": {
+   "Diggi-Loo Diggi-Ley": [
+    "diggiloo",
+    "diggi loo",
+    "diggiloo diggiley"
+   ]
+  },
+  "nimet2-biisit": {
+   "Terve, Sirkka Lautamies": [
+    "terve sirkka"
+   ]
   }
  },
  "suosio": {},
+ "tagi_pois": {
+  "nimet-biisit": {
+   "Siniset tikkaat": [
+    "elain"
+   ],
+   "Kotkan poikii ilman siipii": [
+    "kaupunki"
+   ]
+  }
+ },
  "pois": {
   "bm-whitney-houston": [
    "I Wanna Dance with Somebody (Who Loves Me)"
@@ -40,5 +842,8 @@
    "For Those About to Rock",
    "It's a Long Way to the Top (If You Wanna Wanna Rock 'N' Roll)"
   ]
+ },
+ "teksti": {
+  "nimet-juhla": "Nimeä biisi, jonka nimessä on juhla (esim. häät tai party, ei joulu)"
  }
 }

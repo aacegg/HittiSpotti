@@ -1,1 +1,2200 @@
-{"tagi_pois":{"yhtye-suomi":{"Elonkerjuu":["lopettanut"]},"yhtye-kaikki":{"Elonkerjuu":["lopettanut"]}}}
+{
+ "lisaa": {
+  "comeback-artistit": [
+   {
+    "n": "Popeda",
+    "sijalle": 8,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Isac Elliot",
+    "sijalle": 18,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "elliot",
+     "isac elliot lunden",
+     "isac lunden"
+    ]
+   },
+   {
+    "n": "Yö",
+    "sijalle": 19,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "Yö-yhtye",
+     "yo"
+    ]
+   },
+   {
+    "n": "Pikku G",
+    "sijalle": 23,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "gee",
+     "henri vahakainu"
+    ]
+   },
+   {
+    "n": "Chisu",
+    "sijalle": 24,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "christel sundberg"
+    ]
+   },
+   {
+    "n": "Leningrad Cowboys",
+    "sijalle": 25,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "LC Cowboys"
+    ]
+   },
+   {
+    "n": "Kaija Koo",
+    "sijalle": 31,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "koo",
+     "kaija kokkola"
+    ]
+   },
+   {
+    "n": "Anssi Kela",
+    "sijalle": 32,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "kela"
+    ]
+   },
+   {
+    "n": "Irwin Goodman",
+    "sijalle": 33,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "goodman",
+     "goodman retee",
+     "hammarberg",
+     "irvinki",
+     "irwin",
+     "antti hammarberg"
+    ]
+   },
+   {
+    "n": "Mikael Gabriel",
+    "sijalle": 34,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "gabriel"
+    ]
+   },
+   {
+    "n": "JVG",
+    "sijalle": 35,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "ville petteri galle",
+     "jare ja villegalle"
+    ]
+   },
+   {
+    "n": "Indica",
+    "sijalle": 43,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Mamba",
+    "sijalle": 44,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Jukka Poika",
+    "sijalle": 45,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "koivukeppi 5",
+     "jukka antero rousu",
+     "jukka antero stormi rousu",
+     "jukka rousu",
+     "jukka stormi rousu",
+     "poika",
+     "kpt jukka antero",
+     "aarimies"
+    ]
+   },
+   {
+    "n": "Egotrippi",
+    "sijalle": 46,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "The Rasmus",
+    "sijalle": 47,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "rasmukset",
+     "rasmus"
+    ]
+   },
+   {
+    "n": "Uniklubi",
+    "sijalle": 48,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Vesala",
+    "sijalle": 49,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "Paula Vesala"
+    ]
+   },
+   {
+    "n": "Ville Valo",
+    "sijalle": 58,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "ville hermanni valo",
+     "vv",
+     "valo"
+    ]
+   },
+   {
+    "n": "Boycott",
+    "sijalle": 59,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Waldo's People",
+    "sijalle": 60,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Freeman",
+    "sijalle": 61,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "Leo Friman",
+     "nunu",
+     "leo christer friman"
+    ]
+   },
+   {
+    "n": "Eini",
+    "sijalle": 62,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "eini hannele orajarvi",
+     "eini hannele pajumaki",
+     "eini orajarvi",
+     "eini pajumaki"
+    ]
+   },
+   {
+    "n": "Neon 2",
+    "sijalle": 63,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Elonkerjuu",
+    "sijalle": 64,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "lauri tahka ja elonkerjuu"
+    ]
+   },
+   {
+    "n": "Don Johnson Big Band",
+    "sijalle": 64,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "djbb"
+    ]
+   },
+   {
+    "n": "YUP",
+    "sijalle": 65,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Lapinlahden Linnut",
+    "sijalle": 66,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "lll",
+     "lapparit",
+     "original lapinlahden linnut"
+    ]
+   },
+   {
+    "n": "Kemopetrol",
+    "sijalle": 67,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Laura Närhi",
+    "sijalle": 68,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "narhi",
+     "laura narhi",
+     "laura tellervo narhi"
+    ]
+   },
+   {
+    "n": "Eläkeläiset",
+    "sijalle": 69,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "elakelaiset"
+    ]
+   },
+   {
+    "n": "Jari Sillanpää",
+    "sijalle": 70,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "jari sillanpaa",
+     "sillanpaa",
+     "siltsu"
+    ]
+   },
+   {
+    "n": "Vicky Rosti",
+    "sijalle": 71,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "Virve Rosti",
+     "virve tukia",
+     "virve vicky rosti",
+     "rosti"
+    ]
+   },
+   {
+    "n": "Children of Bodom",
+    "sijalle": 71,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "COB",
+     "Bodom"
+    ]
+   },
+   {
+    "n": "Ne Luumäet",
+    "sijalle": 72,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "Luumäet",
+     "luumaet",
+     "ne luumaet"
+    ]
+   },
+   {
+    "n": "Aknestik",
+    "sijalle": 73,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Juliet Jonesin Sydän",
+    "sijalle": 74,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "juliet jonesin sydan"
+    ]
+   },
+   {
+    "n": "Santa Cruz",
+    "sijalle": 75,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Regina",
+    "sijalle": 76,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "Regina-yhtye"
+    ]
+   },
+   {
+    "n": "Melrose",
+    "sijalle": 77,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "melrose yhtye"
+    ]
+   },
+   {
+    "n": "Terveet Kädet",
+    "sijalle": 78,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "terveet kadet"
+    ]
+   },
+   {
+    "n": "Lama",
+    "sijalle": 79,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "Lama-yhtye"
+    ]
+   },
+   {
+    "n": "Nikke Ankara",
+    "sijalle": 80,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "niiles hiirola",
+     "ankara"
+    ]
+   },
+   {
+    "n": "SIG",
+    "sijalle": 81,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Peer Günt",
+    "sijalle": 82,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Kymppilinja",
+    "sijalle": 83,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Ruusut",
+    "sijalle": 107,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Ricky-Tick Big Band",
+    "sijalle": 108,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "Ricky-Tick Big Band & Julkinen Sana"
+    ]
+   },
+   {
+    "n": "Husky Rescue",
+    "sijalle": 109,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Poisonblack",
+    "sijalle": 110,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Mascara",
+    "sijalle": 111,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Teddy & The Tigers",
+    "sijalle": 112,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "teddy ja the new tigers",
+     "fancy dan"
+    ]
+   },
+   {
+    "n": "Ghost Brigade",
+    "sijalle": 113,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Before the Dawn",
+    "sijalle": 185,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Tabula Rasa",
+    "sijalle": 186,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Beherit",
+    "sijalle": 187,
+    "t": [
+     "fi"
+    ],
+    "a": [
+     "lord diabolus"
+    ]
+   },
+   {
+    "n": "Ajattara",
+    "sijalle": 188,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Prestige",
+    "sijalle": 189,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "Altaria",
+    "sijalle": 190,
+    "t": [
+     "fi"
+    ]
+   },
+   {
+    "n": "The Rolling Stones",
+    "sijalle": 9,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "Rollarit",
+     "Stones",
+     "rolling stones",
+     "rollingit",
+     "stonarit"
+    ]
+   },
+   {
+    "n": "Bee Gees",
+    "sijalle": 11,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "AC/DC",
+    "sijalle": 13,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "acca dacca"
+    ]
+   },
+   {
+    "n": "The Corrs",
+    "sijalle": 24,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "corrs"
+    ]
+   },
+   {
+    "n": "Rick Astley",
+    "sijalle": 26,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "richard astley",
+     "astley"
+    ]
+   },
+   {
+    "n": "Alice Cooper",
+    "sijalle": 55,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "cooper"
+    ]
+   },
+   {
+    "n": "Ace of Base",
+    "sijalle": 57,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Scorpions",
+    "sijalle": 59,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Vanilla Ninja",
+    "sijalle": 61,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Harry Styles",
+    "sijalle": 63,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "styles"
+    ]
+   },
+   {
+    "n": "Status Quo",
+    "sijalle": 65,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Black Eyed Peas",
+    "sijalle": 67,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "bep",
+     "black eyed pods"
+    ]
+   },
+   {
+    "n": "Dire Straits",
+    "sijalle": 78,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "Dire Straights"
+    ]
+   },
+   {
+    "n": "Whitesnake",
+    "sijalle": 80,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Selena Gomez",
+    "sijalle": 82,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "gomez",
+     "selena gomes"
+    ]
+   },
+   {
+    "n": "George Michael",
+    "sijalle": 84,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "michael"
+    ]
+   },
+   {
+    "n": "Prince",
+    "sijalle": 86,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "artist formerly known as prince",
+     "love symbol",
+     "tafkap",
+     "prince rogers nelson"
+    ]
+   },
+   {
+    "n": "Nelly Furtado",
+    "sijalle": 88,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "furtado"
+    ]
+   },
+   {
+    "n": "Evanescence",
+    "sijalle": 90,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Paramore",
+    "sijalle": 92,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Eric Clapton",
+    "sijalle": 98,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "slowhand",
+     "clapton"
+    ]
+   },
+   {
+    "n": "The Cardigans",
+    "sijalle": 100,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "cardigans"
+    ]
+   },
+   {
+    "n": "Gorillaz",
+    "sijalle": 102,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Toto",
+    "sijalle": 104,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Journey",
+    "sijalle": 106,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Missy Elliott",
+    "sijalle": 108,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "elliott"
+    ]
+   },
+   {
+    "n": "TLC",
+    "sijalle": 110,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Kim Wilde",
+    "sijalle": 112,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "wilde"
+    ]
+   },
+   {
+    "n": "Leonard Cohen",
+    "sijalle": 114,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "cohen"
+    ]
+   },
+   {
+    "n": "Thin Lizzy",
+    "sijalle": 116,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Robyn",
+    "sijalle": 118,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "robin carlsson"
+    ]
+   },
+   {
+    "n": "Jethro Tull",
+    "sijalle": 120,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "tull"
+    ]
+   },
+   {
+    "n": "Weezer",
+    "sijalle": 122,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Gloria Estefan",
+    "sijalle": 124,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "estefan"
+    ]
+   },
+   {
+    "n": "Bob Dylan",
+    "sijalle": 126,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "dylan",
+     "robert zimmerman"
+    ]
+   },
+   {
+    "n": "Marie Fredriksson",
+    "sijalle": 128,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "fredriksson"
+    ]
+   },
+   {
+    "n": "Leila K",
+    "sijalle": 130,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Scissor Sisters",
+    "sijalle": 132,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "freddy ja friends"
+    ]
+   },
+   {
+    "n": "The Pogues",
+    "sijalle": 142,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "pogues",
+     "pogue mahone"
+    ]
+   },
+   {
+    "n": "Portishead",
+    "sijalle": 144,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "New Order",
+    "sijalle": 146,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The B-52's",
+    "sijalle": 148,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "B52s"
+    ]
+   },
+   {
+    "n": "Frankie Goes to Hollywood",
+    "sijalle": 150,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "fgth"
+    ]
+   },
+   {
+    "n": "Yes",
+    "sijalle": 152,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Bros",
+    "sijalle": 154,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Natalie Imbruglia",
+    "sijalle": 156,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "imbruglia"
+    ]
+   },
+   {
+    "n": "Audioslave",
+    "sijalle": 158,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "N.W.A",
+    "sijalle": 160,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "niggaz wit attitudes"
+    ]
+   },
+   {
+    "n": "EXO",
+    "sijalle": 162,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Salt-N-Pepa",
+    "sijalle": 169,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "salt ja pepa"
+    ]
+   },
+   {
+    "n": "B*Witched",
+    "sijalle": 171,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "bewitched"
+    ]
+   },
+   {
+    "n": "911",
+    "sijalle": 173,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Girls' Generation",
+    "sijalle": 175,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "gg",
+     "so nyeo shi dae",
+     "soshi",
+     "snsd"
+    ]
+   },
+   {
+    "n": "Super Junior",
+    "sijalle": 177,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "sj",
+     "suju"
+    ]
+   },
+   {
+    "n": "Shinee",
+    "sijalle": 179,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Got7",
+    "sijalle": 181,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "A1",
+    "sijalle": 183,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "The Strokes",
+    "sijalle": 185,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "strokes"
+    ]
+   },
+   {
+    "n": "Ugly Kid Joe",
+    "sijalle": 187,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "overdrive",
+     "suburban white alcoholic trash"
+    ]
+   },
+   {
+    "n": "Turbonegro",
+    "sijalle": 189,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "turbojugend",
+     "trbngr",
+     "turboneger"
+    ]
+   },
+   {
+    "n": "Backyard Babies",
+    "sijalle": 191,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Vikingarna",
+    "sijalle": 193,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "vikinger",
+     "vikings"
+    ]
+   },
+   {
+    "n": "John Fogerty",
+    "sijalle": 192,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "fogerty"
+    ]
+   },
+   {
+    "n": "Neil Diamond",
+    "sijalle": 194,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "diamond"
+    ]
+   },
+   {
+    "n": "Patti Smith",
+    "sijalle": 196,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "smith"
+    ]
+   },
+   {
+    "n": "The Shadows",
+    "sijalle": 198,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "shadows"
+    ]
+   },
+   {
+    "n": "The Boomtown Rats",
+    "sijalle": 200,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "boomtown rats"
+    ]
+   },
+   {
+    "n": "Ricchi e Poveri",
+    "sijalle": 202,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "ricchi ja poveri"
+    ]
+   },
+   {
+    "n": "Danity Kane",
+    "sijalle": 204,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "B2K",
+    "sijalle": 206,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Living Colour",
+    "sijalle": 208,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Echo & the Bunnymen",
+    "sijalle": 210,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "bunnymen"
+    ]
+   },
+   {
+    "n": "Jerry Lee Lewis",
+    "sijalle": 212,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "lewis"
+    ]
+   },
+   {
+    "n": "Little Richard",
+    "sijalle": 214,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "richard"
+    ]
+   },
+   {
+    "n": "Marianne Faithfull",
+    "sijalle": 216,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "faithfull"
+    ]
+   },
+   {
+    "n": "Rodriguez",
+    "sijalle": 218,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "Sixto Rodriguez",
+     "Sugar Man"
+    ]
+   },
+   {
+    "n": "Public Image Ltd.",
+    "sijalle": 220,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "public image limited",
+     "pil"
+    ]
+   },
+   {
+    "n": "Carcass",
+    "sijalle": 222,
+    "t": [
+     "ulk"
+    ]
+   },
+   {
+    "n": "Running Wild",
+    "sijalle": 224,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "granite heart",
+     "rockn rolf"
+    ]
+   },
+   {
+    "n": "98 Degrees",
+    "sijalle": 226,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "98",
+     "98deg ja rising"
+    ]
+   },
+   {
+    "n": "M2M",
+    "sijalle": 228,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "marit ja marion"
+    ]
+   },
+   {
+    "n": "The Undertones",
+    "sijalle": 230,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "undertones"
+    ]
+   },
+   {
+    "n": "The Moody Blues",
+    "sijalle": 232,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "moody blues"
+    ]
+   },
+   {
+    "n": "The Cult",
+    "sijalle": 234,
+    "t": [
+     "ulk"
+    ],
+    "a": [
+     "cult"
+    ]
+   }
+  ],
+  "yhtye-suomi": [
+   {
+    "n": "Melrose",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Damn Seagulls",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Entwine",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "To/Die/For",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Lyijykomppania",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Mascara",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Elokuu",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Stone",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Softengine",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Ismo Alanko Säätiö",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "J. Karjalainen Electric Sauna",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Juice Leskinen Grand Slam",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Northern Kings",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Sturm und Drang",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Profane Omen",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Amoral",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kymppilinja",
+    "t": [
+     "lopettanut"
+    ]
+   }
+  ],
+  "yhtye-kaikki": [
+   {
+    "n": "Melrose",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Damn Seagulls",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Entwine",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "To/Die/For",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Lyijykomppania",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Mascara",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Elokuu",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Stone",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Softengine",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Ismo Alanko Säätiö",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "J. Karjalainen Electric Sauna",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Juice Leskinen Grand Slam",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Northern Kings",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Sturm und Drang",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Profane Omen",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Amoral",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kymppilinja",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Bob Marley & The Wailers",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Tom Petty and the Heartbreakers",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Ike & Tina Turner",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kris Kross",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Electric Light Orchestra",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Boney M.",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Ace of Base",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Midnight Oil",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Soft Cell",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Girls Aloud",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Crosby, Stills & Nash",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Crosby, Stills, Nash & Young",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Buddy Holly & the Crickets",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Huey Lewis & The News",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Dr. Hook & The Medicine Show",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Macklemore & Ryan Lewis",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "CNCO",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Morphine",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Ben Folds Five",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Fun",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Bros",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Stone Sour",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Cinderella",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Cramps",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Lipps Inc",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Mud",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Bloodhound Gang",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Zombies",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Osmonds",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Topi Sorsakoski & Agents",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Hepburn",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "M People",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Entombed",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "At the Gates",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "No Use for a Name",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Sugarcubes",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Clannad",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Archies",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Wild Cherry",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Noir Désir",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Rainbow",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Chieftains",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "City Girls",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Labelle",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Bolt Thrower",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Easybeats",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Seekers",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Plastic Ono Band",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Black Midi",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Anathema",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Japan",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Fugazi",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Gasolin’",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Crystal Castles",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Blue System",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Pussycat",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Burzum",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Boyzone",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Refused",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Mew",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kodaline",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Stooges",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Runaways",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Adam & the Ants",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Blues Brothers",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Yellow Magic Orchestra",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Fountains of Wayne",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Soda Stereo",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Trio",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Dead or Alive",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Steppenwolf",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Judds",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Split Enz",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Divinyls",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kriss Kross",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Hear'Say",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Imperiet",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Broder Daniel",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "BZN",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Can",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Neu!",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kaliber",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Them",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Faces",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Crazy Town",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Ich + Ich",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Rosenstolz",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Monrose",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Budgie",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Sam & Dave",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Bread",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Triffids",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "The Go-Betweens",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Planxty",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Die Flippers",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Extremoduro",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Urban Symphony",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Ruffus",
+    "t": [
+     "lopettanut"
+    ]
+   }
+  ]
+ },
+ "pois": {
+  "comeback-artistit": [
+   "Nicki Minaj"
+  ]
+ },
+ "tagi_pois": {
+  "yhtye-suomi": {
+   "Elonkerjuu": [
+    "lopettanut"
+   ],
+   "Sleepy Sleepers": [
+    "lopettanut"
+   ],
+   "Prestige": [
+    "lopettanut"
+   ],
+   "Endstand": [
+    "lopettanut"
+   ],
+   "Tabula Rasa": [
+    "lopettanut"
+   ],
+   "Problems?": [
+    "lopettanut"
+   ]
+  },
+  "yhtye-kaikki": {
+   "Elonkerjuu": [
+    "lopettanut"
+   ],
+   "Sleepy Sleepers": [
+    "lopettanut"
+   ],
+   "Prestige": [
+    "lopettanut"
+   ],
+   "Endstand": [
+    "lopettanut"
+   ],
+   "Tabula Rasa": [
+    "lopettanut"
+   ],
+   "Pussy Riot": [
+    "lopettanut"
+   ],
+   "Tsjuder": [
+    "lopettanut"
+   ],
+   "The Crown": [
+    "lopettanut"
+   ],
+   "Gong": [
+    "lopettanut"
+   ],
+   "The Fuzztones": [
+    "lopettanut"
+   ],
+   "Ruki vverh!": [
+    "lopettanut"
+   ],
+   "The Smile": [
+    "lopettanut"
+   ],
+   "The Ark": [
+    "lopettanut"
+   ]
+  }
+ }
+}

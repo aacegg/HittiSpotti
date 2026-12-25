@@ -27,13 +27,16 @@
   /* Levyhyllyn tasot pisteiden mukaan: mitä harvinaisempi vastaus, sitä
    * syvemmältä hyllystä se löytyy. Värit samat kuin pääpelin tasoilla. */
   const TASOT = [
-    { min: 95, nimi: "Keräilykappale", kuvaus: "Tätä ei keksi juuri kukaan.", t: 5, merkki: "💎" },
-    { min: 75, nimi: "Levyhyllyn pohjalta", kuvaus: "Harvinainen löytö.", t: 4, merkki: "🟥" },
-    { min: 50, nimi: "B-puoli", kuvaus: "Harvempi muistaa tämän.", t: 3, merkki: "🟧" },
+    { min: 100, nimi: "Keräilykappale", kuvaus: "Tätä ei keksi juuri kukaan.", t: 5, merkki: "💎" },
+    { min: 65, nimi: "Levyhyllyn pohjalta", kuvaus: "Harvinainen löytö.", t: 4, merkki: "🟥" },
+    { min: 45, nimi: "B-puoli", kuvaus: "Harvempi muistaa tämän.", t: 3, merkki: "🟧" },
     { min: 25, nimi: "Soittolistalla", kuvaus: "Tuttu monelle, mutta ei kaikille.", t: 2, merkki: "🟨" },
     { min: 10, nimi: "Radiohitti", kuvaus: "Tämän keksivät kaikki.", t: 1, merkki: "🟩" },
   ];
   const taso = (pisteet) => TASOT.find((x) => pisteet >= x.min) || null;
+  /* Tason ylin pistemäärä. Keräilykappale on aina 100 p, ja sen ja seuraavan
+   * välissä on tyhjää (palvelin/harvinainen.js, ASTEIKKO). */
+  const ylin = (i) => (i === 0 ? 100 : i === 1 ? 80 : TASOT[i - 1].min - 1);
 
   const $ = (id) => document.getElementById(id);
   const TUOTANTO = /(^|\.)hittispotti\.fi$/.test(location.hostname);
@@ -776,10 +779,10 @@
     const vk = ["Sunnuntai", "Maanantai", "Tiistai", "Keskiviikko", "Torstai", "Perjantai", "Lauantai"][new Date(v, kk - 1, pp).getDay()];
     $("h-alku-paiva").textContent = `${vk} ${pp}.${kk}.`;
     $("h-alku-hylly").innerHTML = TASOT.slice().reverse().map((x, i) => {
-      const yla = i < TASOT.length - 1 ? TASOT[TASOT.length - 2 - i].min - 1 : 100;
+      const yla = ylin(TASOT.length - 1 - i);
       const selat = [22, 26, 19, 24, 21, 25, 18, 23].map((h, j) =>
         `<i style="height:${h}px;opacity:${1 - (j % 3) * 0.18}"></i>`).join("");
-      return `<li class="h-t${x.t}"><span class="h-alku-selat" aria-hidden="true">${selat}</span><b>${x.nimi}</b><span>${x.min}–${yla} p</span></li>`;
+      return `<li class="h-t${x.t}"><span class="h-alku-selat" aria-hidden="true">${selat}</span><b>${x.nimi}</b><span>${x.min === yla ? yla : `${x.min}–${yla}`} p</span></li>`;
     }).join("");
     $("h-alku-putki").textContent = tila.testiPaiva ? "" : putkiTeksti(levytilastot(store.get("historia", {}), tila.pvm).putki);
     const n = tila.peli.vastaukset.length;
@@ -934,7 +937,7 @@
         ${hylatytHtml(i)}
       </li>`;
     }).join("");
-    $("h-tasot").innerHTML = TASOT.map((x, i) => `<li class="h-t${x.t}"><b>${x.nimi}</b> <span>${x.min}${i ? `–${TASOT[i - 1].min - 1}` : "–100"} p.</span> ${x.kuvaus}</li>`).join("");
+    $("h-tasot").innerHTML = TASOT.map((x, i) => `<li class="h-t${x.t}"><b>${x.nimi}</b> <span>${x.min}${i ? `–${ylin(i)}` : ""} p.</span> ${x.kuvaus}</li>`).join("");
     $("h-vertailu").textContent = "";
     $("h-kayra").innerHTML = "";
     $("h-kayra").style.display = tila.vapaa ? "none" : "";

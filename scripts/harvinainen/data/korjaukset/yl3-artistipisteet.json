@@ -1,0 +1,2190 @@
+{
+ "lisaa": {
+  "maat-artistit": [
+   {
+    "n": "Neumann",
+    "t": [
+     "mies"
+    ]
+   }
+  ],
+  "ihmiset-yhtyelaiset": [
+   {
+    "n": "Neumann",
+    "t": [
+     "elossa"
+    ]
+   }
+  ],
+  "suomi-artistit": [
+   {
+    "n": "Neumann",
+    "t": [
+     "k-pori",
+     "r-satakunta",
+     "syn-1950"
+    ]
+   },
+   {
+    "n": "Von Hertzen Brothers",
+    "t": [
+     "k-helsinki"
+    ]
+   },
+   {
+    "n": "Radion sinfoniaorkesteri",
+    "t": [
+     "k-helsinki"
+    ]
+   },
+   {
+    "n": "Rättö ja Lehtisalo",
+    "t": [
+     "duo"
+    ]
+   }
+  ],
+  "tapahtumat-emma-artistit": [
+   {
+    "n": "Vicky Rosti",
+    "t": [
+     "e-1990",
+     "e-2000"
+    ]
+   }
+  ],
+  "tyylit-artistit-hiphop": [
+   {
+    "n": "P. Diddy",
+    "t": [
+     "Q30",
+     "r-laulaja"
+    ]
+   },
+   {
+    "n": "Adi L Hasla",
+    "t": [
+     "nainen"
+    ]
+   }
+  ],
+  "yhtye-kaikki": [
+   {
+    "n": "Rättö ja Lehtisalo",
+    "t": [
+     "duo"
+    ]
+   },
+   {
+    "n": "The Alan Parsons Project",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Don Johnson Big Band",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Alvin and the Chipmunks",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Elonkerjuu",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Naughty by Nature",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "Above & Beyond",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "Human League",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "30 Seconds to Mars",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "CocoRosie",
+    "t": [
+     "duo"
+    ]
+   },
+   {
+    "n": "Meat Puppets",
+    "t": [
+     "sisarukset"
+    ]
+   }
+  ],
+  "yhtye-suomi": [
+   {
+    "n": "Rättö ja Lehtisalo",
+    "t": [
+     "duo"
+    ]
+   }
+  ],
+  "yhtye-jasenet": [
+   {
+    "n": "Nena",
+    "sijalle": 900,
+    "t": [
+     "laulaja",
+     "nainen",
+     "ulk-y"
+    ]
+   },
+   {
+    "n": "Gloria Estefan",
+    "sijalle": 900,
+    "t": [
+     "laulaja",
+     "nainen",
+     "ulk-y"
+    ]
+   },
+   {
+    "n": "Patti Smith",
+    "sijalle": 900,
+    "t": [
+     "laulaja",
+     "nainen",
+     "ulk-y",
+     "kitara"
+    ]
+   },
+   {
+    "n": "Susan Aho",
+    "t": [
+     "laulaja",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Anki Lindqvist",
+    "t": [
+     "laulaja"
+    ]
+   },
+   {
+    "n": "Devin Townsend",
+    "t": [
+     "hevi"
+    ]
+   },
+   {
+    "n": "Glenn Danzig",
+    "t": [
+     "hevi"
+    ]
+   },
+   {
+    "n": "Dan Swanö",
+    "t": [
+     "hevi"
+    ]
+   },
+   {
+    "n": "Tommy Karevik",
+    "t": [
+     "hevi"
+    ]
+   }
+  ],
+  "tyylit-artistit-iskelma": [
+   {
+    "n": "Merja Raski",
+    "sijalle": 110,
+    "t": [
+     "Q33",
+     "henkilo",
+     "nainen",
+     "r-laulaja"
+    ]
+   },
+   {
+    "n": "Marja Tyrni",
+    "sijalle": 110,
+    "t": [
+     "Q33",
+     "henkilo",
+     "nainen",
+     "r-laulaja"
+    ]
+   },
+   {
+    "n": "Hanna-Riikka Siitonen",
+    "sijalle": 110,
+    "t": [
+     "Q33",
+     "henkilo",
+     "nainen",
+     "r-laulaja"
+    ]
+   },
+   {
+    "n": "Jaana Kantola",
+    "sijalle": 110,
+    "t": [
+     "Q33",
+     "henkilo",
+     "nainen",
+     "r-laulaja"
+    ]
+   },
+   {
+    "n": "Teemu Harjukari",
+    "sijalle": 110,
+    "t": [
+     "Q33",
+     "henkilo",
+     "mies",
+     "r-laulaja"
+    ]
+   }
+  ],
+  "suomart-tanssi": [
+   {
+    "n": "Merja Raski",
+    "sijalle": 90
+   },
+   {
+    "n": "Teemu Harjukari",
+    "sijalle": 90
+   },
+   {
+    "n": "Marja Tyrni",
+    "sijalle": 90
+   }
+  ],
+  "tyylit-artistit-jazz": [
+   {
+    "n": "Heikki Laurila",
+    "sijalle": 250,
+    "t": [
+     "Q33",
+     "henkilo",
+     "mies",
+     "r-kitaristi"
+    ]
+   },
+   {
+    "n": "Esa Helasvuo",
+    "sijalle": 400,
+    "t": [
+     "Q33",
+     "henkilo",
+     "mies",
+     "r-pianisti"
+    ]
+   }
+  ],
+  "tyylit-artistit-soul": [
+   {
+    "n": "Donald Glover",
+    "a": [
+     "Childish Gambino"
+    ]
+   },
+   {
+    "n": "Tory Lanez",
+    "sijalle": 300,
+    "t": [
+     "Q16",
+     "g-rnb",
+     "henkilo",
+     "mies"
+    ]
+   },
+   {
+    "n": "Lucky Daye",
+    "sijalle": 500,
+    "t": [
+     "Q30",
+     "g-rnb",
+     "henkilo",
+     "mies"
+    ]
+   }
+  ],
+  "tyylit-artistit-elektroninen": [
+   {
+    "n": "Cash Cash",
+    "t": [
+     "g-edm"
+    ]
+   }
+  ],
+  "tyylit-artistit-hardrock": [
+   {
+    "n": "Jet",
+    "sijalle": 120,
+    "t": [
+     "Q408",
+     "yhtye"
+    ]
+   }
+  ],
+  "tyylit-artistit-reggae": [
+   {
+    "n": "Mungo's Hi Fi",
+    "sijalle": 200,
+    "t": [
+     "Q145",
+     "yhtye"
+    ]
+   }
+  ],
+  "tyylit-artistit-lauluntekija": [
+   {
+    "n": "Jaakko Löytty",
+    "sijalle": 400,
+    "t": [
+     "Q33",
+     "henkilo"
+    ]
+   },
+   {
+    "n": "Tuomo Prättälä",
+    "sijalle": 700,
+    "t": [
+     "Q33",
+     "henkilo"
+    ],
+    "a": [
+     "Tuomo"
+    ]
+   }
+  ],
+  "tyylit-artistit-dj": [
+   {
+    "n": "Above & Beyond",
+    "sijalle": 170
+   },
+   {
+    "n": "Dash Berlin",
+    "sijalle": 170
+   },
+   {
+    "n": "Knife Party",
+    "sijalle": 170
+   },
+   {
+    "n": "Yellow Claw",
+    "sijalle": 170
+   },
+   {
+    "n": "Dallas Superstars",
+    "sijalle": 170
+   },
+   {
+    "n": "Heikki Liimatainen",
+    "sijalle": 170
+   }
+  ],
+  "tyylit-artistit-eurodance": [
+   {
+    "n": "Haiducii",
+    "sijalle": 95
+   },
+   {
+    "n": "CB Milton",
+    "sijalle": 95
+   }
+  ],
+  "tyylit-artistit-poikabandit": [
+   {
+    "n": "D-Side",
+    "sijalle": 120
+   },
+   {
+    "n": "B5",
+    "sijalle": 120
+   },
+   {
+    "n": "Dream Street",
+    "sijalle": 120
+   },
+   {
+    "n": "In Real Life",
+    "sijalle": 120
+   },
+   {
+    "n": "2gether",
+    "sijalle": 120
+   }
+  ],
+  "tyylit-artistit-disko": [
+   {
+    "n": "Luisa Fernandez",
+    "sijalle": 130
+   }
+  ],
+  "tyylit-artistit-rockandroll": [
+   {
+    "n": "Lloyd Price",
+    "sijalle": 90
+   },
+   {
+    "n": "Big Mama Thornton",
+    "sijalle": 90
+   },
+   {
+    "n": "Dave Edmunds",
+    "sijalle": 90
+   },
+   {
+    "n": "Jerry Williams",
+    "sijalle": 90
+   },
+   {
+    "n": "Janis Martin",
+    "sijalle": 170
+   },
+   {
+    "n": "Sleepy LaBeef",
+    "sijalle": 170
+   }
+  ],
+  "tyylit-artistit-oopperalaulaja": [
+   {
+    "n": "Jorma Silvasti",
+    "sijalle": 60
+   },
+   {
+    "n": "Mauno Kuusisto",
+    "sijalle": 60
+   },
+   {
+    "n": "Aki Alamikkotervo",
+    "sijalle": 250
+   },
+   {
+    "n": "Sami Luttinen",
+    "sijalle": 250
+   }
+  ],
+  "uudet-lyhenne": [
+   {
+    "n": "NIN",
+    "sijalle": 60,
+    "a": [
+     "nine inch nails"
+    ]
+   },
+   {
+    "n": "BTO",
+    "sijalle": 160
+   }
+  ],
+  "ihmiset-nayttelijat": [
+   {
+    "n": "Jarkko Tamminen",
+    "sijalle": 900,
+    "t": [
+     "elossa",
+     "laulaja",
+     "mies",
+     "nayttelija",
+     "suomi"
+    ]
+   },
+   {
+    "n": "Laila Kinnunen",
+    "sijalle": 700,
+    "t": [
+     "laulaja",
+     "nainen",
+     "nayttelija",
+     "suomi"
+    ]
+   },
+   {
+    "n": "Johanna Försti",
+    "sijalle": 1200,
+    "t": [
+     "elossa",
+     "laulaja",
+     "nainen",
+     "nayttelija",
+     "suomi"
+    ]
+   }
+  ],
+  "s8-artisti-aika": [
+   {
+    "n": "The Four Seasons",
+    "sijalle": 40,
+    "a": [
+     "4 seasons",
+     "frankie valli and the four seasons"
+    ]
+   },
+   {
+    "n": "Tomorrow X Together",
+    "sijalle": 50,
+    "a": [
+     "txt"
+    ]
+   },
+   {
+    "n": "Summer Walker",
+    "sijalle": 60
+   },
+   {
+    "n": "Before the Dawn",
+    "sijalle": 40
+   },
+   {
+    "n": "Wintersun",
+    "sijalle": 35
+   },
+   {
+    "n": "Raskasta joulua",
+    "sijalle": 14
+   },
+   {
+    "n": "Suomen Talvisota 1939–1940",
+    "sijalle": 50,
+    "a": [
+     "suomen talvisota"
+    ]
+   },
+   {
+    "n": "Sunrise Avenue",
+    "sijalle": 8
+   },
+   {
+    "n": "Day6",
+    "sijalle": 80
+   },
+   {
+    "n": "The Sundays",
+    "sijalle": 100
+   },
+   {
+    "n": "Mad Season",
+    "sijalle": 90
+   },
+   {
+    "n": "April Wine",
+    "sijalle": 90
+   },
+   {
+    "n": "Future",
+    "sijalle": 45
+   }
+  ],
+  "s8-artisti-kuninkaallinen": [
+   {
+    "n": "Princess Nokia",
+    "sijalle": 70
+   },
+   {
+    "n": "Kingdom Come",
+    "sijalle": 70
+   },
+   {
+    "n": "The Kingsmen",
+    "sijalle": 75
+   },
+   {
+    "n": "Queen Naija",
+    "sijalle": 90
+   },
+   {
+    "n": "Lady Leshurr",
+    "sijalle": 110
+   },
+   {
+    "n": "Prince Paul",
+    "sijalle": 110
+   }
+  ],
+  "s8-artisti-kirjain": [
+   {
+    "n": "M People",
+    "sijalle": 120
+   }
+  ],
+  "suomart-pohjanmaa": [
+   {
+    "n": "Konsta Jylhä",
+    "sijalle": 40
+   },
+   {
+    "n": "Kaustisen Purppuripelimannit",
+    "sijalle": 40
+   },
+   {
+    "n": "Frigg",
+    "sijalle": 40
+   }
+  ],
+  "suomart-huumori": [
+   {
+    "n": "Pasa ja Atte",
+    "sijalle": 30
+   },
+   {
+    "n": "Kivesveto Go Go",
+    "sijalle": 45
+   },
+   {
+    "n": "Martti Vainaa & Sallitut aineet",
+    "sijalle": 45
+   },
+   {
+    "n": "Heavy Metal Perse",
+    "sijalle": 55
+   }
+  ],
+  "suomart-1960": [
+   {
+    "n": "Arto Sotavalta",
+    "sijalle": 60
+   },
+   {
+    "n": "Rauno Lehtinen",
+    "sijalle": 45
+   },
+   {
+    "n": "Mauno Kuusisto",
+    "sijalle": 50
+   },
+   {
+    "n": "Veikko Tuomi",
+    "sijalle": 55
+   },
+   {
+    "n": "Finn Trio",
+    "sijalle": 60
+   }
+  ],
+  "suomart-1970": [
+   {
+    "n": "Arto Sotavalta",
+    "sijalle": 80
+   }
+  ],
+  "suomart-1980": [
+   {
+    "n": "Armi ja Danny",
+    "sijalle": 40
+   }
+  ],
+  "suomart-englanniksi": [
+   {
+    "n": "Killer",
+    "sijalle": 60
+   },
+   {
+    "n": "Jean S.",
+    "sijalle": 60
+   },
+   {
+    "n": "Ben Granfelt",
+    "sijalle": 90
+   }
+  ],
+  "suomart-taiteilijanimi": [
+   {
+    "n": "Lord Est",
+    "sijalle": 60
+   }
+  ],
+  "suomart-sanoittaja": [
+   {
+    "n": "Pertti Reponen",
+    "sijalle": 80
+   },
+   {
+    "n": "Helena Eeva",
+    "sijalle": 90
+   },
+   {
+    "n": "Aulikki Oksanen",
+    "sijalle": 90
+   },
+   {
+    "n": "Marja-Leena Mikkola",
+    "sijalle": 90
+   },
+   {
+    "n": "Pekka Ruuska",
+    "sijalle": 40
+   },
+   {
+    "n": "Kari Peitsamo",
+    "sijalle": 45
+   }
+  ],
+  "suomart-metallilaulaja": [
+   {
+    "n": "Rainer Nygård",
+    "sijalle": 35
+   }
+  ],
+  "artnimi-artistit": [
+   {
+    "n": "Jean S.",
+    "sijalle": 900,
+    "t": [
+     "suomi",
+     "yhtye"
+    ],
+    "a": [
+     "jeans"
+    ]
+   },
+   {
+    "n": "Jussi & The Boys",
+    "sijalle": 1500,
+    "t": [
+     "suomi",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Will.i.am",
+    "sijalle": 900,
+    "t": [
+     "mies"
+    ]
+   },
+   {
+    "n": "Hank Solo",
+    "sijalle": 2000,
+    "t": [
+     "mies",
+     "suomi"
+    ],
+    "a": [
+     "Henri Salonen"
+    ]
+   },
+   {
+    "n": "Frida",
+    "sijalle": 900,
+    "t": [
+     "nainen",
+     "n-yksinimi"
+    ]
+   }
+  ]
+ },
+ "alias": {
+  "suomalaiset": {
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Mr. Lordi": [
+    "mister lordi"
+   ],
+   "Stam1na": [
+    "stamina"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ],
+   "Children of Bodom": [
+    "bodom"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "Neumann": [
+    "Pertti Neumann"
+   ],
+   "Jean Sibelius": [
+    "Sibelius"
+   ]
+  },
+  "vainelamaa": {
+   "Mr. Lordi": [
+    "mister lordi"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ]
+  },
+  "ulkomaiset": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "Earth, Wind & Fire": [
+    "earth wind fire"
+   ],
+   "System of a Down": [
+    "system of down"
+   ],
+   "Maroon 5": [
+    "maroon five"
+   ],
+   "The Notorious B.I.G.": [
+    "biggie smalls"
+   ],
+   "Justin Timberlake": [
+    "timberlake"
+   ],
+   "Megadeth": [
+    "mega death"
+   ],
+   "Status Quo": [
+    "statuskuo"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Smokie": [
+    "smoky"
+   ],
+   "Roxette": [
+    "roxet"
+   ],
+   "Spice Girls": [
+    "spaisgirls"
+   ],
+   "Dr. Alban": [
+    "tohtori alban"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "Deep Purple": [
+    "purple"
+   ],
+   "50 Cent": [
+    "fifty cent"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ],
+   "Pink": [
+    "P!nk"
+   ],
+   "Lena Meyer-Landrut": [
+    "Lena"
+   ],
+   "Zayn Malik": [
+    "Zayn"
+   ],
+   "Melanie Brown": [
+    "Mel B"
+   ],
+   "Netta": [
+    "Netta Barzilai"
+   ],
+   "Albano Carrisi": [
+    "Al Bano"
+   ]
+  },
+  "artnimi-artistit": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Earth, Wind & Fire": [
+    "earth wind fire"
+   ],
+   "System of a Down": [
+    "system of down"
+   ],
+   "The Notorious B.I.G.": [
+    "biggie smalls"
+   ],
+   "Justin Timberlake": [
+    "timberlake"
+   ],
+   "Megadeth": [
+    "mega death"
+   ],
+   "Status Quo": [
+    "statuskuo"
+   ],
+   "Mr. Lordi": [
+    "mister lordi"
+   ],
+   "Stam1na": [
+    "stamina"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Smokie": [
+    "smoky"
+   ],
+   "Roxette": [
+    "roxet"
+   ],
+   "Spice Girls": [
+    "spaisgirls"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ],
+   "Children of Bodom": [
+    "bodom"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "Deep Purple": [
+    "purple"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "50 Cent": [
+    "Fifty Cent"
+   ],
+   "Neumann": [
+    "Pertti Neumann"
+   ]
+  },
+  "ihmiset-kuolleet": {
+   "The Notorious B.I.G.": [
+    "biggie smalls"
+   ],
+   "Juha Vainio": [
+    "Junnu Vainio"
+   ]
+  },
+  "ihmiset-nayttelijat": {
+   "50 Cent": [
+    "fifty cent"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ]
+  },
+  "ihmiset-yhtyelaiset": {
+   "The Notorious B.I.G.": [
+    "biggie smalls"
+   ],
+   "Mr. Lordi": [
+    "mister lordi"
+   ],
+   "50 Cent": [
+    "fifty cent"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "Neumann": [
+    "Pertti Neumann"
+   ]
+  },
+  "maat-artistit": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Earth, Wind & Fire": [
+    "earth wind fire"
+   ],
+   "System of a Down": [
+    "system of down"
+   ],
+   "The Notorious B.I.G.": [
+    "biggie smalls"
+   ],
+   "Megadeth": [
+    "mega death"
+   ],
+   "Status Quo": [
+    "statuskuo"
+   ],
+   "Mr. Lordi": [
+    "mister lordi"
+   ],
+   "Stam1na": [
+    "stamina"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Smokie": [
+    "smoky"
+   ],
+   "Roxette": [
+    "roxet"
+   ],
+   "Spice Girls": [
+    "spaisgirls"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ],
+   "Children of Bodom": [
+    "bodom"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "Deep Purple": [
+    "purple"
+   ],
+   "50 Cent": [
+    "fifty cent"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "Juha Vainio": [
+    "Junnu Vainio"
+   ],
+   "Neumann": [
+    "Pertti Neumann"
+   ]
+  },
+  "r8-artisti-aeoe": {
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ]
+  },
+  "r8-yhtye-kaksi-sanaa": {
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ]
+  },
+  "r8-yhtye-kolme-sanaa": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Earth, Wind & Fire": [
+    "earth wind fire"
+   ],
+   "System of a Down": [
+    "system of down"
+   ],
+   "Children of Bodom": [
+    "bodom"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "Twenty One Pilots": [
+    "21 pilots"
+   ]
+  },
+  "r8-artisti-ja": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Earth, Wind & Fire": [
+    "earth wind fire"
+   ]
+  },
+  "r8-artisti-boy-girl": {
+   "Spice Girls": [
+    "spaisgirls"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ]
+  },
+  "suomart-pohjanmaa": {
+   "Kolmas Nainen": [
+    "3 nainen"
+   ]
+  },
+  "suomart-pop": {
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "Neumann": [
+    "Pertti Neumann"
+   ]
+  },
+  "suomart-rockyhtye": {
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Stam1na": [
+    "stamina"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Problems?": [
+    "tumppi varonen ja problems"
+   ]
+  },
+  "suomart-lasten": {
+   "Ti-Ti Nalle": [
+    "titi",
+    "titi nalle"
+   ]
+  },
+  "suomart-1970": {
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Problems?": [
+    "tumppi varonen ja problems"
+   ]
+  },
+  "suomart-1980": {
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ]
+  },
+  "suomart-1990": {
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Stam1na": [
+    "stamina"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ]
+  },
+  "suomart-2000": {
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Stam1na": [
+    "stamina"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ]
+  },
+  "suomart-2010": {
+   "Stam1na": [
+    "stamina"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "Remu Aaltonen": [
+    "Remu"
+   ]
+  },
+  "suomart-2020": {
+   "Stam1na": [
+    "stamina"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "Remu Aaltonen": [
+    "Remu"
+   ],
+   "Maarit Hurmerinta": [
+    "Maarit"
+   ]
+  },
+  "suomart-englanniksi": {
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ]
+  },
+  "suomart-taiteilijanimi": {
+   "Mr. Lordi": [
+    "mister lordi"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ]
+  },
+  "suomart-sanoittaja": {
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ]
+  },
+  "suomart-metallilaulaja": {
+   "Mr. Lordi": [
+    "mister lordi"
+   ]
+  },
+  "suomi-artistit": {
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Mr. Lordi": [
+    "mister lordi"
+   ],
+   "Stam1na": [
+    "stamina"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ],
+   "Children of Bodom": [
+    "bodom"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "Neumann": [
+    "Pertti Neumann"
+   ]
+  },
+  "suomi-ykkossinglet": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "Maroon 5": [
+    "maroon five"
+   ],
+   "Stam1na": [
+    "stamina"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Roxette": [
+    "roxet"
+   ],
+   "Spice Girls": [
+    "spaisgirls"
+   ],
+   "Dr. Alban": [
+    "tohtori alban"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ],
+   "Children of Bodom": [
+    "bodom"
+   ],
+   "Pink": [
+    "p!nk"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ]
+  },
+  "tapahtumat-emma-artistit": {
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "Vicky Rosti": [
+    "Virve Rosti"
+   ]
+  },
+  "tapahtumat-grammy-artistit": {
+   "Earth, Wind & Fire": [
+    "earth wind fire"
+   ],
+   "System of a Down": [
+    "system of down"
+   ],
+   "Megadeth": [
+    "mega death"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "50 Cent": [
+    "fifty cent"
+   ],
+   "Twenty One Pilots": [
+    "21 pilots"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ]
+  },
+  "tyylit-artistit-metalli": {
+   "System of a Down": [
+    "system of down"
+   ],
+   "Megadeth": [
+    "mega death"
+   ],
+   "Stam1na": [
+    "stamina"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Children of Bodom": [
+    "bodom"
+   ],
+   "Deep Purple": [
+    "purple"
+   ]
+  },
+  "tyylit-artistit-hiphop": {
+   "The Notorious B.I.G.": [
+    "biggie smalls"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ],
+   "50 Cent": [
+    "fifty cent"
+   ],
+   "Twenty One Pilots": [
+    "21 pilots"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ],
+   "P. Diddy": [
+    "Sean Combs"
+   ]
+  },
+  "tyylit-artistit-punk": {
+   "Sielun Veljet": [
+    "sieluveljet"
+   ]
+  },
+  "tyylit-artistit-country": {
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ]
+  },
+  "tyylit-artistit-reggae": {
+   "Twenty One Pilots": [
+    "21 pilots"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "SOJA": [
+    "soldiers of jah army"
+   ]
+  },
+  "tyylit-artistit-soul": {
+   "Earth, Wind & Fire": [
+    "earth wind fire"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Pink": [
+    "p!nk"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ]
+  },
+  "tyylit-artistit-disko": {
+   "Earth, Wind & Fire": [
+    "earth wind fire"
+   ]
+  },
+  "tyylit-artistit-elektroninen": {
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Twenty One Pilots": [
+    "21 pilots"
+   ]
+  },
+  "tyylit-artistit-hardrock": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "System of a Down": [
+    "system of down"
+   ],
+   "Status Quo": [
+    "statuskuo"
+   ],
+   "Mr. Lordi": [
+    "mister lordi"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "Deep Purple": [
+    "purple"
+   ]
+  },
+  "tyylit-artistit-rockandroll": {
+   "Status Quo": [
+    "statuskuo"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ]
+  },
+  "tyylit-artistit-tyttobandit": {
+   "Spice Girls": [
+    "spaisgirls"
+   ]
+  },
+  "tyylit-artistit-lauluntekija": {
+   "Mr. Lordi": [
+    "mister lordi"
+   ],
+   "Pink": [
+    "p!nk"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ]
+  },
+  "ulkom-superbowl": {
+   "Maroon 5": [
+    "maroon five"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "50 Cent": [
+    "fifty cent"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ]
+  },
+  "ulkom-rockhall": {
+   "Earth, Wind & Fire": [
+    "earth wind fire"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "Deep Purple": [
+    "purple"
+   ]
+  },
+  "ulkom-kuolleet-mieslaulajat": {
+   "The Notorious B.I.G.": [
+    "biggie smalls"
+   ]
+  },
+  "uudet-art-1980": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "Earth, Wind & Fire": [
+    "earth wind fire"
+   ],
+   "Megadeth": [
+    "mega death"
+   ],
+   "Status Quo": [
+    "statuskuo"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Smokie": [
+    "smoky"
+   ],
+   "Roxette": [
+    "roxet"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "Deep Purple": [
+    "purple"
+   ]
+  },
+  "uudet-art-1990": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "System of a Down": [
+    "system of down"
+   ],
+   "The Notorious B.I.G.": [
+    "biggie smalls"
+   ],
+   "Megadeth": [
+    "mega death"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Roxette": [
+    "roxet"
+   ],
+   "Spice Girls": [
+    "spaisgirls"
+   ],
+   "Dr. Alban": [
+    "tohtori alban"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "Deep Purple": [
+    "purple"
+   ],
+   "50 Cent": [
+    "fifty cent"
+   ],
+   "Tupac Shakur": [
+    "tupac"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ],
+   "Puff Daddy": [
+    "Sean Combs"
+   ]
+  },
+  "uudet-art-2000": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "System of a Down": [
+    "system of down"
+   ],
+   "Megadeth": [
+    "mega death"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Roxette": [
+    "roxet"
+   ],
+   "Spice Girls": [
+    "spaisgirls"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "Deep Purple": [
+    "purple"
+   ],
+   "50 Cent": [
+    "fifty cent"
+   ],
+   "Pink": [
+    "p!nk"
+   ],
+   "Twenty One Pilots": [
+    "21 pilots"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ],
+   "30 Seconds to Mars": [
+    "Thirty Seconds to Mars"
+   ]
+  },
+  "uudet-art-2010": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "Megadeth": [
+    "mega death"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Roxette": [
+    "roxet"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "Deep Purple": [
+    "purple"
+   ],
+   "50 Cent": [
+    "fifty cent"
+   ],
+   "Pink": [
+    "p!nk"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ]
+  },
+  "uudet-lyhenne": {
+   "U2": [
+    "u 2",
+    "u two"
+   ]
+  },
+  "s8-artisti-loppuu-a": {
+   "Stam1na": [
+    "stamina"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ]
+  },
+  "s8-artisti-loppuu-i": {
+   "Mr. Lordi": [
+    "mister lordi"
+   ]
+  },
+  "s8-artisti-loppuu-n": {
+   "System of a Down": [
+    "system of down"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neumann": [
+    "Pertti Neumann"
+   ]
+  },
+  "s8-artisti-loppuu-o": {
+   "Status Quo": [
+    "statuskuo"
+   ]
+  },
+  "s8-artisti-tupla": {
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ],
+   "Ti-Ti Nalle": [
+    "titi"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "Neumann": [
+    "Pertti Neumann"
+   ]
+  },
+  "s8-artisti-kirjain": {
+   "The Notorious B.I.G.": [
+    "biggie smalls"
+   ],
+   "Pikku G": [
+    "pikku gee"
+   ]
+  },
+  "yhtye-jasenet": {
+   "The Notorious B.I.G.": [
+    "biggie smalls"
+   ],
+   "Mr. Lordi": [
+    "mister lordi"
+   ],
+   "50 Cent": [
+    "fifty cent"
+   ],
+   "Beyoncé": [
+    "beyonse"
+   ],
+   "Jukka Poika": [
+    "jukka poika ja sound explosion band"
+   ],
+   "Paula Vesala": [
+    "Vesala"
+   ],
+   "Zayn Malik": [
+    "ZAYN"
+   ],
+   "Lisa Manobal": [
+    "Lisa"
+   ],
+   "Melanie Brown": [
+    "Mel B"
+   ],
+   "Neumann": [
+    "Pertti Neumann"
+   ]
+  },
+  "yhtye-suomi": {
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Stam1na": [
+    "stamina"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Children of Bodom": [
+    "bodom"
+   ]
+  },
+  "yhtye-kaikki": {
+   "Guns N’ Roses": [
+    "gunsnroses",
+    "gunsit"
+   ],
+   "Leevi and the Leavings": [
+    "leevarit"
+   ],
+   "Earth, Wind & Fire": [
+    "earth wind fire"
+   ],
+   "System of a Down": [
+    "system of down"
+   ],
+   "Megadeth": [
+    "mega death"
+   ],
+   "Status Quo": [
+    "statuskuo"
+   ],
+   "Stam1na": [
+    "stamina"
+   ],
+   "U2": [
+    "u 2",
+    "u two"
+   ],
+   "Turmion Kätilöt": [
+    "kätilöt"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Smokie": [
+    "smoky"
+   ],
+   "Roxette": [
+    "roxet"
+   ],
+   "Spice Girls": [
+    "spaisgirls"
+   ],
+   "Hurriganes": [
+    "hurrikaanit"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Children of Bodom": [
+    "bodom"
+   ],
+   "Red Hot Chili Peppers": [
+    "peppers"
+   ],
+   "Deep Purple": [
+    "purple"
+   ],
+   "Twenty One Pilots": [
+    "21 pilots"
+   ]
+  },
+  "comeback-artistit": {
+   "System of a Down": [
+    "system of down"
+   ],
+   "Justin Timberlake": [
+    "timberlake"
+   ],
+   "Sielun Veljet": [
+    "sieluveljet"
+   ],
+   "Roxette": [
+    "roxet"
+   ],
+   "Spice Girls": [
+    "spaisgirls"
+   ],
+   "Kolmas Nainen": [
+    "3 nainen"
+   ],
+   "Neljä Ruusua": [
+    "4 ruusua"
+   ],
+   "Deep Purple": [
+    "purple"
+   ]
+  },
+  "suomart-1960": {
+   "Remu Aaltonen": [
+    "Remu"
+   ]
+  },
+  "s8-artisti-aika": {
+   "30 Seconds to Mars": [
+    "Thirty Seconds to Mars"
+   ]
+  },
+  "tyylit-artistit-iskelma": {
+   "Johnny Liebkind": [
+    "Johnny"
+   ]
+  }
+ },
+ "pois": {
+  "ulkomaiset": [
+   "P!nk",
+   "Lena",
+   "Zayn",
+   "Mel B",
+   "Netta Barzilai",
+   "Al Bano"
+  ],
+  "suomalaiset": [
+   "Pertti Neumann",
+   "Sibelius"
+  ],
+  "artnimi-artistit": [
+   "Fifty Cent",
+   "Pertti Neumann",
+   "Jeans",
+   "Henri Salonen"
+  ],
+  "ihmiset-kuolleet": [
+   "Junnu Vainio"
+  ],
+  "maat-artistit": [
+   "Junnu Vainio",
+   "Pertti Neumann"
+  ],
+  "yhtye-jasenet": [
+   "Vesala",
+   "ZAYN",
+   "Lisa",
+   "Mel B",
+   "Pertti Neumann"
+  ],
+  "ihmiset-yhtyelaiset": [
+   "Pertti Neumann"
+  ],
+  "suomart-pop": [
+   "Pertti Neumann"
+  ],
+  "suomi-artistit": [
+   "Pertti Neumann"
+  ],
+  "s8-artisti-loppuu-n": [
+   "Pertti Neumann"
+  ],
+  "s8-artisti-tupla": [
+   "Pertti Neumann"
+  ],
+  "suomart-1960": [
+   "Remu"
+  ],
+  "suomart-2010": [
+   "Remu"
+  ],
+  "suomart-2020": [
+   "Remu",
+   "Maarit"
+  ],
+  "tapahtumat-emma-artistit": [
+   "Virve Rosti"
+  ],
+  "uudet-art-2000": [
+   "Thirty Seconds to Mars"
+  ],
+  "s8-artisti-aika": [
+   "Thirty Seconds to Mars"
+  ],
+  "tyylit-artistit-iskelma": [
+   "Johnny"
+  ],
+  "tyylit-artistit-hiphop": [
+   "Sean Combs"
+  ],
+  "uudet-art-1990": [
+   "Sean Combs"
+  ]
+ },
+ "tagi_pois": {
+  "tyylit-artistit-hiphop": {
+   "Adi L Hasla": [
+    "mies"
+   ]
+  }
+ }
+}

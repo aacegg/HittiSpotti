@@ -1,0 +1,65 @@
+# (yl3-artistipisteet.py lukee tämän) lisaa(lista, nimi, tagit, aliakset, sija uudelle)
+for l in ("yhtye-kaikki", "yhtye-suomi"):
+    for n in ("Rättö ja Lehtisalo",):
+        if n in LISTAT[l]: lisaa(l, n, ["duo"])
+for n in ("The Alan Parsons Project", "Don Johnson Big Band", "Alvin and the Chipmunks", "Elonkerjuu"): lisaa("yhtye-kaikki", n, ["etunimi"])
+for n in ("Naughty by Nature", "Above & Beyond", "Human League", "30 Seconds to Mars"): lisaa("yhtye-kaikki", n, ["trio"])
+lisaa("yhtye-kaikki", "CocoRosie", ["duo"]); lisaa("yhtye-kaikki", "Meat Puppets", ["sisarukset"])
+lisaa("yhtye-jasenet", "Nena", ["laulaja", "nainen", "ulk-y"], sija=900)
+lisaa("yhtye-jasenet", "Gloria Estefan", ["laulaja", "nainen", "ulk-y"], sija=900)
+lisaa("yhtye-jasenet", "Patti Smith", ["laulaja", "nainen", "ulk-y", "kitara"], sija=900)
+lisaa("yhtye-jasenet", "Susan Aho", ["laulaja", "nainen"]); lisaa("yhtye-jasenet", "Anki Lindqvist", ["laulaja"])
+for n in ("Devin Townsend", "Glenn Danzig", "Dan Swanö", "Tommy Karevik"): lisaa("yhtye-jasenet", n, ["hevi"])
+lisaa("suomi-artistit", "Von Hertzen Brothers", ["k-helsinki"]); lisaa("suomi-artistit", "Radion sinfoniaorkesteri", ["k-helsinki"])
+lisaa("suomi-artistit", "Rättö ja Lehtisalo", ["duo"])
+for n in ("Merja Raski", "Marja Tyrni", "Hanna-Riikka Siitonen", "Jaana Kantola"): lisaa("tyylit-artistit-iskelma", n, ["Q33", "henkilo", "nainen", "r-laulaja"], sija=110)
+lisaa("tyylit-artistit-iskelma", "Teemu Harjukari", ["Q33", "henkilo", "mies", "r-laulaja"], sija=110)
+for n in ("Merja Raski", "Teemu Harjukari", "Marja Tyrni"): lisaa("suomart-tanssi", n, sija=90)
+lisaa("tyylit-artistit-jazz", "Heikki Laurila", ["Q33", "henkilo", "mies", "r-kitaristi"], sija=250)
+lisaa("tyylit-artistit-jazz", "Esa Helasvuo", ["Q33", "henkilo", "mies", "r-pianisti"], sija=400)
+lisaa("tyylit-artistit-soul", "Donald Glover", (), ["Childish Gambino"])
+lisaa("tyylit-artistit-soul", "Tory Lanez", ["Q16", "g-rnb", "henkilo", "mies"], sija=300)
+lisaa("tyylit-artistit-soul", "Lucky Daye", ["Q30", "g-rnb", "henkilo", "mies"], sija=500)
+lisaa("tyylit-artistit-elektroninen", "Cash Cash", ["g-edm"])
+lisaa("tyylit-artistit-hardrock", "Jet", ["Q408", "yhtye"], sija=120)
+lisaa("tyylit-artistit-reggae", "Mungo's Hi Fi", ["Q145", "yhtye"], sija=200)
+lisaa("tyylit-artistit-lauluntekija", "Jaakko Löytty", ["Q33", "henkilo"], sija=400)
+lisaa("tyylit-artistit-lauluntekija", "Tuomo Prättälä", ["Q33", "henkilo"], ["Tuomo"], sija=700)
+lisaa("tyylit-artistit-hiphop", "Adi L Hasla", ["nainen"]); J.setdefault("tagi_pois", {})["tyylit-artistit-hiphop"] = {"Adi L Hasla": ["mies"]}
+for n in ("Above & Beyond", "Dash Berlin", "Knife Party", "Yellow Claw", "Dallas Superstars", "Heikki Liimatainen"):
+    lisaa("tyylit-artistit-dj", n, sija=170)
+for n in ("Haiducii", "CB Milton"): lisaa("tyylit-artistit-eurodance", n, sija=95)
+for n in ("D-Side", "B5", "Dream Street", "In Real Life", "2gether"): lisaa("tyylit-artistit-poikabandit", n, sija=120)
+lisaa("tyylit-artistit-disko", "Luisa Fernandez", sija=130)
+for n in ("Lloyd Price", "Big Mama Thornton", "Dave Edmunds", "Jerry Williams"): lisaa("tyylit-artistit-rockandroll", n, sija=90)
+for n in ("Janis Martin", "Sleepy LaBeef"): lisaa("tyylit-artistit-rockandroll", n, sija=170)
+for n in ("Jorma Silvasti", "Mauno Kuusisto"): lisaa("tyylit-artistit-oopperalaulaja", n, sija=60)
+for n in ("Aki Alamikkotervo", "Sami Luttinen"): lisaa("tyylit-artistit-oopperalaulaja", n, sija=250)
+lisaa("uudet-lyhenne", "NIN", (), ["nine inch nails"], sija=60); lisaa("uudet-lyhenne", "BTO", sija=160)
+lisaa("ihmiset-nayttelijat", "Jarkko Tamminen", ["elossa", "laulaja", "mies", "nayttelija", "suomi"], sija=900)
+lisaa("ihmiset-nayttelijat", "Laila Kinnunen", ["laulaja", "nainen", "nayttelija", "suomi"], sija=700)
+lisaa("ihmiset-nayttelijat", "Johanna Försti", ["elossa", "laulaja", "nainen", "nayttelija", "suomi"], sija=1200)
+# nimessä aika tai kuninkaallinen
+for n, a, s in (("The Four Seasons", ["4 seasons", "frankie valli and the four seasons"], 40), ("Tomorrow X Together", ["txt"], 50), ("Summer Walker", (), 60), ("Before the Dawn", (), 40),
+                ("Wintersun", (), 35), ("Raskasta joulua", (), 14), ("Suomen Talvisota 1939–1940", ["suomen talvisota"], 50), ("Sunrise Avenue", (), 8), ("Day6", (), 80),
+                ("The Sundays", (), 100), ("Mad Season", (), 90), ("April Wine", (), 90), ("Future", (), 45)):
+    lisaa("s8-artisti-aika", n, (), a, s)
+for n, s in (("Princess Nokia", 70), ("Kingdom Come", 70), ("The Kingsmen", 75), ("Queen Naija", 90), ("Lady Leshurr", 110), ("Prince Paul", 110)):
+    lisaa("s8-artisti-kuninkaallinen", n, sija=s)
+lisaa("s8-artisti-kirjain", "M People", sija=120)
+# suomalaiset luettelot
+for n in ("Konsta Jylhä", "Kaustisen Purppuripelimannit", "Frigg"): lisaa("suomart-pohjanmaa", n, sija=40)
+for n, s in (("Pasa ja Atte", 30), ("Kivesveto Go Go", 45), ("Martti Vainaa & Sallitut aineet", 45), ("Heavy Metal Perse", 55)): lisaa("suomart-huumori", n, sija=s)
+for n, s in (("Arto Sotavalta", 60), ("Rauno Lehtinen", 45), ("Mauno Kuusisto", 50), ("Veikko Tuomi", 55), ("Finn Trio", 60)): lisaa("suomart-1960", n, sija=s)
+lisaa("suomart-1970", "Arto Sotavalta", sija=80); lisaa("suomart-1980", "Armi ja Danny", sija=40)
+for n, s in (("Killer", 60), ("Jean S.", 60), ("Ben Granfelt", 90)): lisaa("suomart-englanniksi", n, sija=s)
+lisaa("suomart-taiteilijanimi", "Lord Est", sija=60)
+for n, s in (("Pertti Reponen", 80), ("Helena Eeva", 90), ("Aulikki Oksanen", 90), ("Marja-Leena Mikkola", 90), ("Pekka Ruuska", 40), ("Kari Peitsamo", 45)): lisaa("suomart-sanoittaja", n, sija=s)
+lisaa("suomart-metallilaulaja", "Rainer Nygård", sija=35)
+# artnimi-artistit: nimet, jotka tulkittiin toiseksi
+A = LISTAT["artnimi-artistit"]
+if "Jean S." not in A: lisaa("artnimi-artistit", "Jean S.", ["suomi", "yhtye"], ["jeans"], sija=900); J["pois"].setdefault("artnimi-artistit", []).append("Jeans")
+if "Jussi & The Boys" not in A: lisaa("artnimi-artistit", "Jussi & The Boys", ["suomi", "yhtye"], (), sija=1500)
+if "will.i.am" not in A and "Will.i.am" not in A: lisaa("artnimi-artistit", "Will.i.am", ["mies"], (), sija=900)
+if "Hank Solo" not in A and "Henri Salonen" in A: lisaa("artnimi-artistit", "Hank Solo", ["mies", "suomi"], ["Henri Salonen"], sija=2000); J["pois"].setdefault("artnimi-artistit", []).append("Henri Salonen")
+if "Frida" not in A: lisaa("artnimi-artistit", "Frida", ["nainen", "n-yksinimi"], (), sija=900)

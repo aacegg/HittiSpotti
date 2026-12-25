@@ -1,1 +1,37 @@
+YL5: pelaajana testaus (noin 150 sana- ja aihekysymystä, noin 13 000 vastausta, kolme ikäryhmää). Korjaukset: data/korjaukset/yl5-pelaajana.json (säännöt yl5-pelaajana-saannot.txt, skripti yl5-pelaajana.py).
 
+YLEISTÄ
+- Tuttu vastaus saa yli 45 p, koska vain listan noin 40 ensimmäistä jää alle. Sanakysymyksissä on 60-100 aivan tavallista vastausta, joten järjestys ei yksin auta; asteikon loivennus auttaisi.
+- Järjestystiedoston rivit soitin-, lajit- ja genret-kysymyksille ovat keskenään samassa järjestyksessä, koska niillä on yhteinen lista. Aja ne tiedoston järjestyksessä.
+- soitin- ja lajit-kysymyksissä taivutus (rumpuja, kitaroita) ei toimi yhtä hyvin kuin sanakysymyksissä, koska SANAKYSYMYS-lauseke ei kata niitä.
+- paikat-kysymyksissä pelaaja kirjoittaa usein koko biisin (hey jude, route 66, poker face). Lisäsin tutut biisit aliaksiksi.
+
+KYSYMYKSET (vaikeus tai sanamuoto)
+- metal-tyyli (Nimeä musiikkityyli, jonka nimessä on sana metal): Mukana myös suomeksi "metalli" (sinfoninen metalli), vaikka kysymys vaatii sanan metal. Päällekkäinen kysymyksen lajit-metalli kanssa; tavallinen pelaaja keksii 2-4. Ehdotus: pois tai harvemmin.
+- lajit-elektro (Nimeä elektronisen musiikin tyyli): Yli 50-vuotias keksii vain teknon ja diskon. "Konemusiikki" ja "tanssimusiikki" hylätään, vaikka ne tulevat ensin mieleen. Parempi: "Nimeä konemusiikin tyyli (esim. tekno)".
+- genret-alku-f (Nimeä musiikkityyli, jonka nimi alkaa F-kirjaimella): Funkin ja folkin jälkeen useimmat eivät keksi mitään; fado ja flamenco ovat seuraavat.
+- genret-alku-b (Nimeä musiikkityyli, jonka nimi alkaa B-kirjaimella): Bluesin ja black metalin jälkeen vaikea. 14-vuotias keksii 1-2.
+- soittimet-alku-t (Nimeä soitin, jonka nimi alkaa T-kirjaimella): Trumpetin, triangelin, tuuban ja tamburiinin jälkeen loppuu. Juuri viisi keksii.
+- kosketinsoitin (Nimeä kosketinsoitin): Pianon, urkujen, flyygelin ja syntikan jälkeen loppuu. Moni yrittää merkkiä (Yamaha), se tulkitaan syntetisaattoriksi.
+- lajit-vaskisoitin (Nimeä vaskisoitin): Tavallinen pelaaja keksii 3-4 ja yrittää saksofonia, joka hylätään (puupuhallin). Vaikeus 4.
+- lajit-aanityyppi (Nimeä lauluäänen tyyppi): Kuusi tuttua (sopraano, altto, tenori, basso, baritoni, falsetti), sen jälkeen arvailua. Lisäsin kuvailevat vastaukset (ala-ääni, viskibasso, scream).
+- klassinen-oscar-laulu (Nimeä Oscar-palkittu elokuvalaulu): Pelaaja ei tiedä, mikä laulu voitti: Eye of the Tiger, Circle of Life, Happy, Footloose ja Ghostbusters olivat vain ehdolla ja hylätään. Parempi olisi "Nimeä tunnettu elokuvalaulu" (ehdolla olleet mukaan).
+- klassinen-ooppera (Nimeä ooppera): Oopperan kummitus (musikaali), Joutsenlampi ja Pähkinänsärkijä (baletteja) tulevat ensin mieleen ja hylätään oikein. Nuori keksii 1-2.
+- levyt-suomalainen (Nimeä suomalainen albumi): Nuori ja iskelmän kuuntelija eivät muista albumien nimiä, vaan kirjoittavat biisin tai artistin. Vaikeus 4.
+- levyt-yksisana (Nimeä albumi, jonka nimi on yksi sana): Vaatii ulkoa muistettuja albumeja. Vaikeus 4.
+- levyt-soundtrack (Nimeä elokuvan soundtrack-levy): Vastauksena kirjoitetaan elokuvan nimi, joten vaihdoin tekstin kysymään elokuvaa.
+- levyt-kokoelma (Nimeä kokoelmalevy): Lähes kaikki vastaavat "Greatest Hits". Artistin nimi ("Abban kokoelma") olisi luonteva, mutta ei kelpaa. Vaikeus 4.
+- paikat-automerkki (Nimeä automerkki, joka on jonkin biisin nimessä): Suomeksi mieleen tulee Mersu, Lada ja Datsun. Loput ovat arvausta: Mazda, Peugeot, Kia ja Seat hylätään, koska niistä ei löytynyt biisiä.
+- paikat-biisi-suomipaikka (Nimeä suomalainen paikkakunta, joka on jonkin biisin nimessä): Pelaaja arvaa paikkakuntia tietämättä biisiä: Hyvinkää, Ylöjärvi, Uusikaupunki ja Outokumpu hylätään. Data tietää enemmän kuin pelaaja.
+- paikat-festaripaikka (Nimeä suomalainen paikkakunta, jossa järjestetään musiikkifestivaali): Lähes jokainen kaupunki käy järkeen; hylkäys (Siilinjärvi, Ruovesi, Mäntyharju) tuntuu väärältä. Lisäsin festarin nimen kaupungin aliakseksi (ruisrock = Turku).
+- paikat-viisukaupunki (Nimeä kaupunki, jossa on järjestetty Euroviisut): Turku, Berliini ja Barcelona tulevat mieleen ja hylätään oikein. Keksii noin viisi.
+- paikat-viisufinaali (Nimeä maa, joka on ollut Euroviisujen finaalissa 2020-luvulla): Melkein kaikki maat kelpaavat, joten vastaus on helppo mutta pisteet sattumaa. Pelaaja ei voi tietää, pääsikö maa finaaliin.
+- paikat-hittikieli (Nimeä kieli, jolla on tehty hittibiisi): Käytännössä sama kysymys kuin paikat-viisukieli. "Hittibiisi" on epäselvä; parempi: "Nimeä kieli, jolla lauletaan tunnettu biisi".
+- tapahtumat-levyyhtio (Nimeä levy-yhtiö): 14-vuotias keksii 1-3 (Universal, Sony, Warner), iskelmän kuuntelija Fazerin ja Love Recordsin. Vaikeus 4.
+- tapahtumat-festari-ulko (Nimeä ulkomainen musiikkifestivaali): 68-vuotias keksii Woodstockin. Tavallinen pelaaja 3-5.
+- arki-tanssielokuva (Nimeä tanssielokuva): Miltei kaikki vastaavat Dirty Dancing, Grease, Flashdance. Viides on jo vaikea.
+- arki-soitinmerkki (Nimeä soitinvalmistaja tai soitinmerkki): Hyvä, mutta päällekkäinen kysymyksen arki-kitaramerkki kanssa. Lisäsin puuttuvat kitaramerkit (Ovation, LTD ym.) molempiin.
+- s8-sana-yhd-keikka (Nimeä yhdyssana, jossa on sana keikka (esim. keikkabussi)): Viiden jälkeen vaikea. Peli tulkitsee usein väärin samalla alulla alkavaksi (keikkaliksa -> keikkamiksaaja, keikkakuski -> keikkabussi). Lisäsin omat vastaukset, mutta sama vika koskee kaikkia yhdyssanakysymyksiä: -levy, -laulu, -tanssi, -ääni, -radio, -soitto.
+- s8-sana-mikrofoni (Nimeä esine, jota voi leikisti käyttää mikrofonina (esim. hiusharja)): dildo ja vibraattori hylätään yhä (sama huomio YH2:lla). Päätös ylläpidolle.
+- s8-sana-yleisohuuto (Nimeä huuto, jonka yleisö voi huutaa keikalla tai pelissä): Lisäsin "vittu"-huudot aliaksina vastaukseen perkele, koska pelaajat kirjoittavat ne. Poista, jos ette halua.
+- lyomasoitin (Nimeä lyömäsoitin): Piano ja flyygeli kelpaavat lyömäsoittimiksi ja olivat kärjessä (piano 10 p). Moni pitää sitä virheenä; harkitse tagin lyomä poistoa pianoilta.

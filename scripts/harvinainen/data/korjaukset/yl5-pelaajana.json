@@ -1726,7 +1726,11 @@
   "lajit-tyylit": [
    {
     "n": "southern metal",
-    "s": 23.9976
+    "s": 23.9976,
+    "t": [
+     "metal",
+     "rock"
+    ]
    },
    {
     "n": "jazz metal",
@@ -1734,17 +1738,28 @@
     "a": [
      "jazzmetalli",
      "jatsimetalli"
+    ],
+    "t": [
+     "metal",
+     "rock"
     ]
    },
    {
     "n": "space metal",
-    "s": 7.9992
+    "s": 7.9992,
+    "t": [
+     "metal",
+     "rock"
+    ]
    },
    {
     "n": "desert rock",
     "s": 1683.43164,
     "a": [
      "aavikkorock"
+    ],
+    "t": [
+     "rock"
     ]
    },
    {
@@ -1752,6 +1767,9 @@
     "s": 12.9987,
     "a": [
      "skarock"
+    ],
+    "t": [
+     "rock"
     ]
    },
    {
@@ -2568,6 +2586,35 @@
     ]
    }
   ],
+  "paikat-automerkki": [
+   {
+    "n": "Harley-Davidson",
+    "s": 74992.5,
+    "a": [
+     "harley davidson",
+     "harrikka",
+     "harley"
+    ]
+   },
+   {
+    "n": "Ferguson",
+    "s": 73.19268000000001,
+    "a": [
+     "massey ferguson",
+     "harmaa ferguson"
+    ]
+   }
+  ],
+  "paikat-numero": [
+   {
+    "n": "0,5",
+    "s": 33.29667,
+    "a": [
+     "puolikas",
+     "puoli"
+    ]
+   }
+  ],
   "paikat-hittikieli": [
    {
     "n": "somali",
@@ -2592,6 +2639,21 @@
    {
     "n": "Jugoslavia",
     "s": 24.597540000000002
+   }
+  ],
+  "levyt-soundtrack": [
+   {
+    "n": "Häjyt",
+    "s": 65.49345
+   },
+   {
+    "n": "Spider-Man: Into the Spider-Verse",
+    "s": 81.59183999999999,
+    "a": [
+     "into the spider-verse",
+     "spiderverse",
+     "spider-verse"
+    ]
    }
   ]
  },
@@ -3168,26 +3230,7 @@
    ],
    "likaiset sukat": [
     "haisevat sukat",
-    "haju",
-    "hajua",
-    "hajuja",
-    "hajun",
-    "hajut",
-    "hien",
-    "hien haju",
-    "hien hajua",
-    "hien hajuja",
-    "hien hajun",
-    "hien hajut",
-    "hienhaju",
-    "hiit",
-    "hikea",
-    "hiket",
-    "hiki",
-    "hikia",
-    "hikiset vaatteet",
-    "hikit",
-    "huono haju"
+    "hikiset vaatteet"
    ],
    "roskat": [
     "roskapussi"
@@ -3722,9 +3765,6 @@
     "wokkipannun",
     "wokkipannut",
     "wokkit"
-   ],
-   "uunipelti": [
-    "uunivuoka"
    ],
    "survin": [
     "lihavasara",
@@ -5050,6 +5090,11 @@
     "pippi",
     "pippi pitkätossu"
    ],
+   "Charlie and the Chocolate Factory": [
+    "charlie ja suklaatehdas",
+    "jali ja suklaatehdas",
+    "suklaatehdas"
+   ],
    "Myrskyluodon Maija": [
     "myrskyluodon maija musikaali"
    ]
@@ -5622,6 +5667,19 @@
     "brittilä",
     "isobritannia"
    ]
+  },
+  "levyt-albumit": {
+   "The Beatles": [
+    "valkoinen albumi",
+    "white album"
+   ]
+  },
+  "levyt-kokoelma": {
+   "Now That's What I Call Music!": [
+    "now",
+    "now 100",
+    "now musiikki"
+   ]
   }
  },
  "pois": {
@@ -5700,8 +5758,7 @@
    "toimistotuoli"
   ],
   "sanat2-keikkabussi": [
-   "darra",
-   "haju"
+   "darra"
   ],
   "sanat2-yleisossa": [
    "tiktokkari",
@@ -5831,5 +5888,22 @@
   "paikat-keho": [
    "Munat"
   ]
+ },
+ "teksti": {
+  "levyt-soundtrack": "Nimeä elokuva, josta on julkaistu soundtrack-levy",
+  "sanat-kitaranosa": "Nimeä kitaran osa tai kitaran varuste",
+  "sanat2-treenikamppa": "Nimeä asia, jonka näet bändin treenikämpällä",
+  "sanat2-studio": "Nimeä asia, jonka näet äänitysstudiossa",
+  "sanat-elainaani": "Nimeä eläin, joka ääntelee tai laulaa",
+  "sanat2-soittoaani": "Nimeä ääni, joka voi olla puhelimen soittoäänenä tai herätysäänenä",
+  "s8-sana-keikkajuliste": "Nimeä asia, joka lukee keikkajulisteessa tai näkyy siinä",
+  "paikat-numero": "Nimeä numero tai luku, joka on jonkin biisin nimessä",
+  "paikat-viisufinaali": "Nimeä maa, joka on päässyt Euroviisujen finaaliin 2020-luvulla",
+  "paikat-artistimaa": "Nimeä maa, josta on kotoisin joku tunnettu artisti tai yhtye",
+  "lajit-metalli": "Nimeä metallimusiikin tyyli",
+  "lajit-rock": "Nimeä rockin tyyli",
+  "lajit-aanityyppi": "Nimeä lauluääni (esim. sopraano)",
+  "tapahtumat-musikaali": "Nimeä teatterissa esitetty musikaali",
+  "paikat-hittikieli": "Nimeä kieli, jolla on laulettu tunnettu biisi"
  }
 }

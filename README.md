@@ -378,7 +378,9 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   vastaus (Chisu, Super Trouper) oli Keräilykappale.
   Vastaus putoaa levyhyllyyn
   sitä syvemmälle, mitä harvinaisempi se on: Radiohitti (10–24 p),
-  Soittolistalla, B-puoli, Levyhyllyn pohjalta ja Keräilykappale (95–100 p).
+  Soittolistalla (25–44 p), B-puoli (45–64 p), Levyhyllyn pohjalta (65–80 p)
+  ja Keräilykappale (aina 100 p). Keräilykappaleen ja seuraavan välissä on
+  tarkoituksella vähintään 20 pisteen hyppy (käyttäjän toive 25.12.2026).
   Kysymyksen saa lukea 3 sekuntia ennen kuin kello lähtee. Lopussa näkyy,
   kuinka moni päivän pelaajista jäi pisteissä taakse (taulu `harv_tulos`,
   kymmenen pisteen korit, ei pelaajarivejä).

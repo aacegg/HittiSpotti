@@ -6628,14 +6628,6 @@
     return kortit;
   }
 
-  /* Levyjahti on ennen julkaisua auki vain testisivulla: valikossa linkki
-   * ennakon tilalle ja etusivulle oma rivi. */
-  if (/^(localhost$|127\.0\.0\.1$|hittispotti-testi\.)/.test(location.hostname)) {
-    $("#nav-levyjahti").hidden = false;
-    $("#koti-levyjahti").hidden = false;
-    $("#nav-levyjahti-tulossa").hidden = true;
-  }
-
   /* Testisivulla (?kooste&demo) koosteen voi täyttää keksityllä
    * historialla, koska testisivun muisti on eri kuin oikean pelin eikä
    * siellä ole pelattuja päiviä. Vain päiville, joita ei ole pelattu, ja

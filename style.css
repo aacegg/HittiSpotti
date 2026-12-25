@@ -2826,13 +2826,6 @@ main.wrap {
 }
 .navitem-kortti .ik { --ik-pohja: var(--muoto); grid-row: 1 / span 2; border-radius: 10px; background: var(--muoto); color: #fff; }
 .navitem-kortti .navitem-name, .navitem-kortti .navitem-note { grid-column: 2; }
-/* Tuleva peli: sama rivi, mutta ei painettava. Ei nuolta eikä korostusta,
-   ja nimi himmeämpi kuin peleillä, jotka voi avata. */
-.navitem-tulossa { --muoto: color-mix(in srgb, var(--text) 10%, var(--bg-lift)); cursor: default; }
-.navitem-tulossa::after { display: none; }
-.navitem-tulossa .navitem-name,
-.navitem-tulossa:hover .navitem-name,
-.navitem-tulossa:active .navitem-name { color: var(--muted); }
 
 /* Yläpalkin nimi nappina etusivulle. */
 .wordmark-nappi { border: 0; padding: 0; background: none; color: inherit; cursor: pointer; }

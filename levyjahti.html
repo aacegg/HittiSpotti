@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Levyjahti – HittiSpotti</title>
+  <!-- Beta: ei vielä hakukoneisiin. Kun beta-merkintä poistetaan, pois
+       tämä rivi, h-beta-merkinnät ja index.html:n beta, ja sivu sitemapiin. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0908" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0a0908" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="sivut.css?v=5">
+  <link rel="stylesheet" href="harvinainen.css?v=50">
+  <script src="harvinainen.js?v=57" defer></script>
+</head>
+<body>
+  <div class="h-tausta" id="h-tausta" aria-hidden="true"></div>
+  <header class="s-yla">
+    <div class="s-yla-sisus">
+      <a class="s-merkki" href="/">Hitti<em>Spotti</em></a>
+      <a class="s-pelaa" href="/">Pelaa</a>
+    </div>
+  </header>
+  <main class="h-sivu">
+    <p id="h-lataus" class="h-lataus">Ladataan…</p>
+
+    <section id="h-alku" hidden>
+      <div class="h-alku-kortti">
+        <p class="h-alku-paiva"><span id="h-alku-paiva"></span><span class="h-putki" id="h-alku-putki"></span></p>
+        <h1 class="h-nimi">Levyjahti <span class="h-beta">beta</span></h1>
+        <p class="h-ingressi">Seitsemän musiikkikysymystä. Mitä harvempi muu keksii saman vastauksen, sitä enemmän saat pisteitä.</p>
+        <ul class="h-alku-hylly" id="h-alku-hylly" aria-label="Levyhyllyn tasot"></ul>
+        <ol class="h-saannot">
+          <li><b>Yksi vastaus, 25 sekuntia.</b> Kello lähtee, kun olet lukenut kysymyksen.</li>
+          <li><b>Kirjoitusvirheet eivät haittaa.</b> Jos vastaus ei kelpaa, voit yrittää uudestaan.</li>
+        </ol>
+        <div class="h-alku-napit">
+          <button type="button" class="h-nappi h-nappi-paa" id="h-aloita">Aloita levyjahti</button>
+          <button type="button" class="h-nappi" id="h-vapaa">Vapaa peli</button>
+          <p class="h-vapaa-viesti" id="h-vapaa-viesti" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="h-kysymys" class="h-kysymys" hidden>
+      <div class="h-tila">
+        <a class="h-takaisin" href="/" aria-label="HittiSpotin etusivulle">←</a>
+        <div class="h-edistys" id="h-edistys" aria-label="Edistyminen"></div>
+        <button type="button" class="h-aanet" id="h-aanet" aria-pressed="true" aria-label="Vaienna äänet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="h-aani-soi" d="M15 9a4.2 4.2 0 0 1 0 6M17.6 6.5a7.8 7.8 0 0 1 0 11"/><path class="h-aani-pois" d="m15.5 9.5 5 5m0-5-5 5"/></svg></button>
+        <p class="h-summa"><span id="h-summa">0</span> p</p>
+      </div>
+      <p class="h-numero" id="h-numero"></p>
+      <h1 class="h-iso" id="h-iso"></h1>
+      <form id="h-lomake" autocomplete="off">
+        <div class="h-rivi">
+          <div class="h-kello" aria-hidden="true">
+            <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" class="h-kello-pohja"/><circle cx="22" cy="22" r="19" class="h-kello-kaari" id="h-kaari"/></svg>
+            <span id="h-aika-teksti">25</span>
+          </div>
+          <input type="text" id="h-kentta" class="h-kentta" placeholder="Kirjoita vastaus" aria-label="Vastaus"
+            autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" maxlength="60">
+          <button type="submit" class="h-vastaa">Vastaa</button>
+          <!-- Ehdotus: napit tulevat kentän ja Vastaa-napin paikalle. -->
+          <div class="h-valinta" id="h-valinta" hidden>
+            <button type="submit" class="h-vastaa" id="h-kylla">Kyllä</button>
+            <button type="button" class="h-vastaa h-en" id="h-en">En</button>
+          </div>
+        </div>
+        <p class="h-viesti" id="h-viesti" role="status" aria-live="polite"></p>
+      </form>
+      <div id="h-paljastus" class="h-paljastus" hidden>
+        <div class="h-loyto">
+          <p class="h-taso" id="h-taso"></p>
+          <p class="h-p-vastaus" id="h-p-vastaus"></p>
+          <p class="h-p-osuus" id="h-p-osuus"></p>
+        </div>
+        <button type="button" class="h-nappi h-nappi-paa" id="h-seuraava">Seuraava kysymys</button>
+      </div>
+    </section>
+
+    <section id="h-tulos" hidden>
+      <p class="h-tulos-otsikko"><span id="h-tulos-otsikko">Päivän levyjahti</span><span class="h-putki" id="h-tulos-putki"></span></p>
+      <p class="h-pisteet"><span id="h-pisteet"></span> <small id="h-maksimi"></small></p>
+      <p class="h-ennatys" id="h-ennatys" hidden>Paras tuloksesi tähän asti!</p>
+      <p class="h-vertailu" id="h-vertailu"></p>
+      <svg class="h-kayra" id="h-kayra" viewBox="0 0 320 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="h-hylly h-oma-hylly" id="h-loki" aria-label="Vastauksesi levyhyllyssä"></div>
+      <div class="h-napit" id="h-napit">
+        <button type="button" class="h-nappi h-nappi-paa" id="h-jaa">Jaa tulos</button>
+        <button type="button" class="h-nappi" id="h-uusi">Pelaa vapaata peliä</button>
+      </div>
+      <ol class="h-rivit" id="h-rivit"></ol>
+      <!-- Palaute menee samaan tauluun kuin pelin palautelomake (lahde levyjahti). -->
+      <form class="h-palaute" id="h-palaute">
+        <h2>Mitä pidit pelistä?</h2>
+        <label for="h-palaute-teksti">Levyjahti on vielä kokeilussa. Kerro, mikä oli hyvää, mikä ärsytti ja mikä kysymys oli huono.</label>
+        <textarea id="h-palaute-teksti" rows="4" maxlength="2000" required></textarea>
+        <button type="submit" class="h-nappi" id="h-palaute-laheta">Lähetä palaute</button>
+        <p class="h-palaute-tila" id="h-palaute-tila" role="status"></p>
+      </form>
+      <div class="h-tilasto" id="h-tilasto" hidden></div>
+      <h2 class="h-tasot-otsikko">Levyhyllyn tasot</h2>
+      <ul class="h-tasot" id="h-tasot"></ul>
+      <p class="h-tarkentuu" id="h-tarkentuu">Samasta vastauksesta saavat kaikki tänään samat pisteet. Uudet kysymykset huomenna.</p>
+    </section>
+  </main>
+</body>
+</html>

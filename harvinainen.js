@@ -39,7 +39,6 @@
   const ylin = (i) => (i === 0 ? 100 : i === 1 ? 80 : TASOT[i - 1].min - 1);
 
   const $ = (id) => document.getElementById(id);
-  const TUOTANTO = /(^|\.)hittispotti\.fi$/.test(location.hostname);
   const TESTISIVU = location.hostname.startsWith("hittispotti-testi.");
   const PAIKALLINEN = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === "file:";
   const pad = (n) => String(n).padStart(2, "0");
@@ -942,7 +941,7 @@
     $("h-kayra").innerHTML = "";
     $("h-kayra").style.display = tila.vapaa ? "none" : "";
     $("h-tilasto").hidden = $("h-ennatys").hidden = true;
-    $("h-tulos-putki").textContent = "";
+    $("h-tulos-putki").textContent = $("h-palaute-tila").textContent = "";
     if (tila.vapaa) { vapaaTulos(yht); return; }
     piirraTilastot(kirjaaPaiva(yht), yht);
     let jakauma = null;
@@ -977,17 +976,35 @@
       <line x1="${x(oma)}" x2="${x(oma)}" y1="4" y2="86" class="h-kayra-oma"/>`;
   }
 
+  /* Palaute: samat tiedot kuin pelin omassa lomakkeessa, eli viesti, versio
+   * ja laitteen tyyppi. Ei tulosta eikä tunnistetta. */
+  async function lahetaPalaute(e) {
+    e.preventDefault();
+    const t = $("h-palaute-teksti").value.trim(), nappi = $("h-palaute-laheta");
+    if (!t || nappi.disabled) return;
+    nappi.disabled = true;
+    const u = navigator.userAgent;
+    const alusta = (u.match(/iPhone|iPad|Android|Macintosh|Windows|Linux/) || ["tuntematon"])[0];
+    const selain = /CriOS|Chrome/.test(u) ? "Chrome" : /FxiOS|Firefox/.test(u) ? "Firefox" : /Safari/.test(u) ? "Safari" : "tuntematon";
+    const versio = (document.querySelector('script[src*="harvinainen.js"]').getAttribute("src").match(/v=(\d+)/) || [])[1];
+    try {
+      await palvelin("/palaute", { t, l: "levyjahti", v: `Levyjahti beta (${versio}), ${alusta}, ${selain}` });
+      $("h-palaute-teksti").value = "";
+      $("h-palaute-tila").textContent = "Kiitos! Viestisi tuli perille.";
+    } catch { $("h-palaute-tila").textContent = "Viesti ei lähtenyt. Yritä hetken päästä uudestaan."; }
+    nappi.disabled = false;
+  }
+
   async function jaa() {
     const [, kk, pp] = tila.pvm.split("-").map(Number);
     const rivit = tila.peli.vastaukset.map((v) => (!v || v.ohi ? "⬛" : taso(v.pisteet).merkki));
     const teksti = [tila.vapaa ? "Levyjahti, vapaa peli" : `Levyjahti ${pp}.${kk}.`, rivit.join(""), `${yhteensa()} / ${tila.kysymykset.length * 100} p`,
-      "https://hittispotti.fi/harvinainen"].join("\n");
+      "https://hittispotti.fi/levyjahti"].join("\n");
     if (navigator.share) { try { await navigator.share({ text: teksti }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
     try { await navigator.clipboard.writeText(teksti); $("h-jaa").textContent = "Kopioitu"; } catch { /* ei leikepöytää */ }
   }
 
   async function kaynnista() {
-    if (TUOTANTO) { $("h-tulossa").hidden = false; $("h-lataus").hidden = true; return; }
     // Paikallisesti peli tarvitsee palvelimen; ?kokeile on testejä varten,
     // jotka ohjaavat palvelinkutsut paikalliseen kopioon.
     if (PAIKALLINEN && !new URLSearchParams(location.search).has("kokeile")) {
@@ -1036,6 +1053,7 @@
     $("h-seuraava").addEventListener("click", seuraava);
     $("h-rivit").addEventListener("click", (e) => { const n = e.target.closest(".h-r-hylatty button"); if (n) ilmoitaOikeaksi(n); });
     $("h-jaa").addEventListener("click", jaa);
+    $("h-palaute").addEventListener("submit", lahetaPalaute);
     $("h-vapaa").addEventListener("click", pelaaVapaata);
     $("h-uusi").addEventListener("click", pelaaVapaata);
     // Vapaasta pelistä nuoli vie Levyjahdin alkuun, päivän pelistä etusivulle.

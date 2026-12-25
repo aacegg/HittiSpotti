@@ -303,13 +303,20 @@ scripts/tee_aanet.py      katalogin jako julkaistaviin osiin
 
 `katalogi.json` ja `aanet/` ovat koneen kirjoittamia. Älä muokkaa niitä käsin: seuraava `tee_aanet.py`-ajo ylikirjoittaa ne. Kaikki muutokset tehdään `songs.json`-tiedostoon.
 
-## Levyjahti (kehitteillä, tiedostoissa harvinainen)
+## Levyjahti (beta, tiedostoissa harvinainen)
 
 Krillionin kaltainen peli musiikista: seitsemän kysymystä päivässä,
 25 sekuntia kysymystä kohti. Pelaaja kirjoittaa vastauksen itse, ja
 pisteet tulevat siitä, kuinka harva muu keksii saman oikean vastauksen:
-yleisin 10, harvinaisin 100. Sivu `harvinainen.html` toimii vain
-testisivulla, tuotannossa näkyy "Tulossa pian".
+yleisin 10, harvinaisin 100. Sivu on `levyjahti.html` (/levyjahti).
+
+**Beta** (25.12.2026): peli on kaikkien pelattavissa beta-merkinnällä, jotta
+siitä saadaan palautetta. Tulossivun palautelaatikko tallentuu tauluun
+`palaute` (lahde `levyjahti`). Betan aikana seurataan myös tauluja
+`harv_ilmoitus` (pelaajan mielestä oikeat) ja `harv_tuntematon` (hylätyt).
+Kun beta päättyy: `h-beta` ja `noindex` pois levyjahti.html:stä, beta-merkit
+pois index.html:stä ja sivu sitemap.xml:ään. Aina kun kysymyspankki päivittyy,
+aja `node scripts/harvinainen/kiinnita.mjs` ennen palvelimen julkaisua.
 
 - **Kysymykset** ovat helppoja ja laajoja: tavallisen pelaajan pitää keksiä
   25 sekunnissa monta vastausta ("Nimeä joululaulu", "Nimeä suomalainen
@@ -319,8 +326,7 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   -kysymyksiä tulee joka päivä yhtä monta.
 - **Päivät kiinnitetään** (`kiinnita.mjs`, `data/paivat.json`), jotta pankin
   päivitys ei vaihda kysymyksiä kesken päivän. Tänään ja huominen eivät
-  muutu, myöhemmät päivät tehdään uusiksi. Ennen julkaisua tiedostoa ei ole,
-  ja päivät tulevat suoraan pankin järjestyksestä.
+  muutu, myöhemmät päivät tehdään uusiksi.
 - **Vapaa peli**: arvottuja seitsemän kysymyksen kierroksia niin monta kuin
   haluaa (`POST /harvinainen/vapaa`). Mukana eivät ole kysymykset, jotka
   tulevat päivän peliin seuraavan 30 päivän aikana. Kun kaikki on pelattu,
@@ -337,8 +343,7 @@ testisivulla, tuotannossa näkyy "Tulossa pian".
   vaihtuvat päivän tai vapaan kierroksen mukaan (`kauppaSvg(avain)`).
 - **Äänet** tehdään selaimessa (`aanet` harvinainen.js:ssä), ei tiedostoja.
   Voimakkuus on pääpelin asetus, kaiutinnappi vaientaa.
-- **Ohjeteksti** on valmiina ohjeet.html:ssä kommentissa (`LEVYJAHTI`), ja
-  se otetaan käyttöön, kun peli julkaistaan.
+- **Ohjeteksti** on ohjeet.html:ssä (`#levyjahti`).
 - **Vastaukset eivät näy selaimelle.** Kysymykset ja vastauslistat ovat
   tilastopalvelimen omina tiedostoina (`palvelin/harvinainen/`, Workerin
   `[assets]` ja `run_worker_first`), eivät sivustolla. Selain saa vain

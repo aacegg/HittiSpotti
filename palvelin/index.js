@@ -694,7 +694,7 @@ export default {
       const { n } = await env.DB.prepare("SELECT COUNT(*) AS n FROM palaute WHERE paiva = ?1").bind(paiva).first();
       if (n >= PALAUTE_PAIVASSA) return vastaus('{"virhe":"liian monta viestiä"}', 429, origin);
       await env.DB.prepare("INSERT INTO palaute (paiva, lahde, laite, teksti) VALUES (?1, ?2, ?3, ?4)")
-        .bind(paiva, (origin === TESTISIVU ? "testi:" : "") + (k.l === "joulu" ? "joulu" : "valikko"),
+        .bind(paiva, (origin === TESTISIVU ? "testi:" : "") + (["joulu", "levyjahti"].includes(k.l) ? k.l : "valikko"),
           typeof k.v === "string" ? k.v.slice(0, 80) : "", viesti).run();
       return vastaus('{"tila":"ok"}', 200, origin);
     }

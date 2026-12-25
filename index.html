@@ -51,7 +51,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="HittiSpotti">
   <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=305">
+  <link rel="stylesheet" href="style.css?v=306">
 
   <script type="application/ld+json">
   {
@@ -92,19 +92,11 @@
         <span class="navitem-note" id="nav-daily-note">viisi biisiä</span>
       </button>
 
-      <!-- Levyjahti on ennen julkaisua oikealla sivulla ennakko ilman linkkiä.
-           Testisivulla app.js näyttää sen tilalla linkin.
-           Julkaisussa ennakko pois ja linkistä hidden pois. -->
-      <a class="navitem navitem-kortti" href="harvinainen.html" id="nav-levyjahti" hidden>
+      <a class="navitem navitem-kortti" href="/levyjahti" id="nav-levyjahti">
         <i class="ik ik-hylly" aria-hidden="true"></i>
-        <span class="navitem-name">Levyjahti</span>
+        <span class="navitem-name">Levyjahti<span class="uusi">beta</span></span>
         <span class="navitem-note">seitsemän kysymystä</span>
       </a>
-      <div class="navitem navitem-kortti navitem-tulossa" id="nav-levyjahti-tulossa">
-        <i class="ik ik-hylly" aria-hidden="true"></i>
-        <span class="navitem-name">Levyjahti</span>
-        <span class="navitem-note">uusi peli, tulossa pian</span>
-      </div>
 
       <!-- Järjestys: käytetyin ensin, uudet omana parinaan perässä.
            Aiemmin ArtistiSpotti oli toisena ja Kaverihaaste vuosikymmenten
@@ -315,9 +307,8 @@
           <span class="koti-pala pala-tasot" id="koti-tasot" aria-hidden="true"></span>
           <span class="koti-nappi" id="koti-daily-nappi">Pelaa</span>
         </button>
-        <!-- Piilossa julkaisuun asti, testisivulla näkyvissä (app.js). -->
-        <a class="koti-peli" href="harvinainen.html" id="koti-levyjahti" hidden>
-          <span class="koti-nimi">Levyjahti</span>
+        <a class="koti-peli" href="/levyjahti" id="koti-levyjahti">
+          <span class="koti-nimi">Levyjahti<span class="uusi">beta</span></span>
           <span class="koti-kuvaus">Keksi vastaus, jota muut eivät keksi.</span>
           <span class="koti-pala pala-hylly" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
         </a>
@@ -1249,7 +1240,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=305"></script>
+  <script src="app.js?v=306"></script>
 
   <!-- Kävijälaskenta: ei evästeitä, ei henkilötietoja, ei seurantaa yli
        sivustorajojen – siksi tämä ei vaadi suostumusikkunaa. Ladataan

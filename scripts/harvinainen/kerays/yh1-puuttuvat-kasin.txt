@@ -7,3 +7,9 @@ lisaa: Yö > Ihmisen poika =1983
 lisaa: Meiju Suvas > Pure mua =1987
 lisaa: Topi Sorsakoski > Olet kaikki =1986
 lisaa: Tapio Rautavaara > Isoisän olkihattu =1963; Korttipakka =1976; En päivääkään vaihtaisi pois =1979
+pois: Domino Suite: Stasis; Domino Suite: Domino; Domino Suite: Surrender; Entropia: I; Entropia: IV; Yon tummat; Kaukeiman; Odnozvutshno Gremitj Kolokoltshnik; No sopkah Mantshzurii; Na ulitse dozhdik; Ej uhnjem; Jehal Tshygani; Vypjem Za Radosti; Pisjmo Materi; Ne slishno shumu gorodskuju; Ostanavis; Historiikki; Kuvagalleria; Pilluja pyllyjä tissejä; Koirankakka 2
+lisaa: Juha Vainio > Käyn ahon laitaa; Matkarakastaja
+nimi: Shalom jerusalem => Shalom Jerusalem; Marko-polo => Marko-Polo; Eesti (On My Mind) => Eesti (On My Mind)
+lisaa: Lauri Ylönen > What Are You Waiting For? @25000 =2011; No Brakes @30000 =2011; Have a Little Mercy @35000 =2011; Because of You @35000 =2011; Hello @35000 =2011; Got You on My Mind @40000 =2011
+pois: EgasseM neddiH A – ortnI; Ccpt 2; Snowfall (Lake Bodom Recordings)
+pois: Horapotpuri; 50056; VLE; Strauss-tuokio 2; 1 Kerran eksynyt; Osk Lasku; Napa 1; On se kainmintioanwr; 2.000; Traume Die Auf Die Reise Gehen; Du er mit hjerteslag; Typpis en toppendam; Skrytvalsen; Tomtenissarna; Julvisa; Brahms vaggvisa; Küsse im Mondschein; Vidas Nuevas; Linda Mujer; Adios mariquita linda; Shein Vi Di Levone; Hine ma Tov; Gala-pesukone; Gala-pesukonelaulu; Blaupunkt foxi; IWO-laulu; Hiehahahauhau; Hiehauhauhaha; Ringel dingel Dickie aus Manhattan; Um tschika bom

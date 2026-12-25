@@ -83,6 +83,99 @@
     ]
    },
    {
+    "n": "Mitä kuuluu",
+    "t": [
+     "tervehdys"
+    ]
+   },
+   {
+    "n": "Hallo",
+    "t": [
+     "tervehdys"
+    ]
+   },
+   {
+    "n": "Vesi",
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Makaroonilaatikkoo",
+    "a": [
+     "makaronilaatikko",
+     "makaroonilaatikko"
+    ],
+    "t": [
+     "ruoka"
+    ]
+   },
+   {
+    "n": "Soittaja",
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "Soita",
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "Älä soita",
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "I Just Called to Say I Love You",
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "Soittajan kaipuu",
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "Tytöt ei soita kitaraa",
+    "t": [
+     "puhelin"
+    ]
+   },
+   {
+    "n": "Lautturi",
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Paparazzi",
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Lännenlokari",
+    "t": [
+     "ammatti"
+    ]
+   },
+   {
+    "n": "Mansikoita Suonenjoella",
+    "a": [
+     "mansikoita",
+     "mansikoita suonenjoelta"
+    ],
+    "t": [
+     "kasvi",
+     "ruoka"
+    ]
+   },
+   {
     "n": "Rockabye",
     "a": [
      "Rock A Bye"
@@ -134,6 +227,16 @@
     "t": [
      "hevi"
     ]
+   },
+   {
+    "n": "Lzzy Hale",
+    "a": [
+     "lizzy hale",
+     "lizzie hale"
+    ],
+    "t": [
+     "hevi"
+    ]
    }
   ],
   "maat-artistit": [
@@ -169,6 +272,132 @@
      "pohjola",
      "ulk",
      "v-2010"
+    ]
+   },
+   {
+    "n": "Aldo Nova",
+    "sijalle": 600,
+    "t": [
+     "Q16",
+     "mies",
+     "ulk",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Elettra Lamborghini",
+    "sijalle": 330,
+    "t": [
+     "Q38",
+     "nainen",
+     "ulk",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "J-Ax",
+    "sijalle": 400,
+    "t": [
+     "Q38",
+     "mies",
+     "ulk",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Pino D'Angiò",
+    "sijalle": 450,
+    "t": [
+     "Q38",
+     "mies",
+     "ulk",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Tim Christensen",
+    "sijalle": 750,
+    "t": [
+     "Q35",
+     "pohjola",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Poul Krebs",
+    "sijalle": 850,
+    "t": [
+     "Q35",
+     "pohjola",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Ankerstjerne",
+    "sijalle": 900,
+    "t": [
+     "Q35",
+     "pohjola",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Rune RK",
+    "sijalle": 900,
+    "t": [
+     "Q35",
+     "pohjola",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "DJ Encore",
+    "sijalle": 850,
+    "t": [
+     "Q35",
+     "pohjola",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jada",
+    "sijalle": 900,
+    "t": [
+     "Q35",
+     "pohjola",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Remee",
+    "sijalle": 950,
+    "t": [
+     "Q35",
+     "pohjola",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Kadavar",
+    "sijalle": 900,
+    "t": [
+     "Q183",
+     "ulk",
+     "v-2010",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Fleetwood Mac",
+    "t": [
+     "Q30"
     ]
    }
   ],
@@ -237,6 +466,49 @@
      "yhtye",
      "per-1980"
     ]
+   },
+   {
+    "n": "Super Janne",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Surunmaa",
+    "sijalle": 3500,
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Larry and the Lefthanded",
+    "sijalle": 4000,
+    "a": [
+     "larry & the lefthanded"
+    ],
+    "t": [
+     "per-1990",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Ripsipiirakka",
+    "sijalle": 3500,
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Harju & Pöntinen",
+    "sijalle": 3000,
+    "t": [
+     "duo",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Black Bruin",
+    "sijalle": 2000
    }
   ],
   "laulut-kansan": [
@@ -278,17 +550,6 @@
     ]
    },
    {
-    "n": "Händel",
-    "sijalle": 1500,
-    "a": [
-     "handel",
-     "haendel"
-    ],
-    "t": [
-     "mies"
-    ]
-   },
-   {
     "n": "Hall & Oates",
     "sijalle": 900,
     "a": [
@@ -303,6 +564,315 @@
     "n": "Faija",
     "t": [
      "n-suku"
+    ]
+   },
+   {
+    "n": "Händel",
+    "sijalle": 900,
+    "a": [
+     "handel",
+     "haendel"
+    ],
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Schubert",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Strauss",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Verdi",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Wagner",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Puccini",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Tšaikovski",
+    "sijalle": 900,
+    "a": [
+     "tchaikovsky",
+     "tsaikovski",
+     "tsaikovsky"
+    ],
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Brahms",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Grieg",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Dvořák",
+    "sijalle": 900,
+    "a": [
+     "dvorak"
+    ],
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Liszt",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Debussy",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Stravinsky",
+    "sijalle": 900,
+    "a": [
+     "stravinski"
+    ],
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Haydn",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Ravel",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Rossini",
+    "sijalle": 900,
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Of Montreal",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Savoy",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Itä-Hollola Installaatio",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Buena Vista Social Club",
+    "t": [
+     "n-paikka"
+    ]
+   },
+   {
+    "n": "Manchester Orchestra",
+    "sijalle": 6000,
+    "t": [
+     "n-paikka",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Black Country, New Road",
+    "sijalle": 6000,
+    "t": [
+     "n-paikka",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Larry and the Lefthanded",
+    "sijalle": 20000,
+    "a": [
+     "larry & the lefthanded"
+    ],
+    "t": [
+     "suomi",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Feist",
+    "sijalle": 1500,
+    "t": [
+     "nainen",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Freestylers",
+    "sijalle": 4000,
+    "a": [
+     "the freestylers"
+    ],
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Fifty Cent",
+    "sijalle": 300,
+    "a": [
+     "fifty cents"
+    ],
+    "t": [
+     "mies",
+     "n-numero"
+    ]
+   },
+   {
+    "n": "Elvis Presley",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Lemmy Kilmister",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Rauli Badding Somerjoki",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Pharrell Williams",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Stjepan Hauser",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Arppa",
+    "t": [
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Captain Beefheart",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Jello Biafra",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Reel Big Fish",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "The Bacon Brothers",
+    "t": [
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Rimsky-Korsakov",
+    "sijalle": 2500,
+    "a": [
+     "rimski-korsakov"
+    ],
+    "t": [
+     "mies",
+     "n-yksinimi"
+    ]
+   },
+   {
+    "n": "Blood Orange",
+    "sijalle": 4000,
+    "t": [
+     "mies",
+     "n-ruoka"
+    ]
+   },
+   {
+    "n": "Elliphant",
+    "sijalle": 6000,
+    "t": [
+     "nainen"
     ]
    }
   ],
@@ -542,6 +1112,13 @@
      "Q33",
      "henkilo"
     ]
+   },
+   {
+    "n": "Phoebe Bridgers",
+    "sijalle": 400,
+    "t": [
+     "henkilo"
+    ]
    }
   ],
   "tilanne-marssi": [
@@ -555,6 +1132,98 @@
    {
     "n": "Oolannin sota",
     "sijalle": 40
+   },
+   {
+    "n": "Paraatimarssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Palokuntamarssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Sinfoninen marssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Marski-marssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Valkean meren marssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Vöyrin marssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Kelloseppien marssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Hullun marssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Muilutusmarssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Jänisten Alkumarssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Viipurin Marssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Villen marssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Viipurin Laulu-Veikkojen kunniamarssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Kalamanlahen marssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Eliökunnan hierarkiamarssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Korsumarssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Olutmarssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Punakaartilaisten marssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Puolen Kilometrin marssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Rauman palokuntalaismarssi",
+    "sijalle": 150
+   },
+   {
+    "n": "DNML:n toimintamarssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Fritiof Anderssonin paraatimarssi",
+    "sijalle": 150
+   },
+   {
+    "n": "Suojeluskuntain marssi",
+    "sijalle": 150
    }
   ],
   "ihmiset-nayttelijat": [
@@ -574,6 +1243,28 @@
     "n": "Puerto Rico",
     "t": [
      "maa"
+    ]
+   },
+   {
+    "n": "Jackson",
+    "t": [
+     "kaupunki"
+    ]
+   },
+   {
+    "n": "Laulu rakastamisen vaikeudesta",
+    "sijalle": 900,
+    "t": [
+     "rakkaus"
+    ]
+   },
+   {
+    "n": "Rakkaani, mennään Aasiaan",
+    "a": [
+     "rakkaani"
+    ],
+    "t": [
+     "rakkaus"
     ]
    },
    {
@@ -663,7 +1354,1042 @@
     "sijalle": 120
    }
   ],
+  "r8-sana-kasvi": [
+   {
+    "n": "Vanamo",
+    "sijalle": 110
+   },
+   {
+    "n": "Leskenlehti",
+    "sijalle": 110
+   },
+   {
+    "n": "Timotei",
+    "sijalle": 110
+   }
+  ],
+  "r8-sana-ooppera": [
+   {
+    "n": "musiikki",
+    "sijalle": 9,
+    "a": [
+     "klassinen musiikki",
+     "orkesterimusiikki"
+    ]
+   },
+   {
+    "n": "hiljaisuus",
+    "sijalle": 70
+   },
+   {
+    "n": "juhlavaatteet",
+    "a": [
+     "hieno mekko",
+     "hienot vaatteet",
+     "pukumiehet"
+    ]
+   }
+  ],
+  "teema-valssi": [
+   {
+    "n": "Reimarivalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Revontulten valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Hyvän yön valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Hiljaisuusvalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Suudelmavalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Suruvalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Suvisalmen valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Hannan ja Kertun häävalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Päijänne-Valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Häämusitojen valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Kulkurinvalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Henrikin pojan häävalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Helsinki-valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Syvälampi-Valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Sylvia-valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Sinikka Sokka– Mielikin Tarmokas Valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Pirjo-valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Tukkipojan valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Pimeyden valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Pietari-valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Maria Doloresin häävalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Vesipisaroiden valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Vesivelli Ellin valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Selvä pyy -valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Senni-valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Serenadivalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Ankin valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Väärä valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Potuntervaajan valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Natashan valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Vanhan punkin valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Salla-Valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Toivon ja Rauhan valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Toinen häävalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Astridin valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Kesävalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Tyttäreni häävalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Erojaisvalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Tiedonantaja valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Mustalaisvalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Jätkän valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Järvinin suruvalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Jaakaolan Jeelin leviä valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Viljamin valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Kalajoki-valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Käkivalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Kaipuuvalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Elonkorjuu valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Elokuun häävalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Ikaalisten valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Laine-valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Tämä valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Lapin valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Koivu-valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Korsuvalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Kipparivalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Lohimaan valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Olen suomalainen / Viimeinen valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Olga-valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Onnellisten valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Oopperavalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Rovaniemi-valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Rakkausvalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Kesäillan häävalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Ti-Ti Nallen valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Partasienivalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Koskisvalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Kostervalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Insinöörin häävalssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Halsuan valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Tiedustelulentäjän valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Mielikin Tarmokas Valssi",
+    "sijalle": 330
+   },
+   {
+    "n": "Puhkion valssi",
+    "sijalle": 330
+   }
+  ],
+  "perinne-tangot": [
+   {
+    "n": "Kuutamotango",
+    "sijalle": 600
+   },
+   {
+    "n": "Pelon tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Menneiden aikojen tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Juhannustango",
+    "sijalle": 600
+   },
+   {
+    "n": "Sirkan tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Tuskainen tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Tumma tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Turkkilainen tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Vesioikeustango",
+    "sijalle": 600
+   },
+   {
+    "n": "Seurahuoneen tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Moottorikelkkatango",
+    "sijalle": 600
+   },
+   {
+    "n": "Fanfaari-tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Vaarallinen tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Valheiden tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Salamatango",
+    "sijalle": 600
+   },
+   {
+    "n": "Milla-tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Miesten tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Eetteripyörretango",
+    "sijalle": 600
+   },
+   {
+    "n": "Toivetango",
+    "sijalle": 600
+   },
+   {
+    "n": "Ystävyyden tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Muistojen tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Kahden karhun tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Unelma tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Unelmien tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Unkarilaisen kärpäsen lemmentango",
+    "sijalle": 600
+   },
+   {
+    "n": "Yöllinen tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Kitaratango",
+    "sijalle": 600
+   },
+   {
+    "n": "Riivaa el tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Axolon-tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Kriminaalitango",
+    "sijalle": 600
+   },
+   {
+    "n": "Rauniotango",
+    "sijalle": 600
+   },
+   {
+    "n": "Gauchon tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Tukitango",
+    "sijalle": 600
+   },
+   {
+    "n": "In-tango",
+    "sijalle": 600
+   },
+   {
+    "n": "The Wang Dang Taffy-Apple Tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Cell Block Tango",
+    "sijalle": 600
+   },
+   {
+    "n": "The Sheik Yerbouti Tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Kuroneko no Tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Locomotion Tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Kero Neko no Tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Hypnotic Tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Wango Tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Knokke-le-Zoute tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Der Pariser Tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Der traurige Tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Sad Tango",
+    "sijalle": 600
+   },
+   {
+    "n": "Tribal Tango",
+    "sijalle": 600
+   }
+  ],
+  "teema-humppa": [
+   {
+    "n": "Revontulihumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Kluttihumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Pääjärvi-humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Kulkurin humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Mersu-humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Souvarihumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Soramonttuhumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Jumppa-humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Zillertal humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Syöte-Humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Lumpiohumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Pikku-ukkohumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Poterohumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Savon humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Hulivilihumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Työttömän humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Humpparerseptihumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Kara-Åke humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Elmerin humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Tarmon humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Kinaporin humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Überhumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Riemuhumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Räjähtävä humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Florida humppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Kesmihumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Digitaalihumppa",
+    "sijalle": 380
+   },
+   {
+    "n": "Ti-ti-humppa",
+    "sijalle": 380
+   }
+  ],
+  "yhtye-kaikki": [
+   {
+    "n": "Oasis",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Ultra Bra",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kolmas Nainen",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Roxette",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Slayer",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Pantera",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Sex Pistols",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Take That",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Westlife",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Swedish House Mafia",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Teräsbetoni",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Raptori",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Boney M.",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Atomic Kitten",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Lili & Susie",
+    "t": [
+     "duo"
+    ]
+   },
+   {
+    "n": "The Ting Tings",
+    "t": [
+     "duo"
+    ]
+   },
+   {
+    "n": "Womack & Womack",
+    "sijalle": 3500,
+    "t": [
+     "duo",
+     "ulk"
+    ]
+   },
+   {
+    "n": "K-Ci & JoJo",
+    "sijalle": 3500,
+    "t": [
+     "duo",
+     "ulk"
+    ]
+   },
+   {
+    "n": "Captain & Tennille",
+    "sijalle": 3500,
+    "t": [
+     "duo",
+     "ulk"
+    ]
+   },
+   {
+    "n": "Peaches & Herb",
+    "sijalle": 3500,
+    "t": [
+     "duo",
+     "ulk"
+    ]
+   },
+   {
+    "n": "Silverchair",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "Triumph",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "Gossip",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "Joy (itävaltalainen yhtye)",
+    "t": [
+     "trio"
+    ]
+   },
+   {
+    "n": "Sophie and the Giants",
+    "t": [
+     "etunimi"
+    ]
+   },
+   {
+    "n": "Marillion",
+    "t": [
+     "vanha"
+    ]
+   },
+   {
+    "n": "Pixies",
+    "t": [
+     "vanha"
+    ]
+   }
+  ],
+  "arki-tvohjelmat": [
+   {
+    "n": "Kultainen harmonikka",
+    "sijalle": 90
+   }
+  ],
+  "yhtye-suomi": [
+   {
+    "n": "Jukka Tolonen Band",
+    "t": [
+     "per-1970"
+    ]
+   },
+   {
+    "n": "Pihasoittajat",
+    "t": [
+     "per-1970"
+    ]
+   },
+   {
+    "n": "Pepe & Paradise",
+    "t": [
+     "per-1970"
+    ]
+   },
+   {
+    "n": "Tuomari Nurmio ja Köyhien ystävät",
+    "t": [
+     "per-1970"
+    ]
+   },
+   {
+    "n": "Ripsipiirakka",
+    "sijalle": 350,
+    "t": [
+     "naislaulu",
+     "suomi"
+    ]
+   },
+   {
+    "n": "Ultra Bra",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kolmas Nainen",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Raptori",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Teräsbetoni",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "YUP",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kwan",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Lama",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Stone",
+    "t": [
+     "lopettanut"
+    ]
+   },
+   {
+    "n": "Kemopetrol",
+    "t": [
+     "lopettanut"
+    ]
+   }
+  ],
+  "r8-sana-katusoittaja": [
+   {
+    "n": "capo",
+    "a": [
+     "kapodasteri",
+     "kapotasto"
+    ]
+   }
+  ],
+  "suomart-pohjanmaa": [
+   {
+    "n": "JPP",
+    "sijalle": 60,
+    "a": [
+     "järvelän pikkupelimannit"
+    ],
+    "t": [
+     "yhtye"
+    ]
+   }
+  ],
+  "tyylit-artistit-iskelma": [
+   {
+    "n": "Matti ja Teppo",
+    "t": [
+     "henkilo",
+     "mies",
+     "r-laulaja"
+    ]
+   },
+   {
+    "n": "Tapio Heinonen",
+    "sijalle": 45,
+    "t": [
+     "Q33",
+     "henkilo",
+     "mies",
+     "r-laulaja"
+    ]
+   }
+  ],
+  "tyylit-artistit-oopperalaulaja": [
+   {
+    "n": "Sauli Tiilikainen",
+    "sijalle": 150,
+    "t": [
+     "Q33",
+     "henkilo",
+     "r-laulaja",
+     "mies"
+    ]
+   },
+   {
+    "n": "Alfons Almi",
+    "sijalle": 250,
+    "t": [
+     "Q33",
+     "henkilo",
+     "r-laulaja",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jouni Kokora",
+    "sijalle": 300,
+    "t": [
+     "Q33",
+     "henkilo",
+     "r-laulaja",
+     "mies"
+    ]
+   },
+   {
+    "n": "Lea Piltti",
+    "sijalle": 300,
+    "t": [
+     "Q33",
+     "henkilo",
+     "r-laulaja",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Marjatta Airas",
+    "sijalle": 400,
+    "t": [
+     "Q33",
+     "henkilo",
+     "r-laulaja",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Paul Potts",
+    "sijalle": 120,
+    "t": [
+     "henkilo",
+     "mies",
+     "r-laulaja"
+    ]
+   }
+  ],
   "hitit-biisit": [
+   {
+    "n": "Jackson",
+    "t": [
+     "duetto"
+    ]
+   },
+   {
+    "n": "Another Brick in the Wall",
+    "t": [
+     "us1"
+    ]
+   },
+   {
+    "n": "Candle in the Wind",
+    "t": [
+     "us1"
+    ]
+   },
+   {
+    "n": "Vill Ha Dig",
+    "t": [
+     "ulko-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "I Love to Love",
+    "t": [
+     "ulko",
+     "ulko-1970",
+     "v-1970"
+    ]
+   },
    {
     "n": "Blue (Da Ba Dee)",
     "a": [
@@ -693,6 +2419,869 @@
     ],
     "t": [
      "ulko-2010"
+    ]
+   }
+  ],
+  "sanat-joululaulun-aihe": [
+   {
+    "n": "soihdut",
+    "sijalle": 90,
+    "a": [
+     "soihtu"
+    ]
+   }
+  ],
+  "tyylit-artistit-tyttobandit": [
+   {
+    "n": "4 Non Blondes",
+    "sijalle": 40,
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "CatCat",
+    "sijalle": 45,
+    "a": [
+     "cat cat"
+    ],
+    "t": [
+     "Q33",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Cherish",
+    "sijalle": 250,
+    "t": [
+     "yhtye"
+    ]
+   }
+  ],
+  "uudet-pianolaulaja": [
+   {
+    "n": "Emeli Sandé",
+    "sijalle": 150
+   }
+  ],
+  "saveltajat": [
+   {
+    "n": "Esa Pethman",
+    "sijalle": 250,
+    "t": [
+     "Q33"
+    ]
+   },
+   {
+    "n": "Valto Laitinen",
+    "sijalle": 250,
+    "t": [
+     "Q33"
+    ]
+   },
+   {
+    "n": "J. Alfred Tanner",
+    "sijalle": 250,
+    "t": [
+     "Q33"
+    ]
+   }
+  ],
+  "s8-sana-hokema": [
+   {
+    "n": "hali gali",
+    "sijalle": 60,
+    "a": [
+     "hali hali",
+     "hully gully"
+    ]
+   },
+   {
+    "n": "humppa humppa",
+    "sijalle": 80
+   },
+   {
+    "n": "rillumarei",
+    "sijalle": 45,
+    "a": [
+     "hei rillumarei",
+     "hei rillumarei hei rillumarei"
+    ]
+   },
+   {
+    "n": "hey ho let's go",
+    "sijalle": 55,
+    "a": [
+     "hey ho lets go"
+    ]
+   },
+   {
+    "n": "rakastan sinua",
+    "sijalle": 30,
+    "a": [
+     "mä rakastan sua",
+     "rakastan sua",
+     "minä rakastan sinua"
+    ]
+   },
+   {
+    "n": "skibidi",
+    "sijalle": 70,
+    "a": [
+     "skibidi dop dop"
+    ]
+   },
+   {
+    "n": "kyllä",
+    "sijalle": 70,
+    "a": [
+     "kyllä vaan"
+    ]
+   },
+   {
+    "n": "do re mi",
+    "sijalle": 60
+   }
+  ],
+  "s8-sana-keittiorumpu": [
+   {
+    "n": "raastinrauta",
+    "sijalle": 90,
+    "a": [
+     "raastin"
+    ]
+   },
+   {
+    "n": "keittokirja",
+    "sijalle": 150
+   }
+  ],
+  "laulut-isanmaa": [
+   {
+    "n": "Marseljeesi",
+    "sijalle": 45,
+    "a": [
+     "la marseillaise",
+     "marseljeesi"
+    ]
+   },
+   {
+    "n": "Star-Spangled Banner",
+    "sijalle": 45,
+    "a": [
+     "the star spangled banner",
+     "tähtilippu",
+     "yhdysvaltain kansallislaulu"
+    ]
+   },
+   {
+    "n": "Du gamla, du fria",
+    "sijalle": 50,
+    "a": [
+     "ruotsin kansallislaulu"
+    ]
+   },
+   {
+    "n": "God Save the King",
+    "sijalle": 50,
+    "a": [
+     "god save the queen",
+     "englannin kansallislaulu"
+    ]
+   }
+  ],
+  "sanat2-yleisossa": [
+   {
+    "n": "katsoja",
+    "sijalle": 45,
+    "a": [
+     "katselija",
+     "kuuntelija",
+     "kuulija"
+    ]
+   }
+  ],
+  "s8-sana-yhd-laulu": [
+   {
+    "n": "maalilaulu",
+    "sijalle": 70
+   },
+   {
+    "n": "itkulaulu",
+    "sijalle": 140,
+    "a": [
+     "itkuvirsi"
+    ]
+   }
+  ],
+  "uudet-kieli-ruotsi": [
+   {
+    "n": "Den glider in",
+    "sijalle": 12,
+    "a": [
+     "den glider in den glider in"
+    ]
+   },
+   {
+    "n": "Vi på Saltkråkan",
+    "sijalle": 60,
+    "a": [
+     "saltkråkan"
+    ]
+   },
+   {
+    "n": "Guldet blev till sand",
+    "sijalle": 80
+   },
+   {
+    "n": "Min piraya Maja",
+    "sijalle": 150
+   }
+  ],
+  "uudet-art-1980": [
+   {
+    "n": "Billy Ocean",
+    "sijalle": 110
+   }
+  ],
+  "s8-sana-yhd-tanssi": [
+   {
+    "n": "swingtanssi",
+    "sijalle": 150
+   },
+   {
+    "n": "paritanssikurssi",
+    "sijalle": 200
+   }
+  ],
+  "suomalaiset": [
+   {
+    "n": "Larry and the Lefthanded",
+    "sijalle": 5000,
+    "a": [
+     "larry & the lefthanded"
+    ],
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Jussi & The Boys",
+    "sijalle": 300,
+    "a": [
+     "jussi and the boys"
+    ],
+    "t": [
+     "yhtye"
+    ]
+   }
+  ],
+  "s8-sana-leikki": [
+   {
+    "n": "BumtsiBum",
+    "sijalle": 40
+   },
+   {
+    "n": "leivotaan leivotaan",
+    "sijalle": 60
+   }
+  ],
+  "s8-biisi-ase": [
+   {
+    "n": "Ruutia",
+    "sijalle": 350
+   },
+   {
+    "n": "Torpedo",
+    "sijalle": 350
+   }
+  ],
+  "s8-biisi-soitin": [
+   {
+    "n": "Soittorasia",
+    "sijalle": 300
+   }
+  ],
+  "uudet-art-2000": [
+   {
+    "n": "Baha Men",
+    "sijalle": 120
+   },
+   {
+    "n": "Bob the Builder",
+    "sijalle": 400
+   },
+   {
+    "n": "Hannah Montana",
+    "sijalle": 130
+   }
+  ],
+  "paikat-mies": [
+   {
+    "n": "Ossi",
+    "sijalle": 220
+   },
+   {
+    "n": "Ahti",
+    "sijalle": 220
+   },
+   {
+    "n": "Sulo",
+    "sijalle": 220
+   },
+   {
+    "n": "Kauko",
+    "sijalle": 220
+   },
+   {
+    "n": "Ramses",
+    "sijalle": 220
+   },
+   {
+    "n": "Tapani",
+    "sijalle": 220
+   },
+   {
+    "n": "Jarkko",
+    "sijalle": 220
+   },
+   {
+    "n": "Hessu",
+    "sijalle": 220
+   }
+  ],
+  "sanat-festarijuoma": [
+   {
+    "n": "lasten olut",
+    "sijalle": 400,
+    "a": [
+     "kotikalja lapsille"
+    ]
+   }
+  ],
+  "teema-virsi": [
+   {
+    "n": "Tilkkutäkki",
+    "sijalle": 60
+   },
+   {
+    "n": "When the Saints Go Marching In",
+    "sijalle": 80,
+    "a": [
+     "oh when the saints"
+    ]
+   }
+  ],
+  "s8-sana-yhd-soitto": [
+   {
+    "n": "soitto-oppilas",
+    "sijalle": 110
+   },
+   {
+    "n": "sotilassoittokunta",
+    "sijalle": 90
+   }
+  ],
+  "ulkom-kantribiisi": [
+   {
+    "n": "Tequila",
+    "sijalle": 300
+   }
+  ],
+  "arki-audiomerkit": [
+   {
+    "n": "DeWalt",
+    "sijalle": 200
+   }
+  ],
+  "sanat-levykauppa": [
+   {
+    "n": "ovikello",
+    "sijalle": 200
+   },
+   {
+    "n": "kalenteri",
+    "sijalle": 150,
+    "a": [
+     "seinäkalenteri"
+    ]
+   }
+  ],
+  "s8-artisti-loppuu-o": [
+   {
+    "n": "Al Bano",
+    "sijalle": 120
+   }
+  ],
+  "sanat2-keikkabussi": [
+   {
+    "n": "varapyörä",
+    "sijalle": 150,
+    "a": [
+     "vararengas"
+    ]
+   },
+   {
+    "n": "pissapullo",
+    "sijalle": 200
+   }
+  ],
+  "arki-radiot": [
+   {
+    "n": "Radio Pohjanmaa",
+    "sijalle": 70
+   }
+  ],
+  "uudet-kieli-saksa": [
+   {
+    "n": "Leider geil",
+    "sijalle": 120
+   },
+   {
+    "n": "Der Mussolini",
+    "sijalle": 250
+   },
+   {
+    "n": "Männer",
+    "sijalle": 250
+   }
+  ],
+  "ulkom-espanjankielinen": [
+   {
+    "n": "Rakata",
+    "sijalle": 400
+   },
+   {
+    "n": "Shaky Shaky",
+    "sijalle": 250
+   }
+  ],
+  "s8-sana-kokoonpano": [
+   {
+    "n": "popkuoro",
+    "sijalle": 90
+   }
+  ],
+  "s8-biisi-taru": [
+   {
+    "n": "Jeti",
+    "sijalle": 250,
+    "a": [
+     "yeti"
+    ]
+   },
+   {
+    "n": "Ritari",
+    "sijalle": 250
+   }
+  ],
+  "paikat-ammatti": [
+   {
+    "n": "Lautturi",
+    "sijalle": 40
+   },
+   {
+    "n": "Salakuljettaja",
+    "sijalle": 70
+   },
+   {
+    "n": "Työmies",
+    "sijalle": 60,
+    "a": [
+     "duunari",
+     "raksamies"
+    ]
+   },
+   {
+    "n": "Eläkeläinen",
+    "sijalle": 80
+   },
+   {
+    "n": "Nokikolari",
+    "sijalle": 90
+   },
+   {
+    "n": "Talonpoika",
+    "sijalle": 90
+   },
+   {
+    "n": "Kulkuri",
+    "sijalle": 50,
+    "a": [
+     "matkamies"
+    ]
+   }
+  ],
+  "r8-sana-stadion": [
+   {
+    "n": "juopot",
+    "sijalle": 150,
+    "a": [
+     "humalaisten huuto",
+     "känniläiset"
+    ]
+   }
+  ],
+  "paikat-biisi-kaupunki": [
+   {
+    "n": "Mombasa",
+    "sijalle": 14
+   }
+  ],
+  "s8-artisti-loppuu-i": [
+   {
+    "n": "Verdi",
+    "sijalle": 120
+   },
+   {
+    "n": "Puccini",
+    "sijalle": 200
+   },
+   {
+    "n": "Rossini",
+    "sijalle": 200
+   }
+  ],
+  "s8-biisi-lintu": [
+   {
+    "n": "El Condor Pasa",
+    "sijalle": 60,
+    "a": [
+     "el condor pasa if i could"
+    ]
+   },
+   {
+    "n": "Tiputanssi",
+    "sijalle": 40
+   }
+  ],
+  "laulut-elo-musikaali": [
+   {
+    "n": "Send in the Clowns",
+    "sijalle": 120
+   }
+  ],
+  "ulkom-diskobiisi": [
+   {
+    "n": "Disco Stomp",
+    "sijalle": 500
+   }
+  ],
+  "r8-lastenohjelma": [
+   {
+    "n": "Franklin",
+    "sijalle": 120,
+    "a": [
+     "franklin kilpikonna"
+    ]
+   },
+   {
+    "n": "Tik Tak",
+    "sijalle": 120
+   },
+   {
+    "n": "Pikku Prinsessa",
+    "sijalle": 150
+   },
+   {
+    "n": "Käytöskukka",
+    "sijalle": 130,
+    "a": [
+     "käytöskukkanen"
+    ]
+   }
+  ],
+  "tyylit-artistit-soul": [
+   {
+    "n": "Emilia Sisco",
+    "sijalle": 300,
+    "t": [
+     "Q33",
+     "g-soul",
+     "henkilo",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Jo Stance",
+    "sijalle": 400,
+    "t": [
+     "Q33",
+     "g-soul",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Ona Kamu",
+    "sijalle": 350,
+    "t": [
+     "Q33",
+     "g-soul",
+     "henkilo",
+     "nainen"
+    ]
+   }
+  ],
+  "uudet-vanha-fi": [
+   {
+    "n": "Vanhan myllyn taru",
+    "sijalle": 40
+   },
+   {
+    "n": "Njet Molotoff",
+    "sijalle": 50,
+    "a": [
+     "njet molotov"
+    ]
+   },
+   {
+    "n": "Lasten liikennelaulu",
+    "sijalle": 120
+   }
+  ],
+  "paikat-automerkki": [
+   {
+    "n": "Maserati",
+    "sijalle": 55
+   },
+   {
+    "n": "Renault",
+    "sijalle": 60,
+    "a": [
+     "renu"
+    ]
+   },
+   {
+    "n": "Range Rover",
+    "sijalle": 58,
+    "a": [
+     "rangerover"
+    ]
+   }
+  ],
+  "s8-sana-yhd-aani": [
+   {
+    "n": "äänitunnistus",
+    "sijalle": 90,
+    "a": [
+     "äänentunnistus"
+    ]
+   },
+   {
+    "n": "ääniasetus",
+    "sijalle": 120,
+    "a": [
+     "ääniasetukset"
+    ]
+   }
+  ],
+  "r8-sana-ihmisaani": [
+   {
+    "n": "hampaiden narskutus",
+    "a": [
+     "hammasten kiristys",
+     "hampaiden kiristys",
+     "narskutus"
+    ]
+   }
+  ],
+  "r8-biisi-rakennus": [
+   {
+    "n": "Muistipalatsi",
+    "sijalle": 1500
+   },
+   {
+    "n": "Lasipalatsi",
+    "sijalle": 1500
+   },
+   {
+    "n": "Tangopalatsi",
+    "sijalle": 1500
+   },
+   {
+    "n": "Keskussairaalassa",
+    "sijalle": 1500
+   },
+   {
+    "n": "Kirjastossa",
+    "sijalle": 1500
+   },
+   {
+    "n": "Kirjasto",
+    "sijalle": 1500
+   },
+   {
+    "n": "Viidakkohotelli",
+    "sijalle": 1500
+   }
+  ],
+  "uudet-art-1990": [
+   {
+    "n": "Meredith Brooks",
+    "sijalle": 200
+   }
+  ],
+  "tilanne-tuutulaulu": [
+   {
+    "n": "Trollmors vaggvisa",
+    "sijalle": 200
+   }
+  ],
+  "kisat-musiikkitermi": [
+   {
+    "n": "opus",
+    "sijalle": 120
+   }
+  ],
+  "tyylit-artistit-hiphop": [
+   {
+    "n": "Tulenkantajat",
+    "sijalle": 100,
+    "t": [
+     "Q33",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Pääkköset",
+    "sijalle": 150,
+    "t": [
+     "Q33",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "KC/MD Mafia",
+    "sijalle": 150,
+    "t": [
+     "Q33",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Definite Four",
+    "sijalle": 250,
+    "t": [
+     "Q33",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Rähinä Hiphop",
+    "sijalle": 160,
+    "a": [
+     "rähinä"
+    ],
+    "t": [
+     "Q33",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Damn the Band",
+    "sijalle": 300,
+    "t": [
+     "Q33",
+     "yhtye"
+    ]
+   }
+  ],
+  "tyylit-artistit-eurodance": [
+   {
+    "n": "Dr. Bombay",
+    "sijalle": 80,
+    "a": [
+     "jonny jakobsen"
+    ]
+   },
+   {
+    "n": "K-System",
+    "sijalle": 90
+   },
+   {
+    "n": "CatCat",
+    "sijalle": 85
+   },
+   {
+    "n": "Tatjana",
+    "sijalle": 110
+   },
+   {
+    "n": "Bad Boys Blue",
+    "sijalle": 100
+   }
+  ],
+  "suomart-1970": [
+   {
+    "n": "Tapio Heinonen",
+    "sijalle": 110,
+    "t": [
+     "mies"
+    ]
+   }
+  ],
+  "s8-biisi-taalla": [
+   {
+    "n": "Tuoll' on mun kultani",
+    "sijalle": 70,
+    "a": [
+     "tuoll on mun kultani",
+     "tuolla on mun kultani"
+    ]
+   }
+  ],
+  "laulut-elo-biisit": [
+   {
+    "n": "Rosvo-Roope",
+    "sijalle": 500
+   }
+  ],
+  "suomart-yksinimi": [
+   {
+    "n": "Badding",
+    "sijalle": 30,
+    "a": [
+     "rauli badding"
+    ]
+   },
+   {
+    "n": "Orkidea",
+    "sijalle": 120,
+    "a": [
+     "dj orkidea"
+    ]
+   }
+  ],
+  "ulkom-rapbiisi": [
+   {
+    "n": "Whoopty",
+    "sijalle": 500
+   }
+  ],
+  "uudet-lyhenne": [
+   {
+    "n": "KC/MD Mafia",
+    "sijalle": 250
+   },
+   {
+    "n": "KRS-One",
+    "sijalle": 180
+   },
+   {
+    "n": "GG Allin",
+    "sijalle": 200
+   },
+   {
+    "n": "JJ",
+    "sijalle": 120
+   }
+  ],
+  "r8-hahmo": [
+   {
+    "n": "Uuno Turhapuro",
+    "sijalle": 80,
+    "a": [
+     "uuno"
     ]
    }
   ],
@@ -868,12 +3457,6 @@
     "kasatsok"
    ]
   },
-  "yhtye-jasenet": {
-   "Lzzy Hale": [
-    "lizzy hale",
-    "lizzie hale"
-   ]
-  },
   "kisat-musiikkilaite": {
    "kaiutin": [
     "ämyri",
@@ -988,6 +3571,9 @@
   "euroviisut-esittajat": {
    "One More Time": [
     "nanne grönvall"
+   ],
+   "Maria": [
+    "maria haukaas storeng"
    ]
   },
   "tapahtumat-festarit-ulko": {
@@ -1150,32 +3736,247 @@
     "virsikannel"
    ]
   },
-  "soittimet": {
-   "basso-ukulele": [
-    "bassoukulele"
+  "r8-sana-soittimenosa": {
+   "pistoke": [
+    "töpseli"
+   ],
+   "hihna": [
+    "kaulahihna",
+    "olkahihna"
+   ],
+   "kellotorvi": [
+    "suppilo",
+    "torven suppilo"
    ]
   },
-  "biisit-jvg": {
-   "247365": [
-    "247 365"
+  "paikat-hittikieli": {
+   "saame": [
+    "saamen kieli",
+    "saamenkieli"
+   ],
+   "yoruba": [
+    "joruba"
    ]
   },
-  "biisit-kari-tapio": {
-   "Sydänpuoli Säätä Vasten": [
-    "Sydän puoli säätä vasten"
+  "r8-sana-ooppera": {
+   "puvut": [
+    "vaatteet",
+    "naamiaisasu",
+    "roolivaatteet",
+    "pukuloisto"
+   ],
+   "vanhukset": [
+    "vanhat ihmiset",
+    "vanhoja ihmisiä"
+   ],
+   "väliaika": [
+    "tauko"
    ]
   },
-  "biisit-katri-helena": {
-   "Alta Elva": [
-    "Altaelva"
+  "r8-sana-orkesteri": {
+   "kapellimestari": [
+    "leif segerstam",
+    "segerstam"
+   ],
+   "tamtam": [
+    "tam-tam"
    ]
   },
-  "lajit-tyylit": {
-   "happyhardcore": [
-    "Happy hardcore"
+  "r8-sana-soitinkauppa": {
+   "ohjekirja": [
+    "opaskirja",
+    "kitarakoulu"
+   ]
+  },
+  "kisat-keikkakalusto": {
+   "keikkabussi": [
+    "kiertuebussi",
+    "kiertueauto"
+   ],
+   "mikkiteline": [
+    "teline",
+    "telineet"
+   ],
+   "meikit": [
+    "tekoveri"
+   ]
+  },
+  "r8-sana-katusoittaja": {
+   "rahakuppi": [
+    "kolikkokuppi",
+    "kolikkomuki",
+    "kuppi rahalle"
+   ],
+   "vahvistin": [
+    "matkavahvistin",
+    "akkuvahvistin"
+   ],
+   "kaveri": [
+    "soittokaveri",
+    "toinen soittaja"
+   ],
+   "kitaralaukku": [
+    "tyhjä kitaralaukku",
+    "avoin kitaralaukku"
+   ]
+  },
+  "sanat-hevivaate": {
+   "niittivyö": [
+    "luodinvyö",
+    "patruunavyö"
+   ]
+  },
+  "sanat-joululaulun-aihe": {
+   "seimi": [
+    "kaukalo",
+    "tallinkkuna",
+    "talli"
+   ],
+   "joulusauna": [
+    "saunominen",
+    "sauna"
+   ]
+  },
+  "sanat-kitaranosa": {
+   "mikrofoni": [
+    "pickuppi",
+    "pickup",
+    "pick-up"
+   ],
+   "kaularauta": [
+    "kaulatanko",
+    "kaulan rauta"
+   ]
+  },
+  "s8-sana-hokema": {
+   "hei": [
+    "hej"
+   ],
+   "olé": [
+    "olé olé olé",
+    "olee olee olee"
+   ],
+   "hurraa": [
+    "yippee",
+    "jipii",
+    "jippikaijee"
+   ]
+  },
+  "s8-sana-keittiorumpu": {
+   "kattila": [
+    "puuropata",
+    "pata"
+   ],
+   "kulho": [
+    "tarjoiluastia",
+    "tarjoilukulho"
+   ]
+  },
+  "laulut-isanmaa": {
+   "Veteraanin iltahuuto": [
+    "sotaveteraanin laulu",
+    "veteraanilaulu"
+   ]
+  },
+  "sanat2-yleisossa": {
+   "humalainen": [
+    "kännissä oleva",
+    "känninen",
+    "kännikala"
+   ],
+   "teini": [
+    "kiljuva teini",
+    "kiljuva teinityttö"
+   ]
+  },
+  "s8-sana-kuulosuojaimet": {
+   "järjestyksenvalvoja": [
+    "järjestysmies"
+   ],
+   "lastentarhanopettaja": [
+    "päiväkotihoitaja",
+    "päiväkodin hoitaja"
+   ]
+  },
+  "sanat-rumpusetti": {
+   "pedaali": [
+    "jalkapedaali"
+   ],
+   "kapulat": [
+    "puukapula",
+    "puukapulat"
+   ],
+   "roto-tom": [
+    "rototom"
+   ]
+  },
+  "kisat-tallenne": {
+   "vinyyli": [
+    "älppy",
+    "kaksoisvinyyli",
+    "tuplavinyyli",
+    "tuplalevy"
+   ],
+   "muistitikku": [
+    "memory stick",
+    "tikku"
+   ]
+  },
+  "s8-sana-leikki": {
+   "patsastanssi": [
+    "stop-tanssi",
+    "stoptanssi",
+    "jäätanssi"
+   ],
+   "piirileikki": [
+    "piiritanssi"
+   ],
+   "arvaa biisi": [
+    "äänen arvausleikki",
+    "arvaa kappale",
+    "arvaa laulu"
+   ]
+  },
+  "sanat-festarijuoma": {
+   "olut": [
+    "keskari",
+    "kylmä kalja",
+    "keskiolut",
+    "kylmä bisse"
+   ],
+   "lonkero": [
+    "original",
+    "original long drink"
+   ],
+   "lapinkulta": [
+    "lapin kulta"
+   ]
+  },
+  "teema-virsi": {
+   "Sun kätes, Herra, voimakkaan": [
+    "sun kätes herra",
+    "isänmaan virsi"
+   ],
+   "Enkeli taivaan": [
+    "joulun virsi",
+    "jouluvirsi"
+   ]
+  },
+  "s8-sana-kilisee": {
+   "kissan kello": [
+    "panta",
+    "kaulapanta",
+    "koiran panta"
+   ],
+   "kulkunen": [
+    "bjällra",
+    "tiuku"
    ]
   },
   "arki-audiomerkit": {
+   "Polk Audio": [
+    "polk"
+   ],
    "HyperX": [
     "hyper x"
    ],
@@ -1186,12 +3987,132 @@
     "MartinLogan"
    ]
   },
-  "arki-tanssielokuvat": {
-   "stepsisters": [
-    "Step Sisters"
+  "sanat2-keikkabussi": {
+   "kondomi": [
+    "kortonki",
+    "kortsu"
+   ]
+  },
+  "laulut-elo-disney": {
+   "Ev'rybody Wants to Be a Cat": [
+    "jatsikissat",
+    "jatsikissa",
+    "jazzkissat",
+    "kaikki haluaa olla jatsikissoja",
+    "kaikki kissat haluaa olla jatsikissoja",
+    "aristokatit laulu"
+   ],
+   "The Bare Necessities": [
+    "balun laulu",
+    "baloon laulu",
+    "baloo laulu",
+    "viidakkokirjan laulu"
+   ]
+  },
+  "uudet-kieli-saksa": {
+   "Die Moritat von Mackie Messer": [
+    "mackie messer",
+    "puukko-mackie"
+   ],
+   "Die Biene Maja": [
+    "biene maja",
+    "maija mehiläinen"
+   ]
+  },
+  "soittimet": {
+   "teorbi": [
+    "theorbo"
+   ],
+   "guitalele": [
+    "kitaralele"
+   ],
+   "sitra": [
+    "tsitra"
+   ],
+   "sähköpiano": [
+    "clavinova"
+   ],
+   "harmonikka": [
+    "kosketinharmonikka",
+    "kosketinhaitari"
+   ],
+   "syntetisaattori": [
+    "casio"
+   ],
+   "lelupiano": [
+    "pienoispiano"
+   ],
+   "ksylofoni": [
+    "laattasoitin"
+   ],
+   "basso-ukulele": [
+    "bassoukulele"
+   ]
+  },
+  "paikat-festaripaikka": {
+   "Nummijärvi": [
+    "nummirock"
+   ],
+   "Rääkkylä": [
+    "kihaus"
+   ]
+  },
+  "klassinen-oscarlaulut": {
+   "Que Sera, Sera": [
+    "whatever will be will be",
+    "que sera"
+   ]
+  },
+  "r8-sana-joulujuhla": {
+   "tiernapojat": [
+    "tähtipojat",
+    "murjaani",
+    "murjaanien kuningas"
+   ]
+  },
+  "kisat-keikkapaikka-suomi": {
+   "Kulttuuritalo": [
+    "house of culture",
+    "kultsa"
+   ],
+   "sello-sali": [
+    "Sellosali"
+   ],
+   "tampereen työväenteatteri": [
+    "Tampereen Työväen Teatteri"
+   ],
+   "botniahalli": [
+    "Botnia-halli"
+   ]
+  },
+  "s8-sana-kokoonpano": {
+   "torvisoittokunta": [
+    "soittokunta"
+   ]
+  },
+  "perinne-ulk-yhtye": {
+   "Everybody": [
+    "backstreets back",
+    "everybody backstreets back"
+   ],
+   "Otherside": [
+    "The Other Side"
+   ],
+   "Ordinary": [
+    "(O)rdinary"
+   ],
+   "Lollipop (Candyman)": [
+    "Lollipop"
    ]
   },
   "nimet2-biisit": {
+   "Banana Boat (Day-O)": [
+    "banana boat song",
+    "the banana boat song",
+    "banaanilaulu",
+    "banana boat",
+    "day o banana boat song"
+   ],
    "Aserejé (The Ketchup Song)": [
     "Aserejé"
    ],
@@ -1223,6 +4144,252 @@
     "I Love U"
    ]
   },
+  "s8-biisi-taru": {
+   "Haltija": [
+    "haltia"
+   ],
+   "Ghostbusters (I'm Not Afraid)": [
+    "Ghostbusters"
+   ],
+   "We Don't Need Another Hero (Thunderdome)": [
+    "We Don't Need Another Hero"
+   ],
+   "Superheroes": [
+    "Super Heroes"
+   ],
+   "Ghostrider": [
+    "Ghost Rider"
+   ],
+   "Fairytale": [
+    "Fairy Tale"
+   ]
+  },
+  "sanat-festariruoka": {
+   "vegeruoka": [
+    "vege",
+    "vegaani",
+    "vegaaniruoka"
+   ],
+   "hodari": [
+    "pylsy",
+    "pølse"
+   ],
+   "makkara": [
+    "metrimakkara"
+   ],
+   "popcorn": [
+    "pop corn"
+   ]
+  },
+  "kisat-ammatti": {
+   "kapellimestari": [
+    "bändin johtaja",
+    "orkesterinjohtaja"
+   ],
+   "roudari": [
+    "backliner",
+    "lavamies"
+   ],
+   "pianonvirittäjä": [
+    "pianon virittäjä"
+   ],
+   "pop-tähti": [
+    "poptähti"
+   ],
+   "rumpujensoittaja": [
+    "rumpujen soittaja"
+   ]
+  },
+  "sanat-kotiaani": {
+   "tehosekoitin": [
+    "sekoitin",
+    "sauvasekoitin"
+   ],
+   "lattia": [
+    "lattialankku",
+    "lattian narina",
+    "narina"
+   ]
+  },
+  "paikat-ammatti": {
+   "Metsuri": [
+    "lokari",
+    "tukkilainen"
+   ],
+   "Kapteeni": [
+    "merikapteeni"
+   ]
+  },
+  "r8-sana-stadion": {
+   "kiekon kolahdus": [
+    "kiekko osuu tolppaan",
+    "kiekko tolppaan",
+    "kiekko laitaan"
+   ],
+   "pillin vihellys": [
+    "erotuomari"
+   ]
+  },
+  "s8-sana-reppusoitin": {
+   "rytmimuna": [
+    "rytmikananmuna",
+    "kananmuna"
+   ]
+  },
+  "r8-sana-kulkuneuvo": {
+   "Autolautta": [
+    "lautta"
+   ]
+  },
+  "suomi-artistit": {
+   "Ruudolf & Karri Koira": [
+    "karri koira & ruudolf"
+   ]
+  },
+  "lajit-orkesteri": {
+   "tuuba": [
+    "bassotuuba"
+   ]
+  },
+  "sanat-elainaani": {
+   "lehmä": [
+    "nauta",
+    "nautaeläin"
+   ]
+  },
+  "uudet-vanha-fi": {
+   "Letkis": [
+    "letkajenkka",
+    "letka jenkka"
+   ],
+   "Kuljen taas kotiin päin": [
+    "Kuljen Taas Kotiinpäin"
+   ],
+   "Piilopaikka (You've Got Your Troubles)": [
+    "Piilopaikka"
+   ]
+  },
+  "r8-sana-vaate": {
+   "Huivi": [
+    "kaulaliina",
+    "kaulahuivi",
+    "bandana"
+   ],
+   "Takki": [
+    "pikkutakki"
+   ],
+   "Kengät": [
+    "tohvelit",
+    "tossut"
+   ]
+  },
+  "kisat-musiikkitermi": {
+   "rytmi": [
+    "poljento"
+   ],
+   "solo": [
+    "sooloilu"
+   ],
+   "äänenväri": [
+    "timbre",
+    "sointiväri"
+   ],
+   "Piano(forte)": [
+    "piano"
+   ],
+   "mezzoforte": [
+    "Mezzo forte"
+   ],
+   "mezzopiano": [
+    "Mezzo piano"
+   ]
+  },
+  "sanat2-studio": {
+   "ohjelma": [
+    "softa",
+    "ohjelmisto",
+    "tekniikka"
+   ]
+  },
+  "ihmiset-yhtyelaiset": {
+   "Ronnie James Dio": [
+    "dio"
+   ]
+  },
+  "biisit-happoradio": {
+   "Kalifornia": [
+    "pois kalifornia"
+   ]
+  },
+  "uudet-kirjain-ulk": {
+   "Killing Me Softly With His Song": [
+    "killing me softly"
+   ],
+   "Pride (In the Name of Love)": [
+    "PRIDE."
+   ],
+   "Touch Me (I Want Your Body)": [
+    "Touch Me"
+   ],
+   "Mamma Mia": [
+    "MAMMAMIA"
+   ],
+   "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)": [
+    "Scatman"
+   ],
+   "Angel Eyes": [
+    "Angeleyes"
+   ],
+   "Miss You": [
+    "Miss U"
+   ],
+   "True Colors": [
+    "True Colours"
+   ],
+   "Marry You": [
+    "Marry U"
+   ],
+   "Teardrops": [
+    "Tear Drops"
+   ],
+   "Starlight": [
+    "Star Light"
+   ],
+   "SexyBack": [
+    "Sexy Back"
+   ],
+   "Lovefool": [
+    "Love Fool"
+   ],
+   "The Way You Make Me Feel": [
+    "The Way U Make Me Feel"
+   ]
+  },
+  "biisit-jvg": {
+   "247365": [
+    "247 365"
+   ]
+  },
+  "biisit-kari-tapio": {
+   "Sydänpuoli Säätä Vasten": [
+    "Sydän puoli säätä vasten"
+   ]
+  },
+  "biisit-katri-helena": {
+   "Alta Elva": [
+    "Altaelva"
+   ]
+  },
+  "lajit-tyylit": {
+   "happyhardcore": [
+    "Happy hardcore"
+   ]
+  },
+  "arki-tanssielokuvat": {
+   "stepsisters": [
+    "Step Sisters"
+   ]
+  },
   "biisit-frederik": {
    "Taivaansiniset silmät": [
     "Taivaan Siniset Silmät"
@@ -1247,42 +4414,9 @@
     "Without U"
    ]
   },
-  "kisat-keikkapaikka-suomi": {
-   "sello-sali": [
-    "Sellosali"
-   ],
-   "tampereen työväenteatteri": [
-    "Tampereen Työväen Teatteri"
-   ],
-   "botniahalli": [
-    "Botnia-halli"
-   ]
-  },
   "kisat-vainelamaa-biisi": {
    "Tuuleksi taivaanrantaan": [
     "Tuuleksi taivaan rantaan"
-   ]
-  },
-  "kisat-ammatti": {
-   "pianonvirittäjä": [
-    "pianon virittäjä"
-   ],
-   "pop-tähti": [
-    "poptähti"
-   ],
-   "rumpujensoittaja": [
-    "rumpujen soittaja"
-   ]
-  },
-  "kisat-musiikkitermi": {
-   "Piano(forte)": [
-    "piano"
-   ],
-   "mezzoforte": [
-    "Mezzo forte"
-   ],
-   "mezzopiano": [
-    "Mezzo piano"
    ]
   },
   "levyt-soundtrack": {
@@ -1366,17 +4500,6 @@
     "Without U"
    ]
   },
-  "perinne-ulk-yhtye": {
-   "Otherside": [
-    "The Other Side"
-   ],
-   "Ordinary": [
-    "(O)rdinary"
-   ],
-   "Lollipop (Candyman)": [
-    "Lollipop"
-   ]
-  },
   "perinne-biisit-ulk": {
    "Wish You Were Here": [
     "Wish U Were Here"
@@ -1389,11 +4512,6 @@
    ],
    "Without You": [
     "Without U"
-   ]
-  },
-  "r8-sana-orkesteri": {
-   "tamtam": [
-    "tam-tam"
    ]
   },
   "r8-biisi-aamu-ilta": {
@@ -1840,23 +4958,6 @@
     "Meet Her at the Loveparade"
    ]
   },
-  "s8-biisi-taru": {
-   "Ghostbusters (I'm Not Afraid)": [
-    "Ghostbusters"
-   ],
-   "We Don't Need Another Hero (Thunderdome)": [
-    "We Don't Need Another Hero"
-   ],
-   "Superheroes": [
-    "Super Heroes"
-   ],
-   "Ghostrider": [
-    "Ghost Rider"
-   ],
-   "Fairytale": [
-    "Fairy Tale"
-   ]
-  },
   "s8-biisi-soitin": {
    "Huuliharppu (Antonio)": [
     "Huuliharppu"
@@ -1895,21 +4996,6 @@
    ],
    "Kostervalssi": [
     "Koster-valssi"
-   ]
-  },
-  "sanat-rumpusetti": {
-   "roto-tom": [
-    "rototom"
-   ]
-  },
-  "sanat-festarijuoma": {
-   "lapinkulta": [
-    "lapin kulta"
-   ]
-  },
-  "sanat-festariruoka": {
-   "popcorn": [
-    "pop corn"
    ]
   },
   "sanat-lastenlaulu": {
@@ -2130,47 +5216,6 @@
     "Standback"
    ]
   },
-  "uudet-kirjain-ulk": {
-   "Pride (In the Name of Love)": [
-    "PRIDE."
-   ],
-   "Touch Me (I Want Your Body)": [
-    "Touch Me"
-   ],
-   "Mamma Mia": [
-    "MAMMAMIA"
-   ],
-   "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)": [
-    "Scatman"
-   ],
-   "Angel Eyes": [
-    "Angeleyes"
-   ],
-   "Miss You": [
-    "Miss U"
-   ],
-   "True Colors": [
-    "True Colours"
-   ],
-   "Marry You": [
-    "Marry U"
-   ],
-   "Teardrops": [
-    "Tear Drops"
-   ],
-   "Starlight": [
-    "Star Light"
-   ],
-   "SexyBack": [
-    "Sexy Back"
-   ],
-   "Lovefool": [
-    "Love Fool"
-   ],
-   "The Way You Make Me Feel": [
-    "The Way U Make Me Feel"
-   ]
-  },
   "uudet-kaksisanaa-ulk": {
    "For You (Fifty Shades Freed)": [
     "For You",
@@ -2206,14 +5251,6 @@
    ],
    "Adore You": [
     "Adore U"
-   ]
-  },
-  "uudet-vanha-fi": {
-   "Kuljen taas kotiin päin": [
-    "Kuljen Taas Kotiinpäin"
-   ],
-   "Piilopaikka (You've Got Your Troubles)": [
-    "Piilopaikka"
    ]
   },
   "uudet-vanha-ulk": {
@@ -3332,6 +6369,10 @@
  "pois": {
   "nimet2-biisit": [
    "Abbey Road (Documentary)",
+   "The Banana Boat Song",
+   "Banana Boat",
+   "Banana Boat Song (Day-O)",
+   "The Banana Boat Song (Day-O)",
    "Aserejé",
    "Satisfaction",
    "Scatman",
@@ -3353,6 +6394,36 @@
    "Working Man",
    "Pahamies",
    "Mandoliini mies"
+  ],
+  "suomalaiset": [
+   "And the Lefthanded"
+  ],
+  "suomi-artistit": [
+   "And the Lefthanded"
+  ],
+  "artnimi-artistit": [
+   "And the Lefthanded"
+  ],
+  "uudet-vanha-fi": [
+   "Vanhan myllyn tarina",
+   "Kuljen Taas Kotiinpäin",
+   "Piilopaikka"
+  ],
+  "uudet-kirjain-ulk": [
+   "Killing Me Softly",
+   "PRIDE.",
+   "Touch Me",
+   "MAMMAMIA",
+   "Scatman",
+   "Angeleyes",
+   "Miss U",
+   "True Colours",
+   "Marry U",
+   "Tear Drops",
+   "Star Light",
+   "Sexy Back",
+   "Love Fool",
+   "The Way U Make Me Feel"
   ],
   "soittimet": [
    "bassoukulele"
@@ -3820,21 +6891,6 @@
    "Mustalintu",
    "Standback"
   ],
-  "uudet-kirjain-ulk": [
-   "PRIDE.",
-   "Touch Me",
-   "MAMMAMIA",
-   "Scatman",
-   "Angeleyes",
-   "Miss U",
-   "True Colours",
-   "Marry U",
-   "Tear Drops",
-   "Star Light",
-   "Sexy Back",
-   "Love Fool",
-   "The Way U Make Me Feel"
-  ],
   "uudet-kaksisanaa-ulk": [
    "For You",
    "Burnin' Up",
@@ -3849,10 +6905,6 @@
    "Adore U",
    "Don't U",
    "For U"
-  ],
-  "uudet-vanha-fi": [
-   "Kuljen Taas Kotiinpäin",
-   "Piilopaikka"
   ],
   "uudet-vanha-ulk": [
    "Break Away"

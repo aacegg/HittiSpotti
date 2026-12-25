@@ -43,3 +43,4 @@ alas yhtye-duo: Marcus & Martinus; Emma & Matilda
 alas yhtye-etunimi: Emma & Matilda; Marcus & Martinus
 alas yhtye-naislaulu: Emma & Matilda
 alas s8-biisi-kaupunki: Suburban
+alas nimet-kasvi: Cotton Eye Joe

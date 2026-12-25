@@ -1,5 +1,8 @@
 # Näkyvän nimen siistiminen (tee_peli.py, sama kohta kuin RIKKI-korjaus). Python-regex -> korvaus, ajetaan järjestyksessä re.sub:lla.
 # Vanha asu jää aliakseksi kuten hakasulkusäännössä. Muutosta ei tehdä, jos tulos on tyhjä tai siinä ei ole kirjainta tai numeroa.
+# HUOM: aja biisilistasäännöt vain biisilistoille (yh4-nimet.py: BIISILISTA), ei artisteille eikä albumeille.
+# HUOM: ' / '-rivien, versioiden ja medleyjen tuplat (perusnimi jo samalla listalla) on jo poistettu yh4-siivous.json:ssa, jotta
+# tagit eivät yhdistyisi väärin (Yellow Submarine / Eleanor Rigby -> naisen nimi). Säännöt siistivät jäljelle jääneet.
 # Testi: python3 kerays/yh4-nimet.py
 # [kaikki listat]
 &ndash; -> –
@@ -11,15 +14,15 @@
 \s{2,} ->  
 ^\s+|\s+$ -> 
 # [biisilistat]
-\s*[(\[{<]\s*(?:feat|ft|featuring)\b[^)\]}>]*[)\]}>]? -> 
-(?<=\w)[,.]?\s+(?:feat\.?|ft\.|featuring)\s+\S.*$ -> 
+\s*[(\[{<]\s*(?i:feat|ft|featuring)\b[^)\]}>]*[)\]}>]? -> 
+(?<=\w)[,.]?\s+(?i:feat\.\s*|feat\s+|ft\.?\s+|featuring\s+)\S.*$ -> 
 \s*\((?:[^()]|\([^()]*\))*\b(?:song|album|single|mixtape|soundtrack)\)$ -> 
-\s*[(\[{<](?![^)\]}>]*(?:Taylor|taylor))[^()\[\]{}<>]*?(?i:\b(?:radio|single|album|albumi|original|extended|short|full|long|club|dance|video|movie|film|tv|alternate|alternative|studio|acoustic|english|swedish|finnish|spanish|german|french|japanese|korean|mono|stereo|bonus|live|demo|clean|explicit|new|old|re-?recorded)\s+(?:edit|version|versio|mix|remix|take|track|recording|ver\.?|cut)\b|\bremaster\w*|\bremix\w*|\bouttakes?\b|\btake \d+|\bstudio session|\bbbc session|\bsessions? /|\bacoustic\)|\bakustinen\)|\bdemo\)|\bmono\)|\bstereo\)|\bbonus\)|\blive(?=\)|[ ,/-]+(?:at|in|from|on|session|version|\d))|\brecorded (?:at|live|in|\d)|\bunplugged\)|\bgesungen\)|\bver\.\)|\b(?:version|versio|edit|mix)\s*[)\]}>])[^()\[\]{}<>]*[)\]}>]?$ -> 
+\s*[(\[{<](?![^)\]}>]*(?:Taylor|taylor))[^()\[\]{}<>]*?(?i:\b(?:radio|single|album|albumi|original|extended|short|full|long|club|dance|video|movie|film|tv|alternate|alternative|studio|acoustic|english|swedish|finnish|spanish|german|french|japanese|korean|mono|stereo|bonus|live|demo|clean|explicit|new|old|re-?recorded)\s+(?:edit|version|versio|mix|remix|take|track|recording|ver\.?|cut)\b|\bremaster\w*|\bremix\w*|\bouttakes?\b|\btake \d+|\bstudio session|\bbbc session|\bsessions?(?: /|\)$)|\brehearsals?\)?$|\bsped up\)|\bslowed\)|\blofi\b|\brework\)|\boverdub|\bacoustic\)|\bakustinen\)|\bdemo\)|\bmono\)|\bstereo\)|\bbonus\)|\blive(?=\)|[ ,/-]+(?:at|in|from|on|session|version|\d))|\brecorded (?:at|live|in|\d)|\bunplugged\)|\bgesungen\)|\bver\.\)|\b(?:version|versio|edit|mix)\s*[)\]}>])[^()\[\]{}<>]*[)\]}>]?$ -> 
 \s*[(\[{]\s*(?i:theme from|from (?:["']|the (?:film|movie|motion picture|musical|vault|tv|series)|disney|walt disney))[^)\]}]*[)\]}]?$ -> 
 \s[-–—]\s(?:\d{4}\s)?(?i:live|(?:radio|single|album|original|extended|club|short|video) (?:edit|version|mix)|edit|remix|remaster(?:ed)?(?: version)?|demo|mono|stereo|acoustic|bonus track|instrumental)(?:\s\d{4})?$ -> 
-[,:]?\s*[(\[]?\bPts?\b\.?\s?(?:\d+|[IVX]+)(?:\s?(?:&|-|and|ja)\s?\d+)*[)\]]?$ -> 
-\s+[(\[{][^()\[\]{}]*$ -> 
-(?<=[a-zåäö])\*$ -> 
-^(?!(?i:sikermä|medley))(.*\w.*?)\s+/\s+.*$ -> \1
-# [suomalaiset biisit, joiden nimi on KOKONAAN ISOLLA: vähintään 5 kirjainta] funktio, ei regex:
-#   if nimi.isupper() and len(re.findall(r"[^\W\d_]", nimi)) >= 5: nimi = nimi[0] + nimi[1:].lower()
+[,:]?\s*[(\[]?\bPts?\b\.?\s?(?:\d+|[IVX]+)(?:\s?(?:&|-|,|and|ja)\s?(?:\d+|[IVX]+))*[)\]]?$ -> 
+^([^*]*[a-zåäö])\*$ -> \1
+^(?!(?i:sikermä|medley))(.*?\w.*?)\s+/\s+.*$ -> \1
+(?<=\S)\s+[(\[{][^()\[\]{}]*\w[^()\[\]{}]*$ -> 
+# [suomenkieliset biisit, joiden nimi on KOKONAAN ISOLLA] funktio, ei regex (yh4-nimet.py: siisti ja suomeksi):
+#   if nimi.isupper() and vähintään 5 kirjainta and biisisaannot-kieli on "fi" (tai nimessä ä/ö) ja artisti suomalainen: nimi = nimi[0] + nimi[1:].lower()

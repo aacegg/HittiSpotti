@@ -53,7 +53,19 @@ if __name__ == "__main__":
     d = json.loads(muut.read_text()) if muut.exists() else {}
     ulos = {"pois": {l: sorted(x) for l, x in pois.items()}, "tagi_pois": {l: {n: sorted(t) for n, t in x.items()} for l, x in tagi.items()}}
     for l, x in d.get("pois", {}).items(): ulos["pois"][l] = sorted({*ulos["pois"].get(l, []), *x})
-    if d.get("suosio"): ulos["suosio"] = d["suosio"]
+    for l, x in d.get("tagi_pois", {}).items():
+        for n, t in x.items(): ulos["tagi_pois"].setdefault(l, {})[n] = sorted({*ulos["tagi_pois"].get(l, {}).get(n, []), *t})
+    vaarat = {l: {nrm(n) for n in x} for l, x in pois.items()}
+    if d.get("lisaa"):      # puolikas ei saa olla itse väärä vastaus
+        ulos["lisaa"] = {l: [y for y in x if nrm(y["n"]) not in vaarat.get(l, ())] for l, x in d["lisaa"].items()}
+    for tiedosto in ("karki.json",):        # kohta 3
+        kk = J / "valimuisti/yh4" / tiedosto
+        if kk.exists():
+            e = json.loads(kk.read_text())
+            for l, x in e.get("pois", {}).items(): ulos["pois"][l] = sorted({*ulos["pois"].get(l, []), *x})
+            for l, x in e.get("tagi_pois", {}).items():
+                for n, t in x.items(): ulos["tagi_pois"].setdefault(l, {})[n] = sorted({*ulos["tagi_pois"].get(l, {}).get(n, []), *t})
+            ulos["suosio"] = e.get("suosio", {})
     t = J / "valimuisti/yh4/tulos.json"
     t.write_text(json.dumps(ulos, ensure_ascii=False, indent=0)); json.loads(t.read_text()); t.replace(J / "data/korjaukset/yh4-siivous.json")
     print("pois", sum(map(len, ulos["pois"].values())), "tagi_pois", sum(map(len, ulos["tagi_pois"].values())), "väärät yht", sum(map(len, loki.values())))

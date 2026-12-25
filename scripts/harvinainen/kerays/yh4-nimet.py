@@ -16,6 +16,11 @@ def lue():
     return osat
 S = lue()
 BIISILISTA = re.compile(r"^(biisit-(?!abba-al)|bm-|tutut-|nimet|r8-biisi|s8-biisi|perinne-|hitit|laulut|euroviisut-kappaleet|kisat-vain|uudet-(kirjain|kaksi|vanha|kieli)|ulkom-(?!superb|rockh)|paikat-biisi|teema-.*biisi)")
+def suomeksi(n, x, tun):
+    """Kokonaan isolla kirjoitettu suomenkielinen nimi: artisti suomalainen ja kieli suomi."""
+    if not n.isupper() or set(x) != {"fi"}: return False
+    b = B.Biisi(n, True, False, tun, (), "fi", set())
+    return bool(b.sanat) and all(k == "fi" for k in b.kielet) and not re.search(r"\b(THE|OF|YOU|LOVE|MY|SINGLE|DOCTOR|RED|MOVALNF|GIRL|BOY)\b|[QWXZ]", n)
 def siisti(n, biisi, suomi, loki=None):
     for osa in ("kaikki", "biisi") if biisi else ("kaikki",):
         for i, (r, k) in enumerate(S[osa]):
@@ -34,7 +39,7 @@ if __name__ == "__main__":
         on = {nrm(r["nimi"]) for r in l}
         for r in l:
             x = maat.get(nrm(r["nimi"]), {}).get("maat", {}); lo = []
-            u = siisti(r["nimi"], bool(BIISILISTA.match(lid)), set(x) == {"fi"}, lo)
+            u = siisti(r["nimi"], bool(BIISILISTA.match(lid)), suomeksi(r["nimi"], x, tun), lo)
             if u != r["nimi"]:
                 rivit += 1; yhd += nrm(u) in on and nrm(u) != nrm(r["nimi"])
                 for s in set(lo): c[s] += 1; esim[s][r["nimi"]] = u

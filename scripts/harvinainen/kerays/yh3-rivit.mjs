@@ -15,6 +15,7 @@ for (const k of K) { const t = Y.kelpaavat(k); if (!t.length) continue; tila.set
   const jar = [...Y.sopivat(k)].sort((a, b) => b.pop - a.pop), s = new Map(jar.map((r, i) => [r.id, i + 1]));
   for (const { x, r } of t) { const a = x.laji.slice(0, 5) + litu(x.nimi) + "|" + x.artisti; if (!G.has(a)) G.set(a, []); G.get(a).push(s.get(r.id) / (t.length + 10)); } }
 const g = (x) => { const v = (G.get(x.laji.slice(0, 5) + litu(x.nimi) + "|" + x.artisti) || [1]).sort((a, b) => a - b); return v[Math.floor(v.length / 2)] * (x.top ? 0.3 : 1); };
+const NIMET = new Set(Object.values(Y.TUTUT).flat().map((x) => litu(x.nimi)));
 const rivit = [];
 const aja = (k, nimet) => { // sama jako kuin t4-artistit.py
   const on = new Set(nimet.map((r) => r.id)), vanhat = [...Y.sopivat(k)].sort((a, b) => b.pop - a.pop), luvut = vanhat.map((r) => r.pop), uudet = [...luvut];
@@ -22,8 +23,10 @@ const aja = (k, nimet) => { // sama jako kuin t4-artistit.py
   [...nimet, ...vanhat.filter((r) => !on.has(r.id))].forEach((r, i) => { r.pop = uudet[i]; });
   rivit.push(`${k.id}: ${nimet.map((r) => r.nimi).join("; ")}`);
 };
-const jono = K.filter((k) => tila.has(k.id) || kasin.has(k.id) || alas.has(k.id) || nosta.has(k.id)).sort((a, b) => b.n - a.n);
-for (const k of jono) {
+const jono = K.filter((k) => (tila.has(k.id) || kasin.has(k.id) || alas.has(k.id) || nosta.has(k.id))).sort((a, b) => b.n - a.n);
+// Toinen ja kolmas kierros: saman listan pienemmät kysymykset ovat voineet sotkea laajemman, joten vain rikkoutuneet uudelleen.
+for (let kierros = 0; kierros < 3; kierros++) for (const k of jono) {
+  if (kierros && (!tila.has(k.id) || !Y.arvioi(k).vaara.length || nosta.has(k.id) || alas.has(k.id))) continue;
   if (kasin.has(k.id)) { const n = [], on = new Set(); for (const x of kasin.get(k.id)) { const r = Y.hae(k, x); if (!r) console.log("EI:", k.id, x); else if (!on.has(r.id)) { on.add(r.id); n.push(r); } } aja(k, n); continue; }
   const al = alas.get(k.id) || new Set(), no = (nosta.get(k.id) || []).map((n) => { const r = Y.hae(k, n); if (!r) console.log("EI:", k.id, n); return r; }).filter(Boolean);
   const rooli = Y.ROOLI.test(k.id); if (rooli && !al.size && !no.length) continue;
@@ -33,12 +36,16 @@ for (const k of jono) {
   const vv = t.filter((y) => !y.x.top && s.get(y.r.id) > 1.6 * m + 8 && s.get(y.r.id) > 25).sort((a, b) => g(a.x) - g(b.x));
   if (!vt.length && !vv.length && !al.size && !no.length) continue;
   const pist = new Map(), W = Math.min(320, Math.max(45, Math.round(m * 1.35 + 10)));
-  jar.slice(0, W).forEach((r, i) => pist.set(r.id, (i + 1) * (laaja && i >= 12 && !tut.has(r.id) ? 1.6 : 1)));
+  jar.slice(0, W).forEach((r, i) => pist.set(r.id, (i + 1) * (laaja && i >= 12 && !tut.has(r.id) && !NIMET.has(litu(r.nimi)) ? 1.6 : 1)));
   const lev = (v, lo, hi) => v.forEach((y, i) => pist.set(y.r.id, lo + (hi - lo) * (i + 0.5) / v.length + 0.01));
-  lev(vt, 0.4 * nTop + 4, 1.05 * nTop + 5); lev(vv, Math.max(nTop, 0.4 * m) + 6, 1.35 * m + 10);
+  lev(vt, 0.4 * nTop + 4, 1.05 * nTop + 5); lev(vv, Math.max(14, nTop + 6, 0.4 * m + 6), Math.max(32, 1.35 * m + 10));
   no.forEach((r, i) => pist.set(r.id, Math.min(pist.get(r.id) ?? 1e9, 6 + 1.7 * i)));
   const by = new Map(jar.map((r) => [r.id, r]));
   aja(k, [...pist].sort((a, b) => a[1] - b[1]).map(([i]) => by.get(i)).filter((r) => !r.nimi.includes(";")).slice(0, W));
 }
-fs.writeFileSync(T + "yh3-pisteet-jarjestys.txt", rivit.join("\n") + "\n");
+// hitit-biisit-listan vuosikymmentagit syntyvät vasta tee_peli.py:ssä, joten t4-artistit.py ei voi ajaa niitä rivejä:
+// ne menevät omaan tiedostoonsa ja sieltä JSONin suosio-kenttään (yh3-kirjoitusasut.mjs).
+const HIT = new Set(K.filter((k) => k.l === "hitit-biisit").map((k) => k.id)), hit = (r) => HIT.has(r.slice(0, r.indexOf(":")));
+fs.writeFileSync(T + "yh3-hitit-rivit.txt", rivit.filter(hit).join("\n") + "\n");
+fs.writeFileSync(T + "yh3-pisteet-jarjestys.txt", rivit.filter((r) => !hit(r)).join("\n") + "\n");
 console.log("rivejä", rivit.length);

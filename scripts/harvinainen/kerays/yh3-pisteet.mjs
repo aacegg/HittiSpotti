@@ -32,7 +32,7 @@ export function lista(l) {
   }
   return (muisti[l] = { al, rivit: [...id.values()] });
 }
-const SULKU_OK = /are made of|man after midnight|who loves me|da ba dee|little bit of|spider-man|call me by|everybody dance|war is over|esto es|time for africa|yellow ribbon|forget about me|i've had|kuutamo|hoochie|in the wall|part 2|pt\. ?2|can't get no|time of my life|turn around|\(suomi|hooked|the angels sing/i;
+const SULKU_OK = /are made of|man after midnight|who loves me|da ba dee|little bit of|spider-man|call me by|everybody dance|war is over|esto es|time for africa|yellow ribbon|forget about me|i've had|kuutamo|hoochie|in the wall|can't get no|time of my life|turn around|\(suomi|hooked|the angels sing/i;
 const ALIAS_OK = new Set(['vesala', 'huntrx', 'tupacshakur', 'robinpackalen', 'bess', 'wham', 'blackeyedpeas', 'stayinalive', 'jamesbrown', 'rollin', 'ifeelgood', 'greasedlightnin', 'satisfaction']);
 const omat = new Map();
 export const sopivat = (k) => { if (!omat.has(k.id)) omat.set(k.id, lista(k.l).rivit.filter((r) => H.taytyy(r, k.e))); return omat.get(k.id); };
@@ -40,7 +40,8 @@ export const sopivat = (k) => { if (!omat.has(k.id)) omat.set(k.id, lista(k.l).r
 export function hae(k, nimi) {
   const n = ilman(nrm(nimi)), kaikki = lista(k.l).al.get(n) || [], litu = (s) => (/^(yhtye|artnimi|suomal|ulkomais|suomi-|maat|tyylit|ihmiset|suomart|uudet-art|tapahtumat|r8-artisti|s8-artisti|r8-yhtye)/.test(k.l) ? ilman(nrm(s)) : nrm(s)).replace(/[^a-zåäö0-9]/g, "");
   // Jos juuri tämänniminen vastaus on listalla mutta ei käy kysymykseen, samanniminen remix tai cover ei ole sama biisi.
-  const om = kaikki.filter((r) => litu(r.nimi) === litu(nimi)), c = (om.length ? om : kaikki.filter((r) => !(/^the /i.test(r.nimi) && !/^the /i.test(nimi)) && (litu(r.nimi).startsWith(litu(nimi)) && (!/[([]/.test(r.nimi) || SULKU_OK.test(r.nimi))) || ALIAS_OK.has(litu(nimi)))).filter((r) => H.taytyy(r, k.e));
+  const kirjaimin = (s) => /^(\w[.-]){3}/.test(s), sana = /^(nimet|r8-biisi|s8-biisi)-/.test(k.id),
+    om = kaikki.filter((r) => litu(r.nimi) === litu(nimi) && (kirjaimin(r.nimi) === kirjaimin(nimi))), c = (om.length ? om : kaikki.filter((r) => !(/^the /i.test(r.nimi) && !/^the /i.test(nimi)) && !sana && (litu(r.nimi).startsWith(litu(nimi)) && (SULKU_OK.test(r.nimi) || / - |^another brick/i.test(r.nimi))) || ALIAS_OK.has(litu(nimi)))).filter((r) => H.taytyy(r, k.e));
   return c.length ? c.reduce((a, b) => (b.pop > a.pop ? b : a)) : null;
 }
 export function taulukko(pop) {
@@ -51,7 +52,7 @@ export function taulukko(pop) {
   return [sijat, arvot];
 }
 // Kysymykset, joissa yleinen tunnettuus ei kerro, keksiikö nimen (rumpali Bruno Mars, suosikki 1980-luvulta): erillinen käsin tehty tarkistus.
-export const ROOLI = /laulukisa|^euroviisut-(kappale|esittaja)-|kitaristi|rumpali|saveltaja|lauluntekija|nayttelija|soolo|yhtyeessa|laulaja-|yhtye-(kitara|hevi|nais)?laul|kantriartisti|rnb|soul-|edm|^dj$|rappari|jazz|punk|reggae-|disko-|eurodance$|rockandroll|sanoittaja|^suomart-|uudet-artisti-(19|20)|hitit-duetto|laulut-elo|kuollut|yli70|alle30|metalliyhtye|heavy-metal|hardrock|hiphop|oopperalaulaja|poikabandi$|tyttobandi$|umk|emma-biisi|grammy|rockhall|superbowl|listaykk|ykkossingle|juomalaulu|teema-|tilanne-|koti-|yhtye-helsinki|duo|trio|sisarukset|lopettanut|vanha|per-|yhtye-suomi-\d/;
+export const ROOLI = /laulukisa|^euroviisut-(kappale-|esittaja|edustaja|voittaja$|top3-es)|kitaristi|rumpali|saveltaja|lauluntekija|nayttelija|soolo|yhtyeessa|laulaja-|yhtye-(kitara|hevi|nais)?laul|kantriartisti|rnb|soul-|edm|^dj$|rappari|jazz|punk|reggae-|disko-|eurodance$|rockandroll|sanoittaja|^suomart-|uudet-artisti-(19|20)|hitit-duetto|laulut-elo|kuollut|yli70|alle30|metalliyhtye|heavy-metal|hardrock|hiphop|oopperalaulaja|poikabandi$|tyttobandi$|umk|emma-biisi|grammy|rockhall|superbowl|listaykk|ykkossingle|juomalaulu|teema-|tilanne-|koti-|yhtye-helsinki|duo|trio|sisarukset|lopettanut|vanha|per-|yhtye-suomi-\d/;
 export const pist = (k, pop) => H.pisteet(H.harvinaisuus(k, pop));
 // ---- tutut
 export const TUTUT = {};
@@ -69,7 +70,7 @@ const KATTO = JSON.parse(fs.readFileSync(T + "../../katalogi.json", "utf8")), VU
 export const vuosi = (x) => (x.artisti && x.artisti !== "x" ? VUODET.get(slug(x.artisti) + "|" + nrm(x.nimi)) : null);
 const EHTO = { "perinne-iskelma": ["iskelma"], "perinne-rockbiisi": ["rock"], "perinne-rapbiisi": ["rap"], "perinne-popbiisi": ["pop"], "perinne-suomi-nainen": ["nainen"], "perinne-suomi-mies": ["!nainen", "!yhtye"], "perinne-suomi-yhtye": ["yhtye"], "perinne-suomi-metalli": ["metal"],
   "perinne-ulk-nainen": ["nainen"], "perinne-ulk-mies": ["!nainen", "!yhtye"], "perinne-ulk-yhtye": ["yhtye"], "perinne-ruotsi": ["ruotsi"], "ulkom-brittibiisi": ["brittibiisi"], "ulkom-usa-biisi": ["usa"], "ulkom-saksa-biisi": ["saksa"], "ulkom-kanada-biisi": ["kanada"], "ulkom-rapbiisi": ["rap"],
-  "ulkom-rockbiisi": ["rock"], "ulkom-metallibiisi": ["metal"], "ulkom-popbiisi": ["pop"], "ulkom-tanssibiisi": ["tanssi"], "ulkom-diskobiisi": ["disko"], "ulkom-reggaebiisi": ["reggae"], "ulkom-kantribiisi": ["kantri"], "ulkom-hardrockbiisi": ["hardrock"], "ulkom-soulbiisi": ["soul"], "ulkom-poikabandibiisi": ["poikabandi"], "ulkom-tyttobandibiisi": ["tyttobandi"], "teema-eurodance-biisi": ["-"], "perinne-tango": ["-"], "uudet-biisi-ruotsi": ["-"], "uudet-biisi-saksa": ["-"], "ulkom-espanjankielinen": ["-"], "laulut-lastenlaulu": ["-"], "euroviisut-kappale": ["-"], "euroviisut-top3-kappale": ["-"] };
+  "ulkom-rockbiisi": ["rock"], "ulkom-metallibiisi": ["metal"], "ulkom-popbiisi": ["pop"], "ulkom-tanssibiisi": ["tanssi"], "ulkom-diskobiisi": ["disko"], "ulkom-reggaebiisi": ["reggae"], "ulkom-kantribiisi": ["kantri"], "ulkom-hardrockbiisi": ["hardrock"], "ulkom-soulbiisi": ["soul"], "ulkom-poikabandibiisi": ["poikabandi"], "ulkom-tyttobandibiisi": ["tyttobandi"], "teema-eurodance-biisi": ["-"], "perinne-tango": ["-"], "uudet-biisi-ruotsi": ["-"], "uudet-biisi-saksa": ["-"], "ulkom-espanjankielinen": ["-"], "laulut-lastenlaulu": ["-"], "laulut-joululaulu": ["-"], "laulut-suomalainen-joululaulu": ["-"], "laulut-ulkomainen-joulubiisi": ["-"], "laulut-kansanlaulu": ["-"], "euroviisut-kappale": ["-"], "euroviisut-top3-kappale": ["-"] };
 export function kuuluu(k, x) {
   if (!x.artisti) return true;
   const e = EHTO[k.id], a = slug(x.artisti), v = /-(19\d0|20\d0)$/.exec(k.id), en = /ennen-1970/.test(k.id);
@@ -107,7 +108,7 @@ export function arvioi(k) {
 }
 export function simuloi(polku) {
   const K = Object.fromEntries(kysymykset.map((k) => [k.id, k])), huom = [];
-  for (const rivi of fs.readFileSync(polku, "utf8").split("\n")) {
+  for (const rivi of [polku, T + "kerays/yh3-hitit-rivit.txt"].flatMap((p) => fs.readFileSync(p, "utf8").split("\n"))) {
     const m = /^(\S+): (.*)$/.exec(rivi); if (!m || !K[m[1]]) { if (m) huom.push("ei kysymystä " + m[1]); continue; }
     const k = K[m[1]], nimet = [], on = new Set();
     for (const x of m[2].split(";").map((y) => y.trim()).filter(Boolean)) { const r = hae(k, x); if (!r) huom.push(`${k.id}: ${x}`); else if (!on.has(r.id)) { on.add(r.id); nimet.push(r); } }

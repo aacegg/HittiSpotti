@@ -1,0 +1,330 @@
+yh3-pisteet: pisteiden reiluus koko pelissä (raportti)
+
+MITEN TARKISTETTIIN
+- Tutut: kerays/yh3-pisteet-tutut.txt (! = kaikkein tunnetuimmat, tavoite alle 30 p; muut alle 45 p), kerays/yh3-pisteet.mjs ajaa ne kaikkiin kysymyksiin.
+- Biisi lasketaan vuosikymmen-, laji- ja artistikysymykseen vain, jos artisti ja vuosi sopivat (yh3-pisteet-lajit.json, biisivuodet, katalogi).
+- 'Väärässä kohdassa' = yli pisterajan JA sija kauempana kuin tuttuja on (huipulla sija > 1,5 x huiput + 5, muilla sija > 2 x tutut + 10).
+  Pelkkä yli rajan ei ole virhe laajoissa kysymyksissä: sija 20 = 36 p, sija 30 = 45 p, joten 45 p:n alle mahtuu vain noin 30 nimeä.
+- Rooli- ja lajikysymykset (rumpali, rap-yhtye, 1980-luvun artisti ym., 137 kpl) käytiin läpi silmin, ei mittarilla: Bruno Mars ei ole rumpalina tuttu.
+- Varaus: 'jälkeen' on mitattu samalla tuttujen listalla, jolla korjaus tehtiin, eikä peliä ole rakennettu uudelleen. t4-artistit.py:n oma laskenta
+  antoi saman kärjen 771/792 kysymyksessä; erot olivat hitit-kysymyksissä (siirretty JSONiin) ja muutamassa, jonka tagit syntyvät vasta rakennuksessa.
+
+tarkistuksia                         ennen  11701   simuloitu jälkeen  11705
+yli pisterajan                       ennen   7113   simuloitu jälkeen   6632
+väärässä kohdassa                    ennen   2585   simuloitu jälkeen     10
+  joista huippuja                    ennen    566   simuloitu jälkeen      0
+kysymyksiä, joissa jokin väärässä    ennen    256   simuloitu jälkeen      8
+yli rajan, kysymyksessä enint. 30 tuttua ennen    695   simuloitu jälkeen    289
+
+PAHIMMAT KYSYMYKSET (väärässä kohdassa ennen -> jälkeen, esimerkkejä: nimi sija ennen -> jälkeen)
+perinne-suomibiisi (378 tuttua): 129 -> 0  Finlandia- Hymni 2195->94, Jos mun pokka pettää 1579->68, Bara Bada Bastu 581->62, Ievan Polkka 564->59
+perinne-suomenkielinen (344 tuttua): 118 -> 0  Finlandia- Hymni 1854->85, Jos mun pokka pettää 1371->61, Bara Bada Bastu 521->55, Ievan Polkka 505->52
+perinne-suomi-yhtye (149 tuttua): 85 -> 0  Jos mun pokka pettää 961->48, Bara Bada Bastu 382->45, Ievan Polkka 375->43, Viimeinen 315->38
+nimet-yksisana (257 tuttua): 84 -> 0  Maamme 746->69, Syysunelma 704->73, Finlandia-Hymni 614->79, APT. 487->46
+hitit-2010 (158 tuttua): 69 -> 0  Hollywood Hills 467->49, Jos Mun Pokka Pettää 441->45, 2080-luvulla 338->54, Euphoria 206->33
+perinne-suomi-mies (119 tuttua): 69 -> 1  Kulkurin valssi 383->29, Myrskyn jälkeen 367->26, Päivänsäde ja menninkäinen 294->23, Jossu 105->27
+perinne-ulk-yhtye (224 tuttua): 63 -> 0  Macarena 1445->59, 99 Luftballons 1007->88, Golden 682->84, Cotton Eye Joe 562->91
+hitit-2000 (136 tuttua): 60 -> 0  Sonne 529->44, Candy Shop 326->36, Party in the U.S.A. 231->27, Love Story 225->30
+ulkom-popbiisi (226 tuttua): 55 -> 0  Circle of Life 964->92, 99 Luftballons 577->88, Euphoria 272->81, All I Want for Christmas Is You 223->35
+uudet-fi-kaksi-sanaa (134 tuttua): 54 -> 0  Finlandia- Hymni 556->40, Puuttuva palanen 263->22, Vain elämää 252->27, 2080-luvulla 152->30
+hitit-1990 (113 tuttua): 51 -> 0  Myrskyn jälkeen 578->38, Du hast 248->27, Circle of Life 242->31, Join Me in Death 205->40
+perinne-rockbiisi (148 tuttua): 46 -> 0  Pauhaava sydän 331->34, Join Me In Death 203->31, Jos mun pokka pettää 153->39, Kiitos ei ole kirosana 141->20
+perinne-ulk-mies (181 tuttua): 46 -> 0  New York, New York 1053->30, Old Town Road 998->54, Circle of Life 877->64, Blue Suede Shoes 615->56
+hitit-suomi-2010 (84 tuttua): 44 -> 0  Hollywood Hills 181->24, Jos Mun Pokka Pettää 175->22, 2080-luvulla 152->25, Maailman Toisella Puolen 100->21
+ulkom-usa-biisi (231 tuttua): 41 -> 0  Candy Shop 559->94, Master of Puppets 428->69, Come as You Are 311->91, Old Town Road 274->88
+hitit-1980 (110 tuttua): 40 -> 0  Tummat Silmät, Ruskea Tukka 594->30, Master of Puppets 199->42, Paradise City 140->28, Dancing in the Dark 107->45
+perinne-iskelma (93 tuttua): 38 -> 0  Ich Komme 2002->18, Syntisten pöytä 1960->29, Pauhaava sydän 156->32, Kaunis Rietas Onnellinen 136->24
+ulkom-rockbiisi (171 tuttua): 38 -> 0  Total Eclipse of the Heart 371->51, Love Me Tender 310->37, Suspicious Minds 235->44, All You Need Is Love 205->33
+uudet-ulk-kaksi-sanaa (163 tuttua): 34 -> 0  New-York, New-York 20355->37, Hakuna matata 13289->58, Happy Birthday 2446->33, 99 Luftballons 267->49
+hitit-suomi-2000 (68 tuttua): 33 -> 0  Lautturi 60->alle rajan, Fairytale Gone Bad 37->alle rajan, Taivas lyö tulta 30->alle rajan, Nemo 19->alle rajan
+perinne-ulk-nainen (130 tuttua): 33 -> 0  Let It Go 5201->40, Party In The U.S.A. 984->54, Call Me Maybe 568->42, Hot 'n' Cold 210->45
+ulkomainen-yhtye (157 tuttua): 32 -> 0  Foo Fighters 147->24, Black Eyed Peas 80->37, Culture Club 1046->210, Bananarama 962->124
+suomalainen-artisti (267 tuttua): 29 -> 0  Andy McCoy 551->102, Michael Monroe 370->97, Remu Aaltonen 302->91, Matti Nykänen 288->86
+hitit-1970 (73 tuttua): 29 -> 0  Syysunelma 205->23, Vasten auringon siltaa 113->32, Iron Man 80->30, Jolene 50->16
+hitit-ulko-2000 (68 tuttua): 28 -> 0  Sonne 361->27, Candy Shop 180->21, Party in the U.S.A. 119->15, Love Story 116->17
+maat-yhdysvaltalainen-artisti (166 tuttua): 27 -> 0  Lana Del Rey 74->54, HUNTR/X 1518->175, Gene Simmons 1041->186, Slash 1005->177
+perinne-popbiisi (81 tuttua): 27 -> 0  Puuttuva palanen 196->17, Jos Mä Oon Oikee 116->27, Syntisten pöytä 98->20, Lautturi 73->24
+hitit-suomi-1990 (55 tuttua): 26 -> 0  Myrskyn jälkeen 168->15, Join Me in Death 80->16, Teit meistä kauniin 75->alle rajan, Viimeinen 30->alle rajan
+ulkomainen-miesartisti (117 tuttua): 25 -> 0  Justin Timberlake 1846->30, Gene Simmons 892->146, Steven Tyler 886->139, Slash 883->130
+r8-biisi-viisi-sanaa (67 tuttua): 24 -> 0  Oops!... I Did It Again 97->22, Just the Way You Are 94->16, I Wanna Dance with Somebody 66->alle rajan, Who Let the Dogs Out? 46->alle rajan
+hitit-ulko-1990 (58 tuttua): 23 -> 0  Du hast 157->18, Circle of Life 152->21, Thunderstruck 81->alle rajan, Come as You Are 78->23
+hitit-ulko-2010 (74 tuttua): 22 -> 0  Euphoria 110->18, Sorry 64->25, Diamonds 42->33, Levels 41->29
+ulkom-brittibiisi (130 tuttua): 22 -> 0  Circle of Life 862->48, Thinking Out Loud 137->33, Iron Man 128->45, Paranoid 126->37
+s8-artisti-loppuu-n (95 tuttua): 22 -> 0  Remu Aaltonen 294->35, Matti Nykänen 224->31, Kurt Cobain 66->19, Loreen 63->25
+hitit-ulko-1980 (63 tuttua): 20 -> 0  Master of Puppets 111->25, Paradise City 73->alle rajan, Dancing in the Dark 54->27, Another One Bites the Dust 46->alle rajan
+s8-artisti-tupla (122 tuttua): 20 -> 0  Andy McCoy 164->52, Jope Ruonansuu 83->39, Matti Nykänen 82->46, Pikku G 76->43
+yhtye-yksisana (122 tuttua): 20 -> 0  Hevisaurus 256->39, Apocalyptica 91->34, Kotiteollisuus 89->27, Kaseva 956->119
+perinne-suomi-nainen (69 tuttua): 19 -> 0  Tummat silmät, ruskea tukka 172->25, Syysunelma 101->17, Cicciolina 66->alle rajan, Syntisten pöytä 50->22
+s8-artisti-loppuu-a (86 tuttua): 19 -> 0  Ultra Bra 102->35, David Guetta 76->27, Frank Sinatra 61->19, Reino Helismaa 1224->101
+suomalainen-miesartisti (120 tuttua): 18 -> 0  Andy McCoy 231->45, Michael Monroe 156->42, Remu Aaltonen 125->38, Matti Nykänen 118->36
+uudet-fi-biisi-s (43 tuttua): 18 -> 0  Syntisten pöytä 125->alle rajan, Sininen ja valkoinen 76->alle rajan, Syysunelma 40->alle rajan, Sokka irti 18->alle rajan
+ulkom-soulbiisi (41 tuttua): 17 -> 0  Bad 193->alle rajan, Black or White 191->alle rajan, All I Want for Christmas Is You 115->19, Smooth Criminal 90->18
+hitit-suomi-1980 (47 tuttua): 16 -> 0  Tummat Silmät, Ruskea Tukka 185->alle rajan, Kurja matkamies maan 601->84, On Mulla Unelma 567->61, Linda Linda 565->53
+s8-biisi-tunne (28 tuttua): 15 -> 0  Satisfaction 54->alle rajan, Euphoria 20->alle rajan, I Feel Good 3070->47, Ihmisen ikävä toisen luo 328->alle rajan
+hitit-1960 (43 tuttua): 14 -> 0  Here Comes the Sun 40->16, Puhelinlangat laulaa 33->alle rajan, Kuka pelkää Paulaa 487->alle rajan, Gimme Shelter 378->60
+hitit-suomi-1970 (28 tuttua): 14 -> 0  Syysunelma 80->alle rajan, Vasten auringon siltaa 46->alle rajan, Syksyn sävel 18->alle rajan, Reppu ja reissumies 1853->42
+hitit-ulko-1970 (45 tuttua): 14 -> 0  Iron Man 51->23, I Feel Good 8708->69, Highway Star 285->72, Candle in the Wind 227->59
+s8-biisi-ei (41 tuttua): 14 -> 0  Kiitos ei ole kirosana 54->alle rajan, Hips Don't Lie 20->alle rajan, Et voi tulla rajan taa 1866->58, I Don't Dance 1081->56
+nimet-vari (33 tuttua): 12 -> 0  Golden 43->alle rajan, Tummat Silmät, Ruskea Tukka 38->alle rajan, White Christmas 37->alle rajan, Blue Suede Shoes 22->17
+hitit-2020 (40 tuttua): 12 -> 0  Syntisten pöytä 117->alle rajan, Bara bada bastu 26->16, Cicciolina 21->alle rajan, Tattoo 18->alle rajan
+uudet-fi-biisi-t (34 tuttua): 12 -> 0  Tummat silmät, ruskea tukka 50->alle rajan, Teuvo, Maanteiden Kuningas 30->alle rajan, Tämän taivaan alla 192->52, Tom Tom Tom 179->alle rajan
+artnimi-alkaa-s (53 tuttua): 11 -> 0  Stevie Wonder 23->alle rajan, Sting 21->15, Steven Tyler 393->69, Samuli Putro 337->36
+nimet-elain (29 tuttua): 11 -> 0  Hämä-hämähäkki 2392->46, Porsaita Äidin Oomme Kaikki 360->35, Wings of a Butterfly 193->36, Valkoiset Tiikerit 163->alle rajan
+nimet-keho (34 tuttua): 11 -> 0  Cotton Eye Joe 595->alle rajan, Pauhaava sydän 82->alle rajan, Hips Don't Lie 23->alle rajan, Lähtee käsistä 1300->52
+nimet-mina (20 tuttua): 11 -> 0  Jos mä oon oikee 167->alle rajan, Anna mulle piiskaa 37->alle rajan, Anna mulle tähtitaivas 35->alle rajan, Minun tuulessa soi 210->alle rajan
+nimet-kysymys (33 tuttua): 11 -> 3  What a Wonderful World 62->alle rajan, Kuka pelkää Paulaa 455->455, Flashdance... What a Feeling 454->39, Do They Know It's Christmas? 277->140
+maat-yhdysvaltalainen-miesartisti (55 tuttua): 11 -> 0  Gene Simmons 488->69, Slash 472->64, Dave Grohl 459->68, Neil Diamond 399->63
+r8-biisi-toisto (32 tuttua): 11 -> 0  The Number of the Beast 3505->51, It's Crazy It's Party 713->42, I Just Called to Say I Love You 379->alle rajan, Oi Mutsi Mutsi 266->55
+uudet-fi-biisi-k (30 tuttua): 11 -> 0  Kulkurin valssi 63->alle rajan, Kiitos ei ole kirosana 34->alle rajan, Kurja matkamies maan 388->47, Kuka pelkää Paulaa 309->52
+uudet-fi-biisi-l (20 tuttua): 11 -> 0  Levikset repee 71->alle rajan, Lähtee käsistä 246->36, Lapin Jenkka 168->alle rajan, Laivat 131->alle rajan
+s8-biisi-ulk-b (48 tuttua): 11 -> 0  Blue (Da Ba Dee) 40->22, Born to Be Wild 37->alle rajan, Brothers In Arms 171->44, Boombastic 157->52
+maat-yhdysvaltalainen-yhtye (71 tuttua): 10 -> 0  HUNTR/X 458->66, Panic! at the Disco 291->61, TLC 264->33, The Fugees 257->60
+r8-biisi-lyhyt (25 tuttua): 10 -> 0  APT. 599->alle rajan, Numb 51->alle rajan, Stan 48->alle rajan, Roar 33->alle rajan
+ulkom-tanssibiisi (33 tuttua): 10 -> 0  Cotton Eye Joe 36->alle rajan, Symphony 743->45, Sexy and I Know It 440->39, Mr. Saxobeat 308->alle rajan
+uudet-ulk-biisi-ennen-1970 (45 tuttua): 10 -> 0  Blue Suede Shoes 109->23, Here Comes the Sun 52->alle rajan, Can't Buy Me Love 320->65, Ob-La-Di, Ob-La-Da 221->61
+artnimi-yksinimi (78 tuttua): 9 -> 1  Remu Aaltonen 122->38, Ozzy Osbourne 93->26, Gettomasa 59->20, Ruudolf 356->129
+perinne-suomi-englanniksi (37 tuttua): 9 -> 0  Hollywood Hills 43->alle rajan, Join Me In Death 39->alle rajan, Fairytale Gone Bad 38->alle rajan, I Don't Dance 1654->alle rajan
+r8-biisi-nainen-mies (19 tuttua): 9 -> 0  Iron Man 24->alle rajan, Enter Sandman 15->alle rajan, Ukko Nooa 1957->41, Reppu ja reissumies 435->32
+r8-artisti-aeoe (35 tuttua): 9 -> 0  Maustetytöt 38->alle rajan, Fröbelin Palikat 28->alle rajan, Suvi Teräsniska 26->alle rajan, Lauri Tähkä & Elonkerjuu 155->alle rajan
+suomalainen-iskelmalaulaja (60 tuttua): 9 -> 0  Erin 94->29, Samuli Edelmann 93->26, Rauli Badding Somerjoki 68->33, Juha Tapio 37->17
+artnimi-alkaa-m (39 tuttua): 8 -> 0  Michael Monroe 147->18, Matti Nykänen 46->alle rajan, Måneskin 32->alle rajan, Martti Syrjä 258->36
+s8-biisi-my (32 tuttua): 8 -> 0  Olet mun kaikuluotain 239->alle rajan, You'll Be in My Heart 133->43, Welcome to My Life 132->58, Right Here In My Arms 131->alle rajan
+uudet-fi-biisi-p (29 tuttua): 8 -> 0  Puuttuva palanen 130->alle rajan, Pauhaava sydän 75->alle rajan, Poplaulajan Vapaapäivä 168->51, Polte 157->38
+uudet-fi-biisi-h (26 tuttua): 8 -> 0  Hehkuu 21->alle rajan, Hän tanssi kanssa enkeleiden 1460->39, Hetki On Kaunis 334->41, Hullu yö 101->alle rajan
+uudet-ulk-biisi-s (62 tuttua): 8 -> 0  Sonne 78->18, Scatman 431->51, Sommartider 330->93, Stick Season 326->86
+s8-biisi-ulk-c (32 tuttua): 8 -> 0  Candy Shop 95->alle rajan, Circle of Life 53->alle rajan, Come As You Are 50->alle rajan, Call Me Maybe 15->alle rajan
+suomalainen-yhtye (101 tuttua): 7 -> 0  Hevisaurus 59->28, Kapasiteettiyksikkö 521->96, Zero Nine 520->74, Loituma 350->92
+ulkomainen-naisartisti (65 tuttua): 7 -> 0  Nina Simone 328->75, Norah Jones 318->91, Gloria Gaynor 313->60, Billie Holiday 298->83
+artnimi-alkaa-a (42 tuttua): 7 -> 0  Andy McCoy 263->18, Anssi Kela 29->16, Alexi Laiho 260->63, Albert Järvinen 126->50
+nimet-naisennimi (37 tuttua): 7 -> 0  Peppi Pitkätossu 1344->56, Ilona 424->50, Linda Linda 307->61, Jenny from the Block 152->42
+nimet-numero (26 tuttua): 7 -> 0  Another One Bites the Dust 20->alle rajan, First Day of My Life 189->alle rajan, Takes 2 to Tango 151->43, Kahdeksanvuotiaana 118->39
+nimet-elama (15 tuttua): 7 -> 0  Circle of Life 34->alle rajan, Larger Than Life 118->alle rajan, Welcome to My Life 95->alle rajan, First Day of My Life 76->alle rajan
+nimet-ammatti (24 tuttua): 7 -> 0  Rhythm Is a Dancer 567->alle rajan, Asfalttiprinssi 136->alle rajan, Striptease Tanssija 130->40, Ikkunaprinsessa 116->alle rajan
+r8-biisi-fi-e (12 tuttua): 7 -> 0  Elossa Taas 637->alle rajan, Etsin Kunnes Löydän Sun 130->alle rajan, Enkelin silmin 106->alle rajan, Elefantin paino 104->alle rajan
+ulkom-rapbiisi (27 tuttua): 7 -> 0  Old Town Road 33->alle rajan, Candy Shop 16->alle rajan, Montero (Call Me by Your Name) 176->alle rajan, Sunflower 112->42
+ulkom-diskobiisi (22 tuttua): 7 -> 0  Money, Money, Money 172->alle rajan, Mamma Mia 32->alle rajan, Gimme! Gimme! Gimme! (A Man After Midnight) 16->alle rajan, Knowing Me, Knowing You 316->alle rajan
+uudet-fi-biisi-m (31 tuttua): 7 -> 0  Maailman toisella puolen 40->alle rajan, Mustaa kahvia 152->36, Morsian 133->41, Maalaispoika oon 129->alle rajan
+uudet-fi-biisi-a (18 tuttua): 7 -> 0  Aurinko laskee länteen 665->alle rajan, Ai Ai Ai 274->41, Älä tyri nyt 119->alle rajan, Asfalttiprinssi 94->37
+uudet-fi-biisi-ennen-1970 (15 tuttua): 7 -> 0  Päivänsäde ja menninkäinen 22->alle rajan, Leijat 122->36, Ryysyranta 86->alle rajan, Kuningaskobra 83->alle rajan
+artnimi-alkaa-j (43 tuttua): 6 -> 0  Jeans 770->55, Jouni Hynynen 292->alle rajan, Johann Sebastian Bach 239->46, Jussi Hakulinen 222->36
+artnimi-alkaa-t (67 tuttua): 6 -> 0  Tuomas Holopainen 275->52, Toivo Kärki 243->96, The Fugees 171->104, Toni Wirtanen 156->61
+nimet-miehennimi (28 tuttua): 6 -> 0  Cotton Eye Joe 18->alle rajan, Moves Like Jagger 263->38, Petri Ruusunen 164->47, Tom Tom Tom 114->alle rajan
+nimet-kasvi (16 tuttua): 6 -> 0  Cotton Eye Joe 224->alle rajan, Rockin' Around the Christmas Tree 103->alle rajan, Petri Ruusunen 101->alle rajan, Ruusuja Hopeamaljassa 78->alle rajan
+nimet-you (43 tuttua): 6 -> 0  Come as You Are 48->18, Just the Way You Are 38->16, All You Need Is Love 34->alle rajan, You'll Be in My Heart 205->77
+nimet-tie (19 tuttua): 6 -> 0  Old Town Road 29->alle rajan, Matkalaulu 16->alle rajan, Reppu ja reissumies 1111->alle rajan, Roadrunner 129->alle rajan
+hitit-suomi-2020 (20 tuttua): 6 -> 0  Syntisten pöytä 55->alle rajan, Piilotan mun kyyneleet 254->alle rajan, Lady Domina 124->33, Satama 99->alle rajan
+perinne-rapbiisi (29 tuttua): 6 -> 0  Jossu 32->alle rajan, Levikset repee 29->alle rajan, Hehkuu 23->alle rajan, Kyyneleet 434->alle rajan
+r8-yhtye-kolme-sanaa (32 tuttua): 6 -> 0  Black Eyed Peas 28->alle rajan, Von Hertzen Brothers 814->55, Scandinavian Music Group 663->alle rajan, Pelle Miljoona Oy 600->38
+uudet-ulk-biisi-t (43 tuttua): 6 -> 0  Thinking Out Loud 22->alle rajan, Total Eclipse of the Heart 21->alle rajan, The Lazy Song 229->58, Think Twice 198->48
+s8-artisti-loppuu-o (31 tuttua): 6 -> 0  Dingo 134->alle rajan, Samuli Putro 233->alle rajan, Panic! at the Disco 199->45, Ilkka Alanko 177->51
+s8-biisi-ulk-i (29 tuttua): 6 -> 0  Iron Man 50->alle rajan, In da Club 44->15, (I've Had) The Time of My Life 557->alle rajan, Ich will 122->46
+s8-biisi-ulk-g (20 tuttua): 6 -> 0  Golden 22->alle rajan, Gonna Make You Sweat 363->41, Goodbye My Lover 113->alle rajan, Gasolina 97->36
+nimet-love (36 tuttua): 5 -> 0  I Wanna Dance with Somebody 34->alle rajan, Lay All Your Love on Me 188->39, She Will Be Loved 114->alle rajan, Burning Love 110->60
+nimet-me (27 tuttua): 5 -> 0  Without Me 55->alle rajan, It Wasn't Me 600->32, Can't Buy Me Love 108->46, Lay All Your Love on Me 81->41
+perinne-suomi-metalli (20 tuttua): 5 -> 0  Join Me In Death 107->alle rajan, Tämän taivaan alla 208->40, Right Here in My Arms 66->alle rajan, Path 63->alle rajan
+r8-biisi-fi-v (24 tuttua): 5 -> 0  Vasten auringon siltaa 26->alle rajan, Viimeinen 25->alle rajan, Valot pimeyksien reunoilla 933->alle rajan, Vasten mun kasvojani 124->alle rajan
+ulkom-kanada-biisi (26 tuttua): 5 -> 0  Sorry 16->alle rajan, Stitches 99->37, Señorita 97->alle rajan, What Do You Mean? 77->alle rajan
+ulkom-metallibiisi (18 tuttua): 5 -> 0  Sonne 24->alle rajan, Du hast 21->alle rajan, Ich will 58->33, Engel 57->alle rajan
+uudet-ulk-biisi-m (23 tuttua): 5 -> 0  Mambo No. 5 18->alle rajan, My Number One 152->alle rajan, Mr. Saxobeat 86->41, My Love 64->34
+uudet-ulk-biisi-h (36 tuttua): 5 -> 0  Happy Birthday 85->alle rajan, Hakuna Matata 29->20, Highway Star 124->42, Hey Joe 84->alle rajan
+uudet-etunimi-matti-mikko (9 tuttua): 5 -> 0  Michael Monroe 34->alle rajan, Pantse Syrjä 153->alle rajan, Asa 36->24, Fredi 35->25
+s8-biisi-tama (12 tuttua): 5 -> 0  Walk This Way 79->alle rajan, Tällä tiellä 75->alle rajan, Born This Way 51->alle rajan, Tästä asti aikaa 39->alle rajan
+s8-biisi-ulk-d (28 tuttua): 5 -> 0  Dancing In the Dark 30->alle rajan, Danger Zone 488->33, Danza Kuduro 140->34, Do They Know It's Christmas? 78->46
+s8-biisi-ulk-w (34 tuttua): 5 -> 0  Who Let the Dogs Out? 39->alle rajan, Waiting For Love 130->37, What Was I Made For? 118->55, Whistle 84->45
+artnimi-alkaa-b (37 tuttua): 4 -> 0  Black Eyed Peas 65->20, Beastie Boys 196->60, Bananarama 124->alle rajan, Billie Holiday 107->51
+artnimi-alkaa-k (36 tuttua): 4 -> 0  Kurt Cobain 28->alle rajan, Kapasiteettiyksikkö 154->57, Kalle Lindroth 134->47, Kaija Kärkinen 84->36
+artnimi-alkaa-p (40 tuttua): 4 -> 0  Pikku G 36->15, Pelle Miljoona Oy 189->62, Pantse Syrjä 163->alle rajan, Pihasoittajat 143->44
+artnimi-alkaa-r (36 tuttua): 4 -> 0  Remu Aaltonen 36->alle rajan, Reino Helismaa 514->54, Ruudolf 129->40, Roope Salminen 121->alle rajan
+nimet-ruoka (13 tuttua): 4 -> 0  Candy Shop 60->alle rajan, Espresso 23->alle rajan, Butterfly 146->alle rajan, Jäätelökesä 70->alle rajan
+nimet-tuuli (7 tuttua): 4 -> 0  Kuussa tuulee 64->alle rajan, Tuulisii 61->alle rajan, Minun tuulessa soi 59->alle rajan, Tuulten Viemää 56->alle rajan
+maat-brittilainen-artisti (84 tuttua): 4 -> 0  Culture Club 615->94, Slash 543->145, Sweet 231->81, Slade 215->63
+r8-biisi-hyva-paha (16 tuttua): 4 -> 0  Fairytale Gone Bad 26->alle rajan, Hyvää Puuta 69->alle rajan, Pahempi toistaan 64->alle rajan, Goodbye My Lover 54->alle rajan
+r8-artisti-nen (33 tuttua): 4 -> 0  Matti Nykänen 18->alle rajan, Cisse Häkkinen 106->54, Matti Salminen 81->44, Albert Järvinen 77->34
+r8-biisi-fi-j (18 tuttua): 4 -> 0  Jos mun pokka pettää 36->alle rajan, Join Me In Death 15->alle rajan, Jaakko kulta 244->alle rajan, Jumppalaulu 111->alle rajan
+s8-biisi-saa (23 tuttua): 4 -> 0  Greased Lightnin' 3010->43, Tuulten Viemää 579->alle rajan, Minun tuulessa soi 92->alle rajan, Kuussa tuulee 89->37
+s8-biisi-taru (22 tuttua): 4 -> 0  Santa Claus Is Coming To Town 317->alle rajan, The Number of the Beast 176->alle rajan, Demons 175->38, Petri Ruusunen 80->43
+s8-biisi-tanssilaji (14 tuttua): 4 -> 0  Kulkurin valssi 21->alle rajan, Takes 2 to Tango 87->alle rajan, Lapin Jenkka 78->alle rajan, Sultans of Swing 58->alle rajan
+tapahtumat-emma-voittaja (144 tuttua): 4 -> 0  Jope Ruonansuu 145->81, Remu Aaltonen 138->85, Pate Mustajärvi 114->43, BESS 111->61
+uudet-ulk-biisi-p (25 tuttua): 4 -> 0  Party In the U.S.A. 16->alle rajan, Paint The Town Red 87->36, Problem 68->alle rajan, Patience 62->44
+uudet-ulk-biisi-a (26 tuttua): 4 -> 0  APT. 34->alle rajan, Another Brick in the Wall 158->alle rajan, Arcade 106->alle rajan, Axel F 96->alle rajan
+s8-biisi-menna (11 tuttua): 4 -> 0  Fairytale Gone Bad 41->alle rajan, Lähtee käsistä 153->alle rajan, Gone With The Sin 55->alle rajan, Now You're Gone 52->alle rajan
+s8-biisi-ulk-r (24 tuttua): 4 -> 0  The Real Slim Shady 25->alle rajan, Rather Be 157->alle rajan, Rollin' 149->40, Rise Like a Phoenix 129->alle rajan
+s8-biisi-ulk-f (19 tuttua): 4 -> 0  The Final Countdown 41->alle rajan, Fuego 102->36, Feliz Navidad 61->alle rajan, Fortunate Son 54->alle rajan
+s8-biisi-fi-r (21 tuttua): 4 -> 0  Ruusuja hopeamaljassa 493->alle rajan, Roadrunner 154->alle rajan, Rakkauden Työkalu 93->35, Reppu ja reissumies 72->40
+suomalaiset-alku-k (21 tuttua): 3 -> 0  Kapasiteettiyksikkö 89->alle rajan, Kaija Kärkinen 65->alle rajan, Kalle Lindroth 63->alle rajan
+suomalaiset-alku-l (13 tuttua): 3 -> 0  Laineen Kasperi 82->alle rajan, Lord Est 43->alle rajan, Loituma 41->alle rajan
+artnimi-lyhyt (36 tuttua): 3 -> 1  N.W.A 124->40, Asa 87->58, Rosé 86->101
+artnimi-alkaa-l (31 tuttua): 3 -> 0  Laura Voutilainen 21->alle rajan, Lars Ulrich 110->37, Lauri Tähkä & Elonkerjuu 78->alle rajan
+nimet-tanssi (14 tuttua): 3 -> 0  Hän tanssi kanssa enkeleiden 1067->32, I Don't Dance 146->alle rajan, Striptease Tanssija 88->alle rajan
+nimet-aurinko (6 tuttua): 3 -> 0  Sonne 19->alle rajan, Syypää sun hymyyn 96->alle rajan, Sun täytyy 73->alle rajan
+nimet-poika (8 tuttua): 3 -> 0  Maalaispoika oon 78->alle rajan, Rude Boy 44->alle rajan, Starboy 39->alle rajan
+nimet-perhe (14 tuttua): 3 -> 0  Porsaita Äidin Oomme Kaikki 45->alle rajan, Fortunate Son 43->alle rajan, Piippolan vaari 40->32
+nimet-ala (13 tuttua): 3 -> 0  I Don't Dance 142->32, Don't Start Now 48->alle rajan, They Don't Care About Us 43->alle rajan
+r8-biisi-aina (8 tuttua): 3 -> 0  Ikuinen vappu 20->alle rajan, Forever Yours 45->alle rajan, L'amour toujours 44->alle rajan
+r8-artisti-boy-girl (11 tuttua): 3 -> 0  Leningrad Cowboys 37->alle rajan, Maustetytöt 15->alle rajan, Jukka Poika 36->alle rajan
+s8-biisi-paiva (12 tuttua): 3 -> 0  First Day of My Life 63->alle rajan, Poplaulajan Vapaapäivä 59->alle rajan, Sä Kuulut Päivään Jokaiseen 53->alle rajan
+s8-biisi-kaikki (12 tuttua): 3 -> 0  Porsaita Äidin Oomme Kaikki 118->33, Minä Suojelen Sinua Kaikelta 50->alle rajan, Lay All Your Love on Me 40->alle rajan
+tapahtumat-emma-mies (61 tuttua): 3 -> 0  Jope Ruonansuu 61->34, Remu Aaltonen 58->36, Pate Mustajärvi 50->20
+s8-biisi-alku-i (16 tuttua): 3 -> 0  I Feel Good 2100->33, I Don't Dance 124->alle rajan, I Have Nothing 43->alle rajan
+s8-biisi-ota-anna (14 tuttua): 3 -> 0  The Winner Takes It All 15->alle rajan, Boten Anna 53->alle rajan, Takes 2 to Tango 50->alle rajan
+s8-biisi-fi-i (14 tuttua): 3 -> 0  Ievan Polkka 24->alle rajan, I Don't Dance 86->alle rajan, Ilona 43->alle rajan
+suomalainen-naisartisti (45 tuttua): 2 -> 0  Laura Voutilainen 30->alle rajan, Kaija Kärkinen 138->42
+suomalaiset-alku-m (20 tuttua): 2 -> 0  Michael Monroe 35->alle rajan, Matti Nykänen 24->alle rajan
+suomalaiset-alku-a (21 tuttua): 2 -> 0  Andy McCoy 54->alle rajan, Alexi Laiho 53->alle rajan
+artnimi-elain (24 tuttua): 2 -> 0  Hevisaurus 15->alle rajan, Samantha Fox 76->30
+artnimi-ruoka (12 tuttua): 2 -> 0  Black Eyed Peas 20->alle rajan, Bananarama 35->alle rajan
+artnimi-alkaa-c (32 tuttua): 2 -> 0  Cisse Häkkinen 155->46, Charlie Puth 98->alle rajan
+artnimi-alkaa-g (17 tuttua): 2 -> 0  Gene Simmons 126->alle rajan, Gyllene Tider 83->alle rajan
+artnimi-alkaa-i (10 tuttua): 2 -> 0  Ilkka Alanko 46->alle rajan, Ida Paul 42->alle rajan
+artnimi-alkaa-n (16 tuttua): 2 -> 0  Nelli Matula 97->alle rajan, N.W.A 47->alle rajan
+nimet-rakkaus (6 tuttua): 2 -> 0  Rakkauden Työkalu 141->alle rajan, Vuosisadan Rakkaustarina 64->alle rajan
+nimet-tytto (14 tuttua): 2 -> 0  California Gurls 55->alle rajan, Punatukkaiselle tytölleni 48->alle rajan
+nimet-sina (9 tuttua): 2 -> 0  Sun täytyy 126->alle rajan, Sä Kuulut Päivään Jokaiseen 84->alle rajan
+nimet-juhla (6 tuttua): 2 -> 0  Party in the U.S.A. 15->alle rajan, It's Crazy It's Party 150->alle rajan
+nimet-silmat (7 tuttua): 2 -> 0  Cotton Eye Joe 80->alle rajan, Hungry Eyes 129->alle rajan
+nimet-tervehdys (9 tuttua): 2 -> 0  Welcome to My Life 44->alle rajan, Hyvää yötä ja huomenta 37->alle rajan
+nimet-sininen (5 tuttua): 2 -> 0  Katson sineen taivaan 30->alle rajan, Sinisten Tähtien Alla 234->alle rajan
+nimet-aika (7 tuttua): 2 -> 0  Summertime Sadness 127->alle rajan, Storytime 48->alle rajan
+nimet-onni (10 tuttua): 2 -> 0  Good Luck, Babe! 110->alle rajan, Happy Xmas (War Is Over) 38->alle rajan
+hitit-ulko-2020 (20 tuttua): 2 -> 0  Padam Padam 100->alle rajan, Dynamite 53->alle rajan
+klassinen-oscar-laulu (16 tuttua): 2 -> 0  Golden 61->12, White Christmas 19->alle rajan
+laulut-isanmaallinen (6 tuttua): 2 -> 1  Olen suomalainen 41->alle rajan, Säkkijärven polkka 61->25
+maat-pohjola-artisti (33 tuttua): 2 -> 0  Tomas Ledin 102->38, Gyllene Tider 90->51
+perinne-ruotsi (36 tuttua): 2 -> 0  Levels 24->alle rajan, Happy New Year 88->40
+r8-biisi-kaunis (12 tuttua): 2 -> 0  Bella Ciao 153->alle rajan, Hetki On Kaunis 85->alle rajan
+r8-biisi-kulta (9 tuttua): 2 -> 0  Golden 29->alle rajan, Jaakko kulta 792->alle rajan
+r8-biisi-rakennus (12 tuttua): 2 -> 0  Candy Shop 36->alle rajan, Pink Pony Club 35->alle rajan
+r8-biisi-fi-o (11 tuttua): 2 -> 0  Oot voimani mun 53->alle rajan, On Mulla Unelma 51->alle rajan
+s8-biisi-valo (8 tuttua): 2 -> 0  Valot pimeyksien reunoilla 74->alle rajan, Dark Side 37->alle rajan
+s8-biisi-tule (8 tuttua): 2 -> 0  Et voi tulla rajan taa 161->alle rajan, Welcome to My Life 48->alle rajan
+ulkom-saksa-biisi (20 tuttua): 2 -> 0  Mambo No. 5 (A Little Bit Of...) 60->alle rajan, Satellite 101->alle rajan
+s8-biisi-kuuma (12 tuttua): 2 -> 0  Vapaus käteen jää 23->alle rajan, Pitkä kuuma kesä 586->alle rajan
+s8-biisi-alku-the (15 tuttua): 2 -> 0  The Lazy Song 62->alle rajan, The Power 50->alle rajan
+s8-artisti-loppuu-i (32 tuttua): 2 -> 0  Toivo Kärki 148->50, Korpiklaani 105->alle rajan
+s8-biisi-ruusu (6 tuttua): 2 -> 1  Petri Ruusunen 97->31, Ruusuja Hopeamaljassa 35->alle rajan
+s8-biisi-fi-n (7 tuttua): 2 -> 0  Norjalainen villapaita 82->alle rajan, No Fear 44->alle rajan
+yhtye-nimi-suomi (49 tuttua): 2 -> 0  Hevisaurus 28->15, Loituma 130->51
+yhtye-etunimi (18 tuttua): 2 -> 0  KAJ 105->alle rajan, The Rose 53->alle rajan
+suomalaiset-alku-s (20 tuttua): 1 -> 0  Steen1 66->alle rajan
+biisit-eppu-normaali (8 tuttua): 1 -> 0  Elossa Taas 100->alle rajan
+biisit-j-karjalainen (7 tuttua): 1 -> 0  Sinisten Tähtien Alla 35->alle rajan
+biisit-jvg (10 tuttua): 1 -> 0  Levikset repee 40->alle rajan
+biisit-kaija-koo (7 tuttua): 1 -> 0  Tuulten Viemää 71->alle rajan
+suomalaiset-alku-j (23 tuttua): 1 -> 0  Jussi Raittinen 80->alle rajan
+suomalaiset-alku-p (21 tuttua): 1 -> 0  Pikku G 16->alle rajan
+suomalaiset-alku-t (24 tuttua): 1 -> 0  Toivo Kärki 61->alle rajan
+artnimi-vari (14 tuttua): 1 -> 0  Black Eyed Peas 24->alle rajan
+artnimi-numero (22 tuttua): 1 -> 0  Pelle Miljoona Oy 102->40
+artnimi-paikka (10 tuttua): 1 -> 0  Whitney Houston 19->alle rajan
+artnimi-the (30 tuttua): 1 -> 0  Black Eyed Peas 31->alle rajan
+artnimi-alkaa-d (27 tuttua): 1 -> 0  Dave Grohl 162->alle rajan
+artnimi-alkaa-e (30 tuttua): 1 -> 0  Esa-Pekka Salonen 155->alle rajan
+artnimi-alkaa-f (12 tuttua): 1 -> 0  The Fugees 42->alle rajan
+artnimi-alkaa-h (18 tuttua): 1 -> 0  HUNTR/X 172->alle rajan
+nimet-yo (5 tuttua): 1 -> 0  Hullu yö 81->alle rajan
+nimet-kesa (7 tuttua): 1 -> 0  Pitkä kuuma kesä 267->alle rajan
+nimet-kuu (4 tuttua): 1 -> 0  Kuussa tuulee 50->alle rajan
+nimet-tahti (10 tuttua): 1 -> 0  Sinisten Tähtien Alla 175->alle rajan
+nimet-taivas (13 tuttua): 1 -> 0  Tämän Taivaan Alla 66->alle rajan
+nimet-rock (10 tuttua): 1 -> 0  Rocket Man 62->alle rajan
+nimet-vaate (6 tuttua): 1 -> 0  Reppu ja reissumies 538->alle rajan
+nimet-enkeli (8 tuttua): 1 -> 0  Hän tanssi kanssa enkeleiden 406->alle rajan
+nimet-hullu (7 tuttua): 1 -> 0  It's Crazy It's Party 114->alle rajan
+nimet-valkoinen (5 tuttua): 1 -> 0  White Christmas 16->alle rajan
+nimet-yksin (5 tuttua): 1 -> 0  Better Off Alone 45->alle rajan
+nimet-joulu (12 tuttua): 1 -> 0  Do They Know It's Christmas? 40->alle rajan
+bm-elton-john (5 tuttua): 1 -> 0  Circle of Life 24->alle rajan
+biisit-jenni-vartiainen (6 tuttua): 1 -> 1  Se oikea 26->24
+biisit-paula-koivuniemi (3 tuttua): 1 -> 0  Kuka pelkää Paulaa 289->alle rajan
+euroviisut-voittajakappale (14 tuttua): 1 -> 0  Hallelujah 16->9
+euroviisut-kieli-fi (10 tuttua): 1 -> 0  Hengaillaan 31->19
+maat-brittilainen-yhtye (46 tuttua): 1 -> 0  Culture Club 242->43
+maat-brittilainen-miesartisti (31 tuttua): 1 -> 0  Slash 219->57
+maat-yhdysvaltalainen-naisartisti (41 tuttua): 1 -> 0  Gloria Estefan 97->33
+r8-biisi-laulu-song (12 tuttua): 1 -> 0  Funeral Song 95->alle rajan
+r8-biisi-koko (6 tuttua): 1 -> 0  Rollin' (The Ballad of Big & Rich) 468->alle rajan
+r8-biisi-viimeinen (4 tuttua): 1 -> 0  First Day of My Life 37->alle rajan
+r8-lastenlaulu-elain (4 tuttua): 1 -> 0  Varpunen jouluaamuna 98->alle rajan
+r8-yhtye-kaksi-sanaa (35 tuttua): 1 -> 0  Wig Wam 86->39
+r8-artisti-ja (6 tuttua): 1 -> 0  Guns N’ Roses 63->alle rajan
+r8-artisti-dj-mc-lil (1 tuttua): 1 -> 0  Bomfunk MC’s 13->alle rajan
+r8-artisti-w (14 tuttua): 1 -> 0  Whitney Houston 15->alle rajan
+s8-biisi-mitta (6 tuttua): 1 -> 0  2080-Luvulla 102->alle rajan
+s8-biisi-ranta (2 tuttua): 1 -> 0  Ryysyranta 51->alle rajan
+s8-biisi-han (5 tuttua): 1 -> 0  Hän tanssi kanssa enkeleiden 320->alle rajan
+suomi-alku-e (14 tuttua): 1 -> 0  Edward Vesala 50->alle rajan
+suomi-alku-i (7 tuttua): 1 -> 0  Ida Paul 31->alle rajan
+suomi-yhtye-alku-k (9 tuttua): 1 -> 0  Kapasiteettiyksikkö 42->alle rajan
+suomi-yhtye-alku-l (6 tuttua): 1 -> 1  Loituma 29->24
+tapahtumat-idols (6 tuttua): 1 -> 0  Erika Vikman 12->alle rajan
+uudet-ulk-biisi-l (34 tuttua): 1 -> 0  The Lazy Song 175->47
+uudet-artisti-lyhenne (16 tuttua): 1 -> 0  Run-DMC 160->29
+uudet-etunimi-juha-jukka (4 tuttua): 1 -> 0  J. Karjalainen 37->alle rajan
+s8-biisi-ylos (10 tuttua): 1 -> 0  Happy Xmas (War Is Over) 2475->alle rajan
+s8-biisi-laulaa (2 tuttua): 1 -> 0  Minun tuulessa soi 37->alle rajan
+s8-biisi-kuningas (8 tuttua): 1 -> 0  Asfalttiprinssi 60->alle rajan
+s8-biisi-takaisin (6 tuttua): 1 -> 0  Elossa Taas 875->alle rajan
+s8-biisi-rikki (5 tuttua): 1 -> 0  Särkyneiden sydänten kulmilla 121->alle rajan
+s8-biisi-katsoa (5 tuttua): 1 -> 0  I Still Haven't Found What I'm Looking For 34->alle rajan
+s8-biisi-feel (7 tuttua): 1 -> 0  Feel The Beat 42->alle rajan
+s8-biisi-jos (5 tuttua): 1 -> 0  Jos mä oon oikee 23->alle rajan
+s8-biisi-ilman (8 tuttua): 1 -> 0  Hän tanssi kanssa enkeleiden 406->alle rajan
+s8-biisi-yksi (8 tuttua): 1 -> 0  Yhtenä iltana 70->alle rajan
+s8-biisi-yhdessa (10 tuttua): 1 -> 0  Teit meistä kauniin 68->alle rajan
+s8-biisi-ulk-n (12 tuttua): 1 -> 0  Now You're Gone 121->alle rajan
+s8-biisi-alku-ei-en (4 tuttua): 1 -> 0  Ei 34->alle rajan
+
+JÄI JÄLJELLE (simuloitu)
+artnimi-yksinimi: Rosé sija 185 73 p
+artnimi-lyhyt: Rosé sija 101 66 p
+nimet-kysymys: Kuka pelkää Paulaa sija 455 83 p, Do They Know It's Christmas? sija 140 69 p, What Was I Made For? sija 78 61 p
+biisit-jenni-vartiainen: Se oikea sija 24 57 p
+laulut-isanmaallinen: Säkkijärven polkka sija 25 49 p
+perinne-suomi-mies: Etsin Kunnes Löydän Sun sija 434 81 p
+suomi-yhtye-alku-l: Loituma sija 24 46 p
+s8-biisi-ruusu: Petri Ruusunen sija 31 46 p
+
+TUNTEMATTOMIA KÄRJESTÄ ALAS (olivat alle 25 p tai lähellä)
+maat-tanskalainen-artisti: King Diamond
+nimet-aurinko: Hier kommt die Sonne; Sol, vind och vatten
+nimet-heart: My Heart Will Go On (Il mio cuore va); My Heart Goes Boom (La Di Da Da)
+nimet-hullu: Maniac 2000; Psychosocial
+nimet-juhla: Reiviluola
+nimet-kasvi: Cotton Eye Joe
+nimet-kulkuneuvo: The Subway
+nimet-kysymys: Balladi Elokuvasta Klaani (Kuutamopellimannimiks?)
+nimet-meri: Mitkä nuo merellä uivat?
+nimet-raha: Rich Flex
+nimet-tuuli: Sol, vind och vatten
+nimet-tytto: Flickorna i Småland; Flickorna på TV2
+nimet-vaate: Boot Scootin' Boogie; Cardigan
+nimet-valkoinen: Bä, bä, vita lamm
+nimet-vuodenaika: Vintersaga
+r8-biisi-kulta: Goldener Reiter
+r8-biisi-tanaan: Tomorrow People
+r8-biisi-vapaa: For You (Fifty Shades Freed)
+s8-biisi-ihana: Me porto bonito
+s8-biisi-kaupunki: Suburban
+s8-biisi-koira-kissa: Bite It Like a Bulldog
+s8-biisi-mitta: 7 Years
+s8-biisi-ranta: The Islander
+s8-biisi-ruusu: Lavender Haze
+s8-biisi-tanssilaji: Boot Scootin' Boogie
+suomi-alku-e: Eevil Stöö
+suomi-alku-g: Ghost Brigade
+suomi-alku-n: Nelli Milan
+uudet-biisi-ruotsi: Vi sitter i Ventrilo och spelar DotA
+yhtye-duo: Marcus & Martinus; Emma & Matilda
+yhtye-etunimi: Emma & Matilda; Marcus & Martinus
+yhtye-naislaulu: Emma & Matilda
+
+KOKOAMISESSA HUOMATTAVA
+1. hitit-biisit-listan vuosikymmentagit syntyvät vasta tee_peli.py:ssä, joten t4-artistit.py sotkee sen järjestyksen (kokeiltu: Cha Cha Cha putosi
+   2020-luvulla sijalle 85, In the Shadows 2000-luvulla 148). Siksi hitit ovat JSONin suosio-kentässä (4000 lukua), ei järjestystiedostossa.
+   Poista hitit-rivit myös tiedostosta yh2-kierrokset-jarjestys.txt (hitit-suomi-1990, hitit-duetto) ennen t4-ajoa.
+2. yh3-pisteet-jarjestys.txt viimeisenä. Sama kysymys voi olla siinä useasti tarkoituksella (t4 ajaa rivit peräkkäin).
+3. Kaksoisasut (Un-Break My Heart / Unbreak My Heart, Tipi-tii / Tipitii, Wannabe / Wanna Be): asu ilman väliviivaa tai väliä antoi 96-100 p.
+   1062 paria yhdistetty JSONissa. Pysyvä korjaus olisi tee_peli.py:n asu()-funktio: vertailu ilman välejä ja välimerkkejä (biisilistat).
+
+UUDELLEEN: node kerays/yh3-kirjoitusasut.mjs; node kerays/yh3-rivit.mjs; node kerays/yh3-hitit-suosio.mjs (lukee valimuisti/yh3/raaka-hitit.json);
+node kerays/yh3-pisteet.mjs [simuloi]. Rakennuksen jälkeen peli2-kopio päivitetään ja 'node kerays/yh3-pisteet.mjs' näyttää todellisen tuloksen.

@@ -1,0 +1,97 @@
+# lista | nimi | sija tai - (on jo listalla) | tagit | aliakset
+uudet-art-1980 | Kenny Loggins | 200 | | Loggins
+uudet-art-1990 | Beck | 260 | | Beck Hansen
+uudet-art-2000 | Beck | 330 | |
+uudet-art-2000 | Kent | 120 | |
+uudet-art-1990 | Safri Duo | 350 | |
+uudet-art-2000 | Safri Duo | 130 | |
+uudet-art-2000 | Robin Thicke | 330 | |
+uudet-art-2010 | Robin Thicke | 160 | |
+uudet-art-2010 | Florence and the Machine | 110 | | Florence + The Machine
+uudet-art-1980 | Baltimora | - | |
+yhtye-kaikki | The Knife | - | duo naislaulu sisarukset |
+yhtye-kaikki | Ash | - | trio |
+yhtye-kaikki | Millencolin | - | vanha |
+yhtye-kaikki | Meshuggah | - | vanha |
+yhtye-kaikki | Wu-Tang Clan | - | vanha |
+yhtye-kaikki | Cypress Hill | - | vanha |
+yhtye-kaikki | Boyzone | 330 | ulk yksisana per-1990 lopettanut |
+yhtye-kaikki | The Staple Singers | 2500 | ulk per-1940 sisarukset naislaulu lopettanut |
+tyylit-artistit-eurodance | Rollergirl | 60 | Q183 henkilo nainen r-laulaja |
+tyylit-artistit-eurodance | Paps'n'Skar | 75 | Q38 yhtye | Paps n Skar
+tyylit-artistit-eurodance | Danzel | 80 | Q31 henkilo mies r-laulaja |
+tyylit-artistit-eurodance | Dance Nation | 90 | Q55 yhtye |
+tyylit-artistit-dj | Vini Vici | 260 | Q801 yhtye |
+tyylit-artistit-dj | Galantis | 70 | Q34 yhtye |
+tyylit-artistit-dj | Four Tet | 260 | Q145 henkilo mies r-dj | Kieran Hebden
+tyylit-artistit-tyttobandit | Dolly Style | 90 | Q34 yhtye |
+suomart-metallilaulaja | Capri Virkkunen | 90 | nainen | Päivi Virkkunen;Capri
+artnimi-artistit | September | - | nainen |
+maat-artistit | September | - | nainen Q34 pohjola |
+artnimi-artistit | Willow | - | nainen |
+maat-artistit | Willow | - | nainen |
+artnimi-artistit | Celeste | - | nainen |
+maat-artistit | Celeste | - | nainen Q145 |
+artnimi-artistit | Medina | - | nainen |
+artnimi-artistit | ROSÉ | - | nainen |
+maat-artistit | ROSÉ | - | nainen |
+artnimi-artistit | Kano | - | mies |
+maat-artistit | Kano | - | mies Q145 |
+ulkomaiset | The Prodigy | - | yhtye Q145 |
+suomalaiset | Neumann | - | mies |
+suomi-artistit | Neumann | - | mies |
+artnimi-artistit | Neumann | - | mies |
+suomalaiset | Kotipelto | - | mies |
+suomi-artistit | Kotipelto | - | mies |
+artnimi-artistit | Kotipelto | - | mies |
+suomalaiset | Arppa | - | mies |
+suomi-artistit | Arppa | - | mies |
+artnimi-artistit | Arppa | - | mies |
+# asuinpaikka (Wikidata P551/P937)
+suomi-artistit | Laura Närhi | - | k-helsinki r-uusimaa |
+suomi-artistit | Paula Vesala | - | k-helsinki r-uusimaa |
+suomi-artistit | Mikko Kuustonen | - | k-helsinki r-uusimaa |
+suomi-artistit | Saara Aalto | - | k-helsinki |
+suomi-artistit | M. A. Numminen | - | k-helsinki r-uusimaa |
+suomi-artistit | Mira Luoti | - | k-helsinki |
+suomi-artistit | Erja Lyytinen | - | k-helsinki |
+suomi-artistit | Laila Kinnunen | - | k-helsinki |
+suomi-artistit | Vieno Kekkonen | - | k-helsinki |
+suomi-artistit | Yona | - | k-helsinki r-uusimaa |
+suomi-artistit | Iisa | - | k-helsinki |
+suomi-artistit | Blacflaco | - | k-helsinki r-uusimaa |
+suomi-artistit | Mikael Konttinen | - | k-helsinki r-uusimaa |
+suomi-artistit | Kaj Chydenius | - | k-helsinki |
+suomi-artistit | Ansa Ikonen | - | k-helsinki r-uusimaa |
+suomi-artistit | Jesse Markin | - | k-helsinki |
+suomi-artistit | Pekka Streng | - | k-helsinki k-tampere |
+suomi-artistit | Heikki Salo | - | k-tampere r-pirkanmaa |
+suomi-artistit | Jani Wickholm | - | k-tampere r-pirkanmaa |
+suomi-artistit | Tuomas Kauhanen | - | k-helsinki |
+suomi-artistit | Noah Kin | - | k-helsinki r-uusimaa |
+# MusicBrainz: area / begin-area
+suomi-artistit | averagekidluke | - | k-helsinki r-uusimaa |
+suomi-artistit | View | - | k-helsinki r-uusimaa |
+suomi-artistit | Ainoa | - | k-helsinki r-uusimaa |
+suomi-artistit | Jore & Zpoppa | - | k-helsinki r-uusimaa |
+suomi-artistit | Karim B | - | k-helsinki r-uusimaa |
+suomi-artistit | Sairas T | - | k-helsinki r-uusimaa |
+suomi-artistit | Silkinpehmee | - | k-helsinki r-uusimaa |
+suomi-artistit | T.O.A. | - | k-helsinki r-uusimaa |
+suomi-artistit | Arppa | - | k-helsinki r-uusimaa |
+suomi-artistit | Nyrkkitappelu | - | k-tampere r-pirkanmaa |
+suomi-artistit | Jami Faltin | - | k-tampere r-pirkanmaa |
+suomi-artistit | Waltteri Torikka | - | k-tampere r-pirkanmaa |
+suomi-artistit | Jambo | - | k-turku r-varsinais-suomi |
+suomi-artistit | Louie Blue | - | k-turku r-varsinais-suomi |
+# MusicBrainz / Wikidata: Pohjanmaa
+suomart-pohjanmaa | Seppo Tammilehto | 150 | mies |
+suomart-pohjanmaa | Johanna Försti | 200 | nainen |
+suomart-pohjanmaa | Kairon; IRSE! | 200 | yhtye | Kairon
+suomart-pohjanmaa | Noitalinna Huraa! | 40 | yhtye | Noitalinna
+suomart-pohjanmaa | Cain's Offering | 180 | yhtye |
+suomart-pohjanmaa | T.T. Purontaka | 220 | mies |
+suomart-pohjanmaa | Arppa | 60 | mies | Aaro Airola
+ihmiset-nayttelijat | Donald Glover | - | | Childish Gambino
+ihmiset-yhtyelaiset | Ronnie James Dio | - | | Dio
+ihmiset-yhtyelaiset | Melanie Brown | - | | Mel B

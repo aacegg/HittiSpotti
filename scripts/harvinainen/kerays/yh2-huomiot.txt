@@ -1,0 +1,40 @@
+YH2: koepelin loput 582 kysymystä (yc2:n 210 jälkeen), noin 36 000 vastausta, noin 60 vastausta kysymystä kohti.
+Korjaukset: data/korjaukset/yh2-kierrokset.json (skripti yh2-kierrokset.py, lähtötiedot -parit.json ja -lajit.json), yh2-kierrokset-jarjestys.txt.
+
+1. KOODIN OUTOUDET (ei korjattu, pelin koodia ei muutettu)
+- tee_peli.py asu() yhdistää vain in'/ing, wanna ja gonna. Yhdistämättä jäivät noin 660 paria, joissa oikein tai väärin
+  kirjoitettu asu antoi 85-100 p, kun pääasu antaa 15-50 p. Korjasin parit käsin (pois + alias), mutta uusi keruu tuo niitä lisää.
+  asu()-sääntöön kannattaa lisätä: välit ja yhdysviivat pois (Un-Break/Unbreak, Every Day/Everyday, Suomi-Neito/Suomineito,
+  Tipi-tii/Tipitii), u=you, ur=your, colour=color, favourite=favorite, 2,000=2000 sekä sulkeet: jos "Nimi (lisäosa)" on
+  tunnettu ja pelkkä "Nimi" tuntematon, sama rivi (Satisfaction, Single Ladies, The Time of My Life, Quit Playing Games).
+- Järjestysrivi yhdelle suppealle kysymykselle siirtää koko listaa: pop-tyyli-rivi nosti 39 poptyyliä (aikuispop, poploore)
+  rockin edelle kysymyksessä "Nimeä musiikkityyli". Rock oli 40., metalli 41. ja jazz 43. Tiedostossani on koko listan rivi
+  lajit-musiikkityyli ja lajit-elektro: ne pitää ajaa pop-tyyli-rivin JÄLKEEN. Etsin saman vian muista jaetuista listoista
+  (valimuisti/yh2/laaja.mjs), eikä vastaavia löytynyt.
+- Vieras alias voittaa: "soittokunta" oli "kaksihenkinen bändi" (100 p), "olé olé olé" oli "ay caramba" (100 p). Korjattu.
+- Väärä arvaus antaa yhä korkeat pisteet: "Marjaana" -> Marjatta 98, "Pinkki" -> Pinky 99, "Hiekkaranta" -> Hiekkarannalla 88,
+  "Hymy" (lehti) -> hymn 58, "pussi" -> keksipaketti 99, "julkkis" -> frederik 100, "tikku" -> tikkaat 83.
+- Osa nimestä kelpaa vain, jos vastaus on tunnettu (tuttuRaja). "Mansikoita" ei löytänyt biisiä Mansikoita Suonenjoella.
+
+2. KYSYMYKSET, JOIHIN OLI VAIKEA KEKSIÄ TAI ARVATA VASTAUSTA
+- tapahtumat-emma-biisi-v (57 vastausta): lähes kaikki tutut hitit hylätään. Pelaaja ei voi tietää, mikä biisi sai Emman.
+- hitit-suomi-listaykkonen: pelaaja ei tiedä listasijaa. Mm. Freestyler, Dancing Queen, Billie Jean ja Sandstorm hylätään.
+- tapahtumat-emma-mies, -nainen, -yhtye: sama ongelma, puolet tutuista nimistä hylätään.
+- ihmiset-alle30-suomi (132 vastausta): ikää ei tiedä. 40 nuorta artistia 60:stä hylättiin.
+- ihmiset-nayttelija-suomi: vaatii sekä laulajan että näyttelijän, eikä rajaa tiedä.
+- yhtye-suomi-1970, -1980, -2000: perustamisvuosi ei ole tiedossa (Popeda, Hanoi Rocks ja Hassisen Kone hylätään 1980-luvulta).
+- r8-yli70-*: ikä ja elossa olo ovat arvausta.
+- yhtye-trio: jäsenmäärä vaihtelee vuosittain.
+- vainelamaa ja kisat-vainelamaa-biisi: kuusi kymmenestä tutusta arvauksesta hylätään.
+- artistikysymykset, joissa en keksinyt viiden hitin jälkeen mitään varmaa: biisit-portion-boys, biisit-kasmir, biisit-movetron,
+  biisit-pikku-g, biisit-hevisaurus, biisit-mikael-gabriel, biisit-kikka, biisit-erin.
+- s8-biisi-ase, s8-biisi-kuva, nimet-peli, nimet-hyvasti: suomeksi tulee mieleen 1-3.
+
+3. EPÄVARMAT, JOITA EN KORJANNUT
+- ihmiset-kuolleet: Dolly Parton, Bonnie Tyler ja Tapani Kansa ovat datassa kuolleina 2020-luvulla. En voinut tarkistaa lähteestä.
+- hitit-suomi-1990 ja muut vuosikymmenet: hylätyt vuodet jätin ennalleen, koska data tietää vuoden minua paremmin.
+- vainelamaa: Pate Mustajärvi, Ismo Alanko, Behm ja J. Karjalainen hylätään. Kausien osallistujat kannattaa tarkistaa.
+- suomart-pohjanmaa: Pohjois-Pohjanmaan artistit (22-Pistepirkko, Mikko Alatalo, Matti Esko) hylätään. Moni pitää niitä pohjanmaalaisina.
+- s8-sana-mikrofoni: dildo ja vibraattori hylätään. Moni kirjoittaa ne vitsinä. Päätös ylläpidolle.
+- lopettanut-tagi: lisäsin sen yhtyeille, jotka ovat lopettaneet ainakin kerran (Oasis, Ultra Bra, Kolmas Nainen, Take That,
+  Westlife, Pantera ...), vaikka osa on palannut. Jos halutaan vain pysyvästi lopettaneet, nämä rivit pois (erät 11 ja 51-52).

@@ -66,7 +66,10 @@ def kirjoita(f, d):
     v.replace(f)
 
 
-KASINID = {"Kemopetrol": "ea65e66b-c6ba-465a-ba18-380423b173b4"}
+KASINID = {"Vilma Alina": "c839d4da-26d5-476f-8e93-ecffff5f2e76", "Dawn of Solace": "59a86277-44a0-4e69-b784-77b93f35c1fe", "Nyrkkitappelu": "bb41e608-b924-4037-9caa-d138502f238b",
+           "Vasas Flora Och Fauna": "060a03a4-cc4b-4cd4-8708-dee9e9d052c7", "Kaihoro": "29e1ee38-8f03-437b-982a-adfc1ac9f348", "Hiski Salomaa": "19914c3c-e6b3-4a89-9c65-d160717ded59",
+           "Kemopetrol": "ea65e66b-c6ba-465a-ba18-380423b173b4", "Gettomasa": "3d52eb30-3917-4d4b-9511-c32d84e3ce5e", "Kumikameli": "f4164dcf-a8d8-4344-9031-dbf8772bb5ec",
+           "Magenta Skycode": "4f15542f-248a-4e61-868d-1e841166e7d5", "Pertti Kurikan Nimipäivät": "728f637b-0a2b-41c0-a2ff-273ab09005a4", "Noitalinna Huraa!": "dbe69d6c-fb74-4da9-8f60-7127f0fe8e72"}
 
 
 def tunnus(n, ID, YF1ID):
@@ -304,12 +307,24 @@ def tee():
     lisaa, alias = collections.defaultdict(dict), collections.defaultdict(lambda: collections.defaultdict(set))
     raportti = {}
 
+    def kirjain(t):
+        """yf2.kirjain, mutta MusicBrainzin iso kirjain säilyy sanassa, jota ei tunneta tavallisena sanana (Harmaa Ferguson)."""
+        u = yf2.kirjain(t)
+        a, b = t.split(), u.split()
+        if t.isupper() or len(a) != len(b):
+            return u
+        return " ".join(x if x[:1].isupper() and not x.isupper() and y == x.lower() and not any(kieli.c["suomeksi"]["w " + w] > (yf2.ISO[x.lower().strip("(),.!?")][x.strip("(),.!?")]) for w in nrm(x).split()) else y for x, y in zip(a, b))
+
     def kielitagi(nimi, k, kl):
         p, sanat = kieli(nimi), nrm(nimi).split()
         if kl in ("sv", "ru") or not sanat:
             return None
         kk = "fi" if p > (-1.2 if kl == "fi" else 0.8 if kl == "en" else 0) else "en" if p < (0.3 if kl == "en" else -0.5) and kl != "fi" else None
         if kk == "fi" and kl == "en" and not (p > 1.2 and yf2.varma_suomi(nimi)):
+            kk = None
+        if re.search(r"tsh|shk|zh|dozhd|njem\b|^(el|la|los|las|le|il) ", nimi.lower()):
+            kk = None
+        if "å" in nimi.lower() or len(set(sanat) & (yf2.VIERAS | set("ein komm mir aus kleines liebes katt med klos litet the trollmors hymn soner sohne skarp kleine lied".split()))) >= 2:
             kk = None
         if re.search(r"\b(och|jag|är|det|på|famn|inte|mitt|din|när|ett|att|av|som|för|und|ich|der|das|que|della|del|por|il|la|le|un|une|les|el|est)\b", nimi.lower()):
             kk = None
@@ -355,7 +370,7 @@ def tee():
                     t = ["suomi", f"suomi-{oma_vk}", f"v-{oma_vk}"]
                 else:
                     continue
-                if kt != "suomeksi" and vanhin == 9999:
+                if kt != "suomeksi" and vanhin == 9999 and not b.get("kasin"):
                     continue
             if r:
                 t = sorted({z for z in t if l != "perinne-biisit-fi" or z in ("suomeksi", "englanniksi", "mies", "nainen", "yhtye") or z[:2] == "g-"} - r["t"] - ({"suomeksi", "englanniksi"} if r["t"] & {"suomeksi", "englanniksi"} else set()))
@@ -375,7 +390,7 @@ def tee():
             N = len(YL[l])
             f = min(.97, osuus)
             if k in SIJA and l != "hitit-biisit":
-                f = min(f, SIJA[k])
+                f = min(f, SIJA[k] if n in iso or n in EKAT or l == "perinne-biisit-fi" else max(SIJA[k], .02))     # cover ei ole tyylilajinsa kärkeä
             s = max(1, int(s0 * N / len(YL["perinne-biisit-fi"]))) if s0 else int(f * N)
             x = lisaa[l].setdefault(k, {"n": nimi, "sijalle": s, "a": [], "t": []})
             if "sijalle" in x:
@@ -388,9 +403,11 @@ def tee():
         omat, lahi = {}, {}
         for sija, k in enumerate(sorted(B, key=lambda k: -(3 * B[k]["single"] + min(B[k]["kok"], 8) + B[k]["n"] / 10))):
             b = B[k]
+            if re.search(r"^\W*#|: [IVX]+\b|oratorio: |the Opera|^Canto |\bTrack \d|\s(I{1,3}|IV|VI{0,3}|IX)$|^(El|La|Los|Las) ", max(b["nimet"], key=b["nimet"].get)) and k not in P:
+                continue
             if re.search(r"\s-?\d\d$", k) and k[:-2].strip(" -") in B:
                 continue
-            nimi = K["nimi"].get(k) or yf2.kirjain(max(b["nimet"], key=lambda x: (not yf2.isot(x) and not x.isupper(), x != x.lower(), b["nimet"][x])))
+            nimi = K["nimi"].get(k) or kirjain(max(b["nimet"], key=lambda x: (not yf2.isot(x) and not x.isupper(), x != x.lower(), b["nimet"][x])))
             ali = []
             nimi = re.sub(r"\s*\[[^\]]*\]$", "", nimi).replace(" — ", " - ")
             if k not in K["nimi"] and (" - " in nimi or "(" in nimi):

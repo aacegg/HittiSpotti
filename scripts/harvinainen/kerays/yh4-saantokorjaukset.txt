@@ -1,0 +1,12 @@
+# Ehdotetut korjaukset biisisaannot.py:hyn (pääsessio tekee). Muoto: kohta | nykyinen -> uusi | mitä korjaa
+# Testattu koko datalla: kerays/yh4-saantotesti.py (poistuvat osumat rivin lopussa).
+LUVUT_FI | \w+toista -> (?!muis|viras|\w*luon)\w+toista | muistoista, virastoista, ilmoitusluontoista eivät ole numeroita
+MIES_FI | (?!yks)\w+mies -> (?!yks|(?:com|ho|huo)mies\Z)\w+mies | commies, homies, huomies (monikko commie/homie)
+nimet-dream fi | haave\w* -> haave(?!ri)\w* | haaveri = onnettomuus
+nimet-vaate fi | \w+hattu -> (?!sahattu|vihattu|uhattu|rahattu)\w+hattu | sahattu, vihattu ovat verbejä
+nimet-enkeli fi | enkel\w* -> enkel(?!beck)\w* | enkelbeckasin on ruotsia ja lintu
+s8-biisi-lento ei | \bfruit fl -> \b(?:john|jon|sean|julian) lennon|\blennon elää|\bfruit fl | Hyvästi John Lennon ei ole lentämistä
+s8-biisi-kaikki ei | \bkaikuu -> \bkaikuu|\bkaikkonen | Ylilääkäri Kaikkonen on sukunimi
+s8-biisi-laulaa ei | (lisää) \bsang pour sang | ranskan sang = veri
+s8-biisi-ihmiset fi | ihmis\w+ -> ihmis(?!ä\b)\w+ | ihmisä
+# nimet-aurinko: sääntö on jo oikein (sun vain englanniksi); vanhat 270 suomalaista "sun"-riviä poistaa yh4-siivous.json.

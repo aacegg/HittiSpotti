@@ -1,0 +1,70 @@
+{
+ "lisaa": {
+  "perinne-biisit-fi": [
+   {
+    "n": "Levikset repee",
+    "t": [
+     "yhtye"
+    ]
+   }
+  ],
+  "perinne-ulk-yhtye": [
+   {
+    "n": "Who Let the Dogs Out",
+    "sijalle": 60
+   }
+  ],
+  "perinne-ulk-nainen": [
+   {
+    "n": "99 Luftballons",
+    "sijalle": 60,
+    "a": [
+     "99 red balloons"
+    ]
+   }
+  ],
+  "ulkom-tanssibiisi": [
+   {
+    "n": "Mambo No. 5",
+    "sijalle": 35,
+    "a": [
+     "Mambo No. 5 (A Little Bit of...)",
+     "mambo number five",
+     "mambo number 5"
+    ]
+   }
+  ]
+ },
+ "tagi_pois": {
+  "hitit-biisit": {
+   "Jos mä oon oikee": [
+    "suomi-1970",
+    "suomi-1980",
+    "suomi-1990",
+    "suomi-2000",
+    "suomi-2020",
+    "v-1970",
+    "v-1980",
+    "v-1990",
+    "v-2000",
+    "v-2020"
+   ],
+   "Kuka pelkää Paulaa": [
+    "suomi-1960",
+    "suomi-1970",
+    "suomi-1980",
+    "suomi-1990",
+    "v-1960",
+    "v-1970",
+    "v-1980",
+    "v-1990"
+   ],
+   "Fields of Gold": [
+    "ulko-1970",
+    "ulko-1980",
+    "v-1970",
+    "v-1980"
+   ]
+  }
+ }
+}

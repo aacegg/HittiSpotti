@@ -44,6 +44,10 @@ Jos teet skriptin, tallenna se scripts/harvinainen/kerays/<sama-nimi>.py. Tarkis
 (json.load) ja se, että jokainen "alias"/"suosio"/"pois"-nimi löytyy listalta täsmälleen.
 
 ## Kiellot
+- OMA HAKEMISTO: aputiedostot vain hakemistoon scripts/harvinainen/valimuisti/<SINUN-NIMESI>/, ei scratchpadiin
+  eikä /tmp-juureen (muiden agenttien tiedostot ovat ylikirjoittuneet).
+- Biisin nimestä näkyviin kysymyksiin ("nimessä on ...", alkukirjain, kaksi sanaa) uusi biisi menee
+  automaattisesti (biisisaannot.py), kun se on yhdellä yleisellä listalla (perinne-biisit-fi, perinne-biisit-ulk, hitit-biisit).
 - Älä aja tee_peli.py:tä, älä tee git-komentoja, älä muuta muita kuin omia tiedostojasi.
 - Älä käytä artistit.json:ia äläkä katso, mitkä kysymykset tulevat minäkin päivänä.
 - Älä lähetä vastauksia pelin palvelimelle (workers.dev). Käytä vain työkalua.

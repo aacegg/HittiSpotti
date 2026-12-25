@@ -1,0 +1,4316 @@
+{
+ "lisaa": {
+  "tyylit-artistit-country": [
+   {
+    "n": "Kari Tapio",
+    "sijalle": 12,
+    "t": [
+     "Q33",
+     "henkilo",
+     "mies",
+     "r-laulaja"
+    ]
+   },
+   {
+    "n": "Matti Esko",
+    "sijalle": 25,
+    "t": [
+     "Q33",
+     "henkilo",
+     "mies",
+     "r-laulaja"
+    ]
+   },
+   {
+    "n": "Mikko Alatalo",
+    "sijalle": 30,
+    "t": [
+     "Q33",
+     "henkilo",
+     "mies",
+     "r-laulaja"
+    ]
+   }
+  ],
+  "nimet2-biisit": [
+   {
+    "n": "Hämeentie",
+    "t": [
+     "tie"
+    ]
+   },
+   {
+    "n": "Dollarihymy",
+    "t": [
+     "raha"
+    ]
+   },
+   {
+    "n": "Pikavippi",
+    "t": [
+     "raha"
+    ]
+   },
+   {
+    "n": "See You Again",
+    "t": [
+     "hyvasti"
+    ]
+   },
+   {
+    "n": "See You Later, Alligator",
+    "t": [
+     "hyvasti"
+    ]
+   },
+   {
+    "n": "Moido",
+    "t": [
+     "hyvasti",
+     "tervehdys"
+    ]
+   },
+   {
+    "n": "Soromnoo",
+    "t": [
+     "hyvasti"
+    ]
+   },
+   {
+    "n": "Moi",
+    "t": [
+     "hyvasti"
+    ]
+   },
+   {
+    "n": "Rockabye",
+    "a": [
+     "Rock A Bye"
+    ],
+    "t": [
+     "hyvasti"
+    ]
+   }
+  ],
+  "laulut-joulu": [
+   {
+    "n": "Oh Holy Night",
+    "a": [
+     "oi jouluyö"
+    ],
+    "t": [
+     "suom"
+    ]
+   },
+   {
+    "n": "Nisse-polkka",
+    "a": [
+     "nissepolkka"
+    ],
+    "t": [
+     "suom"
+    ]
+   }
+  ],
+  "s8-sana-kaiutin": [
+   {
+    "n": "kaiutinpylväs",
+    "sijalle": 60,
+    "a": [
+     "kaiutinpylväät",
+     "kaiutintorni"
+    ]
+   }
+  ],
+  "yhtye-jasenet": [
+   {
+    "n": "Netta Laurenne",
+    "t": [
+     "hevi"
+    ]
+   },
+   {
+    "n": "Rob Zombie",
+    "t": [
+     "hevi"
+    ]
+   }
+  ],
+  "maat-artistit": [
+   {
+    "n": "Anders Glenmark",
+    "sijalle": 300,
+    "t": [
+     "Q34",
+     "mies",
+     "pohjola",
+     "ulk",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Peg Parnevik",
+    "t": [
+     "pohjola"
+    ]
+   },
+   {
+    "n": "Snoh Aalegra",
+    "t": [
+     "pohjola"
+    ]
+   },
+   {
+    "n": "Elliphant",
+    "sijalle": 330,
+    "t": [
+     "Q34",
+     "nainen",
+     "pohjola",
+     "ulk",
+     "v-2010"
+    ]
+   }
+  ],
+  "lajit-aanityypit": [
+   {
+    "n": "pehmeä ääni",
+    "sijalle": 30,
+    "a": [
+     "pehmeä",
+     "pehmeä lauluääni"
+    ]
+   },
+   {
+    "n": "kirkas ääni",
+    "sijalle": 30,
+    "a": [
+     "kirkas",
+     "kirkas lauluääni",
+     "puhdas ääni"
+    ]
+   },
+   {
+    "n": "tumma ääni",
+    "sijalle": 35,
+    "a": [
+     "tumma",
+     "tumma lauluääni"
+    ]
+   },
+   {
+    "n": "raaka ääni",
+    "sijalle": 45,
+    "a": [
+     "raaka",
+     "raakalaulu",
+     "rouhea",
+     "rosoinen",
+     "rosoinen ääni"
+    ]
+   },
+   {
+    "n": "voimakas ääni",
+    "sijalle": 45,
+    "a": [
+     "vahva",
+     "vahva ääni",
+     "voimakas",
+     "iso ääni"
+    ]
+   },
+   {
+    "n": "kuiskaava ääni",
+    "sijalle": 50,
+    "a": [
+     "kuiskaus",
+     "kuiskaava",
+     "hengittävä ääni"
+    ]
+   }
+  ],
+  "suomi-artistit": [
+   {
+    "n": "Perunateatteri",
+    "sijalle": 3000,
+    "t": [
+     "yhtye",
+     "per-1980"
+    ]
+   }
+  ],
+  "laulut-kansan": [
+   {
+    "n": "Hepokatti maantiellä poikittain",
+    "sijalle": 40,
+    "a": [
+     "hepokatti"
+    ]
+   },
+   {
+    "n": "Piiri pieni pyörii",
+    "sijalle": 25
+   },
+   {
+    "n": "Jänis istui maassa",
+    "sijalle": 25
+   }
+  ],
+  "artnimi-artistit": [
+   {
+    "n": "Johnny Rotten",
+    "t": [
+     "n-etu-john"
+    ]
+   },
+   {
+    "n": "The Housemartins",
+    "sijalle": 3500,
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Heather Small",
+    "sijalle": 6000,
+    "t": [
+     "nainen"
+    ]
+   },
+   {
+    "n": "Händel",
+    "sijalle": 1500,
+    "a": [
+     "handel",
+     "haendel"
+    ],
+    "t": [
+     "mies"
+    ]
+   },
+   {
+    "n": "Hall & Oates",
+    "sijalle": 900,
+    "a": [
+     "hall and oates",
+     "hall & oates"
+    ],
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Faija",
+    "t": [
+     "n-suku"
+    ]
+   }
+  ],
+  "tapahtumat-festarit-ulko": [
+   {
+    "n": "Big Slap",
+    "sijalle": 400,
+    "t": [
+     "Q34",
+     "x"
+    ]
+   }
+  ],
+  "suomart-1980": [
+   {
+    "n": "Gösta Sundqvist",
+    "sijalle": 20,
+    "a": [
+     "gösta"
+    ],
+    "t": [
+     "mies"
+    ]
+   }
+  ],
+  "r8-sana-tanssitunti": [
+   {
+    "n": "huono rytmitaju",
+    "sijalle": 150,
+    "a": [
+     "rytmitajuton",
+     "kaksi vasenta jalkaa"
+    ]
+   },
+   {
+    "n": "kipu",
+    "sijalle": 130,
+    "a": [
+     "kipeät lihakset",
+     "venähdys"
+    ]
+   }
+  ],
+  "kisat-musiikkilehti": [
+   {
+    "n": "Blender",
+    "sijalle": 120
+   }
+  ],
+  "s8-sana-tanssivaline": [
+   {
+    "n": "käärme",
+    "sijalle": 120
+   },
+   {
+    "n": "hapsut",
+    "sijalle": 110,
+    "a": [
+     "hapsupuku",
+     "hapsumekko"
+    ]
+   }
+  ],
+  "paikat-biisi-suomipaikka": [
+   {
+    "n": "Suomussalmi",
+    "sijalle": 60
+   },
+   {
+    "n": "Kauhava",
+    "sijalle": 60
+   },
+   {
+    "n": "Kittilä",
+    "sijalle": 120
+   },
+   {
+    "n": "Levi",
+    "sijalle": 50
+   },
+   {
+    "n": "Koskenkorva",
+    "sijalle": 45
+   },
+   {
+    "n": "Toijala",
+    "sijalle": 120
+   },
+   {
+    "n": "Peräseinäjoki",
+    "sijalle": 120
+   },
+   {
+    "n": "Tikkurila",
+    "sijalle": 55
+   },
+   {
+    "n": "Asikkala",
+    "sijalle": 120
+   },
+   {
+    "n": "Rööperi",
+    "sijalle": 48
+   },
+   {
+    "n": "Suonenjoki",
+    "sijalle": 120
+   },
+   {
+    "n": "Hollola",
+    "sijalle": 120
+   },
+   {
+    "n": "Ikaalinen",
+    "sijalle": 120
+   },
+   {
+    "n": "Parkano",
+    "sijalle": 120
+   },
+   {
+    "n": "Jalasjärvi",
+    "sijalle": 120
+   },
+   {
+    "n": "Loviisa",
+    "sijalle": 120
+   },
+   {
+    "n": "Kilpisjärvi",
+    "sijalle": 120
+   },
+   {
+    "n": "Saariselkä",
+    "sijalle": 120
+   },
+   {
+    "n": "Tuusula",
+    "sijalle": 120
+   },
+   {
+    "n": "Pietarsaari",
+    "sijalle": 120
+   },
+   {
+    "n": "Ahvenanmaa",
+    "sijalle": 60
+   },
+   {
+    "n": "Parainen",
+    "sijalle": 120
+   },
+   {
+    "n": "Punavuori",
+    "sijalle": 120
+   },
+   {
+    "n": "Vallila",
+    "sijalle": 120
+   },
+   {
+    "n": "Kruununhaka",
+    "sijalle": 120
+   },
+   {
+    "n": "Jakomäki",
+    "sijalle": 120
+   },
+   {
+    "n": "Mellunmäki",
+    "sijalle": 120
+   },
+   {
+    "n": "Matinkylä",
+    "sijalle": 120
+   },
+   {
+    "n": "Punkaharju",
+    "sijalle": 120
+   },
+   {
+    "n": "Kuortane",
+    "sijalle": 120
+   },
+   {
+    "n": "Lappajärvi",
+    "sijalle": 120
+   },
+   {
+    "n": "Evijärvi",
+    "sijalle": 120
+   },
+   {
+    "n": "Vaala",
+    "sijalle": 120
+   },
+   {
+    "n": "Pyhäjärvi",
+    "sijalle": 120
+   },
+   {
+    "n": "Leppävirta",
+    "sijalle": 120
+   },
+   {
+    "n": "Kuusankoski",
+    "sijalle": 120
+   }
+  ],
+  "paikat-ruoka": [
+   {
+    "n": "Kiisseli",
+    "sijalle": 130
+   },
+   {
+    "n": "Hillo",
+    "sijalle": 130,
+    "a": [
+     "hillopulla",
+     "hillomunkki"
+    ]
+   }
+  ],
+  "tyylit-artistit-lauluntekija": [
+   {
+    "n": "Lasse Mårtenson",
+    "sijalle": 30,
+    "t": [
+     "Q33",
+     "henkilo"
+    ]
+   },
+   {
+    "n": "Herra Ylppö",
+    "sijalle": 45,
+    "t": [
+     "Q33",
+     "henkilo"
+    ]
+   }
+  ],
+  "tilanne-marssi": [
+   {
+    "n": "Silmien välliin",
+    "sijalle": 45,
+    "a": [
+     "silmien väliin"
+    ]
+   },
+   {
+    "n": "Oolannin sota",
+    "sijalle": 40
+   }
+  ],
+  "ihmiset-nayttelijat": [
+   {
+    "n": "Arja Koriseva",
+    "sijalle": 35,
+    "t": [
+     "laulaja",
+     "nainen",
+     "nayttelija",
+     "suomi"
+    ]
+   }
+  ],
+  "nimet-biisit": [
+   {
+    "n": "Puerto Rico",
+    "t": [
+     "maa"
+    ]
+   },
+   {
+    "n": "Suomineito",
+    "a": [
+     "Suomi-Neito"
+    ],
+    "t": [
+     "numero"
+    ]
+   },
+   {
+    "n": "Flickorna på TV2",
+    "a": [
+     "Flickorna på TV 2"
+    ],
+    "t": [
+     "numero"
+    ]
+   }
+  ],
+  "s8-sana-puhetapa": [
+   {
+    "n": "raakkua",
+    "sijalle": 70
+   },
+   {
+    "n": "röhistä",
+    "sijalle": 70
+   },
+   {
+    "n": "kihertää",
+    "sijalle": 70,
+    "a": [
+     "kihistä"
+    ]
+   },
+   {
+    "n": "growlata",
+    "sijalle": 70,
+    "a": [
+     "growlaus",
+     "möristä"
+    ]
+   },
+   {
+    "n": "määkiä",
+    "sijalle": 70,
+    "a": [
+     "mäkättää"
+    ]
+   }
+  ],
+  "suomart-metallilaulaja": [
+   {
+    "n": "Jukka Pelkonen",
+    "sijalle": 45
+   },
+   {
+    "n": "Asim Searah",
+    "sijalle": 70
+   },
+   {
+    "n": "A.W. Yrjänä",
+    "sijalle": 12,
+    "a": [
+     "yrjänä",
+     "aw yrjänä"
+    ]
+   }
+  ],
+  "s8-sana-yhd-musiikki": [
+   {
+    "n": "konserttimusiikki",
+    "sijalle": 120
+   },
+   {
+    "n": "musiikkiteknologia",
+    "sijalle": 120
+   },
+   {
+    "n": "autotallimusiikki",
+    "sijalle": 120
+   },
+   {
+    "n": "musiikkiruutu",
+    "sijalle": 120
+   }
+  ],
+  "hitit-biisit": [
+   {
+    "n": "Blue (Da Ba Dee)",
+    "a": [
+     "Blue"
+    ],
+    "t": [
+     "suomi",
+     "suomi-1950",
+     "suomi-1970",
+     "suomi-1980",
+     "suomi-1990",
+     "suomi-2000",
+     "suomi-2010",
+     "suomi-2020",
+     "ulko-1950",
+     "ulko-1970",
+     "ulko-1980",
+     "ulko-2000",
+     "ulko-2010",
+     "ulko-2020"
+    ]
+   },
+   {
+    "n": "Wish You Were Here",
+    "a": [
+     "Wish U Were Here"
+    ],
+    "t": [
+     "ulko-2010"
+    ]
+   }
+  ],
+  "levyt-kokoelma": [
+   {
+    "n": "Undercover",
+    "a": [
+     "Under Cover"
+    ],
+    "t": [
+     "metalli",
+     "ulko"
+    ]
+   },
+   {
+    "n": "Panorama",
+    "a": [
+     "Pan-orama"
+    ],
+    "t": [
+     "ulko"
+    ]
+   }
+  ],
+  "levyt-soundtrack": [
+   {
+    "n": "Rock Star",
+    "a": [
+     "Rockstar"
+    ],
+    "t": [
+     "ulko",
+     "yksisana"
+    ]
+   }
+  ],
+  "perinne-biisit-fi": [
+   {
+    "n": "Teflon Love",
+    "a": [
+     "Teflonlove"
+    ],
+    "t": [
+     "g-iskelma",
+     "g-pop",
+     "pop"
+    ]
+   },
+   {
+    "n": "Ystävän Laulu",
+    "a": [
+     "Ystävänlaulu"
+    ],
+    "t": [
+     "g-rap",
+     "rap"
+    ]
+   },
+   {
+    "n": "Avaruus",
+    "a": [
+     "Avar Uus"
+    ],
+    "t": [
+     "g-rap"
+    ]
+   }
+  ]
+ },
+ "alias": {
+  "sanat-luontoaani": {
+   "kuikan huuto": [
+    "kaakkuri"
+   ]
+  },
+  "tapahtumat-musikaalit": {
+   "Så som i himmelen (musical)": [
+    "niin kuin taivaassa",
+    "kuin taivaassa",
+    "så som i himmelen"
+   ],
+   "Doctor Zhivago": [
+    "tohtori zivago",
+    "tohtori živago"
+   ]
+  },
+  "kisat-festarit-asia": {
+   "sade": [
+    "huono sää",
+    "sadesää"
+   ],
+   "kaverit": [
+    "kamut",
+    "kaveriporukka",
+    "frendit"
+   ],
+   "pullojen kerääjä": [
+    "panttipullot",
+    "pullonkerääjät"
+   ],
+   "festariromanssi": [
+    "festariheila",
+    "festarirakkaus",
+    "ihastus"
+   ]
+  },
+  "s8-sana-kaiutin": {
+   "soiva kortti": [
+    "musiikkikortti",
+    "soiva postikortti"
+   ]
+  },
+  "s8-sana-keikkajuliste": {
+   "bändin nimi": [
+    "esittäjä",
+    "esittäjät"
+   ],
+   "some": [
+    "somekanavat",
+    "some-tilit"
+   ]
+  },
+  "nimet-biisit": {
+   "Moonlight Sonata": [
+    "kuutamosonaatti"
+   ],
+   "Cruel Summer (Again)": [
+    "Cruel Summer"
+   ],
+   "Nel blu, dipinto di blu (Volare)": [
+    "Nel blu dipinto di blu"
+   ],
+   "Popstar": [
+    "Pop Star"
+   ],
+   "Star Wars (Main Theme)": [
+    "Star Wars"
+   ],
+   "My Heart Goes Boom (La Di Da Da)": [
+    "My Heart Goes Boom"
+   ],
+   "True Colors": [
+    "True Colours"
+   ],
+   "Rock Your Body": [
+    "Rock Ur Body"
+   ],
+   "Kotiviini (Summerwine)": [
+    "Kotiviini"
+   ],
+   "I Love You": [
+    "I Love U"
+   ],
+   "Flashdance": [
+    "Flash Dance"
+   ],
+   "The House of the Rising Sun": [
+    "House of the Risin' Sun"
+   ],
+   "Firestarter": [
+    "FIRE STARTER"
+   ],
+   "Un-Break My Heart": [
+    "Unbreak My Heart"
+   ],
+   "Kesän lapsi": [
+    "Kesänlapsi"
+   ]
+  },
+  "lajit-tanssit": {
+   "Ripaska": [
+    "kasatsu",
+    "kasatsok"
+   ]
+  },
+  "yhtye-jasenet": {
+   "Lzzy Hale": [
+    "lizzy hale",
+    "lizzie hale"
+   ]
+  },
+  "kisat-musiikkilaite": {
+   "kaiutin": [
+    "ämyri",
+    "ämyrit"
+   ],
+   "bluray-soitin": [
+    "Blu-ray-soitin"
+   ]
+  },
+  "lajit-aanityypit": {
+   "basso profondo": [
+    "syvä",
+    "syvä ääni",
+    "syvä basso"
+   ],
+   "vihellysrekisteri": [
+    "pilliääni",
+    "vihellysääni"
+   ],
+   "murina": [
+    "huuto",
+    "huutolaulu",
+    "karjunta"
+   ]
+  },
+  "r8-sana-hiustyyli": {
+   "kiharat": [
+    "kiharainen",
+    "kihara"
+   ],
+   "siili": [
+    "pilotti",
+    "pilottitukka"
+   ],
+   "letit": [
+    "lettipää"
+   ],
+   "jonnetukka": [
+    "jonne-tukka"
+   ]
+  },
+  "r8-biisi-nainen-mies": {
+   "Oh, Pretty Woman": [
+    "pretty woman"
+   ],
+   "Spaceman": [
+    "Space Man"
+   ],
+   "Candyman": [
+    "The Candy Man"
+   ],
+   "Madman": [
+    "Mad Man"
+   ],
+   "Highwayman": [
+    "The Highway Man"
+   ],
+   "Workin' Man (Nowhere to Go)": [
+    "Working Man"
+   ],
+   "Paha mies": [
+    "Pahamies"
+   ],
+   "Mandoliinimies": [
+    "Mandoliini mies"
+   ]
+  },
+  "s8-sana-kouluaani": {
+   "oven paiskaus": [
+    "oven paukahdus",
+    "ovi paukahtaa",
+    "ovien paukkuminen",
+    "ovi"
+   ],
+   "puhe": [
+    "pulina",
+    "papatus",
+    "puheensorina"
+   ],
+   "hyss": [
+    "hyshys",
+    "hyssytys"
+   ],
+   "pallon pomputus": [
+    "pallon pomppiminen",
+    "pallon pomppu"
+   ],
+   "koulun kello": [
+    "soittokello"
+   ],
+   "urkuharmoni": [
+    "urku",
+    "urut"
+   ]
+  },
+  "arki-soitinmerkit": {
+   "Yamaha": [
+    "yahama",
+    "jamaha"
+   ],
+   "Fender": [
+    "stratocaster",
+    "telecaster",
+    "fender stratocaster"
+   ],
+   "Gibson": [
+    "les paul",
+    "flying v",
+    "gibson les paul"
+   ]
+  },
+  "euroviisut-esittajat": {
+   "One More Time": [
+    "nanne grönvall"
+   ]
+  },
+  "tapahtumat-festarit-ulko": {
+   "Sensation": [
+    "sensation white"
+   ]
+  },
+  "suomart-1980": {
+   "Leevi and the Leavings": [
+    "leevi & leavings"
+   ]
+  },
+  "r8-sana-tanssitunti": {
+   "lämmittelyvaatteet": [
+    "verryttelyvaatteet",
+    "verkkarit",
+    "verryttelypuku"
+   ],
+   "tanko": [
+    "tukitanko"
+   ]
+  },
+  "sanat2-treenikamppa": {
+   "bändikaverit": [
+    "ystävät",
+    "kaverit"
+   ],
+   "tyttöystävä": [
+    "groupiet",
+    "groupie",
+    "bändärit",
+    "bändäri"
+   ],
+   "nuotit": [
+    "stemmalaput"
+   ]
+  },
+  "r8-sana-kaupunkiaani": {
+   "auto": [
+    "liikennemelu",
+    "liikenteen melu",
+    "liikenteen humina"
+   ],
+   "polkupyörän kello": [
+    "pyörän soittokello",
+    "soittokello"
+   ],
+   "humalaisen örinä": [
+    "kännikalat",
+    "kännikala",
+    "känniläiset"
+   ],
+   "askeleet": [
+    "jalankulkija",
+    "jalankulkijat",
+    "kävely"
+   ]
+  },
+  "euroviisut-kappaleet": {
+   "Poupée de cire, poupée de son": [
+    "poupée de cire"
+   ]
+  },
+  "artnimi-artistit": {
+   "HUNTR/X": [
+    "huntrix",
+    "huntrx"
+   ]
+  },
+  "kisat-musiikkilehti": {
+   "Billboard": [
+    "billboard magazine"
+   ],
+   "Modern Drummer": [
+    "drum",
+    "drummer"
+   ]
+  },
+  "s8-sana-mikrofoni": {
+   "hiusharja": [
+    "pesuharja"
+   ],
+   "kaulin": [
+    "leivinkaulin",
+    "pulla kaulin"
+   ],
+   "keppi": [
+    "salibandymaila",
+    "pulikka",
+    "sähly maila"
+   ]
+  },
+  "s8-sana-tanssivaline": {
+   "höyhenet": [
+    "sulka",
+    "sulat"
+   ],
+   "saappaat": [
+    "kumisaappaat"
+   ]
+  },
+  "paikat-biisi-suomipaikka": {
+   "Rööperi": [
+    "röba"
+   ],
+   "Kruununhaka": [
+    "krunikka",
+    "krunika"
+   ]
+  },
+  "paikat-ruoka": {
+   "Viini": [
+    "kotiviini"
+   ],
+   "Keitto": [
+    "hernekeitto",
+    "hernesoppa",
+    "soppa"
+   ],
+   "Puuro": [
+    "kaurapuuro"
+   ],
+   "Piirakka": [
+    "mustikkapiirakka",
+    "omenapiirakka"
+   ]
+  },
+  "tilanne-marssi": {
+   "Imperial March": [
+    "imperiumin marssi"
+   ],
+   "Varsovan laulu": [
+    "varsovalaisten marssi",
+    "varsovalainen"
+   ]
+  },
+  "maat-artistit": {
+   "Peg Parnevik": [
+    "peg parnevik"
+   ]
+  },
+  "paikat-keho": {
+   "Peppu": [
+    "pakarat",
+    "pakara"
+   ],
+   "Poski": [
+    "poskipäät",
+    "poskipää"
+   ],
+   "Sormi": [
+    "pikkurilli",
+    "etusormi",
+    "keskisormi",
+    "nimetön"
+   ]
+  },
+  "s8-sana-puusoitin": {
+   "kantele": [
+    "virsikannel"
+   ]
+  },
+  "soittimet": {
+   "basso-ukulele": [
+    "bassoukulele"
+   ]
+  },
+  "biisit-jvg": {
+   "247365": [
+    "247 365"
+   ]
+  },
+  "biisit-kari-tapio": {
+   "Sydänpuoli Säätä Vasten": [
+    "Sydän puoli säätä vasten"
+   ]
+  },
+  "biisit-katri-helena": {
+   "Alta Elva": [
+    "Altaelva"
+   ]
+  },
+  "lajit-tyylit": {
+   "happyhardcore": [
+    "Happy hardcore"
+   ]
+  },
+  "arki-audiomerkit": {
+   "HyperX": [
+    "hyper x"
+   ],
+   "electrovoice": [
+    "Electro-Voice"
+   ],
+   "martin logan": [
+    "MartinLogan"
+   ]
+  },
+  "arki-tanssielokuvat": {
+   "stepsisters": [
+    "Step Sisters"
+   ]
+  },
+  "nimet2-biisit": {
+   "Aserejé (The Ketchup Song)": [
+    "Aserejé"
+   ],
+   "(I Can't Get No) Satisfaction": [
+    "Satisfaction"
+   ],
+   "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)": [
+    "Scatman"
+   ],
+   "Single Ladies (Put a Ring on It)": [
+    "Single Ladies"
+   ],
+   "Vanhojapoikia viiksekkäitä": [
+    "Vanhoja Poikia Viiksekkäitä"
+   ],
+   "I Got You (I Feel Good)": [
+    "I Got U"
+   ],
+   "My Heart Goes Boom (La Di Da Da)": [
+    "My Heart Goes Boom"
+   ],
+   "Wish You Were Here": [
+    "Wish U Were Here"
+   ],
+   "Anti-Hero": [
+    "Antihero"
+   ],
+   "I Love You": [
+    "I Love U"
+   ]
+  },
+  "biisit-frederik": {
+   "Taivaansiniset silmät": [
+    "Taivaan Siniset Silmät"
+   ]
+  },
+  "laulut-elo-biisit": {
+   "Since U Been Gone": [
+    "Since You Been Gone"
+   ],
+   "Only You (And You Alone)": [
+    "Only You"
+   ],
+   "Money (That's What I Want)": [
+    "Money"
+   ],
+   "San Francisco (Be Sure to Wear Flowers in Your Hair)": [
+    "San Francisco"
+   ]
+  },
+  "hitit-biisit": {
+   "Without You": [
+    "Without U"
+   ]
+  },
+  "kisat-keikkapaikka-suomi": {
+   "sello-sali": [
+    "Sellosali"
+   ],
+   "tampereen työväenteatteri": [
+    "Tampereen Työväen Teatteri"
+   ],
+   "botniahalli": [
+    "Botnia-halli"
+   ]
+  },
+  "kisat-vainelamaa-biisi": {
+   "Tuuleksi taivaanrantaan": [
+    "Tuuleksi taivaan rantaan"
+   ]
+  },
+  "kisat-ammatti": {
+   "pianonvirittäjä": [
+    "pianon virittäjä"
+   ],
+   "pop-tähti": [
+    "poptähti"
+   ],
+   "rumpujensoittaja": [
+    "rumpujen soittaja"
+   ]
+  },
+  "kisat-musiikkitermi": {
+   "Piano(forte)": [
+    "piano"
+   ],
+   "mezzoforte": [
+    "Mezzo forte"
+   ],
+   "mezzopiano": [
+    "Mezzo piano"
+   ]
+  },
+  "levyt-soundtrack": {
+   "West Side Story": [
+    "Westside Story"
+   ]
+  },
+  "perinne-tangot": {
+   "Maailmantango": [
+    "Maailman tango"
+   ],
+   "Nuoruustango": [
+    "Nuoruus-tango"
+   ]
+  },
+  "perinne-iskelma": {
+   "Tipi-tii": [
+    "Tipitii"
+   ]
+  },
+  "perinne-fi-rap": {
+   "4 elementtii": [
+    "4Elementtii"
+   ],
+   "Heineidit": [
+    "Hei neidit"
+   ]
+  },
+  "perinne-biisit-fi": {
+   "Suomineito": [
+    "Suomi-Neito"
+   ],
+   "Tipi-tii": [
+    "Tipitii"
+   ],
+   "Kulkurin valssi": [
+    "Kulkurinvalssi"
+   ],
+   "Nuorallatanssija": [
+    "Nuoralla Tanssija"
+   ]
+  },
+  "perinne-fi-nainen": {
+   "Joka päivä ja joka ikinen yö": [
+    "Joka päivä ja jokaikinen yö"
+   ],
+   "Tipi-tii": [
+    "Tipitii"
+   ]
+  },
+  "perinne-fi-metalli": {
+   "Slowburn": [
+    "Slow Burn"
+   ]
+  },
+  "perinne-ulk-nainen": {
+   "I Got You (I Feel Good)": [
+    "I Got U"
+   ],
+   "The Loco-Motion": [
+    "Locomotion"
+   ]
+  },
+  "perinne-ulk-mies": {
+   "True Colors": [
+    "True Colours"
+   ],
+   "Runaway": [
+    "Run Away"
+   ],
+   "Adore You": [
+    "Adore u"
+   ],
+   "What's Going On": [
+    "What's Goin' On"
+   ],
+   "Signed, Sealed, Delivered (I'm Yours)": [
+    "Signed, Sealed, Delivered"
+   ],
+   "Without You": [
+    "Without U"
+   ]
+  },
+  "perinne-ulk-yhtye": {
+   "Otherside": [
+    "The Other Side"
+   ],
+   "Ordinary": [
+    "(O)rdinary"
+   ],
+   "Lollipop (Candyman)": [
+    "Lollipop"
+   ]
+  },
+  "perinne-biisit-ulk": {
+   "Wish You Were Here": [
+    "Wish U Were Here"
+   ],
+   "Rockstar": [
+    "Rock Star"
+   ],
+   "Lovefool": [
+    "Love Fool"
+   ],
+   "Without You": [
+    "Without U"
+   ]
+  },
+  "r8-sana-orkesteri": {
+   "tamtam": [
+    "tam-tam"
+   ]
+  },
+  "r8-biisi-aamu-ilta": {
+   "Aamunkoi": [
+    "Aamun koi"
+   ]
+  },
+  "r8-biisi-aina": {
+   "Forevermore": [
+    "For Evermore",
+    "Forever More"
+   ],
+   "Oulunkyläst ikuisuuteen": [
+    "Oulun kyläst ikuisuuteen"
+   ],
+   "Forever": [
+    "For Ever"
+   ]
+  },
+  "r8-biisi-tanaan": {
+   "Goeiemorgen, morgen": [
+    "Goeie morgen, morgen"
+   ]
+  },
+  "r8-biisi-helvetti": {
+   "Hell on Earth (Front Lines)": [
+    "Hell On Earth"
+   ],
+   "Hellraiser": [
+    "Hell Raiser"
+   ]
+  },
+  "r8-biisi-laulu-song": {
+   "Angelsong": [
+    "The Angel Song"
+   ],
+   "Music Sounds Better with You": [
+    "Music Sounds Better with U"
+   ],
+   "Winter Song": [
+    "Wintersong"
+   ],
+   "Lovesongs (They Kill Me)": [
+    "Love Songs"
+   ],
+   "Redemption Song": [
+    "(Red)emption Song"
+   ]
+  },
+  "r8-biisi-ystava": {
+   "Redneck Friend": [
+    "Red Neck Friend"
+   ]
+  },
+  "r8-biisi-kulta": {
+   "The Goldrush": [
+    "Gold Rush"
+   ],
+   "GoldenEye": [
+    "Golden Eye"
+   ]
+  },
+  "r8-biisi-rakennus": {
+   "Mad House": [
+    "Madhouse"
+   ],
+   "The House of the Rising Sun": [
+    "House of the Risin' Sun"
+   ],
+   "Chateau (Feel Alright)": [
+    "Chateau"
+   ],
+   "Linnanjuhlat": [
+    "Linnan Juhlat"
+   ]
+  },
+  "r8-biisi-vesi": {
+   "The River Man": [
+    "Riverman"
+   ]
+  },
+  "r8-biisi-koko": {
+   "Smalltown Boy": [
+    "Small Town Boy"
+   ],
+   "Small Town": [
+    "Smalltown"
+   ],
+   "Pikkuihminen": [
+    "Pikku Ihminen"
+   ]
+  },
+  "r8-biisi-hyva-paha": {
+   "Goodbye": [
+    "Good Bye"
+   ],
+   "Goodbye My Love": [
+    "Good bye my love"
+   ]
+  },
+  "r8-biisi-viimeinen": {
+   "How Does a Moment Last Forever (Music Box)": [
+    "How Does a Moment Last Forever"
+   ],
+   "Last Goodbye": [
+    "Last Good-bye"
+   ],
+   "Ensisuudelma": [
+    "Ensi suudelma"
+   ]
+  },
+  "r8-biisi-vapaa": {
+   "Set You Free": [
+    "Set U Free"
+   ],
+   "Free Fallin'": [
+    "Freefallin"
+   ]
+  },
+  "r8-biisi-katu-oh": {
+   "Sha-La-La-La-La": [
+    "Shalala Lala"
+   ],
+   "Lala Song": [
+    "La la song"
+   ],
+   "Oh Oh": [
+    "Ohoh!"
+   ],
+   "Oh Na Na": [
+    "Oh NaNa"
+   ]
+  },
+  "r8-biisi-toisto": {
+   "Nel blu, dipinto di blu (Volare)": [
+    "Nel blu dipinto di blu"
+   ],
+   "Hiljaa, Hiljaa, Joulun Kellot Kajahtaa (Softly, Softly Christmas Bells Are Chiming)": [
+    "Hiljaa, hiljaa joulunkellot kajahtaa"
+   ],
+   "Baa, Baa, Black Sheep": [
+    "Baa Baa Blacksheep"
+   ]
+  },
+  "r8-biisi-viisi-sanaa": {
+   "Nel blu, dipinto di blu (Volare)": [
+    "Nel blu dipinto di blu"
+   ],
+   "Waiting for a Girl (Boy) Like You": [
+    "Waiting for a Girl Like You"
+   ],
+   "The House of the Rising Sun": [
+    "House of the Risin' Sun"
+   ],
+   "The Way You Make Me Feel": [
+    "The Way U Make Me Feel"
+   ]
+  },
+  "r8-biisi-lyhyt": {
+   "LALA": [
+    "La La"
+   ],
+   "Koko": [
+    "Ko-Ko"
+   ]
+  },
+  "s8-sana-laulu-elain": {
+   "siilin poika": [
+    "siilinpoika"
+   ]
+  },
+  "s8-biisi-saa": {
+   "Raindrops (Insane)": [
+    "Raindrops"
+   ],
+   "(Love Is Like a) Heat Wave": [
+    "Heatwave",
+    "(Love Is Like A) Heatwave"
+   ],
+   "Rainman": [
+    "Rain Man"
+   ],
+   "(Sinä olet) Aurinko": [
+    "Aurinko"
+   ],
+   "Anyway the Wind Blows": [
+    "Any Way the Wind Blows"
+   ],
+   "Raindance": [
+    "Rain Dance"
+   ]
+  },
+  "s8-biisi-ase": {
+   "Triggerfinger": [
+    "Trigger Finger"
+   ],
+   "Timebomb": [
+    "Time Bomb"
+   ],
+   "Chainsaw Charlie (Murders In The New Morgue)": [
+    "Chainsaw Charlie"
+   ]
+  },
+  "s8-biisi-ilmansuunta": {
+   "Westside": [
+    "west side"
+   ]
+  },
+  "s8-biisi-paiva": {
+   "Someday": [
+    "Some Day"
+   ],
+   "Another Perfect Day (La La Lu)": [
+    "Another Perfect Day"
+   ],
+   "Jokapäivä": [
+    "Joka päivä"
+   ],
+   "Everyday": [
+    "Every Day"
+   ],
+   "Juke Box Saturday Night": [
+    "Jukebox Saturday Night"
+   ],
+   "Onnenpäivä": [
+    "Onnen päivä"
+   ],
+   "Somedays": [
+    "Some Days"
+   ],
+   "Everyday I Have the Blues": [
+    "Every Day I Have the Blues"
+   ]
+  },
+  "s8-biisi-mitta": {
+   "2000 Light Years from Home": [
+    "2,000 Light Years from Home"
+   ]
+  },
+  "s8-biisi-ei": {
+   "Don't You (Forget About Me)": [
+    "Don't U"
+   ],
+   "Never Let You Go": [
+    "Never Let U Go"
+   ],
+   "Nobody": [
+    "No Body"
+   ]
+  },
+  "s8-biisi-tunne": {
+   "(I Can't Get No) Satisfaction": [
+    "Satisfaction"
+   ],
+   "Onnen päivä": [
+    "Onnenpäivä"
+   ],
+   "Missing U": [
+    "Missing You"
+   ],
+   "Get Happy (2024)": [
+    "Get Happy"
+   ],
+   "Glad You Came": [
+    "Glad U Came"
+   ],
+   "Braveheart": [
+    "Brave Heart"
+   ],
+   "Fearless": [
+    "Fear less"
+   ],
+   "Passionfruit": [
+    "Passion Fruit"
+   ],
+   "The Way You Make Me Feel": [
+    "The Way U Make Me Feel"
+   ]
+  },
+  "s8-biisi-ranta": {
+   "Saimaan rannan laulu": [
+    "Saimaanrannan laulu"
+   ],
+   "Tuuleksi Taivaanrantaan": [
+    "Tuuleksi taivaan rantaan"
+   ]
+  },
+  "s8-biisi-metsa": {
+   "Metsänpoika": [
+    "Metsän poika"
+   ]
+  },
+  "s8-biisi-valo": {
+   "Red Lights (Bang Chan, Hyunjin)": [
+    "Red Lights"
+   ],
+   "Shadowside": [
+    "The Shadow Side"
+   ],
+   "Starlight": [
+    "Star Light"
+   ],
+   "LaserLight": [
+    "Laser Light"
+   ],
+   "2000 Light Years from Home": [
+    "2,000 Light Years from Home"
+   ]
+  },
+  "s8-biisi-lento": {
+   "Firefly": [
+    "Fire Fly"
+   ],
+   "Fireflies": [
+    "Fire Flies"
+   ],
+   "Volare (Nel Blu Dipinto Di Blu)": [
+    "Volare (Nel Blu Di Pinto Di Blu)"
+   ]
+  },
+  "s8-biisi-juosta": {
+   "Runaway": [
+    "Run Away"
+   ],
+   "I Ran (So Far Away)": [
+    "I Ran"
+   ]
+  },
+  "s8-biisi-want": {
+   "I Need You": [
+    "I NEED U"
+   ],
+   "You Make Me Wanna...": [
+    "U Make Me Wanna"
+   ],
+   "Do What U Want": [
+    "Do What You Want"
+   ],
+   "How Do U Want It": [
+    "How Do You Want It"
+   ],
+   "Need U (100%)": [
+    "Need You"
+   ],
+   "Do You Wanna Touch Me? (Oh Yeah!)": [
+    "Do You Wanna Touch Me?"
+   ],
+   "Any Way You Want It": [
+    "Anyway You Want It"
+   ],
+   "What You Need": [
+    "What U need?"
+   ],
+   "Bet You Wanna": [
+    "bet u wanna"
+   ],
+   "I Just Wanna Love U (Give It 2 Me)": [
+    "I Just Want to Love You"
+   ],
+   "Solo Quiero (Somebody To Love)": [
+    "Solo Quiero"
+   ],
+   "Whatever You Want": [
+    "Whatever U Want"
+   ],
+   "I Wanna B With You": [
+    "I Wanna B with U"
+   ]
+  },
+  "s8-biisi-tule": {
+   "Welcome to Tomorrow (Are You Ready?)": [
+    "Welcome to Tomorrow"
+   ],
+   "The Comeback Song": [
+    "Come Back Song"
+   ],
+   "Glad You Came": [
+    "Glad U Came"
+   ],
+   "Welcome Home (Sanitarium)": [
+    "Welcome Home"
+   ],
+   "Homecoming": [
+    "Home-Coming"
+   ],
+   "How Come You Don't Call Me Anymore": [
+    "How Come U Don't Call Me Anymore"
+   ]
+  },
+  "s8-biisi-kaikki": {
+   "Every Way That I Can": [
+    "Everyway That I Can"
+   ],
+   "Every Time You Go Away": [
+    "Everytime You Go Away"
+   ],
+   "Everytime": [
+    "Every Time"
+   ],
+   "Everytime You Touch Me": [
+    "Every Time You Touch Me"
+   ],
+   "Everyday": [
+    "Every Day"
+   ],
+   "Everybody's Gotta Learn Sometime": [
+    "Everybody's Got to Learn Sometime"
+   ],
+   "Everytime I Hear Your Name": [
+    "Every Time I Hear Your Name"
+   ],
+   "Everyday I Have the Blues": [
+    "Every Day I Have the Blues"
+   ]
+  },
+  "s8-biisi-my": {
+   "My Heart Goes Boom (La Di Da Da)": [
+    "My Heart Goes Boom"
+   ],
+   "My Hometown": [
+    "My Home Town"
+   ],
+   "Last Night a D.J. Saved My Life": [
+    "Last Night A DJ Saved My Life"
+   ],
+   "Kickstart My Heart": [
+    "Kick Start My Heart"
+   ],
+   "Un-Break My Heart": [
+    "Unbreak My Heart"
+   ],
+   "My Colouring Book": [
+    "My Coloring Book"
+   ],
+   "My Dirty Stream (The Hudson River Song)": [
+    "My Dirty Stream"
+   ]
+  },
+  "s8-biisi-han": {
+   "Have U Seen Her?": [
+    "Have You Seen Her"
+   ],
+   "Meet Her at the Love Parade": [
+    "Meet Her at the Loveparade"
+   ]
+  },
+  "s8-biisi-taru": {
+   "Ghostbusters (I'm Not Afraid)": [
+    "Ghostbusters"
+   ],
+   "We Don't Need Another Hero (Thunderdome)": [
+    "We Don't Need Another Hero"
+   ],
+   "Superheroes": [
+    "Super Heroes"
+   ],
+   "Ghostrider": [
+    "Ghost Rider"
+   ],
+   "Fairytale": [
+    "Fairy Tale"
+   ]
+  },
+  "s8-biisi-soitin": {
+   "Huuliharppu (Antonio)": [
+    "Huuliharppu"
+   ],
+   "Bang a Gong (Get it On)": [
+    "Bang a Gong"
+   ],
+   "Mandoliinimies": [
+    "Mandoliini mies"
+   ]
+  },
+  "s8-biisi-tanssilaji": {
+   "The Loco-Motion": [
+    "Locomotion"
+   ],
+   "Kulkurin valssi": [
+    "Kulkurinvalssi"
+   ],
+   "Partasienivalssi": [
+    "Partasieni valssi"
+   ],
+   "Unelmatango (Tango du reven)": [
+    "Unelma tango"
+   ],
+   "Kohtalonvalssi": [
+    "Kohtalon valssi"
+   ],
+   "Get Up and Boogie (That's Right)": [
+    "Get Up and Boogie"
+   ],
+   "Juhannuspolkka": [
+    "Juhannus-Polkka"
+   ],
+   "Nuoruustango": [
+    "Nuoruus-tango"
+   ],
+   "Kostervalssi": [
+    "Koster-valssi"
+   ]
+  },
+  "sanat-rumpusetti": {
+   "roto-tom": [
+    "rototom"
+   ]
+  },
+  "sanat-festarijuoma": {
+   "lapinkulta": [
+    "lapin kulta"
+   ]
+  },
+  "sanat-festariruoka": {
+   "popcorn": [
+    "pop corn"
+   ]
+  },
+  "sanat-lastenlaulu": {
+   "kehonosat": [
+    "kehon osat"
+   ]
+  },
+  "sanat2-soittoaani": {
+   "pacman": [
+    "pac-man"
+   ]
+  },
+  "teema-humppa": {
+   "Juhannuspolkka": [
+    "Juhannus-Polkka"
+   ],
+   "Takaisin paluu": [
+    "Takaisinpaluu"
+   ]
+  },
+  "teema-eurodance-biisi": {
+   "U & Me": [
+    "You and Me"
+   ],
+   "I Wanna B with U": [
+    "I Wanna B With You"
+   ],
+   "Take Away the Colour": [
+    "Take Away the Color"
+   ],
+   "Because the Night": [
+    "Cause the Night"
+   ],
+   "Only You": [
+    "Only U"
+   ],
+   "Me and You": [
+    "Me & U"
+   ]
+  },
+  "ulkom-brittibiisi": {
+   "(You Keep Me) Hangin' On": [
+    "Hanging On"
+   ],
+   "I Got You (I Feel Good)": [
+    "I Got U"
+   ],
+   "Adore You": [
+    "Adore u"
+   ],
+   "Miss You": [
+    "Miss U"
+   ]
+  },
+  "ulkom-usa-biisi": {
+   "Otherside": [
+    "The Other Side"
+   ],
+   "Rock with You": [
+    "Rock with U"
+   ],
+   "What's Going On": [
+    "What's Goin On"
+   ],
+   "Snow (Hey Oh)": [
+    "Snow"
+   ],
+   "Candyman": [
+    "The Candy Man"
+   ],
+   "Signed, Sealed, Delivered (I'm Yours)": [
+    "Signed, Sealed, Delivered"
+   ]
+  },
+  "ulkom-kanada-biisi": {
+   "Thank U": [
+    "Thank You"
+   ]
+  },
+  "ulkom-rapbiisi": {
+   "Whatever You Like": [
+    "Whatever U Like"
+   ],
+   "Do What U Want": [
+    "Do What You Want"
+   ],
+   "You Don't Know": [
+    "U Don't Know"
+   ],
+   "Without You": [
+    "Without U"
+   ]
+  },
+  "ulkom-rockbiisi": {
+   "Rollin' (Air Raid Vehicle)": [
+    "Rollin'"
+   ],
+   "Otherside": [
+    "The Other Side"
+   ]
+  },
+  "ulkom-metallibiisi": {
+   "Change (In the House of Flies)": [
+    "Change"
+   ]
+  },
+  "ulkom-popbiisi": {
+   "Thank You": [
+    "Thank U"
+   ],
+   "Touch Me (I Want Your Body)": [
+    "Touch Me"
+   ],
+   "Against All Odds (Take a Look at Me Now)": [
+    "Against All Odds"
+   ],
+   "Since U Been Gone": [
+    "Since You Been Gone"
+   ],
+   "Without You": [
+    "Without U"
+   ],
+   "Signed, Sealed, Delivered (I'm Yours)": [
+    "Signed, Sealed, Delivered"
+   ]
+  },
+  "ulkom-tanssibiisi": {
+   "Where Are Ü Now": [
+    "Where Are You Now"
+   ],
+   "Without You": [
+    "Without U"
+   ]
+  },
+  "ulkom-diskobiisi": {
+   "Lady (Hear Me Tonight)": [
+    "Lady"
+   ],
+   "Dance, Dance, Dance (Yowsah, Yowsah, Yowsah)": [
+    "Dance, Dance, Dance"
+   ],
+   "What's Going On": [
+    "What's Goin' On"
+   ]
+  },
+  "ulkom-reggaebiisi": {
+   "Trenchtown Rock": [
+    "Trench Town Rock"
+   ]
+  },
+  "ulkom-kantribiisi": {
+   "Highwayman": [
+    "The Highway Man"
+   ],
+   "Without You": [
+    "Without U"
+   ]
+  },
+  "ulkom-soulbiisi": {
+   "Shake Your Body (Down to the Ground)": [
+    "Shake Your Body"
+   ],
+   "Rock with You": [
+    "Rock with U"
+   ],
+   "With You": [
+    "With U"
+   ],
+   "U Remind Me": [
+    "You Remind Me"
+   ],
+   "Without You": [
+    "Without U"
+   ]
+  },
+  "ulkom-poikabandibiisi": {
+   "I NEED U": [
+    "I Need You"
+   ],
+   "Fallin' (Adrenaline)": [
+    "Falling"
+   ]
+  },
+  "ulkom-tyttobandibiisi": {
+   "Rollercoaster": [
+    "Roller Coaster"
+   ]
+  },
+  "uudet-kirjain-fi": {
+   "Tipi-tii": [
+    "Tipitii"
+   ],
+   "Mikkihiiri merihädässä": [
+    "Mikki Hiiri merihädässä"
+   ],
+   "Kulkurin valssi": [
+    "Kulkurinvalssi"
+   ],
+   "Sun kaa": [
+    "Sunkaa"
+   ],
+   "Pikkuveli": [
+    "Pikku veli"
+   ],
+   "Kyyneleet": [
+    "Kyyn eleet"
+   ],
+   "Kesän lapsi": [
+    "Kesänlapsi"
+   ],
+   "Mandoliinimies": [
+    "Mandoliini mies"
+   ],
+   "Musta lintu": [
+    "Mustalintu"
+   ],
+   "Stand Back": [
+    "Standback"
+   ]
+  },
+  "uudet-kirjain-ulk": {
+   "Pride (In the Name of Love)": [
+    "PRIDE."
+   ],
+   "Touch Me (I Want Your Body)": [
+    "Touch Me"
+   ],
+   "Mamma Mia": [
+    "MAMMAMIA"
+   ],
+   "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)": [
+    "Scatman"
+   ],
+   "Angel Eyes": [
+    "Angeleyes"
+   ],
+   "Miss You": [
+    "Miss U"
+   ],
+   "True Colors": [
+    "True Colours"
+   ],
+   "Marry You": [
+    "Marry U"
+   ],
+   "Teardrops": [
+    "Tear Drops"
+   ],
+   "Starlight": [
+    "Star Light"
+   ],
+   "SexyBack": [
+    "Sexy Back"
+   ],
+   "Lovefool": [
+    "Love Fool"
+   ],
+   "The Way You Make Me Feel": [
+    "The Way U Make Me Feel"
+   ]
+  },
+  "uudet-kaksisanaa-ulk": {
+   "For You (Fifty Shades Freed)": [
+    "For You",
+    "For U"
+   ],
+   "Burning Up (FIRE)": [
+    "Burnin' Up"
+   ],
+   "Miss You": [
+    "Miss U"
+   ],
+   "Only You": [
+    "Only U"
+   ],
+   "True Colors": [
+    "True Colours"
+   ],
+   "The Runaway": [
+    "Run Away"
+   ],
+   "Gypsy Woman (She's Homeless)": [
+    "Gypsy Woman"
+   ],
+   "Redemption Song": [
+    "(Red)emption Song"
+   ],
+   "Without You": [
+    "Without U"
+   ],
+   "Don't You (Forget About Me)": [
+    "Don't You",
+    "Don't U"
+   ],
+   "Adore You": [
+    "Adore U"
+   ]
+  },
+  "uudet-vanha-fi": {
+   "Kuljen taas kotiin päin": [
+    "Kuljen Taas Kotiinpäin"
+   ],
+   "Piilopaikka (You've Got Your Troubles)": [
+    "Piilopaikka"
+   ]
+  },
+  "uudet-vanha-ulk": {
+   "Breakaway": [
+    "Break Away"
+   ]
+  },
+  "uudet-kieli-ruotsi": {
+   "Flickorna på TV2": [
+    "Flickorna på TV 2"
+   ],
+   "Var ska vi sova inatt?": [
+    "Var ska vi sova i natt?"
+   ]
+  },
+  "s8-biisi-ylos": {
+   "Burning Up (FIRE)": [
+    "Burnin' Up"
+   ],
+   "Growing Up (Sloane's Song)": [
+    "Growing Up"
+   ],
+   "Ante Up (Robbin Hoodz Theory)": [
+    "Ante Up"
+   ],
+   "Shakedown": [
+    "Shake Down"
+   ],
+   "Get Up and Boogie (That's Right)": [
+    "Get Up and Boogie"
+   ],
+   "Down 4 U": [
+    "Down 4 You"
+   ],
+   "I'm Goin' Down": [
+    "I'm Going Down"
+   ],
+   "Growin' Up the Hard Way": [
+    "Growing up the Hardway"
+   ],
+   "Shut Down": [
+    "Shutdown"
+   ],
+   "Going Down The Road (I Ain't Gonna Be Treated This Way)": [
+    "Goin' Down the Road"
+   ]
+  },
+  "s8-biisi-uusi": {
+   "Nuorallatanssija": [
+    "Nuoralla Tanssija"
+   ],
+   "Nuoruustango": [
+    "Nuoruus-tango"
+   ],
+   "Youngblood": [
+    "Young Blood"
+   ]
+  },
+  "s8-biisi-kuuma": {
+   "(Love Is Like a) Heat Wave": [
+    "Heatwave",
+    "(Love Is Like A) Heatwave"
+   ],
+   "Hot Girl (Bodies Bodies Bodies)": [
+    "Hot Girl"
+   ]
+  },
+  "s8-biisi-kaupunki": {
+   "Trench Town Rock": [
+    "Trenchtown Rock"
+   ],
+   "CITYBOY": [
+    "City Boy"
+   ],
+   "Summer Night City": [
+    "Summernight City"
+   ],
+   "Chinatown": [
+    "China Town"
+   ],
+   "Stadi (Alicia)": [
+    "Stadi"
+   ],
+   "Lovetown": [
+    "Love Town"
+   ]
+  },
+  "s8-biisi-lapsi": {
+   "Wild Child": [
+    "WILDCHILD"
+   ],
+   "Lastenlaulu": [
+    "Lasten Laulu"
+   ],
+   "Kesän lapsi": [
+    "Kesänlapsi"
+   ],
+   "Moonchild": [
+    "Moon Child"
+   ]
+  },
+  "s8-biisi-taika": {
+   "Wonderboy": [
+    "Wonder Boy"
+   ]
+  },
+  "s8-biisi-kiitos": {
+   "Miten voin kyllin kiittää (Gracias a la Vida)": [
+    "Miten voin kyllin kiittää"
+   ]
+  },
+  "s8-biisi-alku-i": {
+   "I Got You (I Feel Good)": [
+    "I Got U"
+   ],
+   "I Love You": [
+    "I Love U"
+   ],
+   "I Miss You": [
+    "I Miss U"
+   ],
+   "I Got to Find My Baby": [
+    "I Gotta Find My Baby"
+   ],
+   "I Just Wanna Love U (Give It 2 Me)": [
+    "I Just Want to Love You"
+   ],
+   "I'll Be Loving You (Forever)": [
+    "I'll Be Lovin' You"
+   ],
+   "I'm Going Home": [
+    "I’m Goin Home"
+   ],
+   "I Remember You": [
+    "I Remember U"
+   ]
+  },
+  "s8-biisi-koira-kissa": {
+   "Copycat": [
+    "Copy Cat"
+   ]
+  },
+  "s8-biisi-lintu": {
+   "Pahanilmanlinnut": [
+    "Pahan Ilman Linnut"
+   ],
+   "Outolintu": [
+    "Outo Lintu"
+   ],
+   "Lady Bird": [
+    "Ladybird"
+   ]
+  },
+  "s8-biisi-ruusu": {
+   "Lily (My One And Only)": [
+    "Lily"
+   ],
+   "Wildflower": [
+    "Wild Flower"
+   ],
+   "Yönkukka": [
+    "Yön kukka"
+   ]
+  },
+  "s8-biisi-ota-anna": {
+   "Take Me With U": [
+    "Take Me With You"
+   ],
+   "Take Away the Color": [
+    "Take Away the Colour"
+   ],
+   "Take Me in Your Arms (Rock Me a Little While)": [
+    "Take Me in Your Arms"
+   ],
+   "Something's Gotta Give": [
+    "Something's Got To Give"
+   ],
+   "Take You Home": [
+    "Take U Home"
+   ],
+   "Takeaway": [
+    "Take Away"
+   ],
+   "What Does It Take (To Win Your Love)": [
+    "What Does It Take?"
+   ]
+  },
+  "s8-biisi-menna": {
+   "Leave Me Alone": [
+    "leavemealone"
+   ],
+   "Every Time You Go Away": [
+    "Everytime You Go Away"
+   ],
+   "Goin' Crazy": [
+    "Going Crazy"
+   ],
+   "Let You Go": [
+    "Let U Go"
+   ],
+   "Where'd You Go": [
+    "Where'd U Go"
+   ],
+   "Goin' Down": [
+    "Going Down"
+   ],
+   "What's Going On": [
+    "What's Goin On"
+   ],
+   "Meni rahahommat pieleen": [
+    "Meni raha hommatpieleen"
+   ],
+   "Goin' Back": [
+    "Going Back"
+   ],
+   "(Crack It) Something Going On": [
+    "Something Goin' On"
+   ],
+   "Whole Lotta Shakin' Goin' On": [
+    "Whole Lotta Shakin' Going On"
+   ],
+   "Goin' In": [
+    "Going In"
+   ],
+   "Leavin'": [
+    "The Leaving"
+   ],
+   "I Can't Let You Go": [
+    "I Can't Let U Go"
+   ],
+   "I'm Going Home": [
+    "I’m Goin Home"
+   ],
+   "Never Leave You (Uh Oooh, Uh Oooh)": [
+    "Never Leave You"
+   ],
+   "Going Nowhere": [
+    "Goin' Nowhere"
+   ],
+   "Never Let You Go": [
+    "Never Let U Go"
+   ],
+   "Going Down The Road (I Ain't Gonna Be Treated This Way)": [
+    "Goin' Down the Road"
+   ],
+   "It's Goin' Down": [
+    "It's Going Down"
+   ],
+   "There You Go": [
+    "There U Go"
+   ]
+  },
+  "s8-biisi-sweet": {
+   "Candyman": [
+    "The Candy Man",
+    "Candy Man!"
+   ],
+   "Honeybee": [
+    "Honey Bee"
+   ],
+   "Sweetheart": [
+    "Sweet Heart"
+   ],
+   "Honeymoon": [
+    "Honey Moon"
+   ]
+  },
+  "s8-biisi-takaisin": {
+   "Doubleback": [
+    "Double Back"
+   ],
+   "The Comeback Song": [
+    "Come Back Song"
+   ],
+   "Find U Again": [
+    "Find You Again"
+   ],
+   "Back Someday": [
+    "Back Some Day"
+   ],
+   "SexyBack": [
+    "Sexy Back"
+   ]
+  },
+  "s8-biisi-rikki": {
+   "Breakaway": [
+    "Break Away"
+   ],
+   "Breakthru": [
+    "Break Thru"
+   ],
+   "Heartbreak": [
+    "Heart Break"
+   ],
+   "Brokenhearted": [
+    "Broken Hearted"
+   ],
+   "Breakout": [
+    "Break Out"
+   ],
+   "Un-Break My Heart": [
+    "Unbreak My Heart"
+   ],
+   "Broken Promise Land": [
+    "Brokenpromiseland"
+   ]
+  },
+  "s8-biisi-usko-toivo": {
+   "Minä Uskon (I Believe In You)": [
+    "Minä Uskon"
+   ],
+   "Who Do You Believe In": [
+    "Who Do U Believe In"
+   ],
+   "Can You Believe": [
+    "Can U Believe"
+   ]
+  },
+  "s8-biisi-ovi": {
+   "Knocking at Your Door": [
+    "Knockin'at your door"
+   ]
+  },
+  "s8-biisi-muistaa": {
+   "It's Easy to Remember (And So Hard to Forget)": [
+    "It's Easy to Remember"
+   ],
+   "I Remember You": [
+    "I Remember U"
+   ]
+  },
+  "s8-biisi-nukkua": {
+   "Var ska vi sova inatt?": [
+    "Var ska vi sova i natt?"
+   ],
+   "Awake": [
+    "A Wake"
+   ],
+   "Sleeptight": [
+    "Sleep Tight"
+   ]
+  },
+  "s8-biisi-puhua": {
+   "Don't Talk (Put Your Head On My Shoulder)": [
+    "Don't Talk"
+   ],
+   "Say What You Want": [
+    "Say What U Want"
+   ],
+   "Pra Dizer Adeus (I Say Goodbye)": [
+    "Pradizer Adeus (I Say Goodbye)"
+   ],
+   "Beatle Talk (Think For Yourself Vocal Overdubs)": [
+    "Beatle Talk"
+   ],
+   "You Don't Have to Say You Love Me": [
+    "U Don't Have to Say U Love Me"
+   ]
+  },
+  "s8-biisi-katsoa": {
+   "U Got the Look": [
+    "You Got The Look"
+   ],
+   "Mama, Look a BooBoo": [
+    "Mama Look a Boo Boo"
+   ],
+   "peekaboo": [
+    "Peek-a-Boo"
+   ]
+  },
+  "s8-biisi-feel": {
+   "Feelin'": [
+    "The Feeling"
+   ],
+   "Feel Your Love": [
+    "Feel Ur Love"
+   ],
+   "How You Feel": [
+    "How U Feel"
+   ],
+   "Feelin' You": [
+    "Feeling U"
+   ],
+   "Can You Feel It": [
+    "Can U Feel It"
+   ]
+  },
+  "s8-biisi-stop": {
+   "Quit Playing Games (With My Heart)": [
+    "Quit Playing Games"
+   ],
+   "Never Gonna Stop (The Red Red Kroovy)": [
+    "Never Gonna Stop"
+   ],
+   "Stay Awhile": [
+    "Stay a While"
+   ]
+  },
+  "s8-biisi-paras": {
+   "Love You Better": [
+    "Love U Better"
+   ],
+   "Music Sounds Better with You": [
+    "Music Sounds Better with U"
+   ],
+   "Parhainpäin": [
+    "Parhain päin"
+   ],
+   "Make It Better (Forget About Me)": [
+    "Make It Better"
+   ]
+  },
+  "s8-biisi-liike": {
+   "Nothin' Shakin' (But the Leaves on the Trees)": [
+    "Nothin' Shakin'"
+   ],
+   "Shakedown": [
+    "Shake Down"
+   ],
+   "Movin' Out (Anthony's Song)": [
+    "Moving Out"
+   ],
+   "Whole Lotta Shakin' Goin' On": [
+    "Whole Lotta Shakin' Going On"
+   ],
+   "Hyppypeppu (Reet Petite)": [
+    "Hyppypeppu"
+   ]
+  },
+  "s8-biisi-jos": {
+   "If I Were You": [
+    "If I Were U"
+   ]
+  },
+  "s8-biisi-kun": {
+   "C U When U Get There": [
+    "C U When You Get There"
+   ],
+   "QUANDO CHOVE (con Sandy)": [
+    "Quando chove"
+   ],
+   "When We Die (Can We Still Get High?)": [
+    "When We Die"
+   ]
+  },
+  "s8-biisi-nyt": {
+   "Where Are Ü Now": [
+    "Where Are You Now"
+   ]
+  },
+  "s8-biisi-auto": {
+   "Low Rider": [
+    "Lowrider"
+   ],
+   "Joyride": [
+    "Joy Ride"
+   ],
+   "Nightrider": [
+    "Night Rider"
+   ],
+   "Ghostrider": [
+    "Ghost Rider"
+   ],
+   "Drive By": [
+    "Driveby"
+   ],
+   "Sleigh Ride In July": [
+    "Sleighride in July"
+   ]
+  },
+  "s8-biisi-taalla": {
+   "Right Here, Right Now (My Heart Belongs to You)": [
+    "Right Here, Right Now"
+   ],
+   "C U When U Get There": [
+    "C U When You Get There"
+   ],
+   "Got to Be There": [
+    "Gotta Be There"
+   ],
+   "There You Go": [
+    "There U Go"
+   ]
+  },
+  "s8-biisi-vain": {
+   "Just a gigolo (I ain't got nobody)": [
+    "Just a Gigolo"
+   ],
+   "Only You": [
+    "Only U"
+   ],
+   "I Just Wanna Love U (Give It 2 Me)": [
+    "I Just Want to Love You"
+   ],
+   "Just We Two (Mona Lisa)": [
+    "Just We Two"
+   ],
+   "It's Only a Paper Moon": [
+    "It\\'s Only A Paper Moon"
+   ]
+  },
+  "s8-biisi-ilman": {
+   "Stuck with U": [
+    "Stuck with You"
+   ],
+   "Rock with You": [
+    "Rock with U"
+   ],
+   "Ain't Gonna Bump No More (With No Big Fat Woman)": [
+    "Ain't Gonna Bump No More"
+   ],
+   "Me Without U": [
+    "Me Without You"
+   ],
+   "(I Can't Help) Falling in Love With You": [
+    "Falling In Love With You"
+   ],
+   "Lost Without You": [
+    "Lost Without U"
+   ],
+   "With Ur Love": [
+    "With Your Love"
+   ],
+   "Take Me With U": [
+    "Take Me With You"
+   ],
+   "Music Sounds Better with You": [
+    "Music Sounds Better with U"
+   ],
+   "Dance with You": [
+    "Dance (With U)"
+   ],
+   "With You": [
+    "With U"
+   ],
+   "Without You": [
+    "Without U"
+   ]
+  },
+  "s8-biisi-yksi": {
+   "(Come 'Round Here) I'm the One You Need": [
+    "I'm the One You Need"
+   ],
+   "One Night in Heaven (Mayonaka no Angel)": [
+    "One Night in Heaven"
+   ],
+   "You Are the One": [
+    "U Are the One"
+   ]
+  },
+  "s8-biisi-mita": {
+   "Whatever You Want": [
+    "Whatever U Want"
+   ],
+   "Do What U Want": [
+    "Do What You Want"
+   ],
+   "A quoi ça sert l'amour ? (En duo avec Théo Sarapo)": [
+    "À quoi ça sert l'amour"
+   ],
+   "What Happened to You": [
+    "What Happened To U"
+   ],
+   "You Don't Know What Love Is (You Just Do as You're Told)": [
+    "You Don't Know What Love Is"
+   ],
+   "Say What You Want": [
+    "Say What U Want"
+   ],
+   "For What It's Worth": [
+    "For What It S Worth"
+   ],
+   "What You Need": [
+    "What U need?"
+   ],
+   "Mitä Jos?": [
+    "Mitäjos"
+   ],
+   "Whatever": [
+    "What Ever"
+   ],
+   "Do What You Gotta Do": [
+    "Do What U Gotta Do"
+   ],
+   "What Would You Do?": [
+    "What Would U Do?"
+   ]
+  },
+  "s8-biisi-kuin": {
+   "Whatever You Like": [
+    "Whatever U Like"
+   ],
+   "Somebody Like U": [
+    "Somebody Like You"
+   ],
+   "Love Is Like a Heat Wave": [
+    "(Love Is Like A) Heatwave"
+   ],
+   "Hiljaa juuri kuin lammen laine": [
+    "Hiljaa Juuri Kuin Lammenlaine"
+   ],
+   "Lady Like": [
+    "Ladylike"
+   ]
+  },
+  "s8-biisi-yhdessa": {
+   "Hold Onto Our Love": [
+    "Hold On to Our Love"
+   ],
+   "Just We Two (Mona Lisa)": [
+    "Just We Two"
+   ]
+  },
+  "s8-biisi-ylla": {
+   "Overload": [
+    "Over Load"
+   ],
+   "Over You": [
+    "Over U"
+   ],
+   "I'll Never Get Over You (Getting Over Me)": [
+    "I'll Never Get over You"
+   ]
+  },
+  "s8-biisi-loppu": {
+   "Neverending": [
+    "Never Ending"
+   ],
+   "The NeverEnding Story": [
+    "Never Ending Story"
+   ]
+  },
+  "s8-biisi-voima": {
+   "Painovoimaa (Korkeushyppääjän rakkaus)": [
+    "Painovoimaa"
+   ],
+   "Powerplay": [
+    "Power Play"
+   ]
+  },
+  "s8-biisi-herra": {
+   "Lady D'Arbanville": [
+    "Lady D Arbanville"
+   ],
+   "Mr. Niceguy": [
+    "Mr Nice Guy"
+   ],
+   "Lady Like": [
+    "Ladylike"
+   ],
+   "Sad Eyed Lady of the Lowlands": [
+    "Sad-Eyed Lady of the Low Lands"
+   ]
+  },
+  "s8-biisi-ihmiset": {
+   "Somebody Like U": [
+    "Somebody Like You"
+   ],
+   "Pikkuihminen": [
+    "Pikku Ihminen"
+   ],
+   "Everybody's Gotta Learn Sometime": [
+    "Everybody's Got to Learn Sometime"
+   ],
+   "Turo's Xmas Everybody (Merry Xmas Everybody)": [
+    "Turo's Xmas Everybody"
+   ],
+   "Dareka no Tame ni: What Can I Do for Someone?": [
+    "Dareka No Tameni What Can I Do For Someone?"
+   ],
+   "Nobody Like U": [
+    "Nobody Like You"
+   ],
+   "Everybody's Free (To Wear Sunscreen)": [
+    "Everybody's Free"
+   ]
+  },
+  "s8-biisi-tama": {
+   "Every Way That I Can": [
+    "Everyway That I Can"
+   ],
+   "That's Why (I Love You So)": [
+    "That's Why"
+   ],
+   "That's All Right": [
+    "That's Allright"
+   ]
+  },
+  "s8-biisi-ihana": {
+   "All The Pretty Faces (NON - Album Track)": [
+    "All The Pretty Faces"
+   ]
+  },
+  "s8-biisi-kuva": {
+   "Mirrorball": [
+    "Mirror Ball"
+   ],
+   "Rearviewmirror": [
+    "Rearview Mirror"
+   ]
+  },
+  "s8-biisi-ulk-b": {
+   "Blue (Da Ba Dee)": [
+    "BLUE"
+   ],
+   "Break On Through (To the Other Side)": [
+    "Break On Through"
+   ],
+   "Breakaway": [
+    "Break Away"
+   ],
+   "Breakout": [
+    "Break Out!"
+   ],
+   "Better Off (Alone, Pt. III)": [
+    "better off"
+   ],
+   "Back Someday": [
+    "Back Some Day"
+   ],
+   "Bittersweet": [
+    "Bitter Sweet"
+   ],
+   "Babydoll": [
+    "Baby Doll"
+   ],
+   "Burn It Up": [
+    "BURNITUP!"
+   ],
+   "Bumblebee": [
+    "Bumble Bee"
+   ],
+   "Breaking Hearts (Ain't What It Used to Be)": [
+    "Breaking Hearts"
+   ],
+   "Blackout": [
+    "Black Out"
+   ],
+   "Breakthru": [
+    "Break Thru"
+   ],
+   "Bang a Gong (Get It On)": [
+    "Bang a Gong"
+   ],
+   "Boogie Man": [
+    "Boogieman"
+   ]
+  },
+  "s8-biisi-ulk-c": {
+   "Change (In the House of Flies)": [
+    "Change"
+   ],
+   "Cockiness (Love It)": [
+    "Cockiness"
+   ],
+   "Cuerpo (Tumbao)": [
+    "CUERPO"
+   ],
+   "Color Me In": [
+    "Colour Me In"
+   ],
+   "Candyman": [
+    "The Candy Man",
+    "Candy Man"
+   ],
+   "Can You Dig It?": [
+    "Can U Dig It"
+   ],
+   "Cheers (Drink to That)": [
+    "Cheers"
+   ],
+   "COPYCAT": [
+    "Copy Cat"
+   ],
+   "Can You Feel It": [
+    "Can U Feel It"
+   ],
+   "Cold As Christmas (In The Middle Of The Year)": [
+    "Cold as Christmas"
+   ]
+  },
+  "s8-biisi-ulk-d": {
+   "Darkside": [
+    "Dark Side",
+    "The Dark Side"
+   ],
+   "Do You Know (What It Takes)": [
+    "Do You Know"
+   ],
+   "Disease": [
+    "Dis-Ease"
+   ],
+   "Don't Change": [
+    "Dontchange"
+   ],
+   "Danger Zone": [
+    "Dangerzone"
+   ],
+   "Do What U Want": [
+    "Do What You Want"
+   ],
+   "DONTTRUSTME": [
+    "Don't Trust Me"
+   ],
+   "Darkstar": [
+    "Dark Star"
+   ],
+   "Dreamland": [
+    "Dream Land"
+   ],
+   "Don't You": [
+    "Don't U"
+   ],
+   "Downtown": [
+    "Down Town"
+   ],
+   "Doctor (Work It Out)": [
+    "Doctor"
+   ]
+  },
+  "s8-biisi-ulk-w": {
+   "What U See (Is What U Get)": [
+    "What You See"
+   ],
+   "Whatchulookinat (A.K.A. Backing Vox Up)": [
+    "Whatchulookinat"
+   ],
+   "Weekend!": [
+    "Week End"
+   ],
+   "Whole Lotta Shakin' Goin' On": [
+    "Whole Lotta Shakin' Going On"
+   ],
+   "With You": [
+    "With U"
+   ],
+   "Without You": [
+    "Without U"
+   ],
+   "we can't be friends (wait for your love)": [
+    "We Can't Be Friends"
+   ],
+   "Whatever You Want": [
+    "Whatever U Want"
+   ],
+   "What You Need": [
+    "What U need?"
+   ],
+   "The Way You Make Me Feel": [
+    "The Way U Make Me Feel"
+   ],
+   "Welcome Home (Sanitarium)": [
+    "Welcome Home"
+   ],
+   "Who Do You Love": [
+    "Who Do U Love"
+   ]
+  },
+  "s8-biisi-ulk-i": {
+   "I Need You": [
+    "I NEED U"
+   ],
+   "I Believe in You": [
+    "I Believe in U"
+   ],
+   "I Miss You": [
+    "I miss u"
+   ],
+   "In The Death Cell (Love Theme Reprise)": [
+    "In The Death Cell"
+   ],
+   "I Love You": [
+    "I Love U"
+   ],
+   "I GOT YOU": [
+    "I Got U"
+   ],
+   "I Found You": [
+    "I Found U"
+   ],
+   "In The Space Capsule (The Love Theme)": [
+    "In The Space Capsule"
+   ],
+   "I Remember You": [
+    "I Remember U"
+   ]
+  },
+  "s8-biisi-ulk-r": {
+   "Rollin' (Air Raid Vehicle)": [
+    "Rollin'"
+   ],
+   "Runaway": [
+    "Run Away"
+   ],
+   "REDLIGHTS": [
+    "Red Lights"
+   ],
+   "Rendez-vous": [
+    "Rendezvous"
+   ],
+   "Rock Your Body": [
+    "Rock Ur Body"
+   ],
+   "Rock with You": [
+    "Rock With U"
+   ],
+   "Raindance": [
+    "Rain Dance"
+   ],
+   "RITMO (Bad Boys For Life)": [
+    "Ritmo"
+   ],
+   "Rain Man": [
+    "Rainman"
+   ],
+   "Redemption Song": [
+    "(Red)emption Song"
+   ],
+   "React": [
+    "Re-act"
+   ],
+   "Red Flag": [
+    "REDFLAG"
+   ],
+   "Rag Doll": [
+    "Ragdoll"
+   ]
+  },
+  "s8-biisi-ulk-n": {
+   "Nightshift": [
+    "Night Shift"
+   ],
+   "Nonstop": [
+    "Non Stop"
+   ],
+   "Na Na Na": [
+    "NANANA"
+   ],
+   "The NeverEnding Story": [
+    "Never Ending Story"
+   ],
+   "Neon (Lonely People)": [
+    "Neon"
+   ],
+   "(We Ain't Got) Nothin' Yet": [
+    "Nothing Yet"
+   ],
+   "Nevermind": [
+    "Never Mind"
+   ]
+  },
+  "s8-biisi-ulk-g": {
+   "GHOST TOWN": [
+    "Ghosttown"
+   ],
+   "Get-A-Way": [
+    "Get Away"
+   ],
+   "The Game (Triple H)": [
+    "Game"
+   ],
+   "Glad You Came": [
+    "Glad U Came"
+   ],
+   "Growin' Up the Hard Way": [
+    "Growing up the Hardway"
+   ],
+   "Got to Be There": [
+    "Gotta Be There"
+   ]
+  },
+  "s8-biisi-ulk-f": {
+   "Favourite": [
+    "Favorite"
+   ],
+   "Farewell": [
+    "Fare Well"
+   ],
+   "(Keep Feeling) Fascination": [
+    "Fascination"
+   ],
+   "(I Can't Help) Falling in Love With You": [
+    "Falling In Love With You"
+   ],
+   "Forever": [
+    "For Ever"
+   ],
+   "Firestarter": [
+    "Fire Starter"
+   ],
+   "Fireflies": [
+    "Fire Flies"
+   ],
+   "Flashlight": [
+    "Flash Light"
+   ],
+   "Fearless": [
+    "Fear less"
+   ],
+   "Florida!!!": [
+    "Flo Rida"
+   ],
+   "Freakshow": [
+    "Freak Show",
+    "The freak show"
+   ],
+   "Free Fallin'": [
+    "Freefallin"
+   ],
+   "Fairytales": [
+    "Fairy Tales"
+   ],
+   "For You": [
+    "For U"
+   ],
+   "Flickorna på TV2": [
+    "Flickorna på TV 2"
+   ],
+   "From Me to You": [
+    "From Me to U"
+   ],
+   "Falling For You": [
+    "Falling for U"
+   ]
+  },
+  "s8-biisi-fi-r": {
+   "Revolveri (Luokkakokous 2 - Polttarit)": [
+    "Revolveri"
+   ],
+   "Runaway": [
+    "Run Away"
+   ],
+   "Rumarillumarei": [
+    "Ruma-Rilluma-Rei"
+   ]
+  },
+  "s8-biisi-fi-n": {
+   "Nukkumatti": [
+    "Nukku-Matti"
+   ],
+   "Niin kuin ennenkin": [
+    "Niinkuin Ennenkin"
+   ],
+   "Neidonryöstö": [
+    "Neidon ryöstö"
+   ],
+   "Nirunarukengät": [
+    "Niru-Naru kengät"
+   ],
+   "Nuoruustango": [
+    "Nuoruus-tango"
+   ]
+  },
+  "s8-biisi-fi-i": {
+   "Iso Lemmen Pala": [
+    "Iso Lemmenpala"
+   ],
+   "Itsestäänselvää": [
+    "Itsestään selvää"
+   ]
+  },
+  "s8-biisi-alku-you": {
+   "You Want a Battle? (Here's a War)": [
+    "You Want A Battle"
+   ],
+   "You're Gonna Change (Or I'm Gonna Leave)": [
+    "You're Gonna Change"
+   ],
+   "You Gonna Want Me (I Know)": [
+    "You Gonna Want Me"
+   ],
+   "You're My Favorite Song": [
+    "You're My Favourite Song"
+   ]
+  },
+  "s8-biisi-alku-my": {
+   "My Angel (Malaika)": [
+    "My Angel"
+   ],
+   "My Heart Belongs To U": [
+    "My Heart Belongs to You"
+   ],
+   "My Colouring Book": [
+    "My Coloring Book"
+   ]
+  },
+  "s8-biisi-alku-love": {
+   "(Can't Live Without Your) Love and Affection": [
+    "Love and Affection"
+   ],
+   "Love You More": [
+    "Love U More"
+   ],
+   "Love U Like That": [
+    "Love You Like That"
+   ],
+   "Love You Better": [
+    "Love U Better"
+   ],
+   "Love Is Like a Heat Wave": [
+    "(Love Is Like A) Heatwave"
+   ],
+   "Love You": [
+    "Love U"
+   ],
+   "Love You Right": [
+    "Love U Right"
+   ]
+  },
+  "s8-biisi-alku-ma": {
+   "Mä Elän Vieläkin (The Highwayman)": [
+    "Mä Elän Vieläkin"
+   ]
+  }
+ },
+ "pois": {
+  "nimet2-biisit": [
+   "Abbey Road (Documentary)",
+   "Aserejé",
+   "Satisfaction",
+   "Scatman",
+   "Single Ladies",
+   "Vanhoja Poikia Viiksekkäitä",
+   "I Got U",
+   "My Heart Goes Boom",
+   "Wish U Were Here",
+   "Rock A Bye",
+   "Antihero",
+   "I Love U"
+  ],
+  "r8-biisi-nainen-mies": [
+   "Pretty Woman",
+   "Space Man",
+   "The Candy Man",
+   "Mad Man",
+   "The Highway Man",
+   "Working Man",
+   "Pahamies",
+   "Mandoliini mies"
+  ],
+  "soittimet": [
+   "bassoukulele"
+  ],
+  "biisit-jvg": [
+   "247 365"
+  ],
+  "biisit-kari-tapio": [
+   "Sydän puoli säätä vasten"
+  ],
+  "biisit-katri-helena": [
+   "Altaelva"
+  ],
+  "lajit-tyylit": [
+   "Happy hardcore"
+  ],
+  "arki-audiomerkit": [
+   "hyper x",
+   "Electro-Voice",
+   "MartinLogan"
+  ],
+  "arki-tanssielokuvat": [
+   "Step Sisters"
+  ],
+  "nimet-biisit": [
+   "Cruel Summer",
+   "Nel blu dipinto di blu",
+   "Suomi-Neito",
+   "Pop Star",
+   "Star Wars",
+   "My Heart Goes Boom",
+   "True Colours",
+   "Rock Ur Body",
+   "Kotiviini",
+   "Flickorna på TV 2",
+   "I Love U",
+   "Flash Dance",
+   "House of the Risin' Sun",
+   "FIRE STARTER",
+   "Unbreak My Heart",
+   "Kesänlapsi"
+  ],
+  "biisit-frederik": [
+   "Taivaan Siniset Silmät"
+  ],
+  "laulut-elo-biisit": [
+   "Since You Been Gone",
+   "Only You",
+   "Money",
+   "San Francisco"
+  ],
+  "hitit-biisit": [
+   "Blue",
+   "Wish U Were Here",
+   "Without U"
+  ],
+  "kisat-keikkapaikka-suomi": [
+   "Sellosali",
+   "Tampereen Työväen Teatteri",
+   "Botnia-halli"
+  ],
+  "kisat-vainelamaa-biisi": [
+   "Tuuleksi taivaan rantaan"
+  ],
+  "kisat-ammatti": [
+   "pianon virittäjä",
+   "poptähti",
+   "rumpujen soittaja"
+  ],
+  "kisat-musiikkitermi": [
+   "piano",
+   "Mezzo forte",
+   "Mezzo piano"
+  ],
+  "kisat-musiikkilaite": [
+   "Blu-ray-soitin"
+  ],
+  "levyt-kokoelma": [
+   "Under Cover",
+   "Pan-orama"
+  ],
+  "levyt-soundtrack": [
+   "Rockstar",
+   "Westside Story"
+  ],
+  "perinne-tangot": [
+   "Maailman tango",
+   "Nuoruus-tango"
+  ],
+  "perinne-iskelma": [
+   "Tipitii"
+  ],
+  "perinne-fi-rap": [
+   "4Elementtii",
+   "Hei neidit"
+  ],
+  "perinne-biisit-fi": [
+   "Teflonlove",
+   "Suomi-Neito",
+   "Ystävänlaulu",
+   "Tipitii",
+   "Kulkurinvalssi",
+   "Nuoralla Tanssija",
+   "Avar Uus"
+  ],
+  "perinne-fi-nainen": [
+   "Joka päivä ja jokaikinen yö",
+   "Tipitii"
+  ],
+  "perinne-fi-metalli": [
+   "Slow Burn"
+  ],
+  "perinne-ulk-nainen": [
+   "I Got U",
+   "Locomotion"
+  ],
+  "perinne-ulk-mies": [
+   "True Colours",
+   "Run Away",
+   "Adore u",
+   "What's Goin' On",
+   "Signed, Sealed, Delivered",
+   "Without U"
+  ],
+  "perinne-ulk-yhtye": [
+   "The Other Side",
+   "(O)rdinary",
+   "Lollipop"
+  ],
+  "perinne-biisit-ulk": [
+   "Wish U Were Here",
+   "Rock Star",
+   "Love Fool",
+   "Without U"
+  ],
+  "r8-sana-orkesteri": [
+   "tam-tam"
+  ],
+  "r8-sana-hiustyyli": [
+   "jonne-tukka"
+  ],
+  "r8-biisi-aamu-ilta": [
+   "Aamun koi"
+  ],
+  "r8-biisi-aina": [
+   "For Evermore",
+   "Oulun kyläst ikuisuuteen",
+   "Forever More",
+   "For Ever"
+  ],
+  "r8-biisi-tanaan": [
+   "Goeie morgen, morgen"
+  ],
+  "r8-biisi-helvetti": [
+   "Hell On Earth",
+   "Hell Raiser"
+  ],
+  "r8-biisi-laulu-song": [
+   "The Angel Song",
+   "Music Sounds Better with U",
+   "Wintersong",
+   "Love Songs",
+   "(Red)emption Song"
+  ],
+  "r8-biisi-ystava": [
+   "Red Neck Friend"
+  ],
+  "r8-biisi-kulta": [
+   "Gold Rush",
+   "Golden Eye"
+  ],
+  "r8-biisi-rakennus": [
+   "Madhouse",
+   "House of the Risin' Sun",
+   "Chateau",
+   "Linnan Juhlat"
+  ],
+  "r8-biisi-vesi": [
+   "Riverman"
+  ],
+  "r8-biisi-koko": [
+   "Small Town Boy",
+   "Smalltown",
+   "Pikku Ihminen"
+  ],
+  "r8-biisi-hyva-paha": [
+   "Good Bye",
+   "Good bye my love"
+  ],
+  "r8-biisi-viimeinen": [
+   "How Does a Moment Last Forever",
+   "Last Good-bye",
+   "Ensi suudelma"
+  ],
+  "r8-biisi-vapaa": [
+   "Set U Free",
+   "Freefallin"
+  ],
+  "r8-biisi-katu-oh": [
+   "Shalala Lala",
+   "La la song",
+   "Ohoh!",
+   "Oh NaNa"
+  ],
+  "r8-biisi-toisto": [
+   "Nel blu dipinto di blu",
+   "Hiljaa, hiljaa joulunkellot kajahtaa",
+   "Baa Baa Blacksheep"
+  ],
+  "r8-biisi-viisi-sanaa": [
+   "Nel blu dipinto di blu",
+   "Waiting for a Girl Like You",
+   "House of the Risin' Sun",
+   "The Way U Make Me Feel"
+  ],
+  "r8-biisi-lyhyt": [
+   "La La",
+   "Ko-Ko"
+  ],
+  "s8-sana-laulu-elain": [
+   "siilinpoika"
+  ],
+  "s8-biisi-saa": [
+   "Raindrops",
+   "Heatwave",
+   "(Love Is Like A) Heatwave",
+   "Rain Man",
+   "Aurinko",
+   "Any Way the Wind Blows",
+   "Rain Dance"
+  ],
+  "s8-biisi-ase": [
+   "Trigger Finger",
+   "Time Bomb",
+   "Chainsaw Charlie"
+  ],
+  "s8-biisi-ilmansuunta": [
+   "west side"
+  ],
+  "s8-biisi-paiva": [
+   "Some Day",
+   "Another Perfect Day",
+   "Joka päivä",
+   "Every Day",
+   "Jukebox Saturday Night",
+   "Onnen päivä",
+   "Some Days",
+   "Every Day I Have the Blues"
+  ],
+  "s8-biisi-mitta": [
+   "2,000 Light Years from Home"
+  ],
+  "s8-biisi-ei": [
+   "Don't U",
+   "Never Let U Go",
+   "No Body"
+  ],
+  "s8-biisi-tunne": [
+   "Satisfaction",
+   "Onnenpäivä",
+   "Missing You",
+   "Get Happy",
+   "Glad U Came",
+   "Brave Heart",
+   "Fear less",
+   "Passion Fruit",
+   "The Way U Make Me Feel"
+  ],
+  "s8-biisi-ranta": [
+   "Saimaanrannan laulu",
+   "Tuuleksi taivaan rantaan"
+  ],
+  "s8-biisi-metsa": [
+   "Metsän poika"
+  ],
+  "s8-biisi-valo": [
+   "Red Lights",
+   "The Shadow Side",
+   "Star Light",
+   "Laser Light",
+   "2,000 Light Years from Home"
+  ],
+  "s8-biisi-lento": [
+   "Fire Fly",
+   "Fire Flies",
+   "Volare (Nel Blu Di Pinto Di Blu)"
+  ],
+  "s8-biisi-juosta": [
+   "Run Away",
+   "I Ran"
+  ],
+  "s8-biisi-want": [
+   "I NEED U",
+   "U Make Me Wanna",
+   "Do What You Want",
+   "How Do You Want It",
+   "Need You",
+   "Do You Wanna Touch Me?",
+   "Anyway You Want It",
+   "What U need?",
+   "bet u wanna",
+   "I Just Want to Love You",
+   "Solo Quiero",
+   "Whatever U Want",
+   "I Wanna B with U"
+  ],
+  "s8-biisi-tule": [
+   "Welcome to Tomorrow",
+   "Come Back Song",
+   "Glad U Came",
+   "Welcome Home",
+   "Home-Coming",
+   "How Come U Don't Call Me Anymore"
+  ],
+  "s8-biisi-kaikki": [
+   "Everyway That I Can",
+   "Everytime You Go Away",
+   "Every Time",
+   "Every Time You Touch Me",
+   "Every Day",
+   "Everybody's Got to Learn Sometime",
+   "Every Time I Hear Your Name",
+   "Every Day I Have the Blues"
+  ],
+  "s8-biisi-my": [
+   "My Heart Goes Boom",
+   "My Home Town",
+   "Last Night A DJ Saved My Life",
+   "Kick Start My Heart",
+   "Unbreak My Heart",
+   "My Coloring Book",
+   "My Dirty Stream"
+  ],
+  "s8-biisi-han": [
+   "Have You Seen Her",
+   "Meet Her at the Loveparade"
+  ],
+  "s8-biisi-taru": [
+   "Ghostbusters",
+   "We Don't Need Another Hero",
+   "Super Heroes",
+   "Ghost Rider",
+   "Fairy Tale"
+  ],
+  "s8-biisi-soitin": [
+   "Huuliharppu",
+   "Bang a Gong",
+   "Mandoliini mies"
+  ],
+  "s8-biisi-tanssilaji": [
+   "Locomotion",
+   "Kulkurinvalssi",
+   "Partasieni valssi",
+   "Unelma tango",
+   "Kohtalon valssi",
+   "Get Up and Boogie",
+   "Juhannus-Polkka",
+   "Nuoruus-tango",
+   "Koster-valssi"
+  ],
+  "sanat-rumpusetti": [
+   "rototom"
+  ],
+  "sanat-festarijuoma": [
+   "lapin kulta"
+  ],
+  "sanat-festariruoka": [
+   "pop corn"
+  ],
+  "sanat-lastenlaulu": [
+   "kehon osat"
+  ],
+  "sanat2-soittoaani": [
+   "pac-man"
+  ],
+  "teema-humppa": [
+   "Juhannus-Polkka",
+   "Takaisinpaluu"
+  ],
+  "teema-eurodance-biisi": [
+   "You and Me",
+   "I Wanna B With You",
+   "Take Away the Color",
+   "Cause the Night",
+   "Only U",
+   "Me & U"
+  ],
+  "ulkom-brittibiisi": [
+   "Hanging On",
+   "I Got U",
+   "Adore u",
+   "Miss U"
+  ],
+  "ulkom-usa-biisi": [
+   "The Other Side",
+   "Rock with U",
+   "What's Goin On",
+   "Snow",
+   "The Candy Man",
+   "Signed, Sealed, Delivered"
+  ],
+  "ulkom-kanada-biisi": [
+   "Thank You"
+  ],
+  "ulkom-rapbiisi": [
+   "Whatever U Like",
+   "Do What You Want",
+   "U Don't Know",
+   "Without U"
+  ],
+  "ulkom-rockbiisi": [
+   "Rollin'",
+   "The Other Side"
+  ],
+  "ulkom-metallibiisi": [
+   "Change"
+  ],
+  "ulkom-popbiisi": [
+   "Thank U",
+   "Touch Me",
+   "Against All Odds",
+   "Since You Been Gone",
+   "Without U",
+   "Signed, Sealed, Delivered"
+  ],
+  "ulkom-tanssibiisi": [
+   "Where Are You Now",
+   "Without U"
+  ],
+  "ulkom-diskobiisi": [
+   "Lady",
+   "Dance, Dance, Dance",
+   "What's Goin' On"
+  ],
+  "ulkom-reggaebiisi": [
+   "Trench Town Rock"
+  ],
+  "ulkom-kantribiisi": [
+   "The Highway Man",
+   "Without U"
+  ],
+  "ulkom-soulbiisi": [
+   "Shake Your Body",
+   "Rock with U",
+   "With U",
+   "You Remind Me",
+   "Without U"
+  ],
+  "ulkom-poikabandibiisi": [
+   "I Need You",
+   "Falling"
+  ],
+  "ulkom-tyttobandibiisi": [
+   "Roller Coaster"
+  ],
+  "uudet-kirjain-fi": [
+   "Tipitii",
+   "Mikki Hiiri merihädässä",
+   "Kulkurinvalssi",
+   "Sunkaa",
+   "Pikku veli",
+   "Kyyn eleet",
+   "Kesänlapsi",
+   "Mandoliini mies",
+   "Mustalintu",
+   "Standback"
+  ],
+  "uudet-kirjain-ulk": [
+   "PRIDE.",
+   "Touch Me",
+   "MAMMAMIA",
+   "Scatman",
+   "Angeleyes",
+   "Miss U",
+   "True Colours",
+   "Marry U",
+   "Tear Drops",
+   "Star Light",
+   "Sexy Back",
+   "Love Fool",
+   "The Way U Make Me Feel"
+  ],
+  "uudet-kaksisanaa-ulk": [
+   "For You",
+   "Burnin' Up",
+   "Miss U",
+   "Only U",
+   "True Colours",
+   "Run Away",
+   "Gypsy Woman",
+   "(Red)emption Song",
+   "Without U",
+   "Don't You",
+   "Adore U",
+   "Don't U",
+   "For U"
+  ],
+  "uudet-vanha-fi": [
+   "Kuljen Taas Kotiinpäin",
+   "Piilopaikka"
+  ],
+  "uudet-vanha-ulk": [
+   "Break Away"
+  ],
+  "uudet-kieli-ruotsi": [
+   "Flickorna på TV 2",
+   "Var ska vi sova i natt?"
+  ],
+  "s8-biisi-ylos": [
+   "Burnin' Up",
+   "Growing Up",
+   "Ante Up",
+   "Shake Down",
+   "Get Up and Boogie",
+   "Down 4 You",
+   "I'm Going Down",
+   "Growing up the Hardway",
+   "Shutdown",
+   "Goin' Down the Road"
+  ],
+  "s8-biisi-uusi": [
+   "Nuoralla Tanssija",
+   "Nuoruus-tango",
+   "Young Blood"
+  ],
+  "s8-biisi-kuuma": [
+   "Heatwave",
+   "Hot Girl",
+   "(Love Is Like A) Heatwave"
+  ],
+  "s8-biisi-kaupunki": [
+   "Trenchtown Rock",
+   "City Boy",
+   "Summernight City",
+   "China Town",
+   "Stadi",
+   "Love Town"
+  ],
+  "s8-biisi-lapsi": [
+   "WILDCHILD",
+   "Lasten Laulu",
+   "Kesänlapsi",
+   "Moon Child"
+  ],
+  "s8-biisi-taika": [
+   "Wonder Boy"
+  ],
+  "s8-biisi-kiitos": [
+   "Miten voin kyllin kiittää"
+  ],
+  "s8-biisi-alku-i": [
+   "I Got U",
+   "I Love U",
+   "I Miss U",
+   "I Gotta Find My Baby",
+   "I Just Want to Love You",
+   "I'll Be Lovin' You",
+   "I’m Goin Home",
+   "I Remember U"
+  ],
+  "s8-biisi-koira-kissa": [
+   "Copy Cat"
+  ],
+  "s8-biisi-lintu": [
+   "Pahan Ilman Linnut",
+   "Outo Lintu",
+   "Ladybird"
+  ],
+  "s8-biisi-ruusu": [
+   "Lily",
+   "Wild Flower",
+   "Yön kukka"
+  ],
+  "s8-biisi-ota-anna": [
+   "Take Me With You",
+   "Take Away the Colour",
+   "Take Me in Your Arms",
+   "Something's Got To Give",
+   "Take U Home",
+   "Take Away",
+   "What Does It Take?"
+  ],
+  "s8-biisi-menna": [
+   "leavemealone",
+   "Everytime You Go Away",
+   "Going Crazy",
+   "Let U Go",
+   "Where'd U Go",
+   "Going Down",
+   "What's Goin On",
+   "Meni raha hommatpieleen",
+   "Going Back",
+   "Something Goin' On",
+   "Whole Lotta Shakin' Going On",
+   "Going In",
+   "The Leaving",
+   "I Can't Let U Go",
+   "I’m Goin Home",
+   "Never Leave You",
+   "Goin' Nowhere",
+   "Never Let U Go",
+   "Goin' Down the Road",
+   "It's Going Down",
+   "There U Go"
+  ],
+  "s8-biisi-sweet": [
+   "The Candy Man",
+   "Honey Bee",
+   "Sweet Heart",
+   "Candy Man!",
+   "Honey Moon"
+  ],
+  "s8-biisi-takaisin": [
+   "Double Back",
+   "Come Back Song",
+   "Find You Again",
+   "Back Some Day",
+   "Sexy Back"
+  ],
+  "s8-biisi-rikki": [
+   "Break Away",
+   "Break Thru",
+   "Heart Break",
+   "Broken Hearted",
+   "Break Out",
+   "Unbreak My Heart",
+   "Brokenpromiseland"
+  ],
+  "s8-biisi-usko-toivo": [
+   "Minä Uskon",
+   "Who Do U Believe In",
+   "Can U Believe"
+  ],
+  "s8-biisi-ovi": [
+   "Knockin'at your door"
+  ],
+  "s8-biisi-muistaa": [
+   "It's Easy to Remember",
+   "I Remember U"
+  ],
+  "s8-biisi-nukkua": [
+   "Var ska vi sova i natt?",
+   "A Wake",
+   "Sleep Tight"
+  ],
+  "s8-biisi-puhua": [
+   "Don't Talk",
+   "Say What U Want",
+   "Pradizer Adeus (I Say Goodbye)",
+   "Beatle Talk",
+   "U Don't Have to Say U Love Me"
+  ],
+  "s8-biisi-katsoa": [
+   "You Got The Look",
+   "Mama Look a Boo Boo",
+   "Peek-a-Boo"
+  ],
+  "s8-biisi-feel": [
+   "The Feeling",
+   "Feel Ur Love",
+   "How U Feel",
+   "Feeling U",
+   "Can U Feel It"
+  ],
+  "s8-biisi-stop": [
+   "Quit Playing Games",
+   "Never Gonna Stop",
+   "Stay a While"
+  ],
+  "s8-biisi-paras": [
+   "Love U Better",
+   "Music Sounds Better with U",
+   "Parhain päin",
+   "Make It Better"
+  ],
+  "s8-biisi-liike": [
+   "Nothin' Shakin'",
+   "Shake Down",
+   "Moving Out",
+   "Whole Lotta Shakin' Going On",
+   "Hyppypeppu"
+  ],
+  "s8-biisi-jos": [
+   "If I Were U"
+  ],
+  "s8-biisi-kun": [
+   "C U When You Get There",
+   "Quando chove",
+   "When We Die"
+  ],
+  "s8-biisi-nyt": [
+   "Where Are You Now"
+  ],
+  "s8-biisi-auto": [
+   "Lowrider",
+   "Joy Ride",
+   "Night Rider",
+   "Ghost Rider",
+   "Driveby",
+   "Sleighride in July"
+  ],
+  "s8-biisi-taalla": [
+   "Right Here, Right Now",
+   "C U When You Get There",
+   "Gotta Be There",
+   "There U Go"
+  ],
+  "s8-biisi-vain": [
+   "Just a Gigolo",
+   "Only U",
+   "I Just Want to Love You",
+   "Just We Two",
+   "It\\'s Only A Paper Moon"
+  ],
+  "s8-biisi-ilman": [
+   "Stuck with You",
+   "Rock with U",
+   "Ain't Gonna Bump No More",
+   "Me Without You",
+   "Falling In Love With You",
+   "Lost Without U",
+   "With Your Love",
+   "Take Me With You",
+   "Music Sounds Better with U",
+   "Dance (With U)",
+   "With U",
+   "Without U"
+  ],
+  "s8-biisi-yksi": [
+   "I'm the One You Need",
+   "One Night in Heaven",
+   "U Are the One"
+  ],
+  "s8-biisi-mita": [
+   "Whatever U Want",
+   "Do What You Want",
+   "À quoi ça sert l'amour",
+   "What Happened To U",
+   "You Don't Know What Love Is",
+   "Say What U Want",
+   "For What It S Worth",
+   "What U need?",
+   "Mitäjos",
+   "What Ever",
+   "Do What U Gotta Do",
+   "What Would U Do?"
+  ],
+  "s8-biisi-kuin": [
+   "Whatever U Like",
+   "Somebody Like You",
+   "(Love Is Like A) Heatwave",
+   "Hiljaa Juuri Kuin Lammenlaine",
+   "Ladylike"
+  ],
+  "s8-biisi-yhdessa": [
+   "Hold On to Our Love",
+   "Just We Two"
+  ],
+  "s8-biisi-ylla": [
+   "Over Load",
+   "Over U",
+   "I'll Never Get over You"
+  ],
+  "s8-biisi-loppu": [
+   "Never Ending",
+   "Never Ending Story"
+  ],
+  "s8-biisi-voima": [
+   "Painovoimaa",
+   "Power Play"
+  ],
+  "s8-biisi-herra": [
+   "Lady D Arbanville",
+   "Mr Nice Guy",
+   "Ladylike",
+   "Sad-Eyed Lady of the Low Lands"
+  ],
+  "s8-biisi-ihmiset": [
+   "Somebody Like You",
+   "Pikku Ihminen",
+   "Everybody's Got to Learn Sometime",
+   "Turo's Xmas Everybody",
+   "Dareka No Tameni What Can I Do For Someone?",
+   "Nobody Like You",
+   "Everybody's Free"
+  ],
+  "s8-biisi-tama": [
+   "Everyway That I Can",
+   "That's Why",
+   "That's Allright"
+  ],
+  "s8-biisi-ihana": [
+   "All The Pretty Faces"
+  ],
+  "s8-biisi-kuva": [
+   "Mirror Ball",
+   "Rearview Mirror"
+  ],
+  "s8-biisi-ulk-b": [
+   "BLUE",
+   "Break On Through",
+   "Break Away",
+   "Break Out!",
+   "better off",
+   "Back Some Day",
+   "Bitter Sweet",
+   "Baby Doll",
+   "BURNITUP!",
+   "Bumble Bee",
+   "Breaking Hearts",
+   "Black Out",
+   "Break Thru",
+   "Bang a Gong",
+   "Boogieman"
+  ],
+  "s8-biisi-ulk-c": [
+   "Change",
+   "Cockiness",
+   "CUERPO",
+   "Colour Me In",
+   "The Candy Man",
+   "Candy Man",
+   "Can U Dig It",
+   "Cheers",
+   "Copy Cat",
+   "Can U Feel It",
+   "Cold as Christmas"
+  ],
+  "s8-biisi-ulk-d": [
+   "Dark Side",
+   "Do You Know",
+   "The Dark Side",
+   "Dis-Ease",
+   "Dontchange",
+   "Dangerzone",
+   "Do What You Want",
+   "Don't Trust Me",
+   "Dark Star",
+   "Dream Land",
+   "Don't U",
+   "Down Town",
+   "Doctor"
+  ],
+  "s8-biisi-ulk-w": [
+   "What You See",
+   "Whatchulookinat",
+   "Week End",
+   "Whole Lotta Shakin' Going On",
+   "With U",
+   "Without U",
+   "We Can't Be Friends",
+   "Whatever U Want",
+   "What U need?",
+   "The Way U Make Me Feel",
+   "Welcome Home",
+   "Who Do U Love"
+  ],
+  "s8-biisi-ulk-i": [
+   "I NEED U",
+   "I Believe in U",
+   "I miss u",
+   "In The Death Cell",
+   "I Love U",
+   "I Got U",
+   "I Found U",
+   "In The Space Capsule",
+   "I Remember U"
+  ],
+  "s8-biisi-ulk-r": [
+   "Rollin'",
+   "Run Away",
+   "Red Lights",
+   "Rendezvous",
+   "Rock Ur Body",
+   "Rock With U",
+   "Rain Dance",
+   "Ritmo",
+   "Rainman",
+   "(Red)emption Song",
+   "Re-act",
+   "REDFLAG",
+   "Ragdoll"
+  ],
+  "s8-biisi-ulk-n": [
+   "Night Shift",
+   "Non Stop",
+   "NANANA",
+   "Never Ending Story",
+   "Neon",
+   "Nothing Yet",
+   "Never Mind"
+  ],
+  "s8-biisi-ulk-g": [
+   "Ghosttown",
+   "Get Away",
+   "Game",
+   "Glad U Came",
+   "Growing up the Hardway",
+   "Gotta Be There"
+  ],
+  "s8-biisi-ulk-f": [
+   "Favorite",
+   "Fare Well",
+   "Fascination",
+   "Falling In Love With You",
+   "For Ever",
+   "Fire Starter",
+   "Fire Flies",
+   "Flash Light",
+   "Fear less",
+   "Flo Rida",
+   "Freak Show",
+   "Freefallin",
+   "The freak show",
+   "Fairy Tales",
+   "For U",
+   "Flickorna på TV 2",
+   "From Me to U",
+   "Falling for U"
+  ],
+  "s8-biisi-fi-r": [
+   "Revolveri",
+   "Run Away",
+   "Ruma-Rilluma-Rei"
+  ],
+  "s8-biisi-fi-n": [
+   "Nukku-Matti",
+   "Niinkuin Ennenkin",
+   "Neidon ryöstö",
+   "Niru-Naru kengät",
+   "Nuoruus-tango"
+  ],
+  "s8-biisi-fi-i": [
+   "Iso Lemmenpala",
+   "Itsestään selvää"
+  ],
+  "s8-biisi-alku-you": [
+   "You Want A Battle",
+   "You're Gonna Change",
+   "You Gonna Want Me",
+   "You're My Favourite Song"
+  ],
+  "s8-biisi-alku-my": [
+   "My Angel",
+   "My Heart Belongs to You",
+   "My Coloring Book"
+  ],
+  "s8-biisi-alku-love": [
+   "Love and Affection",
+   "Love U More",
+   "Love You Like That",
+   "Love U Better",
+   "(Love Is Like A) Heatwave",
+   "Love U",
+   "Love U Right"
+  ],
+  "s8-biisi-alku-ma": [
+   "Mä Elän Vieläkin"
+  ]
+ }
+}

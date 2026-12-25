@@ -1,0 +1,45 @@
+# "nosta q: a; b" nousevat kärkeen tässä järjestyksessä (nykyistä sijaa ei lasketa), "alas q: a; b" putoavat rivin jälkeen
+nosta suomart-2020: Käärijä; Erika Vikman; Behm; JVG; Kuumaa; Blind Channel; Gettomasa; Haloo Helsinki!; Sanni; Bess; Portion Boys; Antti Tuisku; Maustetytöt; Paula Vesala; Isac Elliot; Teflon Brothers; Mirella; Sexmane; Cledos; Arttu Wiskari; Suvi Teräsniska; Jenni Vartiainen; Turmion Kätilöt; Ellinoora; Windows95man
+nosta suomart-2010: Cheek; JVG; Haloo Helsinki!; Antti Tuisku; Jenni Vartiainen; Robin Packalen; Sanni; Chisu; Paula Vesala; Mikael Gabriel; Elastinen; Kaija Koo; Lauri Tähkä; Juha Tapio; Suvi Teräsniska; Teflon Brothers; Arttu Wiskari; Isac Elliot; PMMP; Erin
+nosta suomart-pop: Antti Tuisku; Jenni Vartiainen; Haloo Helsinki!; Sanni; Robin Packalen; Käärijä; Erika Vikman; Behm; Chisu; Kuumaa; PMMP; Kaija Koo; Nylon Beat; Bess; Katri Helena; Isac Elliot; Anna Abreu; Paula Vesala; Erin; Dingo; Portion Boys; Ultra Bra
+nosta suomalainen-rappari: Cheek; JVG; Elastinen; Teflon Brothers; Gettomasa; Mikael Gabriel; Pyhimys; Pikku G; Petri Nygård; Raptori; Käärijä; Fintelligens; Bomfunk MC’s; Gasellit; Uniikki; Sexmane; Cledos; Brädi; Paperi T; Lord Est; Ibe; Turisti; Averagekidluke; Nikke Ankara; Prinssi Jusuf; Musta Barbaari; Steen1; Asa; Mariska
+nosta hiphop-yhtye: JVG; Black Eyed Peas; Teflon Brothers; Bomfunk MC’s; Raptori; Fintelligens; Gasellit; Beastie Boys; Run–D.M.C.; Wu-Tang Clan; Public Enemy; Cypress Hill; Kwan; N.W.A; The Fugees; OutKast; LMFAO; Gorillaz; Portion Boys; Kapasiteettiyksikkö; Elokuu
+nosta suomalainen-hiphop-yhtye: JVG; Teflon Brothers; Bomfunk MC’s; Raptori; Fintelligens; Gasellit; Kwan; Portion Boys; Kapasiteettiyksikkö; Elokuu; Ruger Hauer; Pasi ja Anssi; Kuningas Pähkinä & Setä Tamu; Kymppilinja; Notkea Rotta; Roope Salminen & Koirat
+nosta ulkom-superbowl: Michael Jackson; Rihanna; Beyoncé; Shakira; Lady Gaga; Madonna; Jennifer Lopez; The Weeknd; Katy Perry; Bruno Mars; Coldplay; Prince; Eminem; Bad Bunny; Kendrick Lamar; Snoop Dogg; Justin Timberlake; Britney Spears; Red Hot Chili Peppers; Maroon 5; U2; The Rolling Stones; Paul McCartney; Black Eyed Peas; Aerosmith; 50 Cent; Bruce Springsteen; Janet Jackson; Usher
+nosta naisrappari: Nicki Minaj; Cardi B; Mariska; Doja Cat; Megan Thee Stallion; Sini Sabotage; Missy Elliott; Ice Spice; Adikia; Iggy Azalea; Queen Latifah; Lauryn Hill; Vesta; Yeboyah; Lizzo; Mercedes Bentso; OG Ulla-Maija; M.I.A.; Etta
+nosta laulut-lastenlaulu: Hämä-hämä-häkki; Piippolan vaari; Ukko Nooa; Jaakko kulta; Tuiki, tuiki tähtönen; Jänis istui maassa; Pienet sammakot; Pää, olkapää, peppu, polvet, varpaat; Leijonan metsästys; Porsaita äidin oomme kaikki; Peppi Pitkätossu; Mörri-Möykky; Paljon onnea vaan; Baby Shark; Jos sul lysti on; Ihahaa; Popsi popsi porkkanaa; Oravan pesä; Lennä lennä leppäkerttu; Pienen pieni veturi; Piiri pieni pyörii; Petteri Punakuono; Körö körö kirkkoon; Känkkäränkkä
+nosta euroviisut-kappale: Hard Rock Hallelujah; Waterloo; Cha Cha Cha; Euphoria; Tattoo; Ich komme; Heroes; Liekinheitin; Zitti e buoni; Fairytale; Bara bada bastu; Dark Side; Reggae O.K.; Jezebel; Nuku pommiin; Satellite; Tom Tom Tom; Rise Like a Phoenix; Arcade; Sata salamaa; Tipi-tii; Nel blu, dipinto di blu; No Rules!; My Number One; Lapponia; Fuego; Toy; Katson sineen taivaan; Espresso Macchiato; Rim Tim Tagi Dim; Eläköön elämä; Hallelujah; Dancing Lasha Tumbai
+nosta euroviisut-kappale-finland: Hard Rock Hallelujah; Cha Cha Cha; Ich komme; Liekinheitin; Dark Side; Reggae O.K.; Jezebel; Nuku pommiin; Tom Tom Tom; No Rules!; Sata salamaa; Tipi-tii; Lapponia; Eläköön elämä; Blackbird; Katson sineen taivaan; Look Away; Marry Me; Takes 2 to Tango
+nosta hitit-duetto: Despacito; Häissä; Shallow; Ruoska; Umbrella; Numb; APT.; Crazy in Love; Hips Don't Lie; Die with a Smile; Syypää sun hymyyn; Vauhti kiihtyy; Liekinheitin; Uptown Funk
+nosta laulaja-lauluntekija: Juice Leskinen; Bob Dylan; Ed Sheeran; Taylor Swift; J. Karjalainen; Hector; Elton John; Adele; Juha Tapio; Billie Eilish; Chisu; John Lennon; Bruce Springsteen; Paul McCartney; Anssi Kela; Maija Vilkkumaa; Lady Gaga; Leonard Cohen
+alas nimet-hullu: Maniac 2000; Psychosocial
+alas nimet-vuodenaika: Vintersaga
+alas nimet-raha: Rich Flex
+alas nimet-aurinko: Hier kommt die Sonne; Sol, vind och vatten
+alas nimet-tuuli: Sol, vind och vatten
+alas nimet-valkoinen: Bä, bä, vita lamm
+alas r8-biisi-kulta: Goldener Reiter
+alas r8-biisi-tanaan: Tomorrow People
+alas r8-biisi-vapaa: For You (Fifty Shades Freed)
+alas nimet-meri: Mitkä nuo merellä uivat?
+alas nimet-kulkuneuvo: The Subway
+alas nimet-juhla: Reiviluola
+alas nimet-vaate: Boot Scootin' Boogie; Cardigan
+alas s8-biisi-tanssilaji: Boot Scootin' Boogie
+alas s8-biisi-ruusu: Lavender Haze
+alas s8-biisi-ihana: Me porto bonito
+alas s8-biisi-ranta: The Islander
+alas s8-biisi-koira-kissa: Bite It Like a Bulldog
+alas s8-biisi-mitta: 7 Years
+alas nimet-tytto: Flickorna i Småland; Flickorna på TV2
+alas nimet-kysymys: Balladi Elokuvasta Klaani (Kuutamopellimannimiks?)
+alas nimet-heart: My Heart Will Go On (Il mio cuore va); My Heart Goes Boom (La Di Da Da)
+alas suomi-alku-g: Ghost Brigade
+alas suomi-alku-e: Eevil Stöö
+alas suomi-alku-n: Nelli Milan
+alas uudet-biisi-ruotsi: Vi sitter i Ventrilo och spelar DotA
+alas maat-tanskalainen-artisti: King Diamond
+alas yhtye-duo: Marcus & Martinus; Emma & Matilda
+alas yhtye-etunimi: Emma & Matilda; Marcus & Martinus
+alas yhtye-naislaulu: Emma & Matilda
+alas s8-biisi-kaupunki: Suburban

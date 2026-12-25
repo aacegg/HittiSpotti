@@ -1,0 +1,154 @@
+# kysymys: poistettavat sanat. sana/kieli rajaa kielen (fi en muu ?), sana:/regex/ vain näissä nimissä, sana!:/regex/ paitsi näissä, /regex/ = koko nimi, 0:/regex/ = nimi, josta mikään sana ei osu sääntöön
+nimet-meri: merelaine mereya şımarık merenda már mér sommeren
+nimet-tuli: firenze flamenca flamencos lieku lieksaan lieksassa
+nimet-tytto: chicagon
+nimet-poika: bois poikittain lamboy's
+nimet-koti: homem homenatge homenaje homeo kotik kotoshi homens umhome /^Little Child \(Daddy/ /^Niin turhaa kirjoittaa/
+nimet-elama: vie/fi
+nimet-dream: haaveri /^Song of Dnieper/
+nimet-ruoka: jam/muu glass raising kana/muu milke snacket chips latte/? bun waterline waterwheel watered watery waternoose punch hampaita pullav butterworth bürgers tacones kōkishin kaali/muu chilin nami/en salsa milkali /^Pies? (Jesu|Descalzos)/ /^(Huipulla tuulee|Tänään Huipulla|Strange Phenomena|Carolus Rex|Butterfly|Absolut Presents)/ /^When the Chips/
+nimet-vaate: suit/muu hat/muu boot/muu address dressing hamen hamesha hameer hamein hameau hamena cap/muu vapaita lampaita hampaita sahattu vihattu reseptivapaita sukari sukatha pukul mekomi mekon speedom speedometer occupants thattu collard sugarcoat coated mini brat bra/muu sandalı kenka /Bende Uzun Pipo/ /^Motoristi/
+nimet-vuodenaika: talvar /^Karjalan kunnailla/ /^Nyt riemuaan/
+nimet-kuukausi: /^Havas Maj/ /(Death|Ambergris|Oriental|Minor|River Kwai|Blues|Wedding|Funeral|10's Collection|Taiyo|No) March/ /March (Down|or Die|Incomplete|Has Begun)/ /The March (and|to)/ /(What|Devil|Mirror|This|Sister|Rita|Each Day.*)\s?May|May (Each|Today|This|Appear|Cry)/
+nimet-raha: cent/muu coin/muu bill's ~paper·planes million!:/[Dd]olla/ millions billion billions miljoona miljoonan miljoonaa miljoonat miljoonasade miljoonamasurkka millionth miljoonas miljardii miljardit satanen tilit
+nimet-puhelin: numero/muu numero/en numéro número viesti viestin viestini viestii viestintuoja viestistä epiphone persephone diallo dialah earphone phonetic grammophone hygiaphone
+nimet-enkeli: enkelbeckasin /^Aamuyön murheenkellot/
+nimet-naisennimi: sarà carries jaana/muu kaisa/muu titta/muu julien andreas norman evan victorian carols lila/muu nella miras miran verás inga/muu susien celeste/muu chérie niña mimmi /(Christmas|Dyers|New Year'?s?|Halloween) Eve/ /Hazel Eyes/ /^Se riittää/ /claire fontaine/
+nimet-miehennimi: ben/muu ben/? stan/muu ville/muu esa/muu lassen/muu freud/muu ari/muu ari/? jaska/muu jari/muu kari/muu saku/muu saku/? ringo/muu rays marks matt/muu jacks dicks sami/muu arvon arvoin joukolla alan/fi levon/fi messiin jackin and're nikon /Rocky (Road|Mountain|Ground|Top)/ /^(Dan Dan|Jedan dan)/ /^(Just|Duje|Siva|Jihad|Ransom)$/
+nimet-kaupunki: tartu tartut río porto/muu kaarina bergen/muu somero multia hamburger memphisto roomate pello kairos rigamortus türküsü raumatoide itis lieto/en perho /Lodi Dodi/ /Phoenix Rising|Like a Phoenix/ soini
+nimet-maa: uşa puolangan /Stuff The Turkey|^Turkey|Cold Turkey/ /^(Beer Beer|Beer Kill|Bira Bira)/
+nimet-numero: femmina femmena t'en un ten/muu kahta/muu seis/fi seis/en sataa toisten toiseen toisenlainen toisilleen muistoista virastoista ilmoitusluontoista puolikas xx twice twiceによる /^Myrskyluodon Maija/ /^m0ti0n/ /^Suomi-Neito/
+nimet-vari: weiß!:/Ganz in|Schnee|Grün|Lilien/ weißt weisst kultani kultasein kultasii kultaseni kultasella kultaamat colorado mustalaissoittaja mustalaista mustalaiskitara mustasukkaisuutta mustapha mustafa sinikka sinikan sini/muu grunde gründe grunt grunge grund harmagedon harmageddon harmaja gula/en gul/en gül blåste blåsen blåsning bluesia bluesette blueskaava blues'n bluesen marooned grönsaker scarlett sinistrail coloratura colortura ruskiga bronzés ruskin/en /Sinister/ /Pretty Fly for a/ /^Motoristi/
+nimet-elain: dove/muu dove/fi dove/? /Seal (the|Our|My)|Sealed/ dover dov'è dovey swang swanee swann passi konna/muu konna/? kana/muu kalan/en kalan/muu hai/muu gator/muu camelot lobotomy lobotomia lobodomy hirveä hirveät hirvee hirviö hirviön hirviöiden hirviendo petolliselle eläisin eläissään beetlehem beetlehemin sirkka aasiaan kurkista kurkistaa matolla maton serpentine serpentiinit leivonnaisia lambiyaan lamboy's lambo hawkin hawkins hawker koi ponyo porori porompompero porompompom hundert hundido hunderttausend gatorna çat hippocrates süden wolfgang ravensburg ravenous katzenellen mole/muu poniendo petootie batsın valaši cricketer gekkō pandang /^(Familia|Etänä)$/
+nimet-keho: cheeky butt/muu bum/muu tuskin käsitys käsittämätön käsittelevät käsittely käsitellään käsittele käsitä käsittämättömän polskin uiskin viskin kuskin rekkakuskin taksikuskin paskin tiskin jeesuskin myöskin tsaikovskin odaliskin irkutskin riskin ruskin maskin rimskin askin rumpelstilskin rumpelstiltskin flygmaskin keskin miskin måneskin saaret kadet persepolis persecution perse/muu skulle skull/muu jalan/muu nimetön mahagony mahagonny lungomare lungi lunga main/en leg/muu rentukka reyes persephone hairaani kaularu kaulana mahal mahalat mahadöh mahaloha masu tete /^Heel de/ /det hände sig/ /Nose que debo/ /doodle doo/ /^Suunta|Suunta (Muuttuu|On)/ /pääsi kyynel/ /korvaa (mikään|vahingon)/ /^Si tu partais/ /Tai Lung/ /^Dark Chest/ /^Moby Dick/
+nimet-kulkuneuvo: fellowship fellowships friendships friendship courtship township mellowship azúcar açúcar machucar abraçar dançar sisu lautan/muu lamboy's venenosa veneto veneta venecia transit transition transitions mauton taksim sleight camaron jeepers van bussin ponchartrain pontchartrain babacar zacar spara matto/muu /^Autosuggestion/ /^Junai No/ /REENIÄ/ /^Reeniä/ /^Laia ladaia/ /HARLEY QUINN/
+nimet-ammatti: pelle/muu mayor/muu guarda guardando guardare guarderò guardava guarded guarding screwdriver butchered pirating maidenhood chimney chimney's chimneys queensborough queenstown bakersfield knightsbridge kokkino capomo pomoć maido barong monkoto nursery monkberry junamatka nyrkkeily bosstino
+nimet-kasvi: haavat heinäkuu heinäkuussa heinäkuun vilja/muu palmer kiukkuuset kuudet palmikko palmikkopää palmikkopäinen palmstroke berryz thornton /^Et sinä tuomita/
+nimet-perhe: son/muu isi/muu vaari/muu eno/en eno's unclean ihmisä yllätyksisä poppaloora popparissa poppanaa poppamies papagei pappagalli papaveri papatya paparizou paparico mammalian paréntesis parentesi mere resister kaksoishuiput aikalisä mamasota katarveli m'ama esperhe ma grandmaster grandmaster's grandmasters /^(Isis|Una Velita|Velitas|RE4SON)$/ /Veik(ko|koj)/
+nimet-jumala: lords
+nimet-hullu: sekolah
+nimet-sina: sun/en sun/? sua/muu /^Millainen sää|^Sateet$/
+nimet-mina: mun/muu /^(Toisessa Elämässä|Nro1|Ma fleur|Bonne nuit|Ma lointaine|Elämälle|Mieletön Elämä|Lydia \(|He Tekevät Elämästä|Saruta|Look Ma)/ /^Se on elämää/ /^Yö jo on cherie/
+nimet-you: ya/muu ya/? shugyou kikyou nekkyou pengyou yoidoreshirazu /^Youth$/
+nimet-me: /^Sealed with a Kiss/
+nimet-kysymys: que/muu mist/en enköpingståge
+nimet-juhla: kemuri bilebilir bileti /Deli Bile|^My Bile|^Bile Them/
+nimet-alkoholi: gin/muu!:/tonic/ rum/muu drunkning drunknar twine alcott gin'iro ginuwine jägers jägerin nowinę martiniana /[Pp]ingviini/
+nimet-tie: partie l'amitié d'amitié bastien tiến sortie moitié politie revolutie pitié pitie vénitien chretien égyptien vakantie l'âne l'ane auntie cutie tootie bestie christie katie patootie sweetie hattie bootie hottie tottie hootie shortie bertie mattie rootie petootie nettie necktie broad abroad overbroad kaduttaa kaduttava kaduttaaks katumuksen katumuslaulu katumuksii katumaa katumaton katuvaisten katuu jääkenttien rottien hyasinttien mustien lumikenttien timanttien tappajatomaattien piiloviestien ristien syntien huomatkaa kujawiak frontie /[Nn]ukkuja|[Ii]kiliikkuja|[Kk]aikuja|Terkkuja|Vernoni tiesi/ /^Tien An/
+nimet-silmat: reyes nereye
+nimet-itku: crysanteemi scrying
+nimet-hyvasti: ~leaving·on·a·jet·plane /^Wait So Long/
+nimet-tervehdys: hi/muu hi/? moi/muu moron ~yo moro/muu heya yo yō
+nimet-musta: svartsjuk /^Motoristi/
+nimet-valkoinen: weiß!:/Ganz in|Schnee|Grün|Lilien/ /Pretty Fly for a/
+nimet-sininen: sini/muu sinistrail sinikan
+nimet-punainen: rot/en /Bergets Rot/
+nimet-aika: haika maika shudaika gynaika eejanaika kaikaa raikaa sinitaikaa joulutaikaa
+nimet-onni: humppasonni mahtisonni happi /^Sally Goodin/
+nimet-peli: zeppelin válgame kaapeli simppeli poppeli konstaapeli aapeli gamelan gilgames shenbagame pelinegra pelikaani entrégame leikkaus leikatun pimpeli gamelavad
+nimet-tuuli: tuulan tuulalle
+r8-biisi-nainen-mies: m'en me'n nain naissant commies ukkosella ukkosta ukkosenjumala ukkostaa ukkoshevonen ukkosmarssi ukkosenjumalan punaisen naisho men/muu /(Armies|Enemies|Homies|Mayonaise|Javanaise|men'shee)/
+r8-biisi-aamu-ilta: haamut huomenhaamu illogical illadelph matin/fi illa/muu
+r8-biisi-tanaan: eilish
+r8-biisi-helvetti: he'll satanen piruetas /^Saatan$/
+r8-biisi-laulu-song: allied avisa /^Sanctus|Musa do Ver|Mansa Musa|kommer musa|Frankmusik|^Ode to Joy|^Within You|^Pride \(/
+r8-biisi-ystava: pal/muu kamu a'mighty pa'l /^Ami Bangl/
+r8-biisi-kulta: kultin /Goldberg/ /^Oro jaska/
+r8-biisi-rakennus: barn/muu barn/fi store/muu arena/muu talon/en talons shackles shackled shackler's hospitality clubsos clubmix cioccolato malato ritorni baarish devastation zlato latomeri latoma metalli kristalli stalli tallin l'innamorata filhall jaillira groom's shopno cabinet
+r8-biisi-vesi: ovesi vedetään vedetäänkö vederti miljoen puro/muu rivera /^Hurricane \(/
+r8-biisi-koko: lilli lilly's piensas piensa
+r8-biisi-hyva-paha: baddington baddalaa pahari pahata pahar goodiyaan gut/en
+r8-biisi-viimeinen: ekant
+r8-biisi-katu-oh: yeh/muu
+s8-biisi-saa: sun/fi sun/muu sun/? helle/muu hail salama/muu salamanteri salamanca salamat tihkumme rainier forains /^(Luminous|The Last Crusade|Assalamualaikum)/
+s8-biisi-ase: gün günt günü güneşi günler günah guna gung gungunale gungunane gunjare guni nukeru nukegara gunsō guncha gungunaye nüguns gunong gunung goshogun asé axé sveitsi bulletin password pommier riflesso viikatelintu bombom /^Bomb(astic|[oó]n)/
+s8-biisi-ilmansuunta: easta westbam weston westerberg /Rokudan/
+s8-biisi-paiva: hriday uday burdayız burdayım ufkundayız yoldayım dayori dayung /^Insaaf/ /^Dia do Bh/ /^It Will Take A Long/
+s8-biisi-ei: not/muu et/muu et/en et/? einheitsfrontlied einkehr einn einfach einsam einsamkeit eichendorff einarin eikai juletræet nő 0:/Mouretsu Uchu/
+s8-biisi-tunne: tunnel tunnels tunnelin tunnelbana tunnelivisio suru/muu suru/? suru/en koisuru sadie paina painaudun painautuisin painilaulu painitaan sadun sadut joyce joyce's joystick hatenai hatenaku hatenaki himona passionsfrukt passionara d'espérer saddam sadke sadu sadhu saddhujen sadhanipa saddling sadi sadoin sadogoat sadonkorjuu sadomatic hurtti hurttiukko usuru aisuru surulere sürünüyorum hopeoitu onnistuu onnistu onnistaa onnistunut onnistuit onnistuis onnibussin onnimanni seihukugajamaosuru despertar hopera saduva pelkosenniemen /[a-zå]-Passion/ 0:/^Passionfruit/
+s8-biisi-ranta: tsaari husaari ranteet islandisk islanda rantai 0:/Coaster|Seiskari|Coastliners/
+s8-biisi-metsa: chills churchill's mäkin
+s8-biisi-valo: nightflight valour valotte valoda 0:/[Ff]light|Avalon|Ivalo|Slight Return|DARKO/
+s8-biisi-lento: lento/muu flynn lennon!:/tähden/ siippa olento desalento lenta lentamente lentil ultraviolento flyttas flytta
+s8-biisi-juosta: ran/muu 0:/Walküre|Juokaamme/
+s8-biisi-want: halua/muu wanton
+s8-biisi-tule: tulennielijä tulenarkaa tulenpunainen tulenliekki tulelle cominciamo cominicia kommari kommarit com'è kommienezuspadt came/muu
+s8-biisi-kaikki: kaikan kaikai kaiki kaikyō kaikaa kaikkonen 0:/all'/
+s8-biisi-my: 0:/^Eteläpohjalaisia/
+s8-biisi-han: hé 0:/^Meripojan preivi|She'ta/
+s8-biisi-taru: santa/muu santa/? mörka mørket mørke mörkrädda jaave witcha wit'cha witchya witchu trolley trolleyful hulking demonstration demonstrations demonstrate noid peppino pipanoita hirmunoita karsinoita rusinoita jorinoita tarinoita haave ihmissuhteet ihmissuhdeseikkailu
+s8-biisi-soitin: sellout sitare sitara sitaron synthesis doldrums humdrum conundrum bodrum bongolia 0:/According to|Cellophane|accord\b|Mylo Xyloto/
+s8-biisi-tanssilaji: bugiarda bugiardo bugie limbourg dabba pogosta pogostan 0:/Discombob|Discontent|Discomfort|Discouraged|Discoloration|Discord|discorsi/
+s8-biisi-ylos: chup chhup chuup djup trup l'coup recoup lividup 0:/^(Price Tag|Happy Xmas|Love \(Sweet|Power$|Maria Maria|Starlight \(The Fame)|Sanggup/
+s8-biisi-uusi: nuorallatanssija nuorallatanssi nuoralla nuorgam kold ernold newts newgrange leopold giovanni newark newry newfie /Ooh-Nya|^Sanctus/
+s8-biisi-kuuma: sinsice měsíce 0:/[Jj]äähyväi/ 0:/[Jj]ää(dä|däk\w*|ny|nyt|köön|kää|thän|nyttä)\b/ 0:/^Tulen jäädäkseni|^Sä jäät$|^Sano Että Jäät/
+s8-biisi-laulaa: soi/muu cantaloop /^(Soin$|Chacun prend|Avec Soin|QUE CE|Ainsi soit|Honi|Sang pour)/
+s8-biisi-lapsi: lapse lapsed schild lasted 0:/^Jotakin Jäi/
+s8-biisi-taika: ajastaika taion taiado taikai
+s8-biisi-kiitos: kiitolinja kiitolinjan kiitotie mercy /^Tick-Tack/ 0:/[Kk]iitä(ä$|vää|vän|mään)/
+s8-biisi-koira-kissa: hundert hunderttausend hundido doga dogonyat dogoniat turret gatamekira kattiko kissha çat doge njuvccat hundi
+s8-biisi-lintu: dove/muu dove/fi dover dov'è dovey swanee swang swann kana/muu kurkista kurkistaa leivonnaisia hawker
+s8-biisi-ruusu: kūki 0:/^(Kuka Kukin|Kukin Meistä)/
+s8-biisi-kuningas: queensborough queenstown /reine Kerz/
+s8-biisi-ota-anna: takin/fi takinkääntäjä takinkääntäjät takeuchi giverny annansilmä 0:/^(Eteläpohjalaisia|Let's Do It|Anna's Song|A Little Max|To Love Somebody|Moon Love)/
+s8-biisi-menna: meet/en mee/en mee/muu meni/muu meen/muu meen/? department menkkaränkkä lähdekoodi lähteesi mennyben mennyből /^Onnen lähde/ /^Haavan lehdet|^Eteläpohjalaisia|^Soy una/
+s8-biisi-sweet: scandy
+s8-biisi-takaisin: wiederau
+s8-biisi-usko-toivo: /^Kom Riddar/
+s8-biisi-ovi: 0:/ovela/
+s8-biisi-odottaa: esperhe esperienza
+s8-biisi-muistaa: minnetonkan
+s8-biisi-nukkua: unissued unten/muu nukumori 0:/^(Kaze ga|Koi no Nuke|Nuketown|Duke Nukem|Ah, Subar|Nuki Suki|Ike no Mizu)/
+s8-biisi-puhua: tellervo tellu telli talku talkokraft dime/en dime/? saya sayap sayangku sayu sayed sa'id sayaka spokes spokebone sag/en 0:/^(Ölürüm|Sana gurban|Sana Wara|LET LOVE GO|Laura \(|Toisen kerroksen)/
+s8-biisi-katsoa: stare/muu kato/muu katsu katsushika kats kat's gazelle schauspieldirektor schauspielmusik 0:/^(Katsastu|Armaan Läh|Luonas vielä)/
+s8-biisi-stop: seis/muu
+s8-biisi-paras: 0:/^Olmaz/
+s8-biisi-radio: mtv/muu 0:/^(Analogue|Scoundrel|Summer Moved|The Killing Moon)/
+s8-biisi-liike: liikenteen 0:/Shakespeare/
+s8-biisi-jos: još
+s8-biisi-kun: 0:/^(Feels Right|Jotakin Jäi)/
+s8-biisi-auto: strider ridere toride autosuggestion autologic autoemotive autodistruttivo ajan ajoitus ajoittain fordra fordum ladadi ladada ladaaye kaaran benziyor benzer camaron jeepers rekkai
+s8-biisi-taalla: theresienstadt sinnefia
+s8-biisi-vain: nur/fi
+s8-biisi-ilman: şansın 0:/^Ain't Gonna Bump/
+s8-biisi-yhdessa: me/en me/muu me/? well were 0:/^(Free Me|Set Me Free|See Me|So laang|Ti me ne)/
+s8-biisi-ylla: alle/muu dunder widunder stunder overture overtura overt sotto/en 0:/Chell'alla/
+s8-biisi-loppu: endroit endris alkaline alkan's enduko endong endos alkadi beginilah l'oppression l'opportuniste loppan loppi
+s8-biisi-voima: heikkonen starkville 0:/Heik(ki|in)\b|^Eteläpohjalaisia/
+s8-biisi-herra: m's kuherra balady vatanımsın soyadımsın misterio /^Miss mun rakkaus/ 0:/[Mm]iss (You|Me|the|Him|Her)\b/
+s8-biisi-ihmiset: ihmisä
+s8-biisi-ihana: tsukihana
+s8-biisi-kuva: paukkuvat liikkuvat liikkuvan kuvioita kuviointi kuvioista hehkuvia
+nimet-aurinko: sun/fi sun/muu
+nimet-meri: meri/muu meri/en sea/muu
+nimet-sade: sade/muu
+nimet-raha: raha/muu
+nimet-me: me/muu!:/Rock Me|Kiss|Shake|Call|Love|Touch|Take/
+r8-biisi-nainen-mies: 0:/Dummies|^Familia/
+s8-biisi-ei: 0:/^Ei To Ami|^(Vastustamaton|Zahrat|Mujeres$|Another Tattoo|Number One$|Ring Ring$)/
+s8-biisi-auto: 0:/Car je veux/
+nimet-kulkuneuvo: 0:/Car je veux|^Savu Hälv/
+s8-biisi-kun: 0:/^Kun (for|med) /
+r8-biisi-aina: aina/muu
+s8-biisi-ase: 0:/^Ase Me$|Jibone Ase/
+s8-biisi-ranta: 0:/^Saari Umar/
+nimet-kysymys: ~re:/^Do (It|it|[Tt]he|That|Your Thing|Ya Thang|Ya Dance|Love)\b|^Have (It|Your|The|Love)|^May (There|You)|^Can the Can|^Don't We$/ 0:/Is\?Nt|Meid\?N|I Want Every Bit|^Jotakin Jäi|^Feels Right/
+nimet-mina: musta!:/(?i)pidä musta|pidät musta|^Teit musta|Musta tuntuu|Tiedät musta|Mitä musta|^Musta kii|saisit musta|Osa Musta|Muiden musta|Musta tulee|nähny musta|Tee musta/ 0:/Maagista mut|Kuluu Mut|Habt Mut/
+s8-biisi-kuuma: jään!:/Läpi|[Aa]lla$|Jään (alla|prinsessa|Alla)|sun jään|^Jään Sisälle/ 0:/(sä|vaan|kun|jos|Jos|Senkuin|Luoksein|yöksi|Edes Sinä|Sinä|Mieleeni) [Jj]äät\b/ 0:/^Jäät(kö)? ka|^Jäähän |jäävät syd|jäätiin|^Ikävä jää|^Jäähyvästi/
+nimet-ruoka: 0:/Phenomena|[a-zä]polulla|Musiikkipullat|Eiyū|Kalai Maane|Rehte The|Ham Tere|[Hh]uipulla|^Oluja$/
+nimet-keho: 0:/[Ss]uunta\b/ 0:/korvaa kukaan/ 0:/^(Mirabilis|Jalanan|Bamalama|Tytöstä kasvoi)/
+nimet-ammatti: 0:/^Bad Pellet/
+nimet-kasvi: 0:/^(Hippapila|Tuomion päivä|Kun Joulupukki Vatsa)/
+nimet-kuukausi: 0:/May (Fall|Cause)|A march\)|March Madness|March of (?!the \d)|March Ov/
+nimet-puhelin: 0:/^Stand Up for Love|^Meripojan preivi/
+nimet-maa: 0:/^(Little Child \(|Bír Bír|Mellanöl|Pivo Pivo|Øl Øl)/
+s8-biisi-saa: 0:/Lumina|Lumini|Luminol|Luminus|[Ll]umière|Fogerty|Fogo|\bSalam\b|\bSalame\b|Foglie|Lumis\b|Crusade|Luntan|lumii|Mapasasa/
+s8-biisi-mitta: 0:/^TEAR|Neve$/
+s8-biisi-tunne: 0:/^(Sally Goodin|Angervotien|Eteläpohjalaisia)/
+s8-biisi-lento: 0:/^(Våren flyk|Save the Last)/
+s8-biisi-taru: 0:/^(Familia|I ljus och|Så mörk)/
+s8-biisi-puhua: 0:/[Kk]erro(s|stalot)\b|kertosäe|Sana (Bir|Güv|Söyl)|Hayat Sana|'et el Gamil|Siti Situ|Kazandım|Talkoo|Solo una sana|Tu No Me Comp|Karpolla|DECAFF|\(SANA/
+nimet-naisennimi: 0:/[A-Za-z' ]Candy|^Candy .(?!aint)|^Candy (Paint|Rain|Line|Music|Smile|kicks|Cutie|House|Kisses|Man|Sweet|Coated|Love|Bling|Cane|For|Perfume|Store|Necklace|Drip|Pop|and)/ 0:/\b[Ss]ue (Me|Ya)|Is:sue/ 0:/si jolie|Jolie (Nana|môme|Jolie)|tes Jolie|Ma Jolie|Napoli jolie|trop jolie|\(Jolie/ 0:/^Ella (baila|[Nn]o|Quiere|y yo|Lo|Me|Tiene|usó|Es|es|Se)|Por Ella|Pero Ella|Fuera Ella|Dile a Ella|"Ella|^Ella, elle/ 0:/([Uu]na|[Ll]a|L'[uU]ltima|con|unica|Talmente|come|Che) donna|donna (con te|sola|più|blu)|[Dd]onna Felic|Prima Donna|[Uu]omo e donna|Donna Che|Donna Con/ 0:/[a-zäåö] liv\b|^Liv och|Ditt Liv|^Stemmen/ 0:/(eterna|Gotta|La) [Ll]otta|^Lotta (Lov|love|Love|Dem|That|Things)|Gotta Lotta/ 0:/Minna (Sora|ga|no|Anatawo|Yume|de)/ 0:/Mira (malo|me|\()|nemam mira|na Mira/ 0:/\b[Ll]uka\b/ 0:/Sari (Raat|Duniya)/ 0:/^(Elä [Jj]a|Anna, kulta|Anna pois|Anna ni|Anna Anna)/ 0:/pitkä suvi|^Tuli suvi/ 0:/[Cc]hiara (la|\/)|parte chiara|acqua chiara/ 0:/^(Femme|Una|Hemma|Hala|Haide|Hava|Fe|Hele|Goldie|Una giornata|Häikäisy|Hän joi|Hunajaisin|Nyt riemuaan|Seiskari|Mai|Caro)\b/ 0:/^Rosa (himmel|Pastel|Och)|(Bachata|Boca|Verano|Pericolosa) Rosa|[Dd]e color de rosa|[Uu]na rosa|la rosa|^Alla rosa/ 0:/^Susi$/ 0:/Heads Carolina/
+nimet-miehennimi: 0:/\b(Aku|AKU)\b(?! Ankka)(?!$)|^.+ Aku$|Aku (Cinta|Bukan)/ 0:/\bdan\b|^Dan (Dan|Tak|y )|Waktu Dan|Pek Dan|Alam Dan|Da Dan/ 0:/^Max (toki|500|Out|Making)|[Tt]o the Max|Air Max|Max Factor/ 0:/[Dd]ollar? [Bb]ill|\$100|Dollar Bill|of the Bill/ 0:/^(Beat|Hay|Vero|Luominen|Ion|Peni|Peep|Salo|Lili|Merry|Cleveland!|Colombo|Santiago|Orlando|Rem|Hele|Caro|Koit)$/ 0:/(Prison|in) Austin|Austin Prison|Blood, Sweat|CON RON|^Ron (y|cola)|[Rr]on [Rr]on|Meripojan preivi|Nick of Time|Sam'di/
+nimet-kaupunki: 0:/\b[Ss]ur\b/ 0:/\bKonya\b/ 0:/[Vv]alley|Valle?y/ 0:/Riverside|Batman/ 0:/[Tt]anta\b/ 0:/^(La Plata|Frederick|The Islander|The Poet and|Last of the Wilds|Bye Bye Beautiful|Amaranth|Perm|Sahara|Il fannullone|La canzone di Barbara|La fiesta|The Negotiation)/ 0:/[Kk]otka [Ll]entää|Valkoinen Kotka/ 0:/rijeka/ 0:/Leysh Nat|^Arak/ 0:/with a Per|Yamato|Brandon|Rock 'N' Roller|Aşkın Dili|^EKİ/ 0:/Down [Bb]y the River|Kodin [Kk]ynttilät \(When|^Mua aika/
+nimet-numero: 0:/^Sukupolvien|Cavity Search|Carnival In Kenora|^You'll Have to Swing|^No Ones|^Mä huoli huolia/

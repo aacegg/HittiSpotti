@@ -65,3 +65,11 @@ TESTISIVULLE. Ei koskaan mainiin. Aamulla lyhyt yhteenveto.
   biisisaannot.py (automaattinen: uusi biisi yhdelle yleiselle listalle riittää), yf5-tulkinnat (kysymysten muut tulkinnat)
 - käyttäjän päätettävät rajatapaukset: kerays/yf5-huomiot.txt osa E
 - kesken: MusicBrainz-täydennys (yf2-iskelmarap.py mb + kokoa; yf1 noin 100-150 artistia)
+
+## Yö 25.12. (käyttäjä: swarmaa rajaan asti, jatka 4.11, tee loppuun, yhteenveto aamuksi)
+Kierros 1 (02.57 alkaen): yh1-puuttuvat (MusicBrainz: suomalaisten vanhat levyt), yh2-kierrokset (kysymykset, joita yc2 ei pelannut),
+  yh3-pisteet (tutut vastaukset alle 40 p), yh4-siivous (väärät osumat ja rumat nimet biisinimilistoilla)
+Kierros 2 (04.13 alkaen): yh5-uudet (noin 40 helppoa kysymystä), yh6-artistit (artistilistojen aukot: puuttuvat nimet ja tagit),
+  yh7-loppupeluu (uusi rakennus läpi eri-ikäisten vastauksilla), sitten kokoaminen
+Kokoaminen: t4-artistit.py yi-jarjestys <yh*-jarjestys.txt, yh3 viimeisenä>, tee_peli.py, kärkivertailu, testit, commit, push, palvelimen ajo
+Tiedostonimet yh*, jotta ne tulevat yg:n jälkeen ja ennen z-omaa. Ei hitit-rivejä järjestystiedostoihin paitsi yh3 (tarkistaa yhteisvaikutuksen).

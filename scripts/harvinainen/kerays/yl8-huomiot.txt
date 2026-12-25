@@ -1,0 +1,27 @@
+yl8-huomiot: epävarmat, jätetty ennalleen (pääsessio tai käyttäjä päättää)
+
+KAKSI TIEDOSTOA: yl8-vaarat-b.json (vain pois) ajetaan aakkosissa ennen yl8-vaarat.json:ia, joka lisää samat
+rivit siistillä nimellä tai uudelle sijalle (Säkkijärven polkka, "X & Y" -viisuesittäjät, Houston, Simón, The Elgins).
+Älä poista toista ilman toista.
+
+Duot: poistin duo-tagin parilta Samuli Edelmann & Sani (sama linja kuin Cheek ja Jukka Poika). Linda Lampenius &
+  Pete Parkkonen on yhä duo, vaikka se on sama tapaus: käyttäjä päättää.
+Räppärit: Kasmir (laulaja, joka myös räppää), Portion Boys hiphop-yhtyeenä, Gwen Stefani ja Kesha naisräppäreinä.
+Metalli: Apulanta, Hanoi Rocks, Indica, AC/DC, Queen-tyyppiset rajatapaukset jätetty lievästi.
+Hiphop-yhtyeet: Blackpink, BTS, Stray Kids, Linkin Park, Rage Against the Machine jätetty.
+Kitaristi: Sami Yaffa, Lauri Porra ja Eero Heinonen ovat basisteja, mutta soittavat myös kitaraa.
+Laulaja+kitara: Liam Gallagher, Robert Plant, Steven Tyler, Chester Bennington (soittavat harvoin).
+Sisarukset: Destiny's Child (Solange vain tuuraajana). Trio: Timo Rautiainen & Trio Niskalaukaus (myöhemmin isompi).
+Medina: sama rivi on ruotsalainen rap-duo ja tanskalainen laulaja, joten kelpaa väärin "ruotsalaiseksi naisartistiksi".
+Kaimarivit: "Fallin'", "Stay with Me", "Rollin", "Paradise", "Hello" kelpaavat monelle vuosikymmenelle, koska samannimisiä
+  biisejä on useita. "Mamma Mia" kelpaa 2020-luvulle Måneskinin "Mammamia"-biisin takia (rivit yhdistyvät).
+Suomalaiset vuosikymmenbiisit: Jolene (1970), Paint It Black (1980), Money for Nothing ja Walk This Way (2010) ovat
+  suomalaisten covereita (y7-katalogi ja s2 lisänneet tarkoituksella), mutta nousevat kärkeen ulkomaisen hitin suosiolla.
+  Ehdotus: suomi-parin suosio laskettava erikseen.
+Smurffit "suomalaisena yhtyeenä"; Seela Sella "suomalaisena naisartistina".
+Alle 30: Minatozaki Sana täyttää 30 v 29.12.2026, Noah Kahan 1.1.2027, Camila Cabello 3.3.2027. Tagi poistettava silloin.
+Kuolleet: tarkistin 2026 kuolleista mm. Dolly Parton, Bonnie Tyler, Clint Eastwood, Frankie Valli, Mike Love, Don McLean,
+  Glen Hansard, Oliver Tree, Neil Sedaka, Andy Taylor, Esa Pulliainen, Pate Mustajärvi: kaikki oikein.
+Virret: teema-virsi sisältää hännillä gospel-levyjen popbiisejä (Kesällä naimisiin, Kylmänväreet), ei korjattu.
+Marssi: listalla on soldier-sanaan perustuvia biisejä (Two Soldiers, Soldier of Love), ei korjattu.
+Super Bowl: "Olympic" on todennäköisesti datavirhe, mutta en saanut varmuutta.

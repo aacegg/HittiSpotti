@@ -1,0 +1,2358 @@
+{
+ "lisaa": {
+  "tyylit-artistit-hiphop": [
+   {
+    "n": "Chance the Rapper",
+    "sijalle": 96,
+    "a": [
+     "bennett",
+     "chancellor johnathan bennett",
+     "chancelor bennett"
+    ],
+    "t": [
+     "Q30",
+     "henkilo",
+     "mies",
+     "r-laulaja",
+     "r-pianisti",
+     "r-rappari"
+    ]
+   },
+   {
+    "n": "Treasure",
+    "sijalle": 657,
+    "a": [
+     "treasure yhtye"
+    ],
+    "t": [
+     "Q884",
+     "mies",
+     "poikaryhma",
+     "yhtye"
+    ]
+   }
+  ],
+  "ulkomaiset": [
+   {
+    "n": "Treasure",
+    "sijalle": 2290,
+    "a": [
+     "treasure yhtye"
+    ],
+    "t": [
+     "yhtye",
+     "Q884"
+    ]
+   },
+   {
+    "n": "Houston",
+    "sijalle": 2499,
+    "a": [],
+    "t": [
+     "mies",
+     "Q30"
+    ]
+   }
+  ],
+  "tyylit-artistit-poikabandit": [
+   {
+    "n": "Treasure",
+    "sijalle": 70,
+    "a": [
+     "treasure yhtye"
+    ],
+    "t": [
+     "Q884",
+     "mies",
+     "poikaryhma",
+     "yhtye"
+    ]
+   },
+   {
+    "n": "B1A4",
+    "sijalle": 98,
+    "a": [
+     "b1a4m"
+    ],
+    "t": [
+     "Q884",
+     "mies",
+     "poikaryhma",
+     "yhtye"
+    ]
+   }
+  ],
+  "uudet-art-2000": [
+   {
+    "n": "Dúné",
+    "sijalle": 1915,
+    "a": [
+     "dune tanskalainen yhtye"
+    ],
+    "t": []
+   }
+  ],
+  "maat-artistit": [
+   {
+    "n": "Joan Manuel Serrat",
+    "sijalle": 3756,
+    "a": [
+     "joan manuel serrat i teresa"
+    ],
+    "t": [
+     "Q29",
+     "mies",
+     "ulk",
+     "v-1960"
+    ]
+   }
+  ],
+  "tapahtumat-emma-artistit": [
+   {
+    "n": "Robin Packalen",
+    "a": [],
+    "t": [
+     "e-2010",
+     "g-pop",
+     "tulokas",
+     "v-2010",
+     "vg-pop",
+     "voittaja"
+    ]
+   }
+  ],
+  "laulut-kansan": [
+   {
+    "n": "Säkkijärven polkka",
+    "sijalle": 4,
+    "a": [],
+    "t": []
+   }
+  ],
+  "tapahtumat-umk": [
+   {
+    "n": "Norlan El Misionario",
+    "sijalle": 73,
+    "a": [
+     "el misionario"
+    ],
+    "t": [
+     "umk",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Linda Lampenius & Pete Parkkonen",
+    "sijalle": 21,
+    "a": [
+     "lampenius",
+     "lampenius ja parkkonen",
+     "linda ja pete",
+     "linda lampenius",
+     "pete parkkonen"
+    ],
+    "t": [
+     "umk",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Teflon Brothers & Pandora",
+    "sijalle": 23,
+    "a": [
+     "pandora",
+     "teflon brothers",
+     "teflon brothers x pandora"
+    ],
+    "t": [
+     "umk",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Mikael Gabriel & Nublu",
+    "sijalle": 39,
+    "a": [
+     "mikael gabriel",
+     "mikael gabriel x nublu",
+     "nublu"
+    ],
+    "t": [
+     "umk",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Freeman & Uusi Fantasia",
+    "sijalle": 41,
+    "a": [
+     "freeman",
+     "leo christer friman",
+     "leo friman",
+     "nunu",
+     "uusi fantasia"
+    ],
+    "t": [
+     "umk",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Günther & D'Sanz",
+    "sijalle": 41,
+    "a": [
+     "gunther",
+     "gunther ja the sunshine girls",
+     "mats soderlund"
+    ],
+    "t": [
+     "umk",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Annica Milán & Kimmo Blom",
+    "sijalle": 48,
+    "a": [
+     "angelo de nile",
+     "annica milankimmo blom",
+     "kimmo blom",
+     "kimmo sakari blom"
+    ],
+    "t": [
+     "umk",
+     "v-2010"
+    ]
+   }
+  ],
+  "euroviisut-esittajat": [
+   {
+    "n": "Tanel Padar, Dave Benton & 2XL",
+    "sijalle": 123,
+    "a": [
+     "2xl",
+     "dave benton",
+     "soul militia",
+     "tanel padar"
+    ],
+    "t": [
+     "Q191",
+     "top10",
+     "top3",
+     "v-2000",
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Al Bano & Romina Power",
+    "sijalle": 131,
+    "a": [
+     "al bano",
+     "al bano ja romina",
+     "romina ja al bano",
+     "romina power"
+    ],
+    "t": [
+     "Q38",
+     "top10",
+     "v-1970",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Ell & Nikki",
+    "sijalle": 132,
+    "a": [
+     "ell nikki"
+    ],
+    "t": [
+     "Q227",
+     "top10",
+     "top3",
+     "v-2010",
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Umberto Tozzi & Raf",
+    "sijalle": 156,
+    "a": [
+     "raf",
+     "umberto tozzi"
+    ],
+    "t": [
+     "Q38",
+     "top10",
+     "top3",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Mahmood & Blanco",
+    "sijalle": 177,
+    "a": [
+     "blanco",
+     "mahmood"
+    ],
+    "t": [
+     "Q38",
+     "top10",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Aysel & Arash",
+    "sijalle": 205,
+    "a": [
+     "arash",
+     "arash labaf",
+     "aysel",
+     "aysel teymurzad",
+     "aysel teymurzadeh"
+    ],
+    "t": [
+     "Q227",
+     "top10",
+     "top3",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Alyona Alyona & Jerry Heil",
+    "sijalle": 205,
+    "a": [
+     "alyona alyona",
+     "jerry heil"
+    ],
+    "t": [
+     "Q212",
+     "top10",
+     "top3",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Maarja-Liis Ilus & Ivo Linna",
+    "sijalle": 216,
+    "a": [
+     "ivo linna",
+     "maarja liis ilus"
+    ],
+    "t": [
+     "Q191",
+     "top10",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Koit Toome & Laura",
+    "sijalle": 227,
+    "a": [
+     "koit toome",
+     "laura",
+     "laura poldvere"
+    ],
+    "t": [
+     "Q191",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Grethe & Jørgen Ingmann",
+    "sijalle": 242,
+    "a": [
+     "grethe",
+     "grethe ingmann",
+     "j rgen ingmann"
+    ],
+    "t": [
+     "Q35",
+     "top10",
+     "top3",
+     "v-1960",
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Paula Seling & Ovi",
+    "sijalle": 242,
+    "a": [
+     "ovi",
+     "ovidiu cernauteanu",
+     "paula seling"
+    ],
+    "t": [
+     "Q218",
+     "top10",
+     "top3",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Greta Salóme & Jónsi",
+    "sijalle": 265,
+    "a": [
+     "greta salome",
+     "greta salome stefansdottir",
+     "jon josep sn bjornsson",
+     "jonsi"
+    ],
+    "t": [
+     "Q189",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Elisabeth Andreasson & Jan Werner Danielsen",
+    "sijalle": 276,
+    "a": [
+     "elisabeth andreassen",
+     "elisabeth andreasson",
+     "jan werner danielsen"
+    ],
+    "t": [
+     "Q20",
+     "top10",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Elina Born & Stig Rästa",
+    "sijalle": 279,
+    "a": [
+     "elina born",
+     "stig rasta"
+    ],
+    "t": [
+     "Q191",
+     "top10",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Alice & Franco Battiato",
+    "sijalle": 288,
+    "a": [
+     "alice",
+     "franco battiato"
+    ],
+    "t": [
+     "Q38",
+     "top10",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Zdob și Zdub & Advahov Brothers",
+    "sijalle": 308,
+    "a": [
+     "advahov brothers",
+     "fratii advahov",
+     "zdob si zdub"
+    ],
+    "t": [
+     "Q217",
+     "top10",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Marie Bergman & Roger Pontare",
+    "sijalle": 312,
+    "a": [
+     "marie bergman",
+     "roger pontare"
+    ],
+    "t": [
+     "Q34",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Chanée & N'evergreen",
+    "sijalle": 318,
+    "a": [
+     "chanee",
+     "christina chanee",
+     "nevergreen",
+     "tomas nevergreen"
+    ],
+    "t": [
+     "Q35",
+     "top10",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Sandra & Andres",
+    "sijalle": 322,
+    "a": [
+     "andres",
+     "dries holten",
+     "sandra",
+     "sandra reemer"
+    ],
+    "t": [
+     "Q55",
+     "top10",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Ermal Meta & Fabrizio Moro",
+    "sijalle": 329,
+    "a": [
+     "ermal meta",
+     "fabrizio moro"
+    ],
+    "t": [
+     "Q38",
+     "top10",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Peter, Sue & Marc",
+    "sijalle": 337,
+    "a": [],
+    "t": [
+     "Q39",
+     "top10",
+     "v-1970",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Mørland & Debrah Scarlett",
+    "sijalle": 358,
+    "a": [
+     "debrah scarlett",
+     "kjetil m rland",
+     "m rland"
+    ],
+    "t": [
+     "Q20",
+     "top10",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Paul Harrington & Charlie McGettigan",
+    "sijalle": 365,
+    "a": [
+     "charlie mcgettigan",
+     "paul harrington"
+    ],
+    "t": [
+     "Q27",
+     "top10",
+     "top3",
+     "v-1990",
+     "voittaja"
+    ]
+   },
+   {
+    "n": "Lill Lindfors & Svante Thuresson",
+    "sijalle": 366,
+    "a": [
+     "lill lindfors",
+     "svante thuresson"
+    ],
+    "t": [
+     "Q34",
+     "top10",
+     "top3",
+     "v-1960"
+    ]
+   },
+   {
+    "n": "Lasse Holm & Monica Törnell",
+    "sijalle": 371,
+    "a": [
+     "lasse holm",
+     "monica tornell"
+    ],
+    "t": [
+     "Q34",
+     "top10",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "5miinust & Puuluup",
+    "sijalle": 394,
+    "a": [
+     "5miinust",
+     "puuluup"
+    ],
+    "t": [
+     "Q191",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Birthe Wilke & Gustav Winckler",
+    "sijalle": 408,
+    "a": [
+     "birthe wilke",
+     "gustav winckler"
+    ],
+    "t": [
+     "Q35",
+     "top10",
+     "top3",
+     "v-1950"
+    ]
+   },
+   {
+    "n": "Amaia & Alfred",
+    "sijalle": 415,
+    "a": [
+     "alfred",
+     "alfred garcia",
+     "amaia",
+     "amaia romero"
+    ],
+    "t": [
+     "Q29",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "SunStroke Project & Olia Tira",
+    "sijalle": 418,
+    "a": [
+     "epic sax guy",
+     "olia tira",
+     "sunstroke project"
+    ],
+    "t": [
+     "Q217",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Esma & Lozano",
+    "sijalle": 418,
+    "a": [
+     "esma",
+     "esma redzepova",
+     "lozano",
+     "vlatko lozanoski"
+    ],
+    "t": [
+     "Q221",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Peter Nalitch & Friends",
+    "sijalle": 420,
+    "a": [
+     "peter nalitch",
+     "pjotr nalits"
+    ],
+    "t": [
+     "Q159",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Mouth & MacNeal",
+    "sijalle": 438,
+    "a": [],
+    "t": [
+     "Q55",
+     "top10",
+     "top3",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Rollo & King",
+    "sijalle": 466,
+    "a": [],
+    "t": [
+     "Q35",
+     "top10",
+     "top3",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Nico & Vlad",
+    "sijalle": 481,
+    "a": [
+     "nico",
+     "vlad",
+     "vlad mirita"
+    ],
+    "t": [
+     "Q218",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Noa & Mira Awad",
+    "sijalle": 482,
+    "a": [
+     "mira awad",
+     "noa"
+    ],
+    "t": [
+     "Q801",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Albina & Familja Kelmendi",
+    "sijalle": 484,
+    "a": [
+     "albina",
+     "albina kelmendi"
+    ],
+    "t": [
+     "Q222",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Valentina Monetta & Jimmie Wilson",
+    "sijalle": 484,
+    "a": [
+     "jimmie wilson",
+     "valentina monetta"
+    ],
+    "t": [
+     "Q238",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Giorgos Alkaios & Friends",
+    "sijalle": 501,
+    "a": [
+     "giorgos alkaios"
+    ],
+    "t": [
+     "Q41",
+     "top10",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Monika Linkytė & Vaidas Baumila",
+    "sijalle": 504,
+    "a": [
+     "monika linkyte",
+     "vaidas baumila"
+    ],
+    "t": [
+     "Q37",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Luminița Anghel & Sistem",
+    "sijalle": 524,
+    "a": [
+     "luminita anghel"
+    ],
+    "t": [
+     "Q218",
+     "top10",
+     "top3",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Inga & Anush",
+    "sijalle": 527,
+    "a": [
+     "inga ja anush arshakyan"
+    ],
+    "t": [
+     "Q399",
+     "top10",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Lynsey de Paul & Mike Moran",
+    "sijalle": 558,
+    "a": [
+     "lynsey de paul",
+     "michael moran",
+     "mike moran"
+    ],
+    "t": [
+     "Q145",
+     "top10",
+     "top3",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Donatan & Cleo",
+    "sijalle": 563,
+    "a": [
+     "cleo",
+     "donatan"
+    ],
+    "t": [
+     "Q36",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Anna Oxa & Fausto Leali",
+    "sijalle": 571,
+    "a": [
+     "anna oxa",
+     "fausto leali"
+    ],
+    "t": [
+     "Q38",
+     "top10",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Zala Kralj & Gašper Šantl",
+    "sijalle": 574,
+    "a": [
+     "zalagasper"
+    ],
+    "t": [
+     "Q215",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Ben & Tan",
+    "sijalle": 577,
+    "a": [],
+    "t": [
+     "Q35",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Elnur & Samir",
+    "sijalle": 603,
+    "a": [
+     "elnur",
+     "elnur huseynov",
+     "samir",
+     "samir cavadzad",
+     "samir javadzadeh"
+    ],
+    "t": [
+     "Q227",
+     "top10",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Alice & Ellen Kessler",
+    "sijalle": 638,
+    "a": [
+     "kessler twins"
+    ],
+    "t": [
+     "Q183",
+     "top10",
+     "v-1950"
+    ]
+   },
+   {
+    "n": "Arsenium feat. Natalia Gordienko & Connect-R",
+    "sijalle": 642,
+    "a": [
+     "arsenie todiras",
+     "arsenium",
+     "arsenium ja natalia gordienko ja connect r",
+     "connect r",
+     "natalia gordienko"
+    ],
+    "t": [
+     "Q217",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Teya & Salena",
+    "sijalle": 679,
+    "a": [
+     "salena",
+     "teya"
+    ],
+    "t": [
+     "Q40",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Alvan & Ahez",
+    "sijalle": 680,
+    "a": [
+     "ahez",
+     "alvan"
+    ],
+    "t": [
+     "Q142",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Sanja Ilić & Balkanika",
+    "sijalle": 697,
+    "a": [
+     "balkanika",
+     "sanja ilic"
+    ],
+    "t": [
+     "Q403",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Mia Nicolai & Dion Cooper",
+    "sijalle": 710,
+    "a": [
+     "dion cooper",
+     "mia nicolai"
+    ],
+    "t": [
+     "Q55",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Nodi Tatishvili & Sophie Gelovani",
+    "sijalle": 716,
+    "a": [
+     "nodi tatishvili",
+     "nodiko tatishvili",
+     "nodiko tatisvili",
+     "sophie gelovani",
+     "sopho gelovani"
+    ],
+    "t": [
+     "Q230",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Jahn Teigen & Anita Skorgan",
+    "sijalle": 769,
+    "a": [
+     "anita skorgan",
+     "jahn teigen"
+    ],
+    "t": [
+     "Q20",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Şebnem Paker & Grup Etnic",
+    "sijalle": 770,
+    "a": [
+     "sebnem paker"
+    ],
+    "t": [
+     "Q43",
+     "top10",
+     "top3",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Tamara, Vrčak & Adrijan",
+    "sijalle": 781,
+    "a": [
+     "adrian gaxha",
+     "adrijan",
+     "tamara",
+     "tamara todevska",
+     "vrcak"
+    ],
+    "t": [
+     "Q221",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Wess & Dori Ghezzi",
+    "sijalle": 797,
+    "a": [
+     "dori ghezzi",
+     "wess"
+    ],
+    "t": [
+     "Q38",
+     "top10",
+     "top3",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Adrian Lulgjuraj & Bledar Sejko",
+    "sijalle": 804,
+    "a": [
+     "adrian lulgjuraj",
+     "bledar sejko"
+    ],
+    "t": [
+     "Q222",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Nika Kocharov & Young Georgian Lolitaz",
+    "sijalle": 810,
+    "a": [
+     "nika kotsarov ja young georgian lolitaz",
+     "young georgian lolitaz"
+    ],
+    "t": [
+     "Q230",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Anita Simoncini & Michele Perniola",
+    "sijalle": 831,
+    "a": [
+     "anita simoncini",
+     "michele perniola"
+    ],
+    "t": [
+     "Q238",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Dalal & Deen feat. Ana Rucner & Jala",
+    "sijalle": 837,
+    "a": [
+     "ana rucner",
+     "dalal",
+     "dalal ja deen",
+     "dalal ja deen ja ana rucner ja jala",
+     "dalal midhat talakic",
+     "deen",
+     "jala",
+     "jala brat"
+    ],
+    "t": [
+     "Q225",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Magazin & Lidija",
+    "sijalle": 849,
+    "a": [
+     "lidija",
+     "lidija horvat dunjko",
+     "magazin"
+    ],
+    "t": [
+     "Q224",
+     "top10",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Joe & Jake",
+    "sijalle": 876,
+    "a": [],
+    "t": [
+     "Q145",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Evelin Samuel & Camille",
+    "sijalle": 879,
+    "a": [
+     "camille",
+     "camille camille",
+     "evelin samuel"
+    ],
+    "t": [
+     "Q191",
+     "top10",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Marta Jandová & Václav Noid Bárta",
+    "sijalle": 884,
+    "a": [
+     "marta jandova",
+     "vaclav noid barta"
+    ],
+    "t": [
+     "Q213",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Tommy Seebach & Debbie Cameron",
+    "sijalle": 896,
+    "a": [
+     "debbie cameron",
+     "tommy seebach"
+    ],
+    "t": [
+     "Q35",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Uzari & Maimuna",
+    "sijalle": 904,
+    "a": [
+     "maimuna",
+     "uzari"
+    ],
+    "t": [
+     "Q184",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "The Shin & Mariko",
+    "sijalle": 919,
+    "a": [
+     "mariko",
+     "mariko ebralidze",
+     "shin",
+     "shin ja mariko"
+    ],
+    "t": [
+     "Q230",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Grethe Kausland & Benny Borg",
+    "sijalle": 951,
+    "a": [
+     "benny borg",
+     "grethe kausland"
+    ],
+    "t": [
+     "Q20",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Sverre Kjelsberg & Mattis Hætta",
+    "sijalle": 969,
+    "a": [
+     "mattis h tta",
+     "sverre kjelsberg"
+    ],
+    "t": [
+     "Q20",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Monica Anghel & Marcel Pavel",
+    "sijalle": 975,
+    "a": [
+     "marcel pavel",
+     "monica anghel"
+    ],
+    "t": [
+     "Q218",
+     "top10",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Pearl Carr & Teddy Johnson",
+    "sijalle": 1051,
+    "a": [],
+    "t": [
+     "Q145",
+     "top10",
+     "top3",
+     "v-1950"
+    ]
+   },
+   {
+    "n": "Walters & Kazha",
+    "sijalle": 1058,
+    "a": [
+     "valters ja kaza"
+    ],
+    "t": [
+     "Q211",
+     "top10",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Ansambel Žlindra & Kalamari",
+    "sijalle": 1060,
+    "a": [
+     "ansambel roka zlindre",
+     "ansambel zlindra",
+     "kalamari"
+    ],
+    "t": [
+     "Q215",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Marko Kon & Milaan",
+    "sijalle": 1078,
+    "a": [
+     "marko kon",
+     "milaan",
+     "milan nikolic"
+    ],
+    "t": [
+     "Q403",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Margo, Franck Olivier, Chris Roberts, Malcolm Roberts, Ireen Sheer & Diane Solomon",
+    "sijalle": 1084,
+    "a": [
+     "annemieke verdoorn",
+     "chris roberts",
+     "diane solomon",
+     "franck olivier",
+     "ireen sheer",
+     "malcolm roberts",
+     "margo"
+    ],
+    "t": [
+     "Q32",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Kamil Mikulčík & Nela Pocisková",
+    "sijalle": 1085,
+    "a": [
+     "kamil mikulcik",
+     "nela pociskova"
+    ],
+    "t": [
+     "Q214",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Waterloo & Robinson",
+    "sijalle": 1086,
+    "a": [],
+    "t": [
+     "Q40",
+     "top10",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Trine Jepsen & Michael Teschl",
+    "sijalle": 1100,
+    "a": [
+     "trine jepsen"
+    ],
+    "t": [
+     "Q35",
+     "top10",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Modern Folk Trio & Ayşegül",
+    "sijalle": 1101,
+    "a": [
+     "aysegul",
+     "aysegul aldinc",
+     "modern folk trio",
+     "modern folk uclusu"
+    ],
+    "t": [
+     "Q43",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Peter, Sue & Marc, Pfuri, Gorps & Kniri",
+    "sijalle": 1102,
+    "a": [
+     "peter sue ja marc",
+     "pfuri gorps ja kniri"
+    ],
+    "t": [
+     "Q39",
+     "top10",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Elitsa Todorova & Stoyan Yankoulov",
+    "sijalle": 1121,
+    "a": [
+     "elitsa ja stoyan"
+    ],
+    "t": [
+     "Q219",
+     "top10",
+     "v-2000",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Sinéad Mulvey & Black Daisy",
+    "sijalle": 1133,
+    "a": [
+     "black daisy",
+     "sinead mulvey"
+    ],
+    "t": [
+     "Q27",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Hoffmann & Hoffmann",
+    "sijalle": 1155,
+    "a": [],
+    "t": [
+     "Q183",
+     "top10",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Nilüfer & Nazar",
+    "sijalle": 1175,
+    "a": [
+     "nazar",
+     "nilufer"
+    ],
+    "t": [
+     "Q43",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Lući Kapurso & Hamo Hajdarhodžić",
+    "sijalle": 1193,
+    "a": [
+     "dubrovacki trubaduri"
+    ],
+    "t": [
+     "Q36704",
+     "top10",
+     "v-1960"
+    ]
+   },
+   {
+    "n": "Sophie & Magaly",
+    "sijalle": 1198,
+    "a": [
+     "sophie ja megaly"
+    ],
+    "t": [
+     "Q32",
+     "top10",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Deep Zone & Balthazar",
+    "sijalle": 1199,
+    "a": [
+     "deep zone project"
+    ],
+    "t": [
+     "Q219",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Jacques Raymond & Lily Castel",
+    "sijalle": 1205,
+    "a": [
+     "jacques raymond",
+     "lily castel"
+    ],
+    "t": [
+     "Q31",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Saskia & Serge",
+    "sijalle": 1227,
+    "a": [],
+    "t": [
+     "Q55",
+     "top10",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Fomins & Kleins",
+    "sijalle": 1239,
+    "a": [],
+    "t": [
+     "Q211",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Kraljevi ulice & 75 Cents",
+    "sijalle": 1242,
+    "a": [
+     "kraljevi ulice",
+     "span lang hr kraljevi ulice span ja 75 cents"
+    ],
+    "t": [
+     "Q224",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Alma & Dejan",
+    "sijalle": 1290,
+    "a": [
+     "alma",
+     "alma cardzic",
+     "dejan",
+     "dejan lazarevic"
+    ],
+    "t": [
+     "Q225",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Dan Ar Braz & l'Héritage des Celtes",
+    "sijalle": 1296,
+    "a": [
+     "dan ar braz",
+     "heritage des celtes"
+    ],
+    "t": [
+     "Q142",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Martin Ďurinda & Tublatanka",
+    "sijalle": 1312,
+    "a": [
+     "martin durinda",
+     "tublatanka"
+    ],
+    "t": [
+     "Q214",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Moira Stafrace & Christopher Scicluna",
+    "sijalle": 1312,
+    "a": [
+     "chris ja moira"
+    ],
+    "t": [
+     "Q233",
+     "top10",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Aleksandra & Konstantin",
+    "sijalle": 1318,
+    "a": [],
+    "t": [
+     "Q184",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Chris Kempers & Daniel Kovac",
+    "sijalle": 1319,
+    "a": [
+     "chris kempers",
+     "daniel kovac"
+    ],
+    "t": [
+     "Q183",
+     "top10",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Nicole & Hugo",
+    "sijalle": 1324,
+    "a": [],
+    "t": [
+     "Q31",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Cindy & Bert",
+    "sijalle": 1330,
+    "a": [],
+    "t": [
+     "Q183",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Monica Anghel & Sincron",
+    "sijalle": 1334,
+    "a": [
+     "monica anghel",
+     "sincron"
+    ],
+    "t": [
+     "Q218",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Sergio & Estíbaliz",
+    "sijalle": 1374,
+    "a": [],
+    "t": [
+     "Q29",
+     "top10",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Marion Welter & Kontinent",
+    "sijalle": 1378,
+    "a": [
+     "kontinent",
+     "marion welter"
+    ],
+    "t": [
+     "Q32",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Mariella Farré & Pino Gasparini",
+    "sijalle": 1401,
+    "a": [
+     "mariella farre",
+     "pino gasparini"
+    ],
+    "t": [
+     "Q39",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Seyyal Taner & Grup Lokomotif",
+    "sijalle": 1402,
+    "a": [
+     "grup lokomotif",
+     "lokomotif",
+     "seyyal taner"
+    ],
+    "t": [
+     "Q43",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Moti Giladi & Sarai Tzuriel",
+    "sijalle": 1411,
+    "a": [
+     "moti giladi",
+     "sarai tzuriel"
+    ],
+    "t": [
+     "Q801",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Serge & Christine Ghisoland",
+    "sijalle": 1414,
+    "a": [],
+    "t": [
+     "Q31",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Julie & Ludwig",
+    "sijalle": 1416,
+    "a": [
+     "julie",
+     "julie zahra",
+     "ludwig",
+     "ludwig galea"
+    ],
+    "t": [
+     "Q233",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Linas & Simona",
+    "sijalle": 1416,
+    "a": [],
+    "t": [
+     "Q37",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Maxine & Franklin Brown",
+    "sijalle": 1430,
+    "a": [
+     "franklin brown",
+     "maxine"
+    ],
+    "t": [
+     "Q55",
+     "top10",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Pascalis, Marianna, Robert & Bessy",
+    "sijalle": 1453,
+    "a": [
+     "bessy",
+     "bessy argyraki",
+     "marianna",
+     "marianna toli",
+     "pascalis",
+     "robert",
+     "robert williams"
+    ],
+    "t": [
+     "Q41",
+     "top10",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Helen & Joseph",
+    "sijalle": 1455,
+    "a": [],
+    "t": [
+     "Q233",
+     "v-1970"
+    ]
+   },
+   {
+    "n": "Tuba Önal & Grup Mistik",
+    "sijalle": 1458,
+    "a": [
+     "tuba onal"
+    ],
+    "t": [
+     "Q43",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Stone & Stone",
+    "sijalle": 1474,
+    "a": [],
+    "t": [
+     "Q183",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Nelly with Tim & Tony",
+    "sijalle": 1479,
+    "a": [
+     "los tnt"
+    ],
+    "t": [
+     "Q29",
+     "v-1960"
+    ]
+   },
+   {
+    "n": "Buket Bengisu & Group Safir",
+    "sijalle": 1489,
+    "a": [],
+    "t": [
+     "Q43",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Donna & Joe",
+    "sijalle": 1489,
+    "a": [
+     "donna ja joseph mccaul"
+    ],
+    "t": [
+     "Q27",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Stefán & Eyfi",
+    "sijalle": 1496,
+    "a": [
+     "eyfi",
+     "eyjolfur kristjansson",
+     "stefan",
+     "stefan hilmarsson"
+    ],
+    "t": [
+     "Q189",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Ida & Vlado",
+    "sijalle": 1497,
+    "a": [
+     "vlado ja isolda"
+    ],
+    "t": [
+     "Q36704",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Gili & Galit",
+    "sijalle": 1500,
+    "a": [],
+    "t": [
+     "Q801",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Burak Aydos, Öztürk Baybora & Serter",
+    "sijalle": 1508,
+    "a": [
+     "burak aydos"
+    ],
+    "t": [
+     "Q43",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Maxi & Chris Garden",
+    "sijalle": 1524,
+    "a": [],
+    "t": [
+     "Q183",
+     "v-1980"
+    ]
+   },
+   {
+    "n": "Line & Willy",
+    "sijalle": 1528,
+    "a": [],
+    "t": [
+     "Q235",
+     "top10",
+     "v-1960"
+    ]
+   },
+   {
+    "n": "August & Telma",
+    "sijalle": 1529,
+    "a": [],
+    "t": [
+     "Q189",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Hara & Andreas Konstantinou",
+    "sijalle": 1534,
+    "a": [],
+    "t": [
+     "Q229",
+     "top10",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Ivan & Delfin",
+    "sijalle": 1541,
+    "a": [],
+    "t": [
+     "Q36",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Anne-Cathrine Herdorf & Bandjo",
+    "sijalle": 1006,
+    "a": [
+     "anne cathrine herdorf",
+     "bandjo",
+     "bandjo with",
+     "bandjoanne cathrine herdorf"
+    ],
+    "t": [
+     "Q35",
+     "top10",
+     "v-1980"
+    ]
+   }
+  ],
+  "tyylit-artistit-lauluntekija": [
+   {
+    "n": "Simón",
+    "sijalle": 1999,
+    "a": [],
+    "t": [
+     "Q399",
+     "henkilo",
+     "mies",
+     "r-laulaja"
+    ]
+   }
+  ],
+  "tyylit-artistit-soul": [
+   {
+    "n": "The Elgins",
+    "sijalle": 699,
+    "a": [
+     "elgins"
+    ],
+    "t": [
+     "Q30",
+     "g-rnb",
+     "g-soul",
+     "yhtye"
+    ]
+   }
+  ]
+ },
+ "alias": {
+  "tyylit-artistit-hiphop": {
+   "Kris Kross": [
+    "kriss kross"
+   ]
+  },
+  "maat-artistit": {
+   "Vargas & Lagola": [
+    "lagola",
+    "vargas ja lagola ruotsalainen artisti"
+   ],
+   "Tomas Ledin": [
+    "thomas ledin"
+   ],
+   "Björn Afzelius": [
+    "bj rn afzelius"
+   ],
+   "Mariette": [
+    "hansson",
+    "mariette hansson"
+   ],
+   "Ivana Spagna": [
+    "spagna"
+   ]
+  },
+  "r8-artisti-ja": {
+   "Vargas & Lagola": [
+    "vargas ja lagola ruotsalainen artisti"
+   ]
+  },
+  "uudet-art-2010": {
+   "Vargas & Lagola": [
+    "lagola",
+    "vargas ja lagola ruotsalainen artisti"
+   ]
+  },
+  "yhtye-kaikki": {
+   "Nena": [
+    "nena saksalainen yhtye"
+   ]
+  },
+  "tyylit-artistit-dj": {
+   "Oku Luukkainen": [
+    "dj oku luukkainen"
+   ]
+  },
+  "yhtye-jasenet": {
+   "Paula Vesala": [
+    "vesala"
+   ],
+   "Jeon Jungkook": [
+    "jung kook",
+    "jungkook"
+   ]
+  },
+  "suomart-1970": {
+   "Kristiina Hautala": [
+    "kristina hautala"
+   ]
+  },
+  "suomart-1960": {
+   "Remu Aaltonen": [
+    "remu"
+   ]
+  },
+  "biisit-eppu-normaali": {
+   "Osa Luonnollista Karsintaa": [
+    "osa luonollista karsintaa"
+   ]
+  },
+  "biisit-him": {
+   "The Beginning of the End": [
+    "begining of the end",
+    "the begining of the end"
+   ]
+  },
+  "biisit-sunrise-avenue": {
+   "All Because of You": [
+    "all beacuse of you"
+   ]
+  },
+  "biisit-lauri-tahka": {
+   "Riittää Meillä Päiviä": [
+    "ritttaa meilla paivia"
+   ]
+  },
+  "biisit-the-rasmus": {
+   "Not Like the Other Girls": [
+    "not like other girls"
+   ]
+  },
+  "teema-eurodance-biisi": {
+   "Doctor Jones": [
+    "dr jones"
+   ]
+  },
+  "laulut-isanmaa": {
+   "Finlandia-hymni": [
+    "finlandia hymni op 26"
+   ],
+   "Elämää juoksuhaudoissa": [
+    "elama juoksuhaudoissa"
+   ]
+  },
+  "hitit-biisit": {
+   "I Got You (I Feel Good)": [
+    "i feel good"
+   ]
+  }
+ },
+ "suosio": {},
+ "pois": {
+  "suomalaiset": [
+   "Sibelius"
+  ],
+  "suomi-artistit": [
+   "Sibelius"
+  ],
+  "tyylit-artistit-hiphop": [
+   "Kriss Kross",
+   "Chancelor Bennett",
+   "Treasure (yhtye)",
+   "Freud Marx Engels & Jung"
+  ],
+  "ulkomaiset": [
+   "Treasure (yhtye)"
+  ],
+  "maat-artistit": [
+   "Vargas & Lagola (ruotsalainen artisti)",
+   "Thomas Ledin",
+   "Bjørn Afzelius",
+   "Mariette Hansson",
+   "Spagna",
+   "Emma",
+   "Joan Manuel Serrat i Teresa"
+  ],
+  "r8-artisti-ja": [
+   "Vargas & Lagola (ruotsalainen artisti)"
+  ],
+  "tyylit-artistit-poikabandit": [
+   "Treasure (yhtye)",
+   "B1A4m"
+  ],
+  "uudet-art-2000": [
+   "Dúné (tanskalainen yhtye)"
+  ],
+  "uudet-art-2010": [
+   "Vargas & Lagola (ruotsalainen artisti)"
+  ],
+  "yhtye-kaikki": [
+   "Nena (saksalainen yhtye)"
+  ],
+  "tyylit-artistit-dj": [
+   "Jaakko Salovaara",
+   "DJ Oku Luukkainen"
+  ],
+  "yhtye-jasenet": [
+   "Vesala",
+   "Jung Kook"
+  ],
+  "suomart-1970": [
+   "Kristina Hautala"
+  ],
+  "suomart-1960": [
+   "Remu",
+   "Pepe Ahlqvist"
+  ],
+  "tapahtumat-emma-artistit": [
+   "Robin (Esa Simonen)",
+   "Virpi Räisänen (& Quatour Danel",
+   "Dalia Stasevska (& BBC Symphony Orchestra",
+   "Elastinen feat.",
+   "The Baseballs73.886 kpl (Warner Music",
+   "Leena Hirvonen (ESEK"
+  ],
+  "biisit-eppu-normaali": [
+   "Osa Luonollista Karsintaa"
+  ],
+  "biisit-him": [
+   "The Begining of the End"
+  ],
+  "biisit-sunrise-avenue": [
+   "All Beacuse of You"
+  ],
+  "biisit-lauri-tahka": [
+   "Ritttää Meillä Päiviä"
+  ],
+  "biisit-the-rasmus": [
+   "Not Like Other Girls"
+  ],
+  "biisit-juice-leskinen": [
+   "Maalaispoika/Marilyn/Do You Wanna Dance",
+   "Kiiminkijoki/Juankoski here I come/Ajolähtö/Rakkauden ammattilainen/Leuhkat eväät/Pilvee/Hasardi/Ei elämästä selviä hengissä"
+  ],
+  "bm-billie-eilish": [
+   "Billie Eilish and FINNEAS on SKINNY"
+  ],
+  "teema-eurodance-biisi": [
+   "Dr. Jones",
+   "Ice Ice Baby"
+  ],
+  "laulut-isanmaa": [
+   "Haeffner",
+   "Klami",
+   "Malmstén",
+   "Trad Preussi",
+   "Finlandia-hymni, Op. 26",
+   "Elämä juoksuhaudoissa"
+  ],
+  "euroviisut-esittajat": [
+   "BandjoAnne-Cathrine Herdorf"
+  ],
+  "tyylit-artistit-jazz": [
+   "Gigi D’Agostino"
+  ],
+  "tyylit-artistit-punk": [
+   "Rammstein",
+   "Depeche Mode",
+   "Limp Bizkit",
+   "Negative",
+   "Cocteau Twins",
+   "Nena"
+  ],
+  "tyylit-artistit-country": [
+   "Justin Bieber",
+   "Backstreet Boys",
+   "U2",
+   "Avicii",
+   "Ed Sheeran"
+  ],
+  "tyylit-artistit-reggae": [
+   "Twenty One Pilots",
+   "Pidżama Porno"
+  ],
+  "tyylit-artistit-eurodance": [
+   "Stephen Gately",
+   "Laura Branigan"
+  ],
+  "tyylit-artistit-iskelma": [
+   "Toivo Kärki"
+  ],
+  "tyylit-artistit-kitaristi": [
+   "Kaija Saariaho",
+   "Pekka Pohjola",
+   "Spencer Cox (politician)"
+  ],
+  "tyylit-artistit-oopperalaulaja": [
+   "Il Divo"
+  ],
+  "suomart-rockyhtye": [
+   "KAJ",
+   "Maustetytöt"
+  ],
+  "suomart-pohjanmaa": [
+   "Callisto"
+  ],
+  "suomart-1980": [
+   "Irina",
+   "Tapio Rautavaara"
+  ],
+  "suomart-1990": [
+   "Saara Aalto",
+   "Costi",
+   "VV"
+  ],
+  "hitit-biisit": [
+   "I Feel Good"
+  ],
+  "uudet-vanha-fi": [
+   "Myrskyluodon Maija",
+   "Kuusamo"
+  ],
+  "perinne-tangot": [
+   "Metsäkukkia"
+  ],
+  "tilanne-marssi": [
+   "Akselin ja Elinan häävalssi",
+   "Varisevien tanssi 1",
+   "Varisevien tanssi 2",
+   "Varisevien tanssi 3",
+   "Varisevien tanssi 4",
+   "Varisevien tanssi 5",
+   "Varisevien tanssi 6",
+   "Varisevien tanssi 7",
+   "Varisevien tanssi 8",
+   "Varisevien tanssi 9"
+  ],
+  "ulkom-soulbiisi": [
+   "Texas Hold 'Em"
+  ],
+  "ulkom-diskobiisi": [
+   "My Girl",
+   "Who's Loving You"
+  ],
+  "ulkom-tanssibiisi": [
+   "Somebody That I Used To Know"
+  ],
+  "ulkom-espanjankielinen": [
+   "Je n'ai pas changé (No Vengo Ni Voy)",
+   "Vous les femmes (Pobre Diablo)",
+   "Il faut toujours un perdant (Hey)"
+  ],
+  "ulkom-superbowl": [
+   "Louis Armstrong",
+   "Duke Ellington"
+  ],
+  "r8-artisti-dj-mc-lil": [
+   "René Angélil"
+  ],
+  "tilanne-tuutulaulu": [
+   "Enter Sandman",
+   "Oi mutsi mutsi",
+   "Taiteilijaelämää",
+   "Melankolia",
+   "Superman",
+   "Kun Suomi putos puusta",
+   "Valoa ikkunassa",
+   "Baby Shark",
+   "Paljon onnea vaan",
+   "Popsi popsi porkkanaa",
+   "Pää, olkapää, peppu, polvet, varpaat",
+   "Jos sul lysti on",
+   "Bussilaulu",
+   "Peppi Pitkätossu",
+   "Elefanttimarssi",
+   "Huugi-guugi",
+   "Telefooni Afrikassa",
+   "Lasten liikennelaulu",
+   "Intiaanin sotahuuto",
+   "Autorämärokki",
+   "Lähdetään Korkeasaareen",
+   "Hopoti hoi",
+   "Hottentottilaulu",
+   "Satu meni saunaan",
+   "Leijonan metsästys",
+   "Tonttujen jouluyö",
+   "Tässä tulee Rölli",
+   "Känkkäränkkä",
+   "Herra Huu",
+   "Opettaja ja lapset kaupungissa",
+   "Raparperin alla",
+   "Polkupyörä",
+   "Harakka huttua keittää",
+   "Helikopteri",
+   "Kenkärokki",
+   "Kapteeni Koukku",
+   "Batman",
+   "Puruluurock",
+   "Joulu on taas",
+   "Joulupuu on rakennettu",
+   "Pukki ovella kolkuttaa",
+   "Honky Tonk",
+   "Hänkki-pänkki",
+   "Leipuri Hiiva",
+   "On sika kunnossa",
+   "Auto synnyttää",
+   "Jummi jammi",
+   "Mörri-Möykky tanssii",
+   "Petteri Punakuono",
+   "Tonttu Torvinen",
+   "Pöllörock",
+   "Pii-paa autot",
+   "Körö körö kirkkoon"
+  ]
+ },
+ "tagi_pois": {
+  "yhtye-suomi": {
+   "Sturm und Drang": [
+    "nimi-en"
+   ],
+   "Kypck": [
+    "nimi-en"
+   ]
+  },
+  "yhtye-jasenet": {
+   "Anthony Kiedis": [
+    "kitara"
+   ],
+   "Michael Jackson": [
+    "kitara"
+   ]
+  },
+  "suomi-artistit": {
+   "Samuli Edelmann & Sani": [
+    "duo"
+   ],
+   "Lordi": [
+    "k-helsinki"
+   ]
+  },
+  "maat-artistit": {
+   "DEUS": [
+    "Q183"
+   ],
+   "Go-Jo": [
+    "Q142"
+   ],
+   "Kaija Saariaho": [
+    "Q142"
+   ],
+   "Goran Bregović": [
+    "Q142"
+   ],
+   "Alison Moyet": [
+    "Q142"
+   ],
+   "Alsou": [
+    "Q145"
+   ],
+   "Tom Morello": [
+    "Q38"
+   ]
+  },
+  "hitit-biisit": {
+   "Nuori Ja Kaunis": [
+    "ulko",
+    "ulko-2010"
+   ],
+   "Vampire": [
+    "ulko-2010",
+    "v-2010"
+   ],
+   "Escapism": [
+    "ulko-2000",
+    "v-2000"
+   ],
+   "Bed of Roses": [
+    "ulko-1980",
+    "v-1980"
+   ],
+   "Don't Speak": [
+    "ulko-2000",
+    "v-2000"
+   ],
+   "Are You Dead Yet?": [
+    "suomi-1990",
+    "v-1990"
+   ],
+   "Up Where We Belong": [
+    "ulko-1960",
+    "ulko-1970",
+    "v-1960",
+    "v-1970"
+   ],
+   "While My Guitar Gently Weeps": [
+    "ulko-1970",
+    "v-1970"
+   ],
+   "Numb": [
+    "duetto"
+   ],
+   "Sorry": [
+    "duetto"
+   ],
+   "Diamonds": [
+    "duetto"
+   ],
+   "Torn": [
+    "duetto"
+   ],
+   "Creep": [
+    "duetto"
+   ],
+   "Feel": [
+    "duetto"
+   ],
+   "Stronger": [
+    "duetto"
+   ],
+   "September": [
+    "duetto"
+   ],
+   "Teenage Dream": [
+    "duetto"
+   ],
+   "Silkkii": [
+    "duetto"
+   ],
+   "Linger": [
+    "duetto"
+   ],
+   "Fields of Gold": [
+    "duetto"
+   ]
+  },
+  "laulut-joulu": {
+   "Candy Cane Lane": [
+    "suom"
+   ]
+  },
+  "perinne-biisit-fi": {
+   "Bara Bada Bastu": [
+    "suomeksi"
+   ],
+   "Rakkauslaulu": [
+    "englanniksi"
+   ],
+   "Angelique": [
+    "englanniksi"
+   ]
+  },
+  "artnimi-artistit": {
+   "Teemu Keisteri": [
+    "n-numero"
+   ]
+  }
+ }
+}

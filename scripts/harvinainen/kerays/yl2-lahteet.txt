@@ -1,0 +1,26 @@
+yl2-tapahtumat: lähteet (haettu 25.12.2026)
+
+EMMA
+- https://emmagaala.fi/arkisto/ (kaikki ehdokkaat ja voittajat 1983-2025, 763 voittajariviä käyty läpi)
+- https://emmagaala.fi/voittajat2025/ , /voittajat-2024/ , /voittajat/ (2022)
+- https://yle.fi/a/74-20210798 (gaala 7.3.2026, kaikki voittajat)
+- Erika Vikman ja Fintelligens: arkistossa pelkkiä ehdokkuuksia (Vikman 2020, 2021, 2025; Fintelligens 2000-2010).
+  Joka sarjalla ja vuodella on arkistossa merkitty voittaja, joten hylkäys on oikein.
+GRAMMY 2026 (hakutulosten kautta): npr.org, ca.rollingstone.com, aol.com ("The Cure Wins First Grammys Ever"): The Cure, Turnstile, Zach Top
+VAIN ELÄMÄÄ
+- https://www.sttinfo.fi/tiedote/72015675 ja 72236340 (kausi 17), 71192246 ja 71264777 (kausi 16)
+- https://www.mtvuutiset.fi/artikkeli/tassa-ovat-uudet-vain-elamaa-artistit/8938244 (kausi 15), .../7436058 (kausi 10)
+- https://www.thetvdb.com/series/vain-elamaa/allseasons/official (kaudet 1-17, jaksot; kaudet 11-12 osin ilman nimiä)
+- kauden 16-17 biisit: Apple Music-, Deezer- ja Qobuz-sivut hakutuloksina
+UMK / EUROVIISUT: esctoday.com, escbeat.com, eurovisionworld.com, euronews.com hakutuloksina (UMK27-artistit julkistetaan 13.1.2027: https://yle.fi/aihe/umk)
+VOICE 2026: https://www.sttinfo.fi/tiedote/71991359 , https://www.mtvuutiset.fi/artikkeli/voice-of-finlandin-voittaja-selvilla/9329330
+MASKED SINGER 2026: https://mtvuutiset.fi/artikkeli/masked-singer-suomi-hahmot-julki/9387718 , .../9437232
+KUOLLEET
+- Wikidata SPARQL P570 (muusikkoammatit, kuollut 2024-2026: 5268 henkilöä verrattu listoihin)
+- https://yle.fi/a/74-20262064 (Eila Pienimäki), https://yle.fi/a/74-20263876 (Sami Pitkämö), https://www.mtvuutiset.fi/artikkeli/heidat-kaikki-me-menetimme-vuonna-2025/9275898
+FESTIVAALIT JA PAIKAT
+- https://yle.fi/a/74-20228287 (Ankea Festival, Tanssi tai kuole), https://yle.fi/a/74-20237483 (Downtown Calling, Tapiola-festivaali, Vauhti kiihtyy)
+- jazzfinland.fi (Linnajazz), https://www.sttinfo.fi/tiedote/71774775 (Tampere Chamber Music)
+- https://yle.fi/a/74-20253068 (Turun musiikkitalo Fuuga avautui 26.10.2026)
+LEVY-YHTIÖT: Emma-arkiston levy-yhtiömerkinnät
+Omasta tiedosta ilman lähdettä: hallien vanhat ja rinnakkaiset nimet (Rauman jäähalli, Mikkelin jäähalli, Savon Sanomat Areena, Lappeenrannan jäähalli), Nylon Beatin jäsenten nimet, Vaakahuoneen paviljonki (Turku).

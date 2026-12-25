@@ -1,0 +1,1054 @@
+{
+ "lisaa": {
+  "tapahtumat-emma-artistit": [
+   {
+    "n": "Robin Packalen",
+    "a": [
+     "Robin",
+     "Robin Packalén"
+    ],
+    "t": [
+     "voittaja",
+     "e-2010",
+     "v-2010",
+     "g-pop",
+     "vg-pop",
+     "tulokas"
+    ]
+   },
+   {
+    "n": "Virve Rosti",
+    "a": [
+     "Vicky Rosti",
+     "Rosti",
+     "Vicky"
+    ],
+    "t": [
+     "voittaja",
+     "e-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Tiktak",
+    "t": [
+     "voittaja",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Asa",
+    "a": [
+     "Avain"
+    ],
+    "t": [
+     "voittaja",
+     "v-2000",
+     "vg-rap"
+    ]
+   },
+   {
+    "n": "Disco Ensemble",
+    "t": [
+     "voittaja",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Herra Ylppö & Ihmiset",
+    "a": [
+     "Herra Ylppö",
+     "Ylppö"
+    ],
+    "t": [
+     "voittaja",
+     "e-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Metallica",
+    "t": [
+     "voittaja",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "The Baseballs",
+    "t": [
+     "voittaja",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Rinneradio",
+    "t": [
+     "voittaja",
+     "e-1990",
+     "v-1990",
+     "vg-jazz"
+    ]
+   },
+   {
+    "n": "Agents",
+    "a": [
+     "Agents & Jorma Kääriäinen",
+     "Jorma Kääriäinen & Agents",
+     "Esa Pulliainen & Agents"
+    ],
+    "t": [
+     "voittaja",
+     "e-1990",
+     "v-2000",
+     "g-iskelma",
+     "vg-iskelma"
+    ]
+   },
+   {
+    "n": "The Five Corners Quintet",
+    "t": [
+     "voittaja",
+     "v-2000",
+     "vg-jazz"
+    ]
+   },
+   {
+    "n": "Iro Haarla",
+    "t": [
+     "voittaja",
+     "v-2010",
+     "vg-jazz"
+    ]
+   },
+   {
+    "n": "Freija",
+    "t": [
+     "voittaja",
+     "v-2010",
+     "vg-etno"
+    ]
+   },
+   {
+    "n": "Jukka Perko",
+    "t": [
+     "voittaja",
+     "v-2000",
+     "vg-jazz"
+    ]
+   },
+   {
+    "n": "Radion sinfoniaorkesteri",
+    "a": [
+     "RSO",
+     "Radion sinfoniaorkesteri RSO"
+    ],
+    "t": [
+     "voittaja",
+     "v-2010",
+     "vg-klassinen"
+    ]
+   },
+   {
+    "n": "Nils Schweckendiek",
+    "t": [
+     "voittaja",
+     "v-2020",
+     "vg-klassinen"
+    ]
+   },
+   {
+    "n": "Litku Klemetti",
+    "a": [
+     "Litku Klementti",
+     "Sanna Klemetti"
+    ],
+    "t": [
+     "nainen",
+     "e-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Anna Abreu",
+    "a": [
+     "Abreu"
+    ],
+    "t": [
+     "e-2020"
+    ]
+   },
+   {
+    "n": "emma & matilda",
+    "a": [
+     "emma matilda",
+     "emma and matilda"
+    ]
+   },
+   {
+    "n": "Jaakko Kulta",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Juhani Merimaa",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Antti Einiö",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Risto Ryti",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Pekka Säilä",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Hannu Marttila",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Lauri Rechardt",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jake Nyman",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jukka Liedes",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Seppo Matintalo",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Pekka Sipilä",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Jukka Haarma",
+    "t": [
+     "ihminen",
+     "mies"
+    ]
+   },
+   {
+    "n": "Kadi Vija",
+    "t": [
+     "ihminen",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Miley Cyrus",
+    "t": [
+     "ihminen",
+     "nainen"
+    ]
+   },
+   {
+    "n": "BILLIE EILISH",
+    "t": [
+     "ihminen",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Kaarina Suonio",
+    "t": [
+     "ihminen",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Dalindèo",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Megasakki",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "3TM",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Tuuletar",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Celenka",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Superposition",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Siba Folk Big Band",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Kamus Quartet",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Verneri Pohjola Quartet",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Alexi Tuomarila Trio",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Juhani Aaltonen Trio",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Bergå Folk Project",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Robin Hund & Hans glada orkester",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Juuri & juuri",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Sanna Kurki-Suonio Trio",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Markus Holkko Quartet",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "André Sumelius Lift",
+    "t": [
+     "yhtye"
+    ]
+   },
+   {
+    "n": "Hurriganes",
+    "sijalle": 45,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "yhtye",
+     "e-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Jorma Kääriäinen",
+    "sijalle": 190,
+    "a": [
+     "Jorma Kääriäinen & Riku Niemi Orchestra"
+    ],
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "ihminen",
+     "mies",
+     "e-2000",
+     "v-2000",
+     "g-iskelma",
+     "vg-iskelma"
+    ]
+   },
+   {
+    "n": "Trio Töykeät",
+    "sijalle": 330,
+    "a": [
+     "Töykeät"
+    ],
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "yhtye",
+     "e-1990",
+     "v-1990",
+     "g-jazz",
+     "vg-jazz"
+    ]
+   },
+   {
+    "n": "Krakatau",
+    "sijalle": 600,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "yhtye",
+     "e-1990",
+     "v-1990",
+     "g-jazz",
+     "vg-jazz"
+    ]
+   },
+   {
+    "n": "Big Bad Family",
+    "sijalle": 650,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "yhtye",
+     "e-1990",
+     "v-1990",
+     "g-jazz",
+     "vg-jazz"
+    ]
+   },
+   {
+    "n": "Perko-Pyysalo Poppoo",
+    "sijalle": 600,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "yhtye",
+     "e-1990",
+     "v-1990",
+     "g-jazz",
+     "vg-jazz"
+    ]
+   },
+   {
+    "n": "Ammuu!",
+    "sijalle": 500,
+    "a": [
+     "Lastenmusiikkiorkesteri Ammuu!",
+     "Ammuu"
+    ],
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "yhtye",
+     "e-2010",
+     "v-2010",
+     "g-lasten",
+     "vg-lasten"
+    ]
+   },
+   {
+    "n": "Hilja Grönfors",
+    "sijalle": 500,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "ihminen",
+     "nainen",
+     "e-2000",
+     "v-2000",
+     "g-etno",
+     "vg-etno"
+    ]
+   },
+   {
+    "n": "Erik Lindström",
+    "sijalle": 450,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "ihminen",
+     "mies",
+     "e-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Gugi Kokljuschkin",
+    "sijalle": 350,
+    "a": [
+     "Vasilij Gugi Kokljuschkin",
+     "Gugi"
+    ],
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "ihminen",
+     "mies",
+     "e-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Pekka Gronow",
+    "sijalle": 600,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "ihminen",
+     "mies",
+     "e-2000",
+     "v-2000"
+    ]
+   },
+   {
+    "n": "Kari Närvä",
+    "sijalle": 700,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "ihminen",
+     "mies",
+     "e-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Wille Mannila",
+    "sijalle": 650,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "ihminen",
+     "mies",
+     "e-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Kim Mannila",
+    "sijalle": 650,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "ihminen",
+     "mies",
+     "e-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Los Rollos",
+    "sijalle": 700,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "e-2020",
+     "v-2020"
+    ]
+   },
+   {
+    "n": "Markus Ketola",
+    "sijalle": 700,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "ihminen",
+     "mies",
+     "e-1990",
+     "v-1990",
+     "g-jazz",
+     "vg-jazz"
+    ]
+   },
+   {
+    "n": "Leena Hirvonen",
+    "sijalle": 800,
+    "t": [
+     "voittaja",
+     "ehdokas",
+     "ihminen",
+     "nainen",
+     "e-2000",
+     "v-2000"
+    ]
+   }
+  ],
+  "tapahtumat-emma-biisit": [
+   {
+    "n": "Missä muruseni on",
+    "sijalle": 6,
+    "a": [
+     "Missä muruseni on nyt",
+     "Jenni Vartiainen Missä muruseni on"
+    ],
+    "t": [
+     "ehdokas",
+     "voittaja",
+     "e-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Kuka keksi rakkauden",
+    "sijalle": 15,
+    "a": [
+     "Kaija Koo Kuka keksi rakkauden"
+    ],
+    "t": [
+     "ehdokas",
+     "voittaja",
+     "e-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Tuhat yötä",
+    "sijalle": 17,
+    "a": [
+     "Samuli Edelmann Tuhat yötä"
+    ],
+    "t": [
+     "ehdokas",
+     "voittaja",
+     "e-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Ihana ilta",
+    "sijalle": 25,
+    "t": [
+     "ehdokas",
+     "voittaja",
+     "e-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Mies, jolle ei koskaan tapahdu mitään",
+    "sijalle": 26,
+    "a": [
+     "Mies jolle ei tapahdu mitään"
+    ],
+    "t": [
+     "ehdokas",
+     "voittaja",
+     "e-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Mennyt mies",
+    "sijalle": 28,
+    "a": [
+     "Mennyt mies J. Karjalainen"
+    ],
+    "t": [
+     "ehdokas",
+     "voittaja",
+     "e-2010",
+     "v-2010"
+    ]
+   },
+   {
+    "n": "Taivas varjele",
+    "sijalle": 50,
+    "t": [
+     "ehdokas",
+     "voittaja",
+     "e-1990",
+     "v-1990"
+    ]
+   },
+   {
+    "n": "Surupuku",
+    "sijalle": 45,
+    "t": [
+     "ehdokas",
+     "voittaja",
+     "e-2000",
+     "v-2000"
+    ]
+   }
+  ],
+  "tapahtumat-grammy-artistit": [
+   {
+    "n": "The Cure",
+    "sijalle": 140,
+    "a": [
+     "Cure"
+    ],
+    "t": [
+     "yhtye",
+     "voittaja",
+     "e-2020"
+    ]
+   },
+   {
+    "n": "Turnstile",
+    "sijalle": 900,
+    "t": [
+     "yhtye",
+     "voittaja",
+     "e-2020"
+    ]
+   },
+   {
+    "n": "Zach Top",
+    "sijalle": 1300,
+    "t": [
+     "ihminen",
+     "mies",
+     "voittaja",
+     "e-2020"
+    ]
+   }
+  ],
+  "ihmiset-kuolleet": [
+   {
+    "n": "Eila Pienimäki",
+    "sijalle": 420,
+    "t": [
+     "k-2020",
+     "kuollut",
+     "laulaja",
+     "nainen",
+     "suomi"
+    ]
+   },
+   {
+    "n": "Evelyn Thomas",
+    "sijalle": 900,
+    "t": [
+     "k-2020",
+     "kuollut",
+     "laulaja",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Mary Weiss",
+    "sijalle": 2500,
+    "t": [
+     "k-2020",
+     "kuollut",
+     "laulaja",
+     "ulk",
+     "nainen"
+    ]
+   },
+   {
+    "n": "Carl Carlton",
+    "sijalle": 2000,
+    "t": [
+     "k-2020",
+     "kuollut",
+     "laulaja",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Rich Homie Quan",
+    "sijalle": 1500,
+    "t": [
+     "k-2020",
+     "kuollut",
+     "laulaja",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Wayne Osmond",
+    "sijalle": 1200,
+    "t": [
+     "k-2020",
+     "kuollut",
+     "laulaja",
+     "ulk",
+     "mies"
+    ]
+   },
+   {
+    "n": "Frankie Beverly",
+    "sijalle": 2500,
+    "t": [
+     "k-2020",
+     "kuollut",
+     "laulaja",
+     "ulk",
+     "mies"
+    ]
+   }
+  ],
+  "tapahtumat-festarit-suomi": [
+   {
+    "n": "Downtown Calling",
+    "sijalle": 60
+   },
+   {
+    "n": "Vauhti kiihtyy",
+    "sijalle": 45,
+    "a": [
+     "Vauhti kiihtyy -festivaali",
+     "Vauhti kiihtyy festarit"
+    ]
+   },
+   {
+    "n": "Tapiola-festivaali",
+    "sijalle": 65,
+    "a": [
+     "Tapiola festivaali",
+     "Tapiola Festival",
+     "Tapiolan festivaali"
+    ]
+   },
+   {
+    "n": "Ankea Festival",
+    "sijalle": 110,
+    "a": [
+     "Ankea",
+     "Ankea festivaali"
+    ]
+   },
+   {
+    "n": "Tanssi tai kuole",
+    "sijalle": 120,
+    "a": [
+     "Tanssi tai kuole -festivaali"
+    ]
+   },
+   {
+    "n": "Linnajazz",
+    "sijalle": 130,
+    "a": [
+     "Linna Jazz"
+    ]
+   },
+   {
+    "n": "Tampere Chamber Music",
+    "sijalle": 180,
+    "a": [
+     "Tampereen kamarimusiikki",
+     "Tampereen kamarimusiikkifestivaali"
+    ]
+   }
+  ],
+  "kisat-keikkapaikka-suomi": [
+   {
+    "n": "Musiikkitalo Fuuga",
+    "sijalle": 45,
+    "a": [
+     "Fuuga",
+     "Turun musiikkitalo",
+     "Turun musiikkitalo Fuuga",
+     "Turun uusi musiikkitalo"
+    ]
+   },
+   {
+    "n": "Vaakahuoneen paviljonki",
+    "sijalle": 130,
+    "a": [
+     "Vaakahuone",
+     "Vaakahuone Turku"
+    ]
+   }
+  ],
+  "tapahtumat-levyyhtiot": [
+   {
+    "n": "Babyface",
+    "sijalle": 1200,
+    "a": [
+     "Babyface. Music & Publishing"
+    ]
+   },
+   {
+    "n": "Cyber Recordings",
+    "sijalle": 1200
+   },
+   {
+    "n": "BloodBros",
+    "sijalle": 1200,
+    "a": [
+     "Blood Bros"
+    ]
+   },
+   {
+    "n": "Lusti Music & Arts",
+    "sijalle": 1200,
+    "a": [
+     "Lusti"
+    ]
+   }
+  ]
+ },
+ "alias": {
+  "kisat-keikkapaikka-suomi": {
+   "Kivikylän Areena": [
+    "Rauman jäähalli"
+   ],
+   "Kaapelitehdas": [
+    "Cable Factory"
+   ],
+   "Messukeskus": [
+    "Messukeskus Helsinki"
+   ],
+   "Allas Sea Pool": [
+    "Allas Pool"
+   ],
+   "Kuusisaari": [
+    "Kuusisaari Oulu"
+   ],
+   "kisapuisto": [
+    "Lappeenrannan jäähalli",
+    "Lappeenrannan kisapuisto"
+   ],
+   "Särkänniemi": [
+    "Särkänniemen areena",
+    "Särkänniemi areena"
+   ],
+   "Harjun stadion": [
+    "Harju"
+   ],
+   "Kuopion keskuskenttä": [
+    "Savon Sanomat Areena",
+    "Väre Areena"
+   ],
+   "Kalevankankaan jäähalli": [
+    "Mikkelin jäähalli",
+    "Ikioma Areena"
+   ]
+  },
+  "kisat-vainelamaa-biisi": {
+   "Soft Pop Hallelujah": [
+    "Hard Rock Hallelujah"
+   ],
+   "Monstermies": [
+    "Would You Love a Monsterman?",
+    "Monsterman",
+    "Would You Love a Monster Man"
+   ]
+  },
+  "vainelamaa": {
+   "Nylon Beat": [
+    "Jonna Geagea",
+    "Jonna Kosonen",
+    "Jonna ja Erin",
+    "Erin ja Jonna"
+   ],
+   "Stig": [
+    "Stig Dogg"
+   ]
+  },
+  "tapahtumat-levyyhtiot": {
+   "XL Recordings": [
+    "XL"
+   ]
+  }
+ },
+ "suosio": {
+  "tapahtumat-emma-artistit": {
+   "Anna Abreu": 36737,
+   "emma & matilda": 24380
+  },
+  "ihmiset-kuolleet": {
+   "Dolly Parton": 66.0,
+   "Bonnie Tyler": 53.0
+  }
+ },
+ "pois": {
+  "tapahtumat-emma-artistit": [
+   "Robin (Esa Simonen)",
+   "Vicky Rosti",
+   "Paula Vesala",
+   "ABREU",
+   "emma",
+   "matilda",
+   "Agents & Jorma Kääriäinen",
+   "Hot Corner  The Five Corners Quintet",
+   "Litku Klementti",
+   "Robin Hund & Hands Glada Orkester",
+   "JVGSäv. &",
+   "Don Johnson Big Bandsäv. ja",
+   "164 119 kappaletta",
+   "The Baseballs73.886 kpl (Warner Music",
+   "ohj. Miska Berg",
+   "kitara",
+   "Eskelinen",
+   "Eri esittäjiä",
+   "Hurriganes Live in Stockholm 1977",
+   "Leena Hirvonen (ESEK"
+  ],
+  "ihmiset-kuolleet": [
+   "Robert Forster"
+  ]
+ },
+ "tagi_pois": {
+  "ihmiset-idat": {
+   "Eila Pienimäki": [
+    "elossa",
+    "yli70",
+    "yli80"
+   ],
+   "Jouko Saari": [
+    "elossa",
+    "yli70",
+    "yli80"
+   ]
+  }
+ }
+}

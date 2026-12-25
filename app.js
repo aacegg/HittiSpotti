@@ -377,7 +377,7 @@
      * oli tekemässä. */
     nappi: { teksti: "Kokeile Levyjahtia", osoite: "/levyjahti" },
     kohdat: [
-      { ik: "ik-hylly", vari: "#c98a00", otsikko: "Levyjahti", teksti: "Seitsemän musiikkikysymystä päivässä. Mitä harvempi muu keksii saman vastauksen, sitä enemmän saat pisteitä. Kerro pelin lopussa, mitä pidit." },
+      { ik: "ik-hylly", vari: "#c98a00", otsikko: "Levyjahti", teksti: "Seitsemän musiikkikysymystä päivässä. Mitä harvempi muu keksii saman vastauksen, sitä enemmän saat pisteitä. Peli on vielä kokeilussa, joten palautteesi ja korjausehdotuksesi auttavat." },
     ],
   };
 

@@ -13,7 +13,7 @@
   <script>try{var t=JSON.parse(localStorage.getItem("hittispotti:teema"));if(t==="vaalea"||t==="tumma")document.documentElement.dataset.teema=t;}catch(e){}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sivut.css?v=5">
-  <link rel="stylesheet" href="harvinainen.css?v=52">
+  <link rel="stylesheet" href="harvinainen.css?v=53">
   <script src="harvinainen.js?v=59" defer></script>
 </head>
 <body>
@@ -41,6 +41,7 @@
           <button type="button" class="h-nappi h-nappi-paa" id="h-aloita">Aloita levyjahti</button>
           <button type="button" class="h-nappi" id="h-vapaa">Vapaa peli</button>
           <p class="h-vapaa-viesti" id="h-vapaa-viesti" role="status"></p>
+          <p class="h-beta-pyynto">Peli on vielä kokeilussa. Kerro lopussa, mitä korjattaisiin.</p>
         </div>
       </div>
     </section>
@@ -99,11 +100,12 @@
       <ol class="h-rivit" id="h-rivit"></ol>
       <!-- Palaute menee samaan tauluun kuin pelin palautelomake (lahde levyjahti). -->
       <form class="h-palaute" id="h-palaute">
-        <h2>Mitä pidit pelistä?</h2>
-        <label for="h-palaute-teksti">Levyjahti on vielä kokeilussa. Kerro, mikä oli hyvää, mikä ärsytti ja mikä kysymys oli huono.</label>
+        <h2>Auta tekemään pelistä parempi</h2>
+        <label for="h-palaute-teksti">Levyjahti on betassa, ja kaikki palaute auttaa. Mikä oli hyvää, mikä kysymys oli huono, mikä oikea vastaus hylättiin tai mitä muuttaisit?</label>
         <textarea id="h-palaute-teksti" rows="4" maxlength="2000" required></textarea>
         <button type="submit" class="h-nappi" id="h-palaute-laheta">Lähetä palaute</button>
         <p class="h-palaute-tila" id="h-palaute-tila" role="status"></p>
+        <p class="h-palaute-posti">Voit kirjoittaa myös osoitteeseen <a href="mailto:hittispotti&#64;gmail.com?subject=Levyjahti">hittispotti&#64;gmail.com</a>.</p>
       </form>
       <div class="h-tilasto" id="h-tilasto" hidden></div>
       <h2 class="h-tasot-otsikko">Levyhyllyn tasot</h2>

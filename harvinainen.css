@@ -320,7 +320,11 @@ body:has(.h-vastattu) .h-tausta::before { height: 31%; }
 .h-palaute label { display: block; margin-bottom: 12px; color: var(--muted); font-size: 16px; text-wrap: pretty; }
 .h-palaute textarea { display: block; width: 100%; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-lift); color: var(--text); font: 400 17px/1.4 var(--sans); resize: vertical; }
 .h-palaute textarea:focus-visible { outline: 2px solid var(--text); outline-offset: 1px; }
-.h-palaute-tila { min-height: 1.4em; margin: 10px 0 0; font-weight: 600; font-size: 16px; }
+.h-palaute-tila { margin: 10px 0 0; font-weight: 600; font-size: 16px; }
+.h-palaute-tila:empty { display: none; }
+.h-palaute-posti { margin: 12px 0 0; color: var(--muted); font-size: 15px; }
+.h-palaute-posti a { color: var(--text); }
+.h-beta-pyynto { grid-column: 1 / -1; margin: 12px 0 0; color: var(--muted); font-size: 14px; text-align: center; text-wrap: balance; }
 .h-tasot-otsikko { font-family: var(--display); font-size: 22px; margin: 0 0 12px; }
 /* Omat tilastot: luvut ja löydöt levyinä, yksi hylly tasoa kohti. */
 .h-tilasto { margin: 0 0 32px; }

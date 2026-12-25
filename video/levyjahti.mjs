@@ -47,7 +47,7 @@ function esimerkki(id) {
 }
 
 // Hyllytasot pisteiden mukaan, samat kuin harvinainen.js:n TASOT (t 1 = Radiohitti ... 5 = Keräilykappale).
-const taso = (p) => (p >= 95 ? 5 : p >= 75 ? 4 : p >= 50 ? 3 : p >= 25 ? 2 : 1);
+const taso = (p) => (p >= 100 ? 5 : p >= 65 ? 4 : p >= 45 ? 3 : p >= 25 ? 2 : 1);
 
 /* Listan kaikki rivit tunnisteittain: { id: { nimi, pop, tagit } }. */
 function lista(nimi) {

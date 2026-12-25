@@ -805,7 +805,7 @@
   let mainosNaytetty = false;
   function naytaMainos() {
     const esikatselu = new URLSearchParams(location.search).get("mainos") === "1";
-    if (mainosNaytetty || !(esikatselu || /(^|\.)hittispotti\.fi$/.test(location.hostname))) return;
+    if (mainosNaytetty || !$("h-mainos") || !(esikatselu || /(^|\.)hittispotti\.fi$/.test(location.hostname))) return;
     mainosNaytetty = true;
     const puhelin = matchMedia("(max-width: 599px)").matches;
     const ins = document.createElement(esikatselu ? "div" : "ins");

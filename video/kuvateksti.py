@@ -12,6 +12,12 @@ koukun prosenttiluku, vuosikymmenet, vuosierot, jakson numero ja ikä.
 Ei biisien eikä artistien nimiä (video/TYYLI.md), eikä vaikeimman
 biisin pelipäivää, josta vastauksen voisi hakea arkistosta.
 
+Levyjahti-videoilla (video/levyjahti.py) omat lauseet haasteelle,
+teasereille ja julkaisuvideolle, tagi #levyjahti ja Pelaa-rivillä
+Levyjahdin osoite (teasereissa "Levyjahti alkaa torstaina: hittispotti.fi",
+ei osoitetta /levyjahti ennen julkaisua). Haasteen lauseissa vain
+vastanneiden ja harvinaisen keksineiden määrät, ei vastauksia.
+
 Joulupikakierroksella (poikkeuspäivä, video/ilta.py) on omat lauseensa
 ja tagit #joulubiisit ja #joulu, ja jos joulukalenteri on auki, sama
 maininta kuin videon lopussa. Erikoispäivinä (ERIKOISAVAUS, esim.
@@ -30,7 +36,11 @@ TYYPPITAGI = {
     "aamu": "#päivänbiisit", "pikakierros": "#pikakierros", "kumpi": "#kumpionvanhempi",
     "artisti": "#arvaaartisti", "unohdettu": "#unohdettuhitti", "vaikein": "#viikonvaikein",
     "joulupikakierros": "#joulubiisit #joulu",
+    "levyjahti": "#levyjahti", "levyjahti-teaser": "#levyjahti", "levyjahti-julkaisu": "#levyjahti",
 }
+# Pelaa-rivi: Levyjahdin osoite vasta julkaisusta alkaen, teasereissa päivä.
+PELAA = {"levyjahti": "Pelaa: hittispotti.fi/levyjahti", "levyjahti-julkaisu": "Pelaa nyt: hittispotti.fi/levyjahti",
+         "levyjahti-teaser": "Levyjahti alkaa torstaina: hittispotti.fi"}
 KALENTERI = {"kaikki": "Joulukalenterin kaikki luukut ovat auki.", "auki": "Joulukalenteri on auki."}
 ALKU = date(2026, 1, 1)
 
@@ -143,6 +153,14 @@ def muuttujat(tyyppi, t):
         p = prosentti(t.get("tunnisti", 0), t.get("n", 0))
         if p:
             m["P"], m["p"] = p, p[0].lower() + p[1:]
+    elif tyyppi == "levyjahti":
+        if t.get("vastanneita"):
+            m["N"] = t["vastanneita"]
+        if t.get("harvinainen_n"):
+            m["R"] = t["harvinainen_n"]
+            m["Rsana"] = "vain yksi pelaaja" if t["harvinainen_n"] == 1 else f"vain {t['harvinainen_n']} pelaajaa"
+    elif tyyppi == "levyjahti-teaser":
+        m[f"osa{t.get('osa', 1)}"] = True
     return m
 
 
@@ -225,13 +243,47 @@ AVAUKSET = {
         "Tutut joulubiisit, mutta tunnistatko pätkästä? 🤔",
         "Joulun soittolista pikakierroksena 🎄",
     ],
+    "levyjahti": [
+        "Keksi vastaus, jota kukaan muu ei keksi 💎",
+        "Levyjahdin kysymys: {N} vastausta, yksi harvinaisuus 👀",
+        "Tämän keksi {Rsana}, keksitkö sinä? 💎",
+        "Mikä on sinun harvinaisin vastauksesi? 🤔",
+        "Radiohitti vai Keräilykappale? 💿",
+        "Yleisin vastaus on helppo, harvinainen ei 😅",
+        "Levyjahti: mitä harvinaisempi vastaus, sitä parempi 🎯",
+        "Viisi sekuntia aikaa, keksi jotain harvinaista ⏱️",
+        "Kaivetaan levyhyllyn pohjalta 💿",
+    ],
+    "levyjahti-teaser": [
+        "Uusi peli tulossa torstaina 💿",
+        "HittiSpottiin tulee uusi peli 👀",
+        "Levyjahti alkaa torstaina 🎯",
+        "Radiohitistä Keräilykappaleeseen 💎",   # vain osa 2
+        "Mitä harvinaisempi vastaus, sitä syvemmälle levyhyllyyn 💿",
+        "Keksi vastaus, jota kukaan muu ei keksi 🤔",
+        "Lämmittelykysymys ennen torstaita ⏱️",   # vain osa 3
+        "Uusi peli musiikin tuntijoille 🎶",
+        "Pian pelataan Levyjahtia 👀",
+    ],
+    "levyjahti-julkaisu": [
+        "Uusi peli on täällä: Levyjahti 💿",
+        "Levyjahti alkoi tänään 🎯",
+        "Keksi vastaus, jota kukaan muu ei keksi 💎",
+        "Seitsemän kysymystä joka päivä 👀",
+        "Radiohitti vai Keräilykappale? 💎",
+        "Uusi peli HittiSpotissa, pelaa heti 🎶",
+        "Kuinka harvinaisen vastauksen keksit? 🤔",
+        "Mitä harvinaisempi vastaus, sitä syvemmälle levyhyllyyn 💿",
+        "Levyjahti on auki, oletko valmis? ⏱️",
+    ],
 }
 # Päiväkohtainen avaus (tyyppi, KK-PP): käytetään, jos päivän data sopii siihen.
 ERIKOISAVAUS = {
     ("vaikein", "12-25"): "Joulupäivän vaikein: {p} tunnisti tämän kahdesta sekunnista 🎄",
 }
 # Lauseet, jotka käyvät vain tietyssä tilanteessa (eivät pelkän muuttujan perusteella).
-VAIN_KUN = {("aamu", 2): "kukaan", ("aamu", 6): "vaikea"}
+VAIN_KUN = {("aamu", 2): "kukaan", ("aamu", 6): "vaikea", ("levyjahti-teaser", 3): "osa2",
+            ("levyjahti-teaser", 6): "osa3"}
 
 KOMMENTIT = {
     "aamu": ["Montako tunnistit? Kerro kommenteissa!", "Monesko pätkä riitti? Kommentoi! 👇",
@@ -254,6 +306,17 @@ KOMMENTIT = {
                          "Montako sait? 👇", "Kirjoita pisteesi kommentteihin!", "Mikä on sinun joulubiisisi? 👇",
                          "Täydet kuusi? Kerro kommenteissa!", "Montako tunnistit? 👇",
                          "Haasta kaveri ja kerro tulos kommenteissa!"],
+    "levyjahti": ["Kirjoita harvinaisin vastauksesi kommentteihin!", "Mitä sinä vastasit? 👇",
+                  "Keksitkö jotain, mitä kukaan muu ei keksi? Kommentoi!", "Kerro vastauksesi kommenteissa!",
+                  "Mikä olisi sinun Keräilykappaleesi? 👇", "Kirjoita vastauksesi kommentteihin!",
+                  "Haasta kaveri ja kerro vastauksesi kommenteissa!", "Radiohitti vai Keräilykappale? Kommentoi! 👇"],
+    "levyjahti-teaser": ["Kerro kommenteissa, mitä odotat!", "Mitä luulet? 👇", "Kirjoita vastauksesi kommentteihin!",
+                         "Kerro kommenteissa!", "Pelaatko torstaina? 👇", "Kirjoita kommentteihin, jos olet mukana!",
+                         "Haasta kaveri mukaan ja kerro kommenteissa!", "Kommentoi! 👇"],
+    "levyjahti-julkaisu": ["Kirjoita harvinaisin vastauksesi kommentteihin!", "Mitä sinä vastaisit? 👇",
+                           "Kerro tuloksesi kommenteissa!", "Montako Keräilykappaletta sait? Kommentoi!",
+                           "Kerro kommenteissa, miltä peli tuntui!", "Haasta kaveri ja kerro tulos kommenteissa!",
+                           "Mikä oli sinun harvinaisin vastauksesi? 👇", "Kerro kommenteissa!"],
     "vaikein": ["Tunnistitko sinä? Kerro kommenteissa!", "Kuinka nopeasti tunnistit? 👇", "Tunnistitko? Kommentoi!",
                 "Kerro kommenteissa, oliko liian vaikea!", "Oliko tämä sinulle helppo? 👇", "Kerro kommenteissa!",
                 "Tunnistitko kahdessa sekunnissa? 👇", "Haasta kaveri ja kerro tulos kommenteissa!"],
@@ -296,5 +359,5 @@ def kuvateksti(tyyppi, julkaisupaiva, tiedot):
     kommentit = KOMMENTIT[tyyppi]
     kommentti = kommentit[_jarjestys(tyyppi, "kommentti", len(kommentit))[idx % len(kommentit)]]
     kalenteri = KALENTERI.get((tiedot or {}).get("joulukalenteri")) if tyyppi == "joulupikakierros" else None
-    return (f"{avaus} {kommentti}\n" + (f"{kalenteri}\n" if kalenteri else "") + "Pelaa: hittispotti.fi\n\n"
+    return (f"{avaus} {kommentti}\n" + (f"{kalenteri}\n" if kalenteri else "") + PELAA.get(tyyppi, "Pelaa: hittispotti.fi") + "\n\n"
             + " ".join(PERUSTAGIT + [TYYPPITAGI[tyyppi]]))

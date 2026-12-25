@@ -1,0 +1,62 @@
+{
+  "_ohje": "Levyjahti-videot (video/levyjahti.py). Teaserit ja julkaisuvideo käyttävät videon omia esimerkkikysymyksiä (esimerkit): ne eivät ole pankissa (palvelin/harvinainen/kysymykset.json), joten ne eivät tule koskaan päivän peliin. Esimerkki = pelin vastauslista l ja ehto e; pisteytys lasketaan listasta kuten pankin kysymyksissä (video/levyjahti.mjs). harvinainen: vastauksen tunniste, jonka peli ennustaa Keräilykappaleeksi (video/levyjahti.mjs ennuste); yleisin on tunnetuin sopiva vastaus. esto: vastausten tunnisteet, joita haastevideo ei koskaan näytä harvinaisena.",
+  "teaser1": {
+    "kysymys": "video-fi1-1980"
+  },
+  "teaser2": {
+    "kysymys": "video-fi1-1990",
+    "harvinainen": "1d5zq9t"
+  },
+  "teaser3": {
+    "kysymys": "video-fi1-1980"
+  },
+  "julkaisu": {
+    "kysymys": "video-fi1-2000",
+    "harvinainen": "oev75w"
+  },
+  "esto": [],
+  "esimerkit": {
+    "video-fi1-2000": {
+      "k": "Nimeä 2000-luvun biisi, joka oli Suomen listaykkönen",
+      "l": "hitit-biisit",
+      "e": {
+        "t": [
+          [
+            "fi1"
+          ],
+          [
+            "v-2000"
+          ]
+        ]
+      }
+    },
+    "video-fi1-1990": {
+      "k": "Nimeä 1990-luvun biisi, joka oli Suomen listaykkönen",
+      "l": "hitit-biisit",
+      "e": {
+        "t": [
+          [
+            "fi1"
+          ],
+          [
+            "v-1990"
+          ]
+        ]
+      }
+    },
+    "video-fi1-1980": {
+      "k": "Nimeä 1980-luvun biisi, joka oli Suomen listaykkönen",
+      "l": "hitit-biisit",
+      "e": {
+        "t": [
+          [
+            "fi1"
+          ],
+          [
+            "v-1980"
+          ]
+        ]
+      }
+    }
+  }
+}

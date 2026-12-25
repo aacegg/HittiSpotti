@@ -4,8 +4,8 @@
 # Iltavideon spoilerisuojat (pelin tulevat 90 päivää, ArtistiSpotti) lasketaan
 # julkaisupäivästä, ja kuluvan päivän biisit on suljettu iltavideosta.
 #
-# Ajetaan joka ilta klo 20.00 Suomen aikaa (varmistus klo 21.15), jotta
-# vidIQ:n klo 22.01 julkaisutehtävä löytää videot. Valmis mp4 tallentuu ajon artefaktiksi (Actions -> ajo ->
+# Ajetaan joka ilta klo 20 jälkeen Suomen aikaa (useita ajastuksia, ks. on:),
+# jotta vidIQ:n klo 22.01 julkaisutehtävä löytää videot. Valmis mp4 tallentuu ajon artefaktiksi (Actions -> ajo ->
 # Artifacts). Lopuksi videot ladataan Cloudflare R2:een (video/julkaise.py):
 # satunnaiset tiedostonimet, ja vidIQ:n julkaisutehtävä lukee ne salaisesta
 # osoitteesta j/<R2_JSON_AVAIN>/julkaisut.json. Osoite on salainen, koska
@@ -28,17 +28,21 @@
 name: Päivän video
 
 on:
-  # GitHubin ajastus on UTC:ssä ja myöhästyy usein 10-60 min (22.12.2026
-  # ajastus jäi kokonaan tulematta). Siksi pääajo on jo klo 20.00 Suomen
-  # aikaa, reilusti ennen vidIQ:n klo 22.01 julkaisutehtävää, ja varmistus
-  # klo 21.15. Kumpikin ajastetaan kesä- ja talviajalle; ensimmäinen askel
-  # jättää väärän vuodenajan ajon väliin, ja jokainen ajastettu ajo lopettaa
-  # heti, jos julkaisut.json:ssa on jo seuraavan päivän julkaisupäivä.
+  # GitHubin ajastus on UTC:ssä ja myöhästyy paljon: 22.12.2026 ajastus jäi
+  # kokonaan tulematta ja 23.-24.12. ajot käynnistyivät 2-5 tuntia myöhässä.
+  # Siksi ajastuksia on useita, minuutit eivät ole tasatunnilla (GitHubin
+  # ruuhka-aika), ja JOKAINEN ajastus tekee videot, kun se käynnistyy klo
+  # 20.00 jälkeen Suomen aikaa (myöhään yöllä tai aamulla myös) ja
+  # julkaisut.json:ssa ei vielä ole julkaisupäivää. Ensimmäinen perille
+  # päässyt tekee työn, muut lopettavat heti (noin 10 s). Klo 12-20 Suomen
+  # aikaa käynnistyvä ajo on liian aikaisin (aamuvideon tilastot) ja lopettaa.
+  # Talvella 17.07 UTC on 19.07 Suomessa, joten se tekee työn vain myöhästyessään.
   schedule:
-    - cron: "0 17 * * *"    # pääajo, kesäaika (UTC+3) klo 20.00
-    - cron: "0 18 * * *"    # pääajo, talviaika (UTC+2) klo 20.00
-    - cron: "15 18 * * *"   # varmistus, kesäaika klo 21.15
-    - cron: "15 19 * * *"   # varmistus, talviaika klo 21.15
+    - cron: "7 17 * * *"    # kesä 20.07, talvi 19.07 (liian aikaisin, ellei myöhästy)
+    - cron: "7 18 * * *"    # kesä 21.07, talvi 20.07
+    - cron: "37 18 * * *"   # kesä 21.37, talvi 20.37
+    - cron: "7 19 * * *"    # kesä 22.07, talvi 21.07
+    - cron: "37 19 * * *"   # kesä 22.37, talvi 21.37
   # Käsiajo: valinnainen julkaisupäivä ja siemen, esim. uusintaa varten.
   workflow_dispatch:
     inputs:
@@ -51,7 +55,7 @@ on:
         required: false
         default: ""
         type: choice
-        options: ["", "pikakierros", "kumpi", "artisti", "unohdettu", "vaikein", "joulupikakierros"]
+        options: ["", "pikakierros", "kumpi", "artisti", "unohdettu", "vaikein", "joulupikakierros", "levyjahti", "levyjahti-teaser", "levyjahti-julkaisu"]
       siemen:
         description: "Vaihtaa repliikkien arvontaa (tyhjä = päivän oletus)"
         required: false
@@ -74,19 +78,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Oikean vuodenajan ajastus
-        # Oikea ajastus valitaan Suomen UTC-erosta eikä kellonajasta, koska
-        # GitHub voi myöhästyttää ajastettua ajoa jopa tunnin. Muut askeleet
-        # ajetaan vain, kun AJA=kylla.
+      - name: Ajastuksen aika
+        # Ajastettu ajo ei katso, mikä cron sen käynnisti, vaan Suomen kelloa:
+        # klo 12-20 on liian aikaisin, muulloin jatketaan julkaisun
+        # tarkistukseen. Myöhästynyt ajo tekee siis puuttuvat videot. Muut
+        # askeleet ajetaan vain, kun AJA=kylla. Käsiajo ajaa aina.
         env:
           AJASTUS: ${{ github.event.schedule }}
         run: |
-          if [ "$(TZ=Europe/Helsinki date +%z)" = "+0300" ]; then vaara="0 18 * * *|15 19 * * *"; else vaara="0 17 * * *|15 18 * * *"; fi
-          if [ "${{ github.event_name }}" = "schedule" ] && echo "|$vaara|" | grep -qF "|$AJASTUS|"; then
-            echo "Ajastus ($AJASTUS) on toisen vuodenajan, ei aja tällä kertaa."
+          echo "Käynnistyi $(TZ=Europe/Helsinki date '+%F %H.%M') Suomen aikaa (${{ github.event_name }} $AJASTUS)."
+          tunti=$(TZ=Europe/Helsinki date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$tunti" -ge 12 ] && [ "$tunti" -lt 20 ]; then
+            echo "Liian aikaisin (ennen klo 20 Suomen aikaa), myöhempi ajastus tekee videot."
             echo "AJA=ei" >> "$GITHUB_ENV"
           else
-            echo "Käynnistyi $(TZ=Europe/Helsinki date '+%F %H.%M') Suomen aikaa (${{ github.event_name }} $AJASTUS)."
             echo "AJA=kylla" >> "$GITHUB_ENV"
           fi
 
@@ -118,8 +123,9 @@ jobs:
           if [ -z "$URL" ] || [ -z "$AVAIN" ]; then echo "R2-salaisuudet puuttuvat, ajetaan."; exit 0; fi
           valmis=$(curl -sf --max-time 20 "${URL%/}/j/$AVAIN/julkaisut.json" \
             | python3 -c 'import json,sys; print(json.load(sys.stdin).get("julkaisupaiva",""))' 2>/dev/null || true)
-          if [ "$valmis" = "$JULKAISU" ]; then
-            echo "julkaisut.json:ssa on jo julkaisupäivä $JULKAISU, videoita ei tehdä uudestaan."
+          # Sama tai myöhempi julkaisupäivä (esim. käsiajo etukäteen) = tehty.
+          if [ -n "$valmis" ] && [ ! "$valmis" \< "$JULKAISU" ]; then
+            echo "julkaisut.json:ssa on jo julkaisupäivä $valmis, videoita ei tehdä uudestaan."
             echo "AJA=ei" >> "$GITHUB_ENV"
           else
             echo "Julkaisupäivän $JULKAISU julkaisua ei vielä ole (nyt: ${valmis:-ei luettavissa}), tehdään videot."
@@ -184,6 +190,10 @@ jobs:
         if: env.AJA == 'kylla' && !cancelled()
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          # Levyjahti-haaste lukee vastausmäärät D1:stä (video/levyjahti.py), samat kuin palvelin.yml:ssä.
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_D1_ID: ${{ secrets.CLOUDFLARE_D1_ID }}
           TYYPPI: ${{ github.event.inputs.tyyppi }}
           SIEMEN: ${{ github.event.inputs.siemen }}
         run: |

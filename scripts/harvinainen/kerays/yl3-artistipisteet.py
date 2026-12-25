@@ -54,7 +54,7 @@ SAMAT = {
  "ihmiset-yhtyelaiset": [("Neumann", "Pertti Neumann")], "suomart-pop": [("Neumann", "Pertti Neumann")], "suomi-artistit": [("Neumann", "Pertti Neumann")],
  "s8-artisti-loppuu-n": [("Neumann", "Pertti Neumann")], "s8-artisti-tupla": [("Neumann", "Pertti Neumann")],
  "suomart-1960": [("Remu Aaltonen", "Remu")], "suomart-2010": [("Remu Aaltonen", "Remu")], "suomart-2020": [("Remu Aaltonen", "Remu"), ("Maarit Hurmerinta", "Maarit")],
- "tapahtumat-emma-artistit": [("Vicky Rosti", "Virve Rosti")], "uudet-art-2000": [("30 Seconds to Mars", "Thirty Seconds to Mars")],
+ "uudet-art-2000": [("30 Seconds to Mars", "Thirty Seconds to Mars")],
  "s8-artisti-aika": [("30 Seconds to Mars", "Thirty Seconds to Mars")], "tyylit-artistit-iskelma": [("Johnny Liebkind", "Johnny")],
  "tyylit-artistit-hiphop": [("P. Diddy", "Sean Combs")], "uudet-art-1990": [("Puff Daddy", "Sean Combs")],
 }

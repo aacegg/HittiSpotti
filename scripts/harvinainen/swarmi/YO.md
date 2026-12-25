@@ -85,3 +85,5 @@ Tehty 25.12. klo 10.40: yh1-yh6 koottu (yi-jarjestys: yh2-muut, yh3, yh4), yj-vu
 - yl1-toiminnassa (comeback ja toiminnassa olevat), yl2-tapahtumat (Emmat, Vain elämää, iät ym. lähteistä), yl3-artistipisteet, yl4-biisipisteet,
   yl5 ja yl6 (pelaajina, kysymykset A ja B), yl7-uudet (uusia kysymyksiä), yl8-vaarat (väärät vastaukset, jotka peli hyväksyy)
 - järjestys: t4-artistit.py ym-jarjestys <yl*-jarjestys.txt, yl3 ja yl4 viimeisinä>, sitten tee_peli.py
+- koottu 25.12. klo 15.55: ym-jarjestys <yl5, yl4, yl3>, 14 uutta kysymystä (yl7-karsinta jätti 6 pois), yl9-oma käsin.
+  t4-artistit.py tukee nyt e.s-kysymyksiä ("nimessä on sana metal"); aja se aina EDELLISEN rakennuksen päällä (git checkout palvelin/harvinainen), ei epäonnistuneen

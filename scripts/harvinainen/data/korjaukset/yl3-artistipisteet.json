@@ -44,15 +44,6 @@
     ]
    }
   ],
-  "tapahtumat-emma-artistit": [
-   {
-    "n": "Vicky Rosti",
-    "t": [
-     "e-1990",
-     "e-2000"
-    ]
-   }
-  ],
   "tyylit-artistit-hiphop": [
    {
     "n": "P. Diddy",
@@ -1512,9 +1503,6 @@
    ],
    "Jukka Poika": [
     "jukka poika ja sound explosion band"
-   ],
-   "Vicky Rosti": [
-    "Virve Rosti"
    ]
   },
   "tapahtumat-grammy-artistit": {
@@ -2160,9 +2148,6 @@
   "suomart-2020": [
    "Remu",
    "Maarit"
-  ],
-  "tapahtumat-emma-artistit": [
-   "Virve Rosti"
   ],
   "uudet-art-2000": [
    "Thirty Seconds to Mars"

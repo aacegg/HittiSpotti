@@ -2,7 +2,7 @@
 
     python3 video/generoi.py paiva [--pvm 2026-12-18] [--ei-puhetta]
 
-Tulos: output/hittispotti-paiva-<pvm>.mp4, 1080 x 1920, 30 fps, enintään 45 s.
+Tulos: output/hittispotti-paiva-<pvm>.mp4, 1080 x 1920, 30 fps, tavoite noin 25 s, enintään 30 s.
 
 MISTÄ BIISIT
 
@@ -32,6 +32,7 @@ miksaus normalisoidaan -14 LUFSiin.
 """
 import base64
 import json
+import os
 import random
 import re
 import shutil
@@ -293,6 +294,31 @@ def sanat(teksti):
     return [(puheeksi(teksti), None)]
 
 
+def sanat_luvuin(teksti):
+    """Kuten sanat(), mutta tekstityksessä luvut numeroina ("12 %"), puheessa sanoina."""
+    osat = []
+    for i, o in enumerate(re.split(r"(\d+\s*%|\d+)", teksti)):
+        if o.strip():
+            osat.append((puheeksi(o.strip()), o.strip() if i % 2 else None))
+    return osat
+
+
+def osuus(a, n):
+    """Tunnistusosuus ruudulle ja puheeseen samassa muodossa, oikeasta luvusta:
+    alle 1 %: ("Alle 1/100", "alle yksi sadasta"), 1-9 %: ("Vain 3/100", "vain kolme
+    sadasta"), 10 % ja yli: ("Vain 18 %", "vain 18 %"; sanat_luvuin lausuu
+    prosentit). None, jos kukaan ei tunnistanut."""
+    if not n or not a:
+        return None
+    x = 100 * a / n
+    if x < 1:
+        return "Alle 1/100", "alle yksi sadasta"
+    k = round(x)
+    if k < 10:
+        return f"Vain {k}/100", f"vain {sanoin(k)} sadasta"
+    return (f"Vain {k} %", f"vain {k} %") if k < 50 else (f"{k} %", f"{k} %")
+
+
 def kasikirjoitus(rnd, biisit, luku):
     """Repliikit osina (puhe, näyttö) ja koukun näyttöteksti.
 
@@ -303,61 +329,45 @@ def kasikirjoitus(rnd, biisit, luku):
     avaukset = ["Tunnistatko nämä biisit?", "Kolme biisiä. Montako tunnistat?"]
     luku_puhe = None
     if luku:
-        n, a0 = luku["n"], luku["a0"]
-        pros = round(100 * a0 / n)
         selitys = "tunnisti viimeisen biisin 0,1 sekunnista"
-        if a0 == 0:
+        o = osuus(luku["a0"], luku["n"])
+        if o is None:
             iso, selitys = "Kukaan", "ei tunnistanut viimeistä biisiä 0,1 sekunnista"
-            avaukset = ["Viimeistä ei tunnistanut kukaan."]
-            luku_puhe = "Tätä ei tunnistanut kukaan sekunnin kymmenyksestä!"
-        elif pros == 0:
-            iso = "Alle 1 %"
-            avaukset = ["Viimeistä ei tunnistanut melkein kukaan.", "Alle prosentti tunnisti viimeisen!"]
-            luku_puhe = "Tämän tunnisti alle prosentti sekunnin kymmenyksestä!"
+            avaukset = ["Viimeistä ei tunnistanut kukaan!"]
         else:
-            iso = f"Vain {pros} %" if pros < 50 else f"{pros} %"
-            osuus = "prosentti" if pros == 1 else f"{sanoin(pros)} prosenttia"
-            vain = "vain " if pros < 50 else ""
-            avaukset = [f"{vain}{osuus} tunnisti viimeisen!", f"{vain}{osuus} tunnisti!"]
-            avaukset = [a[0].upper() + a[1:] for a in avaukset]
-            if pros < 5:
-                avaukset.append("Viimeistä ei tunnistanut melkein kukaan.")
-            luku_puhe = f"Tämän tunnisti {vain}{osuus} sekunnin kymmenyksestä!"
+            iso, puhe_o = o
+            avaukset = [puhe_o[0].upper() + puhe_o[1:] + (" tunnisti viimeisen biisin!" if "sadasta" in puhe_o
+                                                         else " tunnisti viimeisen!")]
         koukku = {"iso": iso, "selitys": selitys}
     else:
         koukku = {"iso": "0,1 s", "selitys": "Tunnistatko eilisen biisit näin lyhyestä pätkästä?"}
-    # Avauslause toimii yksinään; tilastoluku sanotaan aina, kun se on.
-    puhe = sanat(rnd.choice(avaukset))
+        avaukset = ["Tunnistatko eilisen biisit?", "Montako eilisen biisiä tunnistat?"]
+    # Haaste on ruudulla heti (iso luku ja selitys), kertoja sanoo sen ja
+    # ensimmäinen pätkä soi heti perään.
+    puhe = sanat_luvuin(rnd.choice(avaukset))
 
     intro, arvaus, paljastus = [], [], []
     for i, b in enumerate(biisit):
         taso = TASOT[b["taso"]]
-        if i == 0:
-            vaihto = [None]   # ensimmäinen pätkä soi heti koukun perään
-        elif i == len(biisit) - 1 and luku:
-            vaihto = [luku_puhe, luku_puhe, "Ja se viimeinen!", "Viimeinen biisi!",
-                      "Sitten se vaikea!" if b["taso"] >= 4 else "Viimeinen!"]
-        else:
-            vaihto = [f"Biisi {sanoin(i + 1)}!", f"{JARJ[i + 1]}, {taso}!", f"{JARJ[i + 1]} biisi!",
-                      f"Biisi {sanoin(i + 1)}, {taso}."]
-        valinta = rnd.choice(vaihto)
-        intro.append(sanat(valinta) if valinta else None)
-        arvaus.append(sanat(rnd.choice(["Kenen biisi?", "Tiedätkö jo?", "Arvaa nyt!", "Mikä biisi?", "Tunnistitko?",
-                                        "Tunnistatko?"])))   # ei yhtä laulajaa olettavia (yhtyeet)
-        paljastus.append([("Se oli", None)] + [(puheeksi(f"{siisti(b['a'])},"), None), (puheeksi(f"{siisti(b['t'])}!"), None)])
-    loppu = sanat(rnd.choice(["Montako tunnistit? Kommentoi!", "Montako meni oikein? Kommentoi!",
-                              "Montako sait? Kerro kommenteissa!"]))
+        intro.append(None)   # pätkä soi heti; biisin numero ja taso ovat ylärivillä
+        arvaus.append(None)   # arvausaika: ruudulla 3-2-1 ja "Arvaa!", ei puhetta
+        # Paljastuksessa kertoja sanoo nimen; artisti ja vuosi ovat ruudulla.
+        paljastus.append([(puheeksi(f"{siisti(b['t'])}!"), None)])
+    loppu = sanat(rnd.choice(["Montako tunnistit? Kommentoi!", "Montako sait? Kommentoi!"]))
     return puhe, koukku, intro, arvaus, paljastus, loppu
 
 
 # ---------------------------------------------------------------- aikajana
 
-VALI = 0.3       # hiljainen väli puheen ja pätkän välissä
+VALI = 0.25      # hiljainen väli puheen ja pätkän välissä
+PATKAVALI = 0.3  # saman biisin pätkien väli
 PATKAT = [(0.1, 1), (0.5, 1), (2.0, 1)]   # (pituus, soittokerrat)
 ENSIMMAINEN_MAX = 2.5   # ensimmäinen pätkä soi viimeistään tässä
 ENSIMMAINEN_LUKU = 3.0  # ...paitsi jos koukun lukulause ei muuten mahdu (ylläpitäjä päättää)
-LOPPU = 3.0             # tulostaulun kesto
-KESTO_MAX = 45.0   # kaikki videotyypit; tavoite tiivis, laatu ensin
+LOPPU = 2.0             # tulostaulun kesto vähintään (lyhyt kommenttikehote)
+LASKENTA = 1.5          # 3-2-1 ennen paljastusta
+PALJASTUS = 1.5         # paljastus näkyy vähintään
+KESTO_MAX = 30.0   # kaikki videotyypit paitsi Levyjahti; tavoite 20-25 s (video/TYYLI.md)
 MUSIIKKI_HILJAA = 10 ** (-10 / 20)   # -10 dB
 
 
@@ -371,12 +381,16 @@ def aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu):
         puheet.append((t, r, tekstitys))
         return t + r.kesto
 
+    # Haaste heti ruudulla (iso luku) ja ääneen, ensimmäinen pätkä heti perään.
     e = sano(puhe_k, 0.1, tekstitys=False)
-    koukku = max(1.2, e + 0.05)
+    koukku = e + 0.1
     t = koukku
     for i in range(len(intro)):
         alku = t
-        e = sano(intro[i], alku + 0.1) if intro[i] else alku + 0.05
+        if i == 0:
+            e = alku - VALI + 0.05
+        else:
+            e = sano(intro[i], alku + 0.1) if intro[i] else alku + 0.05
         askeleet, s = [], e + VALI
         for k, (kesto, kerrat) in enumerate(PATKAT):
             soitot = []
@@ -385,18 +399,18 @@ def aikajana(kertoja, puhe_k, intro, arvaus, paljastus, loppu):
                 klipit.append((i, s, kesto))
                 s += kesto + 0.35          # uusinta: "Vielä kerran"
             askeleet.append({"alku": alku if k == 0 else soitot[0] - 0.3, "soitot": soitot, "kesto": kesto})
-            s = soitot[-1] + kesto + 0.5   # seuraava, pidempi pätkä
-        laskenta = soitot[-1] + kesto + 0.25
-        e = sano(arvaus[i], laskenta + 0.05)
-        vastaus = max(laskenta + 1.5, e + 0.1)
-        e = sano(paljastus[i], vastaus + 0.25, tekstitys=False)   # nimi näkyy ruudulla
-        loppu_l = e + 0.3
+            s = soitot[-1] + kesto + PATKAVALI   # seuraava, pidempi pätkä
+        laskenta = soitot[-1] + kesto + 0.2
+        e = sano(arvaus[i], laskenta + 0.05) if arvaus[i] else laskenta
+        vastaus = max(laskenta + LASKENTA, e + 0.1)
+        e = sano(paljastus[i], vastaus + 0.2, tekstitys=False)   # nimi näkyy ruudulla
+        loppu_l = max(e + 0.3, vastaus + PALJASTUS)
         paljastukset.append((i, vastaus, loppu_l))
         lohkot.append({"alku": alku, "askeleet": askeleet, "laskenta": laskenta, "vastaus": vastaus, "loppu": loppu_l})
         t = loppu_l
     loppu_a = t
-    e = sano(loppu, loppu_a + 0.3, tekstitys=False)   # sama teksti tulostaulussa
-    kesto = max(e + 0.5, loppu_a + LOPPU)
+    e = sano(loppu, loppu_a + 0.2, tekstitys=False)   # sama teksti tulostaulussa
+    kesto = max(e + 0.3, loppu_a + LOPPU)
     ajat = {"koukku": koukku, "lohkot": lohkot, "loppu": loppu_a, "kesto": kesto}
     return ajat, puheet, klipit, paljastukset
 
@@ -551,6 +565,9 @@ def tee(args):
     if eka > raja:
         raise SystemExit(f"Ensimmäinen pätkä soi vasta {eka:.2f} s kohdalla (raja {raja} s).")
     print(f"Kesto {ajat['kesto']:.1f} s, ensimmäinen pätkä {eka:.2f} s, {len(puheet)} repliikkiä, {len(klipit)} pätkää.")
+    if os.environ.get("AIKAJANA"):   # vain kehitykseen: lohkojen ajat (ei nimiä)
+        print([(round(l["alku"], 2), round(l["laskenta"], 2), round(l["vastaus"], 2), round(l["loppu"], 2)) for l in ajat["lohkot"]],
+              [(round(t, 2), round(r.kesto, 2)) for t, r, _ in puheet])
     if ajat["kesto"] > KESTO_MAX:
         raise SystemExit(f"Kesto {ajat['kesto']:.1f} s ylittää {KESTO_MAX:.0f} s (video/TYYLI.md). Kokeile --siemen.")
 

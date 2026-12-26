@@ -345,6 +345,7 @@ def haaste(kertoja, v, oikea):
 
 
 LOPETUS_POHJA = 296  # tulosnäkymässä alareuna tähän: leveä laatikko, hylly levyineen jää alle näkyviin
+KESTO_MAX = 45.0     # Levyjahti-videoilla oma raja (video/TYYLI.md); muut videot P.KESTO_MAX
 KOUKKU_ENNEN = 0.6   # julkaisuvideon koukku: kameralennosta ohitetaan alku
 ALKU_Y = 158         # alkunäkymässä pelin esittelytekstin kohdalla
 
@@ -494,8 +495,8 @@ def tee(args, tyyppi, pvm):
         tiedot = {}
     kesto = K.K["kesto"]
     print(f"Kesto {kesto:.1f} s, {len(K.puheet)} repliikkiä.")
-    if kesto > P.KESTO_MAX:
-        raise SystemExit(f"Kesto {kesto:.1f} s ylittää {P.KESTO_MAX:.0f} s (video/TYYLI.md).")
+    if kesto > KESTO_MAX:
+        raise SystemExit(f"Kesto {kesto:.1f} s ylittää {KESTO_MAX:.0f} s (video/TYYLI.md).")
     if tyyppi == "levyjahti" and not 15 <= kesto <= 25.5:
         print(f"::warning::Haastevideon kesto {kesto:.1f} s (tavoite 15-25 s).")
 

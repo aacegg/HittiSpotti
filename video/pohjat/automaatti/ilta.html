@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="../mainokset/yhteinen.css">
 <style>
 .ylarivi { position: absolute; z-index: 8; left: 200px; right: 200px; top: 355px; height: 70px; display: flex; align-items: center; justify-content: space-between; }
-.nro { font-size: 58px; font-weight: 800; }
+.nro { font-size: 58px; font-weight: 800; white-space: nowrap; }
 .taso { display: flex; align-items: center; gap: 16px; font-size: 48px; font-weight: 800; }
 .taso.harmaa { color: #a99f91; font-weight: 700; }
 .mittari { display: flex; align-items: flex-end; gap: 6px; height: 46px; }
@@ -220,11 +220,13 @@ if (PIKA) {
 
 // Koukku: unohdetussa jakson numero, vaikeimmassa oikea tunnistusosuus.
 if (YKSI) {
-  $("kiso").textContent = TYYPPI === "unohdettu" ? `#${EK.numero}` : EK.iso;
-  $("kselitys").textContent = TYYPPI === "unohdettu" ? "Unohdettu hitti" : "tunnisti tämän kahdesta sekunnista";
+  // Haaste heti, ei otsikkoruutua: kertoja sanoo saman. Jakson nimi on ylärivillä.
+  $("kiso").textContent = TYYPPI === "unohdettu" ? "Muistatko tämän hitin?" : EK.iso;
+  $("kselitys").textContent = TYYPPI === "unohdettu" ? "" : "tunnisti tämän kahdesta sekunnista. Tunnistatko sinä?";
+  if (TYYPPI === "unohdettu") $("kselitys").style.display = "none";
   for (let k = 300; k >= 100; k -= 10) {
     $("kiso").style.fontSize = k + "px";
-    if ($("kiso").scrollWidth <= 680 && $("kiso").offsetHeight <= 520) break;
+    if ($("kiso").scrollWidth <= 680 && $("kiso").offsetHeight <= (TYYPPI === "unohdettu" ? 620 : 400)) break;
   }
 }
 if (ARTISTI) {
@@ -257,6 +259,7 @@ if (ARTISTI) {
 } else if (PIKA) {
   $("lsisalto").className = "ruudukko ryhma";
   $("lsisalto").innerHTML = BIISIT.map((b, i) => i < BIISIT.length - 1 ? `<img src="${b.kansi}">` : `<div class="auki">?</div>`).join("");
+  if (BIISIT.length === 4) $("lsisalto").style.gridTemplateColumns = "repeat(2, 200px)";
   $("kommentoi").textContent = "Kerro kommenteissa! 👇";
   $("lotsikko").style.display = "none";
   if (EK.joulukalenteri) {
@@ -418,8 +421,9 @@ function artistiRender(t) {
       el.style.opacity = sisaan(t, A.vastaus + .15 + k * .12, .3);
     }
   });
-  $("artisti").style.opacity = Math.min(sisaan(t, A.koukku, .35), ulos(t, A.loppu - .25, .25));
-  $("artisti").style.transform = `translateY(${(1 - sisaan(t, A.koukku, .35)) * 40}px)`;
+  const a0 = Math.min(A.koukku, Ls[0].alku);   // ilman otsikkoruutua kortit näkyvät heti
+  $("artisti").style.opacity = Math.min(sisaan(t, a0, .35), ulos(t, A.loppu - .25, .25));
+  $("artisti").style.transform = `translateY(${(1 - sisaan(t, a0, .35)) * 40}px)`;
   if (Ls.some((l) => t >= l.soitto && t < l.soitto + l.kesto)) return "Kuuntele";
   if (t >= A.kysymys && t < A.vastaus) return "Arvaa!";
   return "";
@@ -427,8 +431,8 @@ function artistiRender(t) {
 
 function yksiRender(t) {
   const L = A.lohkot[0], b = BIISIT[0], vari = VARIT[b.tier - 1];
-  if (t < A.koukku || t >= A.loppu) ylarivi("alku", YLANIMI, DATA.pvm);
-  else ylarivi("b", YLANIMI, "", b.tier);
+  // Ylärivillä vain jakson nimi ja päivä: nimi ja tasomittari eivät mahdu rinnakkain.
+  ylarivi("alku", YLANIMI, DATA.pvm);
   aseta("koukku", nakyy(t, -.1, A.koukku - .2, .2), 0, .96 + .04 * sisaan(t, -.1, .4));
   let k = -1;
   L.soitot.forEach((a, j) => { if (t >= a) k = j; });

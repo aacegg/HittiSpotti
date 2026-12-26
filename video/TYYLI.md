@@ -48,6 +48,9 @@ alueet, joten niihin ei laiteta mitään tärkeää:
 Pidä tekstit myös vähintään 100 px vasemmasta reunasta, koska puhelin rajaa
 kuvaa sivuilta hieman.
 
+Tekstit ja laatikot keskitetään kuvan keskelle, x = 540 (renderöinti
+mittaa ja tulostaa KESKITYS-rivit). Pienin teksti on 40 px.
+
 ## Ääni
 
 - **Ei klikkaus- eikä kilahdusääniä.** Pelaajat pitivät niitä ärsyttävinä.
@@ -55,6 +58,22 @@ kuvaa sivuilta hieman.
 - Pätkät alkavat samasta kohdasta kuin pelissä: alun hiljaisuus ohitetaan
   samalla kynnyksellä kuin `app.js`:n `findAudioStart`.
 - Eri vuosikymmenten biisit tasataan samaan voimakkuuteen.
+- Valmiin videon äänenvoimakkuus on −14 LUFS.
+
+## Pituus ja rakenne
+
+Ensimmäisen viikon tilastoissa (TikTok ja Instagram) katsojat lähtivät
+keskimäärin 12–18 sekunnin kohdalla, mutta videot olivat 30–44 s, joten
+loppu ja kommenttikehote jäivät useimmilta näkemättä.
+
+- **Tavoite 20–25 s, enintään 30 s.** Viikon vaikein noin 15–20 s.
+  Levyjahti-videoilla (pelikuvaa) on oma 45 s raja.
+- **Koukku ensimmäiseen sekuntiin.** Ei otsikkoruutua alkuun: heti
+  kysymys ruudulla ja kertoja sanoo sen, tai ensimmäinen pätkä soi heti.
+  Haastevideot alkavat suoraan haasteella ("Vain 33 % tunnisti tämän!"
+  ruudulla ja ääneen), pätkä soi heti perään. Ei johdantoa.
+- Otsikko tai videotyyppi saa näkyä pienenä ylätunnisteena.
+- Kommenttikehote on aina lopussa, mutta lyhyenä (1–2 s).
 
 ## Tekstit ja tempo
 

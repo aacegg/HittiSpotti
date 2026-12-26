@@ -18,6 +18,9 @@ name: Testisivu
 on:
   push:
     branches: ["claude/**"]
+    # Pelkkä videotyö ei vaihda testisivua: 25.12.2026 videohaara korvasi
+    # testattavan Levyjahdin vanhemmalla versiolla.
+    paths-ignore: ["video/**", ".claude/**", ".github/workflows/video.yml"]
   workflow_dispatch:
 
 concurrency:

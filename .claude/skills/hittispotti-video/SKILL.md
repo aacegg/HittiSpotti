@@ -26,13 +26,15 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 
 ## Video lyhyesti
 
-- 1080 x 1920, 30 fps, enintään 45 s kaikissa videotyypeissä (`KESTO_MAX`, ajo kaatuu jos ylittyy). Tavoite tiivis, mutta laatu menee pituuden edelle: ei lyhennettyjä varapolkuja, eikä puhetta koskaan pätkien aikana.
+- 1080 x 1920, 30 fps. **Tavoite 20–25 s, enintään 30 s** (`KESTO_MAX`, ajo kaatuu jos ylittyy); Levyjahti-videoilla oma 45 s raja (`levyjahti.KESTO_MAX`). Ensimmäisen viikon tilastoissa katsojat lähtivät 12–18 s kohdalla, joten loppu ja kommenttikehote jäivät 30–44 s videoissa näkemättä. Ei lyhennettyjä varapolkuja, eikä puhetta koskaan pätkien aikana.
+- **Koukku ensimmäiseen sekuntiin**: ei otsikkoruutua. Video alkaa joko kysymyksellä (ensimmäinen ruutu näkyy heti, kertoja kysyy) tai haasteella (iso luku ruudulla ja ääneen, pätkä heti perään). Otsikko tai tyyppi vain pienenä ylärivillä.
+- Kommenttikehote aina lopussa, mutta lyhyenä (1–2 s, `LOPPU`).
 - Kolme biisiä **eiliseltä** päivältä `scripts/arkisto.mjs`:n `menneet()`-funktiosta. Kuluvaa päivää ei koskaan käytetä.
 - Koukku: oikea luku tilastopalvelimen julkisesta `/koonti`-koosteesta (osuus, joka tunnisti biisin 0,1 sekunnista; vähintään `TILASTO_MIN` = 30 kierrosta). Tilastobiisi soi viimeisenä. Ilman dataa koukku on geneerinen. **Lukuja ei koskaan keksitä.**
-- Rakenne: koukku → 3 × [0,1 s, 0,5 s, 2 s, 3-2-1, paljastus kansikuvalla] → tulostaulu (n. 3 s).
-- Ensimmäinen pätkä soi viimeistään 2,5 s kohdalla (`ENSIMMAINEN_MAX`).
+- Rakenne: haaste ("Vain X % tunnisti viimeisen!" isona ruudulla ja ääneen) → 3 × [0,1 s, 0,5 s, 2 s, 3-2-1, paljastus kansikuvalla] → tulostaulu (n. 2 s). Biisien väliin ei puhetta; numero ja taso ovat ylärivillä. Noin 25 s.
+- Ensimmäinen pätkä soi viimeistään 2,5 s kohdalla (`ENSIMMAINEN_MAX`), tai 3,0 s jos koukun lukulause ei muuten mahdu.
 - Kertoja Christoffer Weiss (`3OArekHEkHv5XvmZirVD`), malli `eleven_v3`. Puhuu koko videon, **ei koskaan pätkien päällä**: pätkät soivat aina yksin (tarkistus kaataa ajon).
-- Vastaus luetaan: "Se oli <artisti>, <biisi>!". Repliikit arvotaan päivän siemenellä (sama päivä = sama video; `--siemen` vaihtaa).
+- Vastaus luetaan lyhyesti: "<biisi>!" (artisti ja vuosi ruudulla). Repliikit arvotaan päivän siemenellä (sama päivä = sama video; `--siemen` vaihtaa).
 - Puheessa numerot sanoina (`puheeksi()`), "sekunnin kymmenyksestä"; ruudulla "0,1 sekunnista".
 - Tekstitys sana kerrallaan kaistalla y 1385–1525, ei koukussa, paljastuksessa eikä tulostaulussa.
 - Taustamusiikki −10 dB (`--musiikki hiljaa`, oletus), vaimenee puheen alle ja vaikenee pätkien ajaksi. Tehosteet 6 dB puhetta hiljempänä (`TEHOSTE_DB`), eivät koskaan pätkien aikana.
@@ -41,23 +43,26 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 
 `python3 video/generoi.py ilta [--pvm VVVV-KK-PP] [--tyyppi kumpi]`, tulos
 `output/hittispotti-ilta-<pvm>-<tyyppi>.mp4`. Tyyppi viikkorytmin mukaan (`tyyppi_paivalle`):
-ma pikakierros, ti kumpi, ke artisti, to unohdettu, pe vaikein; la ja su vuorotellen jokin
-muista niin, ettei sama tyyppi ole koskaan kahtena päivänä peräkkäin (`tarkista_kierto`
-ajetaan joka kerta). Tehty: **pikakierros** (6 biisiä, tasot 1,1,2,2,3,3, 2,2 s pätkä, 1,5 s
-arvausaika, kertoja sanoo biisin nimen, kuudes jätetään katsojalle ja pätkän jälkeen "Mikä biisi?
-Kerro kommenteissa!") ja **kumpi** (3 paria, jos mahtuvat 45 s:iin täysimittaisin 3,5 s
-pätkin ja 2,5 s paljastuksin, muuten 2; vuosiero aikakauden mukaan: viimeiset 10 vuotta 1-4, 2000-luku 2-7, vanhemmat
+ma pikakierros, ti kumpi, ke artisti, to unohdettu, pe vaikein; la ja su vain parhaiten
+toimivista (`VKL_TYYPIT`: pikakierros, kumpi, artisti, 26.12.2026 alkaen) niin, ettei sama tyyppi
+ole koskaan kahtena päivänä peräkkäin (`tarkista_kierto` ajetaan joka kerta). Unohdettu ja
+vaikein ovat siis kerran viikossa. Levyjahdin viikonloppuina toinen päivä on kumpi tai artisti.
+Tehty: **pikakierros** (4 biisiä, tasot 1,2,2,3, 2,2 s pätkä, 1,2 s
+arvausaika, kertoja sanoo biisin nimen, neljäs jätetään katsojalle ja pätkän jälkeen "Mikä biisi?
+Kerro kommenteissa!"; alussa ensimmäisen biisin ruutu ja "Montako tunnistat?" tekstitettynä) ja **kumpi** (2 paria, 2,8 s
+pätkät, 1,2 s arvausaika ilman puhetta, paljastus "Ykkönen!"/"Kakkonen!" ja vuodet ruudulla; otsikko ja
+ensimmäinen pari näkyvät heti; vuosiero aikakauden mukaan: viimeiset 10 vuotta 1-4, 2000-luku 2-7, vanhemmat
 3-12; kortit allekkain, vasemmalla kansi, oikealla iso vuosi, nimi ja artisti; vain vanhemman
 vuosi värillä).
 Vuosi on aina katalogin `year` kuten pelissä, ei iTunesin päivämäärä. `video/kokoelmat.py`
 jättää kumpi-videosta pois biisit, joiden levy on kokoelma ja levyn vuosi sama kuin katalogin
-vuosi (epäilyttävä vuosi); `python3 video/kokoelmat.py --lista` listaa ne ylläpitäjälle. Lisäksi **artisti** (3 saman artistin biisiä tasoilta 1-3, vaikein ensin, 4 s pätkät, sama
+vuosi (epäilyttävä vuosi); `python3 video/kokoelmat.py --lista` listaa ne ylläpitäjälle. Lisäksi **artisti** (3 saman artistin biisiä tasoilta 1-3, vaikein ensin, 3,2 s pätkät, välissä vain kerran "Tiedätkö jo?", sama
 artisti ei 60 päivään, ArtistiSpotin artistit eilisestä +90 päivään pois `video/artistispotti.mjs`:llä,
 jonka tulostetta ei koskaan näytetä), **unohdettu** ("Unohdettu hitti #N" `ILTA_ALKU`sta laskien; ylläpitäjä kertoo julkaisun
 alkupäivän, siihen asti `None` ja numero aina 1, biisi vaihtuu silti,
 taso 2-3, viimeistään 2012, merkkivuosi jos ikä on 10, 15, 20 ...) ja **vaikein** (viikon
 pelipäivien biisi tasoilta 1-3, jonka 2 sekunnissa tai nopeammin tunnistaneiden osuus
-(a0+a1+a2)/kierrokset on pienin; koukku "Vain X % tunnisti tämän kahdesta sekunnista";
+(a0+a1+a2)/kierrokset on pienin; alussa ilman johdantoa "Vain X % tunnisti tämän!" isona ja ääneen, alla "kahdesta sekunnista. Tunnistatko sinä?", pätkä heti perään, noin 15–20 s; unohdetussa alussa "Muistatko tämän hitin?";
 tilastot 10 tunnistetta kerrallaan).
 Poikkeuspäivät (`POIKKEUKSET` ilta.py:ssä) ohittavat viikkorytmin: 24.12.2026 on
 **joulupikakierros** torstain unohdetun tilalla (unohdettu siirtyy seuraavaan kertaan samalla
@@ -89,7 +94,7 @@ alkuperäisessä asussa, poistuvat välimuistista automaattisesti (`puhe.siivoa_
 
 Biisit katalogista (`katalogi.json`, ei täytebiisejä), pois pelin päivät tänään + 90 päivää
 pelin omalla arvonnalla (`laskin`) ja eilinen päivä (aamuvideo). Vain 30 s esikuuntelujen
-pätkiä. Kertoja, miksaus, tehosteet, 45 s raja ja tarkistukset samat kuin aamussa.
+pätkiä. Kertoja, miksaus, tehosteet, 30 s raja ja tarkistukset samat kuin aamussa.
 
 ## Asettelu (pohja)
 
@@ -131,7 +136,7 @@ hittispotti-tilastot.hittispotti.workers.dev, api.elevenlabs.io.
 
 1. Ajo meni läpi ilman `KESKITYS ... RIKE`- tai `TURVA-ALUE`-rivejä.
 2. Katso kaappaukset itse (esim. ruudukoksi: `ffmpeg -pattern_type glob -i 'k-*.png' -vf "scale=270:-1,tile=8x3" ruudukko.png`).
-3. Kesto ≤ 45 s ja ensimmäinen pätkä ≤ 2,5 s, tai ≤ 3,0 s jos koukun lukulause ei muuten mahdu (tulostuu ajossa).
+3. Kesto ≤ 30 s (tavoite 20–25 s; Levyjahti ≤ 45 s) ja ensimmäinen pätkä ≤ 2,5 s, tai ≤ 3,0 s jos koukun lukulause ei muuten mahdu (tulostuu ajossa).
 4. Lokiin ei tulostu biisien eikä artistien nimiä.
 
 ## Yöajo

@@ -446,12 +446,16 @@ tammikuussa joulubiisejä ei pelaa kukaan.
 3. **Joulukalenteri 2027.** Kalenteri samasta varastosta ja uusista
    ehdotuksista. Ei samoja luukkuja kuin 2026, mutta klassikot voivat palata.
    Muista `scripts/tee_joulu.py`:n `--kiinnita 24` ja uusi `JOULU_VUOSI`.
-   Pelaajien palaute kalenterista 2026 (kirjattu 25.12.2026):
-   - Enemmän suomenkielisiä joululauluja (kolme toivetta).
+   Pelaajien palaute kalenterista 2026 (kirjattu 25.-26.12.2026):
+   - Enemmän suomenkielisiä joululauluja ja vähemmän ulkomaisia (viisi
+     toivetta). Yhden mielestä englanninkielisiä oli liikaa joinakin
+     päivinä, joten jako kannattaa katsoa myös luukku kerrallaan.
    - Tutumpia ja helpompia biisejä. Moni piti kalenteria vaikeana, vaikka
      tykkäsi siitä. Osa kehui juuri monipuolisuutta, joten muutama hankala
-     saa jäädä.
-   - Pätkä kohdasta, jossa lauletaan. Laulutonta kohtaa pidettiin outona.
+     saa jäädä. Joululaulujen nimiä on vaikea muistaa.
+   - Pätkä kohdasta, jossa lauletaan. Laulutonta kohtaa pidettiin outona
+     (toinen toive 25.12.: osassa biisejä oli pelkkää instrumentaalia).
+   - Kalenteria toivottiin uudestaan ensi vuonna.
 
 ### Ankkurimainos ylälaitaan
 

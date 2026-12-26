@@ -90,13 +90,11 @@ def lue(mp4):
 # ---------------------------------------------------------------- muotoilu
 
 def prosentti(osuus, n):
-    """Sama muotoilu kuin videon ruudulla: "Alle 1 %", "Vain 5 %", "60 %"; None jos ei kukaan."""
-    if not n or osuus == 0:
-        return None
-    p = round(100 * osuus / n)
-    if p == 0:
-        return "Alle 1 %"
-    return f"Vain {p} %" if p < 50 else f"{p} %"
+    """Sama muoto kuin videon puheessa: "Alle yksi sadasta", "Vain kolme sadasta",
+    "Vain 18 %", "60 %"; None jos ei kukaan."""
+    import paivittainen
+    o = paivittainen.osuus(osuus, n)
+    return o[1][0].upper() + o[1][1:] if o else None
 
 
 def luvun(v):

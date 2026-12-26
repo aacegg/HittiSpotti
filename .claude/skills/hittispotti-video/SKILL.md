@@ -35,6 +35,8 @@ Lue ja noudata video/TYYLI.md ennen videotyötä.
 - Ensimmäinen pätkä soi viimeistään 2,5 s kohdalla (`ENSIMMAINEN_MAX`), tai 3,0 s jos koukun lukulause ei muuten mahdu.
 - Kertoja Christoffer Weiss (`3OArekHEkHv5XvmZirVD`), malli `eleven_v3`. Puhuu koko videon, **ei koskaan pätkien päällä**: pätkät soivat aina yksin (tarkistus kaataa ajon).
 - Vastaus luetaan lyhyesti: "<biisi>!" (artisti ja vuosi ruudulla). Repliikit arvotaan päivän siemenellä (sama päivä = sama video; `--siemen` vaihtaa).
+- Osuudet samassa muodossa ruudulla ja puheessa (`paivittainen.osuus`): alle 1 % "Alle 1/100" / "alle yksi sadasta", 1–9 % "Vain 3/100" / "vain kolme sadasta", 10 % ja yli "Vain 18 %". Kuvatekstissä puheen muoto.
+- Viikon vaikein vain päättyneiltä päiviltä pvm−7 … pvm−2 (`vaikein_paivat`): ei koskaan julkaisupäivän, ajopäivän eikä tulevien päivien biisiä. Testi `python3 testit/ilta-spoilerit.py`.
 - Puheessa numerot sanoina (`puheeksi()`), "sekunnin kymmenyksestä"; ruudulla "0,1 sekunnista".
 - Tekstitys sana kerrallaan kaistalla y 1385–1525, ei koukussa, paljastuksessa eikä tulostaulussa.
 - Taustamusiikki −10 dB (`--musiikki hiljaa`, oletus), vaimenee puheen alle ja vaikenee pätkien ajaksi. Tehosteet 6 dB puhetta hiljempänä (`TEHOSTE_DB`), eivät koskaan pätkien aikana.

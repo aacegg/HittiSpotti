@@ -438,7 +438,18 @@ def merkkivuosi(vuosi, pvm):
     return ika if ika >= 10 and ika % 5 == 0 else None
 
 
-def valitse_vaikein(pvm, songs):
+def vaikein_paivat(pvm, tanaan, paivat):
+    """Pelipäivät, joilta viikon vaikein saa tulla: viikko ennen julkaisupäivää,
+    mutta vain päättyneet päivät, jotka eivät ole aamuvideon päivä. Video
+    julkaistaan pvm-päivänä klo 19, kun pvm:n peli on käynnissä; pvm ja tulevat eivät
+    siis koskaan käy, eikä myöskään ajohetken kuluva päivä (tanaan) eikä eilinen
+    (pvm - 1, aamuvideon biisit)."""
+    d = date.fromisoformat(pvm)
+    raja = min(d - timedelta(days=1), date.fromisoformat(tanaan))
+    return sorted(k for k in paivat if d - timedelta(days=7) <= date.fromisoformat(k) < raja)
+
+
+def valitse_vaikein(pvm, songs, tanaan=None):
     """Viikon (pvm-7 ... pvm-1) pelipäivien huonoiten nopeasti tunnistettu
     biisi tasoilta 1-3 (TYYLI.md: laajasti tunnetut). Mittari on
     tilastopalvelimen oikea luku: 2 sekunnissa tai nopeammin tunnistaneet
@@ -453,8 +464,9 @@ import("./scripts/arkisto.mjs").then((m) => {
     t = subprocess.run(["node", "-e", koodi, pvm], cwd=P.JUURI, capture_output=True, text=True)
     if t.returncode:
         raise SystemExit(t.stderr.strip() or "arkisto.mjs kaatui")
-    d = date.fromisoformat(pvm)
-    viikko = [x for x in json.loads(t.stdout) if d - timedelta(days=7) <= date.fromisoformat(x["pvm"]) < d]
+    menneet = json.loads(t.stdout)
+    sallitut = set(vaikein_paivat(pvm, tanaan or suomen_paiva(), [x["pvm"] for x in menneet]))
+    viikko = [x for x in menneet if x["pvm"] in sallitut]
     vuodet = {s["id"]: s["year"] for s in json.loads((P.JUURI / "katalogi.json").read_text(encoding="utf-8"))}
     biisit = []
     for x in viikko:
@@ -477,18 +489,16 @@ import("./scripts/arkisto.mjs").then((m) => {
     if not kelpaa:
         raise SystemExit("Viikon vaikeimmalle ei ole tarpeeksi tilastoja.")
     b, n, nopea = min(kelpaa, key=lambda x: (x[2] / x[1], -x[1]))
+    # Varmistus: vastaus ei koskaan julkaisupäivän tai tulevan päivän biisi.
+    if b["pelattu"] not in sallitut or b["id"] in pois:
+        raise SystemExit("Viikon vaikein osui päivään, jota ei saa näyttää.")
     return b, {"n": n, "tunnisti": nopea}
 
 
 def prosenttilause(osuus_n, n):
-    """("Vain 23 %", "vain kaksikymmentäkolme prosenttia") oikeasta luvusta."""
-    pros = round(100 * osuus_n / n)
-    if osuus_n == 0:
-        return "0 %", "ei kukaan"
-    if pros == 0:
-        return "Alle 1 %", "alle prosentti"
-    vain = "vain " if pros < 50 else ""
-    return f"{'Vain ' if vain else ''}{pros} %", vain + ("prosentti" if pros == 1 else f"{sanoin(pros)} prosenttia")
+    """(ruutu, puhe) samassa muodossa (P.osuus): "Vain 3/100" / "vain kolme sadasta",
+    "Vain 23 %" / "vain 23 %"; ("0 %", "ei kukaan"), jos kukaan ei tunnistanut."""
+    return P.osuus(osuus_n, n) or ("0 %", "ei kukaan")
 
 
 # ---------------------------------------------------------------- käsikirjoitus ja aikajana
@@ -769,7 +779,8 @@ def tee(args):
         # perään. Ehto "kahdesta sekunnista" ja "Tunnistatko sinä?" ovat ruudulla.
         # Koko lause "... Tunnistatko sinä?" ääneen veisi lähes 5 s ennen pätkää, joten
         # kysymys on vain ruudulla haasteen alla.
-        avaukset = [["Kukaan ei tunnistanut tätä!" if not luku["tunnisti"] else f"{iso} tunnisti tämän!"]]
+        avaukset = [["Kukaan ei tunnistanut tätä!" if not luku["tunnisti"]
+                     else luku_puhe[0].upper() + luku_puhe[1:] + " tunnisti tämän!"]]
     elif tyyppi == "pikakierros":
         biisit = valitse_pikakierros(rnd_b, pooli(pvm, set(PIKA_TASOT), songs))
         jatko = PIKA_PATKA            # paljastus jatkaa pätkän perästä

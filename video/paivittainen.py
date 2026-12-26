@@ -303,6 +303,22 @@ def sanat_luvuin(teksti):
     return osat
 
 
+def osuus(a, n):
+    """Tunnistusosuus ruudulle ja puheeseen samassa muodossa, oikeasta luvusta:
+    alle 1 %: ("Alle 1/100", "alle yksi sadasta"), 1-9 %: ("Vain 3/100", "vain kolme
+    sadasta"), 10 % ja yli: ("Vain 18 %", "vain 18 %"; sanat_luvuin lausuu
+    prosentit). None, jos kukaan ei tunnistanut."""
+    if not n or not a:
+        return None
+    x = 100 * a / n
+    if x < 1:
+        return "Alle 1/100", "alle yksi sadasta"
+    k = round(x)
+    if k < 10:
+        return f"Vain {k}/100", f"vain {sanoin(k)} sadasta"
+    return (f"Vain {k} %", f"vain {k} %") if k < 50 else (f"{k} %", f"{k} %")
+
+
 def kasikirjoitus(rnd, biisit, luku):
     """Repliikit osina (puhe, näyttö) ja koukun näyttöteksti.
 
@@ -313,19 +329,15 @@ def kasikirjoitus(rnd, biisit, luku):
     avaukset = ["Tunnistatko nämä biisit?", "Kolme biisiä. Montako tunnistat?"]
     luku_puhe = None
     if luku:
-        n, a0 = luku["n"], luku["a0"]
-        pros = round(100 * a0 / n)
         selitys = "tunnisti viimeisen biisin 0,1 sekunnista"
-        if a0 == 0:
+        o = osuus(luku["a0"], luku["n"])
+        if o is None:
             iso, selitys = "Kukaan", "ei tunnistanut viimeistä biisiä 0,1 sekunnista"
             avaukset = ["Viimeistä ei tunnistanut kukaan!"]
-        elif pros == 0:
-            iso = "Alle 1 %"
-            avaukset = ["Alle 1 % tunnisti viimeisen!"]
         else:
-            iso = f"Vain {pros} %" if pros < 50 else f"{pros} %"
-            vain = "Vain " if pros < 50 else ""
-            avaukset = [f"{vain}{pros} % tunnisti viimeisen!"]
+            iso, puhe_o = o
+            avaukset = [puhe_o[0].upper() + puhe_o[1:] + (" tunnisti viimeisen biisin!" if "sadasta" in puhe_o
+                                                         else " tunnisti viimeisen!")]
         koukku = {"iso": iso, "selitys": selitys}
     else:
         koukku = {"iso": "0,1 s", "selitys": "Tunnistatko eilisen biisit näin lyhyestä pätkästä?"}

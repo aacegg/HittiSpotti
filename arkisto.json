@@ -4683,6 +4683,90 @@
    "a": {
     "n": "Stepa"
    }
+  },
+  "2026-12-25": {
+   "b": [
+    {
+     "id": 1443348512,
+     "a": "Tiktak",
+     "t": "Heilutaan",
+     "v": 2003,
+     "taso": 1
+    },
+    {
+     "id": 1442543008,
+     "a": "Rauli Badding Somerjoki",
+     "t": "Bensaa Suonissa",
+     "v": 1970,
+     "taso": 2
+    },
+    {
+     "id": 195401239,
+     "a": "Hurriganes",
+     "t": "Bourbon Street",
+     "v": 1980,
+     "taso": 3
+    },
+    {
+     "id": 847462506,
+     "a": "Kaija Koo",
+     "t": "Surulapsi",
+     "v": 2014,
+     "taso": 4
+    },
+    {
+     "id": 1529295520,
+     "a": "Suvi Teräsniska",
+     "t": "Lintu",
+     "v": 2020,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Karri Koira"
+   }
+  },
+  "2026-12-26": {
+   "b": [
+    {
+     "id": 1442294252,
+     "a": "Diandra",
+     "t": "Paha poika",
+     "v": 2014,
+     "taso": 1
+    },
+    {
+     "id": 1645551829,
+     "a": "Joe L",
+     "t": "DEEP DOWN (feat. Costi)",
+     "v": 2022,
+     "taso": 2
+    },
+    {
+     "id": 1707848577,
+     "a": "Pyrythekid & Axel Kala",
+     "t": "3 Toivomusta",
+     "v": 2023,
+     "taso": 3
+    },
+    {
+     "id": 585188381,
+     "a": "Kuningas Pähkinä & Setä Tamu",
+     "t": "Hei Scully",
+     "v": 2012,
+     "taso": 4
+    },
+    {
+     "id": 81901238,
+     "a": "Johanna Kurkela",
+     "t": "Hetki hiljaa",
+     "v": 2010,
+     "taso": 5
+    }
+   ],
+   "a": {
+    "n": "Kolmas Nainen"
+   }
   }
  }
 }
